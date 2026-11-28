@@ -515,6 +515,7 @@ const NHL_SPECIALS = {
   "capitals-screaming-eagle": ["Red", "Third", "Screaming Eagle", "#C8102E"],
   "oilers-tan": ["Tan", "Third", "Oil Country Tan Alternate", "#E8DCC0"],
   "sabres-goathead": ["Black", "Third", "Black and Red Goathead", "#111111"],
+  "kraken-black": ["Black", "Third", "Black Third", "#111111"],
   "golden-knights-steel-grey": ["Gray", "Third", "Steel Grey Alternate", "#333F48"],
   "penguins-gold": ["Gold", "Third", "Gold Third", "#FCB514"],
   "rangers-navy-shield": ["Navy", "Third", "Navy Shield Third", "#0A1D3F"],

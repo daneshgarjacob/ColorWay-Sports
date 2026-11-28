@@ -3836,6 +3836,76 @@
       "confirmed": true,
       "source": "ESPN game highlights (Raptors black Statement with red, Nets white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909329)"
     },
+    "2026-11-27 DAL@PHX": {
+      "score": {
+        "away": 113,
+        "home": 109
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Suns black Statement with orange and purple, Mavericks white DALLAS Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909332)"
+    },
+    "2026-11-27 DEN@UTA": {
+      "score": {
+        "away": 120,
+        "home": 107
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Jazz black Statement with the purple and blue fade, Nuggets white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909334)"
+    },
+    "2026-11-27 GSW@POR": {
+      "score": {
+        "away": 94,
+        "home": 116
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Trail Blazers red Statement with the black sash, Warriors white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909336)"
+    },
+    "2026-11-27 LAL@SAS": {
+      "score": {
+        "away": 96,
+        "home": 99
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (color vs color: Spurs silver SAN ANTONIO Statement, Lakers purple Statement; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909333)"
+    },
+    "2026-11-27 MEM@MIN": {
+      "score": {
+        "away": 114,
+        "home": 109
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Timberwolves black WOLVES Statement with green, Grizzlies white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909331)"
+    },
     "2026-11-27 MIA@NYK": {
       "score": {
         "away": 108,
@@ -3863,6 +3933,20 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Pistons navy DET Statement with red and white, Bucks white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909327)"
+    },
+    "2026-11-27 NOP@LAC": {
+      "score": {
+        "away": 105,
+        "home": 104
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Clippers red Statement, Pelicans white NEW ORLEANS Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909335)"
     },
     "2026-11-27 PHI@IND": {
       "score": {

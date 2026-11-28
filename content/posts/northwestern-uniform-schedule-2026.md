@@ -3,7 +3,7 @@ title: "Northwestern Uniform Schedule 2026: Every Jersey and When the Wildcats W
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What Northwestern wears every game in 2026: the purple home set, the white road look, the new Purple Gothics alternate, and every game week by week."
 gradient: "linear-gradient(135deg, #4E2A84 0%, #6b3fa0 55%, #B6862C 130%)"
 cardStyle: words
@@ -118,7 +118,7 @@ One more thing shapes this schedule, and it is not a jersey. Northwestern played
 
 **November 21 at Minnesota.** White expected. Huntington Bank Stadium, and a maroon home team. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) tracks the Gophers. **Worn: white helmet with the purple N, white jersey, purple pants**, confirmed from the team's game photos, the same set as at Ohio State the week before. Minnesota wore a maroon helmet, maroon jersey and gold pants. **Final: Minnesota 20, Northwestern 17.**
 
-**November 28 vs. Illinois.** Purple expected. The Land of Lincoln Trophy game closes the regular season at home. The [Illinois 2026 uniform schedule](/stories/illinois-uniform-schedule-2026) has the Illini.
+**November 28 vs. Illinois.** **Confirmed: black helmet, black Gothic jersey, black pants**, not the purple we expected. Northwestern posted its [Game 12 combo](https://x.com/NUFBFamily/status/2126076558527844634) on November 26 with the line "Return of the gothics." The Land of Lincoln Trophy game closes the regular season at home. The [Illinois 2026 uniform schedule](/stories/illinois-uniform-schedule-2026) has the Illini.
 
 ## The Bottom Line
 
@@ -128,7 +128,7 @@ Northwestern is the rare program where the uniform is genuinely part of the week
 
 **What jersey is Northwestern wearing this week?**
 
-Northwestern wore a white helmet with the purple N, white jersey and purple pants at Minnesota on Saturday, November 21, confirmed from the team's game photos, and lost 20-17. It was the same set the Wildcats wore at Ohio State a week earlier. Next is Illinois at home on November 28, the Land of Lincoln Trophy game, where purple is expected. The week-by-week grid above lists every game with the expected set, and we confirm each one as it is worn.
+Northwestern wore a white helmet with the purple N, white jersey and purple pants at Minnesota on Saturday, November 21, confirmed from the team's game photos, and lost 20-17. It was the same set the Wildcats wore at Ohio State a week earlier. Next is Illinois at home on November 28, the Land of Lincoln Trophy game, where Northwestern is confirmed in all black: black helmet, black Gothic jersey and black pants. The week-by-week grid above lists every game with the expected set, and we confirm each one as it is worn.
 
 **What are Northwestern's football uniforms for 2026?**
 

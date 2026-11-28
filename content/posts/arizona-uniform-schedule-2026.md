@@ -3,7 +3,7 @@ title: "Arizona Uniform Schedule 2026: Every Jersey and When the Wildcats Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Arizona football uniforms for 2026: Sandstorm with red pants at West Virginia, navy at home, white on the road, and every Wildcats jersey week by week."
 gradient: "linear-gradient(135deg, #0C234B 0%, #1a3566 55%, #AB0520 130%)"
 cardStyle: words
@@ -87,7 +87,7 @@ Arizona is a Nike program with a short list of base pieces and a long list of wa
 
 **November 21 at Kansas State.** White expected. Final road game, against a purple home side in Manhattan. The Kansas State view is on the [Kansas State 2026 uniform schedule](/stories/kansas-state-uniform-schedule-2026). **Worn: white helmet, white jersey**, confirmed from the game broadcast; the pants were not shown clearly. Kansas State wore a silver helmet, purple jersey and silver pants. **Final: Arizona 35, Kansas State 28 (OT).**
 
-**November 28 vs. Arizona State.** Red or navy, with red the lean. It is Senior Day and the 100th Territorial Cup, and Arizona has called a Red Out. When Arizona calls a Red Out for this game, the team has usually worn all red, so we are not treating navy as a safe call here. Arizona State is expected in white; see the [Arizona State 2026 uniform schedule](/stories/arizona-state-uniform-schedule-2026). Arizona announces its combination in game week.
+**November 28 vs. Arizona State.** **Confirmed: white helmet, navy jersey, white pants**, from Arizona's ["fit for the duel"](https://x.com/ArizonaFBall/status/2125982918770360330) post on November 26. It is Senior Day and the 100th Territorial Cup, and Arizona has called a Red Out for the crowd, but the team is in navy, not the all red we leaned toward. Arizona State posted the gold helmet, a white jersey and gold pants; see the [Arizona State 2026 uniform schedule](/stories/arizona-state-uniform-schedule-2026).
 
 ## The Bottom Line
 
@@ -97,7 +97,7 @@ In every game we have logged, Arizona has mostly worn what the rules predict: th
 
 **What jersey is Arizona wearing this week?**
 
-Arizona wore a white helmet and white jersey at Kansas State on Saturday, November 21, confirmed from the game broadcast, and won 35-28 in overtime. The week before, it wore a white helmet, navy jersey and navy pants against Utah on Military Appreciation night and lost 40-39. On Friday, November 6, it wore Sandstorm with white pants against TCU: chrome red helmet, white jersey with red numbers and white pants, and won 29-28. Next is the 100th Territorial Cup against Arizona State at home on November 28, Senior Day and a Red Out, where red is the lean. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Arizona wore a white helmet and white jersey at Kansas State on Saturday, November 21, confirmed from the game broadcast, and won 35-28 in overtime. The week before, it wore a white helmet, navy jersey and navy pants against Utah on Military Appreciation night and lost 40-39. On Friday, November 6, it wore Sandstorm with white pants against TCU: chrome red helmet, white jersey with red numbers and white pants, and won 29-28. Next is the 100th Territorial Cup against Arizona State at home on November 28, Senior Day and a Red Out, where Arizona is confirmed in the white helmet, navy jersey and white pants. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Arizona's football uniforms for 2026?**
 

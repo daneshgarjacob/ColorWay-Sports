@@ -3,8 +3,8 @@ title: "Black Friday And Cyber Monday 2026 Jersey Deals: Where The Sales Are And
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-25"
-updatedDate: "2026-11-27"
-excerpt: "Where the real jersey and fan gear sales are for Black Friday and Cyber Monday 2026: Fanatics, HOMAGE (25% off sitewide through Friday night) and BreakingT (15% off through Cyber Monday), with end dates, and the jerseys we graded highest this year so you buy a good one."
+updatedDate: "2026-11-28"
+excerpt: "Where the real jersey and fan gear sales are for Black Friday and Cyber Monday 2026: Fanatics, HOMAGE (Cyber Monday sale, up to 40% off through Monday night) and BreakingT (15% off through Cyber Monday), with end dates, and the jerseys we graded highest this year so you buy a good one."
 gradient: "linear-gradient(135deg, #0B1F4A 0%, #1a2f5e 55%, #C8102E 130%)"
 cardStyle: words
 kicker: "Cyber Week"
@@ -15,19 +15,19 @@ league: nfl
 
 **Three stores we trust have real sales running for Black Friday and Cyber Monday 2026: Fanatics for jerseys, HOMAGE for vintage-style tees and BreakingT for player shirts. Here is what each one is offering, when it ends, and which jerseys we would actually buy.**
 
-A sale only helps if the jersey is good. We grade every new uniform the day it comes out, so this page does two jobs: it tells you where the discounts are, and it points you to the jerseys that earned an A from us this year. We checked every offer below on Black Friday, Friday, November 27. Stores change their codes during the week, so look at the top of each site before you pay.
+A sale only helps if the jersey is good. We grade every new uniform the day it comes out, so this page does two jobs: it tells you where the discounts are, and it points you to the jerseys that earned an A from us this year. We checked every offer below on Saturday, November 28. Stores change their codes during the week, so look at the top of each site before you pay.
 
 ## The Sales, Store By Store
 
 ### Fanatics: Jerseys For Every League
 
-Fanatics is in its Black Friday sale. As of Friday, November 27, the code is **BF60**, advertised as up to 60% off, and it ends tonight, Friday, November 27, at 11:59 p.m. Eastern. Wednesday's code, WRAP, has expired. Expect a fresh code for Cyber Monday (November 30). The current one is always printed in the bar at the top of the site, and shipping is free over $99. Only one code works per order, and some new releases are excluded.
+Fanatics has moved from its Black Friday code to a weekend one. As of Saturday, November 28, the code is **CELEBRATE**, advertised as jerseys up to 50% off. The banner does not print an end date. Friday's code, BF60, has expired. Expect a fresh code for Cyber Monday (November 30). The current one is always printed in the bar at the top of the site, and shipping is free over $99. Only one code works per order, and some new releases are excluded.
 
 <p class="cw-aff" style="font-size: 0.95em; font-weight: 600; margin: 0.8em 0 1.6em;"><a href="https://fanatics.93n6tx.net/5kZn3j?subId1=cyber-week-deals&u=https%3A%2F%2Fwww.fanatics.com%2F" rel="sponsored nofollow noopener" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">See today's code at Fanatics</a></p>
 
 ### HOMAGE: Vintage-Style Tees And Starter Jackets
 
-HOMAGE is **25% off sitewide** through tonight, Friday, November 27 (the sale ends Saturday, November 28, at 2:59 a.m. Eastern). Starter satin jackets are $125 and pullovers are $135 during the sale. A separate Cyber Monday sale starts right after, at 3:00 a.m. Eastern on Saturday, listed as up to 40% off and 30% off Starter. This is the store for old logos and throwback wordmarks on a soft tee.
+HOMAGE's Cyber Monday sale is live as of Saturday, November 28: **up to 40% off, and 30% off Starter**. Its terms page lists the sale through Tuesday, December 1, at 2:59 a.m. Eastern, which means through Monday night. The 25% off sitewide Black Friday sale ended early Saturday. This is the store for old logos and throwback wordmarks on a soft tee.
 
 <p class="cw-aff" style="font-size: 0.95em; font-weight: 600; margin: 0.8em 0 1.6em;"><a href="https://homage.sjv.io/L0Lz9Z?subId1=cyber-week-deals&u=https%3A%2F%2Fwww.homage.com%2F" rel="sponsored nofollow noopener" target="_blank" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Shop the HOMAGE sale</a></p>
 
@@ -63,11 +63,11 @@ Friday, November 27. Cyber Monday is November 30.
 
 **What is the Fanatics Black Friday code?**
 
-As of Friday, November 27, it is BF60, advertised as up to 60% off, good through tonight, Friday, November 27, at 11:59 p.m. Eastern. Fanatics changes its code during the week, and the current one is printed at the top of fanatics.com.
+BF60, advertised as up to 60% off, ended Friday night, November 27. As of Saturday, November 28, the code is CELEBRATE, advertised as jerseys up to 50% off. Fanatics changes its code during the week, and the current one is printed at the top of fanatics.com.
 
 **How long is the HOMAGE Black Friday sale?**
 
-25% off sitewide through Friday night; it ends Saturday, November 28, at 2:59 a.m. Eastern. A Cyber Monday sale follows.
+The 25% off sitewide Black Friday sale ended Saturday, November 28, at 2:59 a.m. Eastern. The Cyber Monday sale that replaced it, up to 40% off and 30% off Starter, runs through Monday night (Tuesday, December 1, at 2:59 a.m. Eastern).
 
 **Is there a BreakingT Black Friday code?**
 

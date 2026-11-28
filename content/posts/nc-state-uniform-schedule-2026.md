@@ -3,7 +3,7 @@ title: "NC State Uniform Schedule 2026: Every Jersey and When the Wolfpack Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "NC State uniform schedule 2026: red home jerseys, the white road set, the Wolfpack Warriors camo alternate, and every Wolfpack game's jersey week by week."
 gradient: "linear-gradient(135deg, #CC0000 0%, #990000 55%, #111111 130%)"
 cardStyle: words
@@ -78,7 +78,7 @@ adidas outfits NC State, and the Tuffy wolf head in the sailor cap is the helmet
 
 **November 21 at Florida State.** White expected. This is Florida State's Homecoming and Seminole Heritage game, and FSU has announced it will wear turquoise in a game for the first time. See [Florida State's turquoise uniforms](/stories/florida-state-turquoise-uniforms-seminole-heritage-2026). **Worn: white helmet, white jersey, white pants**, confirmed from the game broadcast. Florida State wore a gold helmet, turquoise jersey and turquoise pants. **Final: NC State 28, Florida State 10.**
 
-**November 28 at North Carolina.** White expected. The regular season finale at Kenan Stadium, with Carolina blue expected on the [North Carolina 2026 uniform schedule](/stories/north-carolina-uniform-schedule-2026).
+**November 28 at North Carolina.** **Confirmed: red helmet, white jersey, red pants**, from NC State's ["Uni combo for the rivalry"](https://x.com/PackFootball/status/2126074095603212369) post on November 26. The regular season finale at Kenan Stadium, with Carolina blue expected on the [North Carolina 2026 uniform schedule](/stories/north-carolina-uniform-schedule-2026).
 
 ## The Bottom Line
 
@@ -88,7 +88,7 @@ NC State has already shown its range: a traditional road look with a quieter Tuf
 
 **What is NC State wearing this week?**
 
-NC State wore a white helmet, white jersey and white pants at Florida State on Saturday, November 21, confirmed from the game broadcast, and won 28-10. Next is the regular season finale at North Carolina on November 28, where white is expected. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+NC State wore a white helmet, white jersey and white pants at Florida State on Saturday, November 21, confirmed from the game broadcast, and won 28-10. Next is the regular season finale at North Carolina on November 28, where NC State is confirmed in the red helmet, white jersey and red pants. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
 
 **What are NC State's football uniforms for 2026?**
 

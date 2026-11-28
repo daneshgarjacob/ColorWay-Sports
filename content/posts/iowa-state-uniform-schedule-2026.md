@@ -3,7 +3,7 @@ title: "Iowa State Uniform Schedule 2026: Every Jersey and When the Cyclones Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-20"
+updatedDate: "2026-11-28"
 excerpt: "Iowa State uniform schedule 2026: every Cyclones jersey by week, the cardinal home uniform, the all-white road look worn at Iowa, and what ISU wears next."
 gradient: "linear-gradient(135deg, #C8102E 0%, #9e0b23 55%, #F1BE48 130%)"
 cardStyle: words
@@ -94,7 +94,7 @@ The current closet comes from the Nike redesign of 2024, which gave Iowa State f
 
 More: [UCF schedule](/stories/ucf-uniform-schedule-2026) and the [Week 12 college uniform guide](/stories/college-football-week-12-uniforms-2026).
 
-**November 28 vs. Kansas State.** Cardinal expected. Farmageddon closes the regular season at Jack Trice Stadium, a rematch of the game that opened 2025 in Dublin. Kansas State is expected in white on the [Kansas State 2026 uniform schedule](/stories/kansas-state-uniform-schedule-2026), and the last home game of the season.
+**November 28 vs. Kansas State.** **Confirmed: cardinal jersey and cardinal pants**, from the opening of Iowa State's ["week 12 threads"](https://x.com/CycloneFB/status/2125675492518896078) video on November 25 (the helmet is not in the frame we saw). Farmageddon closes the regular season at Jack Trice Stadium, a rematch of the game that opened 2025 in Dublin. Kansas State is expected in white on the [Kansas State 2026 uniform schedule](/stories/kansas-state-uniform-schedule-2026), and the last home game of the season.
 
 ## The Bottom Line
 
@@ -104,7 +104,7 @@ Through the first three games, Iowa State wore a cardinal helmet every week and 
 
 **What jersey is Iowa State wearing this week?**
 
-Iowa State wore the cardinal Cyclones script helmet, a white jersey and cardinal pants at UCF on Friday, November 20, confirmed from the game broadcast, and lost 48-17. UCF wore Knights Script Mode: black helmet with the gold Knights script, black jersey, black pants. Next is Kansas State at home on November 28 for Farmageddon, where cardinal is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Iowa State wore the cardinal Cyclones script helmet, a white jersey and cardinal pants at UCF on Friday, November 20, confirmed from the game broadcast, and lost 48-17. UCF wore Knights Script Mode: black helmet with the gold Knights script, black jersey, black pants. Next is Kansas State at home on November 28 for Farmageddon, where Iowa State is confirmed in a cardinal jersey and cardinal pants. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Iowa State's football uniforms for 2026?**
 

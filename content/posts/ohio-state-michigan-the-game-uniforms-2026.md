@@ -3,8 +3,8 @@ title: "What Are Ohio State And Michigan Wearing? The Game Uniforms 2026"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-19"
-updatedDate: "2026-11-27"
-excerpt: "Ohio State vs. Michigan uniforms for The Game 2026: noon ET on FOX at Ohio Stadium on November 28. Michigan is confirmed in all white under the maize winged helmet, Ohio State is expected in scarlet and showed off Victor Solomon cleats. What both wore in 2023, 2024 and 2025, everything each has worn this season, and what to watch for in game week."
+updatedDate: "2026-11-28"
+excerpt: "Ohio State vs. Michigan uniforms for The Game 2026: noon ET on FOX at Ohio Stadium on November 28. Michigan is confirmed in all white under the maize winged helmet, Ohio State is confirmed in the silver helmet, scarlet jersey and gray pants, with Victor Solomon cleats. What both wore in 2023, 2024 and 2025, everything each has worn this season, and what to watch for in game week."
 gradient: "linear-gradient(135deg, #BB0000 0%, #1a0505 55%, #00274C 130%)"
 homepageHero: "2026-11-28"
 coverImage: "/images/posts/ohio-state-michigan-the-game-uniforms-2026/cover.jpg"
@@ -30,6 +30,8 @@ resurfaceOnUpdate: true
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Ohio State's scarlet home jersey before the 2026 opener, via <a href="https://x.com/OhioStateFB" target="_blank" rel="noopener">@OhioStateFB</a></p>
 
+**Update, Saturday, November 28:** Ohio State is **confirmed in the silver helmet, scarlet jersey and gray pants**, the traditional home look and not an alternate. The Buckeyes posted ["The Game Fit"](https://x.com/OhioStateFB/status/2126684415799775478) on Saturday morning, a scarlet jersey and the silver helmet covered in buckeye leaves, and the team's first in-game posts show it on the field with gray pants. So The Game is scarlet against all white, the same pairing as 2024 in Columbus.
+
 **Update, Friday, November 27:** Michigan is **confirmed in all white**. The Wolverines posted "Saturday's Threads" on Friday: the **maize winged helmet, white jersey with navy numbers and white pants**, the same all-white look Michigan wore the last time it played in Columbus, in 2024. Ohio State had not posted its game uniform on X as of Friday evening (its Friday posts were practice photos, a team tradition photo and the cleats), so the Buckeyes stay **expected in scarlet**. What Ohio State did post was its cleats for The Game: red **Nike x Victor Solomon Vaporposites** with a gold swoosh and a gold chain hanging from the laces. Solomon is the artist who designed the NFL's new turkey-leg trophy for this year's [John Madden Thanksgiving MVP](/stories/john-madden-thanksgiving-patch-2026). He also worked on Oregon's gold "Mighty Metallic" cleats, the post behind the viral [gold chain facemask photos](/stories/is-oregon-wearing-gold-chain-facemasks-washington-2026).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
@@ -46,7 +48,7 @@ resurfaceOnUpdate: true
 
 ## Quick Answers
 
-- **What is Ohio State wearing against Michigan?** Expected: silver helmet, scarlet jersey. Ohio State is the home team.
+- **What is Ohio State wearing against Michigan?** Confirmed: silver helmet, scarlet jersey, gray pants. Ohio State posted it on Saturday morning and is wearing it on the field.
 - **What is Michigan wearing at Ohio State?** **Confirmed:** the maize winged helmet, white jersey and white pants, all white, posted by Michigan as "Saturday's Threads" on November 27.
 - **Is Ohio State wearing an alternate?** Not announced. Scarlet Rush, Sub Zero and Tunnel Vision all exist, and none has been assigned a game.
 - **When is The Game?** Saturday, November 28, noon ET on FOX, at Ohio Stadium in Columbus.
@@ -77,7 +79,7 @@ Every look below is from our [Ohio State 2026 uniform schedule](/stories/ohio-st
 - **At home:** silver helmet, scarlet jersey, silver pants against Ball State (Sept. 5) and Kent State (Sept. 19); gray pants against Illinois (Sept. 26), Maryland (Oct. 10) and Northwestern (Nov. 14); **scarlet pants against Oregon (Nov. 7)**, a 41-28 loss.
 - **On the road:** silver helmet, white jersey, silver pants at Texas (Sept. 12); white jersey and white pants at Iowa (Oct. 3).
 
-<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/ohio-state-buckeyes-scarlet.jpg" alt="Ohio State scarlet home jersey, expected against Michigan in The Game 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ohio State &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/ohio-state-buckeyes-scarlet.jpg" alt="Ohio State scarlet home jersey, confirmed against Michigan in The Game 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ohio State &middot; Confirmed</figcaption></figure></div>
 
 ## What Michigan Has Worn In 2026
 
@@ -113,19 +115,19 @@ Checked against ESPN's game photos for each meeting.
 - **2024, Columbus: Michigan 13, Ohio State 10.** Ohio State wore the **silver helmet and scarlet jersey** at home. Michigan wore the **winged helmet with white jerseys and white pants**, all white, as reported that week ([Eleven Warriors](https://www.elevenwarriors.com/forum/ohio-state-football/2024/11/151137/michigan-to-wear-all-white-uniforms-vs-ohio-state)).
 - **2023, Ann Arbor: Michigan 30, Ohio State 24.** Michigan wore the **navy jersey** at home and Ohio State wore **white with gray pants**.
 
-The last time The Game was in Columbus it was scarlet against white, and that is the expected look again.
+The last time The Game was in Columbus it was scarlet against white, and that is the look again in 2026, confirmed by both teams.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/michigan-wolverines-navy.jpg" alt="Michigan navy jersey, worn at home against Ohio State in 2025 and 2023" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Michigan navy &middot; Worn 2023, 2025</figcaption></figure></div>
 
 ## Why The Home Team Wears Color
 
-Big Ten home teams wear their color jersey and visitors wear white. That is why the answer flips every year in this series: navy against white in Ann Arbor, scarlet against white in Columbus. The home team can choose to wear white, and the visitor then wears color, which is why every look here stays Expected until Ohio State posts its uniform.
+Big Ten home teams wear their color jersey and visitors wear white. That is why the answer flips every year in this series: navy against white in Ann Arbor, scarlet against white in Columbus. The home team can choose to wear white, and the visitor then wears color, which is why we kept Ohio State as Expected until it posted its uniform on Saturday morning.
 
 ## Frequently Asked Questions
 
 **What is Ohio State wearing against Michigan in 2026?**
 
-The silver helmet and scarlet jersey are expected, because The Game is at Ohio Stadium and Ohio State is the home team. Ohio State has not announced the combination yet and says it names each game's uniform during that game's week.
+The silver helmet, scarlet jersey and gray pants, confirmed. Ohio State posted ["The Game Fit"](https://x.com/OhioStateFB/status/2126684415799775478) on Saturday morning, November 28, and wore it on the field at Ohio Stadium.
 
 **What is Michigan wearing against Ohio State?**
 
