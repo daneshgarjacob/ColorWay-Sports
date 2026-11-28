@@ -3,7 +3,7 @@ title: "UCLA Uniform Schedule 2026: Every Jersey and When the Bruins Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What jersey is UCLA wearing this week? The full UCLA uniform schedule for 2026: powder blue home jerseys, white road uniforms, the throwback alternate and every game."
 gradient: "linear-gradient(135deg, #2774AE 0%, #005587 55%, #FFD100 130%)"
 cardStyle: words
@@ -80,7 +80,7 @@ The base sets are Jordan Brand, which took over UCLA in 2021 and put the Jumpman
 
 **November 21 at Michigan.** White expected. Michigan is expected in navy at Michigan Stadium, which puts UCLA's white and gold against Michigan's navy and maize. **Worn: gold helmet, white jersey, gold pants**, confirmed from game photos and the CBS broadcast. Michigan wore the winged helmet, navy jersey and maize pants. **Final: Michigan 18, UCLA 16 (3OT).**
 
-**November 28 vs. USC.** Blue expected, and so is USC in cardinal. This is the one game on the schedule where the visitor does not switch to white. The two schools shared the Coliseum from 1928 through 1981 and both wore home jerseys in every meeting. The NCAA's visitors-in-white rule ended that in 1982, the programs defied it in 2008, and the NCAA has allowed both teams to wear color in this game since. We expect UCLA blue against USC cardinal at the Rose Bowl, with the Victory Bell on the line.
+**November 28 vs. USC.** ★ **Worn: gold helmet, blue jersey, gold pants**, confirmed from UCLA's own [pregame photos](https://x.com/UCLAFootball/status/2126769497982001480). USC wore the cardinal helmet, cardinal jersey and gold pants. With both teams ranked and both in color, it is our matchup of the day: **A+**. Blue was expected, and so was USC in cardinal. This is the one game on the schedule where the visitor does not switch to white. The two schools shared the Coliseum from 1928 through 1981 and both wore home jerseys in every meeting. The NCAA's visitors-in-white rule ended that in 1982, the programs defied it in 2008, and the NCAA has allowed both teams to wear color in this game since. We expect UCLA blue against USC cardinal at the Rose Bowl, with the Victory Bell on the line.
 
 ## The Bottom Line
 
@@ -90,7 +90,7 @@ UCLA runs one of the tightest uniform rotations in the Big Ten: one gold helmet,
 
 **What jersey is UCLA wearing this week?**
 
-UCLA wore the gold helmet, white jersey and gold pants at Michigan on Saturday, November 21, confirmed from game photos and the CBS broadcast, and lost 18-16 in triple overtime, its first loss of the season. It is the same road set the Bruins wore at Maryland, Oregon and Minnesota. Next is USC at the Rose Bowl on November 28, where UCLA is expected in blue and USC in cardinal. The week-by-week grid above lists every game with the expected uniform, and we update it as combinations are confirmed.
+UCLA wore the gold helmet, white jersey and gold pants at Michigan on Saturday, November 21, confirmed from game photos and the CBS broadcast, and lost 18-16 in triple overtime, its first loss of the season. It is the same road set the Bruins wore at Maryland, Oregon and Minnesota. Against USC at the Rose Bowl on November 28, UCLA is wearing the gold helmet, blue jersey and gold pants, confirmed from the team's pregame photos, with USC in cardinal. The week-by-week grid above lists every game with the expected uniform, and we update it as combinations are confirmed.
 
 **What are UCLA's football uniforms for 2026?**
 
