@@ -2,8 +2,8 @@
 title: "Buffalo Bills Uniform Schedule 2026: What Jersey They Are Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-11-26"
-excerpt: "Bills uniform schedule 2026, week by week: two Nickel City games, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
+updatedDate: "2026-11-28"
+excerpt: "Bills uniform schedule 2026, week by week: next is white at the Patriots on Sunday, Dec. 6 against New England's Nor'easter Rivalries uniform, after blue over blue beat the Chiefs on Thanksgiving. Two Nickel City games, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 coverImage: "/images/posts/bills-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nfl-buffalo-bills.png"
 league: nfl
 teams: ["buffalo-bills"]
 ---
+
+**The Bills do not play again until Week 13 at the New England Patriots on Sunday, December 6 at 4:25 p.m. ET on CBS, and Buffalo is expected in its white road jersey.** Every Bills road game this season has been white except Week 1 at Houston, where the Texans wore white at home. New England hosts in its Storm Blue **Nor'easter** Rivalries uniform, confirmed for this game on the NFL's Rivalries schedule, so it is white against blue at Gillette Stadium. Buffalo has not posted its Week 13 helmet and pants yet; we will confirm them here when the team posts its game-week "Threads" graphic, the way it did on the Tuesday before Thanksgiving. **Last game: Thanksgiving night, Thursday, November 26.** The Bills wore the white helmet, royal blue jersey, royal blue pants and white socks, as posted in "Thanksgiving Threads," and beat the Chiefs 13-10 on Tyler Bass's 57-yard field goal as time expired. Buffalo has no game on Sunday, November 29 or Monday, November 30. **After New England:** white at Green Bay in Week 14, then gray Nickel City at home against the Bears in Week 15 and the red helmet with the white set at Denver on Christmas Day.
 
 Most teams dribble their uniform news out one week at a time. The Bills did the opposite: ahead of the Return of Blue & Red scrimmage at the new Highmark Stadium, they published the jersey they will wear for every single 2026 home game at once. That means the Buffalo half of this schedule is confirmed, not projected, and it answers the question people actually search for. The new gray **Nickel City** set goes twice, the all-white **Cold Front** Rivalries uniform gets Salute to Service against Miami, the **red alternate** closes the season, and the blue primary carries the other four. Buffalo has since added the road half of the story too: the **red helmet** returns on Christmas Day at Denver. Here is the full Bills 2026 uniform schedule, week by week.
 

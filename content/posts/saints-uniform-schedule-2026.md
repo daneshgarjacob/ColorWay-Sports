@@ -2,7 +2,7 @@
 title: "Saints Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-28"
 excerpt: "Saints uniform schedule 2026: the gold jersey once under the black helmet, white at home twice, the white helmet three times. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["new-orleans-saints"]
 ---
 
 The Saints published their full 2026 uniform schedule on September 7, and the plan is built on helmets rather than jerseys. The **gold jersey comes out once**, against Cleveland under the black helmet, **white gets two home dates**, black travels to Baltimore, and all three helmets are on the calendar: the gold shell as the base, the white shell three times, the black shell twice. The one thing the team left open is pants, which the captains pick the week of each game. Here is the full New Orleans Saints 2026 uniform schedule, week by week, every game confirmed by the club.
+
+**Update, November 28: what the Saints wear this week.** New Orleans plays at the **Cincinnati Bengals on Sunday, November 29 at 1:00 p.m. ET on CBS**, and the team's [Week 12 uniform post](https://x.com/Saints/status/2126088666284245258) on November 26 confirms the all-white alternate: **white helmet, white jersey with gold numbers and white pants**, the second of its three dates after Week 6 at the Giants. The Bengals wear the striped orange helmet, black jersey and orange pants. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 **Update, November 22:** Week 11 at Chicago was the standard road set, confirmed from the Saints' own photos from the game: **gold helmet, white jersey and white pants**. The Bears wore navy over white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
@@ -135,11 +137,11 @@ How does every one of these jerseys stack up? See our [Saints jerseys 2026 ranki
 
 **What jersey are the Saints wearing today?**
 
-Week 11 at Chicago, November 22, worn: gold helmet, white jersey and white pants, confirmed from the team's game photos. The Bears wore navy over white pants and won 21-13. We grade the matchup a B+. Next up is Week 12 at Cincinnati on Sunday, November 29, in the white alternate with the white helmet. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 11 at Chicago, November 22, worn: gold helmet, white jersey and white pants, confirmed from the team's game photos. The Bears wore navy over white pants and won 21-13. We grade the matchup a B+. Next up is Week 12 at Cincinnati on Sunday, November 29, in the white helmet, white alternate jersey and white pants, confirmed by the team on November 26. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What jerseys are the Saints wearing this week?**
 
-Week 11 at Chicago, November 22, worn: gold helmet, white jersey and white pants, confirmed from the team's game photos. The Bears wore navy over white pants and won 21-13. We grade the matchup a B+. Next up is Week 12 at Cincinnati on Sunday, November 29, in the white alternate with the white helmet. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 11 at Chicago, November 22, worn: gold helmet, white jersey and white pants, confirmed from the team's game photos. The Bears wore navy over white pants and won 21-13. We grade the matchup a B+. Next up is Week 12 at Cincinnati on Sunday, November 29, in the white helmet, white alternate jersey and white pants, confirmed by the team on November 26. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What uniform did the Saints wear last week?**
 

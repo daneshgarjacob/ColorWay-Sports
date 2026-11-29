@@ -3961,6 +3961,76 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Pacers yellow pinstripe INDIANA Statement, 76ers white Association; NBA Cup court; https://www.espn.com/nba/game/_/gameId/401909328)"
+    },
+    "2026-11-28 BKN@CHA": {
+      "score": {
+        "away": 118,
+        "home": 116
+      },
+      "away": {
+        "call": "Classic Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Hornets teal Icon, Nets white Classic with the red Nets script; https://www.espn.com/nba/game/_/gameId/401910047)"
+    },
+    "2026-11-28 IND@CHI": {
+      "score": {
+        "away": 107,
+        "home": 108
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Bulls white Association, Pacers yellow pinstripe INDIANA Statement; https://www.espn.com/nba/game/_/gameId/401910048)"
+    },
+    "2026-11-28 OKC@MIL": {
+      "score": {
+        "away": 111,
+        "home": 119
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Bucks green Icon, Thunder orange OKC Statement; https://www.espn.com/nba/game/_/gameId/401910049)"
+    },
+    "2026-11-28 ORL@WAS": {
+      "score": {
+        "away": 116,
+        "home": 91
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Wizards navy Statement with the red chest band, Magic white pinstripe Association; https://www.espn.com/nba/game/_/gameId/401910046)"
+    },
+    "2026-11-28 PHI@HOU": {
+      "score": {
+        "away": 93,
+        "home": 131
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Rockets black Statement with red trim, 76ers white Association; https://www.espn.com/nba/game/_/gameId/401910050)"
     }
   }
 }

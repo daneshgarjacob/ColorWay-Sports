@@ -3,8 +3,8 @@ topViewsRank: 2
 title: "Bengals Jerseys & Uniforms 2026: Schedule and This Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-27"
-excerpt: "Bengals uniform schedule 2026, week by week: what Cincinnati wore in every game, the result, and its 7-3 record by uniform. This week: black jersey and orange pants vs. the Saints on Sunday, Nov. 29 (confirmed by the team). Next: white at Cleveland in Week 13, then orange vs. the Chiefs and White Bengal Stripe night on New Year's Eve."
+updatedDate: "2026-11-28"
+excerpt: "Bengals uniform schedule 2026, week by week: what Cincinnati wore in every game, the result, and its 7-3 record by uniform. This week: striped orange helmet, black jersey and orange pants vs. the Saints in all white on Sunday, Nov. 29 (both confirmed by the teams). Next: white at Cleveland in Week 13, then orange vs. the Chiefs and White Bengal Stripe night on New Year's Eve."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg"
 coverImagePosition: "center center"
@@ -16,13 +16,14 @@ league: nfl
 teams: ["cincinnati-bengals"]
 ---
 
-The Bengals do something almost nobody in the NFL does: they wear white at home, in primetime, on purpose. It's a fun look, but the orange is still their best jersey and they don't wear it enough. Every Bengals game is below, with what they wore and what's next.
+**The Bengals wear the striped orange helmet, black jersey and orange pants against the New Orleans Saints on Sunday, November 29** (1:00 p.m. ET, CBS, Paycor Stadium), with black socks, as Cincinnati posted in its ["Week 12 Uni Combo"](https://x.com/Bengals/status/2125303475928183163) on November 24, captioned "Stripes set." It is the first time this season the Bengals (7-3) have paired the black jersey with orange pants. The Saints are **confirmed** in all white: the white helmet, white jersey with gold numbers and white pants, from [New Orleans' Week 12 post](https://x.com/Saints/status/2126088666284245258) on November 26, so it is black and orange against white and gold. **Next: Week 13 at the Cleveland Browns, Sunday, December 6 at 1:00 p.m. ET on CBS.** The Bengals have not posted that uniform yet; we expect **white**, because the Browns host in brown, and we will confirm it here when Cincinnati posts its game-week combo. Last time out, Week 11 at Washington on Monday night, the Bengals wore the orange helmet, white jersey and white pants and lost 22-20 on a walk-off field goal.
 
-**Update, November 27: what the Bengals wear this week.** Cincinnati (7-3) hosts the **New Orleans Saints in Week 12 on Sunday, November 29 at 1:00 p.m. ET on CBS**, and the look is confirmed by the team's "Week 12 Uni Combo" post: **striped orange helmet, black jersey, orange pants and black socks**. The Saints come to Paycor Stadium in their white alternate with the white helmet. Last time out, Week 11 at Washington on Monday night, the Bengals wore the orange helmet, white jersey and white pants and lost 22-20 on a walk-off field goal. **Next after that: Week 13 at the Cleveland Browns, Sunday, December 6, 1:00 p.m. ET on CBS.** The Bengals have not posted that uniform yet; we expect **white**, because the Browns host in brown, and we will confirm it here when Cincinnati posts its game-week combo.
+The Bengals do something almost nobody in the NFL does: they wear white at home, in primetime, on purpose. It's a fun look, but the orange is still their best jersey and they don't wear it enough. Every Bengals game is below, with what they wore and what's next.
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #FB4F14;">Bengals Uniform Quick Answers</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>This Week (Week 12 vs. Saints, Sun., Nov. 29):</strong> Orange helmet, black jersey, orange pants. Confirmed by the Bengals.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Saints This Week:</strong> White helmet, white jersey, white pants. Confirmed by the Saints.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 11 at Commanders):</strong> Orange helmet, white jersey, white pants. Lost 22-20.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Next Game (Week 13 at Browns, Sun., Dec. 6):</strong> White expected (Cleveland hosts in brown). Not yet posted by the team.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-2, Orange 2-0, Black 1-1. Full breakdown below.</p>
@@ -152,7 +153,7 @@ Cincinnati is 7-3 and has used seven different combinations in ten games. The or
 
 **What are the Bengals wearing today?**
 
-The Bengals' next game is Week 12 against the New Orleans Saints at Paycor Stadium on Sunday, November 29 (1:00 p.m. ET, CBS), in the striped orange helmet, black jersey, orange pants and black socks, confirmed in the team's Week 12 uniform post on November 24. The Saints wear their white alternate with the white helmet. Their last game was Week 11 at Washington on Monday, November 23: orange helmet, white jersey and white pants, a 22-20 loss. This answer updates every week.
+The Bengals' next game is Week 12 against the New Orleans Saints at Paycor Stadium on Sunday, November 29 (1:00 p.m. ET, CBS), in the striped orange helmet, black jersey, orange pants and black socks, confirmed in the team's Week 12 uniform post on November 24. The Saints wear their white alternate with the white helmet and white pants, confirmed by the team on November 26. Their last game was Week 11 at Washington on Monday, November 23: orange helmet, white jersey and white pants, a 22-20 loss. This answer updates every week.
 
 **What color jersey are the Bengals wearing this week?**
 
@@ -176,7 +177,7 @@ Through Week 11, 7-3 overall: 4-2 in white (including 1-0 in the White Bengal), 
 
 **What are the Bengals wearing against the Saints?**
 
-The striped orange helmet, black jersey, orange pants and black socks, for Week 12 at Paycor Stadium on Sunday, November 29, confirmed by the Bengals. New Orleans wears its white alternate jersey with the white helmet.
+The striped orange helmet, black jersey, orange pants and black socks, for Week 12 at Paycor Stadium on Sunday, November 29, confirmed by the Bengals. New Orleans wears its white alternate jersey with the white helmet and white pants, confirmed by the Saints on November 26.
 
 **What are the Bengals wearing against the Browns?**
 

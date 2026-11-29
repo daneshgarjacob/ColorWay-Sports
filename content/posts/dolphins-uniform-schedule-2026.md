@@ -2,7 +2,7 @@
 title: "Miami Dolphins Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 excerpt: "The Dolphins' 2026 uniform schedule: confirmed dates for the white throwback jersey and the Dark Water Rivalries uniform, plus a week-by-week look at the aqua and white sets."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 coverImage: "/images/posts/dolphins-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["miami-dolphins"]
 ---
 
 Miami has confirmed two uniform games for 2026, and they sit at opposite ends of the taste spectrum. The white throwback comes out in Week 14 against Chicago, and it is still the best thing the franchise owns. The Dark Water Rivalries uniform closes the home schedule against Buffalo on January 3, and we have already said our piece about that one. Here is the full Miami Dolphins 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the aqua and white sets.
+
+**Update, November 29: what the Dolphins wear this week.** Miami hosts the **New York Jets on Sunday, November 29 at 1:00 p.m. ET on CBS**, and the team's ["Week 12's threads" post](https://x.com/MiamiDolphins/status/2127057261877227583) that morning confirms the **white helmet and white jersey**; the two photos do not show the pants. The Jets wear the green helmet, green jersey and green pants. Every game this week is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 **Update, November 22:** Week 11 at Buffalo was aqua head to toe below the helmet: the **white helmet, aqua jersey and aqua pants**, confirmed from the Dolphins' own photos from the game. The Bills wore Cold Front, their all-white Rivalries uniform. **Final: Bills 26, Dolphins 9.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
@@ -111,11 +113,11 @@ How does every one of these jerseys stack up? See our [Dolphins jerseys 2026 ran
 
 **What jersey are the Dolphins wearing today?**
 
-Week 11 at Buffalo, November 22, worn: white helmet, aqua jersey and aqua pants, confirmed from the team's game photos. The Bills wore the all-white Cold Front and won 26-9. We grade the matchup an A-. Next up is Week 12 against the Jets at home on Sunday, November 29, in white. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 11 at Buffalo, November 22, worn: white helmet, aqua jersey and aqua pants, confirmed from the team's game photos. The Bills wore the all-white Cold Front and won 26-9. We grade the matchup an A-. Next up is Week 12 against the Jets at home on Sunday, November 29, in the white helmet and white jersey, confirmed in the team's "Week 12's threads" post that morning; the Jets wear green on green. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What jerseys are the Dolphins wearing this week?**
 
-Week 11 at Buffalo, November 22, worn: white helmet, aqua jersey and aqua pants, confirmed from the team's game photos. The Bills wore the all-white Cold Front and won 26-9. We grade the matchup an A-. Next up is Week 12 against the Jets at home on Sunday, November 29, in white. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 11 at Buffalo, November 22, worn: white helmet, aqua jersey and aqua pants, confirmed from the team's game photos. The Bills wore the all-white Cold Front and won 26-9. We grade the matchup an A-. Next up is Week 12 against the Jets at home on Sunday, November 29, in the white helmet and white jersey, confirmed in the team's "Week 12's threads" post that morning; the Jets wear green on green. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What uniform did the Dolphins wear last week?**
 

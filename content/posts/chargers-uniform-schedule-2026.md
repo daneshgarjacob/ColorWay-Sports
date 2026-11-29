@@ -2,7 +2,7 @@
 title: "Chargers Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-24"
+updatedDate: "2026-11-28"
 excerpt: "Chargers uniform schedule 2026: every jersey and pants combo for all 17 games, from powder blue at home to the Super Chargers navy nights. Week by week."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["los-angeles-chargers"]
 ---
 
 The Chargers did the thing we wish every team would do: on September 1 they published the entire 2026 uniform schedule, jersey and pants, for all 17 games. No projections needed anymore. Powder blue gets five of the eight home dates, the white road set covers eight of the nine away games, and the four alternate games we already knew about hold their spots: three all-navy Super Chargers nights at SoFi and the gold Charger Power trip to Tampa. Even the pants are locked in, and the pants are where this schedule gets interesting, because Los Angeles runs three different pant colors under each of its base jerseys. Here is the full Los Angeles Chargers 2026 uniform schedule, week by week, combo by combo.
+
+**Update, November 28: what the Chargers wear this week.** Los Angeles hosts the **New England Patriots on Sunday, November 29 at 4:05 p.m. ET on CBS**, and the team's [Week 12 Threads post](https://x.com/chargers/status/2126481449385635966) on November 27, "Navy Alternate Uniforms vs Patriots," confirms the all-navy Super Chargers set: **navy helmet, navy jersey and navy pants**, its second of three dates. The Patriots wear the white jersey with navy pants. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 **Update, November 22:** the helmet is the **white helmet**, shown with the powder blue jersey in the Chargers' locker room photos on Sunday ("serving powders"), so Week 11 against the Jets was white helmet, powder blue jersey and powder blue pants, and ESPN's game photos confirm it. **Final: Jets 27, Chargers 24.**
 
@@ -135,11 +137,11 @@ How does every one of these jerseys stack up? See our [Chargers jerseys 2026 ran
 
 **What jersey are the Chargers wearing today?**
 
-Week 11 against the Jets, November 22, worn: white helmet, powder blue jersey, powder blue pants and white socks, as the team announced and as ESPN's game photos show. The Jets wore White on Green and won 27-24. We grade the matchup a B-. Next up is Week 12 against New England at home on Sunday, November 29, in the navy Super Chargers set, as the team scheduled. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 11 against the Jets, November 22, worn: white helmet, powder blue jersey, powder blue pants and white socks, as the team announced and as ESPN's game photos show. The Jets wore White on Green and won 27-24. We grade the matchup a B-. Next up is Week 12 against New England at home on Sunday, November 29, in the navy Super Chargers set (navy helmet, navy jersey, navy pants), confirmed by the team on November 27. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What jerseys are the Chargers wearing this week?**
 
-Week 11 against the Jets, November 22, worn: white helmet, powder blue jersey, powder blue pants and white socks, as the team announced and as ESPN's game photos show. The Jets wore White on Green and won 27-24. We grade the matchup a B-. Next up is Week 12 against New England at home on Sunday, November 29, in the navy Super Chargers set, as the team scheduled. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 11 against the Jets, November 22, worn: white helmet, powder blue jersey, powder blue pants and white socks, as the team announced and as ESPN's game photos show. The Jets wore White on Green and won 27-24. We grade the matchup a B-. Next up is Week 12 against New England at home on Sunday, November 29, in the navy Super Chargers set (navy helmet, navy jersey, navy pants), confirmed by the team on November 27. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What uniform did the Chargers wear last week?**
 
