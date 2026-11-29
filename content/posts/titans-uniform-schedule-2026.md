@@ -2,7 +2,7 @@
 title: "Tennessee Titans Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 excerpt: "The Titans' 2026 uniform schedule: the first season in the new jerseys, week by week, plus the new Music City Rivalries uniform and its confirmed Week 10 debut."
 gradient: "linear-gradient(135deg, #4B92DB 0%, #2b6ea8 55%, #0C2340 130%)"
 coverImage: "/images/posts/titans-uniform-schedule-2026/cover.jpg"
@@ -139,11 +139,11 @@ How does every one of these jerseys stack up? See our [Titans jerseys 2026 ranki
 
 **What jersey are the Titans wearing today?**
 
-Week 11 at Dallas, November 22, worn: white helmet, light blue jersey and light blue pants, confirmed from the team's game photos. The Cowboys wore white over silver-green pants and won 51-30. We grade the matchup a B+. Next up is Week 12 at Jacksonville on Sunday, November 29, expected in white. This answer updates every week. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas is the light blue set, because the Cowboys wear white at home.
+Week 12 at Jacksonville, November 29, worn: the white helmet, white jersey and light blue pants, confirmed from the team's game photos. The Jaguars wore the black helmet, teal jersey and black pants. Final: Jaguars 37, Titans 20. We grade the matchup a B. Next up is Week 13 against Washington at home on Sunday, December 6, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas is the light blue set, because the Cowboys wear white at home.
 
 **What jerseys are the Titans wearing this week?**
 
-Week 11 at Dallas, November 22, worn: white helmet, light blue jersey and light blue pants, confirmed from the team's game photos. The Cowboys wore white over silver-green pants and won 51-30. We grade the matchup a B+. Next up is Week 12 at Jacksonville on Sunday, November 29, expected in white. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas is the light blue set, because the Cowboys wear white at home.
+Week 12 at Jacksonville, November 29, worn: the white helmet, white jersey and light blue pants, confirmed from the team's game photos. The Jaguars wore the black helmet, teal jersey and black pants. Final: Jaguars 37, Titans 20. We grade the matchup a B. Next up is Week 13 against Washington at home on Sunday, December 6, at 1:00 p.m. ET on CBS. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas is the light blue set, because the Cowboys wear white at home.
 
 **What uniform did the Titans wear last week?**
 

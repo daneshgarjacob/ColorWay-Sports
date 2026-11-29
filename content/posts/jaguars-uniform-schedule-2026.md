@@ -2,7 +2,7 @@
 title: "Jacksonville Jaguars Jerseys & Uniforms 2026: Full Schedule"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "The Jaguars' 2026 uniform schedule: the new Bold City Rivalries jersey and its date against the Colts, two London home games, and the teal and white sets week by week."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover.jpg"
@@ -129,11 +129,11 @@ How does every one of these jerseys stack up? See our [Jaguars jerseys 2026 rank
 
 **What jersey are the Jaguars wearing today?**
 
-Week 11 at the Giants, November 22, worn: black helmet, white jersey and black pants, confirmed from ESPN's game photo and the CBS broadcast. The Giants wore royal blue over white pants and won 23-18. We grade the matchup a B. Next up is Week 12 against Tennessee at home on Sunday, November 29, in the teal jersey with black pants, confirmed by the team on November 27. This answer updates every week. For the rest of the season: Teal at home and white on the road. Week 8 against Indianapolis is the confirmed Rivalries jersey, both London games in Weeks 5 and 6 count as home dates and stay teal, and the Prowler throwback goes on in Week 3 against New England and Week 14 against Pittsburgh. Week 13 at Chicago is teal, with the Bears in their classic white, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.
+Week 12 against Tennessee, November 29, worn: the black helmet, teal jersey and black pants, as the team announced on November 27 and as its game photos show, with the black helmet. The Titans wore the white helmet, white jersey and light blue pants. Final: Jaguars 37, Titans 20. We grade the matchup a B. Next up is Week 13 at Chicago on Sunday, December 6, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Teal at home and white on the road. Week 8 against Indianapolis is the confirmed Rivalries jersey, both London games in Weeks 5 and 6 count as home dates and stay teal, and the Prowler throwback goes on in Week 3 against New England and Week 14 against Pittsburgh. Week 13 at Chicago is teal, with the Bears in their classic white, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.
 
 **What jerseys are the Jaguars wearing this week?**
 
-Week 11 at the Giants, November 22, worn: black helmet, white jersey and black pants, confirmed from ESPN's game photo and the CBS broadcast. The Giants wore royal blue over white pants and won 23-18. We grade the matchup a B. Next up is Week 12 against Tennessee at home on Sunday, November 29, in the teal jersey with black pants, confirmed by the team on November 27. For the rest of the season: Teal at home and white on the road. Week 8 against Indianapolis is the confirmed Rivalries jersey, both London games in Weeks 5 and 6 count as home dates and stay teal, and the Prowler throwback goes on in Week 3 against New England and Week 14 against Pittsburgh. Week 13 at Chicago is teal, with the Bears in their classic white, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.
+Week 12 against Tennessee, November 29, worn: the black helmet, teal jersey and black pants, as the team announced on November 27 and as its game photos show, with the black helmet. The Titans wore the white helmet, white jersey and light blue pants. Final: Jaguars 37, Titans 20. We grade the matchup a B. Next up is Week 13 at Chicago on Sunday, December 6, at 1:00 p.m. ET on FOX. For the rest of the season: Teal at home and white on the road. Week 8 against Indianapolis is the confirmed Rivalries jersey, both London games in Weeks 5 and 6 count as home dates and stay teal, and the Prowler throwback goes on in Week 3 against New England and Week 14 against Pittsburgh. Week 13 at Chicago is teal, with the Bears in their classic white, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.
 
 **What uniform did the Jaguars wear last week?**
 

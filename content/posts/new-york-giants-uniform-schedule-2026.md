@@ -2,7 +2,7 @@
 title: "NY Giants Uniform & Jersey Schedule 2026: Legacy Throwback Dates"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 excerpt: "NY Giants uniform schedule 2026: Legacy throwbacks twice, Vintage White twice, and blue on the road at Washington and Dallas. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
 coverImage: "/images/posts/new-york-giants-uniform-schedule-2026/cover.jpg"
@@ -141,11 +141,11 @@ How does every one of these jerseys stack up? See our [Giants jerseys 2026 ranki
 
 **What jersey are the Giants wearing today?**
 
-Week 11 against Jacksonville, November 22, worn: the standard home set, the blue helmet, royal blue jersey and white pants, confirmed from ESPN's game photo and the CBS broadcast. The Jaguars wore the black helmet, white jersey and black pants, and New York won 23-18. We grade the matchup a B. Next up is Week 12 at Indianapolis on Sunday, November 29, in white. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 12 at Indianapolis, November 29, worn: the blue helmet, white jersey and white pants, as the team's schedule had it and as its game photos show. The Colts wore the white helmet, royal blue jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 13 against San Francisco at home on Sunday, December 6, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What jerseys are the Giants wearing this week?**
 
-Week 11 against Jacksonville, November 22, worn: the standard home set, the blue helmet, royal blue jersey and white pants, confirmed from ESPN's game photo and the CBS broadcast. The Jaguars wore the black helmet, white jersey and black pants, and New York won 23-18. We grade the matchup a B. Next up is Week 12 at Indianapolis on Sunday, November 29, in white. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 12 at Indianapolis, November 29, worn: the blue helmet, white jersey and white pants, as the team's schedule had it and as its game photos show. The Colts wore the white helmet, royal blue jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 13 against San Francisco at home on Sunday, December 6, at 1:00 p.m. ET on FOX. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What uniform did the Giants wear last week?**
 

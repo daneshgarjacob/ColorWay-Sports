@@ -3,8 +3,8 @@ title: "Vikings Announced Uniforms Vs. What They Actually Wore In 2026: Every Ga
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-23"
-updatedDate: "2026-11-23"
-excerpt: "A fan account says the Vikings keep listing one uniform in their Game Preview and wearing another. We checked all ten 2026 games against the team's own announcements and game photos. Two did not match, both on the pants: Week 5 at New Orleans and Week 7 against the Colts. Every game, what was listed, what was worn, and what Minnesota wears next."
+updatedDate: "2026-11-29"
+excerpt: "A fan account says the Vikings keep listing one uniform in their Game Preview and wearing another. We checked all eleven 2026 games against the team's own announcements and game photos. Three did not match the team's season schedule, all on the pants: Week 5 at New Orleans, Week 7 against the Colts and Week 12 against the Falcons, where the July schedule said white pants and the Vikings wore all purple, as that week's Game Preview said. Every game, what was listed, what was worn, and what Minnesota wears next."
 gradient: "linear-gradient(135deg, #4F2683 0%, #1f1030 55%, #FFC62F 130%)"
 cardStyle: words
 kicker: "Fact Check"
@@ -16,7 +16,7 @@ teams: ["minnesota-vikings"]
 
 **Do the Vikings announce one uniform and wear another?** Sometimes. On Sunday night, before kickoff in Mexico City, the uniform account [@fashion_nfl](https://x.com/fashion_nfl) said Minnesota's favorite thing this season is listing one combination in its Game Preview and switching it at game time. We went back through every 2026 Vikings game and checked the team's own words against the team's own game photos.
 
-Of the ten games played, the Vikings published a uniform ahead of time for seven. **Two of those seven did not match, and both times it was the pants.** In Week 5 at New Orleans, the team's Game Preview said white pants and Minnesota wore purple. In Week 7 against the Colts, the team's season schedule said purple pants and Minnesota wore white. The other five matched helmet, jersey and pants.
+Of the eleven games played, the Vikings published a uniform ahead of time for eight. **Three of those eight did not match the team's season schedule or Game Preview, and every time it was the pants.** In Week 5 at New Orleans, the team's Game Preview said white pants and Minnesota wore purple. In Week 7 against the Colts, the team's season schedule said purple pants and Minnesota wore white. In Week 12 against Atlanta on Nov. 29, the July schedule said purple over white pants and Minnesota wore **all purple**, though this time the team's own Game Preview had already said so. The other five matched helmet, jersey and pants.
 
 Credit to @fashion_nfl for spotting it. Here is the post:
 
@@ -26,12 +26,13 @@ Credit to @fashion_nfl for spotting it. Here is the post:
 
 ## Quick Answers
 
-- **Do the Vikings wear what they announce?** Usually. Five of the seven announced looks matched; two did not.
-- **Which games didn't match?** **Week 5 at the Saints** (listed white pants, wore purple pants) and **Week 7 vs. the Colts** (listed purple pants, wore white pants).
+- **Do the Vikings wear what they announce?** Usually. Five of the eight announced looks matched; three did not, all on the pants.
+- **Which games didn't match?** **Week 5 at the Saints** (listed white pants, wore purple pants), **Week 7 vs. the Colts** (listed purple pants, wore white pants) and **Week 12 vs. the Falcons** (July schedule listed white pants, wore purple pants; the Game Preview said purple).
 - **Was the helmet or jersey ever different?** No. Both changes were the pants only.
 - **Where do the Vikings announce uniforms?** Two places: the 2026 home game themes article on vikings.com (July 28), which named a jersey and pants for every home game, and a short "Uniform" line inside some of the weekly Game Preview articles on vikings.com.
 - **What did they wear in Week 11?** Purple helmet, white jersey, white pants in Mexico City, the exact combination the Game Preview listed.
-- **What are the Vikings wearing this week?** Week 12 against Atlanta on Sunday, Nov. 29: **purple jersey with white pants**, per the team's home schedule.
+- **What did they wear in Week 12?** **Purple helmet, purple jersey and purple pants** against Atlanta on Nov. 29, from the team's and ESPN's game photos. The team's Week 12 Game Preview said "purple everything — helmets, jerseys and pants"; the July home schedule had said white pants. Final: Vikings 28, Falcons 14.
+- **What are the Vikings wearing next?** Week 13 against Carolina on Sunday, Dec. 6: **purple jersey with white pants**, per the team's home schedule.
 
 ## Every 2026 Vikings Game: Announced Vs. Worn
 
@@ -49,11 +50,12 @@ Credit to @fashion_nfl for spotting it. Here is the post:
 <tr><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:800;">9</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Bills, Nov. 9 (L 23-6)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Purple jersey, white pants (home schedule)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Purple / purple / white</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Yes</td></tr>
 <tr><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:800;">10</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">at Packers, Nov. 15 (W 30-10)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#777;">Nothing listed</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Purple / white / purple</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#777;">No announcement</td></tr>
 <tr><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:800;">11</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. 49ers in Mexico City, Nov. 22 (L 35-10)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Game Preview: "white jerseys with white pants and purple helmets"</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Purple / white / white</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Yes</td></tr>
+<tr style="background:#f4eefb;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:800;">12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Falcons, Nov. 29 (W 28-14)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Home schedule: purple jersey, white pants. The Game Preview the day before said "purple everything — helmets, jerseys and pants."</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Purple / purple / <strong>purple</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:800;color:#4F2683;">No: pants (vs. schedule)</td></tr>
 </tbody></table></div>
 
 <p style="font-size: 0.75em; color: #8892a0; margin: -0.5em 0 1.5em; line-height: 1.5;">Mismatches are shaded. Announced: the Vikings' <a href="https://www.vikings.com/news/2026-game-themes-us-bank-stadium" rel="noopener" target="_blank">2026 home game themes</a> (July 28) and the "Uniform" line in the team's weekly Game Preview on vikings.com: <a href="https://www.vikings.com/news/dolphins-week-4-game-preview-2026" rel="noopener" target="_blank">Week 4</a>, <a href="https://www.vikings.com/news/saints-week-5-game-preview-2026" rel="noopener" target="_blank">Week 5</a>, <a href="https://www.vikings.com/news/indianapolis-colts-game-preview-nfl-week-7-2026" rel="noopener" target="_blank">Week 7</a>, <a href="https://www.vikings.com/news/detroit-lions-game-preview-nfl-week-8-2026" rel="noopener" target="_blank">Week 8</a> and <a href="https://www.vikings.com/news/san-francisco-49ers-mexico-city-game-preview-nfl-week-11" rel="noopener" target="_blank">Week 11</a>. The Week 1, 2, 3, 9 and 10 previews have no uniform line. Worn: the Vikings' own game photo galleries for every game (the Packers' gallery as well for Week 10), logged in our <a href="/stories/nfl-uniform-tracker-2026">NFL uniform tracker</a>.</p>
 
-**Announced: 7. Matched: 5. Did not match: 2, both pants.**
+**Announced: 8. Matched: 5. Did not match: 3, all pants.** In Week 12 the Game Preview matched what was worn; the July schedule did not.
 
 ## The Two Mismatches
 
@@ -72,6 +74,12 @@ This one is the season schedule. When the Vikings published their home game them
 By game week the plan had changed. The Game Preview, archived on Saturday, Oct. 24, the day before the game, read: "Normal home uniform combination of purple helmets and jerseys with white pants." That is what Minnesota wore. So the team did update its own article before kickoff, but the July schedule, which is the page most fans and most uniform sites work from, was never corrected. [Athlon Sports](https://athlonsports.com/nfl/minnesota-vikings/announcers-referees-and-jersey-combination-for-vikings-week-7-game) repeated purple-on-purple the night before. The Vikings won 16-10.
 
 The team did not explain the change. All-purple did turn up a week later, at Detroit in Week 8, where the Game Preview announced it and the Vikings wore it.
+
+## Week 12 Against Atlanta: Listed White Pants In July, Wore All Purple
+
+The July home game themes put the My Cause My Cleats game against the Falcons in the purple jersey over white pants. The Game Preview on vikings.com, dated Nov. 28, changed it: "Minnesota is wearing purple everything — helmets, jerseys and pants, to boot." That is what the Vikings wore on Sunday, Nov. 29: the **purple helmet, purple jersey and purple pants**, in the [team's halftime photo](https://x.com/Vikings/status/2127122391033610301) and ESPN's game photos. Atlanta wore the black helmet, white jersey and white pants it announced. Final: Vikings 28, Falcons 14.
+
+It is the mirror image of Week 7, when the July schedule said all purple and the Vikings wore white pants. Both times the game-week preview was right and the July page was not.
 
 ## Week 11 In Mexico City Matched
 
@@ -101,7 +109,6 @@ The one alternate worn so far was announced twice, in July and again on X the da
 
 From the team's home schedule and our [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026). Home looks were set by the team in July. Road looks are our projection until the team lists them.
 
-- **Week 12 vs. Falcons, Sunday, Nov. 29:** purple jersey, white pants (team schedule). My Cause My Cleats game.
 - **Week 13 vs. Panthers, Sunday, Dec. 6:** purple jersey, white pants (team schedule).
 - **Week 14 at Patriots:** white jersey (our projection; pants not announced).
 - **Week 15 vs. Lions, Sunday, Dec. 20:** the new **Rivalries** uniform debut on Sunday Night Football (team schedule).
@@ -119,9 +126,13 @@ Fans pay attention to this, and uniform sites, broadcasters and fan accounts cop
 
 ## Frequently Asked Questions
 
-**What are the Vikings wearing this week?**
+**What did the Vikings wear against the Falcons?**
 
-Week 12 against the Atlanta Falcons at U.S. Bank Stadium on Sunday, Nov. 29: the purple jersey with white pants and the purple helmet, as the team scheduled in July. We will update if the Game Preview says otherwise.
+All purple: purple helmet, purple jersey and purple pants, at U.S. Bank Stadium on Sunday, Nov. 29. The July schedule had listed white pants; the Game Preview said all purple. Final: Vikings 28, Falcons 14.
+
+**What are the Vikings wearing next?**
+
+Week 13 against the Carolina Panthers at home on Sunday, Dec. 6: the purple jersey with white pants and the purple helmet, as the team scheduled in July. We will update if the Game Preview says otherwise.
 
 **What did the Vikings wear in Mexico City?**
 
@@ -129,7 +140,7 @@ Purple helmet, white jersey and white pants against the 49ers on Nov. 22. San Fr
 
 **Do the Vikings wear the uniform they announce?**
 
-Five of the seven times they announced one in 2026, yes. The two exceptions were the pants in Week 5 at New Orleans and Week 7 against Indianapolis.
+Five of the eight times they announced one in 2026, yes. The three exceptions were all the pants: Week 5 at New Orleans, Week 7 against Indianapolis and Week 12 against Atlanta, where the July schedule said white pants and they wore purple.
 
 **Why did the Vikings switch uniforms against the Saints?**
 
@@ -141,7 +152,7 @@ The team has not explained it. The July schedule listed purple-on-purple, but by
 
 **Have the Vikings worn all purple in 2026?**
 
-Once: Week 8 at Detroit on Nov. 1, purple helmet, purple jersey and purple pants, against the Lions' silver Rivalries uniform. Detroit won 19-15.
+Twice: Week 8 at Detroit on Nov. 1, against the Lions' silver Rivalries uniform (Detroit won 19-15), and Week 12 against Atlanta on Nov. 29 (Vikings 28, Falcons 14).
 
 **Where do the Vikings announce their uniforms?**
 
@@ -157,7 +168,7 @@ Both. In 2026 they have worn purple pants with the white jersey three times (at 
 
 **What is the Vikings' record by uniform in 2026?**
 
-7-3 overall: 3-1 in purple over white, 3-0 in white over purple, 1-0 in the Classic, 0-1 in all purple and 0-1 in white over white.
+8-3 overall: 3-1 in purple over white, 3-0 in white over purple, 1-0 in the Classic, 1-1 in all purple and 0-1 in white over white.
 
 **When do the Vikings wear the Rivalries uniform?**
 
