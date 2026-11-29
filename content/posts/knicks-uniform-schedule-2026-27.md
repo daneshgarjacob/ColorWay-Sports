@@ -67,6 +67,7 @@ That covers all 80 games the league has dated. The last two December dates wait 
 ## More Knicks Coverage
 
 - [Knicks Specter Edition Jersey: What The Blue And Black Uniform Looks Like And Every Game They Wear It](/stories/knicks-specter-edition-jersey-2026-27)
+- [Knicks Wear Specter Edition Jerseys For The First Time Tonight Vs. Hawks: What They Look Like, Tip Time And When They Wear Them Next](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the Knicks are one of the eight oldest franchises, founded in 1946 as an original BAA team
 - [The Knicks Won the 2026 Title in Almost the Exact Same Uniform as 1973 — Spot the Difference](/stories/knicks-1973-vs-2026-championship-uniforms-compared)
 - [New York Knicks 2026 NBA Champions Hat and T-Shirt: Locker Room Gear Graded](/stories/knicks-2026-nba-champions-hat-shirt-graded)

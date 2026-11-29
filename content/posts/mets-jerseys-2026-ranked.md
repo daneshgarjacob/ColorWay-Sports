@@ -68,7 +68,7 @@ It grades out at a B because it is good without being special. This is a road gr
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Mets/status/2069499941429354640"></a></blockquote>
 
-The white pinstripe is the Mets' signature, and it is very hard to argue with. A clean white shirt laced with blue pinstripes, the blue "Mets" script angled gently up across the chest, orange trim, and the blue cap with the interlocking orange NY. It is one of the most recognizable home uniforms in the National League, and the Mets are smart to leave it almost entirely alone. Timeless does not need tinkering.
+The white pinstripe is the Mets' signature, and it is very hard to argue with. A clean white shirt laced with blue pinstripes, the blue "Mets" script angled gently up across the chest, orange trim, and the blue cap with the interlocking orange NY. It is one of the most recognizable home uniforms in the National League, and the Mets are smart to leave it almost entirely alone. Timeless does not need tinkering. It is also the first jersey the Mets showed [Tarik Skubal wearing, with No. 29](/stories/tarik-skubal-mets-jersey-number-29), after he signed in November 2026.
 
 So why an A and not the top spot? Because we like it a lot without quite loving it. It is the correct, classic, can't-mess-it-up look, and it will always be a strong uniform, but it does not give us the jolt the black alternate does. Think of it as the dependable A student of the closet: excellent every single day, just not the one we circle on the calendar. A clean, clear A.
 

@@ -150,6 +150,7 @@ We grade it a B+. It has the most team color of any Specter jersey, and the stri
 
 ## More Knicks And Specter Coverage
 
+- [Knicks Wear Specter Edition Jerseys For The First Time Tonight Vs. Hawks: What They Look Like, Tip Time And When They Wear Them Next](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [Knicks Uniform Schedule 2026-27: Every Jersey and When They Wear It](/stories/knicks-uniform-schedule-2026-27)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
 - [NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded](/stories/nba-specter-edition-jerseys-2026-27)

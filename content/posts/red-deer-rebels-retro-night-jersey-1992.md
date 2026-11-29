@@ -125,5 +125,6 @@ Poul Andersen had a hat trick, with goals from Jake Banicevic, Cole Temple and G
 - [Every special uniform from the weekend of November 20-23](/stories/special-uniforms-this-weekend-nov-20-23-2026)
 - [More Sports](/more-sports): junior hockey, lacrosse, the PWHL, the G League and minor league baseball
 - [Las Vegas Desert Dogs new uniforms 2026-27](/stories/las-vegas-desert-dogs-new-uniforms-2026-27)
+- [Chilliwack Rapids logo: the WHL's newest team reveals its look](/stories/chilliwack-rapids-logo-whl-2027-28)
 
 *Sources: Red Deer Rebels on chl.ca ("Rebels unveil 'new' alternate jerseys for Retro Night," November 16, 2026; the November 20 game recap; the team's About page and October 2023 third-jersey release) and the team's posts on X from November 14, 20 and 21, 2026. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Red Deer Rebels or the Western Hockey League.*
