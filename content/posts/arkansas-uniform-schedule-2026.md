@@ -3,7 +3,7 @@ title: "Arkansas Uniform Schedule 2026: Every Jersey and When the Razorbacks Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Arkansas jersey schedule 2026: cardinal home uniforms, the all-white road look worn at Utah, the new Tyson patch, and every Razorbacks game week by week."
 gradient: "linear-gradient(135deg, #9D2235 0%, #7a1a29 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Arkansas wears cardinal at home and white on the road in 2026, and in every game we have logged it has done exactly that: cardinal helmet, cardinal jersey and white pants against North Alabama, white from helmet to cleats at Utah, the cardinal home set against Georgia and Tulsa, the cardinal helmet over white at Texas A&M, the cardinal home set again against Tennessee, the cardinal helmet over white at Vanderbilt, and the cardinal home set against South Carolina on November 14. This is the full Arkansas 2026 uniform schedule, with the two sets in the rotation, the new Tyson Foods jersey patch, what we know about alternates, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Arkansas wore **cardinal head to toe**, helmet, jersey and pants, against LSU in its home finale, confirmed from ESPN's game highlights, and lost **25-10**. LSU wore the gold helmet, white jersey and gold pants. That was the regular season finale.
 
 ## The Arkansas 2026 Uniform Sets
 
@@ -74,7 +76,7 @@ The base sets are what Arkansas fans call the D-Mac era uniforms, a modern take 
 
 **November 21 at Texas.** White expected. The old Southwest Conference rivalry in Austin, with Texas in burnt orange at home. Details on our [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026). **Worn: cardinal helmet, white jersey, white pants**, confirmed from the game broadcast. Texas wore a white helmet, burnt orange jersey and white pants. **Final: Texas 45, Arkansas 3.**
 
-**November 28 vs. LSU.** Cardinal expected. The Battle for the Golden Boot closes the regular season in Fayetteville, the final home game of the year. LSU's side of the day is on our [LSU 2026 uniform schedule](/stories/lsu-uniform-schedule-2026).
+**November 28 vs. LSU.** Cardinal expected. The Battle for the Golden Boot closes the regular season in Fayetteville, the final home game of the year. LSU's side of the day is on our [LSU 2026 uniform schedule](/stories/lsu-uniform-schedule-2026). **Worn: cardinal helmet, cardinal jersey, cardinal pants**, confirmed from ESPN's game highlights. LSU wore the gold helmet, white jersey and gold pants. **Final: LSU 25, Arkansas 10.**
 
 ## The Bottom Line
 
@@ -86,7 +88,7 @@ Want every big game in one place? Our [college football Week 5 uniform guide](/s
 
 **What jersey is Arkansas wearing this week?**
 
-Arkansas wore the cardinal helmet, white jersey and white pants at Texas on Saturday, November 21, confirmed from the game broadcast, and lost 45-3. Next up is LSU at home on November 28, the regular season finale, where cardinal is expected. The grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Arkansas wore a cardinal helmet, cardinal jersey and cardinal pants against LSU on Saturday, November 28, confirmed from ESPN's game highlights, and lost 25-10. LSU wore the gold helmet, white jersey and gold pants. That was the regular season finale. The grid above lists every game and what was worn.
 
 **What are Arkansas's football uniforms for 2026?**
 

@@ -3,7 +3,7 @@ title: "Wisconsin Uniform Schedule 2026: Every Jersey and When the Badgers Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Wisconsin's 2026 uniform schedule: the Red Out with the red helmet for Michigan State, the all-red Lambeau alternate, and what the Badgers wear week by week."
 gradient: "linear-gradient(135deg, #C5050C 0%, #9e0409 55%, #f4f4f4 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wisconsin opened 2026 in a uniform the program had never worn before, and then went straight back to one of the most settled wardrobes in the Big Ten. This is the full Wisconsin 2026 uniform schedule: the red home set, the white road set, the white Motion W helmet that goes with both, the all-red Lambeau Field alternate that already came and went, the Red Out with the red helmet for Homecoming against Michigan State, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Wisconsin wore the **white helmet, red jersey and red pants** against Minnesota on Black Friday night, confirmed from Wisconsin's game photos, and won **28-5** to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. The regular season is complete at 8-4; Wisconsin's bowl game is still to be set.
 
 **Update, November 21:** Wisconsin wore **all white, white helmet, white jersey and white pants**, at Purdue, confirmed from Purdue's game photos, and won **42-10**. Purdue wore a black helmet, black jersey and gold pants.
 
@@ -84,7 +86,7 @@ For the other side of it, see our [Michigan State 2026 uniform schedule](/storie
 
 **November 21 at Purdue**, Ross-Ade Stadium. White expected. **Worn: white helmet, white jersey, white pants**, confirmed from Purdue's game photos. Purdue wore a black helmet, black jersey and gold pants. **Final: Wisconsin 42, Purdue 10.**
 
-**Friday, November 27 vs. Minnesota**, Camp Randall Stadium, 6:30 p.m. CT on NBC. Red expected. Paul Bunyan's Axe on Black Friday night, Wisconsin in red against Minnesota's white.
+**Friday, November 27 vs. Minnesota**, Camp Randall Stadium, 6:30 p.m. CT on NBC. Red expected. Paul Bunyan's Axe on Black Friday night, Wisconsin in red against Minnesota's white. **Worn: white helmet, red jersey, red pants**, confirmed from Wisconsin's game photos. Minnesota wore the chrome gold helmet, white jersey and white pants. **Final: Wisconsin 28, Minnesota 5.**
 
 ## The Bottom Line
 
@@ -94,7 +96,7 @@ Wisconsin spent its first alternate on the opener, and it spent it well. An all-
 
 **What jersey is Wisconsin wearing this week?**
 
-Wisconsin wore all white, white helmet, white jersey and white pants, at Purdue on Saturday, November 21, confirmed from Purdue's game photos, and won 42-10. A week earlier it lost 24-21 at Maryland in the same all-white look. Next is Minnesota at Camp Randall on Friday, November 27, for Paul Bunyan's Axe, where red is expected. The week-by-week grid above lists every game with the expected uniform, and we update it as combinations are confirmed.
+Wisconsin wore the white helmet, red jersey and red pants against Minnesota on Friday, November 27, confirmed from Wisconsin's game photos, and won 28-5 to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. That was the regular season finale, so Wisconsin's next game is a bowl game that has not been set yet. The week-by-week grid above lists every game and what was worn.
 
 **What did Wisconsin wear against Notre Dame at Lambeau Field?**
 

@@ -3,7 +3,7 @@ title: "Kansas State Uniform Schedule 2026: Every Jersey and When the Wildcats W
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Kansas State uniform schedule 2026: every K-State jersey game by game, the purple home uniform, white road set, silver helmet, and what the Wildcats wear this week."
 gradient: "linear-gradient(135deg, #512888 0%, #3d1f66 55%, #A7A9AC 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Kansas State wears purple at home and white on the road, almost always under the silver helmet with the oversized Powercat, and two games into 2026 the Wildcats have not blinked: silver helmet, purple jersey, silver pants, both times. This is the full Kansas State 2026 uniform schedule: the home and road sets, the white alternate pieces the program has pulled out in recent seasons, and a week-by-week outlook for all twelve games of Collin Klein's first season as head coach. We update this page as each combination is confirmed.
+
+**Update, November 28:** Kansas State wore the **silver helmet, white jersey and silver pants** at Iowa State, confirmed from ESPN's highlights and Iowa State's in-game photos, and lost **38-20**. Iowa State wore all cardinal. That was the regular season finale.
 
 **Update, November 21:** Kansas State wore the **silver helmet, purple jersey and silver pants** against Arizona in the final home game, confirmed from the game broadcast, and lost **35-28 in overtime**. Arizona wore a white helmet and white jersey.
 
@@ -72,7 +74,7 @@ K-State is one of the most disciplined uniform programs in the Power Four. Athle
 
 **November 21 vs. Arizona.** Purple expected. The final home game of the regular season. **Worn: silver helmet, purple jersey, silver pants**, confirmed from the game broadcast. Arizona wore a white helmet and white jersey. **Final: Arizona 35, Kansas State 28 (OT).**
 
-**November 28 at Iowa State.** White expected. Farmageddon at Jack Trice Stadium closes the regular season, the same matchup that opened 2025 in Dublin.
+**November 28 at Iowa State.** White expected. Farmageddon at Jack Trice Stadium closes the regular season, the same matchup that opened 2025 in Dublin. **Worn: silver helmet, white jersey, silver pants**, confirmed from Iowa State's in-game photos and ESPN's highlights. Iowa State wore all cardinal. **Final: Iowa State 38, Kansas State 20.**
 
 ## The Bottom Line
 
@@ -82,7 +84,7 @@ Kansas State is the rare program where the expected uniform is usually the right
 
 **What jersey is Kansas State wearing this week?**
 
-Kansas State wore the silver helmet, purple jersey and silver pants against Arizona on Saturday, November 21, the final home game, confirmed from the game broadcast, and lost 35-28 in overtime. Next is Farmageddon at Iowa State on November 28, where white is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Kansas State wore the silver helmet, white jersey and silver pants at Iowa State on Saturday, November 28, confirmed from ESPN's highlights and Iowa State's in-game photos, and lost 38-20 in Farmageddon. Iowa State wore all cardinal. That was the regular season finale. The week-by-week grid above lists every game and what was worn.
 
 **What are Kansas State's football uniforms for 2026?**
 

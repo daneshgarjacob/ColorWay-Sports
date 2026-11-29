@@ -3,7 +3,7 @@ title: "South Carolina Uniform Schedule 2026: Every Jersey and When the Gamecock
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "South Carolina uniform schedule 2026: every Gamecocks jersey and helmet, garnet, white and glossy black Nike sets, the Cocky helmet, and what they wear each week."
 gradient: "linear-gradient(135deg, #73000A 0%, #4a0007 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 South Carolina wore garnet jerseys under white helmets for the opener against Kent State, then went black with a one-night Cocky helmet against Towson. Then came Mississippi State at Williams-Brice Stadium on September 19, where the Gamecocks went garnet head to toe. They went all white at Alabama on September 26, wore a white helmet with a black jersey and black pants against Kentucky on October 3, then wore a garnet helmet, garnet jersey and white pants in a 38-19 win at Florida on October 10. Since then they have gone all black against Tennessee, black helmet and black jersey over garnet pants against Texas A&M, and all white at Arkansas. This is the full South Carolina 2026 uniform schedule: the garnet, white and black sets from the program's first Nike season, the helmets, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** South Carolina wore a **black helmet, white jersey and white pants** at Clemson in the Palmetto Bowl, confirmed from ESPN's game highlights, and lost **21-17**. Clemson wore an orange helmet, orange jersey and orange pants. The regular season is complete, and South Carolina finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **Update, November 21:** South Carolina went **all black** against Georgia: the **black helmet with the gamecock inside the Block C** it posted Saturday morning as "Saturday Night Football," a **black jersey** with GAMECOCKS across the chest and **black pants** with a garnet stripe, confirmed from the ESPN broadcast highlights. Georgia won **34-6** in the last home game of the season.
 
@@ -74,7 +76,7 @@ This is South Carolina's first season with Nike after Under Armour dressed the G
 
 **November 21 vs. Georgia.** Garnet expected. The last home game and the biggest home date on the calendar, so this is the one we are watching for an all-black return. [Georgia](/stories/georgia-uniform-schedule-2026) is expected in white. **Worn: black helmet with the gamecock inside the Block C, black jersey, black pants**, the helmet from the team's Saturday morning post and the full look confirmed from the ESPN broadcast highlights. Georgia wore a red helmet, white jersey and silver pants. **Final: Georgia 34, South Carolina 6.**
 
-**November 28 at Clemson.** White expected. The Palmetto Bowl in Clemson, with the Tigers in orange at home per our [Clemson 2026 uniform schedule](/stories/clemson-uniform-schedule-2026).
+**November 28 at Clemson.** White expected. The Palmetto Bowl in Clemson, with the Tigers in orange at home per our [Clemson 2026 uniform schedule](/stories/clemson-uniform-schedule-2026). **Worn: black helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Clemson wore orange head to toe. **Final: Clemson 21, South Carolina 17.**
 
 ## The Bottom Line
 
@@ -84,7 +86,7 @@ Six games into the Nike era, South Carolina has shown six different combinations
 
 **What jersey is South Carolina wearing this week?**
 
-South Carolina wore a white helmet with the garnet block C and gamecock and a garnet facemask, a white jersey and white pants at Arkansas on Saturday, November 14, confirmed from the team's helmet post and the game broadcast. Arkansas won 34-6. Against Georgia at home on Saturday, November 21, South Carolina went all black: a black helmet with the gamecock inside the Block C, a black jersey and black pants, confirmed from the ESPN broadcast highlights. Georgia won 34-6. Next is the Palmetto Bowl at Clemson on November 28, where white is expected. The grid above lists every game, and we update it when each combination is confirmed.
+South Carolina wore a black helmet, white jersey and white pants at Clemson on Saturday, November 28, confirmed from ESPN's game highlights, and lost 21-17 in the Palmetto Bowl. Clemson wore orange head to toe. That was the regular season finale. South Carolina finishes 6-6, bowl eligible, with any bowl still to be decided, so there is no game this week. The week before, it went all black against Georgia: black helmet, black jersey and black pants.
 
 **What are South Carolina's football uniforms for 2026?**
 

@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Ohio State is wearing this week? This is the full Ohio State 2026 uniform schedule, game by game, plus the home dates where an alternate is most likely to show up. Big Ten programs confirm most combinations in game week, so we update this page as each one lands.
 
+**Update, November 28:** Ohio State wore the **silver helmet, scarlet jersey and gray pants** against Michigan, as posted in "The Game Fit" and seen in the team's in-game posts, and won **45-0**. Michigan wore all white under the maize winged helmet. The regular season is complete. Ohio State is not in the Big Ten Championship Game; its bowl or playoff destination is still to be set.
+
 ## The Ohio State 2026 Uniform Sets
 
 Ohio State runs one of the most disciplined wardrobes in college football, and the helmet is the reason people care.
@@ -83,7 +85,7 @@ Big Ten home teams wear color and visitors wear white, which makes the road date
 
 **November 21 at Nebraska**, Lincoln. Road. White expected. **Worn: silver helmet, white jersey, gray pants**, the traditional road look, confirmed from Nebraska's game photos. Nebraska wore a white helmet, scarlet jersey and white pants. **Final: Nebraska 31, Ohio State 28.**
 
-**November 28 vs. Michigan**, Ohio Stadium. The Game, at home. **Confirmed: silver helmet, scarlet jersey, gray pants**, the traditional home look, posted by Ohio State as ["The Game Fit"](https://x.com/OhioStateFB/status/2126684415799775478) on Saturday morning and seen on the field in the team's in-game posts. No alternate this year, though Ohio State has broken out alternates for this fixture before, starting in 2009 with a one-time Nike Pro Combat tribute to its 1954 national champions at Michigan ([Ohio State Athletics](https://ohiostatebuckeyes.com/news/2009/11/17/ohio-state-to-wear-tribute-uniforms)).
+**November 28 vs. Michigan**, Ohio Stadium. The Game, at home. **Confirmed: silver helmet, scarlet jersey, gray pants**, the traditional home look, posted by Ohio State as ["The Game Fit"](https://x.com/OhioStateFB/status/2126684415799775478) on Saturday morning and seen on the field in the team's in-game posts. No alternate this year, though Ohio State has broken out alternates for this fixture before, starting in 2009 with a one-time Nike Pro Combat tribute to its 1954 national champions at Michigan ([Ohio State Athletics](https://ohiostatebuckeyes.com/news/2009/11/17/ohio-state-to-wear-tribute-uniforms)). **Final: Ohio State 45, Michigan 0.** Michigan wore its posted all white under the maize winged helmet.
 
 ## The Three Dates Worth Watching
 
@@ -99,7 +101,7 @@ For more, see the [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-
 
 **What jersey is Ohio State wearing this week?**
 
-Ohio State wore the silver helmet, white jersey and gray pants, the traditional road look, at Nebraska on Saturday, November 21, confirmed from Nebraska's game photos, and lost 31-28. The week before, it wore the silver helmet, scarlet jersey and gray pants against Northwestern and won 28-19. Ohio State wears scarlet at home and white on the road in 2026. For The Game against Michigan at Ohio Stadium on November 28, Ohio State is confirmed in the silver helmet, scarlet jersey and gray pants. We update this page as each combination is confirmed in game week.
+Ohio State wore the silver helmet, scarlet jersey and gray pants against Michigan on Saturday, November 28, the traditional home look, posted as "The Game Fit" that morning and seen in the team's in-game posts, and won 45-0. Michigan wore all white. That was the regular season finale. Ohio State is not in the Big Ten Championship Game, so its next game is a bowl or playoff game that has not been set yet. Ohio State wore scarlet at home and white on the road in 2026.
 
 **Does Ohio State have alternate uniforms in 2026?**
 

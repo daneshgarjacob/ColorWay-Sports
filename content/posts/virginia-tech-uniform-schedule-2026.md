@@ -3,7 +3,7 @@ title: "Virginia Tech Uniform Schedule 2026: Every Jersey and When the Hokies We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Virginia Tech uniform schedule 2026: the maroon home jersey, white road set, all-orange alternate, Hokie Stone, and every Hokies game's uniform week by week."
 gradient: "linear-gradient(135deg, #630031 0%, #7a1a45 55%, #CF4420 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Virginia Tech wears maroon at home and white on the road, but it announces a helmet, jersey, and pants combination before every game and changes it often. This page is the full Virginia Tech 2026 uniform schedule: the maroon home set, the white road set, the all-orange alternate, the Hokie Stone gray, and a week-by-week outlook for all twelve games in James Franklin's first season. Two games in, the Hokies have gone orange over orange under the white helmet against VMI and maroon over white under the white helmet against Old Dominion. We add each combination here once it is confirmed.
+
+**Update, November 28:** Virginia Tech wore **maroon head to toe**, helmet, jersey and pants, against Virginia in the home finale, confirmed from the CW broadcast highlights, and lost **37-13**. Virginia wore a navy helmet, white jersey and navy pants. The regular season is complete, and Virginia Tech finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **Update, November 21:** Virginia Tech wore a **white helmet, white jersey and white pants** at Miami, confirmed from the ESPN broadcast highlights, and lost **28-20** after leading 20-14 through three quarters. Miami wore its digital camo Military Appreciation set.
 
@@ -73,7 +75,7 @@ The current base sets are Nike's 2024 refresh, which pulled from the 1999 and 20
 
 **November 21 at Miami.** White expected, since Virginia Tech is the visitor. Miami wears orange at home at Hard Rock Stadium. Miami's black Miami Nights set debuted against Virginia Tech in 2017, so a night kickoff here is worth watching on both sides. We track the Hurricanes on the [Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026). **Worn: white helmet, white jersey, white pants**, confirmed from the game broadcast. Miami wore its digital camo Military Appreciation uniform, not the black set. **Final: Miami 28, Virginia Tech 20.**
 
-**November 28 vs. Virginia.** Maroon expected, since it is a home game. The Commonwealth Clash is the home finale, and last year's home finale is where the Hokie Stone gray returned, so this is the date we are watching most closely for an alternate. Virginia won 27-7 in Charlottesville in 2025, with the Hokies in all white.
+**November 28 vs. Virginia.** Maroon expected, since it is a home game. The Commonwealth Clash is the home finale, and last year's home finale is where the Hokie Stone gray returned, so this is the date we are watching most closely for an alternate. Virginia won 27-7 in Charlottesville in 2025, with the Hokies in all white. **Worn: maroon helmet, maroon jersey, maroon pants**, no alternate, confirmed from the CW broadcast highlights. Virginia wore a navy helmet, white jersey and navy pants. **Final: Virginia 37, Virginia Tech 13.**
 
 ## The Bottom Line
 
@@ -83,7 +85,7 @@ Virginia Tech is the rare program where the home and road colors tell you only h
 
 **What jersey is Virginia Tech wearing this week?**
 
-Virginia Tech wore a white helmet, white jersey and white pants at Miami on Saturday, November 21, confirmed from the game broadcast, and lost 28-20. Next is Virginia at Lane Stadium on November 28, the home finale, where maroon is expected. The Hokies usually reveal the full helmet, jersey, and pants combination a few days before kickoff, and we star each cell above once it is confirmed.
+Virginia Tech wore a maroon helmet, maroon jersey and maroon pants against Virginia on Saturday, November 28, confirmed from the CW broadcast highlights, and lost 37-13. Virginia wore a navy helmet, white jersey and navy pants. That was the regular season finale; Virginia Tech finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **What are Virginia Tech's football uniforms for 2026?**
 

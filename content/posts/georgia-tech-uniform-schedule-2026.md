@@ -3,7 +3,7 @@ title: "Georgia Tech Uniform Schedule 2026: Every Jersey and When the Yellow Jac
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What Georgia Tech wears every game in 2026: the new Under Armour gold and white jerseys, both helmets, and the full uniform schedule week by week."
 gradient: "linear-gradient(135deg, #003057 0%, #0b3a6b 55%, #B3A369 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Georgia Tech changed brands this summer, and the wardrobe changed with it. This is the full Georgia Tech 2026 uniform schedule: the new Under Armour gold and white sets, the gold and white helmets, the three pant colors, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Georgia Tech wore a **gold helmet, white jersey and gold pants** at Georgia, confirmed from ESPN's game highlights, and lost **63-0**. Georgia wore the red helmet, red jersey and silver pants. That was the regular season finale.
 
 **Update, November 21:** Georgia Tech wore a **white helmet, white jersey and white pants** at home against Wake Forest, confirmed from the game broadcast, and lost **50-29**. Wake Forest wore all black.
 
@@ -72,7 +74,7 @@ The 2026 set is the first from Under Armour, whose ten-year deal with Georgia Te
 
 **November 21 vs. Wake Forest.** Gold expected. The last home game of the season. **Worn: white helmet with the gold GT, white jersey with gold numbers, white pants**, confirmed from the game broadcast, so all white at home instead of gold. Wake Forest wore a black helmet, black jersey and black pants. **Final: Wake Forest 50, Georgia Tech 29.**
 
-**November 28 at Georgia.** White expected. Clean, Old-Fashioned Hate in Athens, with Georgia Tech in white and Georgia in red. What the Bulldogs wear that day is on the [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
+**November 28 at Georgia.** White expected. Clean, Old-Fashioned Hate in Athens, with Georgia Tech in white and Georgia in red. What the Bulldogs wear that day is on the [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026). **Worn: gold helmet, white jersey, gold pants**, confirmed from ESPN's game highlights. Georgia wore the red helmet, red jersey and silver pants. **Final: Georgia 63, Georgia Tech 0.**
 
 ## The Bottom Line
 
@@ -82,7 +84,7 @@ Five games in, Georgia Tech has shown most of the new Under Armour wardrobe: the
 
 **What jersey is Georgia Tech wearing this week?**
 
-Georgia Tech wore a white helmet, white jersey and white pants at home against Wake Forest on Saturday, November 21, confirmed from the game broadcast, and lost 50-29. Next is the regular season finale at Georgia on November 28, where white is expected. Georgia Tech wears gold at home and white on the road in 2026, and we update the grid above as combinations are confirmed.
+Georgia Tech wore a gold helmet, white jersey and gold pants at Georgia on Saturday, November 28, confirmed from ESPN's game highlights, and lost 63-0. Georgia wore the red helmet, red jersey and silver pants. That was the regular season finale. The week-by-week grid above lists every game and what was worn.
 
 **What are Georgia Tech's uniforms for 2026?**
 

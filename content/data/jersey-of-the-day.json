@@ -1281,6 +1281,48 @@
     }
    ],
    "shopQuery": "Oregon Ducks football jersey"
+  },
+  "2026-11-29": {
+   "team": "Los Angeles Chargers",
+   "teamShort": "Chargers",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "Super Chargers navy alternate (second of three dates)",
+   "jerseyName": "Super Chargers (Navy Helmet, Navy Jersey, Navy Pants)",
+   "image": "/images/jersey-of-the-day/chargers-super-chargers-navy-2026-11-29.jpg",
+   "imageAlt": "The Chargers' \"Threads\" graphic for the Patriots game: a player kneeling in the navy helmet with a gold and white bolt, the navy Super Chargers jersey with powder blue numbers trimmed in gold, navy pants and gold cleats",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Los Angeles Chargers",
+    "url": "https://x.com/chargers/status/2126481449385635966",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/chargers/status/2126481449385635966",
+    "label": "\"super charged fit,\" the Week 12 Threads post, from the Chargers"
+   },
+   "worn": {
+    "date": "2026-11-29",
+    "matchup": "vs. New England Patriots, 4:05 p.m. ET on CBS",
+    "status": "Confirmed",
+    "note": "Posted by the Chargers on November 27 as their Week 12 \"Threads\" (Navy Alternate Uniforms vs. Patriots): navy helmet, navy jersey, navy pants. New England posted \"White On Blue\": white jersey with navy pants."
+   },
+   "why": "Navy with gold trim and a white bolt is the best uniform the Chargers own. It is not higher because the pants should be white instead of navy.",
+   "colorwayGrade": "A-",
+   "story": "The Chargers wear the all-navy Super Chargers set against the Patriots at SoFi Stadium: a navy helmet with a white and gold bolt, a navy jersey with powder blue numbers trimmed in gold, and navy pants. It is the second of its three dates in 2026, after Houston in Week 9, with Kansas City in Week 17 still to come. New England wears its white jersey with navy pants.",
+   "scheduleSlug": "chargers-uniform-schedule-2026",
+   "scheduleLabel": "Chargers 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "nfl-week-12-uniforms-2026",
+     "label": "NFL Week 12 uniforms: every game"
+    },
+    {
+     "slug": "chargers-should-make-super-chargers-full-time",
+     "label": "Why the Chargers should wear Super Chargers full time"
+    }
+   ],
+   "shopQuery": "Los Angeles Chargers navy alternate jersey"
   }
  }
 }

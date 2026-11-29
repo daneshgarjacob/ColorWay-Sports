@@ -3,7 +3,7 @@ title: "LSU Uniform Schedule 2026: Why the Tigers Wear White at Home, and Every 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What LSU wears every game in 2026, including the home white tradition that flips every visiting team into color, week by week."
 gradient: "linear-gradient(135deg, #461D7C 0%, #2d1250 55%, #FDD023 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 LSU is the one program in college football that wears white at home on purpose, and it changes what everybody else wears in Tiger Stadium. This is the full LSU 2026 uniform schedule, week by week, plus the rule that makes it possible. We update this page as each combination is confirmed.
+
+**Update, November 28:** LSU wore the **gold helmet, white jersey and gold pants** at Arkansas, confirmed from ESPN's game highlights, and won **25-10** to take the Golden Boot. Arkansas wore cardinal head to toe. The regular season is complete at 7-5; LSU's bowl game is still to be set.
 
 **Update, November 21:** LSU wore the **gold helmet, white jersey and gold pants** at Tennessee, confirmed from the game broadcast, and lost **27-13**.
 
@@ -72,7 +74,7 @@ Here is the part almost nobody states plainly. **The home team is normally requi
 
 **November 21 at Tennessee.** White expected, with Tennessee in orange at Neyland. **Worn: gold helmet, white jersey, gold pants**, confirmed from the game broadcast. Tennessee wore a white helmet, orange jersey and white pants. **Final: Tennessee 27, LSU 13.**
 
-**November 28 at Arkansas.** White expected, with Arkansas in cardinal at home.
+**November 28 at Arkansas.** White expected, with Arkansas in cardinal at home. **Worn: gold helmet, white jersey, gold pants**, confirmed from ESPN's game highlights. Arkansas wore a cardinal helmet, cardinal jersey and cardinal pants. **Final: LSU 25, Arkansas 10.**
 
 ## The Bottom Line
 
@@ -84,7 +86,7 @@ Want every big game in one place? Our [college football Week 3 uniform guide](/s
 
 **What jersey is LSU wearing this week?**
 
-LSU wore the gold helmet, white jersey and gold pants at Tennessee on Saturday, November 21, confirmed from the game broadcast, and lost 27-13. Next is the regular season finale at Arkansas on November 28, where white is expected. LSU wears white at home and, because its SEC hosts wear color, white on most road trips too. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+LSU wore the gold helmet, white jersey and gold pants at Arkansas on Saturday, November 28, confirmed from ESPN's game highlights, and won 25-10. Arkansas wore a cardinal helmet, cardinal jersey and cardinal pants. That was the regular season finale, so LSU's next game is a bowl game that has not been set yet. LSU wore white at home and on most road trips in 2026, and the grid above lists every game.
 
 **What are LSU's uniforms for 2026?**
 

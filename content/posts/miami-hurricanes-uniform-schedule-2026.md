@@ -3,7 +3,7 @@ title: "Miami Hurricanes Uniform Schedule 2026: Every Jersey and When the Hurric
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Miami Hurricanes uniform schedule 2026: digital camo Military Appreciation uniforms with black pants vs. Virginia Tech, orange home jerseys, the all-white road set, the 2001 Tribute throwbacks and every game's jersey week by week."
 gradient: "linear-gradient(135deg, #005030 0%, #0b6b43 55%, #F47321 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Miami wears orange jerseys with white pants under the white U helmet at home, and all white on the road. This page is the full Miami Hurricanes 2026 uniform schedule: the orange home set, the white road set, the green alternate, the black Miami Nights set, and a week-by-week outlook for all twelve games. We add each combination here once it is confirmed. Five games in, Miami is 5-0 and has worn the all-white road set three times, at Stanford, Wake Forest and Clemson, orange over white against Florida A&M, and the green alternate against Central Michigan.
+
+**Update, November 28:** Miami wore the base orange home set, a **white helmet, orange jersey and white pants**, against Boston College, confirmed from ESPN's game highlights, and won **45-11**. Next is the **ACC Championship Game against Wake Forest** on Saturday, December 5, in Charlotte, noon Eastern on ABC, with Miami as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** Miami wore its **digital camo Military Appreciation uniforms** against Virginia Tech on Saturday, November 21, with College GameDay on campus: a **black helmet** with a camo U, a **digital camo jersey with black numbers**, and **black pants**, confirmed from the ESPN broadcast highlights. Miami trailed 20-14 after three quarters, scored 14 in the fourth and won **28-20**. The change from last season is the pants. In 2025 against Stanford the same camo look came with **olive green pants**. Posted by Miami on November 19 as "A tribute to our nation's heroes." [Last year's look and this year's, side by side](/stories/miami-hurricanes-military-appreciation-camo-uniforms-2026).
 
@@ -103,7 +105,9 @@ Miami's base wardrobe barely changes. One white helmet covers the orange and whi
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Miami's 2026 Military Appreciation uniform for Virginia Tech, via @CanesFootball</p>
 
-**November 28 vs. Boston College.** Orange expected, since it is a home game. This is the regular season finale and the last home game.
+**November 28 vs. Boston College.** Orange expected, since it is a home game. This is the regular season finale and the last home game. **Worn: white helmet, orange jersey, white pants**, the base orange home set, confirmed from ESPN's game highlights. Boston College wore a gold helmet, white jersey and gold pants. **Final: Miami 45, Boston College 11.**
+
+**December 5 vs. Wake Forest, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. Miami is the designated home team in ESPN's listing, and orange is expected: the white helmet, orange jersey and white pants. Wake Forest is expected in white. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -113,7 +117,7 @@ Miami has worn nothing but its two base sets in the first three games: all white
 
 **What jersey is Miami wearing this week?**
 
-Miami wore the 2001 Tribute home set against Duke on Saturday, November 14, for Homecoming: a white helmet with the orange and green center stripe, the throwback orange jersey and white pants, confirmed from Miami's game photos and the game broadcast, and won 36-25. The week before, Miami wore the 2001 Tribute road set at Notre Dame, white helmet, white throwback jersey and green pants, and lost 31-24. On Saturday, November 21, Miami beat Virginia Tech 28-20 in its Military Appreciation uniform: black helmet with a digital camo U, digital camo jersey with black numbers and black pants, confirmed from the game broadcast. Last year's version against Stanford had olive green pants. Next is Boston College at home on November 28, the regular season finale, where orange is expected. Earlier this season Miami wore all white at Stanford, Wake Forest, Clemson and North Carolina, and the green alternate against Central Michigan. The grid above lists every game, and we update it as each combination is confirmed.
+Miami wore the white helmet, orange jersey and white pants against Boston College on Saturday, November 28, the base orange home set, confirmed from ESPN's game highlights, and won 45-11. Next is the ACC Championship Game against Wake Forest on Saturday, December 5, at Bank of America Stadium in Charlotte, noon Eastern on ABC. Miami is the designated home team, and orange is expected. The week before Boston College, Miami wore the digital camo Military Appreciation uniform against Virginia Tech and won 28-20.
 
 **What are Miami's football uniforms for 2026?**
 

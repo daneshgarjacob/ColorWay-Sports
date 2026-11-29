@@ -3,7 +3,7 @@ title: "Oklahoma Uniform Schedule 2026: Every Jersey and When the Sooners Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "The full Oklahoma 2026 uniform schedule: crimson jerseys at home, white on the road, the anthracite and throwback alternates, and every Sooners date week by week."
 gradient: "linear-gradient(135deg, #841617 0%, #5c0f10 55%, #FDF9D8 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Oklahoma is one of the few blue-blood programs that still keeps an alternate or two in the closet, which makes the Sooners a little harder to predict than Texas or Michigan. This is the full Oklahoma 2026 uniform schedule: the crimson home set, the white road set, the two alternates that could surface on a given Saturday, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Oklahoma wore a **crimson helmet, white jersey and white pants** at Missouri, confirmed from ESPN's game highlights, and won **34-31**. Missouri wore all black. The regular season is complete; Oklahoma's bowl game is still to be set.
 
 **Update, November 21:** Oklahoma wore a **crimson helmet, crimson jersey with SOONERS across the chest and white pants** for Senior Day against Texas A&M in Norman, confirmed from the team's pregame tunnel video and the ESPN broadcast highlights, and won **28-7**. Texas A&M wore all white.
 
@@ -74,7 +76,7 @@ Under the SEC convention the home team wears color and the visitor wears white, 
 
 **November 21 vs. Texas A&M**, Norman. Crimson expected. Senior day and the home finale, another candidate date for an alternate if the program holds one back. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from the team's pregame tunnel video and the game broadcast. No alternate this time. Texas A&M wore a white helmet, white jersey and white pants. **Final: Oklahoma 28, Texas A&M 7.**
 
-**November 28 at Missouri**, Columbia. White expected. Regular season finale on the road, and Missouri wears black or gold at home, so the Sooners' white is the safe projection.
+**November 28 at Missouri**, Columbia. White expected. Regular season finale on the road, and Missouri wears black or gold at home, so the Sooners' white is the safe projection. **Worn: crimson helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Missouri wore all black. **Final: Oklahoma 34, Missouri 31.**
 
 ## The Bottom Line
 
@@ -84,7 +86,7 @@ Crimson at home, white on the road, the same crimson helmet on both, and one or 
 
 **What jersey is Oklahoma wearing this week?**
 
-Oklahoma wore the crimson helmet, crimson jersey and white pants against Ole Miss in Norman on Sunday, November 15, confirmed from game photos, and won 24-17. Against Texas A&M at home on Saturday, November 21, Oklahoma wore the crimson helmet, crimson jersey and white pants for Senior Day, confirmed from the team's pregame video and the game broadcast, and won 28-7. Next is the regular season finale at Missouri on November 28, where white is expected. The Sooners wear crimson at home and white on the road in 2026. The week-by-week grid above lists every game with the expected uniform, and we update it as combinations are confirmed.
+Oklahoma wore a crimson helmet, white jersey and white pants at Missouri on Saturday, November 28, confirmed from ESPN's game highlights, and won 34-31. Missouri wore all black. That was the regular season finale, so Oklahoma's next game is a bowl game that has not been set yet.
 
 **What are Oklahoma's uniforms for 2026?**
 

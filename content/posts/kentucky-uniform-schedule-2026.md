@@ -3,7 +3,7 @@ title: "Kentucky Uniform Schedule 2026: Every Jersey and When the Wildcats Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-28"
 excerpt: "Kentucky goes black helmet, white jersey, black pants at Oklahoma on Oct. 17. The full 2026 uniform schedule: blue at home, white on the road, every helmet."
 gradient: "linear-gradient(135deg, #0033A0 0%, #0a2a70 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Kentucky is wearing this week? This is the full Kentucky 2026 uniform schedule, game by game, in Will Stein's first season at Kroger Field. The short version: blue jersey at home, white jersey on the road, and the main week-to-week variable is which helmet sits on top. We update this page as each combination is confirmed.
+
+**Update, November 28:** Kentucky wore the color rush **blue helmet, blue jersey and blue pants** against Louisville, confirmed from ESPN's game highlights, and won **24-21** on a 50-yard field goal on the final play. Louisville wore all red. The regular season is complete; Kentucky's bowl game is still to be set.
 
 **Update, November 21:** Kentucky wore a **blue helmet, white jersey and blue pants** at Missouri, confirmed from the game broadcast, and lost **28-14**.
 
@@ -81,7 +83,7 @@ Home cells are blue, road cells are white, and a star marks a combination that h
 
 **November 21 at Missouri**, Columbia. White expected. [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026). **Worn: blue helmet, white jersey, blue pants**, confirmed from the game broadcast. Missouri wore a black helmet with the gold M, black jersey and white pants. **Final: Missouri 28, Kentucky 14.**
 
-**November 28 vs. Louisville**, Lexington, noon Eastern on ESPN2. ★ Announced by Kentucky on November 27 as a **color rush**: **blue helmet, blue jersey, blue pants**, with Louisville in all red. Every detail: [Kentucky vs. Louisville color rush uniforms](/stories/kentucky-louisville-color-rush-governors-cup-uniforms-2026).
+**November 28 vs. Louisville**, Lexington, noon Eastern on ESPN2. ★ Announced by Kentucky on November 27 as a **color rush**: **blue helmet, blue jersey, blue pants**, with Louisville in all red. Every detail: [Kentucky vs. Louisville color rush uniforms](/stories/kentucky-louisville-color-rush-governors-cup-uniforms-2026). **Worn: blue helmet, blue jersey, blue pants**, confirmed from ESPN's game highlights. Louisville wore a red helmet, red jersey and red pants. **Final: Kentucky 24, Louisville 21**, on a 50-yard field goal on the final play.
 
 ## The Helmet Is the Big Question
 
@@ -97,7 +99,7 @@ Read more: [Kentucky vs. Louisville color rush uniforms for the 2026 Governor's 
 
 **What jersey is Kentucky wearing this week?**
 
-Kentucky wore a blue helmet, white jersey and blue pants at Missouri on Saturday, November 21, confirmed from the game broadcast, and lost 28-14. Next is the Governor's Cup against Louisville at Kroger Field on November 28, a color rush game: Kentucky in a blue helmet, blue jersey and blue pants, Louisville in all red, per the team's November 27 preview. The Wildcats wear blue at home and white on the road in 2026, and the grid above lists every game with the expected jersey.
+Kentucky wore the color rush set against Louisville on Saturday, November 28, a blue helmet, blue jersey and blue pants, confirmed from ESPN's game highlights, and won 24-21 on a 50-yard field goal on the final play. Louisville wore all red. That was the regular season finale, so Kentucky's next game is a bowl game that has not been set yet. The Wildcats wore blue at home and white on the road in 2026, and the grid above lists every game.
 
 **What are Kentucky's uniforms for 2026?**
 

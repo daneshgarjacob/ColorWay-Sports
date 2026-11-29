@@ -3,7 +3,7 @@ title: "Texas Uniform Schedule 2026: What the Longhorns Wear Every Game"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "Texas Longhorns uniform schedule 2026: burnt orange at home, the white road set, and why Texas is one of the few programs that refuses alternates. Every game."
 gradient: "linear-gradient(135deg, #BF5700 0%, #2a1607 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Texas is wearing this week? The answer is easier here than anywhere else in college football, and that is the whole story. This is the full Texas 2026 uniform schedule, game by game, plus why the Longhorns are the one major program you can predict twelve months out.
+
+**Update, November 28:** Texas wore the **icy whites**, white helmet, white jersey and white pants, at Texas A&M on Black Friday and won **16-6**, clinching a spot in the SEC Championship Game. Next is **Georgia** on Saturday, December 5, in Atlanta, 4 p.m. Eastern on ABC, where the icy whites are expected. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** Texas wore the **white helmet, burnt orange jersey and white pants** at home against Arkansas, confirmed from the game broadcast, and won **45-3**.
 
@@ -72,7 +74,9 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
 
 **November 21 vs. Arkansas**, Austin. Burnt orange. **Worn: white helmet, burnt orange jersey, white pants**, confirmed from the game broadcast. Arkansas wore a cardinal helmet, white jersey and white pants. **Final: Texas 45, Arkansas 3.**
 
-**November 27 at Texas A&M**, College Station. Black Friday, on the road, in a rivalry game that A&M is expected to wear maroon for. Icy whites.
+**November 27 at Texas A&M**, College Station. Black Friday, on the road, in a rivalry game that A&M is expected to wear maroon for. Icy whites. **Worn: white helmet, white jersey, white pants**, the icy whites, confirmed from ESPN's game photos and highlights. Texas A&M wore a maroon helmet, maroon jersey and white pants. **Final: Texas 16, Texas A&M 6.**
+
+**December 5 vs. Georgia, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Texas clinched with the win at Texas A&M. Georgia is the designated home team in ESPN's listing, and the icy whites are expected. Texas wore all white in the 2024 SEC Championship Game against Georgia even as the designated home team. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Two Games Worth Watching
 
@@ -88,7 +92,7 @@ For more, see our [Texas A&M 2026 uniform schedule](/stories/texas-am-uniform-sc
 
 **What jersey is Texas wearing this week?**
 
-Texas wore the white helmet, burnt orange jersey and white pants against Arkansas in Austin on Saturday, November 21, confirmed from the game broadcast, and won 45-3. Next is Texas A&M at Kyle Field on Friday, November 27, where the icy whites are expected. Texas wears burnt orange at home and the all-white icy whites on the road.
+Texas wore the icy whites, a white helmet, white jersey and white pants, at Texas A&M on Friday, November 27, confirmed from ESPN's game photos and highlights, and won 16-6 to clinch a spot in the SEC Championship Game. Next is Georgia on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, 4 p.m. Eastern on ABC, where the icy whites are expected; Georgia is the designated home team. Texas wore burnt orange at home and the icy whites on the road in 2026.
 
 **Does Texas have alternate uniforms in 2026?**
 

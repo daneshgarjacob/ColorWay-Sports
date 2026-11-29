@@ -3,7 +3,7 @@ title: "Minnesota Gophers Uniform Schedule 2026: Every Jersey and When the Gophe
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What Minnesota wears every game in 2026: maroon at home, the gold jersey, white on the road, the returning chrome helmet, and the full Gophers uniform schedule."
 gradient: "linear-gradient(135deg, #7A0019 0%, #8f1a2c 55%, #FFCC33 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Minnesota plays its colors straight: maroon, gold and white, mixed and matched across helmet, jersey and pants. This is the full Minnesota Gophers 2026 uniform schedule: the maroon home set, the gold jersey that came out for the Gold Out, the white road set, the chrome gold helmet that is back for 2026, and a week-by-week outlook for all twelve games in P.J. Fleck's tenth season. Through their first four games the Gophers wore maroon over gold pants twice and gold over maroon pants once under the maroon helmet, and the chrome gold helmet finally came out on October 3 in the 20-14 win over Michigan. We update this page as each combination is confirmed.
+
+**Update, November 28:** Minnesota wore the **chrome gold helmet, white jersey and white pants** at Wisconsin on Black Friday night, confirmed from Wisconsin's game photos, and lost **28-5**. Wisconsin wore the white helmet, red jersey and red pants. The regular season is complete, and Minnesota finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **Update, November 21:** Minnesota wore a **maroon helmet with the gold M, maroon jersey and gold pants** for Senior Day against Northwestern, confirmed from Northwestern's game photos, and won **20-17**. Northwestern wore a white helmet, white jersey and purple pants.
 
@@ -74,7 +76,7 @@ The current Nike set arrived in 2024, the first full relaunch since 2018. It add
 
 **November 21 vs. Northwestern.** Maroon expected. Senior Day and the final home game of the season. **Worn: maroon helmet with the gold M, maroon jersey, gold pants**, confirmed from Northwestern's game photos, so the chrome gold helmet stayed on the shelf. Northwestern wore a white helmet with the purple N, white jersey and purple pants. **Final: Minnesota 20, Northwestern 17.**
 
-**November 27 at Wisconsin.** White expected. Paul Bunyan's Axe on Black Friday night at Camp Randall, a 6:30 p.m. Central kickoff, with Wisconsin in red on the [Wisconsin 2026 uniform schedule](/stories/wisconsin-uniform-schedule-2026). ESPN files this game under November 28 because of UTC. It is a Friday game.
+**November 27 at Wisconsin.** White expected. Paul Bunyan's Axe on Black Friday night at Camp Randall, a 6:30 p.m. Central kickoff, with Wisconsin in red on the [Wisconsin 2026 uniform schedule](/stories/wisconsin-uniform-schedule-2026). ESPN files this game under November 28 because of UTC. It is a Friday game. **Worn: chrome gold helmet, white jersey, white pants**, confirmed from Wisconsin's game photos. Wisconsin wore the white helmet, red jersey and red pants. **Final: Wisconsin 28, Minnesota 5.**
 
 ## The Bottom Line
 
@@ -84,7 +86,7 @@ In its first six games, Minnesota gave us both of its color jerseys and, against
 
 **What jersey is Minnesota wearing this week?**
 
-Minnesota wore a maroon helmet with the gold M, maroon jersey and gold pants against Northwestern on Saturday, November 21, Senior Day, confirmed from Northwestern's game photos, and won 20-17. A week earlier it wore the chrome gold helmet, white jersey and maroon pants in a 42-14 loss at Penn State. Next is Paul Bunyan's Axe at Wisconsin on Friday, November 27, where white is expected. The week-by-week grid above lists every game with the expected set.
+Minnesota wore the chrome gold helmet, white jersey and white pants at Wisconsin on Friday, November 27, confirmed from Wisconsin's game photos, and lost 28-5 in the Paul Bunyan's Axe game. Wisconsin wore the white helmet, red jersey and red pants. That was the regular season finale; Minnesota finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **What are the Minnesota Gophers football uniforms for 2026?**
 

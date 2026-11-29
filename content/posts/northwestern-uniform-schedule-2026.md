@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Northwestern ran through ten different uniform combinations last season, so "purple at home, white on the road" only gets you halfway. This is the full Northwestern 2026 uniform schedule: the purple home set, the white road set, the black Gothics, the brand new Purple Gothics alternate that has a debut date already circled, and a week-by-week outlook for all twelve games. The season also splits across two stadiums, because the new Ryan Field opens in October. We update this page as each combination is confirmed.
 
+**Update, November 28:** Northwestern wore its posted all black Gothic set, **black helmet, black Gothic jersey and black pants**, against Illinois, confirmed from the team's in-game photos, and won **31-17** to keep the Land of Lincoln Trophy. Illinois wore an orange helmet, white jersey and orange pants. The regular season is complete at 7-5; Northwestern's bowl game is still to be set.
+
 **Update, November 21:** Northwestern wore a **white helmet with the purple N, white jersey and purple pants** at Minnesota, confirmed from the team's game photos, and lost **20-17**. Minnesota wore a maroon helmet, maroon jersey and gold pants.
 
 **Update, November 14:** Northwestern wore a **white helmet with the purple N, white jersey and purple pants** at Ohio State, confirmed from the team's game photos, and lost **28-19**.
@@ -118,7 +120,7 @@ One more thing shapes this schedule, and it is not a jersey. Northwestern played
 
 **November 21 at Minnesota.** White expected. Huntington Bank Stadium, and a maroon home team. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) tracks the Gophers. **Worn: white helmet with the purple N, white jersey, purple pants**, confirmed from the team's game photos, the same set as at Ohio State the week before. Minnesota wore a maroon helmet, maroon jersey and gold pants. **Final: Minnesota 20, Northwestern 17.**
 
-**November 28 vs. Illinois.** **Confirmed: black helmet, black Gothic jersey, black pants**, not the purple we expected. Northwestern posted its [Game 12 combo](https://x.com/NUFBFamily/status/2126076558527844634) on November 26 with the line "Return of the gothics." The Land of Lincoln Trophy game closes the regular season at home. The [Illinois 2026 uniform schedule](/stories/illinois-uniform-schedule-2026) has the Illini.
+**November 28 vs. Illinois.** **Confirmed: black helmet, black Gothic jersey, black pants**, not the purple we expected. Northwestern posted its [Game 12 combo](https://x.com/NUFBFamily/status/2126076558527844634) on November 26 with the line "Return of the gothics." The Land of Lincoln Trophy game closes the regular season at home. The [Illinois 2026 uniform schedule](/stories/illinois-uniform-schedule-2026) has the Illini. **Worn: black helmet, black Gothic jersey, black pants**, as posted, confirmed from the team's in-game photos. Illinois wore an orange helmet, white jersey and orange pants. **Final: Northwestern 31, Illinois 17.**
 
 ## The Bottom Line
 
@@ -128,7 +130,7 @@ Northwestern is the rare program where the uniform is genuinely part of the week
 
 **What jersey is Northwestern wearing this week?**
 
-Northwestern wore a white helmet with the purple N, white jersey and purple pants at Minnesota on Saturday, November 21, confirmed from the team's game photos, and lost 20-17. It was the same set the Wildcats wore at Ohio State a week earlier. Next is Illinois at home on November 28, the Land of Lincoln Trophy game, where Northwestern is confirmed in all black: black helmet, black Gothic jersey and black pants. The week-by-week grid above lists every game with the expected set, and we confirm each one as it is worn.
+Northwestern wore the black helmet, black Gothic jersey and black pants against Illinois on Saturday, November 28, the "Return of the gothics" combination it posted on November 26, confirmed from the team's in-game photos, and won 31-17. Illinois wore an orange helmet, white jersey and orange pants. That was the regular season finale, so Northwestern's next game is a bowl game that has not been set yet. The week-by-week grid above lists every game and what was worn.
 
 **What are Northwestern's football uniforms for 2026?**
 

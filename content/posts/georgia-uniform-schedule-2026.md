@@ -3,7 +3,7 @@ title: "Georgia Uniform Schedule 2026: Every Jersey and When the Bulldogs Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What Georgia wears every game in 2026, including the confirmed date for the first white helmet in Bulldogs history and the red-and-silver-britches home set."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #111111 55%, #C4CED4 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Georgia is wearing this week? This is the full Georgia 2026 uniform schedule: the one confirmed alternate date, the red home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Georgia wore the **red helmet, red jersey and silver pants** against Georgia Tech, confirmed from ESPN's game highlights, and won **63-0**. Georgia Tech wore a gold helmet, white jersey and gold pants. Next is the **SEC Championship Game against Texas** on Saturday, December 5, in Atlanta, 4 p.m. Eastern on ABC, with Georgia as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** Georgia wore a **red helmet, white jersey and silver pants** at South Carolina, confirmed from the ESPN broadcast highlights, and won **34-6**. South Carolina went all black.
 
@@ -86,7 +88,9 @@ Game week made it official on Tuesday: the program's own graphic for Western Ken
 
 **November 21 at South Carolina**, Columbia. Road. White expected. **Worn: red helmet, white jersey, silver pants**, confirmed from the ESPN broadcast highlights. South Carolina wore a black helmet, black jersey and black pants. **Final: Georgia 34, South Carolina 6.**
 
-**November 28 vs. Georgia Tech**, Athens. Clean, Old-Fashioned Hate at home. Red expected, and the most likely spot for anything Georgia is holding back.
+**November 28 vs. Georgia Tech**, Athens. Clean, Old-Fashioned Hate at home. Red expected, and the most likely spot for anything Georgia is holding back. **Worn: red helmet, red jersey, silver pants**, the standard home look, confirmed from ESPN's game highlights. Georgia Tech wore a gold helmet, white jersey and gold pants. **Final: Georgia 63, Georgia Tech 0.**
+
+**December 5 vs. Texas, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team in ESPN's listing, and red is expected: the red helmet, red jersey and silver pants it wore in the 2024 title game against Texas, a 22-19 overtime win. Texas is expected in the icy whites. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Florida Game Is Already Answered
 
@@ -108,7 +112,7 @@ It already has: Saturday, September 12, 2026, against Western Kentucky at Sanfor
 
 **What jersey is Georgia wearing this week?**
 
-Georgia wore the red helmet, white jersey and silver pants at South Carolina on Saturday, November 21, confirmed from the ESPN broadcast highlights, and won 34-6. The week before, the Bulldogs wore the red helmet, red jersey and silver pants in a 48-21 win over Missouri. Next is Georgia Tech at home on November 28, where red is expected. The Bulldogs wear red at home and white on the road for most games in 2026, and the confirmed exception is the all-white set on September 12 against Western Kentucky.
+Georgia wore the red helmet, red jersey and silver pants against Georgia Tech on Saturday, November 28, confirmed from ESPN's game highlights, and won 63-0. Next is the SEC Championship Game against Texas on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team, and the red helmet, red jersey and silver pants are expected, the same look it wore to beat Texas in the 2024 title game. Texas is expected in all white.
 
 **Does Georgia wear silver britches in 2026?**
 

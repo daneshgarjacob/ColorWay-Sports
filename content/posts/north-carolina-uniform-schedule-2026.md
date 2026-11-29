@@ -3,7 +3,7 @@ title: "North Carolina Uniform Schedule 2026: Every Jersey, Starting With Dublin
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What North Carolina wears every game in 2026, starting with the Dublin opener against TCU, plus the 1980 throwbacks for Notre Dame and the Kenan 100 season."
 gradient: "linear-gradient(135deg, #4B9CD3 0%, #13294B 60%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 North Carolina opens the 2026 season in Dublin, and it is the first game of the entire college football season. This is the full North Carolina 2026 uniform schedule: the opener combination, the Carolina blue and white sets, the 100th season of Kenan Stadium, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** North Carolina wore **Carolina blue head to toe**, helmet, jersey and pants, against NC State on Senior Day, confirmed from ESPN's game highlights, and won **35-6**. NC State wore a red helmet, white jersey and red pants. The regular season is complete, and North Carolina finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **Update, November 21:** North Carolina wore a **Carolina blue helmet, white jersey and Carolina blue pants** at Virginia, confirmed from the game broadcast, and lost **41-24**. Virginia wore a navy helmet, navy jersey and white pants.
 
@@ -111,7 +113,7 @@ See our [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-
 
 **November 21 at Virginia**, Scott Stadium. White expected. **Worn: Carolina blue helmet, white jersey, Carolina blue pants**, confirmed from the game broadcast. Virginia wore a navy helmet, navy jersey and white pants. **Final: Virginia 41, North Carolina 24.**
 
-**November 28 vs. NC State**, Kenan Stadium. Senior Day and the rivalry. Carolina blue expected.
+**November 28 vs. NC State**, Kenan Stadium. Senior Day and the rivalry. Carolina blue expected. **Worn: Carolina blue helmet, Carolina blue jersey, Carolina blue pants**, confirmed from ESPN's game highlights. NC State wore a red helmet, white jersey and red pants. **Final: North Carolina 35, NC State 6.**
 
 ## The Bottom Line
 

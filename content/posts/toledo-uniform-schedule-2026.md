@@ -3,7 +3,7 @@ title: "Toledo Uniform Schedule 2026: Every Jersey and When the Rockets Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-15"
+updatedDate: "2026-11-28"
 excerpt: "What Toledo wears every game in 2026: the midnight blue home set, the white road jersey, the gold and anthracite alternates, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #0b2240 0%, #1b3a63 55%, #ffcd00 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Toledo changed helmets before this season even started, and the rest of the closet is deeper than most people outside the MAC realize. This is the full Toledo 2026 uniform schedule: the midnight blue home jersey, the white road set, the gold and anthracite alternates, the new glossy shell, and a week-by-week outlook for all twelve games, including three weeknight kickoffs and a trip to Sacramento. We update this page as each combination is confirmed.
+
+**Update, November 28:** Toledo beat Ohio **34-31** on Black Friday on a field goal as time expired, clinching a spot in the **MAC Championship Game against Buffalo** on Saturday, December 5, at Ford Field, noon Eastern on ESPN. White is expected. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, October 24:** Toledo wore **the midnight blue helmet with the gold TOLEDO wordmark, a gold jersey and midnight blue pants** against Western Michigan on Saturday, confirmed from Toledo's game photos, and won 45-38 on Senior Day. **Final: Toledo 45, Western Michigan 38.**
 
@@ -83,7 +85,9 @@ There is one more thing hanging over the season. In August the athletic departme
 
 **November 20 vs. Bowling Green.** Blue expected. The Battle of I-75 on a Friday night at home, the biggest date on the Toledo calendar and the last home game of the season.
 
-**November 27 at Ohio.** White expected. A noon kickoff in Athens on Black Friday to close the regular season.
+**November 27 at Ohio.** White expected. A noon kickoff in Athens on Black Friday to close the regular season. **Final: Toledo 34, Ohio 31**, on a 22-yard field goal as time expired, per the MAC, clinching a spot in the MAC Championship Game. We have not checked the game photos for the uniforms yet.
+
+**December 5 vs. Buffalo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so white is expected for Toledo. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 Here is the schedule poster the program put out in August, which is where most of these dates first showed up on a wall in Toledo.
 
@@ -109,7 +113,7 @@ Six games in, Toledo has used two jerseys and two pant colors, with the midnight
 
 **What jersey is Toledo wearing this week?**
 
-Toledo wore the midnight blue helmet with the gold TOLEDO wordmark, a gold jersey and midnight blue pants against Western Michigan on Saturday, October 24, confirmed from Toledo's game photos, and won 45-38 on Senior Day. Since then Toledo has played at Sacramento State on November 4 and beat UMass 24-0 on Wednesday, November 11; we have not logged the uniforms from those two games. Next is Bowling Green at home on Friday, November 20, the Battle of I-75, where midnight blue is expected. Earlier this season, Toledo wore the midnight blue jersey and gold pants against Buffalo at Homecoming on Saturday, October 10, confirmed from the broadcast, though the helmet was not clear in the frames we saw. Buffalo won 23-8 and Toledo fell to 4-2. The week before, Toledo wore the midnight blue helmet, white jersey and midnight blue pants in a 39-24 win at Ball State. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+Toledo beat Ohio 34-31 on Friday, November 27, on a field goal as time expired, and clinched a spot in the MAC Championship Game. Next is Buffalo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN; Buffalo is the designated home team, so white is expected for Toledo. The last look we have confirmed is the midnight blue helmet, gold jersey and midnight blue pants against Western Michigan on October 24.
 
 **What are Toledo's football uniforms for 2026?**
 

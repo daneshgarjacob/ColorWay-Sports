@@ -2,7 +2,7 @@
 title: "PSG's 2026/27 Kits: The Best Wardrobe In Europe, Graded"
 category: "Soccer"
 date: "2026-08-06"
-updatedDate: "2026-11-24"
+updatedDate: "2026-11-28"
 excerpt: "PSG have the best wardrobe in Europe for 2026/27 and the kit of the season. Both jerseys graded, and why restraint won."
 gradient: "linear-gradient(135deg, #004170 0%, #0A1A2F 55%, #DA291C 120%)"
 cardStyle: words
@@ -47,7 +47,7 @@ The colours are right and the black at the sleeve tips is the small decision tha
 
 **Update, Nov. 24:** Paris Saint-Germain and Jordan Brand unveiled the 2026/27 third kit on **Monday, November 23**, and it went on sale the same day at the club's online store, PSG stores and Nike.
 
-In the club's own words, the shirt has "a subtle tie-dye effect in varying shades of green" across the whole body. Down the middle, a set of fine **green, red and purple vertical stripes** reworks the central Hechter stripe, and **yellow** picks out the lettering and numbering. PSG call it the third kit in a season-long run of reinterpretations of that stripe, after the home and away.
+The shirt is black, with what the club calls "a subtle tie-dye effect in varying shades of green" across the whole body. PSG first wore it on Wednesday, November 25, in a 2-2 Champions League draw with AS Roma at the Parc des Princes. The full story is here: [PSG Third Kit 2026-27: Release Date, First Game And Our Grade](/stories/psg-third-kit-2026-27). Down the middle, a set of fine **green, red and purple vertical stripes** reworks the central Hechter stripe, and **yellow** picks out the lettering and numbering. PSG call it the third kit in a season-long run of reinterpretations of that stripe, after the home and away.
 
 It launches with a 1990s-inspired Jordan lifestyle collection in black and green with the same red, purple and yellow accents, plus a red goalkeeper jersey and a graphic pre-match jersey. The club is marking the launch with a pop-up in Paris's 18th arrondissement on Wednesday, November 25, the night PSG host AS Roma in the Champions League.
 
@@ -87,7 +87,7 @@ See where every one of these shirts landed in [our full ranking of all 42 Europe
 
 **What are PSG's 2026/27 kits?**
 
-The home shirt is Old Royal blue with a bold central red Hechter stripe flanked by two white lines, running unbroken onto the back. The away is close to an inverted version of it with black at the sleeve tips. Both are made by Nike. The third kit, released November 23 under Jordan Brand, is a green tie-dye shirt with fine green, red and purple stripes down the centre and yellow lettering and numbering.
+The home shirt is Old Royal blue with a bold central red Hechter stripe flanked by two white lines, running unbroken onto the back. The away is close to an inverted version of it with black at the sleeve tips. Both are made by Nike. The third kit, released November 23 under Jordan Brand, is a black shirt with a faint green tie-dye, fine green, red and purple stripes down the centre and yellow lettering and numbering.
 
 **When was PSG's 2026/27 third kit released?**
 
@@ -95,7 +95,7 @@ Monday, November 23, 2026. Paris Saint-Germain and Jordan Brand unveiled it that
 
 **What does PSG's 2026/27 third kit look like?**
 
-Per the club, a subtle tie-dye effect in shades of green across the body, with a series of fine green, red and purple vertical stripes down the centre that reimagine the Hechter stripe, and yellow on the lettering and numbering.
+A black shirt with, per the club, a subtle tie-dye effect in shades of green across the body, with a series of fine green, red and purple vertical stripes down the centre that reimagine the Hechter stripe, and yellow on the lettering and numbering.
 
 **What grade do PSG's 2026/27 kits get?**
 

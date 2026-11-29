@@ -22,6 +22,8 @@ teams: ["ohio-state-buckeyes", "michigan-wolverines", "big-ten"]
 resurfaceOnUpdate: true
 ---
 
+**Final: Ohio State 45, Michigan 0.** Ohio State wore the silver helmet, scarlet jersey and gray pants, and Michigan wore the maize winged helmet, white jersey and white pants, both as the teams posted and as seen on the field. Scarlet against all white, the same pairing as 2024 in Columbus. Ohio State is not in the Big Ten Championship Game; the title game race is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
 **Ohio State is the home team for The Game, so the Buckeyes wear color and Michigan wears white.** Michigan visits Ohio Stadium on **Saturday, November 28, at noon Eastern on FOX**. Ohio State's home set this season is the **silver helmet with the scarlet jersey**, and Michigan wore white the last time it played in Columbus, in 2024. One part is still open. Ohio State has three alternates and has not put any of them on a date. The school says it names each game's uniform during that game's week, so this page gets updated the day Ohio State posts.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
@@ -50,7 +52,8 @@ resurfaceOnUpdate: true
 
 - **What is Ohio State wearing against Michigan?** Confirmed: silver helmet, scarlet jersey, gray pants. Ohio State posted it on Saturday morning and is wearing it on the field.
 - **What is Michigan wearing at Ohio State?** **Confirmed:** the maize winged helmet, white jersey and white pants, all white, posted by Michigan as "Saturday's Threads" on November 27.
-- **Is Ohio State wearing an alternate?** Not announced. Scarlet Rush, Sub Zero and Tunnel Vision all exist, and none has been assigned a game.
+- **Who won The Game?** Ohio State, 45-0.
+- **Did Ohio State wear an alternate?** No. Scarlet Rush, Sub Zero and Tunnel Vision all exist, and Ohio State wore the traditional silver helmet, scarlet jersey and gray pants.
 - **When is The Game?** Saturday, November 28, noon ET on FOX, at Ohio Stadium in Columbus.
 - **What did they wear last year?** In Ann Arbor in 2025, Michigan wore its "Big Game Blues," navy over navy, and Ohio State wore white. Ohio State won 27-9.
 

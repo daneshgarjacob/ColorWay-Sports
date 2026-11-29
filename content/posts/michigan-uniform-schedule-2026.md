@@ -3,7 +3,7 @@ title: "Michigan Uniform Schedule 2026: Every Jersey and When the Wolverines Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-28"
 excerpt: "What Michigan wears every game in 2026: the winged helmet, the navy home set, the white road set, and every date week by week."
 gradient: "linear-gradient(135deg, #00274C 0%, #0b3a6b 55%, #FFCB05 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Michigan's wardrobe is the least complicated in college football and that is entirely the point. This is the full Michigan 2026 uniform schedule: the navy home set, the white road set, the winged helmet that never comes off, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Michigan wore its posted **maize winged helmet, white jersey and white pants** at Ohio State and lost **45-0**. Ohio State wore the silver helmet, scarlet jersey and gray pants. The regular season is complete, and Michigan finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **Update, November 21:** Michigan wore the **winged helmet, navy jersey and maize pants** against UCLA, confirmed from game photos and the CBS broadcast, and won **18-16 in triple overtime**, handing the Bruins their first loss. UCLA wore the gold helmet, white jersey and gold pants.
 
@@ -83,7 +85,7 @@ The winged helmet is the whole identity, and it is worn with both sets, so the o
 
 **November 21 vs. UCLA.** Navy expected. **Worn: winged helmet, navy jersey, maize pants**, confirmed from game photos and the CBS broadcast. UCLA wore the gold helmet, white jersey and gold pants. **Final: Michigan 18, UCLA 16 (3OT).**
 
-**November 28 at Ohio State.** ★ Confirmed by Michigan ("Saturday's Threads," November 27): **maize winged helmet, white jersey, white pants**. The Game, in Columbus, in the same all-white look Michigan wore there in 2024. Full preview: [Ohio State vs. Michigan uniforms](/stories/ohio-state-michigan-the-game-uniforms-2026).
+**November 28 at Ohio State.** ★ Confirmed by Michigan ("Saturday's Threads," November 27): **maize winged helmet, white jersey, white pants**. The Game, in Columbus, in the same all-white look Michigan wore there in 2024. Full preview: [Ohio State vs. Michigan uniforms](/stories/ohio-state-michigan-the-game-uniforms-2026). **Final: Ohio State 45, Michigan 0.** Ohio State wore the silver helmet, scarlet jersey and gray pants.
 
 ## The Bottom Line
 
@@ -93,7 +95,7 @@ Michigan's wardrobe is still short, but 2026 has already bent it. The all-maize 
 
 **What jersey is Michigan wearing this week?**
 
-Michigan wore the winged helmet, navy jersey and maize pants against UCLA on Saturday, November 21, confirmed from game photos and the CBS broadcast, and won 18-16 in triple overtime. Next is The Game at Ohio State on November 28, in all white under the maize winged helmet, as Michigan posted on November 27. Michigan wears navy at home and white on the road in 2026. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Michigan wore the maize winged helmet, white jersey and white pants at Ohio State on Saturday, November 28, as it posted on November 27, and lost 45-0. Ohio State wore the silver helmet, scarlet jersey and gray pants. That was the regular season finale, and Michigan finishes 6-6, bowl eligible, with any bowl still to be decided. Michigan wore navy at home and white on the road in 2026.
 
 **What are Michigan's uniforms for 2026?**
 

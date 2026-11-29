@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 NC State used five different looks in its first five games: a red helmet over white and red at Virginia, full black camo for the home opener, a red helmet over white and white at Vanderbilt, then the white helmet and red jersey at home, over red pants against App State and white pants against Louisville. Against Wake Forest on October 10 it went back to the App State combination: white helmet, red jersey, red pants. This is the full NC State 2026 uniform schedule: the red home set, the white road set, the black alternate, the new Wolfpack Warriors camo uniform, every helmet in the rotation, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
+**Update, November 28:** NC State wore its posted **red helmet, white jersey and red pants** at North Carolina, confirmed from ESPN's game highlights, and lost **35-6**. North Carolina wore Carolina blue head to toe. That was the regular season finale.
+
 **Update, November 21:** NC State wore a **white helmet, white jersey and white pants** at Florida State, confirmed from the game broadcast, and won **28-10**. Florida State wore turquoise for the first time in a game.
 
 **Update, November 17:** Philip Rivers is NC State's new head coach, hired November 13 on a five-year deal and introduced November 16. In his first portrait as coach he holds a **white helmet with a red center stripe trimmed in black** and a red facemask. NC State hasn't announced it as a game helmet. Our take is in [NC State's new helmet stripe](/stories/nc-state-helmet-stripe-philip-rivers-head-coach-2026). Interim coach Todd Goebbel leads the team for the last two games.
@@ -78,7 +80,7 @@ adidas outfits NC State, and the Tuffy wolf head in the sailor cap is the helmet
 
 **November 21 at Florida State.** White expected. This is Florida State's Homecoming and Seminole Heritage game, and FSU has announced it will wear turquoise in a game for the first time. See [Florida State's turquoise uniforms](/stories/florida-state-turquoise-uniforms-seminole-heritage-2026). **Worn: white helmet, white jersey, white pants**, confirmed from the game broadcast. Florida State wore a gold helmet, turquoise jersey and turquoise pants. **Final: NC State 28, Florida State 10.**
 
-**November 28 at North Carolina.** **Confirmed: red helmet, white jersey, red pants**, from NC State's ["Uni combo for the rivalry"](https://x.com/PackFootball/status/2126074095603212369) post on November 26. The regular season finale at Kenan Stadium, with Carolina blue expected on the [North Carolina 2026 uniform schedule](/stories/north-carolina-uniform-schedule-2026).
+**November 28 at North Carolina.** **Confirmed: red helmet, white jersey, red pants**, from NC State's ["Uni combo for the rivalry"](https://x.com/PackFootball/status/2126074095603212369) post on November 26. The regular season finale at Kenan Stadium, with Carolina blue expected on the [North Carolina 2026 uniform schedule](/stories/north-carolina-uniform-schedule-2026). **Worn: red helmet, white jersey, red pants**, as posted, confirmed from ESPN's game highlights. North Carolina wore Carolina blue head to toe. **Final: North Carolina 35, NC State 6.**
 
 ## The Bottom Line
 
@@ -88,7 +90,7 @@ NC State has already shown its range: a traditional road look with a quieter Tuf
 
 **What is NC State wearing this week?**
 
-NC State wore a white helmet, white jersey and white pants at Florida State on Saturday, November 21, confirmed from the game broadcast, and won 28-10. Next is the regular season finale at North Carolina on November 28, where NC State is confirmed in the red helmet, white jersey and red pants. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+NC State wore a red helmet, white jersey and red pants at North Carolina on Saturday, November 28, the combination it posted on November 26, confirmed from ESPN's game highlights, and lost 35-6. North Carolina wore Carolina blue head to toe. That was the regular season finale. The week-by-week grid above lists every game and what was worn.
 
 **What are NC State's football uniforms for 2026?**
 

@@ -3,7 +3,7 @@ title: "Buffalo Uniform Schedule 2026: Every Jersey and When the Bulls Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-15"
+updatedDate: "2026-11-28"
 excerpt: "What Buffalo wears every game in 2026: the blue home jersey, the white road set, the black alternate, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #005BBB 0%, #1a7ad8 55%, #101820 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Buffalo has three helmets, four jersey colors and no fear of mixing them, which makes the Bulls one of the harder MAC programs to predict week to week. This is the full Buffalo 2026 uniform schedule: the blue home jersey, the white road set, the black alternate, the graphite jersey sitting in the back of the closet, and a week-by-week outlook for all twelve games, including three weeknight kickoffs in November. We update this page as each combination is confirmed.
+
+**Update, November 28:** Buffalo beat Akron **17-9** on Black Friday to clinch its first MAC Championship Game trip since 2020. Next is **Toledo** on Saturday, December 5, at Ford Field, noon Eastern on ESPN, with Buffalo as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, October 24:** Buffalo wore **all black: the black helmet with the blue bull, a black jersey with blue numbers and black pants** against Bowling Green on Saturday, confirmed from Buffalo's game photos, and won 31-24 on Senior Day. **Final: Buffalo 31, Bowling Green 24.**
 
@@ -77,7 +79,9 @@ Buffalo announces the combination each week with a post the program calls Thread
 
 **November 18 vs. Central Michigan.** Blue expected. Wednesday night at home for the game Buffalo markets as the MACtion Meat Raffle, which is the most Western New York promotion on the 2026 calendar and a natural spot for the black set.
 
-**November 27 at Akron.** White expected. Noon on Black Friday in Akron to close the regular season.
+**November 27 at Akron.** White expected. Noon on Black Friday in Akron to close the regular season. **Final: Buffalo 17, Akron 9**, clinching Buffalo's first MAC Championship Game trip since 2020, per the MAC. We have not checked the game photos for the uniforms yet.
+
+**December 5 vs. Toledo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so UB blue is expected. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 Buffalo put the whole thing out in March, and the six weeknight and Friday dates were baked in from the start.
 
@@ -97,7 +101,7 @@ In the games we have logged, Buffalo has used at least three helmets, three jers
 
 **What jersey is Buffalo wearing this week?**
 
-Buffalo beat Ball State 28-7 on Wednesday, November 11, and played Central Michigan at home on Wednesday, November 18; we have not logged either uniform yet. The last look we have on record is all black: the black helmet with the blue bull, a black jersey with blue numbers and black pants against Bowling Green on Saturday, October 24, confirmed from Buffalo's game photos, in a 31-24 win on Senior Day. Next is Akron on the road on Friday, November 27, where white is expected. Earlier this season, Buffalo wore all white, white helmet, white jersey and white pants, at Toledo on Saturday, October 10, confirmed from the broadcast, and won 23-8 to move to 3-3. The week before, the Bulls wore the black helmet with the blue bull, a black jersey with blue numbers and white pants in a 20-17 loss to Western Michigan. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+Buffalo beat Akron 17-9 on Friday, November 27, to clinch a spot in the MAC Championship Game, its first since 2020. Next is Toledo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN. Buffalo is the designated home team, so blue is expected. The last look we have confirmed is all black against Bowling Green on October 24.
 
 **What are Buffalo's football uniforms for 2026?**
 

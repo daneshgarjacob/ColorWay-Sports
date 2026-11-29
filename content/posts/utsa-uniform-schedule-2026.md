@@ -3,7 +3,7 @@ title: "UTSA Uniform Schedule 2026: Every Jersey and When the Roadrunners Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-30"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-28"
 excerpt: "What UTSA wears every game in 2026: navy at the Alamodome, white on the road, the Fiesta helmet and the full week-by-week Roadrunners uniform schedule."
 gradient: "linear-gradient(135deg, #0C2340 0%, #13294b 55%, #F15A22 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 UTSA put up 59 points in a helmet covered in Fiesta confetti in the fourth game of the season, then took the navy helmet on the road to win the American Conference opener at Rice. This is the full UTSA 2026 uniform schedule: the navy home set, the white road set, the white helmet the Roadrunners took on their first two road trips, the Hispanic Heritage helmet, every game played so far and the expected look for the rest of the year. We update this page as each combination is confirmed.
+
+**Update, November 28:** UTSA beat Tulsa **28-22** at the Alamodome on Friday, November 27, to clinch its first American championship game appearance and the right to host it. Next is the **American Championship Game** on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, against an opponent decided tonight. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** UTSA wore a **white helmet, white jersey and white pants** at UAB, confirmed from the game broadcast, and won **19-17**. UAB wore a gold helmet, green jersey and green pants.
 
@@ -78,7 +80,9 @@ The piece that got national attention this season is the helmet UTSA wore for it
 
 **November 21 at UAB.** White expected. Protective Stadium in Birmingham, kickoff time still to be set. **Worn: white helmet, white jersey and white pants**, confirmed from the game broadcast. UAB wore a gold helmet, green jersey and green pants. **Final: UTSA 19, UAB 17.**
 
-**November 27 or 28 vs. Tulsa.** Navy expected. Senior Day, with the exact date still to be set by the conference. More on our [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026).
+**November 27 or 28 vs. Tulsa.** Navy expected. Senior Day, with the exact date still to be set by the conference. More on our [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026). Played Friday, November 27. **Final: UTSA 28, Tulsa 22**, clinching UTSA's first American championship game appearance and the right to host it. We have not checked the game photos for the uniforms yet.
+
+**December 5 vs. a team to be decided, American Championship Game**, the Alamodome, 8 p.m. Eastern on ABC. UTSA hosts; the opponent comes out of tonight's games, with North Texas and East Carolina the two teams in front. Navy expected at home. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## Will the Fiesta Helmet Come Back?
 
@@ -92,7 +96,7 @@ UTSA wore five different combinations in its first five games, plus one genuinel
 
 **What jersey is UTSA wearing this week?**
 
-UTSA wore a white helmet, white jersey and white pants at UAB on Saturday, November 21, confirmed from the game broadcast, and won 19-17. Next is Tulsa at home on November 27 or 28, Senior Day, where navy is expected. Earlier this season, the team confirmed its Salute to Service helmet, a white shell with a stars and stripes center stripe and "San Antonio" on the back, with a navy jersey and navy pants, for Navy at the Alamodome on October 17, and UTSA wore the Lights Out black, a silver helmet with a black jersey and black pants, in a 31-24 win over South Florida on Thursday, October 8. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+UTSA beat Tulsa 28-22 at the Alamodome on Friday, November 27, to clinch a spot in the American Championship Game and the right to host it. Next is that title game on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, where navy is expected. The opponent is decided by tonight's games. The last look we have confirmed is the white helmet, white jersey and white pants in a 19-17 win at UAB on November 21.
 
 **What helmet did UTSA wear for the Hispanic Heritage game?**
 

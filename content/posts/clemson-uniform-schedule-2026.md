@@ -3,7 +3,7 @@ title: "Clemson Uniform Schedule 2026: Every Jersey and When the Tigers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-15"
+updatedDate: "2026-11-28"
 excerpt: "What Clemson wears every game in 2026, starting with orange in Baton Rouge on opening night, week by week."
 gradient: "linear-gradient(135deg, #F56600 0%, #b84a00 55%, #522D80 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Clemson opens the season in Baton Rouge, and because of who they are playing, they open it in orange. This is the full Clemson 2026 uniform schedule: the orange home set, the white road set, the tiger paw, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, November 28:** Clemson wore **orange head to toe**, helmet, jersey and pants, against South Carolina, confirmed from ESPN's game highlights, and won the Palmetto Bowl **21-17**. South Carolina wore a black helmet, white jersey and white pants. The regular season is complete at 8-4; Clemson's bowl game is still to be set.
 
 **Update, November 14:** Clemson wore the **orange helmet, orange jersey and white pants** against Georgia Tech, confirmed from the game broadcast, and lost **20-6**.
 
@@ -70,7 +72,7 @@ The tiger paw is the detail worth knowing. It has been on the helmet since 1970,
 
 **Friday, November 20 at Duke.** White expected.
 
-**November 28 vs. South Carolina.** Orange expected. South Carolina, the rivalry game, at home in orange.
+**November 28 vs. South Carolina.** Orange expected. South Carolina, the rivalry game, at home in orange. **Worn: orange helmet, orange jersey, orange pants**, confirmed from ESPN's game highlights. South Carolina wore a black helmet, white jersey and white pants. **Final: Clemson 21, South Carolina 17.**
 
 ## The Bottom Line
 
@@ -80,7 +82,7 @@ Orange at home, white on the road, the paw on the helmet either way. The first d
 
 **What jersey is Clemson wearing this week?**
 
-Clemson wore the orange helmet, orange jersey and white pants against Georgia Tech at Memorial Stadium on Saturday, November 14, confirmed from the game broadcast, and lost 20-6. Next is Duke on the road on Friday, November 20, where white is expected. Clemson wears orange at home and white on the road in 2026, unless the home team picks white, as LSU did in the opener. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Clemson wore the orange helmet, orange jersey and orange pants against South Carolina on Saturday, November 28, confirmed from ESPN's game highlights, and won 21-17. South Carolina wore a black helmet, white jersey and white pants. That was the regular season finale, so Clemson's next game is a bowl game that has not been set yet. Clemson wore orange at home and white on the road in 2026.
 
 **What are Clemson's uniforms for 2026?**
 

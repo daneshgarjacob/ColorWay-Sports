@@ -2,7 +2,7 @@
 title: "Commanders Uniform & Jersey Schedule 2026: Hail Raiser Dates"
 category: NFL
 date: "2026-07-16"
-updatedDate: "2026-11-23"
+updatedDate: "2026-11-28"
 excerpt: "Commanders uniform schedule 2026: white is the new primary, burgundy nine times, the black Hail Raiser alternate twice. Every Washington jersey, week by week."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["washington-commanders"]
 ---
 
 The Washington Commanders just released their full 2026 uniform schedule, and it comes with a real headline: the white jersey is now the primary. After appearing only three times as an alternate in 2025, the whites take over as the team's most-worn look, the burgundy jersey settles in as the nine-game heritage set, and the all-black "Hail Raiser" alternate makes two appearances, both at home. Here is every Commanders jersey and uniform for 2026, mapped week by week, plus the one wrinkle the schedule leaves open on purpose.
+
+**Update, November 28: what the Commanders wear this week.** Washington plays at the **Arizona Cardinals on Sunday, November 29 at 4:25 p.m. ET on FOX**, and the team's [Week 12 Uniform Combo post](https://x.com/Commanders/status/2126678246267986200) this morning confirms the **burgundy helmet, white jersey, burgundy pants and white socks**. The Cardinals wear all black. It is Washington's first game since the Hail Raiser debut, a 22-20 Monday night win over Cincinnati. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 **Update, November 21:** Washington revealed its Monday Night Football field for the Hail Raiser debut against the Bengals: a giant black helmet outlined in white, with the Spear W in burgundy and gold, painted on the grass. [The field, frame by frame](/stories/commanders-monday-night-football-field-hail-raiser-helmet-bengals-2026).
 
@@ -42,7 +44,7 @@ Here is the entire season at a glance. Burgundy is the heritage jersey, white is
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 9</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Rams</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy · Gold Pants</div></div>
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">at Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Burgundy</div></div>
   <div style="background: #111111; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Bengals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Hail Raiser · Black Pants</div></div>
-  <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Cardinals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Cardinals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Burgundy Pants</div></div>
   <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Titans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Burgundy</div></div>
   <div style="background: #111111; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Hail Raiser</div></div>
@@ -96,11 +98,11 @@ How does every one of these jerseys stack up? See our [Commanders jerseys 2026 r
 
 **What jersey are the Commanders wearing today?**
 
-Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in white, as the team scheduled. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in the burgundy helmet, white jersey and burgundy pants, confirmed by the team on November 28. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What jerseys are the Commanders wearing this week?**
 
-Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in white, as the team scheduled. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in the burgundy helmet, white jersey and burgundy pants, confirmed by the team on November 28. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What uniform did the Commanders wear last week?**
 
@@ -108,7 +110,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Commanders wearing next week?**
 
-White at Arizona in Week 12 on Sunday, November 29, as the team scheduled, after the Hail Raiser's 22-20 debut win over the Bengals on Monday night. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
+White at Arizona in Week 12 on Sunday, November 29, with the burgundy helmet and burgundy pants, as the team confirmed on November 28, after the Hail Raiser's 22-20 debut win over the Bengals on Monday night. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
 
 **What jerseys do the Commanders have in 2026?**
 

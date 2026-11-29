@@ -3,7 +3,7 @@ title: "Louisville Uniform Schedule 2026: Every Jersey and When the Cardinals We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-28"
 excerpt: "Louisville's 2026 uniform schedule: red home jerseys, white road uniforms, the Salute to Service helmet, and the black For The Ville alternate for Stanford."
 gradient: "linear-gradient(135deg, #AD0000 0%, #7a0000 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Louisville wears a red jersey at home, white on the road, and has one announced 2026 alternate: the all-black For The Ville uniform, announced for Stanford on October 31. This is the full Louisville 2026 uniform schedule: the all-white set from the Nashville opener against Ole Miss, the red jersey and Salute to Service helmet from the Villanova game, and a week-by-week outlook for all twelve games, and the black helmet, red jersey and black pants Louisville wore in a 42-10 Senior Day win over Pittsburgh on November 21. We update this page as each combination is confirmed.
+
+**Update, November 28:** Louisville wore the color rush **red helmet, red jersey and red pants** at Kentucky, confirmed from ESPN's game highlights, and lost **24-21** on a 50-yard field goal on the final play. Kentucky wore all blue. The regular season is complete; Louisville's bowl game is still to be set.
 
 **Update, November 21:** Louisville wore a **black helmet, red jersey and black pants** against Pittsburgh on Senior Day, confirmed from the game broadcast, and won **42-10**. Pitt wore a white helmet, white jersey and royal pants.
 
@@ -85,7 +87,7 @@ The Wolfpack side is on the [NC State 2026 uniform schedule](/stories/nc-state-u
 
 **November 21 vs. Pittsburgh.** Red expected. Senior Day and the final home game. **Worn: black helmet, red jersey, black pants**, confirmed from the game broadcast. Pitt wore a white helmet, white jersey and royal pants. **Final: Louisville 42, Pitt 10.**
 
-**November 28 at Kentucky.** ★ A **color rush**, per Kentucky Football's November 27 preview: Louisville in a **red helmet, red jersey and red pants**, Kentucky in all blue, the first time Louisville wears red in a true road game this season. Every detail: [Kentucky vs. Louisville color rush uniforms](/stories/kentucky-louisville-color-rush-governors-cup-uniforms-2026). The Wildcats' side is on the [Kentucky 2026 uniform schedule](/stories/kentucky-uniform-schedule-2026).
+**November 28 at Kentucky.** ★ A **color rush**, per Kentucky Football's November 27 preview: Louisville in a **red helmet, red jersey and red pants**, Kentucky in all blue, the first time Louisville wears red in a true road game this season. Every detail: [Kentucky vs. Louisville color rush uniforms](/stories/kentucky-louisville-color-rush-governors-cup-uniforms-2026). The Wildcats' side is on the [Kentucky 2026 uniform schedule](/stories/kentucky-uniform-schedule-2026). **Worn: red helmet, red jersey, red pants**, confirmed from ESPN's game highlights, with Kentucky in all blue. **Final: Kentucky 24, Louisville 21**, on a Kentucky field goal on the final play.
 
 ## The Bottom Line
 
@@ -97,7 +99,7 @@ Read more: [Kentucky vs. Louisville color rush uniforms for the 2026 Governor's 
 
 **What jersey is Louisville wearing this week?**
 
-Louisville wore a black helmet, red jersey and black pants against Pittsburgh on Saturday, November 21, Senior Day and the final home game, confirmed from the game broadcast, and won 42-10. The week before, the Cardinals wore a red helmet, white jersey and red pants in a 16-14 win at North Carolina. Next is the Governor's Cup at Kentucky on November 28, a color rush game: Louisville in a red helmet, red jersey and red pants, Kentucky in all blue, per Kentucky's November 27 preview. The grid above lists every game with the expected uniform.
+Louisville wore the color rush set at Kentucky on Saturday, November 28, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and lost 24-21 on a 50-yard field goal on the final play. Kentucky wore all blue. That was the regular season finale, so Louisville's next game is a bowl game that has not been set yet. The grid above lists every game with what was worn.
 
 **What are Louisville's football uniforms for 2026?**
 

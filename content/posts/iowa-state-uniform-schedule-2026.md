@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Iowa State wears a cardinal jersey with white pants at Jack Trice Stadium and a white jersey with white pants on the road, both under the cardinal Cyclones script helmet. That covered the first three games of 2026: cardinal over white in the 38-10 opener against Southeast Missouri, all white under the cardinal lid in the 16-13 loss at Iowa, and cardinal over white again in the 55-7 win over Bowling Green. Since then Iowa State has worn the all white Whiteout against Utah and all cardinal for Homecoming against West Virginia. This is the full Iowa State 2026 uniform schedule, with every jersey and a week-by-week outlook for all twelve games in Jimmy Rogers' first season. We update this page as each combination is confirmed.
 
+**Update, November 28:** Iowa State wore **all cardinal**, the cardinal Cyclones script helmet, cardinal jersey and cardinal pants, against Kansas State, confirmed from the team's in-game photos, and won **38-20**. Kansas State wore the silver helmet, white jersey and silver pants. The regular season is complete, and Iowa State finishes 6-6, bowl eligible, with any bowl still to be decided.
+
 **Update, November 20:** Iowa State wore the **cardinal Cyclones script helmet, white jersey and cardinal pants** at UCF, confirmed from the game broadcast, and lost **48-17**. UCF wore Knights Script Mode, all black with the gold Knights script on the helmet.
 
 **Update, November 19:** Iowa State posted its "bounce house threads" for Friday night at UCF: the **cardinal Cyclones script helmet** with a white facemask and a white and gold center stripe, and the **white jersey** with IOWA STATE across the chest in cardinal. The team's video does not show the pants.
@@ -94,7 +96,7 @@ The current closet comes from the Nike redesign of 2024, which gave Iowa State f
 
 More: [UCF schedule](/stories/ucf-uniform-schedule-2026) and the [Week 12 college uniform guide](/stories/college-football-week-12-uniforms-2026).
 
-**November 28 vs. Kansas State.** **Confirmed: cardinal jersey and cardinal pants**, from the opening of Iowa State's ["week 12 threads"](https://x.com/CycloneFB/status/2125675492518896078) video on November 25 (the helmet is not in the frame we saw). Farmageddon closes the regular season at Jack Trice Stadium, a rematch of the game that opened 2025 in Dublin. Kansas State is expected in white on the [Kansas State 2026 uniform schedule](/stories/kansas-state-uniform-schedule-2026), and the last home game of the season.
+**November 28 vs. Kansas State.** **Confirmed: cardinal jersey and cardinal pants**, from the opening of Iowa State's ["week 12 threads"](https://x.com/CycloneFB/status/2125675492518896078) video on November 25 (the helmet is not in the frame we saw). Farmageddon closes the regular season at Jack Trice Stadium, a rematch of the game that opened 2025 in Dublin. Kansas State is expected in white on the [Kansas State 2026 uniform schedule](/stories/kansas-state-uniform-schedule-2026), and the last home game of the season. **Worn: cardinal Cyclones script helmet, cardinal jersey, cardinal pants**, all cardinal, confirmed from Iowa State's in-game photos. Kansas State wore the silver helmet, white jersey and silver pants. **Final: Iowa State 38, Kansas State 20.**
 
 ## The Bottom Line
 
@@ -104,7 +106,7 @@ Through the first three games, Iowa State wore a cardinal helmet every week and 
 
 **What jersey is Iowa State wearing this week?**
 
-Iowa State wore the cardinal Cyclones script helmet, a white jersey and cardinal pants at UCF on Friday, November 20, confirmed from the game broadcast, and lost 48-17. UCF wore Knights Script Mode: black helmet with the gold Knights script, black jersey, black pants. Next is Kansas State at home on November 28 for Farmageddon, where Iowa State is confirmed in a cardinal jersey and cardinal pants. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Iowa State wore all cardinal against Kansas State on Saturday, November 28, the cardinal Cyclones script helmet, cardinal jersey and cardinal pants, confirmed from the team's in-game photos, and won 38-20 in Farmageddon. Kansas State wore the silver helmet, white jersey and silver pants. That was the regular season finale; Iowa State finishes 6-6, bowl eligible, with any bowl still to be decided.
 
 **What are Iowa State's football uniforms for 2026?**
 

@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 USC opened in Week 0, which put the Trojans on the field before almost everybody, and through ten games the Trojans are 7-3. This is the full USC 2026 uniform schedule: the cardinal home set, the white road set, gold pants with both, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
+**Update, November 28:** USC wore the **cardinal helmet, cardinal jersey and gold pants** at UCLA, as posted, and won the Victory Bell **45-10**. UCLA wore the gold helmet, blue jersey and gold pants. The regular season is complete at 9-3; USC's bowl game is still to be set.
+
 **Update, November 21:** USC wore a **cardinal helmet, cardinal jersey and gold pants** against Maryland at the Coliseum, confirmed from the game broadcast, and won **35-21**. Maryland wore its all-white Script Shift set. **Update, November 28:** USC is in the **cardinal helmet, cardinal jersey and gold pants** at UCLA, confirmed from the team's pregame posts.
 
 **Update, November 14:** USC wore a **cardinal helmet, white jersey and gold pants** at Indiana, confirmed from the game broadcast, and lost **27-13**.
@@ -75,7 +77,7 @@ USC's uniform is a two-item wardrobe and has been for decades. The gold pants st
 
 **November 21 vs. Maryland.** Cardinal expected. **Worn: cardinal helmet, cardinal jersey, gold pants**, confirmed from the game broadcast. Maryland wore its all-white Script Shift uniforms. **Final: USC 35, Maryland 21.**
 
-**November 28 at UCLA.** Cardinal expected. ★ **Worn: cardinal helmet, cardinal jersey, gold pants**, confirmed from USC's own ["classic cardinal"](https://x.com/uscfb/status/2126771246042079443) post and pregame photos. UCLA wore the gold helmet, blue jersey and gold pants. With both teams ranked and both in color, it is our matchup of the day: **A+**. The crosstown game is the one date where both teams wear their home colors, a tradition the NCAA has allowed since 2008, so it is USC cardinal against UCLA blue at the Rose Bowl.
+**November 28 at UCLA.** Cardinal expected. ★ **Worn: cardinal helmet, cardinal jersey, gold pants**, confirmed from USC's own ["classic cardinal"](https://x.com/uscfb/status/2126771246042079443) post and pregame photos. UCLA wore the gold helmet, blue jersey and gold pants. With both teams ranked and both in color, it is our matchup of the day: **A+**. The crosstown game is the one date where both teams wear their home colors, a tradition the NCAA has allowed since 2008, so it is USC cardinal against UCLA blue at the Rose Bowl. **Final: USC 45, UCLA 10.**
 
 ## The Bottom Line
 
@@ -85,7 +87,7 @@ Cardinal at home, white on the road, gold pants always. USC has one of the three
 
 **What jersey is USC wearing this week?**
 
-USC wore the cardinal helmet, cardinal jersey and gold pants against Maryland at the Coliseum on Saturday, November 21, confirmed from the game broadcast, and won 35-21. At UCLA on November 28, USC is wearing the same cardinal helmet, cardinal jersey and gold pants, confirmed from the team's pregame posts. USC wears cardinal at home and white on the road in 2026. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+USC wore the cardinal helmet, cardinal jersey and gold pants at UCLA on Saturday, November 28, as it posted before the game, and won 45-10. UCLA wore the gold helmet, blue jersey and gold pants, with both teams in color as they have been allowed since 2008. That was the regular season finale, so USC's next game is a bowl game that has not been set yet.
 
 **What are USC's uniforms for 2026?**
 

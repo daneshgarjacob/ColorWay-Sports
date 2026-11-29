@@ -3,7 +3,7 @@ title: "Duke Uniform Schedule 2026: Every Jersey and When the Blue Devils Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-15"
+updatedDate: "2026-11-28"
 excerpt: "Duke uniform schedule 2026: blue home jerseys, the all-white road set, the Gothic Duke helmet, black alternates, and every Blue Devils game's jersey week by week."
 gradient: "linear-gradient(135deg, #012169 0%, #00539B 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Duke keeps its jerseys simple and plays with its helmets. The blue home jersey and the white road jersey do most of the work, and the variety comes from the shell: a block D one week, Gothic Duke lettering the next, black when the night calls for it. This is the full Duke 2026 uniform schedule: the blue home set, the white road set, the black alternate, every helmet in the rotation, and a week-by-week outlook for all twelve games. Two games in, the defending ACC champions have worn two different helmets, and we update this page as each combination is confirmed.
+
+**Update, November 28:** Duke wore a **blue helmet, white jersey and white pants** at Wake Forest, confirmed from ESPN's game highlights, and lost **31-7**. The regular season is complete at 7-5; Duke's bowl game is still to be set.
 
 **Update, November 14:** Duke wore a **white helmet, white jersey and royal blue pants** at Miami, confirmed from the game broadcast, and lost **36-25**.
 
@@ -70,7 +72,7 @@ Nike outfits Duke, and the base jerseys have barely moved in years. The helmet i
 
 **November 20 vs. Clemson.** Blue expected. The final home game, a Friday night kickoff at 7:30 p.m. Eastern on ESPN, with Clemson in white. ESPN files this game under November 21 because its feed runs on UTC, but it is a Friday, November 20 game. See the [Clemson 2026 uniform schedule](/stories/clemson-uniform-schedule-2026) for the Tigers' side.
 
-**November 28 at Wake Forest.** White expected. The regular season finale in Winston-Salem.
+**November 28 at Wake Forest.** White expected. The regular season finale in Winston-Salem. **Worn: blue helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Wake Forest wore the chrome gold helmet, a black jersey with camouflage trim and black pants. **Final: Wake Forest 31, Duke 7.**
 
 ## The Bottom Line
 
@@ -80,7 +82,7 @@ Duke's jersey pattern is about as predictable as it gets: blue at home, all whit
 
 **What is Duke wearing this week?**
 
-Duke wore a white helmet, white jersey and royal blue pants at Miami on Saturday, November 14, confirmed from the game broadcast, and lost 36-25. Next is Clemson at Wallace Wade Stadium on Friday, November 20, the final home game, where blue is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Duke wore a blue helmet, white jersey and white pants at Wake Forest on Saturday, November 28, confirmed from ESPN's game highlights, and lost 31-7. Wake Forest wore the chrome gold helmet, a black jersey with camouflage trim and black pants. That was the regular season finale, so Duke's next game is a bowl game that has not been set yet.
 
 **What are Duke's football uniforms for 2026?**
 
