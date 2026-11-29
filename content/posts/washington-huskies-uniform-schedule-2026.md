@@ -3,7 +3,7 @@ title: "Washington Huskies Uniform Schedule 2026: Every Jersey and When the Husk
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-26"
+updatedDate: "2026-11-29"
 excerpt: "Washington Huskies uniform schedule 2026: every jersey and uniform week by week, from purple home and white road to the new all-black Dawgs alternate."
 gradient: "linear-gradient(135deg, #4B2E83 0%, #3a2366 55%, #B7A57A 130%)"
 cardStyle: words
@@ -12,6 +12,8 @@ league: "college"
 teams: ["washington-huskies", "big-ten"]
 resurfaceOnUpdate: true
 ---
+
+**Update, November 28:** Washington wore a **gold helmet, white jersey and white pants** at Oregon, confirmed from Oregon's in-game photos, and won **33-27 in two overtimes**. Oregon wore the chrome helmet, apple green jersey and apple green pants. The regular season is complete; Washington's bowl game is still to be set.
 
 **Update, November 21:** Washington wore its **"Husky Heritage"** look against Indiana, a **gold helmet with a purple and white center stripe**, a **purple jersey with white numbers** and **gold pants**, as posted by the team on November 18 and confirmed from the team's game photos, and upset the defending national champion **27-24 in overtime** on a Tyler Robles field goal. Indiana wore a crimson helmet, white jersey and white pants.
 
@@ -83,7 +85,7 @@ See the [USC 2026 uniform schedule](/stories/usc-uniform-schedule-2026) for the 
 
 **November 21 vs. Indiana.** ★ Confirmed by Washington: **"Husky Heritage," a gold helmet with a purple and white center stripe and DAWGS on the front bumper, purple jersey with white numbers, gold pants**, posted November 18 as the "Game 11 Uniform." Salute to Service and Senior Day against the defending national champion, at 12:30 p.m. Pacific on Peacock. Last season Washington wore a one-off Honor and Support camouflage set for its Salute to Service game against Purdue. This year it is the standard purple and gold. Worn as posted, confirmed from Washington's game photos. Indiana wore a crimson helmet, white jersey and white pants. **Final: Washington 27, Indiana 24 (OT).**
 
-**November 28 at Oregon.** Confirmed: all white, from the team's "Game 12 Threads" post. The regular season ends at Autzen Stadium, where Oregon is in apple green with a chrome helmet ([Oregon's Game 12 uniform for Washington, piece by piece](/stories/oregon-crystal-apple-uniforms-washington-2026)). Our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026) tracks the Ducks.
+**November 28 at Oregon.** Confirmed: all white, from the team's "Game 12 Threads" post. The regular season ends at Autzen Stadium, where Oregon is in apple green with a chrome helmet ([Oregon's Game 12 uniform for Washington, piece by piece](/stories/oregon-crystal-apple-uniforms-washington-2026)). Our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026) tracks the Ducks. **Worn: gold helmet, white jersey, white pants**, confirmed from Oregon's in-game photos; the helmet was gold, so it was not all white top to bottom. Oregon wore the chrome helmet, apple green jersey and apple green pants. **Final: Washington 33, Oregon 27, in two overtimes.**
 
 ## The Bottom Line
 
@@ -93,7 +95,7 @@ Six games in, Washington has stayed close to the base set, with one big exceptio
 
 **What jersey is Washington wearing this week?**
 
-Washington wore its Husky Heritage look against Indiana at Husky Stadium on Saturday, November 21: gold helmet, purple jersey and gold pants, as posted by the team on November 18 and confirmed from its game photos. It won 27-24 in overtime. Next is the regular season finale at Oregon on November 28, in all white, as the team has posted.
+Washington wore a gold helmet, white jersey and white pants at Oregon on Saturday, November 28, confirmed from Oregon's in-game photos, and won 33-27 in two overtimes. Oregon wore its chrome helmet, apple green jersey and apple green pants. That was the regular season finale, so Washington's next game is a bowl game that has not been set yet.
 
 **What are Washington's football uniforms for 2026?**
 

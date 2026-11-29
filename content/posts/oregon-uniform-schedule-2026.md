@@ -3,7 +3,7 @@ title: "Oregon Uniform Schedule 2026: Every Combination and When the Ducks Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-29"
 excerpt: "What Oregon wears every game in 2026, starting with the confirmed yellow-green-yellow opener against Boise State. The most unpredictable closet in college football, tracked week by week."
 gradient: "linear-gradient(135deg, #154733 0%, #0a2c1f 55%, #FEE123 130%)"
 cardStyle: words
@@ -12,6 +12,8 @@ league: "college"
 teams: ["oregon-ducks", "big-ten"]
 resurfaceOnUpdate: true
 ---
+
+**Update, November 28:** Oregon wore its posted Game 12 look against Washington, a **chrome helmet with apple green wings, apple green jersey with yellow numbers and apple green pants**, with a **plain silver facemask: no gold chain facemask appeared in the game**, from Oregon's own in-game photos. Washington won **33-27 in two overtimes**, wearing a gold helmet, white jersey and white pants. The loss kept Oregon out of the Big Ten Championship Game; its bowl or playoff destination is still to be set.
 
 **Update, November 20:** Oregon wore its posted combo at Michigan State, a **yellow helmet with green wings, a white jersey and yellow pants**, confirmed from the team's game photos, and won **45-7**. Michigan State wore a black helmet, black jersey and black pants for Senior Day. [Every detail and the history](/stories/oregon-goldfinger-yellow-white-yellow-uniforms-michigan-state-2026).
 
@@ -98,7 +100,7 @@ The season opened with three combinations. **Yellow helmet, green jersey, yellow
 
 **Friday, November 20 at Michigan State.** ★ Confirmed by Oregon: **yellow helmet with green wings, white jersey with green numbers trimmed in yellow, yellow pants**, posted November 18 as the "Game 11 uniform combo." It is the first time the yellow pants have been out since the Boise State opener. An 8 p.m. Eastern Friday night kickoff in East Lansing on FOX. [Every detail and the history](/stories/oregon-goldfinger-yellow-white-yellow-uniforms-michigan-state-2026). Worn as posted, confirmed from the team's game photos. Michigan State wore a black helmet, black jersey and black pants. **Final: Oregon 45, Michigan State 7.**
 
-**November 28 vs. Washington.** Confirmed by the team on November 25: silver chrome helmet with apple green wings, apple green jersey with yellow numbers, apple green pants. [Oregon's Game 12 uniform for Washington, piece by piece](/stories/oregon-crystal-apple-uniforms-washington-2026). The viral gold chain facemask photos are from Oregon's cleat post, not the posted uniform: [is Oregon wearing gold chain facemasks?](/stories/is-oregon-wearing-gold-chain-facemasks-washington-2026)
+**November 28 vs. Washington.** Confirmed by the team on November 25: silver chrome helmet with apple green wings, apple green jersey with yellow numbers, apple green pants. [Oregon's Game 12 uniform for Washington, piece by piece](/stories/oregon-crystal-apple-uniforms-washington-2026). The viral gold chain facemask photos are from Oregon's cleat post, not the posted uniform: [is Oregon wearing gold chain facemasks?](/stories/is-oregon-wearing-gold-chain-facemasks-washington-2026) **Worn: as posted**, with a plain silver facemask and no gold chain, confirmed from Oregon's own in-game photos. Washington wore a gold helmet, white jersey and white pants. **Final: Washington 33, Oregon 27, in two overtimes**, which kept Oregon out of the Big Ten Championship Game.
 
 ## The Bottom Line
 
@@ -108,7 +110,7 @@ Everywhere else in this series the question is which of two jerseys comes out. A
 
 **What jersey is Oregon wearing this week?**
 
-Oregon wore a yellow helmet with green wings, a white jersey and yellow pants at Michigan State on Friday, November 20, the "Game 11 uniform combo" confirmed from the team's game photos, and won 45-7. Next is Washington at Autzen on November 28, and Oregon has posted the look: a chrome helmet with apple green wings over an apple green jersey and pants ([Oregon's Game 12 uniform for Washington, piece by piece](/stories/oregon-crystal-apple-uniforms-washington-2026)). The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed. Every other top game this Saturday is in our [College Football Week 7 Uniforms 2026](/stories/college-football-week-7-uniforms-2026) guide.
+Oregon wore the chrome helmet with apple green wings, an apple green jersey with yellow numbers and apple green pants against Washington on Saturday, November 28, the Game 12 combination it posted on November 25, with a plain silver facemask. No gold chain facemask appeared in the game. Washington won 33-27 in two overtimes, and Oregon's next game is a bowl or playoff game that has not been set yet.
 
 **What are Oregon's uniforms for 2026?**
 

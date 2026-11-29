@@ -3,18 +3,18 @@ title: "College Football Conference Championship Uniforms 2026: What Every Team 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-28"
-updatedDate: "2026-11-28"
-excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, the Big Ten title race, and what every team is expected to wear in all ten title games on December 4 and 5."
+updatedDate: "2026-11-29"
+excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team is expected to wear in all ten title games on December 4 and 5."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 cardStyle: words
 kicker: "Championship Week"
 league: "college"
-teams: ["georgia-bulldogs", "texas-longhorns", "utah-utes", "texas-tech-red-raiders", "miami-hurricanes", "wake-forest-demon-deacons", "toledo-rockets", "buffalo-bulls", "liberty-flames", "georgia-southern-eagles", "boise-state-broncos", "san-diego-state-aztecs", "utsa-roadrunners", "ucla-bruins", "iowa-hawkeyes", "indiana-hoosiers", "oregon-ducks", "north-texas-mean-green", "east-carolina-pirates", "unlv-rebels", "wyoming-cowboys"]
+teams: ["georgia-bulldogs", "texas-longhorns", "indiana-hoosiers", "ucla-bruins", "utah-utes", "texas-tech-red-raiders", "miami-hurricanes", "wake-forest-demon-deacons", "toledo-rockets", "buffalo-bulls", "liberty-flames", "georgia-southern-eagles", "boise-state-broncos", "san-diego-state-aztecs", "utsa-roadrunners", "north-texas-mean-green"]
 ---
 
 College football's conference championship week is Friday, December 4 and Saturday, December 5, 2026: ten title games, from Conference USA in Lynchburg on Friday night to the Big Ten in Indianapolis on Saturday night. Below is every matchup, who is the designated home team, and what each team is expected to wear, with each program's full uniform schedule one tap away.
 
-**Where it stands, Saturday, November 28:** seven of the ten games are set. The SEC (Georgia vs. Texas), Big 12 (Utah vs. Texas Tech), ACC (Miami vs. Wake Forest), MAC (Toledo vs. Buffalo), Pac-12 (Boise State vs. San Diego State), Sun Belt (Georgia Southern vs. Louisiana Tech) and Conference USA (Liberty vs. Jacksonville State) all have both teams. The Big Ten, the Mountain West and the American each have at least one spot that is decided by games tonight, and the scenarios are below. We will fill them in as those games go final.
+**All ten title games are set, Sunday, November 29.** Saturday's results filled the last three spots: Indiana beat Purdue and Oregon lost to Washington in two overtimes, which put **Indiana against UCLA** in the Big Ten Championship Game; **North Texas** beat UAB after East Carolina lost, and meets UTSA in the American; and **North Dakota State** is New Mexico's opponent in the Mountain West, per ESPN's championship week schedule. The other seven were already set: the SEC (Georgia vs. Texas), Big 12 (Utah vs. Texas Tech), ACC (Miami vs. Wake Forest), MAC (Toledo vs. Buffalo), Pac-12 (Boise State vs. San Diego State), Sun Belt (Georgia Southern vs. Louisiana Tech) and Conference USA (Liberty vs. Jacksonville State).
 
 Every look carries one of two labels:
 
@@ -34,13 +34,13 @@ At a neutral site, the conference names a designated home team, and that team ge
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Sun Belt: Louisiana Tech at Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big 12: Texas Tech vs. Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Pac-12: San Diego State at Boise State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Mountain West: opponent to be decided tonight, at New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cherry red</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Mountain West: North Dakota State at New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cherry red</td></tr>
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Saturday, December 5</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">ACC: Wake Forest vs. Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Orange</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">MAC: Toledo vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA (pending)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: both teams to be decided tonight</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Color</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: Indiana vs. UCLA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
 </tbody></table></div>
 
 Dates, kickoff times, TV networks and sites are from ESPN's championship week schedule. Every look in this table is Expected unless the game section below says otherwise.
@@ -51,7 +51,7 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Both teams clinched.** Georgia had clinched before Rivalry Week, and the SEC announced on November 27 that Texas had clinched after beating Texas A&M 16-6 on Black Friday. It is the 35th SEC Championship Game, and the SEC has called it the final one. ESPN's listing has Georgia as the designated home team.
 
-**Georgia: red helmet, red jersey, silver pants (Expected).** Georgia has worn red at home all season, most recently the red helmet, red jersey and silver pants against Missouri on November 14. [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
+**Georgia: red helmet, red jersey, silver pants (Expected).** Georgia has worn red at home all season, most recently the red helmet, red jersey and silver pants in a 63-0 win over Georgia Tech on November 28. [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
 
 **Texas: white helmet, white jersey, white pants (Expected).** The icy whites are Texas's road look, and Texas wore them in the 16-6 win at Texas A&M on Black Friday. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
 
@@ -59,25 +59,17 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-white.jpg" alt="Texas white jersey, expected for the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/georgia-bulldogs-red.jpg" alt="Georgia red jersey, expected for the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Georgia · Expected</figcaption></figure></div>
 
-## Big Ten Championship Game: Decided Tonight
+## Big Ten Championship Game: Indiana Vs. UCLA
 
 *Saturday, December 5, 8 p.m. ET on FOX, Lucas Oil Stadium, Indianapolis.*
 
-**Nobody has clinched yet.** Four teams were alive going into Saturday: UCLA, Iowa, Indiana and Oregon. Iowa had finished its season, and UCLA lost to USC 45-10 on Saturday afternoon. With that UCLA loss, the Big Ten's published scenarios come down to tonight's two games, Indiana against Purdue and Oregon against Washington:
+**Both teams are in.** It came down to the final night. UCLA lost to USC 45-10 on Saturday afternoon, then Indiana beat Purdue 41-14 and Oregon lost to Washington 33-27 in two overtimes. Under the scenarios the Big Ten posted after Ohio State's win over Michigan, an Oregon loss with an Indiana win sends UCLA and Indiana, and ESPN's championship schedule now lists Indiana vs. UCLA, with UCLA as the designated home team.
 
-- **Oregon and Indiana both win:** Oregon and Iowa.
-- **Oregon wins, Indiana loses:** UCLA and Iowa.
-- **Oregon loses, Indiana wins:** UCLA and Indiana.
-- **Oregon and Indiana both lose:** UCLA and Iowa.
+**UCLA: gold helmet, blue jersey, gold pants (Expected).** UCLA wears blue as the home team and keeps the gold helmet and gold pants every week; it wore exactly that against USC on Saturday. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
 
-The full scenarios the Big Ten posted after Ohio State's win over Michigan, before UCLA played:
+**Indiana: crimson helmet, white jersey (Expected).** As the designated road team, Indiana is expected in its white road set, the one with HOOSIERS across the chest, under the crimson helmet. Indiana has not worn an alternate jersey in three seasons under Curt Cignetti, and it wore the crimson helmet, crimson jersey and white pants in the Bucket game on Saturday. [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
-- **UCLA** is in with a win over USC. It can also get in with a loss if Oregon loses.
-- **Oregon** is in with a win over Washington plus a UCLA win, or with a win plus an Indiana win and a UCLA loss.
-- **Indiana** is in only with a win over Purdue plus losses by Oregon and UCLA.
-- **Iowa** is in if Indiana and Oregon both lose; if Oregon wins and Indiana and UCLA lose; if Indiana and Oregon win and UCLA loses; or if Indiana and UCLA win and Oregon loses.
-
-**What each contender is expected to wear.** UCLA wears blue as the home team and white otherwise, always with the gold helmet and gold pants ([UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026)). Iowa wears the black jersey with gold pants at home and the white jersey with gold pants away, under the same black Tigerhawk helmet ([Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026)). Indiana wears crimson at home and white on the road with the crimson helmet ([Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026)). Oregon posts a new combination every week ([Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026)). We will add the matchup and the designated home team as soon as both spots are filled.
+<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/ucla-bruins-blue.jpg" alt="UCLA blue jersey, expected for the 2026 Big Ten Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">UCLA · Expected</figcaption></figure></div>
 
 ## Big 12 Championship Game: Texas Tech Vs. Utah
 
@@ -101,21 +93,19 @@ The full scenarios the Big Ten posted after Ohio State's win over Michigan, befo
 
 **Miami: white helmet, orange jersey, white pants (Expected).** The orange home set, which Miami wore in its 45-11 win over Boston College on November 28. Miami has spent the back half of the season on specials, two 2001 Tribute throwback games and the digital camo Military Appreciation uniform, so a championship game is a spot where the base orange or another special could appear. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
 
-**Wake Forest: white jersey (Expected).** On the road at SMU, Wake Forest wore the shiny gold helmet with a white jersey and white pants; at Georgia Tech it kept the black jersey. Opposite Miami's orange, white is the likely call. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+**Wake Forest: white jersey (Expected).** Wake Forest closed the regular season at home in the chrome gold helmet, a black jersey with camouflage trim and black pants, beating Duke 31-7. On the road at SMU, Wake Forest wore the shiny gold helmet with a white jersey and white pants; at Georgia Tech it kept the black jersey. Opposite Miami's orange, white is the likely call. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-white.jpg" alt="Wake Forest white jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wake Forest · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · Expected</figcaption></figure></div>
 
-## American Championship Game: Opponent At UTSA
+## American Championship Game: North Texas At UTSA
 
 *Saturday, December 5, 8 p.m. ET on ABC, the Alamodome, San Antonio.*
 
-**UTSA clinched and hosts.** UTSA beat Tulsa 28-22 on November 27 to clinch its first American championship game appearance and the right to host it at the Alamodome.
-
-**North Texas is in line for the other spot.** East Carolina lost to Florida Atlantic 42-16 on Saturday afternoon, and North Texas then beat UAB 23-8, the combination that sends North Texas to San Antonio under the scenarios going into the day. The American had not announced the matchup when we last checked, and we will mark it clinched when it does.
+**Both teams are in.** UTSA beat Tulsa 28-22 on November 27 to clinch its first American championship game appearance and the right to host it at the Alamodome. North Texas took the other spot on Saturday: East Carolina lost to Florida Atlantic 42-16, and North Texas beat UAB 23-8. ESPN's championship schedule lists North Texas at UTSA.
 
 **UTSA: navy helmet, navy jersey (Expected).** Navy at home is the rule UTSA has followed this season, with navy or white pants. [UTSA 2026 uniform schedule](/stories/utsa-uniform-schedule-2026).
 
-**The visitor: white (Expected).** North Texas wears white on the road with either green or white pants ([North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026)), and East Carolina's road default is white over white ([East Carolina 2026 uniform schedule](/stories/east-carolina-uniform-schedule-2026)).
+**North Texas: white jersey (Expected).** North Texas wears white on the road, with green or white pants and a helmet it picks each week. It clinched in all black, a black helmet, black jersey with green numbers and black pants, at home against UAB. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
 
 ## MAC Championship Game: Toledo Vs. Buffalo
 
@@ -141,15 +131,15 @@ The full scenarios the Big Ten posted after Ohio State's win over Michigan, befo
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/san-diego-state-aztecs-white.jpg" alt="San Diego State white jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">San Diego State · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Boise State · Expected</figcaption></figure></div>
 
-## Mountain West Championship Game: Opponent At New Mexico
+## Mountain West Championship Game: North Dakota State At New Mexico
 
 *Friday, December 4, 9 p.m. ET on FOX, University Stadium, Albuquerque.*
 
-**New Mexico clinched and hosts.** New Mexico beat Air Force on November 27 for its 10th win, which clinched a spot and hosting rights, per the Mountain West.
+**Both teams are in.** New Mexico beat Air Force on November 27 for its 10th win, which clinched a spot and hosting rights, per the Mountain West. UNLV then beat Nevada 34-14 on Saturday night, which left North Dakota State, UNLV and Wyoming tied for second at 6-2, the case the Mountain West said would be settled by composite computer metrics. ESPN's championship schedule now lists North Dakota State at New Mexico. New Mexico beat North Dakota State during the regular season.
 
-**The other spot is decided tonight by UNLV at Nevada.** If Nevada beats UNLV, North Dakota State is in, since it beat Wyoming head to head. If UNLV wins, North Dakota State, UNLV and Wyoming finish tied for second at 6-2 and the Mountain West breaks the tie with composite computer metrics.
+**New Mexico: cherry red (Expected).** The home team wears color in Albuquerque.
 
-**New Mexico: cherry red (Expected)** at home. **The visitor: white (Expected).** UNLV's road set is white with a red REBELS wordmark ([UNLV 2026 uniform schedule](/stories/unlv-uniform-schedule-2026)), and Wyoming's is white with brown and gold trim ([Wyoming 2026 uniform schedule](/stories/wyoming-uniform-schedule-2026)).
+**North Dakota State: white (Expected).** The visitor.
 
 ## Sun Belt Championship Game: Louisiana Tech At Georgia Southern
 
@@ -165,7 +155,7 @@ The full scenarios the Big Ten posted after Ohio State's win over Michigan, befo
 
 ## Conference USA Championship Game: Jacksonville State At Liberty
 
-*Friday, December 4, 7 p.m. ET on CBS Sports Network, Williams Stadium, Lynchburg, Virginia.*
+*Friday, December 4, 6 p.m. ET on CBS Sports Network, Williams Stadium, Lynchburg, Virginia.*
 
 **Both teams clinched.** Conference USA announced the matchup on November 25. Liberty hosts on its own field.
 
@@ -201,15 +191,23 @@ Orange is expected, with Miami as the designated home team in Charlotte: the whi
 
 **Who is in the Big Ten Championship Game?**
 
-It is decided tonight. UCLA lost to USC on Saturday afternoon, so it comes down to Oregon against Washington and Indiana against Purdue. If both win, it is Oregon and Iowa. If Oregon wins and Indiana loses, or both lose, it is UCLA and Iowa. If Oregon loses and Indiana wins, it is UCLA and Indiana.
+Indiana and UCLA, on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. Indiana got in by beating Purdue while Oregon lost to Washington, and UCLA got in despite losing to USC.
+
+**What is UCLA wearing in the Big Ten Championship Game?**
+
+Blue is expected: the gold helmet, blue jersey and gold pants, with UCLA as the designated home team in ESPN's listing. Indiana is expected in white under the crimson helmet.
 
 **Who plays in the Mountain West Championship Game?**
 
-New Mexico hosts on December 4. Its opponent depends on UNLV at Nevada tonight: a Nevada win sends North Dakota State, and a UNLV win leaves North Dakota State, UNLV and Wyoming tied, with computer metrics deciding.
+North Dakota State at New Mexico on Friday, December 4, 9 p.m. Eastern on FOX. UNLV's win over Nevada created a three-way tie for second, settled by computer metrics, and ESPN's schedule lists North Dakota State.
+
+**Who plays in the American Championship Game?**
+
+North Texas at UTSA on Saturday, December 5, 8 p.m. Eastern on ABC at the Alamodome. UTSA is expected in navy and North Texas in white.
 
 ## More For Championship Week
 
 - **Rivalry Week:** [College Football Rivalry Week Uniforms 2026](/stories/college-football-rivalry-week-uniforms-2026), with every final and what was worn.
 - **Where the colors came from:** [How every college football team got its colors](/stories/how-every-college-football-team-got-its-colors).
 
-We update this page as the open spots are decided tonight and as each school posts its uniform during championship week.
+We update this page as each school posts its uniform during championship week, and again after every game with what was actually worn.

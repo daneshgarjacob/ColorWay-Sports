@@ -3,7 +3,7 @@ title: "Vanderbilt Uniform Schedule 2026: Every Jersey and When the Commodores W
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "What Vanderbilt wears every game in 2026: the black home jersey, the white road set, the new gold alternate, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #111111 0%, #2b2b2b 55%, #C9A227 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Vanderbilt added a color to its closet this year and then wore it in Week 2, which means the most interesting question of the Commodores' season has already been answered once and is still not fully settled. This is the full Vanderbilt 2026 uniform schedule: the black home set, the white road set, the gold alternate that debuted against Delaware, the white helmet that started the first two games, the black shell that came out for NC State, and a week-by-week outlook for all twelve games ending with Tennessee at FirstBank Stadium. We update this page as each combination is confirmed.
+
+**Update, November 28:** Vanderbilt wore its posted **black helmet, black jersey and gold pants** against Tennessee on Senior Day, confirmed from ESPN's game highlights, and lost **26-12**. Tennessee wore all white. That was the regular season finale.
 
 **Update, November 21:** Vanderbilt wore **all white**, a white helmet, white jersey with gold numbers and white pants, at Florida, confirmed from the game broadcast, and lost **34-27**.
 
@@ -104,7 +106,7 @@ The [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026) has 
 
 **November 21 at Florida**, on SEC Network. White expected. Ben Hill Griffin Stadium. Florida is in its traditional home set, orange helmet, blue jersey and white pants, as listed on the season grid it published in August. [Florida 2026 uniform schedule](/stories/florida-uniform-schedule-2026) and the [college football Week 12 uniform guide](/stories/college-football-week-12-uniforms-2026). **Worn: white helmet, white jersey with gold numbers, white pants**, confirmed from the game broadcast. Florida wore the orange helmet, blue jersey and white pants. **Final: Florida 34, Vanderbilt 27.**
 
-**November 28 vs. Tennessee.** **Confirmed: black helmet, black jersey with gold numbers, gold pants**, from Vanderbilt's ["Game 12 Fit"](https://x.com/VandyFootball/status/2126379132934389909) post on November 27. Senior Day, the rivalry game, and the season finale at FirstBank Stadium all at once. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
+**November 28 vs. Tennessee.** **Confirmed: black helmet, black jersey with gold numbers, gold pants**, from Vanderbilt's ["Game 12 Fit"](https://x.com/VandyFootball/status/2126379132934389909) post on November 27. Senior Day, the rivalry game, and the season finale at FirstBank Stadium all at once. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026). **Worn: as posted**, confirmed from ESPN's game highlights. Tennessee wore all white. **Final: Tennessee 26, Vanderbilt 12.**
 
 ## The Bottom Line
 
@@ -114,7 +116,7 @@ Vanderbilt wore three different jerseys, three helmets and two colors of pants i
 
 **What jersey is Vanderbilt wearing this week?**
 
-Vanderbilt wore all white, a white helmet, white jersey with gold numbers and white pants, at Florida on Saturday, November 21, confirmed from the game broadcast, and lost 34-27. Florida wore an orange helmet, blue jersey and white pants. Next is Tennessee at home on November 28, Senior Day, where Vanderbilt is confirmed in the black helmet, black jersey and gold pants. We update the grid above the moment the team posts each game day fit.
+Vanderbilt wore the black helmet, black jersey with gold numbers and gold pants against Tennessee on Saturday, November 28, the "Game 12 Fit" it posted on November 27, confirmed from ESPN's game highlights, and lost 26-12. Tennessee wore all white. That was the regular season finale.
 
 **What are Vanderbilt's football uniforms for 2026?**
 

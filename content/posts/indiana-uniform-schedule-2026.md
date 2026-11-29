@@ -3,7 +3,7 @@ title: "Indiana Uniform Schedule 2026: Every Jersey and When the Hoosiers Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-29"
 excerpt: "What Indiana wears every game in 2026: the crimson home jersey, the white Hoosiers road set, and the full Hoosiers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #990000 0%, #b71c1c 55%, #EDEBEB 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Indiana is the defending national champion and it is defending the title in the plainest uniform in the Big Ten. Two jerseys, one pair of pants for each, no alternate jerseys, and until October 3 a single helmet. This is the full Indiana 2026 uniform schedule: the crimson home set, the white road set that says HOOSIERS instead of INDIANA, the crimson helmet that goes with both, the white helmet that showed up at Rutgers, and a week-by-week outlook for all twelve games. In the eight games we have logged, Indiana has worn the crimson home set five times, all white, white helmet included, at Rutgers, and the crimson helmet with the white road set at Nebraska and Michigan. We update this page as each jersey is confirmed.
+
+**Update, November 28:** Indiana wore the **crimson helmet, crimson jersey and white pants** against Purdue, confirmed from the team's in-game photos, and won the Old Oaken Bucket **41-14**. With Oregon's loss to Washington, that sent Indiana to the **Big Ten Championship Game against UCLA** on Saturday, December 5, at Lucas Oil Stadium, 8 p.m. Eastern on FOX. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** Indiana wore the **crimson helmet, white jersey and white pants** at Washington, confirmed from Washington's game photos, and lost **27-24 in overtime**. Washington wore its Husky Heritage look: gold helmet, purple jersey, gold pants.
 
@@ -103,7 +105,9 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 
 **November 21 at Washington.** White expected. The long trip of the season, to Husky Stadium. The [Washington Huskies 2026 uniform schedule](/stories/washington-huskies-uniform-schedule-2026) has that one. **Worn: crimson helmet, white jersey, white pants**, confirmed from Washington's game photos. Washington wore its Husky Heritage look, a gold helmet, purple jersey and gold pants. **Final: Washington 27, Indiana 24 (OT).**
 
-**November 28 vs. Purdue.** Crimson expected. The Old Oaken Bucket game, at home, to close the regular season. Indiana has beaten Purdue by a combined 122-3 over the last two meetings, and the Bucket is the other date worth watching for a throwback. The [Purdue 2026 uniform schedule](/stories/purdue-uniform-schedule-2026) tracks the Boilermakers.
+**November 28 vs. Purdue.** Crimson expected. The Old Oaken Bucket game, at home, to close the regular season. Indiana has beaten Purdue by a combined 122-3 over the last two meetings, and the Bucket is the other date worth watching for a throwback. The [Purdue 2026 uniform schedule](/stories/purdue-uniform-schedule-2026) tracks the Boilermakers. **Worn: crimson helmet, crimson jersey, white pants**, no throwback, confirmed from Indiana's in-game photos. Purdue wore its posted black helmet, white jersey and black pants. **Final: Indiana 41, Purdue 14**, which sent Indiana to the Big Ten Championship Game.
+
+**December 5 vs. UCLA, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team in ESPN's listing, so Indiana is expected in the white road set with HOOSIERS across the chest, under the crimson helmet. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -113,7 +117,7 @@ Indiana is the most predictable uniform team in the Big Ten and it is not an acc
 
 **What jersey is Indiana wearing this week?**
 
-Indiana wore the crimson helmet, white jersey and white pants at Washington on Saturday, November 21, confirmed from Washington's game photos, and lost 27-24 in overtime. Next is the Old Oaken Bucket game against Purdue at home on November 28, where crimson is expected. The week-by-week grid above lists every game with the expected set, and we confirm each one as it is worn.
+Indiana wore the crimson helmet, crimson jersey and white pants against Purdue on Saturday, November 28, confirmed from the team's in-game photos, and won 41-14. Next is the Big Ten Championship Game against UCLA on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team, so Indiana is expected in the white road jersey under the crimson helmet.
 
 **What are Indiana's football uniforms for 2026?**
 

@@ -3,7 +3,7 @@ title: "Tennessee Uniform Schedule 2026: Every Jersey and When the Vols Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-20"
-updatedDate: "2026-11-21"
+updatedDate: "2026-11-29"
 excerpt: "What Tennessee wears every game in 2026, including the new Smokey Grey Neyland tribute against Auburn and orange against Alabama."
 gradient: "linear-gradient(135deg, #FF8200 0%, #3a2408 55%, #58595B 130%)"
 coverImage: "/images/posts/tennessee-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Tennessee is wearing this week? This is the full Tennessee 2026 uniform schedule, game by game. Orange at Neyland, white on the road, and two dates that break the pattern: the new Smokey Grey, worn against Auburn on October 3 in a 24-14 win, and orange against Alabama on the Third Saturday in October.
+
+**Update, November 28:** Tennessee wore **all white**, white helmet, white jersey and white pants, at Vanderbilt, confirmed from ESPN's game highlights, and won **26-12**. Vanderbilt wore a black helmet, black jersey and gold pants. The regular season is complete at 10-2; Tennessee's bowl or playoff destination is still to be set.
 
 **Update, November 21:** Tennessee wore its **home threads against LSU** as posted, a **white helmet with the orange Power T, orange jersey and white pants**, confirmed from the game broadcast, and won **27-13**. LSU wore a gold helmet, white jersey and gold pants.
 
@@ -129,7 +131,7 @@ Twelve games, seven at Neyland, two alternates on the calendar.
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Tennessee's home threads for LSU, via @Vol_Football</p>
 
-**November 28 at Vanderbilt**, Nashville. Road. White.
+**November 28 at Vanderbilt**, Nashville. Road. White. **Worn: white helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Vanderbilt wore the black helmet, black jersey and gold pants. **Final: Tennessee 26, Vanderbilt 12.**
 
 ## The Two Dates That Matter
 
@@ -147,7 +149,7 @@ For more, see the [Alabama 2026 uniform schedule](/stories/alabama-uniform-sched
 
 **What jersey is Tennessee wearing this week?**
 
-Tennessee wore its home threads, a white helmet with the orange Power T, orange jersey and white pants, against LSU at Neyland on Saturday, November 21, as posted by the team and confirmed from the game broadcast, and won 27-13. The week before, the Vols won 22-7 at Texas A&M in all white. Next is the regular season finale at Vanderbilt on November 28, where white is expected. For the season, Tennessee wears orange at Neyland Stadium and white on the road. The other exception was October 17 against Alabama, an orange home game with Alabama also in color.
+Tennessee wore all white at Vanderbilt on Saturday, November 28, white helmet, white jersey and white pants, confirmed from ESPN's game highlights, and won 26-12. Vanderbilt wore a black helmet, black jersey and gold pants. That was the regular season finale, so Tennessee's next game is a bowl or playoff game that has not been set yet.
 
 **When did Tennessee wear the Smokey Grey uniform in 2026?**
 

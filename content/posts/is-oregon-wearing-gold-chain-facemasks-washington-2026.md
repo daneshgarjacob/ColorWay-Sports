@@ -3,7 +3,7 @@ title: "Is Oregon Wearing Gold Chain Facemasks Against Washington? What The Vira
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-27"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-29"
 excerpt: "The viral photos of an Oregon helmet wrapped in gold rope chain come from Oregon's November 25 cleat post, \"Mighty Metallic,\" for its new Nike Vaporposite Pro cleats. Oregon has not said the chain will be on a facemask against Washington, and its Game 12 uniform video shows the chrome helmet with a plain silver facemask. Where the photos came from, what Oregon has and has not said, and what Oregon wears on Saturday."
 gradient: "linear-gradient(135deg, #D4A017 0%, #154733 55%, #3fb618 130%)"
 cardStyle: words
@@ -14,7 +14,9 @@ league: "college"
 teams: ["oregon-ducks", "washington-huskies", "big-ten"]
 ---
 
-**Short answer: there is no sign of it.** The photos of an Oregon helmet wrapped in gold rope chain come from Oregon's **"Mighty Metallic"** post on **Wednesday, November 25**, which presented the team's new **Nike Vaporposite Pro** cleats. Oregon has not said the chain is going on a facemask for a game, and the uniform Oregon posted for Washington shows the **chrome helmet with a plain silver facemask**. Oregon hosts Washington on **Saturday, November 28, at 7:30 p.m. Eastern (4:30 p.m. Pacific) on NBC**.
+**After the game: no, the gold chain facemask did not appear.** Oregon played Washington on Saturday, November 28, with a **plain silver facemask** on the chrome helmet with apple green wings, an apple green jersey with yellow numbers and apple green pants, exactly the Game 12 look it posted on November 25. Oregon's own in-game photos from the [halftime](https://x.com/oregonfootball/status/2126862777272996159) and the [fourth quarter](https://x.com/oregonfootball/status/2126886765197918671) show the plain facemask. Washington won **33-27 in two overtimes**, in a gold helmet, white jersey and white pants.
+
+**Before the game, the short answer was: there is no sign of it.** The photos of an Oregon helmet wrapped in gold rope chain come from Oregon's **"Mighty Metallic"** post on **Wednesday, November 25**, which presented the team's new **Nike Vaporposite Pro** cleats. Oregon has not said the chain is going on a facemask for a game, and the uniform Oregon posted for Washington shows the **chrome helmet with a plain silver facemask**. Oregon hosts Washington on **Saturday, November 28, at 7:30 p.m. Eastern (4:30 p.m. Pacific) on NBC**.
 
 ## Where The Gold Chain Photos Came From
 
@@ -66,15 +68,15 @@ The three photos Oregon Athletics posted with the same uniform show the same thi
 
 ## What Oregon Is Wearing Against Washington
 
-**Silver chrome helmet with apple green wings, apple green jersey with yellow numbers, apple green pants**, with the green and gold Vaporposite cleats. Fans call it **Crystal Apple**. Washington wears all white. Every piece, and how it compares with Oregon's other 11 looks this season, is in our story on [Oregon's Crystal Apple uniform against Washington](/stories/oregon-crystal-apple-uniforms-washington-2026).
+**Silver chrome helmet with apple green wings, apple green jersey with yellow numbers, apple green pants**, with the green and gold Vaporposite cleats. Fans call it **Crystal Apple**. Washington posted an all-white look and wore a gold helmet with a white jersey and white pants. Every piece, and how it compares with Oregon's other 11 looks this season, is in our story on [Oregon's Crystal Apple uniform against Washington](/stories/oregon-crystal-apple-uniforms-washington-2026).
 
-If Oregon puts gold chain on a facemask on Saturday, we will update this page with the photos.
+It did not. The game photos show a plain silver facemask from kickoff through overtime. Washington wore a gold helmet, white jersey and white pants.
 
 ## Frequently Asked Questions
 
-**Is Oregon wearing gold chain facemasks against Washington?**
+**Did Oregon wear gold chain facemasks against Washington?**
 
-Oregon has not said so. The chain photos are from Oregon's "Mighty Metallic" cleat post, and Oregon's Game 12 uniform video shows the chrome helmet with a plain silver facemask.
+No. Oregon wore a plain silver facemask against Washington on November 28, as its in-game photos show. The chain photos came from Oregon's "Mighty Metallic" cleat post, and Oregon never said the chain would go on a facemask.
 
 **Where did the Oregon gold chain helmet photo come from?**
 

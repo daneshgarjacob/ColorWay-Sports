@@ -2,7 +2,7 @@
 title: "Oregon Crystal Apple Uniforms Vs. Washington: Chrome Winged Helmet, Apple Green Jersey And Green Pants"
 category: "College"
 date: "2026-11-26"
-updatedDate: "2026-11-27"
+updatedDate: "2026-11-29"
 excerpt: "Oregon wears its Crystal Apple look against Washington on Saturday, November 28: a silver chrome helmet with apple green wings, an apple green jersey with yellow numbers and green pants. What the team posted, where the name comes from, how it fits the 11 looks Oregon has worn this season, what Washington wears, kickoff time and TV."
 gradient: "linear-gradient(135deg, #3fb618 0%, #154733 60%, #c9ccd1 130%)"
 author: "colorway-sports-staff"
@@ -13,6 +13,8 @@ kicker: Uniform Reveal
 league: "college"
 teams: ["oregon-ducks", "washington-huskies", "big-ten"]
 ---
+
+**Final: Washington 33, Oregon 27, in two overtimes.** Oregon wore the Crystal Apple look exactly as posted: silver chrome helmet with apple green wings, apple green jersey with yellow numbers and apple green pants, with a plain silver facemask. No gold chain facemask appeared, from Oregon's in-game photos ([halftime](https://x.com/oregonfootball/status/2126862777272996159), [fourth quarter](https://x.com/oregonfootball/status/2126886765197918671)). Washington wore a gold helmet, white jersey and white pants.
 
 **Oregon is wearing a silver chrome helmet with apple green wings, an apple green jersey with yellow numbers and apple green pants against Washington on Saturday.** The Ducks posted it on Wednesday, November 25, as the "Game 12 uniform combo," and fans are calling it **Crystal Apple**. Kickoff at Autzen Stadium is **Saturday, November 28, at 7:30 p.m. Eastern (4:30 p.m. Pacific) on NBC**.
 
@@ -43,6 +45,8 @@ The cleats got their own post. Twenty minutes later Oregon showed a green **Nike
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The green and gold cleats for Washington, via <a href="https://x.com/oregonfootball" target="_blank" rel="noopener">@oregonfootball</a></p>
 
 ## What About The Gold Chain Facemask Photos?
+
+**It did not appear in the game.** Oregon's facemasks against Washington were plain silver, from its own in-game photos.
 
 On November 27, a photo of a silver Oregon helmet with gold rope chain wrapped across the facemask went viral after Yahoo Sports called it a "sneak peek" at gold rope chain facemasks. The photo comes from the Instagram version of the "Mighty Metallic" cleat post above, a collaboration with the artist Victor Solomon. Oregon's caption is about the cleats and does not mention a facemask, and Oregon has not said the chain will be worn against Washington. In the Game 12 uniform video and photos, the chrome helmet has a plain silver facemask. The full breakdown: [Is Oregon wearing gold chain facemasks against Washington?](/stories/is-oregon-wearing-gold-chain-facemasks-washington-2026)
 
@@ -96,7 +100,7 @@ Oregon is 8-3, and has won four straight.
 
 ## What Washington Is Wearing at Oregon
 
-Washington posted its uniform on Wednesday as "Road Whites for Game 12," with a graphic that reads **Game 12 Threads: All White**: a white helmet with the purple W, a white jersey with purple numbers and white pants. So it is apple green against white at Autzen. Washington's whole season is on the [Washington 2026 uniform schedule](/stories/washington-huskies-uniform-schedule-2026).
+Washington posted its uniform on Wednesday as "Road Whites for Game 12," with a graphic that reads **Game 12 Threads: All White**: a white helmet with the purple W, a white jersey with purple numbers and white pants. **What Washington actually wore: a gold helmet with the purple W, a white jersey and white pants.** The helmet in Oregon's in-game photos is gold, not the white helmet in the Game 12 graphic, so Washington was not all white top to bottom. Washington's whole season is on the [Washington 2026 uniform schedule](/stories/washington-huskies-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UW_Football/status/2125803687134318645"></a></blockquote>

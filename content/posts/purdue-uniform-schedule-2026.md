@@ -3,7 +3,7 @@ title: "Purdue Uniform Schedule 2026: Every Jersey and When the Boilermakers Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "What Purdue wears every game in 2026: black home jerseys, the white road set, gold and black helmets, and the full Boilermakers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #111111 0%, #2a2a2a 55%, #CEB888 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Purdue only has two jersey colors, but between two helmets and three pants, the Boilermakers can change the look every Saturday without ever leaving black and gold. This is the full Purdue 2026 uniform schedule: the black home jersey, the white road jersey, the old gold and black helmets, and a week-by-week outlook for all twelve games in Barry Odom's second season. Five games in, Purdue has already used both helmets. We update this page as each combination is confirmed.
+
+**Update, November 28:** Purdue wore its posted **black helmet, white jersey and black pants** at Indiana, confirmed from Indiana's in-game photos, and lost the Old Oaken Bucket game **41-14**. That was the regular season finale.
 
 **Update, November 21:** Purdue wore the **black helmet, black jersey and gold pants** for its home finale against Wisconsin, confirmed from the team's game photos, and lost **42-10**. Wisconsin wore all white.
 
@@ -78,7 +80,7 @@ The Illini side is on the [Illinois 2026 uniform schedule](/stories/illinois-uni
 
 **November 21 vs. Wisconsin.** Black expected. The final home game, with Wisconsin in white. The [Wisconsin 2026 uniform schedule](/stories/wisconsin-uniform-schedule-2026) tracks the Badgers. ★ Confirmed from Purdue's game photos: **black helmet, black jersey, gold pants.** Wisconsin wore a white helmet, white jersey and white pants. **Final: Wisconsin 42, Purdue 10.**
 
-**November 28 at Indiana.** **Confirmed: black helmet, white jersey, black pants**, from Purdue's ["Unis for the Bucket Game"](https://x.com/BoilerFootball/status/2125669658728755255) post on November 25. The Old Oaken Bucket game in Bloomington against the defending national champion closes the regular season. Kickoff time to be announced.
+**November 28 at Indiana.** **Confirmed: black helmet, white jersey, black pants**, from Purdue's ["Unis for the Bucket Game"](https://x.com/BoilerFootball/status/2125669658728755255) post on November 25. The Old Oaken Bucket game in Bloomington against the defending national champion closes the regular season. Kickoff time to be announced. **Worn: black helmet, white jersey, black pants**, as posted, confirmed from Indiana's in-game photos. Indiana wore the crimson helmet, crimson jersey and white pants. **Final: Indiana 41, Purdue 14.**
 
 ## The Bottom Line
 
@@ -88,7 +90,7 @@ Purdue has worn the black jersey four times: the black helmet over white pants o
 
 **What jersey is Purdue wearing this week?**
 
-Purdue wore the black helmet, black jersey and gold pants against Wisconsin at Ross-Ade Stadium on Saturday, November 21, the final home game, confirmed from the team's game photos, and lost 42-10. A week earlier it wore the gold helmet, white jersey and white pants at Iowa and lost 28-7. We have not yet confirmed what it wore against Washington and Penn State. Next is the Old Oaken Bucket game at Indiana on November 28, where Purdue is confirmed in the black helmet, white jersey and black pants. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Purdue wore the black helmet, white jersey and black pants at Indiana on Saturday, November 28, the combination it posted on November 25, confirmed from Indiana's in-game photos, and lost 41-14. That was the regular season finale. The week-by-week grid above lists every game and what was worn.
 
 **What are Purdue's football uniforms for 2026?**
 

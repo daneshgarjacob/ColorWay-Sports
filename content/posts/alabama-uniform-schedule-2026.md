@@ -3,7 +3,7 @@ title: "Alabama Uniform Schedule 2026: Every Jersey and When the Crimson Tide We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 excerpt: "What Alabama wears every game in 2026. Crimson at home, white on the road, and why the Tide's uniform schedule is the most locked-down in the SEC."
 gradient: "linear-gradient(135deg, #9E1B32 0%, #2a0a10 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Alabama is wearing this week? This is the full Alabama 2026 uniform schedule, game by game. The short version: crimson at home, white on the road, and almost nothing else, because Alabama guards its uniform more carefully than any program in the sport.
+
+**Update, November 28:** Alabama wore the **crimson helmet, crimson jersey and white pants** in the Iron Bowl, confirmed from ESPN's game highlights, and lost **30-23** to Auburn, which wore all white. The regular season is complete at 9-3; Alabama's bowl or playoff destination is still to be set.
 
 **Update, November 21:** Alabama wore the standard home uniform against Chattanooga, a **crimson helmet, crimson jersey and white pants**, confirmed from the game broadcast, and won **47-0**.
 
@@ -89,7 +91,7 @@ SEC home teams wear color and visitors wear white, so the road games below are c
 
 **November 21 vs. Chattanooga**, Tuscaloosa. Crimson. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from the game broadcast. Chattanooga wore white jerseys with navy pants. **Final: Alabama 47, Chattanooga 0.**
 
-**November 28 vs. Auburn**, Tuscaloosa. The Iron Bowl at home. Crimson.
+**November 28 vs. Auburn**, Tuscaloosa. The Iron Bowl at home. Crimson. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from ESPN's game highlights. Auburn wore all white. **Final: Auburn 30, Alabama 23.**
 
 ## The LSU Game Is the Only Real Question
 
@@ -107,7 +109,7 @@ Want every big game in one place? Our [college football Week 5 uniform guide](/s
 
 **What jersey is Alabama wearing this week?**
 
-Alabama wore the crimson helmet, crimson jersey and white pants against Chattanooga in Tuscaloosa on Saturday, November 21, confirmed from the game broadcast, and won 47-0. Next is the Iron Bowl against Auburn in Tuscaloosa on November 28, where crimson is expected. Alabama wears crimson at home and white on the road. The one date that broke the pattern was November 7 at LSU, where LSU wore white at home and Alabama wore crimson on the road.
+Alabama wore the crimson helmet, crimson jersey and white pants against Auburn in the Iron Bowl on Saturday, November 28, confirmed from ESPN's game highlights, and lost 30-23. Auburn wore all white. That was the regular season finale, so Alabama's next game is a bowl or playoff game that has not been set yet.
 
 **Does Alabama have alternate uniforms in 2026?**
 
