@@ -2958,7 +2958,9 @@
       "footballSlug": "maryland-uniform-schedule-2026",
       "home": "white",
       "road": "red",
-      "related": [],
+      "related": [
+        ["maryland-basketball-black-uniforms-2026", "Maryland Basketball Black Uniforms 2026"]
+      ],
       "closet": [
         {
           "id": "white",

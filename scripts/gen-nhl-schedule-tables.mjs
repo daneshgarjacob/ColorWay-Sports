@@ -24,6 +24,10 @@
 
 import fs from "node:fs";
 
+// api-web.nhle.com answers Node's default fetch (User-Agent "node") with HTTP 429;
+// a curl-style User-Agent gets a normal 200.
+const NHL_HEADERS = { "User-Agent": "curl/8.7.1", Accept: "application/json" };
+
 const TEAMS = {
   "avalanche": { tri: "COL", short: "Avalanche" },
   "blackhawks": { tri: "CHI", short: "Blackhawks" },
@@ -90,12 +94,16 @@ for (const [slug, { tri, short }] of Object.entries(TEAMS)) {
   // The NHL API sometimes answers a burst of requests with an HTML error page; retry with a short backoff.
   let data;
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(`https://api-web.nhle.com/v1/club-schedule-season/${tri}/20262027`);
-    const text = await res.text();
-    try { data = JSON.parse(text); break; } catch {
-      if (attempt >= 8) throw new Error(`${tri}: NHL API did not return JSON after 8 tries (HTTP ${res.status})`);
-      await new Promise(r => setTimeout(r, 5000 * attempt));
+    const url = `https://api-web.nhle.com/v1/club-schedule-season/${tri}/20262027`;
+    const res = await fetch(url, { headers: NHL_HEADERS });
+    if (res.ok) {
+      const text = await res.text();
+      try { data = JSON.parse(text); break; } catch { /* HTML error page with a 200: retry */ }
+    } else if (res.status !== 429 && res.status < 500) {
+      throw new Error(`${tri}: NHL API answered HTTP ${res.status} ${res.statusText} for ${url}`);
     }
+    if (attempt >= 8) throw new Error(`${tri}: NHL API did not return JSON after 8 tries (last answer HTTP ${res.status} ${res.statusText}) for ${url}`);
+    await new Promise(r => setTimeout(r, 5000 * attempt));
   }
   const games = (data.games ?? []).filter(g => g.gameType === 2)
     .sort((a, b) => a.gameDate.localeCompare(b.gameDate));

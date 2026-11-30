@@ -39,6 +39,10 @@
 
 import fs from "node:fs";
 
+// api-web.nhle.com answers Node's default fetch (User-Agent "node") with HTTP 429;
+// a curl-style User-Agent gets a normal 200.
+const NHL_HEADERS = { "User-Agent": "curl/8.7.1", Accept: "application/json" };
+
 const dry = process.argv.includes("--dry");
 const LOGFILE = JSON.parse(fs.readFileSync("scripts/data/nhl-game-log-2026-27.json", "utf8"));
 const LOG = LOGFILE.games;
@@ -83,13 +87,18 @@ function wornPhrase(sw, isHome) {
 // ---------- NHL feed ----------
 async function clubSchedule(tri) {
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(`https://api-web.nhle.com/v1/club-schedule-season/${tri}/20262027`);
-    const text = await res.text();
-    try { return JSON.parse(text).games.filter((g) => g.gameType === 2).sort((a, b) => a.startTimeUTC.localeCompare(b.startTimeUTC)); }
-    catch {
-      if (attempt >= 8) throw new Error(`${tri}: NHL API did not return JSON after 8 tries (HTTP ${res.status})`);
-      await new Promise((r) => setTimeout(r, 5000 * attempt));
+    const url = `https://api-web.nhle.com/v1/club-schedule-season/${tri}/20262027`;
+    const res = await fetch(url, { headers: NHL_HEADERS });
+    if (res.ok) {
+      const text = await res.text();
+      let data = null;
+      try { data = JSON.parse(text); } catch { /* HTML error page with a 200: retry */ }
+      if (data) return data.games.filter((g) => g.gameType === 2).sort((a, b) => a.startTimeUTC.localeCompare(b.startTimeUTC));
+    } else if (res.status !== 429 && res.status < 500) {
+      throw new Error(`${tri}: NHL API answered HTTP ${res.status} ${res.statusText} for ${url}`);
     }
+    if (attempt >= 8) throw new Error(`${tri}: NHL API did not return JSON after 8 tries (last answer HTTP ${res.status} ${res.statusText}) for ${url}`);
+    await new Promise((r) => setTimeout(r, 5000 * attempt));
   }
 }
 const isFinal = (g) => ["OFF", "FINAL"].includes(g.gameState);

@@ -50,7 +50,7 @@ export const SPONSORS: Sponsor[] = [
   {
     // TrophySmack trial (Josh Weaver, 11/24): $150 flat for Tue Dec 1 through Thu
     // Dec 31 on all 32 NFL team schedule pages; report first week of January.
-    // NOT LIVE: flip `enabled` once the sponsor confirms logo, line, URL and payment.
+    // Paid 11/30 (PayPal invoice 0002). Live from the start date below.
     // Logo: square fantasy badge (sponsor's preference). Alternative supplied:
     // /images/sponsors/trophysmack-wordmark.png (720x199, use logoDisplayHeight 30).
     id: "trophysmack",
@@ -64,7 +64,7 @@ export const SPONSORS: Sponsor[] = [
     logoDisplayHeight: 56,
     url: "https://www.trophysmack.com/collections/fantasy-football-trophies",
     campaign: "colorway_nfl_schedules_dec_trial",
-    enabled: false,
+    enabled: true,
     start: "2026-12-01",
     end: "2026-12-31",
     slugs: NFL_TEAM_SCHEDULES,

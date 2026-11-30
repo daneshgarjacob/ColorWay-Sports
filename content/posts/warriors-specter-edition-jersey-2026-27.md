@@ -2,7 +2,7 @@
 title: "Warriors Specter Edition Jersey: What The Black And Blue Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-24"
-updatedDate: "2026-11-24"
+updatedDate: "2026-11-30"
 excerpt: "The Warriors posted official photos of their Nike Specter Edition jersey on November 23: black, with royal blue light streaks running down one side, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. They wear it three times at home, November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. On sale November 30. Our grade: B."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0f2350 55%, #1D428A 100%)"
 author: "colorway-sports-staff"
@@ -25,8 +25,8 @@ teams: ["golden-state-warriors"]
 
 - **What does the Warriors Specter jersey look like?** Black, with royal blue light streaks down the left side, black numbers outlined in gold, a small gold WARRIORS wordmark, a gold Nike logo and gold trim.
 - **When do the Warriors wear it?** November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. All three are home games at Chase Center.
-- **When is the first game?** Sunday, November 29, against the Clippers, 5:30 p.m. Pacific. It is the first night of the Specter Edition across the league.
-- **When does it go on sale?** November 30, the date the Specter jerseys go on sale (per the Hawks' official page). The Warriors have not posted their own sale details yet.
+- **When was the first game?** Sunday, November 29, against the Clippers. The Warriors wore it as scheduled and won 105-103 on a Gui Santos layup at the buzzer ([how all four debut jerseys looked on the court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026)).
+- **When does it go on sale?** On sale now. The Warriors said on November 29 that it was available that day at Golden State Shop at Thrive City and online from November 30.
 - **Why do the Warriors have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Warriors date back to the 1946 Philadelphia Warriors. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
 - **Our grade:** B, the same grade we gave it in April. It is No. 8 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
@@ -51,12 +51,21 @@ The second Warriors post is a short video with Curry in the jersey, posted half 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Warriors' Specter Edition video, via <a href="https://x.com/warriors" target="_blank" rel="noopener">@warriors</a></p>
 
+## How It Looked In The First Game
+
+**Final: Warriors 105, Clippers 103.** The Warriors wore the Specter for the first time on Sunday, November 29, at Chase Center, confirmed from the team's game photos and ESPN's highlights, and Gui Santos won it with a layup at the buzzer off a pass from Yaxel Lendeborg, who scored 26. The Clippers wore their white Association Edition. On the floor the blue streaks were brighter than in the posed photos and showed up on wide shots, on the shorts as well as the jersey, and the gold outline on the numbers was easy to read. The right side still looked plain black. How it compared with the Knicks', Pistons' and Kings' debuts the same night: [NBA Specter Edition jerseys on the court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/2127223372828622993"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"First time rocking the Specter Edition unis," via <a href="https://x.com/warriors" target="_blank" rel="noopener">@warriors</a></p>
+
 ## Every Game The Warriors Wear It
 
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #1D428A; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Warriors Specter Edition Games, 2026-27</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Sunday, November 29 vs Los Angeles Clippers, 5:30 p.m. PT.</strong> The debut. The Clippers wear their white Association Edition.</p>
+<p style="margin: 8px 0;"><strong>Sunday, November 29 vs Los Angeles Clippers.</strong> The debut, worn as scheduled: Warriors 105, Clippers 103. The Clippers wore their white Association Edition.</p>
 <p style="margin: 8px 0;"><strong>Tuesday, December 1 vs Utah Jazz, 7 p.m. PT.</strong> Moved up from 8 p.m., per the Warriors, on NBC Sports Bay Area. The Jazz wear their white Association Edition.</p>
 <p style="margin: 8px 0;"><strong>Tuesday, December 22 vs Dallas Mavericks, 7:30 p.m. PT.</strong> On NBC nationally. The Mavericks wear their white Association Edition.</p>
 </div>
@@ -89,7 +98,7 @@ So the Specter is not the Warriors' first black jersey. It is the third. What it
 
 ## When It Goes On Sale
 
-The Specter jerseys go on sale **November 30**. The Hawks' official Specter page gives that date for online sales, with in-arena sales starting December 3, and the Celtics say theirs are "dropping soon on-court, online and in-store." The Warriors have not posted their own sale details yet. Nike has not announced a price, so we are not guessing at one.
+The Specter jerseys go on sale **November 30**. The Hawks' official Specter page gives that date for online sales, with in-arena sales starting December 3, and the Celtics say theirs are "dropping soon on-court, online and in-store." The Warriors posted on November 29 that theirs was on sale that day at Golden State Shop at Thrive City, and online from November 30. Nike has not announced a price, so we are not guessing at one.
 
 ## Why The Warriors Got One
 
@@ -117,13 +126,13 @@ Black, with royal blue light streaks down the left side, black numbers outlined 
 
 Three home games: November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks.
 
-**When is the Warriors Specter jersey debut?**
+**When was the Warriors Specter jersey debut?**
 
-Sunday, November 29, 2026, at Chase Center against the Los Angeles Clippers, 5:30 p.m. Pacific. The Pistons, Knicks and Kings debut theirs the same night.
+Sunday, November 29, 2026, at Chase Center against the Los Angeles Clippers. The Warriors won 105-103. The Pistons, Knicks and Kings debuted theirs the same night.
 
 **When can I buy the Warriors Specter jersey?**
 
-The Specter jerseys go on sale November 30, per the Hawks' official page. The Warriors have not posted their own sale details yet.
+The Warriors said on November 29 that it was on sale that day at Golden State Shop at Thrive City and online from November 30.
 
 **How much is the Warriors Specter jersey?**
 
@@ -162,4 +171,4 @@ We grade it a B, the same as in April. The blue streaks look better in the offic
 - [Lakers Specter Edition Jersey: What The Black And Gold Uniform Looks Like And Every Game They Wear It](/stories/lakers-specter-edition-jersey-2026-27)
 - [Every New NBA Uniform, Logo, Court and Patch for 2026-27](/stories/every-new-nba-uniform-logo-court-patch-2026-27)
 
-*Sources: the Golden State Warriors' Specter Edition posts (November 23, 2026), the Warriors' December 1 game time change (November 20, 2026), the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Golden State Warriors, Nike or the NBA.*
+*Sources: the Golden State Warriors' Specter Edition posts (November 23 and 29, 2026), ESPN's game highlights and box score for November 29, the Warriors' December 1 game time change (November 20, 2026), the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Golden State Warriors, Nike or the NBA.*

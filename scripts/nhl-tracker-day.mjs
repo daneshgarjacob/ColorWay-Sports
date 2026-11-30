@@ -111,8 +111,28 @@ function useD5(date, md) {
   return !m || m[1].includes('data-card="nhl-d5"') || !m[1].includes("### ");
 }
 
+// api-web.nhle.com answers Node's default fetch (User-Agent "node") with HTTP 429;
+// a curl-style User-Agent gets a normal 200. A non-OK answer is retried a few times
+// (429 / 5xx), then fails with the status instead of a JSON parse error.
+const NHL_HEADERS = { "User-Agent": "curl/8.7.1", Accept: "application/json" };
+async function nhlScores(date) {
+  const url = `https://api-web.nhle.com/v1/score/${date}`;
+  for (let attempt = 1; ; attempt++) {
+    const r = await fetch(url, { headers: NHL_HEADERS });
+    if (r.ok) {
+      const text = await r.text();
+      try { return JSON.parse(text); } catch {
+        if (attempt >= 4) throw new Error(`NHL API returned HTTP ${r.status} but not JSON for ${url}: ${text.slice(0, 120)}`);
+      }
+    } else if ((r.status !== 429 && r.status < 500) || attempt >= 4) {
+      throw new Error(`NHL API answered HTTP ${r.status} ${r.statusText} for ${url}`);
+    }
+    await new Promise((res) => setTimeout(res, 3000 * attempt));
+  }
+}
+
 async function buildDay(date, d5) {
-  const res = await fetch(`https://api-web.nhle.com/v1/score/${date}`).then((r) => r.json());
+  const res = await nhlScores(date);
   const games = (res.games ?? []).filter((g) => g.gameDate === date && g.gameType !== 1);
   // Standing rule from the MLB tracker: newest game at the top of the day.
   games.sort((a, b) => new Date(b.startTimeUTC) - new Date(a.startTimeUTC));

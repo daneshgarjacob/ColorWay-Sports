@@ -40,9 +40,13 @@ for (const file of readdirSync(POSTS).filter((f) => f.endsWith(".md"))) {
       if (!f.aliases.some((a) => s.includes(a)) || /\?\**\s*$/.test(s)) continue; // skip FAQ questions
       const saysNone = NO_NAMES.test(s);
       const saysNames = HAS_NAMES.test(s) && !saysNone;
+      // namesOnBack describes the regular home/road uniforms. MLB's Players' Weekend
+      // (2017-2019) put names or nicknames on every club's special jerseys, the Yankees'
+      // included, so a sentence about that league-wide event is not a contradiction.
+      const specialEvent = /Players['’]? Weekend/i.test(s);
       const wrong =
         (f.namesOnBack === true && saysNone && !/road|away/i.test(s)) ||
-        (f.namesOnBack === false && saysNames);
+        (f.namesOnBack === false && saysNames && !specialEvent);
       if (wrong) {
         fails++;
         console.log(`✗ ${POSTS}/${file}:${lineOf(text, s)}  [${f.team} namesOnBack=${f.namesOnBack}]\n    ${s.trim().slice(0, 220)}\n    fact: ${f.source}`);
