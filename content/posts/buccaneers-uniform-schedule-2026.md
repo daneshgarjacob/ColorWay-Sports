@@ -3,19 +3,30 @@ topViewsRank: 4
 title: "Tampa Bay Buccaneers Jerseys & Uniforms 2026: Full Schedule"
 category: "NFL"
 date: "2026-08-13"
-updatedDate: "2026-11-29"
-excerpt: "Tampa Bay has confirmed two special uniform dates: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
+updatedDate: "2026-11-30"
+excerpt: "On Monday Night Football, November 30, the Buccaneers wear the pewter helmet, red jersey and pewter pants against Carolina. Next: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-tampa-bay-buccaneers.png"
 coverImage: "/images/posts/buccaneers-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
 coverImageFit: "cover"
+coverCredit:
+  author: "Tampa Bay Buccaneers"
+  url: "https://x.com/Buccaneers"
+  license: "via the team"
+homepageHero: "2026-11-30"
 league: "nfl"
 teams: ["tampa-bay-buccaneers"]
 ---
 
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
+
+**Update, November 30:** Tonight on Monday Night Football against Carolina (8:15 p.m. ET, ESPN), Tampa Bay wears the **pewter helmet, red jersey and pewter pants**, which the team posted with the line "Red & Pewter at home for Monday Night Football." The Panthers posted their side on Friday: the **black helmet, white jersey and white pants**. We grade the matchup a B. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2125605665594835110"></a></blockquote>
+</div>
 
 **Update, November 19:** Tampa Bay confirmed its Week 11 look at Detroit on Sunday, November 22 (1:00 p.m. ET, FOX): **all white**, the **pewter helmet, white jersey and white pants**, posted with the line "Headed to the Motor City in all white." The Lions are in their black alternate, so it is white against black. Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 

@@ -2,7 +2,7 @@
 title: "Maple Leafs Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 excerpt: "What the Maple Leafs wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #00205B 0%, #FFFFFF 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["toronto-maple-leafs"]
 ---
 
 <!-- nhl-top:start -->
-The Toronto Maple Leafs wore the white road sweater in their last game, a 3-2 overtime loss to the Pittsburgh Penguins at PPG Paints Arena on Saturday, November 28. Next up is Monday, November 30, at home against the Philadelphia Flyers at Scotiabank Arena, and the Maple Leafs are scheduled to wear the cream Hometown Remix sweater.
+The Toronto Maple Leafs wore the white road sweater in their last game, a 3-2 overtime loss to the Pittsburgh Penguins at PPG Paints Arena on Saturday, November 28. Next up is Monday, November 30, at home against the Philadelphia Flyers at Scotiabank Arena, and the Maple Leafs wear the cream Hometown Remix sweater, confirmed in the team's ["70s Remix Night" gameday post](https://x.com/MapleLeafs/status/2127412313435078965) on Monday morning.
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Maple Leafs Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the blue home sweater <strong>14</strong>, the white road sweater <strong>12</strong>, the cream Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(28 of 28 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Monday, November 30 vs. the Philadelphia Flyers: the cream Hometown Remix sweater, its 3rd night this season.</span></div></div>
 
@@ -70,7 +70,7 @@ The home dark, the road white, and the Black Flipside (Last Season's) third. The
 
 **What are the Toronto Maple Leafs wearing tonight?**
 
-Next game, Monday, November 30, at home against the Philadelphia Flyers: scheduled to wear the cream Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Maple Leafs have announced a special, and every game is confirmed from game photos the morning after.
+Next game, Monday, November 30, at home against the Philadelphia Flyers: the cream Hometown Remix sweater, confirmed in the team's ["70s Remix Night" gameday post](https://x.com/MapleLeafs/status/2127412313435078965). Expected calls follow the league default (dark at home, white on the road) unless the Maple Leafs have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Toronto Maple Leafs Hometown Remix jersey look like?**
 

@@ -3,7 +3,7 @@ title: "NFL Week 12 Uniforms 2026: What Every Team Is Wearing Sunday And Monday,
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-24"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 homepageHero: "2026-11-29"
 excerpt: "NFL Week 12 uniforms for Sunday, Nov. 29 and Monday, Nov. 30, from the teams' own posts: the Cardinals go all black against Washington in white over burgundy, the Chargers wear navy Super Chargers against the Patriots, the Jets go green on green at Miami, the Saints wear all white at Cincinnati, the Texans go all navy against the Ravens, and on Monday night the Panthers wear white over white against the Buccaneers in red over pewter. The Vikings went all purple against Atlanta. Plus every Thanksgiving and Black Friday result, with grades."
 gradient: "linear-gradient(135deg, #101820 0%, #0C1526 55%, #FFB612 130%)"
@@ -325,7 +325,7 @@ White with midnight green pants and the midnight green helmet, confirmed by the 
 
 **What is on Monday Night Football in Week 12?**
 
-The Carolina Panthers at the Tampa Bay Buccaneers, 8:15 p.m. ET on ESPN. Carolina wears the black helmet, white jersey and white pants, confirmed by the Panthers on November 27, and we expect Tampa Bay in red at home.
+The Carolina Panthers at the Tampa Bay Buccaneers, 8:15 p.m. ET on ESPN. Carolina wears the black helmet, white jersey and white pants, confirmed by the Panthers on November 27, and Tampa Bay wears the pewter helmet, red jersey and pewter pants, confirmed by the Buccaneers on November 25.
 
 **What are the Texans wearing against the Ravens?**
 
