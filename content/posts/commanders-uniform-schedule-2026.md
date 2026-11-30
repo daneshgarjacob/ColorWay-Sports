@@ -2,7 +2,7 @@
 title: "Commanders Uniform & Jersey Schedule 2026: Hail Raiser Dates"
 category: NFL
 date: "2026-07-16"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "Commanders uniform schedule 2026: white is the new primary, burgundy nine times, the black Hail Raiser alternate twice. Every Washington jersey, week by week."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
@@ -98,11 +98,11 @@ How does every one of these jerseys stack up? See our [Commanders jerseys 2026 r
 
 **What jersey are the Commanders wearing today?**
 
-Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in the burgundy helmet, white jersey and burgundy pants, confirmed by the team on November 28. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 12 at Arizona, November 29, worn: the burgundy helmet, white jersey and burgundy pants, as the team announced on November 28 and as ESPN's game photos show. The Cardinals wore the black helmet, black jersey and black pants. Final: Commanders 27, Cardinals 17. We grade the matchup a B+. Next up is Week 13 at Tennessee on Sunday, December 6, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What jerseys are the Commanders wearing this week?**
 
-Week 11 against the Bengals, Monday, November 23, worn: the all-black Hail Raiser in its first game, the black helmet with the Spear W, black jersey and black pants, confirmed from ESPN's game photos. The Bengals wore the orange helmet, white jersey and white pants, and Washington won 22-20 on a walk-off field goal. We grade the matchup an A-. Next up is Week 12 at Arizona on Sunday, November 29, in the burgundy helmet, white jersey and burgundy pants, confirmed by the team on November 28. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 12 at Arizona, November 29, worn: the burgundy helmet, white jersey and burgundy pants, as the team announced on November 28 and as ESPN's game photos show. The Cardinals wore the black helmet, black jersey and black pants. Final: Commanders 27, Cardinals 17. We grade the matchup a B+. Next up is Week 13 at Tennessee on Sunday, December 6, at 1:00 p.m. ET on CBS. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What uniform did the Commanders wear last week?**
 
@@ -110,7 +110,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Commanders wearing next week?**
 
-White at Arizona in Week 12 on Sunday, November 29, with the burgundy helmet and burgundy pants, as the team confirmed on November 28, after the Hail Raiser's 22-20 debut win over the Bengals on Monday night. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
+Week 13 is at Tennessee on Sunday, December 6, at 1:00 p.m. ET on CBS, after Washington wore the burgundy helmet, white jersey and burgundy pants in a 27-17 win at Arizona in Week 12. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
 
 **What jerseys do the Commanders have in 2026?**
 

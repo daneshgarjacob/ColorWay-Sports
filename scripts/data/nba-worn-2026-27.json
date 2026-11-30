@@ -4031,6 +4031,146 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Rockets black Statement with red trim, 76ers white Association; https://www.espn.com/nba/game/_/gameId/401910050)"
+    },
+    "2026-11-29 ATL@NYK": {
+      "score": {
+        "away": 132,
+        "home": 108
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Knicks royal blue and black striped Specter Edition with orange trim, first time worn; Hawks white Association; https://www.espn.com/nba/game/_/gameId/401910056)"
+    },
+    "2026-11-29 BOS@SAS": {
+      "score": {
+        "away": 105,
+        "home": 126
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (color vs color: Spurs black Icon, Celtics green Icon; https://www.espn.com/nba/game/_/gameId/401910052)"
+    },
+    "2026-11-29 DEN@TOR": {
+      "score": {
+        "away": 105,
+        "home": 118
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Raptors red Icon, Nuggets white Association; https://www.espn.com/nba/game/_/gameId/401910057)"
+    },
+    "2026-11-29 LAC@GSW": {
+      "score": {
+        "away": 103,
+        "home": 105
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Warriors black Specter with the blue side panels and gold trim, first time worn; Clippers white Association; https://www.espn.com/nba/game/_/gameId/401910059)"
+    },
+    "2026-11-29 LAL@MEM": {
+      "score": {
+        "away": 103,
+        "home": 95
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Grizzlies light blue Statement, Lakers white Association; https://www.espn.com/nba/game/_/gameId/401910051)"
+    },
+    "2026-11-29 MIA@CLE": {
+      "score": {
+        "away": 124,
+        "home": 119
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Cavaliers wine Icon, Heat white Association; https://www.espn.com/nba/game/_/gameId/401910054)"
+    },
+    "2026-11-29 MIN@SAC": {
+      "score": {
+        "away": 116,
+        "home": 98
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Kings black Specter with the purple glow, first time worn; Timberwolves white Association; https://www.espn.com/nba/game/_/gameId/401910060)"
+    },
+    "2026-11-29 NOP@POR": {
+      "score": {
+        "away": 109,
+        "home": 112
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Trail Blazers white Association, Pelicans navy Icon; https://www.espn.com/nba/game/_/gameId/401910058)"
+    },
+    "2026-11-29 ORL@DET": {
+      "score": {
+        "away": 108,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pistons black Specter with the flames, Magic white pinstripe Association; https://www.espn.com/nba/game/_/gameId/401910055)"
+    },
+    "2026-11-29 PHX@UTA": {
+      "score": {
+        "away": 105,
+        "home": 112
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Jazz white Association, Suns black PHOENIX Statement; https://www.espn.com/nba/game/_/gameId/401910053)"
     }
   }
 }

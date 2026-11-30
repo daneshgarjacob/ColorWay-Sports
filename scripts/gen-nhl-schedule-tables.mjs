@@ -11,7 +11,8 @@
 //   1. node scripts/nhl-game-photos.mjs <YYYYMMDD>   -> downloads ESPN game frames to view
 //   2. add one entry per verified game to scripts/data/nhl-game-log-2026-27.json
 //      ("<date> <AWAY>@<HOME>": { "confirmed": true, ... } plus any non-default side)
-//   3. node scripts/gen-nhl-schedule-tables.mjs       -> rewrites all 32 tables
+//   3. node scripts/gen-nhl-schedule-tables.mjs       -> rewrites all 32 tables, then runs
+//      scripts/gen-nhl-schedule-tops.mjs (page tops, FAQ answers, bottom lines, NHL hub)
 //      (or `npm run nhl:daily`, which also runs scripts/nhl-tracker-day.mjs --all --write
 //      to refresh the daily tracker post; /nhl-tracker/<team> reads the log at build)
 // Overrides (thirds, specials, confirmed calls) live in the data file, never in the
@@ -135,3 +136,11 @@ for (const [slug, { tri, short }] of Object.entries(TEAMS)) {
   console.log(`✓ ${slug}: 84 games (${games.filter(g => g.homeTeam.abbrev === tri).length} home)`);
 }
 console.log(`${done}/32 posts updated (updatedDate ${TODAY})`);
+
+// Then the in-season top of each page (last game / next game / season counts / next
+// special night, FAQ answers, bottom line) and the NHL hub, from the same log.
+// Skip with --no-tops. See scripts/gen-nhl-schedule-tops.mjs.
+if (!process.argv.includes("--no-tops")) {
+  const { execFileSync } = await import("node:child_process");
+  execFileSync(process.execPath, [new URL("./gen-nhl-schedule-tops.mjs", import.meta.url).pathname], { stdio: "inherit" });
+}

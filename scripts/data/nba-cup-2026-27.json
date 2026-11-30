@@ -1,0 +1,20 @@
+{
+ "_readme": "NBA Cup 2026-27 knockout state, read by scripts/gen-nba-uniform-counts.mjs and gen-nba-schedule-tables.mjs. Update as rounds are played: add semifinal games to nba-schedule-2026-27.txt once the league dates them (Dec 8 or 9), and the quarterfinal losers' 82nd games (Dec 7, 9 or 10) once set. The championship does not count as a regular-season game and stays out of the schedule file.",
+ "checked": "2026-11-29",
+ "sources": [
+  "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+  "https://www.nba.com/news/nba-cup-101",
+  "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+  "content-api-prod.nba.com team schedules (gameSubtype in-season-knockout, LockerVision uniform calls)"
+ ],
+ "groupPlayEnded": "2026-11-27",
+ "quarterfinals": {
+  "2026-12-04|PHI|ATL": "East",
+  "2026-12-04|SAS|DAL": "West",
+  "2026-12-05|BOS|DET": "East",
+  "2026-12-05|MEM|POR": "West"
+ },
+ "semifinals": "December 8 or 9, at the higher seed's arena",
+ "championship": "Friday, December 11 at Hinkle Fieldhouse in Indianapolis",
+ "nonKnockoutGames": ["2026-12-06", "2026-12-07", "2026-12-10"]
+}

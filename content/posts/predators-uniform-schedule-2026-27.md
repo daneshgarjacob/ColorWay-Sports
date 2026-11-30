@@ -3,7 +3,7 @@ title: "Predators Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Every Predators sweater for 2026-27 and when they wear it. The full uniform closet now, with the game-by-game schedule filled in as the season runs."
+excerpt: "What the Predators wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #FFB81C 0%, #041E42 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["nashville-predators"]
 ---
 
-The Nashville Predators open 2026-27 at Bridgestone Arena on Thursday, October 1 against the Minnesota Wild. This is the full Predators uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Nashville Predators wore the white road sweater in their last game, a 3-2 win over the Detroit Red Wings at Little Caesars Arena on Saturday, November 28. Next up is Monday, November 30, at home against the Ottawa Senators at Bridgestone Arena, and the Predators are expected in the gold home sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Predators announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Predators Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>12</strong>, the gold home sweater <strong>11</strong>, the navy Hometown Remix sweater <strong>3</strong> <span style="color: #8892a0;">(26 of 26 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, December 5 vs. the Columbus Blue Jackets: the navy Hometown Remix sweater, its 4th night this season.</span></div></div>
+
+This is the full Nashville Predators uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -65,7 +69,7 @@ The home dark and the road white are the whole closet right now. The league-wide
 
 **What are the Nashville Predators wearing tonight?**
 
-Once the season opens we log the Predators sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Monday, November 30, at home against the Ottawa Senators: expected to wear the gold home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Predators have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Nashville Predators Hometown Remix jersey look like?**
 
@@ -81,8 +85,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Nashville Predators wore last game?**
 
-Right here. This page is the Predators uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the Detroit Red Wings, the Predators wore the white road sweater. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Predators closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 26 games the Predators have worn 3 different sweaters, 1 of them special. The next special night is Saturday, December 5 against the Columbus Blue Jackets, in the navy Hometown Remix sweater. This page is updated the morning after every game.

@@ -3,7 +3,7 @@ title: "Winnipeg Jets Uniform Schedule 2026-27: Every Sweater and When They Wear
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Every Winnipeg Jets sweater for 2026-27, including the new white Heritage Classic jersey for Oct. 25 vs Montreal, and the game-by-game schedule."
+excerpt: "What the Jets wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #004C97 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["winnipeg-jets"]
 ---
 
-The Winnipeg Jets open 2026-27 at Canada Life Centre on Friday, October 2 against the Boston Bruins. This is the full Winnipeg Jets uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Winnipeg Jets wore the white road sweater in their last game, a 2-1 loss to the New Jersey Devils at Prudential Center on Saturday, November 28. Next up is Monday, November 30, at home against the Chicago Blackhawks at Canada Life Centre, and the Jets are expected in the navy home sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Winnipeg Jets announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Jets Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>13</strong>, the navy home sweater <strong>8</strong>, the Heritage Blue alternate <strong>3</strong>, the navy Hometown Remix sweater <strong>3</strong>, the white Heritage Classic sweater <strong>1</strong> <span style="color: #8892a0;">(28 of 28 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Thursday, December 10 vs. the Chicago Blackhawks: the navy Hometown Remix sweater, its 4th night this season.</span></div></div>
+
+This is the full Winnipeg Jets uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -79,7 +83,7 @@ The home dark, the road white, and the Heritage Blue third. There is also a one-
 
 **What are the Winnipeg Jets wearing tonight?**
 
-Once the season opens we log the Winnipeg Jets sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Monday, November 30, at home against the Chicago Blackhawks: expected to wear the navy home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Jets have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Winnipeg Jets Hometown Remix jersey look like?**
 
@@ -95,8 +99,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Winnipeg Jets wore last game?**
 
-Right here. This page is the Winnipeg Jets uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the New Jersey Devils, the Jets wore the white road sweater. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Winnipeg Jets closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 28 games the Jets have worn 5 different sweaters, 3 of them special. The next special night is Thursday, December 10 against the Chicago Blackhawks, in the navy Hometown Remix sweater. This page is updated the morning after every game.

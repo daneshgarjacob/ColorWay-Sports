@@ -19,6 +19,13 @@
 //        rewrites the 30 team schedule posts' tables (played rows: worn + score,
 //        Changed when the call differs). /nba-tracker/<team> reads the same JSON
 //        at build.
+//   3b. node scripts/gen-nba-uniform-counts.mjs
+//        rewrites the top of all 30 team posts (what they wore last game, what they
+//        wear next, season-so-far counts, next special night) and the NBA hub's top
+//        (special jerseys this week, NBA Cup). Run it EVERY morning, even on a night
+//        with no games: the "next game" lines are dated. When a new knockout game
+//        or jersey call appears (scripts/data/nba-cup-2026-27.json explains what to
+//        add), add it to the data files first, then re-run steps 3 and 3b.
 //   4. node scripts/nba-tracker-day.mjs --all --write
 //        refreshes the NBA daily tracker post (content/posts/nba-uniform-tracker-2026-27.md):
 //        one D5 card per confirmed game, newest night first. A new night gets an auto

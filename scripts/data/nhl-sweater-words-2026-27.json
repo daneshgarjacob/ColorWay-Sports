@@ -1,0 +1,49 @@
+{
+  "_readme": [
+    "Plain-English sweater names for the generated top of the 32 NHL team schedule posts (scripts/gen-nhl-schedule-tops.mjs).",
+    "Color FIRST, then the name: 'black home sweater', 'brown Hometown Remix Varsity Sweater'. The generator adds 'the'.",
+    "home / road = the default sweaters. calls = every non-default 'call' used in scripts/data/nhl-game-log-2026-27.json for that team, mapped to a sweater id.",
+    "A call that maps to 'home' or 'road' counts toward that sweater (e.g. 'Black on the Road' is the home sweater worn away).",
+    "sweaters = phrases for the special ids. light: true marks a white/cream sweater (the visitor then usually wears a dark).",
+    "' Debut' is stripped from a call before lookup. A call missing here prints a warning and falls back to the raw call text: add it.",
+    "Every color below comes from the confirmed game-log sources or the closet cards on the team's own schedule post."
+  ],
+  "outdoorGames": [
+    {"date": "2026-12-31", "away": "COL", "home": "UTA", "event": "Winter Classic", "venue": "Rice-Eccles Stadium in Salt Lake City", "story": "/stories/utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027", "sweatersRevealed": true},
+    {"date": "2027-02-20", "away": "VGK", "home": "DAL", "event": "Stadium Series", "venue": "AT&T Stadium in Arlington", "story": null, "sweatersRevealed": false}
+  ],
+  "teams": {
+    "ANA": {"home": "orange home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "green Hometown Remix sweater"}}},
+    "BOS": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black on the Road": "home"}, "sweaters": {"remix": {"phrase": "brown Hometown Remix Varsity Sweater"}}},
+    "BUF": {"home": "royal blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black and Red Goathead": "goathead"}, "sweaters": {"remix": {"phrase": "royal blue Hometown Remix sweater"}, "goathead": {"phrase": "black Goathead third jersey"}}},
+    "CAR": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Home Red": "red", "Red on the Road": "red"}, "sweaters": {"remix": {"phrase": "storm gray Hometown Remix sweater"}, "red": {"phrase": "red alternate sweater"}}},
+    "CBJ": {"home": "navy home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Cannon Third": "cannon"}, "sweaters": {"remix": {"phrase": "gray Hometown Remix sweater"}, "cannon": {"phrase": "navy Cannon third jersey"}}},
+    "CGY": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "2004 Retro Black C": "retro", "Red on the Road": "home"}, "sweaters": {"remix": {"phrase": "red Hometown Remix sweater with the gold Flaming C"}, "retro": {"phrase": "red 2004 Retro sweater with the black Flaming C"}}},
+    "CHI": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black Alternate": "black", "Centennial Jersey": "centennial"}, "sweaters": {"remix": {"phrase": "kelly green Hometown Remix sweater"}, "black": {"phrase": "black alternate sweater"}, "centennial": {"phrase": "red Centennial jersey"}}},
+    "COL": {"home": "burgundy home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Burgundy on the Road": "home", "Navy Alternate": "navy", "Winter Classic": "wc"}, "sweaters": {"remix": {"phrase": "white Hometown Remix sweater", "light": true}, "navy": {"phrase": "navy alternate sweater"}, "wc": {"phrase": "cream Winter Classic jersey with the burgundy Tuscan C", "light": true}}},
+    "DAL": {"home": "Victory Green home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "The 99 Black Alternate": "the99"}, "sweaters": {"remix": {"phrase": "white Hometown Remix sweater", "light": true}, "the99": {"phrase": "black The 99 alternate"}}},
+    "DET": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Centennial Sweater": "centennial", "Red on the Road": "home"}, "sweaters": {"remix": {"phrase": "red and white Hometown Remix sweater"}, "centennial": {"phrase": "red Centennial sweater"}}},
+    "EDM": {"home": "royal blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Oil Country Tan": "tan"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}, "tan": {"phrase": "cream Oil Country Tan alternate", "light": true}}},
+    "FLA": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "coral sunset Hometown Remix sweater"}}},
+    "LAK": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black on the Road": "home"}, "sweaters": {"remix": {"phrase": "purple Hometown Remix sweater"}}},
+    "MIN": {"home": "forest green home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}}},
+    "MTL": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Heritage Classic": "heritage"}, "sweaters": {"remix": {"phrase": "white Hometown Remix sweater", "light": true}, "heritage": {"phrase": "red Heritage Classic sweater"}}},
+    "NJD": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Red on the Road": "home"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}}},
+    "NSH": {"home": "gold home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "navy Hometown Remix sweater"}}},
+    "NYI": {"home": "royal blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Royal Blue on the Road": "home"}, "sweaters": {"remix": {"phrase": "white Hometown Remix Fisherman sweater", "light": true}}},
+    "NYR": {"home": "blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Navy Shield Third": "shield", "Centennial Jersey": "centennial"}, "sweaters": {"remix": {"phrase": "navy Hometown Remix sweater"}, "shield": {"phrase": "navy Shield third jersey"}, "centennial": {"phrase": "light blue Centennial jersey"}}},
+    "OTT": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black on the Road": "home", "Red Third": "red"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}, "red": {"phrase": "red third jersey"}}},
+    "PHI": {"home": "orange home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "White at Home": "road"}, "sweaters": {"remix": {"phrase": "gray Hometown Remix sweater"}}},
+    "PIT": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Gold Third": "gold", "Home Dark + 60th Patch": "home", "Road White + 60th Helmet Logo": "road"}, "sweaters": {"remix": {"phrase": "blue pop-art Hometown Remix sweater"}, "gold": {"phrase": "gold third jersey"}}},
+    "SEA": {"home": "deep sea blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black Third": "black"}, "sweaters": {"remix": {"phrase": "deep sea blue Hometown Remix sweater"}, "black": {"phrase": "black third jersey"}}},
+    "SJS": {"home": "teal home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Cali Fin Black Third": "califin", "Teal on the Road": "home"}, "sweaters": {"remix": {"phrase": "teal Hometown Remix sweater"}, "califin": {"phrase": "black Cali Fin third jersey"}}},
+    "STL": {"home": "blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}}},
+    "TBL": {"home": "blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}}},
+    "TOR": {"home": "blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix"}, "sweaters": {"remix": {"phrase": "cream Hometown Remix sweater", "light": true}}},
+    "UTA": {"home": "black home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Winter Classic": "wc"}, "sweaters": {"remix": {"phrase": "mountain blue Hometown Remix sweater"}, "wc": {"phrase": "Mountain Blue and brown Winter Classic jersey"}}},
+    "VAN": {"home": "blue home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Black Skate Alternate": "skate"}, "sweaters": {"remix": {"phrase": "navy Hometown Remix sweater"}, "skate": {"phrase": "black Skate alternate"}}},
+    "VGK": {"home": "gold home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Steel Grey (Final Wear)": "steel", "White at Home": "road"}, "sweaters": {"remix": {"phrase": "black Hometown Remix sweater"}, "steel": {"phrase": "steel grey alternate"}}},
+    "WPG": {"home": "navy home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Navy on the Road": "home", "Heritage Alternate": "heritageblue", "Heritage Classic": "heritage"}, "sweaters": {"remix": {"phrase": "navy Hometown Remix sweater"}, "heritageblue": {"phrase": "Heritage Blue alternate"}, "heritage": {"phrase": "white Heritage Classic sweater", "light": true}}},
+    "WSH": {"home": "red home sweater", "road": "white road sweater", "calls": {"Hometown Remix": "remix", "Screaming Eagle": "eagle"}, "sweaters": {"remix": {"phrase": "blue Hometown Remix sweater"}, "eagle": {"phrase": "red Screaming Eagle third jersey"}}}
+  }
+}

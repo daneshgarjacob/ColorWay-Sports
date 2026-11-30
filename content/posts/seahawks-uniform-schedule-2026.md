@@ -3,7 +3,7 @@ topViewsRank: 9
 title: "Seahawks Jerseys & Uniforms 2026: Schedule and This Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "The Seahawks' 2026 uniform schedule: confirmed dates for two royal blue throwback games and the Christmas Day Rivalries jersey, plus the college navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
@@ -120,11 +120,11 @@ How does every one of these jerseys stack up? See our [Seahawks jerseys 2026 ran
 
 **What jersey are the Seahawks wearing today?**
 
-Week 10 at Las Vegas, November 15, worn: navy helmet, white jersey and white pants with navy socks, confirmed from the team's game-day photos. The Raiders wore the silver helmet, black jersey and silver pants, and Seattle won 21-13. We grade the matchup a B. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wears the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 12 at San Francisco, November 29, worn: the navy helmet, white jersey and navy pants, "White on Navy," as the team announced on November 25 and as ESPN's game photos show. The 49ers wore the gold helmet, scarlet jersey and gold pants. Final: 49ers 20, Seahawks 17. We grade the matchup a B. Next up is Week 13 against Dallas at home on Monday night, December 7, at 8:15 p.m. ET on ESPN. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wears the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 **What jerseys are the Seahawks wearing this week?**
 
-Week 10 at Las Vegas, November 15, worn: navy helmet, white jersey and white pants with navy socks, confirmed from the team's game-day photos. The Raiders wore the silver helmet, black jersey and silver pants, and Seattle won 21-13. We grade the matchup a B. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wears the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 12 at San Francisco, November 29, worn: the navy helmet, white jersey and navy pants, "White on Navy," as the team announced on November 25 and as ESPN's game photos show. The 49ers wore the gold helmet, scarlet jersey and gold pants. Final: 49ers 20, Seahawks 17. We grade the matchup a B. Next up is Week 13 against Dallas at home on Monday night, December 7, at 8:15 p.m. ET on ESPN. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wears the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2115587643509723630"></a></blockquote>

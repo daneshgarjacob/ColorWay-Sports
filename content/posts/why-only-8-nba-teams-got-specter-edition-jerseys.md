@@ -2,7 +2,7 @@
 title: "Why Did Only 8 NBA Teams Get Specter Edition Jerseys? The Reason Nike Picked These Eight"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-11-23"
+updatedDate: "2026-11-29"
 excerpt: "Only eight NBA teams have a Specter Edition jersey: the Kings, Pistons, Celtics, Knicks, Warriors, Hawks, 76ers and Lakers. Nike gave it to the league's oldest franchises, and these eight are every team still around from the first NBA season in 1949-50. Each team's founding year, why the Bulls, Heat and Spurs missed out, every Specter date and when the jerseys go on sale."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -115,7 +115,7 @@ Founded in 1946 as the **Buffalo Bisons** of the NBL. They lasted 38 days in Buf
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Hawks' Specter Edition, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
 
-**Specter nights (all at home):** Dec. 3, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
+**Specter nights (all at home):** Dec. 2, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
 
 ### Philadelphia 76ers: 1946
 
@@ -180,14 +180,14 @@ Three home games each, 24 in all, between Sunday, November 29 and Tuesday, Decem
 <p style="margin: 6px 0;"><strong>Warriors:</strong> Nov. 29, Dec. 1, Dec. 22</p>
 <p style="margin: 6px 0;"><strong>76ers:</strong> Dec. 1, Dec. 12, Dec. 17</p>
 <p style="margin: 6px 0;"><strong>Celtics:</strong> Dec. 2, Dec. 14, Dec. 20</p>
-<p style="margin: 6px 0;"><strong>Hawks:</strong> Dec. 3, Dec. 23, Dec. 29</p>
+<p style="margin: 6px 0;"><strong>Hawks:</strong> Dec. 2, Dec. 23, Dec. 29</p>
 <p style="margin: 6px 0;"><strong>Lakers:</strong> Dec. 14, Dec. 21, Dec. 23</p>
 </div>
 </div>
 
 ## When And Where They Go On Sale
 
-The Hawks' official Specter page says the jerseys and apparel are available **online at the Hawks Shop on November 30** and **in the arena starting December 3**, the night of the Hawks' first Specter game. The Celtics' post says the jerseys are "dropping soon on-court, online and in-store," and the Kings are taking sign-ups for release news at kings.com/Specter. We have not seen a price from Nike or any team yet, so we are leaving it out until one is posted.
+The Hawks' official Specter page says the jerseys and apparel are available **online at the Hawks Shop on November 30** and **in the arena starting December 3**. The Hawks' first Specter game, against the Pacers, is now December 2: the NBA moved it up a day from December 3. The Celtics' post says the jerseys are "dropping soon on-court, online and in-store," and the Kings are taking sign-ups for release news at kings.com/Specter. We have not seen a price from Nike or any team yet, so we are leaving it out until one is posted.
 
 ## Our Take
 

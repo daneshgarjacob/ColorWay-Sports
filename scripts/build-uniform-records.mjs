@@ -352,8 +352,8 @@ const NBA_TEAMS = {
 // Same tricode -> tile nickname map as lib/nbaTiles.ts.
 const tileNick = (tri) => ({ BKN: "nets", GSW: "warriors", LAC: "clippers", MIN: "timberwolves", NOP: "pelicans", OKC: "thunder", PHI: "76ers", POR: "trail-blazers", SAS: "spurs" })[tri] ?? NBA_TEAMS[tri].split(" ").slice(-1)[0].toLowerCase();
 const edition = (call) =>
-  /^Association/.test(call) ? "association" : /^Icon/.test(call) ? "icon" : /^Statement/.test(call) ? "statement" : /^Classic/.test(call) ? "classic" : /City/.test(call) ? "city" : null;
-const EDITION_LABEL = { association: "Association Edition", icon: "Icon Edition", statement: "Statement Edition", classic: "Classic Edition", city: "City Edition" };
+  /^Association/.test(call) ? "association" : /^Icon/.test(call) ? "icon" : /^Statement/.test(call) ? "statement" : /^Classic/.test(call) ? "classic" : /^Specter/.test(call) ? "specter" : /City/.test(call) ? "city" : null;
+const EDITION_LABEL = { association: "Association Edition", icon: "Icon Edition", statement: "Statement Edition", classic: "Classic Edition", city: "City Edition", specter: "Specter Edition" };
 const NBA_HEX = {
   White: "#FFFFFF", Black: "#111111", Red: "#C8102E", "Royal Blue": "#1D428A", Navy: "#0C2340", Purple: "#552583",
   Blue: "#006BB6", Silver: "#A7A9AC", Orange: "#F58426", Green: "#007A33", Yellow: "#FDB927", Wine: "#860038",

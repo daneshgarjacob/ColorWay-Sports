@@ -2,7 +2,7 @@
 title: "College Basketball Uniforms 2026-27 Ranked: Every New Jersey And Throwback, Home And Away"
 category: "College"
 date: "2026-11-13"
-updatedDate: "2026-11-14"
+updatedDate: "2026-11-29"
 author: "jake-daneshgar"
 excerpt: "Every new jersey, alternate and throwback the top college basketball programs have officially revealed for 2026-27, ranked and graded. Maryland's 2002 title throwback edges Tennessee's new cream adidas set for No. 1, Ohio State's scarlet throwback lands last, and the blue bloods have changed almost nothing."
 gradient: "linear-gradient(135deg, #1a1208 0%, #3a1f0b 55%, #E0701F 135%)"
@@ -44,7 +44,7 @@ The take: the gold in the trim is exactly what the current Maryland set is missi
 
 Cream jersey and shorts, an orange cursive Vols script across the chest with a white outline, and orange and white double stripes around the collar, the arm holes, the waistband and the leg openings. It is the same idea as the cream set Tennessee wore with Nike, rebuilt by adidas with the retro trefoil logo instead of the three-stripe mark. They debut against Michigan State on Tuesday, Nov. 17.
 
-The take: the best alternate in the SEC survived the brand switch, and the double stripe is the best part of it. It is a hair behind Maryland only because we have not seen it in a game yet. **Grade: A-**
+The take: the best alternate in the SEC survived the brand switch, and the double stripe is the best part of it. Tennessee wore it for the first time on November 17 against Michigan State, and it stays a hair behind Maryland. **Grade: A-**
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vol_Hoops/status/2116236296678969631"></a></blockquote>
@@ -146,11 +146,26 @@ Arizona signed Carvana. The patch is the news here, not the jersey, which is the
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ArizonaMBB/status/2116263101679206578"></a></blockquote>
 </div>
 
+## Game-By-Game Uniform Schedules
+
+What ten of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
+
+- [Arkansas Basketball Uniform Schedule 2026-27](/stories/arkansas-basketball-uniform-schedule-2026-27)
+- [Duke Basketball Uniform Schedule 2026-27](/stories/duke-basketball-uniform-schedule-2026-27)
+- [Indiana Basketball Uniform Schedule 2026-27](/stories/indiana-basketball-uniform-schedule-2026-27)
+- [Kansas Basketball Uniform Schedule 2026-27](/stories/kansas-basketball-uniform-schedule-2026-27)
+- [Kentucky Basketball Uniform Schedule 2026-27](/stories/kentucky-basketball-uniform-schedule-2026-27)
+- [Louisville Basketball Uniform Schedule 2026-27](/stories/louisville-basketball-uniform-schedule-2026-27)
+- [Maryland Basketball Uniform Schedule 2026-27](/stories/maryland-basketball-uniform-schedule-2026-27)
+- [North Carolina Basketball Uniform Schedule 2026-27](/stories/north-carolina-basketball-uniform-schedule-2026-27)
+- [Tennessee Basketball Uniform Schedule 2026-27](/stories/tennessee-basketball-uniform-schedule-2026-27)
+- [UConn Basketball Uniform Schedule 2026-27](/stories/uconn-basketball-uniform-schedule-2026-27)
+
 ## Dates To Watch
 
 These are the special-uniform games teams have officially announced. We will add more as they come.
 
-- **Tuesday, Nov. 17: Tennessee vs. Michigan State.** Tennessee debuts the cream adidas alternates.
+- **Tuesday, Nov. 17: Tennessee vs. Michigan State.** Tennessee wore the cream adidas alternates for the first time.
 - **Saturday, Jan. 16: Maryland vs. Illinois.** Second of Maryland's three 2002 throwback games.
 - **Saturday, Feb. 13: Maryland vs. Indiana.** The last throwback game, and the night Maryland honors the 2002 title team. Indiana is the team Maryland beat in that title game.
 

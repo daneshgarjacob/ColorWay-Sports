@@ -3,7 +3,7 @@ topViewsRank: 6
 title: "Baltimore Ravens Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "The Ravens have named all three 2026 theme games: White Noise Week 2, Purple Rising on Thursday night Week 9, and the all-black Darkness Falls on Monday night Week 10."
 gradient: "linear-gradient(135deg, #241773 0%, #1a1040 55%, #9E7C0C 130%)"
 coverImage: "/images/posts/ravens-uniforms-2026-reveal/full-ravens-image.jpg"
@@ -161,7 +161,7 @@ How does every one of these jerseys stack up? See our [Ravens jerseys 2026 ranki
 
 **What jersey are the Ravens wearing today?**
 
-Week 11 at Carolina, November 22, worn: black helmet, white jersey, purple pants and white socks, as the team announced. The Panthers wore the silver helmet, black jersey and silver pants and won 35-33. We grade the matchup a B. Next up is Week 12 at Houston on Sunday, November 29, in the black helmet, white jersey and black pants, confirmed by the team on November 25. This answer updates every week. For the rest of the season: Purple if Baltimore is at M&T Bank Stadium, white if they are on the road, with three confirmed exceptions: Week 2 against the Saints is the all-white White Noise game, Week 9 against the Jaguars is the all-purple Purple Rising game, and Week 10 against the Chargers is the all-black Darkness Falls game. We also have purple on the road in Rio in Week 3 and at Cincinnati in Week 17, and the black Darkness Falls jersey at home against Tampa Bay in Week 14 and Pittsburgh in Week 18.
+Week 12 at Houston, November 29, worn: the black helmet, white jersey and black pants, as the team announced on November 25 and as its game photos show. The Texans wore the navy helmet, Deep Steel Blue jersey and navy pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 14, after the Week 13 bye. This answer updates every week. For the rest of the season: Purple if Baltimore is at M&T Bank Stadium, white if they are on the road, with three confirmed exceptions: Week 2 against the Saints is the all-white White Noise game, Week 9 against the Jaguars is the all-purple Purple Rising game, and Week 10 against the Chargers is the all-black Darkness Falls game. We also have purple on the road in Rio in Week 3 and at Cincinnati in Week 17, and the black Darkness Falls jersey at home against Tampa Bay in Week 14 and Pittsburgh in Week 18.
 
 **What is the Ravens White Noise uniform?**
 
@@ -169,7 +169,7 @@ A white home look from the Next Flight collection: white jersey, white pants and
 
 **What jerseys are the Ravens wearing this week?**
 
-Week 11 at Carolina, November 22, worn: black helmet, white jersey, purple pants and white socks, as the team announced. The Panthers wore the silver helmet, black jersey and silver pants and won 35-33. We grade the matchup a B. Next up is Week 12 at Houston on Sunday, November 29, in the black helmet, white jersey and black pants, confirmed by the team on November 25. For the rest of the season: Purple if Baltimore is at M&T Bank Stadium, white if they are on the road, with three confirmed exceptions: Week 2 against the Saints is the all-white White Noise game, Week 9 against the Jaguars is the all-purple Purple Rising game, and Week 10 against the Chargers is the all-black Darkness Falls game. We also have purple on the road in Rio in Week 3 and at Cincinnati in Week 17, and the black Darkness Falls jersey at home against Tampa Bay in Week 14 and Pittsburgh in Week 18.
+Week 12 at Houston, November 29, worn: the black helmet, white jersey and black pants, as the team announced on November 25 and as its game photos show. The Texans wore the navy helmet, Deep Steel Blue jersey and navy pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 14, after the Week 13 bye. For the rest of the season: Purple if Baltimore is at M&T Bank Stadium, white if they are on the road, with three confirmed exceptions: Week 2 against the Saints is the all-white White Noise game, Week 9 against the Jaguars is the all-purple Purple Rising game, and Week 10 against the Chargers is the all-black Darkness Falls game. We also have purple on the road in Rio in Week 3 and at Cincinnati in Week 17, and the black Darkness Falls jersey at home against Tampa Bay in Week 14 and Pittsburgh in Week 18.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Ravens/status/2122497198155866302"></a></blockquote>

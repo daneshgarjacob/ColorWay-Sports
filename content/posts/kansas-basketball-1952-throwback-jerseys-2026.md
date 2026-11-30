@@ -68,6 +68,8 @@ It is a classy throwback with a real story, and the gold trophy tag is a great d
 <img src="/images/posts/kansas-basketball-1952-throwback-jerseys-2026/number-32.jpg" alt="Kansas player in the 1952 throwback number 32 tossing a ball, next to a back view of a red number with a blue outline" style="display: block; width: 100%; max-width: 560px; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Photo: Kansas Men's Basketball</p>
 
+What Kansas wears every game this season, and the throwback's dates once Kansas announces them, is on our [Kansas basketball uniform schedule](/stories/kansas-basketball-uniform-schedule-2026-27).
+
 For more on college throwbacks, see [what would happen if every college football team wore its throwback full time](/stories/what-if-every-college-football-team-wore-its-throwback).
 
 ## Frequently Asked Questions

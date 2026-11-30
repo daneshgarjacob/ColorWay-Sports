@@ -3,7 +3,7 @@ title: "Tennessee Basketball's New Cream adidas Uniform: Orange 'Vols' Script, t
 author: "jake-daneshgar"
 category: "College"
 date: "2026-10-30"
-updatedDate: "2026-10-30"
+updatedDate: "2026-11-29"
 excerpt: "Tennessee men's basketball revealed its cream adidas uniform on October 30: orange 'Vols' script, double orange stripes on the collar, arms and shorts, and the adidas trefoil instead of the Nike swoosh. It debuts Tuesday, November 17, against Michigan State. Every detail and what changed from the Nike version."
 gradient: "linear-gradient(135deg, #1c140d 0%, #3a2410 55%, #FF8200 130%)"
 coverImage: "/images/posts/tennessee-basketball-cream-adidas-jerseys-2026/cover.jpg"
@@ -29,6 +29,8 @@ teams: ["tennessee-volunteers", "sec"]
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Tennessee's cream uniform reveal, via <a href="https://x.com/Vol_Hoops" target="_blank" rel="noopener">@Vol_Hoops</a></p>
 
 The team announced it with an ice cream shop video captioned "I scream, you scream." The post reads: "new @adidas cream unis debut 11.17."
+
+**Update, November 29:** Confirmed from ESPN's game highlights, Tennessee wore the cream uniform for the first time on **Tuesday, November 17, against Michigan State**, and won 61-46. In the November 3 opener against Wofford, Tennessee wore the white home uniform with orange lettering. Every Tennessee game this season is on our [Tennessee basketball uniform schedule](/stories/tennessee-basketball-uniform-schedule-2026-27).
 
 ## What the New Cream Uniform Looks Like
 

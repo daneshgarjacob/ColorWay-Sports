@@ -126,12 +126,18 @@ export function buildTeamQuickLinks(): Record<string, TeamQuickLinksEntry> {
   // Uniform schedule posts, indexed by the team they are tagged with. Slug shape
   // is checked too so a general team story can never be mistaken for a schedule.
   const scheduleByTeam = new Map<string, string>();
+  // College basketball schedules (duke-basketball-uniform-schedule-2026-27)
+  // share the school's tag with its football schedule. They are newer, so they
+  // would win the "first post" race and take over the football link that
+  // "More For Your Team" parses; they get their own button instead.
+  const cbbScheduleByTeam = new Map<string, string>();
   for (const post of getAllPosts()) {
     // Football and baseball run on a single year (2026); basketball and hockey
     // straddle two (2026-27), so both shapes have to match.
     if (!/-uniform-schedule-\d{4}(-\d{2})?$/.test(post.slug)) continue;
+    const map = /-basketball-uniform-schedule-/.test(post.slug) ? cbbScheduleByTeam : scheduleByTeam;
     for (const t of post.teams ?? []) {
-      if (!scheduleByTeam.has(t)) scheduleByTeam.set(t, post.slug);
+      if (!map.has(t)) map.set(t, post.slug);
     }
   }
 
@@ -148,6 +154,15 @@ export function buildTeamQuickLinks(): Record<string, TeamQuickLinksEntry> {
         kind: "schedule",
         label: `${short} Uniform Schedule`,
         href: `/stories/${schedule}`,
+      });
+    }
+
+    const cbbSchedule = cbbScheduleByTeam.get(t.slug);
+    if (cbbSchedule) {
+      links.push({
+        kind: "schedule",
+        label: `${short} Basketball Uniform Schedule`,
+        href: `/stories/${cbbSchedule}`,
       });
     }
 

@@ -3,7 +3,7 @@ title: "Red Wings Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Every Red Wings sweater for 2026-27 and when they wear it. The full uniform closet now, with the game-by-game schedule filled in as the season runs."
+excerpt: "What the Red Wings wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #CE1126 0%, #FFFFFF 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,11 +13,15 @@ league: "nhl"
 teams: ["detroit-red-wings"]
 ---
 
-The Detroit Red Wings open 2026-27 at Little Caesars Arena on Friday, October 2 against the New York Rangers. This is the full Red Wings uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Detroit Red Wings wore the red home sweater in their last game, a 3-2 loss to the Nashville Predators at Little Caesars Arena on Saturday, November 28. Next up is Tuesday, December 1, at home against the Calgary Flames at Little Caesars Arena, and the Red Wings are expected in the red home sweater.
+
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Red Wings Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the red home sweater <strong>12</strong>, the white road sweater <strong>11</strong>, the red Centennial sweater <strong>3</strong> <span style="color: #8892a0;">(26 of 26 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">None announced yet. Third jersey nights go into the game log below as soon as the Red Wings announce them.</span></div></div>
+
+This is the full Detroit Red Wings uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 **Update, November 21:** Detroit wore the Centennial sweater for the third time this season against the Islanders and lost 3-2, so the Red Wings are 1-2 in it. [Every Centennial game this season and what we know about the dates left](/stories/red-wings-centennial-sweater-record-islanders-2026).
-
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Red Wings announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
 
 
 <!-- nhl-tracker-callout -->
@@ -68,7 +72,7 @@ The home dark, the road white, and the Centennial Sweater third. There is also a
 
 **What are the Detroit Red Wings wearing tonight?**
 
-Once the season opens we log the Red Wings sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Tuesday, December 1, at home against the Calgary Flames: expected to wear the red home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Red Wings have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Detroit Red Wings Hometown Remix jersey look like?**
 
@@ -84,8 +88,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Detroit Red Wings wore last game?**
 
-Right here. This page is the Red Wings uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the Nashville Predators, the Red Wings wore the red home sweater. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Red Wings closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 26 games the Red Wings have worn 3 different sweaters, 1 of them special. No other special night is announced yet. This page is updated the morning after every game.

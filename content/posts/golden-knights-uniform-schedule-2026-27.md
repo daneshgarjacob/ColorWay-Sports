@@ -3,7 +3,7 @@ title: "Golden Knights Uniform Schedule 2026-27: Every Sweater and When They Wea
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Every Golden Knights sweater for 2026-27 and when they wear it. The full uniform closet now, with the game-by-game schedule filled in as the season runs."
+excerpt: "What the Golden Knights wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #B4975A 0%, #333F42 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["vegas-golden-knights"]
 ---
 
-The Vegas Golden Knights open 2026-27 at T-Mobile Arena on Tuesday, September 29 against the Chicago Blackhawks. This is the full Golden Knights uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Vegas Golden Knights wore the gold home sweater in their last game, a 6-2 win over the Montreal Canadiens at T-Mobile Arena on Saturday, November 28. Next up is Tuesday, December 1, on the road against the Los Angeles Kings at Crypto.com Arena, and the Golden Knights are expected in the white road sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Golden Knights announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Golden Knights Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>14</strong>, the gold home sweater <strong>12</strong>, the steel grey alternate <strong>1</strong>, the black Hometown Remix sweater <strong>1</strong> <span style="color: #8892a0;">(28 of 28 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Monday, December 21 vs. the Carolina Hurricanes: the black Hometown Remix sweater, its 2nd night this season.</span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Outdoor Game</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, February 20: the Stadium Series at the Dallas Stars at AT&amp;T Stadium in Arlington. The sweaters have not been unveiled yet.</span></div></div>
+
+This is the full Vegas Golden Knights uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -81,7 +85,7 @@ The home dark and the road white. The old third has been retired and no replacem
 
 **What are the Vegas Golden Knights wearing tonight?**
 
-Once the season opens we log the Golden Knights sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Tuesday, December 1, on the road at the Los Angeles Kings: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Golden Knights have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Vegas Golden Knights Hometown Remix jersey look like?**
 
@@ -97,8 +101,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Vegas Golden Knights wore last game?**
 
-Right here. This page is the Golden Knights uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the Montreal Canadiens, the Golden Knights wore the gold home sweater. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Golden Knights closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 28 games the Golden Knights have worn 4 different sweaters, 2 of them special. The next special night is Monday, December 21 against the Carolina Hurricanes, in the black Hometown Remix sweater. This page is updated the morning after every game.

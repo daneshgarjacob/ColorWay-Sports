@@ -40,7 +40,7 @@ So it lands at **B+**. A great jersey that is better on a hanger than on a camer
 
 ## How It Compares to the Rest of Duke's Closet
 
-Duke's regular rotation is the white home jersey, the royal blue, and the black alternate. The gray is the special one. It comes out once in a while, which is part of why it lands every time. On the football side, our [Duke uniform schedule](/stories/duke-uniform-schedule-2026) tracks every look week by week.
+Duke's regular rotation is the white home jersey, the royal blue, and the black alternate. The gray is the special one. It comes out once in a while, which is part of why it lands every time. Every Duke basketball game this season, including the Blueprint dates, is on our [Duke basketball uniform schedule](/stories/duke-basketball-uniform-schedule-2026-27). On the football side, our [Duke uniform schedule](/stories/duke-uniform-schedule-2026) tracks every look week by week.
 
 ## Frequently Asked Questions
 

@@ -7,9 +7,10 @@
 //
 // Source: scripts/data/nba-schedule-2026-27.txt — a snapshot of the NBA's own
 // scheduleLeagueV2_1.json (cdn.nba.com blocks curl; the snapshot was pulled
-// through a real browser). 80 games per team as published: every club's final
-// two December dates wait on the NBA Cup knockout draw. Refresh the snapshot
-// and re-run when the league slots them.
+// through a real browser). 80 games per team as first published; on 11/29 the
+// league dated the NBA Cup quarterfinals and the 22 other clubs' two December
+// games (scripts/data/nba-cup-2026-27.json), so clubs now have 81 or 82. The
+// quarterfinal clubs' 82nd game is added when the league dates it.
 //
 // Expected calls are the traditional defaults, NOT league rules (the NBA lets
 // clubs dress from the full wardrobe game by game): Association white at home,
@@ -62,6 +63,11 @@ const WORN = fs.existsSync("scripts/data/nba-worn-2026-27.json")
   ? JSON.parse(fs.readFileSync("scripts/data/nba-worn-2026-27.json", "utf8")).games
   : {};
 
+const CUP = JSON.parse(fs.readFileSync("scripts/data/nba-cup-2026-27.json", "utf8"));
+const CUP_ADDED = new Set([...Object.keys(CUP.quarterfinals).map((k) => k.split("|")[0]), ...CUP.nonKnockoutGames]);
+const TODAY = process.argv.slice(2).find((a, i, xs) => xs[i - 1] === "--date")
+  || new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+
 const STATUS_COLOR = { Announced: "#2f6bed", Worn: "#1a8f4c", Changed: "#c8102e" };
 
 const row = (dateTxt, ha, opp, call, status = "Expected", result = "") =>
@@ -96,7 +102,7 @@ for (const [slug, tri] of Object.entries(TEAMS)) {
 
   const mine = games.filter((g) => g.a === tri || g.h === tri)
     .sort((x, y) => x.d.localeCompare(y.d));
-  if (mine.length !== 80) { console.error(`✗ ${slug}: ${mine.length} games (expected 80)`); process.exitCode = 1; continue; }
+  if (mine.length < 80 || mine.length > 82) { console.error(`✗ ${slug}: ${mine.length} games (expected 80-82)`); process.exitCode = 1; continue; }
 
   const ann = ANNOUNCED[tri];
   let body = "", lastMonth = "";
@@ -128,13 +134,20 @@ for (const [slug, tri] of Object.entries(TEAMS)) {
     note = `${ann.label || "Announced"} rows come from the ${short}' own ${ann.what || "uniform schedule"}, published ${ann.announced}: ${n} dated games. Every other row is an Expected call, the traditional default of the Association white at home and the Icon color on the road, not a league rule, and flips as the ${short} announce more nights.`;
   } else if (ann) {
     const tally = {};
-    for (const call of Object.values(ann.games)) tally[call] = (tally[call] || 0) + 1;
-    const n = Object.keys(ann.games).length;
+    const orig = mine.filter((g) => !CUP_ADDED.has(g.d));
+    for (const g of orig) if (ann.games[g.d]) tally[ann.games[g.d]] = (tally[ann.games[g.d]] || 0) + 1;
+    const n = orig.filter((g) => ann.games[g.d]).length;
     const parts = Object.entries(tally).sort((x, y) => y[1] - x[1]).map(([call, c]) => `${c} ${call.replace(" White", "")}`);
-    note = `Announced rows come from ${ann.what || `the ${short}' own uniform schedule`}, published ${ann.announced}: ${n} of ${mine.length} dated games, ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}.` + (mine.length > n ? ` The ${mine.length - n} rows marked TBA were left off it, and we fill them in as the ${short} name them.` : "");
+    note = `Announced rows come from ${ann.what || `the ${short}' own uniform schedule`}, published ${ann.announced}: ${n} of ${orig.length} dated games, ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}.` + (orig.length > n ? ` The ${orig.length - n} rows marked TBA were left off it, and we fill them in as the ${short} name them.` : "");
+    const added = mine.filter((g) => CUP_ADDED.has(g.d));
+    if (added.length) {
+      const pend = added.filter((g) => !ann.games[g.d]).length;
+      const what = added.length === 1 ? "The NBA Cup quarterfinal was" : `The ${added.length === 2 ? "two" : added.length} December games after NBA Cup group play were`;
+      note += ` ${what} added by the league after group play ended November 27${pend ? `; ${pend === added.length ? (pend === 1 ? "its jersey call is" : "their jersey calls are") : `${pend} jersey ${pend === 1 ? "call is" : "calls are"}`} not posted yet (TBA)` : `, with the league's posted jersey ${added.length === 1 ? "call" : "calls"}`}.`;
+    }
   }
   const table = `<!-- nba-game-log:start -->
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 2px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #5b6474;">The Game-by-Game Jersey Schedule</p>${body}<p style="font-size: 0.75em; color: #8892a0; margin: 12px 0 2px; line-height: 1.5;">${note} Played rows show the final score and the jersey actually worn, marked Worn once we have seen it in the game photos (updated the morning after); Changed means the ${short} wore something other than the announced call. Two December dates are still unscheduled league-wide, waiting on the NBA Cup knockout draw.</p></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 2px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #5b6474;">The Game-by-Game Jersey Schedule</p>${body}<p style="font-size: 0.75em; color: #8892a0; margin: 12px 0 2px; line-height: 1.5;">${note} Played rows show the final score and the jersey actually worn, marked Worn once we have seen it in the game photos (updated the morning after); Changed means the ${short} wore something other than the announced call.${mine.length < 82 ? ` The ${short}' ${mine.length === 81 ? "82nd game depends" : "last games depend"} on the NBA Cup knockout round and ${mine.length === 81 ? "is" : "are"} added when the league dates ${mine.length === 81 ? "it" : "them"}.` : ""}</p></div>
 <!-- nba-game-log:end -->`;
 
   let s = fs.readFileSync(path, "utf8");
@@ -147,9 +160,9 @@ for (const [slug, tri] of Object.entries(TEAMS)) {
     console.error(`✗ ${slug}: placeholder box not matched`); process.exitCode = 1; continue;
   }
   if (s === fs.readFileSync(path, "utf8")) continue;
-  s = s.replace(/^updatedDate:\s*['"]?\d{4}-\d{2}-\d{2}['"]?\s*$/m, `updatedDate: "${new Date().toISOString().slice(0, 10)}"`);
+  s = s.replace(/^updatedDate:\s*['"]?\d{4}-\d{2}-\d{2}['"]?\s*$/m, `updatedDate: "${TODAY}"`);
   fs.writeFileSync(path, s);
   done++;
-  console.log(`✓ ${slug}: 80 games (${mine.filter((g) => g.h === tri).length} home)`);
+  console.log(`✓ ${slug}: ${mine.length} games (${mine.filter((g) => g.h === tri).length} home)`);
 }
 console.log(`${done}/30 posts updated`);

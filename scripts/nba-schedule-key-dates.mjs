@@ -50,6 +50,10 @@ const fmt = (iso) =>
     weekday: "long", month: "long", day: "numeric", timeZone: "UTC",
   });
 
+// Since 11/29 the dates come from scripts/data/nba-schedule-2026-27.txt (the
+// NBA's own schedule, refreshed with the NBA Cup knockout-week games), the same
+// file the game-by-game tables use, so the two blocks can never disagree.
+// sweep() is kept for re-checking that file against ESPN's scoreboard.
 async function sweep() {
   mkdirSync(CACHE, { recursive: true });
   const games = [];
@@ -66,10 +70,7 @@ async function sweep() {
       j = await r.json();
       writeFileSync(f, JSON.stringify(j));
     }
-    // ⚠️ Use the DATE WE QUERIED, not e.date. e.date is UTC, so a 7:30pm ET tip
-    // is stamped the following calendar day and every night game lands on the
-    // wrong date — which is what silently moved six openers and four Christmas
-    // games the first time this ran. The scoreboard groups by US date already.
+    // ⚠️ Use the DATE WE QUERIED, not e.date (UTC). The scoreboard groups by US date.
     const gameDate = `${key.slice(0, 4)}-${key.slice(4, 6)}-${key.slice(6, 8)}`;
     for (const e of j.events ?? []) {
       const c = e.competitions[0];
@@ -85,6 +86,22 @@ async function sweep() {
   return games;
 }
 
+const TRI = {
+  "76ers": "PHI", bucks: "MIL", bulls: "CHI", cavaliers: "CLE", celtics: "BOS", clippers: "LAC",
+  grizzlies: "MEM", hawks: "ATL", hornets: "CHA", knicks: "NYK", lakers: "LAL", mavericks: "DAL",
+  "miami-heat": "MIA", nets: "BKN", nuggets: "DEN", "oklahoma-city-thunder": "OKC", "orlando-magic": "ORL",
+  pacers: "IND", pelicans: "NOP", pistons: "DET", raptors: "TOR", rockets: "HOU", "sacramento-kings": "SAC",
+  spurs: "SAS", suns: "PHX", timberwolves: "MIN", "trail-blazers": "POR", "utah-jazz": "UTA",
+  warriors: "GSW", wizards: "WAS",
+};
+function fromFile() {
+  const nameOf = Object.fromEntries(Object.entries(TRI).map(([slug, tri]) => [tri, TEAMS[slug]]));
+  return readFileSync(join(root, "scripts", "data", "nba-schedule-2026-27.txt"), "utf8").trim().split("\n")
+    .map((l) => { const [date, a, h] = l.split("|"); return { date, away: nameOf[a], home: nameOf[h] }; });
+}
+const TODAY = process.argv.slice(2).find((a, i, xs) => xs[i - 1] === "--date")
+  || new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+
 const row = (label, value, sub) =>
   `<div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;">` +
   `<span style="flex: 0 0 122px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">${label}</span>` +
@@ -92,8 +109,8 @@ const row = (label, value, sub) =>
   (sub ? `<span style="display: block; font-size: 0.85em; color: #57607a; font-weight: 600; margin-top: 2px;">${sub}</span>` : "") +
   `</span></div>`;
 
-const games = await sweep();
-console.log(`swept ${games.length} published games`);
+const games = process.argv.includes("--espn") ? await sweep() : fromFile();
+console.log(`${games.length} dated games`);
 
 let written = 0;
 for (const [slug, name] of Object.entries(TEAMS)) {
@@ -105,7 +122,7 @@ for (const [slug, name] of Object.entries(TEAMS)) {
     .map((g) => ({ date: g.date, isHome: g.home === name, opp: g.home === name ? g.away : g.home }))
     .sort((a, b) => a.date.localeCompare(b.date));
 
-  if (mine.length !== 80) throw new Error(`${slug}: expected 80 published games, got ${mine.length}`);
+  if (mine.length < 80 || mine.length > 82) throw new Error(`${slug}: expected 80-82 dated games, got ${mine.length}`);
 
   const opener = mine[0];
   const homeOpener = mine.find((g) => g.isHome);
@@ -128,15 +145,17 @@ for (const [slug, name] of Object.entries(TEAMS)) {
       ? row("Christmas Day", "Friday, December 25", vs(xmas))
       : row("Christmas Day", "Not on the slate", `${short} are not part of the five-game Christmas lineup`)) +
     row("Season Finale", fmt(finale.date), vs(finale)) +
-    row("Home &amp; Road", `${homeCount} home, ${80 - homeCount} away`, "of the 80 games published so far") +
-    `<p style="font-size: 0.75em; color: #8892a0; margin: 12px 0 2px; line-height: 1.5;">From the NBA&rsquo;s published 2026-27 schedule. Two more games per club are added once the NBA Cup knockout bracket is set, and dates can move for national television. The jersey worn in each game is logged below as the season runs.</p>` +
+    row("Home &amp; Road", `${homeCount} home, ${mine.length - homeCount} away`, mine.length === 82 ? "all 82 games" : `of the ${mine.length} games dated so far`) +
+    `<p style="font-size: 0.75em; color: #8892a0; margin: 12px 0 2px; line-height: 1.5;">From the NBA&rsquo;s 2026-27 schedule, including the December games the league added after NBA Cup group play.${mine.length < 82 ? " The 82nd game depends on the NBA Cup knockout round and is added when the league dates it." : ""} Dates can move for national television. The jersey worn in each game is logged below as the season runs.</p>` +
     `</div>\n${END}`;
 
   const existing = new RegExp(`${START}[\\s\\S]*?${END}\\n?`);
+  const before = md;
   md = existing.test(md)
     ? md.replace(existing, `${block}\n`)
     : md.replace(heading, `${heading}\n\n${block}\n`);
-  md = md.replace(/^updatedDate:\s*["']?\d{4}-\d{2}-\d{2}["']?\s*$/m, 'updatedDate: "2026-08-27"');
+  if (md === before) continue;
+  md = md.replace(/^updatedDate:\s*["']?\d{4}-\d{2}-\d{2}["']?\s*$/m, `updatedDate: "${TODAY}"`);
 
   writeFileSync(file, md);
   written++;

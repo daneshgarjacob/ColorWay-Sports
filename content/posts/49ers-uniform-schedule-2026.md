@@ -2,7 +2,7 @@
 title: "49ers Uniform & Jersey Schedule 2026: 1994 Throwback Dates"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-11-22"
+updatedDate: "2026-11-29"
 excerpt: "49ers uniform schedule 2026: the 1994 throwbacks come out three times, and the all-black Rivalries uniform returns Week 14 vs. the Rams. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 cardStyle: words
@@ -106,11 +106,11 @@ How does every one of these jerseys stack up? See our [49ers jerseys 2026 rankin
 
 **What jersey are the 49ers wearing today?**
 
-Week 11 against Minnesota in Mexico City, November 22, worn: scarlet, the gold helmet, scarlet jersey and gold pants, as the team scheduled and as ESPN's game photos show, with San Francisco the designated home team at Estadio Banorte. The Vikings wore the purple helmet, white jersey and white pants, and San Francisco won 35-10. We grade the matchup a B. Next up is Week 12 against Seattle at Levi's Stadium on Sunday, November 29, in scarlet, as the team scheduled. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 12 against Seattle, November 29, worn: the gold helmet, scarlet jersey and gold pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, white jersey and navy pants. Final: 49ers 20, Seahawks 17. We grade the matchup a B. Next up is Week 13 at the Giants on Sunday, December 6, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What jerseys are the 49ers wearing this week?**
 
-Week 11 against Minnesota in Mexico City, November 22, worn: scarlet, the gold helmet, scarlet jersey and gold pants, as the team scheduled and as ESPN's game photos show, with San Francisco the designated home team at Estadio Banorte. The Vikings wore the purple helmet, white jersey and white pants, and San Francisco won 35-10. We grade the matchup a B. Next up is Week 12 against Seattle at Levi's Stadium on Sunday, November 29, in scarlet, as the team scheduled. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 12 against Seattle, November 29, worn: the gold helmet, scarlet jersey and gold pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, white jersey and navy pants. Final: 49ers 20, Seahawks 17. We grade the matchup a B. Next up is Week 13 at the Giants on Sunday, December 6, at 1:00 p.m. ET on FOX. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What uniform did the 49ers wear last week?**
 

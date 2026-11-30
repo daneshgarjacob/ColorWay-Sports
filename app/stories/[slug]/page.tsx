@@ -402,9 +402,9 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     <InlineNewsletter
       eyebrow={`${scheduleTeam} Uniforms, Every Week`}
       heading={`Know what ${
-        post.league === "college" ? `${scheduleTeam} wears` : `the ${scheduleTeam} wear`
+        post.league === "college" || post.league === "cbb" ? `${scheduleTeam} wears` : `the ${scheduleTeam} wear`
       } before ${
-        { mlb: "first pitch", nba: "tip-off", nhl: "puck drop" }[post.league ?? ""] ?? "kickoff"
+        { mlb: "first pitch", nba: "tip-off", cbb: "tip-off", nhl: "puck drop" }[post.league ?? ""] ?? "kickoff"
       }.`}
       body="Every Sunday morning: this week's looks, the new reveals and the throwback dates, in one free email."
       team={storyTeams[0]}
@@ -466,7 +466,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       ? (embedded: boolean) => (
           <TeamAlertSignup
             team={storyTeams[0]}
-            who={post.league === "college" ? `${scheduleTeam}'s` : `the ${scheduleTeam}'`}
+            who={post.league === "college" || post.league === "cbb" ? `${scheduleTeam}'s` : `the ${scheduleTeam}'`}
             accent={nflTeam?.color ?? "#0025CC"}
             embedded={embedded}
           />
@@ -499,7 +499,9 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   const crumbs =
     crumbAt?.team && crumbHub
       ? [
-          { label: crumbHub.name, short: crumbHub.navLabel, href: crumbHub.path },
+          post.league === "cbb"
+            ? { label: "College Basketball", short: "College", href: "/stories?league=cbb" }
+            : { label: crumbHub.name, short: crumbHub.navLabel, href: crumbHub.path },
           ...(crumbAt.group ? [{ label: crumbAt.group.name, href: groupPath(crumbAt.group) }] : []),
           { label: scheduleTeam!, href: `/teams/${crumbAt.league}/${crumbAt.team}` },
         ]

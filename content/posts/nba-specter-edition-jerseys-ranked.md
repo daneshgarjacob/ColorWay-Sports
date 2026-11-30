@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best (The Warriors Are Last)"
 category: "NBA"
 date: "2026-11-04"
-updatedDate: "2026-11-23"
+updatedDate: "2026-11-29"
 excerpt: "Jake Daneshgar ranks all eight Nike NBA Specter Edition jerseys, worst to best. The Pistons' flames are No. 1, the Hawks' bright brushstrokes are No. 2, and the Warriors' half-finished bridge jersey is dead last. Plus every team's Specter dates."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "jake-daneshgar"
@@ -124,7 +124,7 @@ Bright blue, teal and lime brushstrokes across the whole front. These aren't Atl
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
 
-**Specter nights (all at home):** Dec. 3, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
+**Specter nights (all at home):** Dec. 2, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
 
 ## 1. Detroit Pistons
 

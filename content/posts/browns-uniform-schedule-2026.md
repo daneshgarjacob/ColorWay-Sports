@@ -3,7 +3,7 @@ title: "Cleveland Browns Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Browns confirmed Alpha Dawg, all brown, for Thursday night against Pittsburgh. Here is the full 2026 jersey schedule, week by week."
-updatedDate: "2026-11-15"
+updatedDate: "2026-11-29"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -83,7 +83,7 @@ We have the Alpha Dawg brown alternate on the grid three times, all at home.
 
 **Week 10 against Houston was the second.** Cleveland wore Alpha Dawg on November 15, all brown from helmet to pants, confirmed from the team's game photos. **Week 14 against Atlanta** is our read for the third, not yet announced. That would make three games, which lines up with the league's three-game cap on alternate helmets.
 
-**Week 12 against Las Vegas** matters for a different reason: the white alternate helmet with white jersey and orange pants made its debut against the Raiders in 2025. A repeat is the sort of small symmetry clubs like, though that one is a read, not on the grid.
+**Week 12 against Las Vegas** was a surprise: Cleveland wore the all-brown Alpha Dawg on Sunday Night Football, confirmed from ESPN's game photos, without announcing it. It was the third Alpha Dawg game of the season, and the Raiders won 16-13. (The white alternate helmet had debuted against the Raiders in 2025.)
 
 If any of these get named by the team, they go on this page the day it happens.
 
@@ -123,11 +123,11 @@ How does every one of these jerseys stack up? See our [Browns jerseys 2026 ranki
 
 **What jersey are the Browns wearing today?**
 
-Week 10 against Houston, November 15, worn: Alpha Dawg, the brown helmet with the orange center stripe, brown jersey and brown pants. The Texans wore the navy helmet, white jersey and white pants, and Cleveland won 27-24. We grade the matchup a C. This answer updates every week. For the rest of the season: Brown if Cleveland is at Huntington Bank Field, white if they are on the road, except for the Alpha Dawg games: Week 4 against Pittsburgh (confirmed), Week 10 against Houston and Week 14 against Atlanta.
+Week 12 against Las Vegas on Sunday Night Football, November 29, worn: the brown helmet with the orange center stripe, brown jersey and brown pants, the all-brown Alpha Dawg, confirmed from ESPN's game photos (the team had not announced it). The Raiders wore the silver helmet, white jersey and silver pants. Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 13 against Cincinnati at home on Sunday, December 6, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Brown if Cleveland is at Huntington Bank Field, white if they are on the road, except for the Alpha Dawg games: Week 4 against Pittsburgh (confirmed), Week 10 against Houston, Week 12 against Las Vegas (worn, not announced) and Week 14 against Atlanta.
 
 **What jerseys are the Browns wearing this week?**
 
-Week 10 against Houston, November 15, worn: Alpha Dawg, the brown helmet with the orange center stripe, brown jersey and brown pants. The Texans wore the navy helmet, white jersey and white pants, and Cleveland won 27-24. We grade the matchup a C. For the rest of the season: Brown if Cleveland is at Huntington Bank Field, white if they are on the road, except for the Alpha Dawg games: Week 4 against Pittsburgh (confirmed), Week 10 against Houston and Week 14 against Atlanta.
+Week 12 against Las Vegas on Sunday Night Football, November 29, worn: the brown helmet with the orange center stripe, brown jersey and brown pants, the all-brown Alpha Dawg, confirmed from ESPN's game photos (the team had not announced it). The Raiders wore the silver helmet, white jersey and silver pants. Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 13 against Cincinnati at home on Sunday, December 6, at 1:00 p.m. ET on CBS. For the rest of the season: Brown if Cleveland is at Huntington Bank Field, white if they are on the road, except for the Alpha Dawg games: Week 4 against Pittsburgh (confirmed), Week 10 against Houston, Week 12 against Las Vegas (worn, not announced) and Week 14 against Atlanta.
 
 **What uniform did the Browns wear last week?**
 
@@ -135,7 +135,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What jerseys do the Browns have in 2026?**
 
-Cleveland has not published a 2026 uniform schedule, so the grid is our call: three sets with games and one alternate route with no date. The base is the brown home jersey under the orange helmet, with white or brown pants, projected to five games at Huntington Bank Field, and the white road jersey under the same helmet, projected to eight of the nine away games; Week 2 at Tampa Bay was the brown jersey. Alpha Dawg, the brown alternate, is confirmed for Week 4 against Pittsburgh, and we have it in Week 10 against Houston and Week 14 against Atlanta. The white alternate helmet introduced in 2023, worn with the white jersey and orange pants, has no date, and the league caps alternate helmets at three games a season. The 1946 throwback has already been worn the maximum number of times the league permits without a waiver, so it cannot come back in 2026 unless the NFL grants one. Nothing in the closet is new for 2026, and Week 1 at Jacksonville was the orange helmet, white jersey and white pants.
+Cleveland has not published a 2026 uniform schedule, so the grid is our call: three sets with games and one alternate route with no date. The base is the brown home jersey under the orange helmet, with white or brown pants, projected to five games at Huntington Bank Field, and the white road jersey under the same helmet, projected to eight of the nine away games; Week 2 at Tampa Bay was the brown jersey. Alpha Dawg, the brown alternate, is confirmed for Week 4 against Pittsburgh, and we have it in Week 10 against Houston, Week 12 against Las Vegas (worn, not announced) and Week 14 against Atlanta. The white alternate helmet introduced in 2023, worn with the white jersey and orange pants, has no date, and the league caps alternate helmets at three games a season. The 1946 throwback has already been worn the maximum number of times the league permits without a waiver, so it cannot come back in 2026 unless the NFL grants one. Nothing in the closet is new for 2026, and Week 1 at Jacksonville was the orange helmet, white jersey and white pants.
 
 **When do the Browns wear the Alpha Dawg uniform in 2026?**
 

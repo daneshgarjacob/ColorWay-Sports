@@ -35,7 +35,7 @@ resurfaceOnUpdate: true
 
 Nor'easter is New England's entry in the NFL x Nike Rivalries program, which the whole AFC East joined in 2025. The idea is the region: six stars on the neckline for the six New England states, and a weathered blue built around the area's coastal and maritime history. It debuted on a Thursday night against the Jets in 2025. Teams wear their Rivalries uniform once a season, and the Patriots chose a home game against their biggest division rival. Our [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) has every week.
 
-**Record in this uniform in 2026:** this is its first game of the season. New England is 5-5 through Saturday, November 28, with its one alternate win in the red Pat Patriot throwback, 45-17 over the Raiders in Week 5.
+**Record in this uniform in 2026:** this is its first game of the season. New England is 6-5 after a 35-10 win at the Chargers on Sunday, November 29, in the silver helmet, white jersey and navy pants, with its one alternate win in the red Pat Patriot throwback, 45-17 over the Raiders in Week 5.
 
 ## What The Bills Are Wearing: White (Expected)
 

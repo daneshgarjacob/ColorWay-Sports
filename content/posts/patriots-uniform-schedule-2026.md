@@ -2,7 +2,7 @@
 title: "New England Patriots Jerseys & Uniforms 2026: Full Schedule"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-28"
+updatedDate: "2026-11-29"
 excerpt: "The Patriots have dated both alternates: the red Pat Patriot throwback in Weeks 5 and 14, and the Nor'easter Rivalries uniform in Week 13. The full 2026 jersey schedule, week by week."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
@@ -107,11 +107,11 @@ How does every one of these jerseys stack up? See our [Patriots jerseys 2026 ran
 
 **What jersey are the Patriots wearing today?**
 
-Week 10 against Detroit in Munich, November 15, worn: silver helmet, white jersey and silver pants. The Lions, the designated home team, wore Honolulu blue over silver pants and won 35-10. We grade the matchup a B. After the Week 11 bye, next up is Week 12 at the Chargers on Sunday, November 29 at 4:05 p.m. ET on CBS: the silver helmet, white jersey and navy pants, "White On Blue," confirmed by the team on November 27. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 12 at the Chargers, November 29, worn: the silver helmet, white jersey and navy pants, "White On Blue," as the team announced on November 27 and as ESPN's game photos show. The Chargers wore the navy helmet, navy jersey and navy pants. Final: Patriots 35, Chargers 10. We grade the matchup a B. Next up is Week 13 against Buffalo at home on Sunday, December 6, at 4:25 p.m. ET on CBS. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 **What jerseys are the Patriots wearing this week?**
 
-Week 10 against Detroit in Munich, November 15, worn: silver helmet, white jersey and silver pants. The Lions, the designated home team, wore Honolulu blue over silver pants and won 35-10. We grade the matchup a B. After the Week 11 bye, next up is Week 12 at the Chargers on Sunday, November 29 at 4:05 p.m. ET on CBS: the silver helmet, white jersey and navy pants, "White On Blue," confirmed by the team on November 27. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 12 at the Chargers, November 29, worn: the silver helmet, white jersey and navy pants, "White On Blue," as the team announced on November 27 and as ESPN's game photos show. The Chargers wore the navy helmet, navy jersey and navy pants. Final: Patriots 35, Chargers 10. We grade the matchup a B. Next up is Week 13 against Buffalo at home on Sunday, December 6, at 4:25 p.m. ET on CBS. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2115881855765623153"></a></blockquote></div>
 

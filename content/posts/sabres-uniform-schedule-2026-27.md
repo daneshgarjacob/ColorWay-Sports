@@ -2,8 +2,8 @@
 title: "Sabres Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-11-28"
-excerpt: "Every Sabres sweater for 2026-27 and when they wear it. The full uniform closet now, with the game-by-game schedule filled in as the season runs."
+updatedDate: "2026-11-29"
+excerpt: "What the Sabres wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #002654 0%, #FCB514 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["buffalo-sabres"]
 ---
 
-The Buffalo Sabres open 2026-27 on the road against the Columbus Blue Jackets on Thursday, October 1, then play the home opener at KeyBank Center on Saturday, October 3. This is the full Sabres uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Buffalo Sabres wore the black Goathead third jersey in their last game, a 6-3 loss to the Pittsburgh Penguins at KeyBank Center on Friday, November 27. Next up is Tuesday, December 1, on the road against the Edmonton Oilers at Rogers Place, and the Sabres are expected in the white road sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Sabres announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Sabres Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>14</strong>, the royal blue home sweater <strong>7</strong>, the black Goathead third jersey <strong>3</strong>, the royal blue Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(26 of 26 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Friday, December 18 vs. the Montreal Canadiens: the royal blue Hometown Remix sweater, its 3rd night this season.</span></div></div>
+
+This is the full Buffalo Sabres uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -71,7 +75,7 @@ The home dark, the road white, and the Black and Red Goathead third. The league-
 
 **What are the Buffalo Sabres wearing tonight?**
 
-Once the season opens we log the Sabres sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Tuesday, December 1, on the road at the Edmonton Oilers: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Sabres have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Buffalo Sabres Hometown Remix jersey look like?**
 
@@ -87,8 +91,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Buffalo Sabres wore last game?**
 
-Right here. This page is the Sabres uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Friday, November 27 against the Pittsburgh Penguins, the Sabres wore the black Goathead third jersey. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Sabres closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 26 games the Sabres have worn 4 different sweaters, 2 of them special. The next special night is Friday, December 18 against the Montreal Canadiens, in the royal blue Hometown Remix sweater. This page is updated the morning after every game.

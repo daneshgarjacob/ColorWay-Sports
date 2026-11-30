@@ -3,7 +3,7 @@ title: "Oilers Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Every Oilers sweater for 2026-27 and when they wear it. The full uniform closet now, with the game-by-game schedule filled in as the season runs."
+excerpt: "What the Oilers wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #FF4C00 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["edmonton-oilers"]
 ---
 
-The Edmonton Oilers open 2026-27 at Rogers Place on Tuesday, September 29 against the Vancouver Canucks. This is the full Oilers uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice.
+<!-- nhl-top:start -->
+The Edmonton Oilers wore the cream Oil Country Tan alternate in their last game, a 3-2 overtime win over the Seattle Kraken at Climate Pledge Arena on Saturday, November 28. Next up is Tuesday, December 1, at home against the Buffalo Sabres at Rogers Place, and the Oilers are expected in the royal blue home sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Oilers announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Oilers Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>12</strong>, the royal blue home sweater <strong>11</strong>, the cream Oil Country Tan alternate <strong>5</strong>, the black Hometown Remix sweater <strong>1</strong> <span style="color: #8892a0;">(29 of 29 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Thursday, December 3 vs. the Washington Capitals: the black Hometown Remix sweater, its 2nd night this season.</span></div></div>
+
+This is the full Edmonton Oilers uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -71,7 +75,7 @@ The home dark, the road white, and the Oil Country Tan Alternate third. The leag
 
 **What are the Edmonton Oilers wearing tonight?**
 
-Once the season opens we log the Oilers sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Tuesday, December 1, at home against the Buffalo Sabres: expected to wear the royal blue home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Oilers have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Edmonton Oilers Hometown Remix jersey look like?**
 
@@ -87,8 +91,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Edmonton Oilers wore last game?**
 
-Right here. This page is the Oilers uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the Seattle Kraken, the Oilers wore the cream Oil Country Tan alternate. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Oilers closet for 2026-27 is set apart from any third-jersey dates still to be announced. Everything else is a matter of which night it comes out, and that is what this page tracks from the opener onward.
+Through 29 games the Oilers have worn 4 different sweaters, 2 of them special. The next special night is Thursday, December 3 against the Washington Capitals, in the black Hometown Remix sweater. This page is updated the morning after every game.

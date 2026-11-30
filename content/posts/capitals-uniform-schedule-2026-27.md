@@ -3,7 +3,7 @@ title: "Capitals Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
 updatedDate: "2026-11-29"
-excerpt: "Capitals uniform schedule 2026-27: all 10 Screaming Eagle third jersey dates, the full sweater closet and every game's jersey, updated all season."
+excerpt: "What the Capitals wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,13 @@ league: "nhl"
 teams: ["washington-capitals"]
 ---
 
-The Washington Capitals open 2026-27 on the road against the Carolina Hurricanes on Friday, October 2, then play the home opener at Capital One Arena on Wednesday, October 7. This is the full Capitals uniform schedule: every sweater in the closet, what each one is for, and a game-by-game record of when it goes on the ice. The newest addition: the red **Screaming Eagle** third is back for **10 home games**, starting October 9 against the Rangers.
+<!-- nhl-top:start -->
+The Washington Capitals wore the white road sweater in their last game, a 4-1 win over the St. Louis Blues at Enterprise Center on Saturday, November 28. Next up is Tuesday, December 1, at home against the Vancouver Canucks at Capital One Arena, and the Capitals are scheduled to wear the blue Hometown Remix sweater.
 
-We build these before the season rather than after it, so the closet is here from day one and the dates fill in as they are announced. Third jerseys and any one-off specials get added here as Capitals announce them. The NHL schedules its alternates in blocks rather than all at once, so this page changes through the autumn.
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Capitals Sweater Check, Updated Sunday, November 29, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>9</strong>, the red home sweater <strong>9</strong>, the red Screaming Eagle third jersey <strong>4</strong>, the blue Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(24 of 24 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Tuesday, December 1 vs. the Vancouver Canucks: the blue Hometown Remix sweater, its 3rd night this season.</span></div></div>
+
+This is the full Washington Capitals uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
+<!-- nhl-top:end -->
 
 
 <!-- nhl-tracker-callout -->
@@ -82,7 +86,7 @@ The home dark, the road white, and the Screaming Eagle third. The league-wide Ho
 
 **What are the Washington Capitals wearing tonight?**
 
-Once the season opens we log the Capitals sweater for every game on this page, updated the morning after each one. Confirmed special dates are added as soon as they are announced.
+Next game, Tuesday, December 1, at home against the Vancouver Canucks: scheduled to wear the blue Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Capitals have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Washington Capitals Hometown Remix jersey look like?**
 
@@ -106,8 +110,8 @@ Three in a normal NHL season: the home dark, the road white, and a third jersey,
 
 **Where can I see what the Washington Capitals wore last game?**
 
-Right here. This page is the Capitals uniform record for 2026-27. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. In their last game, on Saturday, November 28 against the St. Louis Blues, the Capitals wore the white road sweater. Every played game is in the log above with the sweater and the final score. Every other club is in the [NHL uniform schedule hub](/stories/nhl-uniform-schedule-2026-27), and the [NHL daily uniform tracker](/stories/nhl-uniform-tracker-2026-27) shows both teams from every game.
 
 ## The Bottom Line
 
-The Capitals closet for 2026-27 is the red home, the white road, the Screaming Eagle for 10 home nights starting October 9, and the Hometown Remix for 11 games starting Nov. 7. Everything else is a matter of which night it comes out, and that is what this page tracks from the October 2 opener at Carolina onward.
+Through 24 games the Capitals have worn 4 different sweaters, 2 of them special. The next special night is Tuesday, December 1 against the Vancouver Canucks, in the blue Hometown Remix sweater. This page is updated the morning after every game.

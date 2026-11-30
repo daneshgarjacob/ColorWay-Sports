@@ -1,13 +1,13 @@
 {
  "league": "nhl",
  "season": "2026-27",
- "through": "2026-11-28",
- "built": "2026-11-29",
+ "through": "2026-11-29",
+ "built": "2026-11-30",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nhl-game-log-2026-27.json (confirmed rows, regular season only) and ESPN finals cached in content/data/nhl-scores-2026-27.json. Records are W-L-OTL. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 427,
-  "teamGamesCounted": 854,
+  "gamesPlayed": 429,
+  "teamGamesCounted": 858,
   "teamGamesUnlogged": 0,
   "preseasonExcluded": []
  },
@@ -349,9 +349,9 @@
    "name": "Boston Bruins",
    "nickname": "Bruins",
    "tri": "BOS",
-   "gamesPlayed": 25,
-   "gamesCounted": 25,
-   "w": 15,
+   "gamesPlayed": 26,
+   "gamesCounted": 26,
+   "w": 16,
    "l": 9,
    "t": 0,
    "otl": 1,
@@ -371,7 +371,7 @@
       "#111111"
      ],
      "img": "/images/posts/nhl-daily-tracker/bruins-home.jpg",
-     "w": 10,
+     "w": 11,
      "l": 3,
      "t": 0,
      "otl": 0,
@@ -493,6 +493,16 @@
        "teamScore": 2,
        "oppScore": 4,
        "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Vancouver Canucks",
+       "home": true,
+       "teamScore": 4,
+       "oppScore": 3,
+       "result": "W",
+       "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -1686,9 +1696,9 @@
    "name": "Chicago Blackhawks",
    "nickname": "Blackhawks",
    "tri": "CHI",
-   "gamesPlayed": 26,
-   "gamesCounted": 26,
-   "w": 10,
+   "gamesPlayed": 27,
+   "gamesCounted": 27,
+   "w": 11,
    "l": 14,
    "t": 0,
    "otl": 2,
@@ -1953,7 +1963,7 @@
       "#111111"
      ],
      "img": "/images/posts/nhl-daily-tracker/blackhawks-black.jpg",
-     "w": 1,
+     "w": 2,
      "l": 1,
      "t": 0,
      "otl": 0,
@@ -1973,6 +1983,15 @@
        "home": true,
        "teamScore": 2,
        "oppScore": 1,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Minnesota Wild",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 2,
        "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
@@ -4354,10 +4373,10 @@
    "name": "Minnesota Wild",
    "nickname": "Wild",
    "tri": "MIN",
-   "gamesPlayed": 28,
-   "gamesCounted": 28,
+   "gamesPlayed": 29,
+   "gamesCounted": 29,
    "w": 18,
-   "l": 4,
+   "l": 5,
    "t": 0,
    "otl": 6,
    "missing": [],
@@ -4377,7 +4396,7 @@
      ],
      "img": "/images/posts/nhl-daily-tracker/wild-road.jpg",
      "w": 12,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "otl": 3,
      "games": [
@@ -4545,6 +4564,15 @@
        "teamScore": 5,
        "oppScore": 2,
        "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Chicago Blackhawks",
+       "home": false,
+       "teamScore": 2,
+       "oppScore": 3,
+       "result": "L",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -9389,12 +9417,12 @@
    "name": "Vancouver Canucks",
    "nickname": "Canucks",
    "tri": "VAN",
-   "gamesPlayed": 28,
-   "gamesCounted": 28,
+   "gamesPlayed": 29,
+   "gamesCounted": 29,
    "w": 6,
    "l": 21,
    "t": 0,
-   "otl": 1,
+   "otl": 2,
    "missing": [],
    "combos": [
     {
@@ -9414,7 +9442,7 @@
      "w": 4,
      "l": 11,
      "t": 0,
-     "otl": 1,
+     "otl": 2,
      "games": [
       {
        "date": "2026-09-29",
@@ -9561,6 +9589,16 @@
        "teamScore": 2,
        "oppScore": 5,
        "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Boston Bruins",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
