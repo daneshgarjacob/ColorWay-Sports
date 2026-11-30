@@ -2,7 +2,7 @@
 title: "NBA New Uniforms 2027-28: Raptors Purple, a Wizards Rebrand and What Is Real So Far"
 category: "NBA"
 date: "2026-10-19"
-updatedDate: "2026-10-19"
+updatedDate: "2026-11-30"
 excerpt: "Four NBA teams are reported to get new uniforms for 2027-28: the Raptors, Wizards, Pacers and Spurs. Here is what is confirmed, what is only a leak, and whether the Raptors are really going back to purple."
 gradient: "linear-gradient(135deg, #753BBD 0%, #CE1141 55%, #002B5C 120%)"
 cardStyle: words
@@ -69,7 +69,7 @@ Another Monumental executive, Jim Van Stone, said the team will be "in the mix o
 <img src="/images/posts/nba-new-uniforms-2027-28/wizards-gilbert-arenas-2010-blue-bronze.jpg" alt="Gilbert Arenas pushes the ball on the break in the Wizards' white home jersey from the blue, bronze and black era, against the 76ers on Nov. 23, 2010, at Verizon Center" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AGilbert_Arenas_on_the_break%2C_Marreese_Speights_defends.jpg" rel="nofollow noopener" target="_blank">Keith Allison</a> / <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a></p>
 
-**Where they are now:** the Wizards have worn red, white and blue since 2011-12, with a red Icon, a white Association, the navy "The District of Columbia" Statement with the D.C. flag, and the [Cherry Blossom City Edition](/stories/wizards-cherry-blossom-city-edition-2026-27). This season they wear the Statement more than any other jersey, 28 games. The full list is in our [Wizards uniform schedule](/stories/wizards-uniform-schedule-2026-27).
+**Where they are now:** the Wizards have worn red, white and blue since 2011-12, with a red Icon, a white Association, the navy "The District of Columbia" Statement with the D.C. flag, and the [Cherry Blossom City Edition](/stories/wizards-cherry-blossom-city-edition-2026-27). This season they wear the Statement more than any other jersey, 29 games. The full list is in our [Wizards uniform schedule](/stories/wizards-uniform-schedule-2026-27).
 
 ## Indiana Pacers: Pinstripes Everywhere?
 

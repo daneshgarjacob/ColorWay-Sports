@@ -2,8 +2,8 @@
 title: "NBA Jersey Schedule 2026-27: Every Team's Uniform, Every Game"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-29"
-excerpt: "The NBA jersey schedule for 2026-27, updated November 29: every team's uniform for every game, what each club wore last game and wears next, the special jerseys this week and the NBA Cup knockout games."
+updatedDate: "2026-11-30"
+excerpt: "The NBA jersey schedule for 2026-27, updated November 30: every team's uniform for every game, what each club wore last game and wears next, the special jerseys this week and the NBA Cup knockout games."
 gradient: "linear-gradient(135deg, #C8102E 0%, #14284b 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -15,9 +15,9 @@ teams: []
 Every NBA club's 2026-27 uniform schedule, in one place.
 
 <!-- nba-hub-now:start -->
-**Updated Sunday, November 29.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after. The latest night logged is Sunday, November 29: ten games, every jersey confirmed from the game photos, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).
+**Updated Monday, November 30.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after. The latest night logged is Sunday, November 29: ten games, every jersey confirmed from the game photos, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).
 
-**Special jerseys this week (November 29 to December 6):**
+**Special jerseys this week (November 30 to December 7):**
 
 - **Monday, November 30:** the [Kings](/stories/sacramento-kings-uniform-schedule-2026-27) in the black Specter Edition jersey with a purple glow, at home against the Pelicans
 - **Tuesday, December 1:** the [Warriors](/stories/warriors-uniform-schedule-2026-27) in the black Specter Edition jersey with blue side panel, at home against the Jazz

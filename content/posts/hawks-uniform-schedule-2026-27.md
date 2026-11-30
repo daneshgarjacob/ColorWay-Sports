@@ -2,8 +2,8 @@
 title: "Hawks Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-29"
-excerpt: "The Hawks uniform schedule for 2026-27, updated November 29: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-11-30"
+excerpt: "The Hawks uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #C1D32F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["atlanta-hawks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, November 29.** The Hawks wore the white Association Edition jersey in their last game, a 132-108 win at the Knicks on Sunday, November 29. Next is Tuesday, December 1 at the Heat, in the white Association Edition jersey, with the Heat in the black Icon Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, November 30.** The Hawks wore the white Association Edition jersey in their last game, a 132-108 win at the Knicks on Sunday, November 29. Next is Tuesday, December 1 at the Heat, in the white Association Edition jersey, with the Heat in the black Icon Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

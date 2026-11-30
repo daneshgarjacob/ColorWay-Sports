@@ -2,8 +2,8 @@
 title: "Grizzlies Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-29"
-excerpt: "The Grizzlies uniform schedule for 2026-27, updated November 29: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-11-30"
+excerpt: "The Grizzlies uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #5D76A9 0%, #12173F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["memphis-grizzlies"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, November 29.** The Grizzlies wore the light blue Statement Edition jersey in their last game, a 103-95 loss to the Lakers on Sunday, November 29. Next is Tuesday, December 1 at the 76ers, in the white Association Edition jersey, with the 76ers in the black Specter Edition jersey with red stars. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, November 30.** The Grizzlies wore the light blue Statement Edition jersey in their last game, a 103-95 loss to the Lakers on Sunday, November 29. Next is Tuesday, December 1 at the 76ers, in the white Association Edition jersey, with the 76ers in the black Specter Edition jersey with red stars. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

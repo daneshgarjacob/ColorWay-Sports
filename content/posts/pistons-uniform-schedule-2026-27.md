@@ -2,8 +2,8 @@
 title: "Pistons Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-29"
-excerpt: "The Pistons uniform schedule for 2026-27, updated November 29: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-11-30"
+excerpt: "The Pistons uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D42BA 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["detroit-pistons"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, November 29.** The Pistons wore the black Specter Edition jersey with flames in their last game, a 108-101 loss to the Magic on Sunday, November 29. Next is Monday, November 30 at home against the Nuggets, in the white Association Edition jersey, with the Nuggets in the navy Icon Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, November 30.** The Pistons wore the black Specter Edition jersey with flames in their last game, a 108-101 loss to the Magic on Sunday, November 29. Next is Monday, November 30 at home against the Nuggets, in the white Association Edition jersey, with the Nuggets in the navy Icon Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

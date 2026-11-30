@@ -78,14 +78,14 @@ The Nets, Nuggets, Pacers and Spurs all joined the NBA in the 1976 ABA-NBA merge
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Team</th><th style="padding: 10px 12px; text-align: left;">Jersey</th><th style="padding: 10px 12px; text-align: left;">Court</th><th style="padding: 10px 12px; text-align: left;">Classic Nights</th><th style="padding: 10px 12px; text-align: left;">First Game</th></tr></thead>
 <tbody>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Indiana Pacers, blue "Classic Threads"</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">15</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Oct 25 at Nets</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Brooklyn Nets, white Nets script</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">16</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Oct 21 vs Hornets</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">San Antonio Spurs, silver SPURS</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Nov 4 vs Mavericks</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Brooklyn Nets, white Nets script</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">17</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Oct 21 vs Hornets</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">San Antonio Spurs, silver SPURS</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Nov 4 vs Mavericks</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Denver Nuggets, orange "Throwback Nights"</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Dec 27 vs Pacers</td></tr>
 </tbody>
 </table>
 </div>
 
-There are nine nights when both teams are scheduled in their ABA throwback, starting with Pacers at Nets on October 25. Every one is listed in our [NBA Classic Edition jerseys and courts ranking](/stories/nba-classic-edition-jerseys-courts-2026-27).
+There are eight nights when both teams are scheduled in their ABA throwback, starting with Pacers at Nets on October 25. Every one is listed in our [NBA Classic Edition jerseys and courts ranking](/stories/nba-classic-edition-jerseys-courts-2026-27).
 
 ### The Sixers' Iverson-Era Hardwood Classic
 
@@ -105,7 +105,7 @@ City: the 2018-19 kelly green Earned Edition with gold BOSTON, graded **B-**. De
 
 ### Brooklyn Nets
 
-City: the Notorious B.I.G. "Coogi" set, graded **C**. Debuts **Jan 23 vs the Raptors**, 11 games. The ABA Classic opens the season and is booked for 16 games, more than the black Icon. New patch: **Alibaba**, for the franchise's 60th season. Closet: **B+**. [Nets uniform schedule](/stories/nets-uniform-schedule-2026-27).
+City: the Notorious B.I.G. "Coogi" set, graded **C**. Debuts **Jan 23 vs the Raptors**, 11 games. The ABA Classic opens the season and is booked for 17 games, more than the black Icon. New patch: **Alibaba**, for the franchise's 60th season. Closet: **B+**. [Nets uniform schedule](/stories/nets-uniform-schedule-2026-27).
 
 ### Charlotte Hornets
 
