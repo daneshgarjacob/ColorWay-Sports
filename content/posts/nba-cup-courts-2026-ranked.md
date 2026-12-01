@@ -3,7 +3,7 @@ title: "NBA Cup Courts 2026 Ranked: All 30 Painted Floors Graded, and Two of The
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-10-13"
-updatedDate: "2026-10-13"
+updatedDate: "2026-11-30"
 excerpt: "All 30 Emirates NBA Cup 2026 courts ranked and graded A+ to F, from the Jazz to the Bucks, plus the schedule and how the painted floors work."
 gradient: "linear-gradient(135deg, #1d3f7a 0%, #112750 55%, #C8102E 130%)"
 coverImage: "/images/posts/nba-cup-courts-2026-ranked/cover.jpg"
@@ -24,7 +24,7 @@ Every Cup court is **painted solid in a team color** with an **oversized tonal w
 
 The look is **inspired by Nike's "End of Ordinary" NBA Standard Issue Collection**, and teams wear their **Statement Edition uniforms** in every Cup game, per [NBC Sports](https://www.nbcsports.com/nba/news/nba-unveils-nba-cup-courts-bold-colors-are-back-fans-will-know-its-a-cup-game).
 
-Group play starts **October 30**, the quarterfinals are December 4 and 5, and the **final is December 11 at Hinkle Fieldhouse in Indianapolis** on Prime Video, per [NBA.com](https://www.nba.com/news/emirates-nba-cup-2026-groups-announced). The Knicks are the defending champions, and [ESPN reports](https://www.espn.com/nba/story/_/id/50174098/2026-nba-cup-tournament-court-designs) each winning player gets more than $500,000. Every new jersey and court is in our [NBA uniforms hub](/stories/nba-uniforms-2026-27). Playing Friday, November 13: [every Cup court and jersey for all 9 games](/stories/nba-cup-november-13-2026-courts-jerseys).
+Group play starts **October 30**, the quarterfinals are December 4 and 5, and the **final is December 11 at Hinkle Fieldhouse in Indianapolis** on Prime Video, per [NBA.com](https://www.nba.com/news/emirates-nba-cup-2026-groups-announced). The Knicks are the defending champions, and [ESPN reports](https://www.espn.com/nba/story/_/id/50174098/2026-nba-cup-tournament-court-designs) each winning player gets more than $500,000. Every new jersey and court is in our [NBA uniforms hub](/stories/nba-uniforms-2026-27). Playing Friday, November 13: [every Cup court and jersey for all 9 games](/stories/nba-cup-november-13-2026-courts-jerseys). The quarterfinals on December 4 and 5: [what every team wears and all four courts](/stories/nba-cup-quarterfinals-2026-jerseys-courts).
 
 ## 30. Milwaukee Bucks NBA Cup Court
 
@@ -384,7 +384,7 @@ Friday, October 30, 2026. Group play continues on November 6, 13, 20, 24, 25 and
 
 **When is the 2026 NBA Cup final?**
 
-Friday, December 11, 2026. The quarterfinals are December 4 and 5 and the semifinals are December 8 and 9.
+Friday, December 11, 2026. The quarterfinals are December 4 and 5 ([every quarterfinal jersey and court](/stories/nba-cup-quarterfinals-2026-jerseys-courts)) and the semifinals are December 8 and 9.
 
 **Where is the NBA Cup final in 2026?**
 

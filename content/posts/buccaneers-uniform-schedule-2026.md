@@ -47,7 +47,7 @@ Tampa Bay has not published a full week-by-week uniform schedule. Most NFL teams
 
 ## The Confirmed Dates
 
-**December 6 vs the Los Angeles Chargers — the creamsicle throwbacks.** The white shell, Bucco Bruce on the side, and the orange the franchise wore from 1976 through 1996. We broke down [that matchup in full when it was announced](/stories/chargers-bucs-uniforms-december-2026), including what the Chargers are wearing opposite it.
+**December 6 vs the Los Angeles Chargers: the creamsicle throwbacks.** The white shell, Bucco Bruce on the side, and the orange the franchise wore from 1976 through 1996. We broke down [that matchup in full when it was announced](/stories/chargers-bucs-uniforms-december-2026), including what the Chargers are wearing opposite it: the gold Charger Power jersey with white pants, one of two gold uniforms Los Angeles teams wear in Week 13 ([Rams and Chargers gold uniforms](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026)).
 
 **December 20 vs the New Orleans Saints — the all-pewter set.** Head to toe, and the newest addition to the wardrobe. Kickoff is 1:00 PM.
 

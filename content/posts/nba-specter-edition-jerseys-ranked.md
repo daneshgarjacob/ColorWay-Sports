@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best (The Warriors Are Last)"
 category: "NBA"
 date: "2026-11-04"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 excerpt: "Jake Daneshgar ranks all eight Nike NBA Specter Edition jerseys, worst to best. The Pistons' flames are No. 1, the Hawks' bright brushstrokes are No. 2, and the Warriors' half-finished bridge jersey is dead last. Plus every team's Specter dates."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "jake-daneshgar"
@@ -15,7 +15,7 @@ teams: ["detroit-pistons", "atlanta-hawks", "boston-celtics", "philadelphia-76er
 
 Nike's Specter Edition is a dark fifth jersey for the NBA's eight oldest teams: the Celtics, Hawks, Kings, Knicks, Lakers, Pistons, 76ers and Warriors. All eight share the same template, a black base with one glowing graphic, and they hit the court between November 29 and December 29. (They're also the eight jerseys that went around in early November as ["Christmas jerseys"](/stories/nba-christmas-day-jerseys-2026). None are scheduled for Christmas Day.)
 
-**Update, November 23:** the teams posted their official Specter photos on Monday, and we have added each team's post below its spot in the countdown. The ranking has not changed. The 76ers had not posted theirs as of Monday night.
+**Update, November 23:** the teams posted their official Specter photos on Monday, and we have added each team's post below its spot in the countdown. The ranking has not changed. The 76ers posted theirs on November 30, and it is added below too. How the first four looked in their November 29 debuts: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 Same template, very different results. One of them is great, a couple are fun, and a few look like nobody finished them. Here are all eight, counted down from the worst to the best.
 
@@ -94,7 +94,12 @@ Dark purple with a satin-like sheen over black, plus black numbers outlined in g
 
 Glowing red stars down the sides of a black jersey. The stars are the best detail in the whole Specter set, and they actually tie to the team's look. The problem is everything else. The 76ers have red, white and royal blue to work with, and the middle of this jersey is just black.
 
-The 76ers had not posted official Specter photos as of November 23.
+The 76ers posted their official photos on November 30. Up close, the numbers are black outlined in gold, the small SIXERS wordmark is gold in a gold-bordered box under the Swoosh, the player names on the back are gold, and thin gold piping runs around the collar and arm holes and down the sides.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The 76ers' official Specter photos, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
 
 **Specter nights (all at home):** Dec. 1, Dec. 12, Dec. 17. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27)
 

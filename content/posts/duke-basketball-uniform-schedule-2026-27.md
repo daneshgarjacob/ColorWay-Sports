@@ -62,6 +62,7 @@ The swatches show the jersey color, the trim and the lettering. Nike makes Duke'
 ## More Duke Coverage
 
 - [Duke's Gray and Gold Coach K Jersey, Graded](/stories/duke-gray-gold-jersey-army-2026)
+- [Florida Basketball Throwback Uniforms 2026: The 1994 Final Four Look The Gators Wear Vs. Duke](/stories/florida-basketball-throwback-uniforms-2026)
 - [College Basketball Uniforms 2026-27, Ranked](/stories/college-basketball-uniforms-2026-27)
 - [Duke Football 2026 Uniform Schedule](/stories/duke-uniform-schedule-2026)
 

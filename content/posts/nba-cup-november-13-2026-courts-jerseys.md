@@ -3,7 +3,7 @@ title: "NBA Cup Night November 13, 2026: Every Court And Jersey For All 9 Games"
 author: "colorway-sports-staff"
 category: NBA
 date: "2026-11-11"
-updatedDate: "2026-11-11"
+updatedDate: "2026-11-30"
 excerpt: "Every NBA Cup game on Friday, November 13: nine home teams in their Statement jerseys on painted Cup courts, eight road teams in white and the Warriors in royal blue at San Antonio. Every court, every jersey and our matchup grade for each game."
 gradient: "linear-gradient(135deg, #0B1A2F 0%, #1D428A 55%, #C9A227 130%)"
 coverImage: "/images/posts/nba-cup-november-13-2026/cover.jpg"
@@ -389,7 +389,7 @@ The Rockets'. We graded it an F, last of all 30 Cup courts.
 
 **When are the remaining NBA Cup group play nights?**
 
-After November 13, group play continues on November 20, 24, 25 and 27. The quarterfinals are December 4 and 5, the semifinals December 8 and 9, and the final is December 11 at Hinkle Fieldhouse in Indianapolis.
+After November 13, group play continued on November 20, 24, 25 and 27. The quarterfinals are December 4 and 5 ([what every quarterfinal team wears](/stories/nba-cup-quarterfinals-2026-jerseys-courts)), the semifinals December 8 and 9, and the final is December 11 at Hinkle Fieldhouse in Indianapolis.
 
 **Who won the NBA Cup last season?**
 

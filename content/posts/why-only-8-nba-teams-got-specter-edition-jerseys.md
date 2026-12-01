@@ -2,7 +2,7 @@
 title: "Why Did Only 8 NBA Teams Get Specter Edition Jerseys? The Reason Nike Picked These Eight"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 excerpt: "Only eight NBA teams have a Specter Edition jersey: the Kings, Pistons, Celtics, Knicks, Warriors, Hawks, 76ers and Lakers. Nike gave it to the league's oldest franchises, and these eight are every team still around from the first NBA season in 1949-50. Each team's founding year, why the Bulls, Heat and Spurs missed out, every Specter date and when the jerseys go on sale."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -119,10 +119,15 @@ Founded in 1946 as the **Buffalo Bisons** of the NBL. They lasted 38 days in Buf
 
 ### Philadelphia 76ers: 1946
 
-Founded in 1946 as the **Syracuse Nationals** of the NBL by Danny Biasone, the man who later pushed the NBA into adopting the shot clock. Syracuse was one of the NBL teams that came into the NBA in 1949, and the team moved to Philadelphia in 1963, the year after the Warriors left. The Specter jersey is black with glowing red stars down the sides. We could not find a 76ers post of their own Specter photos as of Monday, so the image below is Nike's.
+Founded in 1946 as the **Syracuse Nationals** of the NBL by Danny Biasone, the man who later pushed the NBA into adopting the shot clock. Syracuse was one of the NBL teams that came into the NBA in 1949, and the team moved to Philadelphia in 1963, the year after the Warriors left. The Specter jersey is black with glowing red stars across the shoulders and down the sides, black numbers outlined in gold and a small gold SIXERS wordmark. Nike's photo is below, and the 76ers posted their own photos on November 30.
 
 <img src="/images/posts/nba-xmas-2026-sixers/sixers-specter-nba.jpg" alt="Philadelphia 76ers Specter Edition jersey: black with glowing red stars on the sides and gold numbers" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The 76ers' official Specter photos, posted November 30, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
 
 **Specter nights (all at home):** Dec. 1, Dec. 12, Dec. 17. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27)
 
@@ -249,7 +254,7 @@ No. They leaked in April labeled as Christmas jerseys, but no Specter game is on
 
 **Did the 76ers post their Specter jersey?**
 
-As of Monday, November 23, we found official Specter posts from seven of the eight teams and none from the 76ers. Nike's photo of the 76ers jersey is above.
+Yes, on Monday, November 30, a week after the other seven teams. Their post is above. They wear it first on Tuesday, December 1, at home against the Grizzlies. How the first four teams looked on November 29: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 **Which Specter Edition jersey is the best?**
 

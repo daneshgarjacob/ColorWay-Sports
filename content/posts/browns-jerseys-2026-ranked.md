@@ -2,7 +2,7 @@
 title: "Every Cleveland Browns Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-11-30"
 excerpt: "Cleveland Browns jerseys 2026, ranked: the white road jersey and the brown home jersey, graded with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 author: "colorway-sports-staff"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["cleveland-browns"]
 ---
 
-The Browns have two jerseys on the 2026 schedule, brown at home and white on the road, and a lot of options around them. The all-brown Alpha Dawg look and the white alternate helmet are both in the closet, but neither has a date, and both are built on these same two jerseys. There is no Rivalries uniform yet either, because the program has not reached the AFC North. We put Cleveland twenty-ninth in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at a C+, and the gap between these two jerseys is the main reason it is not lower.
+The Browns have two jerseys on the 2026 schedule, brown at home and white on the road, and a lot of options around them. The all-brown Alpha Dawg look and the white alternate helmet are both in the closet, both built on these same two jerseys. Cleveland has worn Alpha Dawg three times without putting it on a published schedule. There is no Rivalries uniform yet either, because the program has not reached the AFC North. We put Cleveland twenty-ninth in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at a C+, and the gap between these two jerseys is the main reason it is not lower.
 
 Here are both Cleveland Browns jerseys for 2026, ranked and graded, with the helmet and pants each one wears. For the week-by-week jersey schedule 2026, the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) has every game.
 
@@ -29,7 +29,7 @@ Here are both Cleveland Browns jerseys for 2026, ranked and graded, with the hel
 
 The brown home jersey has white numbers outlined in orange and orange and white sleeve stripes, worn under the orange helmet with white or brown pants. It projects to all eight home games at Huntington Bank Field: the Carolina Panthers, Pittsburgh Steelers, Baltimore Ravens, Houston Texans, Las Vegas Raiders, Cincinnati Bengals, Atlanta Falcons and Indianapolis Colts. The Browns have not published a uniform schedule, so none of those is confirmed.
 
-This jersey is also the base of Alpha Dawg, the all-brown look with brown pants and the brown alternate helmet. It has no announced 2026 date. Our read is the Thursday night game against Pittsburgh in Week 4, Cleveland's only home prime-time game, but that is a projection, not a team announcement.
+This jersey is also the base of Alpha Dawg, the all-brown look with brown pants and the brown alternate helmet. Cleveland has worn it three times in 2026, in Weeks 4, 10 and 12, and only showed it ahead of time before Week 4. [Every Alpha Dawg game this season](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026).
 
 Brown is a color nobody else would choose, which is exactly why it belongs to Cleveland, and the orange helmet makes the whole look instantly recognizable. The jersey is still the weak point of the set. Brown is dark enough that the orange trim barely registers, and on a gray December afternoon the uniform turns into a dark block under a bright helmet. It grades a C+. It is honest and tidy, but it needs the orange to do more.
 
@@ -69,7 +69,7 @@ Cleveland keeps adding helmets around a shell that is already the most distincti
 
 **What jerseys do the Browns have in 2026?**
 
-Two with games on the schedule: brown at home and white on the road, both under the orange helmet. Alpha Dawg is the brown jersey with brown pants and the brown alternate helmet, and the white helmet look is the white jersey with orange pants. Neither has a 2026 date.
+Two with games on the schedule: brown at home and white on the road, both under the orange helmet. Alpha Dawg is the brown jersey with brown pants and the brown alternate helmet, worn three times so far in 2026, and the white helmet look is the white jersey with orange pants.
 
 **What is the best Browns jersey?**
 
@@ -85,4 +85,4 @@ No. Cleveland has not added a jersey for 2026, and it does not have a Rivalries 
 
 **When do the Browns wear the Alpha Dawg uniform in 2026?**
 
-No date has been announced. The Thursday night home game against the Pittsburgh Steelers in Week 4 is our best guess, since it is Cleveland's only home prime-time game, but the team has not confirmed it.
+Three times so far: Week 4 at home against the Pittsburgh Steelers on Thursday night, Week 10 at home against the Houston Texans and Week 12 at home against the Las Vegas Raiders on Sunday Night Football, November 29. Cleveland showed the look the night before Week 4 but never announced the other two, and it is 2-1 in it. Every game and what we expect next: [Why Did The Browns Wear All Brown On Sunday Night Football?](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026)

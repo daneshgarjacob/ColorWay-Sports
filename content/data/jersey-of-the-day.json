@@ -1366,6 +1366,48 @@
     }
    ],
    "shopQuery": "Tampa Bay Buccaneers red jersey"
+  },
+  "2026-12-01": {
+   "team": "Florida Gators",
+   "teamShort": "Florida",
+   "league": "College Basketball",
+   "season": "2026-27",
+   "edition": "1994 Final Four throwback (SEC/ACC Challenge)",
+   "jerseyName": "1994 Final Four Throwback (Royal Blue Jersey, Blue Shorts With the Block F)",
+   "image": "/images/jersey-of-the-day/florida-1994-throwback-2026-12-01.jpg",
+   "imageAlt": "Florida No. 20 in the 1994 Final Four throwback from the Gators' reveal video, holding a basketball: royal blue Jordan jersey with FLORIDA in white letters outlined in orange, a white 20 outlined in orange, orange and white trim at the V-neck and armholes, and a white Jumpman on the chest",
+   "imagePosition": "center 35%",
+   "credit": {
+    "text": "Florida Gators Men's Basketball",
+    "url": "https://x.com/GatorsMBK/status/2127116137242746914",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/GatorsMBK/status/2127116137242746914",
+    "label": "The 1994 Final Four throwback reveal video, from Florida Men's Basketball"
+   },
+   "worn": {
+    "date": "2026-12-01",
+    "matchup": "vs. Duke, 9:30 p.m. ET on ESPN (SEC/ACC Challenge)",
+    "status": "Confirmed",
+    "note": "Posted by Florida's men's basketball account on November 29, in a reveal video and a locker room video of players trying the uniform on."
+   },
+   "why": "I really like this blue Florida uniform. It is one of my favorites in college basketball. Blue and orange are great colors together, and they were the original colors of this site.",
+   "colorwayGrade": "A",
+   "story": "Florida wears its 1994 Final Four throwback against Duke at the O'Connell Center in Gainesville: a royal blue Jordan jersey with FLORIDA in white letters outlined in orange, white numbers outlined in orange, orange and white trim, white side panels, and blue shorts with the old block F on a white panel. It honors Florida's 1993-94 team, the program's first Final Four team, which lost to Duke 70-65 in the national semifinal in Charlotte.",
+   "scheduleSlug": "florida-basketball-throwback-uniforms-2026",
+   "scheduleLabel": "Every detail of Florida's 1994 throwback",
+   "related": [
+    {
+     "slug": "duke-basketball-uniform-schedule-2026-27",
+     "label": "Duke basketball 2026-27 uniform schedule"
+    },
+    {
+     "slug": "college-basketball-uniforms-2026-27",
+     "label": "College basketball uniforms 2026-27, ranked"
+    }
+   ],
+   "shop": false
   }
  }
 }

@@ -2,7 +2,7 @@
 title: "College Basketball Uniforms 2026-27 Ranked: Every New Jersey And Throwback, Home And Away"
 category: "College"
 date: "2026-11-13"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 author: "jake-daneshgar"
 excerpt: "Every new jersey, alternate and throwback the top college basketball programs have officially revealed for 2026-27, ranked and graded. Maryland's 2002 title throwback edges Tennessee's new cream adidas set for No. 1, Ohio State's scarlet throwback lands last, and the blue bloods have changed almost nothing."
 gradient: "linear-gradient(135deg, #1a1208 0%, #3a1f0b 55%, #E0701F 135%)"
@@ -34,7 +34,7 @@ The take: the gold in the trim is exactly what the current Maryland set is missi
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TerrapinHoops/status/2117431029699101040"></a></blockquote>
 </div>
 
-**Home and away:** the 2002 throwback only comes in white. For comparison, here is Maryland's regular 2026-27 red jersey, worn against Virginia on Nov. 13: white arched MARYLAND with a gold flag stripe at the arm holes and waistband.
+**Home and away:** the 2002 throwback only comes in white. For comparison, here is Maryland's regular 2026-27 red jersey, worn against Virginia on Nov. 13: white arched MARYLAND with a gold flag stripe at the arm holes and waistband. Maryland also wore black for the first time this season on Thanksgiving against San Diego State, with MARYLAND in red straight across the chest: [Maryland Basketball Black Uniforms 2026](/stories/maryland-basketball-black-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TerrapinHoops/status/2121419925457952821"></a></blockquote>
@@ -166,6 +166,7 @@ What ten of the biggest programs wore in every game so far, what they are expect
 These are the special-uniform games teams have officially announced. We will add more as they come.
 
 - **Tuesday, Nov. 17: Tennessee vs. Michigan State.** Tennessee wore the cream adidas alternates for the first time.
+- **Tuesday, Dec. 1: Florida vs. Duke.** Florida wears royal blue 1994 Final Four throwbacks in Gainesville. [Every detail of Florida's throwbacks](/stories/florida-basketball-throwback-uniforms-2026).
 - **Saturday, Jan. 16: Maryland vs. Illinois.** Second of Maryland's three 2002 throwback games.
 - **Saturday, Feb. 13: Maryland vs. Indiana.** The last throwback game, and the night Maryland honors the 2002 title team. Indiana is the team Maryland beat in that title game.
 

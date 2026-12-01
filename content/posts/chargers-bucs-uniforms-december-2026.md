@@ -2,7 +2,7 @@
 title: "Chargers at Buccaneers, December 6: Charger Power Gold Finally Gets White Pants and the Creamsicles Are Back"
 category: NFL
 date: "2026-07-22"
-updatedDate: "2026-07-22"
+updatedDate: "2026-11-30"
 excerpt: "Both teams announced their December 6 uniforms on the same day. The Chargers fixed the one thing wrong with Charger Power, and Tampa Bay brings back the '76 creamsicles."
 gradient: "linear-gradient(135deg, #0080C6 0%, #FFC20E 50%, #FF7900 130%)"
 coverImage: "/images/posts/chargers-bucs-uniforms-december-2026/bucs-creamsicle-portrait.jpg"
@@ -141,6 +141,7 @@ In football, usually yes. The break at the waist is what gives a player proporti
 
 ## More NFL Uniform Coverage
 
+- [Rams And Chargers Gold Uniforms: Both Los Angeles Teams Wear Yellow In Week 13, 2026](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026): the Chargers' gold at Tampa Bay and the Rams' Classic Sol throwback the same week
 - [Monochrome NFL Uniforms Look Like Pajamas, and There Is an Actual Design Reason Why](/stories/monochrome-nfl-uniforms-why-they-look-bad) — the full case against one-color kits
 - [2026 NFL Alternate Uniform Tracker](/stories/nfl-alternate-uniform-tracker-2026) — every new alternate jersey and helmet of 2026, graded, newest first
 - [Every 2026 NFL Uniform Reveal, Ranked](/stories/nfl-uniform-release-dates-2026) — the five full redesigns from the spring

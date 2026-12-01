@@ -2,7 +2,7 @@
 title: "Chargers Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-29"
+updatedDate: "2026-11-30"
 excerpt: "Chargers uniform schedule 2026: every jersey and pants combo for all 17 games, from powder blue at home to the Super Chargers navy nights. Week by week."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
@@ -101,6 +101,8 @@ This is the best-looking game on the 2026 calendar and it is not close. The Char
 It also answers a question people ask about this jersey every year. A visiting team can normally only wear a colored jersey if the home team goes white, which is why road alternates are so rare. Tampa Bay choosing the white creamsicle set is exactly what unlocks the gold for Los Angeles. Without that, this game does not happen.
 
 Charger Power is the all-gold jersey the team introduced in 2025 as a nod to the Air Coryell era, and it debuted that October against the Colts. Gold is a genuinely hard jersey color to pull off, and most attempts read as a costume or a practice top. This one survives because the powder blue numerals and bolts give the eye somewhere to land.
+
+The Rams wear gold the same week, in the Classic Sol throwback against the Chiefs on Thursday, December 3, so both Los Angeles teams are in yellow in Week 13: [both gold uniforms and their history](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
 
 
 ## Powder Blue at Home (Five Games, Three Different Pants)
