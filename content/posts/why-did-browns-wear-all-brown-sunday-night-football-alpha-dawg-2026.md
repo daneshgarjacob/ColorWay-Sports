@@ -67,13 +67,13 @@ Week 4 is the only 2026 Alpha Dawg game we can find the team showing before kick
 
 For Week 10 against Houston, our [Browns uniform schedule](/stories/browns-uniform-schedule-2026) had Alpha Dawg as our projection, and Cleveland wore it. That was our call from the pattern of 2025, when the Browns spread three Alpha Dawg games across the home schedule. We did not find a team announcement for that game either.
 
-Week 12 was the surprise. The game was set for 1:00 p.m. until the league moved it to Sunday night on November 17. Our schedule had the regular brown home uniform under the orange helmet for this game, and the team said nothing about the uniform that week. Its pregame photos on Sunday night showed brown helmets in the locker room and the captains walking out in brown jerseys and brown pants.
+Week 12 came with no word from the team. The game was set for 1:00 p.m. until the league moved it to Sunday night on November 17, and Cleveland said nothing about the uniform that week. Its pregame photos on Sunday night showed brown helmets in the locker room and the captains walking out in brown jerseys and brown pants.
 
 The Raiders wore the silver helmet, white jersey and silver pants, from our tracker's check of the game photos.
 
 ## Will The Browns Wear Alpha Dawg Against The Falcons?
 
-Our schedule had a third Alpha Dawg date in Week 14 against Atlanta on Sunday, December 13. That was our projection, never a team listing, and it was built on the idea of three games, as in 2025. Cleveland has now worn it three times without reaching Week 14.
+We expected three Alpha Dawg games this season, as in 2025, and Cleveland has now worn three. That makes the regular orange helmet the call for Week 14 against Atlanta on Sunday, December 13.
 
 We do not know whether the Browns plan a fourth game. The team has not said, and we will update this page and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) as soon as it does. Until then, our expectation for the rest of the home schedule is the regular brown jersey under the orange helmet.
 

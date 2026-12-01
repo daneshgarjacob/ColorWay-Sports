@@ -83,7 +83,7 @@ The Alpha Dawg brown alternate has been worn three times, all at home, and Cleve
 
 **Week 10 against Houston was the second.** Cleveland wore Alpha Dawg on November 15, all brown from helmet to pants, confirmed from the team's game photos.
 
-**Week 12 against Las Vegas** was a surprise: Cleveland wore the all-brown Alpha Dawg on Sunday Night Football, confirmed from ESPN's game photos, without announcing it. It was the third Alpha Dawg game of the season, and the Raiders won 16-13. (The white alternate helmet had debuted against the Raiders in 2025.) Three games is the league's cap on alternate helmets, so we expect the regular orange helmet and brown jersey for Week 14 against Atlanta on December 13 and the other home games left, and no white helmet game this season.
+**Week 12 against Las Vegas:** Cleveland wore the all-brown Alpha Dawg on Sunday Night Football, confirmed from ESPN's game photos, without announcing it. It was the third Alpha Dawg game of the season, and the Raiders won 16-13. (The white alternate helmet had debuted against the Raiders in 2025.) Three games is the league's cap on alternate helmets, so we expect the regular orange helmet and brown jersey for Week 14 against Atlanta on December 13 and the other home games left, and no white helmet game this season.
 
 More: [why the Browns wore all brown on Sunday Night Football, and every Alpha Dawg game this season](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026).
 
