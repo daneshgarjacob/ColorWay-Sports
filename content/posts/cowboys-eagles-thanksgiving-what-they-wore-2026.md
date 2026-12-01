@@ -3,7 +3,7 @@ title: "What Did The Cowboys Wear On Thanksgiving 2026? The 1960s Classic, Its F
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-11-27"
+updatedDate: "2026-12-01"
 excerpt: "The Cowboys wore the 1960s Classic throwback on Thanksgiving for the fifth straight year: white helmet with the navy star, navy jersey with navy stars on white shoulders, white pants. The Eagles wore the midnight green helmet, white jersey and midnight green pants, came back from 31-10 down and won 39-38 on Jake Elliott's 59-yard field goal with two seconds left. It is the first time Dallas has lost a Thanksgiving game in the Classic. Every piece, confirmed from both teams' photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #0C1526 55%, #004C54 130%)"
 cardStyle: words
@@ -145,7 +145,7 @@ Five: 2022 through 2026.
 
 - [What the Cowboys and Eagles were expected to wear](/stories/cowboys-eagles-thanksgiving-uniforms-2026): our preview
 - [What the Lions and Bears wore on Thanksgiving](/stories/lions-bears-thanksgiving-what-they-wore-2026)
-- [What the Bills and Chiefs are wearing tonight](/stories/bills-chiefs-thanksgiving-uniforms-2026)
+- [What the Bills and Chiefs wore on Thanksgiving night](/stories/bills-chiefs-thanksgiving-uniforms-2026)
 - [NFL Thanksgiving uniforms 2026](/stories/nfl-thanksgiving-uniforms-2026): all five games
 - [What color are the Cowboys' pants?](/stories/what-color-are-the-cowboys-pants)
 - [Every Cowboys jersey, ranked](/stories/cowboys-jerseys-2026-ranked) and [every Eagles jersey, ranked](/stories/eagles-jerseys-2026-ranked)

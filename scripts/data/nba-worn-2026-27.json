@@ -4214,6 +4214,20 @@
       "confirmed": true,
       "source": "ESPN game highlights (color vs color: Lakers gold Icon, Rockets red Icon; https://www.espn.com/nba/game/_/gameId/401910064)"
     },
+    "2026-11-30 NOP@SAC": {
+      "score": {
+        "away": 113,
+        "home": 105
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pelicans white Association; Kings black Specter with the purple glow rising from the hem; https://www.espn.com/nba/game/_/gameId/401910067)"
+    },
     "2026-11-30 OKC@BKN": {
       "score": {
         "away": 109,

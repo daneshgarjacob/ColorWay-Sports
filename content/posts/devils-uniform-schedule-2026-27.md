@@ -2,7 +2,7 @@
 title: "Devils Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "What the Devils wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #CE1126 0%, #000000 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["new-jersey-devils"]
 ---
 
 <!-- nhl-top:start -->
-The New Jersey Devils wore the black Hometown Remix sweater in their last game, a 2-1 win over the Winnipeg Jets at Prudential Center on Saturday, November 28. Next up is Tuesday, December 1, at home against the San Jose Sharks at Prudential Center, and the Devils are expected in the red home sweater.
+The New Jersey Devils wore the black Hometown Remix sweater in their last game, a 2-1 win over the Winnipeg Jets at Prudential Center on Saturday, November 28. Next up is tonight, Tuesday, December 1, at home against the San Jose Sharks at Prudential Center, and the Devils are expected in the red home sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Devils Sweater Check, Updated Monday, November 30, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the red home sweater <strong>14</strong>, the white road sweater <strong>10</strong>, the black Hometown Remix sweater <strong>3</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Tuesday, December 15 vs. the New York Rangers: the black Hometown Remix sweater, its 4th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Devils Sweater Check, Updated Tuesday, December 1, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the red home sweater <strong>14</strong>, the white road sweater <strong>10</strong>, the black Hometown Remix sweater <strong>3</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Tuesday, December 15 vs. the New York Rangers: the black Hometown Remix sweater, its 4th night this season.</span></div></div>
 
 This is the full New Jersey Devils uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -71,7 +71,7 @@ The home dark and the road white. The old third has been retired and no replacem
 
 **What are the New Jersey Devils wearing tonight?**
 
-Next game, Tuesday, December 1, at home against the San Jose Sharks: expected to wear the red home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Devils have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the San Jose Sharks: expected to wear the red home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Devils have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the New Jersey Devils Hometown Remix jersey look like?**
 

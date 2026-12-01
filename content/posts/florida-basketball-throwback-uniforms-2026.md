@@ -3,13 +3,21 @@ title: "Florida Basketball Throwback Uniforms 2026: The 1994 Final Four Look The
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-30"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Florida men's basketball will wear 1994 Final Four throwback uniforms against Duke on Tuesday, December 1, in Gainesville: a royal blue Jordan jersey with FLORIDA in white outlined in orange, white side panels, and blue shorts with the old block F on a white panel. Duke beat Florida 70-65 in the 1994 national semifinal. Every detail from the Gators' own reveal videos."
 gradient: "linear-gradient(135deg, #0021A5 0%, #06103a 55%, #FA4616 130%)"
 cardStyle: words
 kicker: "Uniform News"
 logoSrc: "/logos/leagues/ncaa-conf-sec.png"
 logoSrc2: "/logos/teams/ncaa-florida-gators.png"
+coverImage: "/images/posts/florida-basketball-throwback-uniforms-2026/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Florida Gators Men's Basketball"
+  url: "https://x.com/GatorsMBK/status/2127587235742785649"
+  license: "via the team"
+homepageHero: "2026-12-01"
 league: "cbb"
 teams: ["florida-gators", "duke-blue-devils", "sec"]
 ---

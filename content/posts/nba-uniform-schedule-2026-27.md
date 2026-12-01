@@ -15,7 +15,7 @@ teams: []
 Every NBA club's 2026-27 uniform schedule, in one place.
 
 <!-- nba-hub-now:start -->
-**Updated Tuesday, December 1.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after. The latest night logged is Monday, November 30: six games, every jersey confirmed from the game photos, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).
+**Updated Tuesday, December 1.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after. The latest night logged is Monday, November 30: seven games, every jersey confirmed from the game photos, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).
 
 **Special jerseys this week (December 1 to December 8):**
 

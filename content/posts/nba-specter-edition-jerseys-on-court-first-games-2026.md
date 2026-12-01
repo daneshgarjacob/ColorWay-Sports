@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys On The Court: How The Knicks, Pistons, Warriors And Kings Looked In Their First Games"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Four NBA teams wore their Nike Specter Edition jerseys for the first time on Sunday, November 29: the Knicks, Pistons, Warriors and Kings. Only the Warriors won. What each jersey looks like by color, the final scores, what every opponent wore, how each one read on the floor, our grades, and the dated list of who wears theirs next."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -19,10 +19,10 @@ On the floor, the Pistons' flames carried the night. The Warriors' one-sided blu
 
 ## Quick Answers
 
-- **Which teams have worn the Specter Edition?** The Knicks, Pistons, Warriors and Kings, all on November 29. The Kings wear theirs again tonight, November 30, against the Pelicans.
+- **Which teams have worn the Specter Edition?** The Knicks, Pistons, Warriors and Kings, all on November 29. The Kings wore theirs again on Monday, November 30, a 113-105 loss to the Pelicans.
 - **Who won in the Specter jersey?** Only the Warriors, 105-103 over the Clippers. The other three lost.
 - **Which one looked best on the court?** The Pistons'. The red, orange and yellow flames were the easiest Specter graphic to read on a wide shot.
-- **Who debuts next?** The 76ers on Tuesday, December 1 vs the Grizzlies, then the Celtics and Hawks on Wednesday, December 2. The Lakers are last, on December 14.
+- **Who debuts next?** The 76ers tonight, Tuesday, December 1 vs the Grizzlies, then the Celtics and Hawks on Wednesday, December 2. The Lakers are last, on December 14.
 - **Our grades:** Pistons A, Knicks B+, Warriors B, Kings B-. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 ## Every Specter Edition Game So Far
@@ -113,7 +113,7 @@ On the floor, the Pistons' flames carried the night. The Warriors' one-sided blu
 
 **Our grade: B-.** A good idea, the Light the Beam purple, that turns into a mostly black jersey on the court. No. 7 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked).
 
-**Next Kings Specter nights:** tonight, Monday, November 30 vs the Pelicans, 7 p.m. Pacific, with the Pelicans in their white Association Edition, and December 23 vs the Mavericks. Both at Golden 1 Center. Every Kings game is in our [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
+**Second night, Monday, November 30:** the Kings wore the Specter again at home against the Pelicans, who wore their white Association Edition and won 113-105, confirmed from ESPN's game highlights. That makes the Kings 0-2 in it. **Next Kings Specter night:** December 23 vs the Mavericks at Golden 1 Center. Every Kings game is in our [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
 
 ## Who Wears The Specter Next
 
@@ -147,7 +147,7 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 
 ### The Four Still To Debut
 
-**Philadelphia 76ers, December 1 vs the Grizzlies.** The 76ers were the last team to post official photos, this morning, November 30, captioned "worn with obsession." The jersey is **black with glowing red stars** across the shoulders and down the sides, **black numbers outlined in gold**, a small **gold SIXERS** wordmark and **gold piping**. Our grade: **B**. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
+**Philadelphia 76ers, December 1 vs the Grizzlies.** The 76ers were the last team to post official photos, on Monday, November 30, captioned "worn with obsession." The jersey is **black with glowing red stars** across the shoulders and down the sides, **black numbers outlined in gold**, a small **gold SIXERS** wordmark and **gold piping**. Our grade: **B**. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>

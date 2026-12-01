@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 604,
-  "teamGamesUnlogged": 2
+  "teamGamesCounted": 606,
+  "teamGamesUnlogged": 0
  },
  "teams": [
   {
@@ -5039,17 +5039,11 @@
    "name": "New Orleans Pelicans",
    "nickname": "Pelicans",
    "gamesPlayed": 22,
-   "gamesCounted": 21,
-   "w": 6,
+   "gamesCounted": 22,
+   "w": 7,
    "l": 15,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-11-30",
-     "opponent": "Sacramento Kings",
-     "home": false
-    }
-   ],
+   "missing": [],
    "combos": [
     {
      "id": "white",
@@ -5065,7 +5059,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/pelicans-association.jpg",
-     "w": 3,
+     "w": 4,
      "l": 5,
      "t": 0,
      "games": [
@@ -5145,6 +5139,16 @@
        "home": false,
        "teamScore": 105,
        "oppScore": 104,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Sacramento Kings",
+       "home": false,
+       "teamScore": 113,
+       "oppScore": 105,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -6986,17 +6990,11 @@
    "name": "Sacramento Kings",
    "nickname": "Kings",
    "gamesPlayed": 20,
-   "gamesCounted": 19,
+   "gamesCounted": 20,
    "w": 2,
-   "l": 17,
+   "l": 18,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-11-30",
-     "opponent": "New Orleans Pelicans",
-     "home": true
-    }
-   ],
+   "missing": [],
    "combos": [
     {
      "id": "white",
@@ -7253,7 +7251,7 @@
      ],
      "img": null,
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -7262,6 +7260,16 @@
        "home": true,
        "teamScore": 98,
        "oppScore": 116,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "New Orleans Pelicans",
+       "home": true,
+       "teamScore": 105,
+       "oppScore": 113,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
