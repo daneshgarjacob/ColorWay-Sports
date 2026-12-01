@@ -48,7 +48,7 @@ The night before the game, Florida State posted the shoes: "Got something specia
 
 Florida State's men's team first wore turquoise in an 89-61 win over UT-Martin on November 17, 2013, and has worn it every season since, always for a game in November, which is Native American Heritage Month. Florida State says turquoise represents harmony, friendship and fellowship, and wears it in tribute to its relationship with the Seminole Tribe of Florida.
 
-For most of that run, turquoise was a basketball thing. That changes this weekend. On Saturday, November 21, Florida State football wears turquoise in a game for the first time, with a gold helmet, a turquoise jersey and turquoise pants against NC State, on turquoise end zones at Doak Campbell Stadium. The full story is in [Florida State's turquoise football uniforms, explained](/stories/florida-state-turquoise-uniforms-seminole-heritage-2026).
+For most of that run, turquoise was a basketball thing. That changed on Saturday, November 21, when Florida State football wore turquoise in a game for the first time, with a gold helmet, a turquoise jersey and turquoise pants against NC State, on turquoise end zones at Doak Campbell Stadium. NC State won 28-10. The full story is in [Florida State's turquoise football uniforms, explained](/stories/florida-state-turquoise-uniforms-seminole-heritage-2026).
 
 ## The Game
 

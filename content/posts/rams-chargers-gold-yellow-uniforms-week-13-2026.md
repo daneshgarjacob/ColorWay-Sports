@@ -154,6 +154,7 @@ Chiefs at Rams is on Prime Video at 8:15 p.m. ET on Thursday, December 3. Charge
 
 ## More For Week 13
 
+- Every Week 13 game, with grades: [NFL Week 13 uniforms 2026](/stories/nfl-week-13-uniforms-2026)
 - Every Rams game: [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026)
 - Every Chargers game: [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026)
 - Thursday night: [Chiefs vs. Rams uniforms](/stories/chiefs-rams-thursday-night-football-uniforms-2026)

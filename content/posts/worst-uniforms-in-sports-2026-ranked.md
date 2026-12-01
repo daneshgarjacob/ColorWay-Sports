@@ -120,7 +120,7 @@ The Vikings Rivalries uniform. The ten worst in the NFL alone are in our [worst 
 
 **Why are the Lakers on this list?**
 
-Because the Specter Edition buries purple and gold under dark satin on black. We are Lakers fans, and we still gave it a C. The Lakers' regular closet is fine; this is about one alternate worn three times in December.
+Because the Specter Edition buries purple and gold under dark satin on black. We are Lakers fans, and we still gave it a C. The Lakers' regular closet is fine; this is about one alternate the Lakers wear three times in December, starting December 14.
 
 **How did you grade these uniforms?**
 

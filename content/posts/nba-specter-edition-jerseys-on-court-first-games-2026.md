@@ -122,7 +122,6 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition Games Still To Come</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Mon, Nov 30: Kings vs Pelicans.</strong> Kings' second. Pelicans in white Association.</p>
 <p style="margin: 8px 0;"><strong>Tue, Dec 1: 76ers vs Grizzlies.</strong> <strong>76ers' debut.</strong> Grizzlies in white Association.</p>
 <p style="margin: 8px 0;"><strong>Tue, Dec 1: Warriors vs Jazz.</strong> Warriors' second. Jazz in white Association.</p>
 <p style="margin: 8px 0;"><strong>Wed, Dec 2: Celtics vs Hornets.</strong> <strong>Celtics' debut.</strong> Hornets in their Icon Edition.</p>
@@ -179,7 +178,7 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 
 The template is the same for all eight: a black base, one glowing graphic, the Nike logo in the middle of the chest, a small wordmark and the player's name under the number on the back. Night one showed that the graphic has to be big and bright to survive a broadcast. Detroit's flames were. Golden State's blue streaks were, on one side. New York's stripes and Sacramento's glow were too dark, and both jerseys leaned on their trim color, orange and white, to be recognizable. That is a good sign for Atlanta's bright brushstrokes and Boston's green, and a bad one for the Lakers' dark purple.
 
-All four debuts were black against white, because every opponent wore its Association Edition. That will hold for most of the 20 Specter games left: 17 of the 24 opponents on the schedule wear white.
+All four debuts were black against white, because every opponent wore its Association Edition. That will hold for most of the 19 Specter games left after the Kings' second night: 17 of the 24 opponents on the schedule wear white.
 
 ## Frequently Asked Questions
 
@@ -211,9 +210,9 @@ December 1 vs the Grizzlies, December 12 vs the Magic and December 17 vs the Mav
 
 Both debut on Wednesday, December 2: the Celtics against the Hornets and the Hawks against the Pacers. The Celtics also wear it December 14 and 20, and the Hawks December 23 and 29.
 
-**Do the Kings wear the Specter jersey two nights in a row?**
+**Did the Kings wear the Specter jersey two nights in a row?**
 
-Yes. They wore it November 29 against the Timberwolves and wear it again November 30 against the Pelicans, then once more on December 23 against the Mavericks.
+Yes. They wore it November 29 against the Timberwolves and again November 30 against the Pelicans, losing both, and wear it once more on December 23 against the Mavericks.
 
 **Which Specter Edition jersey looked best on the court?**
 

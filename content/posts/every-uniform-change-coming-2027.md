@@ -3,17 +3,17 @@ title: "Every New Uniform Coming In 2027: NFL, NBA, NHL, MLB And College Changes
 author: "colorway-sports-staff"
 category: "Sports Design"
 date: "2026-11-17"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-01"
 excerpt: "Every uniform, logo and jersey change coming in 2027, league by league: the Seahawks' white throwbacks, eight new NFL Rivalries uniforms, the end of NBA City Edition, a Wizards refresh, the Islanders' fan-designed third jersey, the Field of Dreams game and more. Each one labeled Confirmed, Reported or Rumored, with the source."
 gradient: "linear-gradient(135deg, #14284b 0%, #2f6bed 55%, #FDBB30 130%)"
 cardStyle: words
 kicker: "2027 Tracker"
 league: "nfl"
-teams: ["seattle-seahawks", "denver-broncos", "kansas-city-chiefs", "las-vegas-raiders", "los-angeles-chargers", "dallas-cowboys", "philadelphia-eagles", "new-york-giants", "washington-commanders", "jacksonville-jaguars", "tennessee-titans", "washington-wizards", "san-antonio-spurs", "toronto-raptors", "indiana-pacers", "new-york-islanders", "calgary-flames", "kansas-city-royals", "boston-red-sox", "tampa-bay-rays", "alabama-crimson-tide", "tennessee-volunteers", "houston-comets"]
+teams: ["seattle-seahawks", "denver-broncos", "kansas-city-chiefs", "las-vegas-raiders", "los-angeles-chargers", "dallas-cowboys", "philadelphia-eagles", "new-york-giants", "washington-commanders", "jacksonville-jaguars", "tennessee-titans", "washington-wizards", "san-antonio-spurs", "toronto-raptors", "indiana-pacers", "new-york-islanders", "calgary-flames", "kansas-city-royals", "boston-red-sox", "tampa-bay-rays", "baltimore-orioles", "alabama-crimson-tide", "tennessee-volunteers", "houston-comets"]
 resurfaceOnUpdate: true
 ---
 
-**Last Updated: Tuesday, November 17, 2026.** This page will change all offseason. Every time a team leaks, teases or reveals a new look for 2027, it goes here.
+**Last Updated: Tuesday, December 1, 2026.** This page will change all offseason. Every time a team leaks, teases or reveals a new look for 2027, it goes here.
 
 Here is every uniform, logo and jersey change we know of for 2027, league by league. Some are official. Some are only reports. We label every one so you know which is which.
 
@@ -25,7 +25,7 @@ Here is every uniform, logo and jersey change we know of for 2027, league by lea
 - **Is NBA City Edition ending?** Reportedly, yes. City Edition is reported to be replaced by new "Crafted" alternate uniforms in 2027-28. The NBA and Nike have not announced it.
 - **Which NBA teams are getting new uniforms in 2027-28?** The Wizards (executives on the record), the Spurs (new wordmark, confirmed) and, per an unconfirmed leak, the Raptors and Pacers.
 - **Which NHL team has a new jersey for 2027-28?** The Islanders. Fans voted in the Navy Lighthouse third jersey, and it debuts in 2027-28.
-- **What is new in MLB for 2027?** The Royals' 1969 throwback for the Field of Dreams Game against the Red Sox on August 12, 2027, and the Rays' first full season in their new gray road uniform.
+- **What is new in MLB for 2027?** The Royals' 1969 throwback for the Field of Dreams Game against the Red Sox on August 12, 2027, the Rays' first full season in their new gray road uniform, and the Orioles' new black alternate cap with the realistic bird.
 - **Any college changes?** Alabama and Tennessee both wear their home jerseys again in 2027, crimson against orange in Tuscaloosa.
 
 ## NFL 2027
@@ -153,6 +153,13 @@ Here is every uniform, logo and jersey change we know of for 2027, league by lea
 - **Source:** [WUSF](https://www.wusf.org/sports/2026-09-21/after-nearly-20-years-rays-will-again-wear-tampa-bay-on-the-front-of-road-grays), [MLB.com press release](https://www.mlb.com/press-release/rays-reveal-new-tampa-bay-road-uniforms)
 - **Our coverage:** [Rays New Gray Road Uniform](/stories/rays-new-gray-road-uniform)
 
+### Baltimore Orioles: The Realistic Bird Returns On A New Black Cap
+
+**Status: Confirmed.** The Orioles revealed a new all-black alternate cap for 2027 on November 18, 2026, with the realistic, "ornithologically correct" bird on the front. That bird was on the team's primary caps from 1989 until the cartoon bird came back in 2012, and it has not been on an Orioles cap since. Two small jersey changes come with it: the sleeve trim moves down to the edge of the sleeve, and the Maryland flag sleeve patch flips to mostly black with an orange outline.
+
+- **Source:** [Orioles on X](https://x.com/Orioles/status/2123069881306243450), [MLB.com](https://www.mlb.com/news/orioles-new-alternate-traditional-bird-hat-2027-uniform-changes)
+- **Our coverage:** [Orioles New Alternate Cap For 2027](/stories/orioles-new-alternate-cap-2027)
+
 ### City Connect: Who Gets A New One In 2027?
 
 **Status: Rumored.** Teams can get a new City Connect design after three years. Local outlets have named the **Tigers** as eligible and the **Mariners** as "slated" for a new one in 2027. MLB and Nike have not announced the 2027 list.
@@ -219,6 +226,9 @@ That is the plan reported by local outlets, at Camping World Stadium, while thei
 
 **What uniforms will the Royals and Red Sox wear at the 2027 Field of Dreams Game?**
 The Royals will wear a throwback to their 1969 home uniform. The Red Sox have teased a cap but have not shown a jersey yet.
+
+**Are the Orioles changing their uniforms in 2027?**
+Only a little. They add a new all-black alternate cap with the realistic bird, move the sleeve trim to the edge of the sleeve and switch the Maryland flag patch to mostly black with an orange outline.
 
 **Is Alpine changing its F1 livery in 2027?**
 Yes. Alpine races as Gucci Racing in 2027, in Gucci colors instead of BWT pink. The livery reveal is expected before the season.

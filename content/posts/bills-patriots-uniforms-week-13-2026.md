@@ -86,6 +86,7 @@ The Patriots, 29-26 at Buffalo on October 4. Buffalo wore royal blue and New Eng
 
 ## More For Week 13
 
+- Every Week 13 game, with grades: [NFL Week 13 uniforms 2026](/stories/nfl-week-13-uniforms-2026)
 - Season by season: [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026)
 - Every Rivalries set, graded: [NFL Rivalries uniforms 2026, ranked](/stories/nfl-rivalries-uniforms-2026-ranked)
 - What every team wore, week by week: [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)

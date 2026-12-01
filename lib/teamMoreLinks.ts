@@ -5,7 +5,7 @@ import { TEAM_LOGOS, teamSlug } from "@/lib/teamLogos";
 import { buildTeamQuickLinks, nickname, type TeamQuickLinksEntry } from "@/lib/teamQuickLinks";
 import { buildNflTeamIndex } from "@/lib/nflTrackerTeamIndex";
 import { buildWinterIndex } from "@/lib/winterTrackerIndex";
-import { parseCollegeGrid } from "@/lib/teamWearAnswers";
+import { nflUniformName, parseCollegeGrid } from "@/lib/teamWearAnswers";
 import { explainedForTeam } from "@/lib/explained";
 import { hasUniformRecords } from "@/lib/uniformRecords";
 import rivalsFile from "@/content/data/rivals.json";
@@ -140,7 +140,7 @@ function nextNfl(team: string, now: Date): NextGame | null {
   return {
     when: `Week ${g.week}${k ? ` · ${fmtDay(todayEt(new Date(k)))}` : ""}`,
     matchup: g.matchup,
-    look: g.uniform ? `${g.uniform}${g.confirmed ? " (confirmed)" : ""}` : undefined,
+    look: g.uniform ? `${nflUniformName(g.uniform)}${g.confirmed ? " (confirmed)" : ""}` : undefined,
     opponentSlug: opp?.slug,
   };
 }

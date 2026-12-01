@@ -102,7 +102,7 @@ The default helmet is still the red shell with the white Flames script on the si
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LibertyFootball/status/1859305069428232202"></a></blockquote>
 </div>
 
-Kickoff is 3:30 p.m. Eastern. If there is one new piece of equipment on this schedule, our money is on this Saturday.
+Kickoff was 3:30 p.m. Eastern. If there was going to be one new piece of equipment on this schedule, our money was on this Saturday. Liberty wore its standard white helmet, red jersey and white pants instead.
 
 **November 21 vs. Western Kentucky.** Red expected. Senior Day and Employee Appreciation Day at Williams Stadium, 1 p.m. Eastern, and the final home game of the season. **Worn: navy helmet, red jersey and red pants**, confirmed from the game broadcast. Western Kentucky wore a black helmet, white jersey and white pants. **Final: Liberty 45, Western Kentucky 14.**
 

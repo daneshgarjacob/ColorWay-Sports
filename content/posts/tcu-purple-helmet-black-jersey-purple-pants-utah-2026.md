@@ -71,7 +71,7 @@ Utah has not posted its look yet. As the road team, the Utes are **expected in w
 - **Stadium:** Amon G. Carter Stadium, Fort Worth, Texas
 - **Utah's ranking:** No. 2
 
-For every other look this weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms this weekend roundup](/stories/special-uniforms-this-weekend-nov-20-23-2026).
+For every other look that weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms roundup for November 20-23](/stories/special-uniforms-this-weekend-nov-20-23-2026).
 
 ## Frequently Asked Questions
 

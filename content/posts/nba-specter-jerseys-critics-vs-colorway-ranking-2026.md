@@ -1,0 +1,201 @@
+---
+title: "NBA Specter Jerseys: What Critics And Fans Say Vs. Our Ranking (Sports Illustrated's No. 1 Is 0-2)"
+category: "NBA"
+date: "2026-12-01"
+excerpt: "Sports Illustrated ranked the Kings' Specter jersey No. 1 and the 76ers' last. Another SI writer gave the Warriors his best grade and flunked four teams. Fans were furious about the Lakers. Here is what the critics said about all eight Nike Specter Edition jerseys, where ColorWay agrees, where we think they got it wrong, and what the first five games on the court have shown."
+gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #c8102e 130%)"
+author: "colorway-sports-staff"
+cardStyle: words
+kicker: Critics Vs. Us
+logoSrc: "/logos/leagues/nba.png"
+league: "nba"
+teams: ["sacramento-kings", "golden-state-warriors", "atlanta-hawks", "philadelphia-76ers", "boston-celtics", "detroit-pistons", "new-york-knicks", "los-angeles-lakers"]
+---
+
+**Almost nobody likes the NBA's Specter Edition jerseys, but nobody agrees on which one is the worst.** Sports Illustrated published two takes on Nike's eight black alternates, and they barely overlap: one writer ranked the Kings' jersey No. 1, and the other gave it an F. Fans saved most of their anger for the Lakers. We have our own ranking, and we have something the critics did not have in September: five real games of the jerseys on the court.
+
+Here is what the critics and fans said, where ColorWay agrees with them, and where we think they missed.
+
+## Quick Answers
+
+- **What did critics say about the Specter jerseys?** Mostly negative. Sports Illustrated's ranking liked the merchandise and panned the jerseys themselves.
+- **Which Specter jersey did Sports Illustrated rank best?** The Kings', in Tom Dierberger's ranking. The 76ers' was last.
+- **Which one did the harshest critic like?** The Warriors'. SI's Andy Nesbitt gave it a B, his best grade, and gave four teams an F.
+- **Which one made fans angriest?** The Lakers'. Fan reaction on social media was loud enough that several outlets wrote stories about it.
+- **Where does ColorWay disagree most?** The Kings, the Warriors and the Hawks. Our full ranking is in the box below.
+- **How have the jerseys done on the court?** 1-4 through November 30. The Kings, SI's No. 1, are 0-2 in theirs.
+
+## What The Critics Said
+
+**Sports Illustrated (ranking).** Tom Dierberger ranked all eight from worst to best on September 15: Kings first, then the Celtics, Pistons, Warriors, Hawks, Knicks, Lakers and 76ers last. His verdict on the set: "While the merchandise does look cool, the jerseys are … bad." ([Sports Illustrated](https://www.si.com/nba/new-nba-jerseys-specter-best-worst-ranked))
+
+**Sports Illustrated (grades).** On September 10, the day the jerseys were shown, Andy Nesbitt graded each one. He gave the Warriors a B, the Pistons a D+, the Lakers and Knicks a D-, and the Hawks, Celtics, 76ers and Kings an F. ([Sports Illustrated](https://si.com/nba/nba-nike-released-worst-new-uniforms-one-simple-question))
+
+**EssentiallySports.** Shahul Hameed's story on the Lakers' reveal was about the fan backlash: "What was supposed to celebrate basketball heritage has instead triggered backlash." ([EssentiallySports](https://www.essentiallysports.com/nba-active-basketball-news-los-angeles-lakers-jersey-reveal-ignites-furious-backlash-as-nbas-new-nike-initiative-emerges/))
+
+**ClutchPoints.** Paolo Mariano rounded up the reaction to the first Lakers images: "Fans were absolutely aghast at the new theme." ([ClutchPoints](https://clutchpoints.com/nba/nba-stories/nba-news-lakers-insider-new-nike-jerseys-burned-ugly))
+
+That is the fan side in one sentence. The reaction was loudest about the Lakers, and it was about identity: a black jersey with a small LAKERS wordmark, for a team known for purple and gold.
+
+## The Scorecard: Critics Vs. ColorWay
+
+<!-- COLORWAY RANKING BLOCK: our positions come from /stories/nba-specter-edition-jerseys-ranked. When that ranking changes, update only this block (and the "Quick Answers" line about where we disagree most, if the disagreements change). -->
+<div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
+<div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition: SI Ranking, SI Grade, Our Ranking, On-Court Record</div>
+<div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
+<p style="margin: 8px 0;"><strong>Pistons (black, red-orange-yellow flames):</strong> SI ranking No. 3. SI grade D+. <strong>ColorWay No. 1.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Hawks (black, blue-teal-lime streaks):</strong> SI ranking No. 5. SI grade F. <strong>ColorWay No. 2.</strong> Debuts December 2.</p>
+<p style="margin: 8px 0;"><strong>Celtics (black and glowing green):</strong> SI ranking No. 2. SI grade F. <strong>ColorWay No. 3.</strong> Debuts December 2.</p>
+<p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 4.</strong> Debuts December 1.</p>
+<p style="margin: 8px 0;"><strong>Lakers (black, purple streaks, gold trim):</strong> SI ranking No. 7. SI grade D-. <strong>ColorWay No. 5.</strong> Debuts December 14.</p>
+<p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 6.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Kings (black, purple glow):</strong> SI ranking No. 1. SI grade F. <strong>ColorWay No. 7.</strong> 0-2 on court.</p>
+<p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 8.</strong> 1-0 on court.</p>
+<p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>. Records through November 30, from our game-by-game log.</p>
+</div>
+</div>
+<!-- END COLORWAY RANKING BLOCK -->
+
+## Where We Disagree
+
+### Sacramento Kings: The Critics' Favorite Disappears On The Court
+
+The Kings' jersey is the best example of why September takes aged badly. In the official photos, the purple glow rising from the hem looks great, and that is the version the critics graded. It is a nod to the Kings' "Light the Beam" purple, and we like the idea too.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/SacramentoKings/status/2124956218263306623"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Kings' official Specter photos, via <a href="https://x.com/SacramentoKings" target="_blank" rel="noopener">@SacramentoKings</a></p>
+
+Then it hit the floor. In the game photos from November 29 and 30, the purple mostly showed on the shorts and the bottom of the jersey. From the chest up it was a black jersey with white piping. A jersey that only works in a posed studio photo is not a top jersey. Our call: the Kings' Specter is forgettable, and the first two games proved it. They lost both.
+
+### Golden State Warriors: The Harshest Critic's Best Grade Is Half A Jersey
+
+Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We see the appeal: gold numbers on black is a sharp look, and on the court the royal blue streaks looked better moving than they did in the photos.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/2124933501468217774"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Warriors' official Specter photo, via <a href="https://x.com/warriors" target="_blank" rel="noopener">@warriors</a></p>
+
+But the blue only runs down one side. From one angle a Warriors player is in blue and black. From the other he is in a plain black jersey. It is the Warriors' third black jersey this season, for a team with one of the best blue and gold sets in the league. Yes, through November 30 it is the only Specter jersey with a win, 105-103 over the Clippers at the buzzer. A buzzer-beater does not finish a graphic.
+
+### Atlanta Hawks: The Brightest Jersey Got The Worst Grades
+
+Nesbitt gave the Hawks an F. Dierberger put them fifth. We think they are both wrong. Every other Specter team got a black jersey with a little color on it. Atlanta got actual color: bright blue and teal streaks across the whole front, with lime flashes low on the jersey.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ATLHawks/status/2124931927429808335"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
+
+The fair criticism is that blue, teal and lime are not Hawks colors. The answer is the first five games: the Specter jerseys that read on TV were the ones with big, bright graphics. The Hawks have the brightest one. We find out on Wednesday, December 2, against the Pacers in yellow. [Everything about the Hawks and Celtics debuts](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
+
+### Philadelphia 76ers: Last Place Is Too Harsh
+
+Dierberger ranked the 76ers last and Nesbitt gave them an F. The stars down the sides are the best single detail in the whole Specter set, and they tie directly to the team's look. The gold numbers, gold SIXERS wordmark and gold piping the team showed on November 30 make it look more finished than the leak photos did.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 76ers' official Specter photos, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
+
+The critics have a point about the middle of the jersey, which is plain black on a team with red, white and royal blue to work with. That makes it a middle-of-the-pack jersey, not the worst of eight. The 76ers wear it for the first time on Tuesday, December 1, against the Grizzlies.
+
+## Where We Agree
+
+### New York Knicks: Good Idea, Muddy On TV
+
+Dierberger ranked the Knicks sixth, Nesbitt gave them a D-, and we land in the same place. The blurry royal blue and black stripes are a smart nod to Knicks pinstripes. On the broadcast on November 29 they blurred into one dark blue, and the orange trim had to carry the whole jersey.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2124935522992988453"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Knicks' official Specter photos, via <a href="https://x.com/nyknicks" target="_blank" rel="noopener">@nyknicks</a></p>
+
+### Los Angeles Lakers: The Fans Are Right
+
+The fans who were angry in September have it right. This is a black jersey for a team that should never need one. The purple streaks are dark and the gold is just an outline on the numbers and the LAKERS wordmark. The critics were harsher than we are, but nobody is arguing this is a good Lakers jersey. The Lakers have not worn it yet. Their first Specter game is Monday, December 14, against the Pelicans.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2124946654470226085"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Lakers' official Specter photos, via <a href="https://x.com/Lakers" target="_blank" rel="noopener">@Lakers</a></p>
+
+### Boston Celtics: Green Saves It
+
+Dierberger ranked the Celtics second. We agree they are near the top, for a simple reason: Boston let its green take over the dark template, and it is the one Specter that still looks like its team from a distance. Nesbitt's F is the outlier here.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' official Specter photo, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+### Detroit Pistons: The Critics Undersold The Flames
+
+Dierberger had the Pistons third and questioned the color choice, while noting the flames nod to an old Pistons logo. Nesbitt gave them a D+. We are more generous, and the first game backs it up. On November 29 the red, orange and yellow flames were the easiest Specter graphic to read on a wide broadcast shot. Hot-rod flames belong to the Motor City.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitPistons/status/2124946113744523729"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Pistons' official Specter photos, via <a href="https://x.com/DetroitPistons" target="_blank" rel="noopener">@DetroitPistons</a></p>
+
+## The Bottom Line
+
+The critics were right about the big picture. One dark Nike template on eight of the most famous color schemes in basketball makes eight teams look like one brand. We have been hard on the set as a whole too, in [our Specter explainer](/stories/nba-specter-edition-jerseys-2026-27).
+
+Where they went wrong was grading photos. The on-court test is simple: does the team's color survive a TV broadcast? The flames did. The Kings' glow did not. The Knicks' stripes barely did. The critics' No. 1 has lost twice, and their best grade went to a jersey that is only finished on one side. Tell us who got it right after the Celtics, Hawks and 76ers debuts this week.
+
+## Frequently Asked Questions
+
+**What do critics think of the NBA Specter Edition jerseys?**
+
+Mostly negative. Sports Illustrated's ranking concluded the jerseys are bad even if the merchandise looks cool, and a second SI writer gave four of the eight an F.
+
+**What is the best Specter Edition jersey according to Sports Illustrated?**
+
+The Sacramento Kings', in Tom Dierberger's September 15 ranking. Andy Nesbitt, also of SI, gave his best grade, a B, to the Warriors.
+
+**What is the worst Specter Edition jersey according to Sports Illustrated?**
+
+The 76ers' was last in Dierberger's ranking. Nesbitt gave F grades to the Hawks, Celtics, 76ers and Kings.
+
+**What is ColorWay's best Specter Edition jersey?**
+
+The Detroit Pistons', black with red, orange and yellow flames. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+
+**Why were fans upset about the Lakers Specter jersey?**
+
+It is mostly black, with dark purple streaks and gold only as an outline, and the LAKERS wordmark is small. Fans on social media said it did not look like a Lakers jersey, and outlets including EssentiallySports and ClutchPoints wrote up the backlash.
+
+**Have the Lakers worn the Specter jersey yet?**
+
+No. The Lakers are the last of the eight to wear it, starting Monday, December 14, against the Pelicans.
+
+**What is the record in Specter Edition jerseys?**
+
+1-4 through November 30. The Warriors won 105-103 over the Clippers. The Knicks and Pistons lost their only games, and the Kings lost both of theirs.
+
+**Which Specter jersey looked best on the court?**
+
+So far, the Pistons'. The flames were the easiest Specter graphic to read on a wide broadcast shot. Four teams had worn theirs through November 30.
+
+**Which Specter jerseys have not been worn yet?**
+
+Through November 30: the 76ers (debut December 1), Celtics and Hawks (both December 2) and Lakers (December 14).
+
+**Why are all the Specter jerseys black?**
+
+They share one Nike template: a black base, one glowing graphic in team colors, the Nike logo in the middle of the chest, a small wordmark and the player's name under the number on the back.
+
+## More Specter Coverage
+
+- [NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best](/stories/nba-specter-edition-jerseys-ranked)
+- [Celtics And Hawks Specter Jersey Debut Wednesday](/stories/celtics-hawks-specter-jersey-debut-december-2-2026)
+- [NBA Specter Edition Jerseys On The Court: How The First Four Looked](/stories/nba-specter-edition-jerseys-on-court-first-games-2026)
+- [NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded](/stories/nba-specter-edition-jerseys-2026-27)
+- [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
+- [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27)
+- [NFL, NBA And NHL Uniform Records](/uniform-records)
+
+*Sources: Sports Illustrated (Tom Dierberger, September 15, 2026; Andy Nesbitt, September 10, 2026), EssentiallySports (Shahul Hameed, September 10, 2026), ClutchPoints (Paolo Mariano, September 10, 2026), the eight Specter teams' posts on X, ESPN's game highlights and ColorWay Sports' own game-by-game uniform log. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA, Nike or any team.*

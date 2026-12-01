@@ -91,7 +91,7 @@ Wofford had not posted its look as of Friday. As the road team, the Terriers are
 - **Stadium:** Vaught-Hemingway Stadium, Oxford, Mississippi
 - **Occasion:** Military Appreciation
 
-For every other look this weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms this weekend roundup](/stories/special-uniforms-this-weekend-nov-20-23-2026), which also has [Miami's camo for Virginia Tech](/stories/miami-hurricanes-military-appreciation-camo-uniforms-2026).
+For every other look that weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms roundup for November 20-23](/stories/special-uniforms-this-weekend-nov-20-23-2026), which also has [Miami's camo for Virginia Tech](/stories/miami-hurricanes-military-appreciation-camo-uniforms-2026).
 
 ## Frequently Asked Questions
 

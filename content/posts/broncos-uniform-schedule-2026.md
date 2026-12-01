@@ -187,15 +187,15 @@ And it gets the same two games as a modern alternate that was invented in 2024.
 
 We understand the constraint. Teams are capped on alternate games, and Denver used its full allotment of four. But the allocation inside that cap was a choice, and splitting it two-and-two treats the throwback and the Midnight Navy as equals. They are not. If you have four alternate games and one of your alternates is a genuine classic, give it three and give the modern one a single primetime slot. The Christmas game would still have been a great navy showcase on its own.
 
-### Week 6 Is This Thursday: The "D" Helmets Are Out
+### Week 6 Was Thursday Night Football: The "D" Helmets Came Out
 
-Denver showed the Week 6 look on Tuesday, October 13, two days before kickoff: a rack of royal blue helmets with the orange "D" and white bronco, an orange center stripe trimmed in white, and white facemasks, plus a locker room video of the decals going on and the orange throwback jerseys hanging with blue and white sleeve stripes. The team's own release describes the full set as orange jerseys with oversized white numbers and Legacy Blue trim, pants with an orange and Legacy Blue side stripe, and orange and blue striped socks. The Broncos' Week 18 graphic shows those pants in white. Seattle comes in wearing its royal blue throwback with silver helmets and silver pants, so this is a true color vs color game. Kickoff is Thursday, October 15, at 6:15 p.m. Mountain on Prime Video.
+Denver showed the Week 6 look on Tuesday, October 13, two days before kickoff: a rack of royal blue helmets with the orange "D" and white bronco, an orange center stripe trimmed in white, and white facemasks, plus a locker room video of the decals going on and the orange throwback jerseys hanging with blue and white sleeve stripes. The team's own release describes the full set as orange jerseys with oversized white numbers and Legacy Blue trim, pants with an orange and Legacy Blue side stripe, and orange and blue striped socks. The Broncos' Week 18 graphic shows those pants in white. Seattle had confirmed its royal blue throwback with silver helmets and silver pants, so it was set up as a true color vs color game. Kickoff was Thursday, October 15, at 6:15 p.m. Mountain on Prime Video.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2110062290292625502"></a></blockquote>
 </div>
 
-There is a small consolation. The Week 6 throwback is on Thursday Night Football, so at least one of the two lands in a standalone national window rather than getting buried in the 1 p.m. wall. The Week 18 date against the Chargers is scheduled for January 9 or 10, 2027, with the broadcast still to be determined, which means it could end up in a good window or a forgotten one depending on what the season looks like by then.
+There is a small consolation. The Week 6 throwback was on Thursday Night Football, so at least one of the two landed in a standalone national window rather than getting buried in the 1 p.m. wall. The Week 18 date against the Chargers is scheduled for January 9 or 10, 2027, with the broadcast still to be determined, which means it could end up in a good window or a forgotten one depending on what the season looks like by then.
 
 
 ## How the Broncos Rotation Works in 2026

@@ -97,7 +97,7 @@ More on the Cougars: [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2
 - **BYU's ranking:** No. 12
 - **Occasion:** Senior Day and Kansas's last home game of 2026
 
-For every other look this weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms this weekend roundup](/stories/special-uniforms-this-weekend-nov-20-23-2026).
+For every other look that weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026) and the [special uniforms roundup for November 20-23](/stories/special-uniforms-this-weekend-nov-20-23-2026).
 
 ## Frequently Asked Questions
 

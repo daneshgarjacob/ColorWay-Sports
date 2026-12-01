@@ -62,9 +62,9 @@ const leagues: NavLeague[] = [
       "New York Jets", "Philadelphia Eagles", "Pittsburgh Steelers", "San Francisco 49ers",
       "Seattle Seahawks", "Tampa Bay Buccaneers", "Tennessee Titans", "Washington Commanders",
     ],
-    // Site plan 11/16: the holiday-week hub, Wednesday through Black Friday.
+    // The current week's guide (was the Thanksgiving hub through Week 12).
     extraLinks: [
-      { label: "Thanksgiving Uniforms 2026", href: "/stories/nfl-thanksgiving-uniforms-2026" },
+      { label: "NFL Week 13 Uniforms", href: "/stories/nfl-week-13-uniforms-2026" },
       // Site plan 11/16 item 6: win-loss in every uniform, from our own game logs.
       { label: "Uniform Records", href: "/uniform-records" },
     ],
@@ -86,8 +86,8 @@ const leagues: NavLeague[] = [
     // the conference pages so the two lists can never drift apart.
     subTeams: CFB_CONFERENCE_SCHOOLS,
     extraLinks: [
-      { label: "Rivalry Week Uniforms 2026", href: "/stories/college-football-rivalry-week-uniforms-2026" },
-      { label: "College Football Week 12 Uniforms", href: "/stories/college-football-week-12-uniforms-2026" },
+      { label: "Conference Championship Uniforms 2026", href: "/stories/college-football-conference-championship-uniforms-2026" },
+      { label: "Army-Navy Uniforms 2026", href: "/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded" },
     ],
   },
   {

@@ -94,6 +94,7 @@ The 1960s Classic throwback against the Eagles, a 39-38 loss on a 59-yard field 
 
 ## More For Week 13
 
+- Every Week 13 game, with grades: [NFL Week 13 uniforms 2026](/stories/nfl-week-13-uniforms-2026)
 - Season by season: [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026) and [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026)
 - What every team wore, week by week: [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)
 - Also in Week 13: [Chiefs vs. Rams on Thursday Night Football](/stories/chiefs-rams-thursday-night-football-uniforms-2026) and [Bills vs. Patriots](/stories/bills-patriots-uniforms-week-13-2026)

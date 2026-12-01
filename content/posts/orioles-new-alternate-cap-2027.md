@@ -3,7 +3,7 @@ title: "Orioles New Alternate Cap For 2027: Every Detail, The Sleeve Changes And
 author: "jake-daneshgar"
 category: MLB
 date: "2026-11-18"
-updatedDate: "2026-11-18"
+updatedDate: "2026-12-01"
 excerpt: "The Orioles added a new alternate on-field cap for 2027: an all-black cap with a full-body orange, black and white oriole on the front and an orange New Era flag. Baltimore is also moving its sleeve trim back to the edge of the sleeves and swapping the left sleeve Maryland flag patch. Every detail, how it compares to the other Orioles caps, and our grade."
 gradient: "linear-gradient(135deg, #DF4601 0%, #1d1d1d 55%, #000000 100%)"
 cardStyle: words
@@ -38,6 +38,12 @@ teams:
 
 The bird is a realistic oriole, not the smiling cartoon bird the Orioles wear on their home and road caps. That style of bird is the one Baltimore wore on its caps before the cartoon bird came back in 2012, so the new cap reads as a nod to that era more than a brand-new logo.
 
+## The "Ornithologically Correct" Bird Is Back
+
+MLB.com's write-up of the reveal fills in the history. The **"ornithologically correct"** bird was on the Orioles' primary caps from **1989** until **2012**, when Baltimore went back to the cartoon bird. Since then, the lifelike bird has not been on any Orioles cap, even as the team added new alternates. It has been creeping back into the team's branding, including on the Camden Yards videoboards in 2026.
+
+Per MLB.com, the new cap looks most like the caps of the **1990s and 2000s**, especially **2009 to 2011**, when this version of the bird was the primary logo. It is an **alternate only** and does not replace any of the other on-field caps. It is sold as a New Era 59FIFTY fitted cap, and MLB.com says the updated jerseys go on sale in **early 2027**.
+
 ## How It Compares To The Other Orioles Caps
 
 The team's 2027 uniform graphic lines up every on-field cap in one row. With the new one, Baltimore has six:
@@ -69,6 +75,8 @@ Baltimore is also making two small changes to the jerseys for 2027, first report
 - **Orange alternate:** black, orange, black at the edge.
 
 **2. A new left sleeve patch.** The Maryland flag patch stays, but the ring around it changes. The 2026 patch had an **orange ring** with "BALTIMORE ORIOLES" in white. The 2027 patch has a **black ring** with "BALTIMORE" across the top and "ORIOLES" across the bottom in white, plus a thin orange outer border.
+
+The **T. Rowe Price** sponsor patch on the other sleeve does not change, per MLB.com.
 
 Both changes are small. The trim at the edge of the sleeve is the more traditional baseball look, and the black ring makes the patch match the black in the rest of the uniform instead of adding more orange.
 
@@ -120,6 +128,10 @@ A round Maryland flag patch with a black ring that reads "BALTIMORE" on top and 
 
 In 2026 the stripes sat above the end of the sleeve. In 2027 they move to the edge: black, orange and black on the home white, road gray and orange alternate, and a single orange stripe on the black alternate.
 
+**When did the Orioles stop using the realistic bird?**
+
+In 2012. The "ornithologically correct" bird was on the primary caps from 1989 until the team switched back to the cartoon bird in 2012, per MLB.com. The new 2027 alternate is the first Orioles cap with the realistic bird since then.
+
 **What is the Orioles' best cap?**
 
 We still say the home cap with the white front, orange brim and cartoon bird. It is one of the best caps in baseball.
@@ -134,3 +146,6 @@ A **B-**. The bird is good, but the black brim drops the orange that makes the o
 - [Every Orioles Jersey Ranked (2026)](/stories/orioles-jerseys-2026-ranked)
 - [The Orioles' 2026 City Connect](/stories/orioles-city-connect-2026-official)
 - [Every jersey the Orioles wore in 2026](/mlb-tracker/orioles)
+- [Every New Uniform Coming In 2027](/stories/every-uniform-change-coming-2027), league by league
+
+*Sources: [Orioles on X, November 18, 2026](https://x.com/Orioles/status/2123069881306243450); [MLB.com, November 18, 2026](https://www.mlb.com/news/orioles-new-alternate-traditional-bird-hat-2027-uniform-changes).*

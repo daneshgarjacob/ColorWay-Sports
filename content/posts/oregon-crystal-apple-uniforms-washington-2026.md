@@ -116,7 +116,7 @@ Washington posted its uniform on Wednesday as "Road Whites for Game 12," with a 
 - **Fan theme:** Wear Green, per Oregon's schedule
 - **Records:** Oregon 8-3. Washington is ranked No. 24 on Oregon's schedule page.
 
-It is the last game of the regular season for both teams. For every other rivalry game this weekend, see our [Rivalry Week uniforms guide](/stories/college-football-rivalry-week-uniforms-2026).
+It was the last game of the regular season for both teams. For every other rivalry game that weekend, see our [Rivalry Week uniforms guide](/stories/college-football-rivalry-week-uniforms-2026).
 
 ## Frequently Asked Questions
 

@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "Lacrosse"
 date: "2026-11-27"
 updatedDate: "2026-11-27"
-excerpt: "The National Lacrosse League opens its 40th season tonight, and all 12 teams take the floor in new Capelli Sport jerseys, the league's first season after leaving Castore. Rochester switched to teal and purple, Buffalo brought back its classic crest, Colorado put the Front Range on its chest, and Las Vegas added a sunset alternate. Every team's new jersey from its own reveal post, the opening weekend schedule and our three favorites."
+excerpt: "The National Lacrosse League opened its 40th season on Friday, November 27, and all 12 teams wear new Capelli Sport jerseys, the league's first season after leaving Castore. Rochester switched to teal and purple, Buffalo brought back its classic crest, Colorado put the Front Range on its chest, and Las Vegas added a sunset alternate. Every team's new jersey from its own reveal post, the opening weekend schedule and our three favorites."
 gradient: "linear-gradient(135deg, #0b0b0b 0%, #2a2a6e 55%, #00a3c4 130%)"
 cardStyle: words
 kicker: "Uniform Reveal"
@@ -14,7 +14,7 @@ hub: "more-sports"
 hubGroup: "more"
 ---
 
-**Every National Lacrosse League team wears a new jersey this season, and the first ones hit the floor tonight.** The NLL's 40th season opens on **Friday, November 27**, with the **Saskatchewan Rush at the Oshawa FireWolves**, and all **12 clubs** are in new **Capelli Sport** uniforms, the league's first season with Capelli after it replaced Castore as the official uniform supplier in April. The league revealed the full set on **October 21**, one post per team. Some clubs used the switch for a real redesign: **Rochester moved to teal and purple**, **Buffalo brought back the crest from its 2008 title team**, **Colorado put a mountain range across the chest**, and **Las Vegas added a sunset alternate**. Here is every team's new jersey, from the team's own reveal.
+**Every National Lacrosse League team wears a new jersey this season, and the first ones hit the floor on opening night.** The NLL's 40th season opened on **Friday, November 27**, with the **Saskatchewan Rush at the Oshawa FireWolves**, and all **12 clubs** are in new **Capelli Sport** uniforms, the league's first season with Capelli after it replaced Castore as the official uniform supplier in April. The league revealed the full set on **October 21**, one post per team. Some clubs used the switch for a real redesign: **Rochester moved to teal and purple**, **Buffalo brought back the crest from its 2008 title team**, **Colorado put a mountain range across the chest**, and **Las Vegas added a sunset alternate**. Here is every team's new jersey, from the team's own reveal.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NLL/status/2112947660277817404"></a></blockquote>
@@ -27,7 +27,7 @@ hubGroup: "more"
 - **Does every NLL team have a new jersey in 2026-27?** Yes. All 12 clubs wear new Capelli Sport uniforms this season. The NLL revealed them on October 21, 2026.
 - **Who makes NLL jerseys now?** **Capelli Sport**, the league's official uniform through 2029. It replaced **Castore**.
 - **Why 12 teams and not 14?** The **Ottawa Black Bears** and **Philadelphia Wings** discontinued operations and will not play in 2026-27, the NLL announced on September 10.
-- **When is the first game in the new jerseys?** Tonight, **Friday, November 27, 7:30 p.m. ET**: Saskatchewan at Oshawa, on TSN and FloLacrosse.
+- **When was the first game in the new jerseys?** **Friday, November 27, 7:30 p.m. ET**: Saskatchewan at Oshawa, on TSN and FloLacrosse.
 - **Which teams changed the most?** **Rochester** (a full switch to teal and purple), **Buffalo** (the classic crest returns), **Colorado** (a mountain range and tree line) and **Las Vegas** (new home, away and a sunset alternate).
 - **What is different about the jersey itself?** The league says it is built from **doubleknit and mesh** with **reinforced stitching**. Every jersey has a holographic NLL crest at the collar.
 - **Our top 3:** Colorado, Oshawa, Rochester.
@@ -42,10 +42,10 @@ hubGroup: "more"
 | Georgia Swarm | Navy with GEORGIA across the chest, gold and white stripes | Sat., Nov. 28 at Buffalo |
 | Halifax Thunderbirds | Purple, with an orange emblem in the league's close-up | Sat., Nov. 28 at Rochester |
 | Las Vegas Desert Dogs | Black home, white away, sunset alternate | Home opener Dec. 5 vs. Colorado |
-| Oshawa FireWolves | Black with a gold wolf head and gold sleeve pattern | **Tonight** vs. Saskatchewan |
+| Oshawa FireWolves | Black with a gold wolf head and gold sleeve pattern | Fri., Nov. 27 vs. Saskatchewan |
 | Rochester Knighthawks | Teal and purple, Haudenosaunee flag on the back | Sat., Nov. 28 vs. Halifax |
 | San Diego Seals | Purple with gold, crowned Salty logo | Sat., Nov. 28 at Toronto |
-| Saskatchewan Rush | Neon green with a black collar | **Tonight** at Oshawa |
+| Saskatchewan Rush | Neon green with a black collar | Fri., Nov. 27 at Oshawa |
 | Toronto Rock | Royal blue with the Rock City fist on the shoulder | Sat., Nov. 28 vs. San Diego |
 | Vancouver Warriors | Black and gold, VANCOUVER WARRIORS across the chest | Not on opening weekend |
 
@@ -87,7 +87,7 @@ The best idea in the league. The Mammoth kept their **burgundy** home base and p
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">"2026-27 Next-Gen Swarm Uniforms," via <a href="https://x.com/GeorgiaSwarmLAX" target="_blank" rel="noopener">@GeorgiaSwarmLAX</a></p>
 
-A **navy** jersey with **GEORGIA** arched across the chest over the Swarm logo, and **gold and white stripes** on the sleeves and hem. The shorts in the team's photo are navy with a white and gold side stripe. Georgia opens **Saturday at Buffalo**.
+A **navy** jersey with **GEORGIA** arched across the chest over the Swarm logo, and **gold and white stripes** on the sleeves and hem. The shorts in the team's photo are navy with a white and gold side stripe. Georgia opened **Saturday, November 28, at Buffalo**.
 
 ## Halifax Thunderbirds
 
@@ -97,7 +97,7 @@ A **navy** jersey with **GEORGIA** arched across the chest over the Swarm logo, 
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The league's Halifax close-up, via <a href="https://x.com/NLL" target="_blank" rel="noopener">@NLL</a></p>
 
-Halifax has not posted a full reveal of its own that we could find, so this is the league's close-up: **purple** fabric with a round **orange emblem** of animal figures. We will add the full jersey when the Thunderbirds play **Saturday at Rochester**.
+Halifax has not posted a full reveal of its own that we could find, so this is the league's close-up: **purple** fabric with a round **orange emblem** of animal figures. The Thunderbirds opened **Saturday, November 28, at Rochester**.
 
 ## Las Vegas Desert Dogs
 
@@ -117,7 +117,7 @@ Las Vegas got the biggest package: a **black home**, a **white away** and the te
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">"New threads, same pack," via <a href="https://x.com/FireWolvesNLL" target="_blank" rel="noopener">@FireWolvesNLL</a></p>
 
-A **black** jersey with a big **gold wolf head** alone on the chest, thin gold piping, **maroon sleeve numbers outlined in gold**, a maroon layer inside the collar, and a **gold pattern of fangs and lace-like scallops** around the cuffs and hem. It is the first new jersey anyone sees this season: Oshawa hosts Saskatchewan **tonight** at Tribute Communities Centre.
+A **black** jersey with a big **gold wolf head** alone on the chest, thin gold piping, **maroon sleeve numbers outlined in gold**, a maroon layer inside the collar, and a **gold pattern of fangs and lace-like scallops** around the cuffs and hem. It was the first new jersey anyone saw this season: Oshawa hosted Saskatchewan on opening night, **Friday, November 27**, at Tribute Communities Centre.
 
 ## Rochester Knighthawks
 
@@ -137,7 +137,7 @@ The biggest change in the league. The jerseys are part of Rochester's **rebrand 
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">"A familiar look for a new era," via <a href="https://x.com/SealsLax" target="_blank" rel="noopener">@SealsLax</a></p>
 
-**Purple**, with the **crowned Salty** logo on the chest, **SD in gold script** on both shoulders, **gold and white stripes** at the hem and cuffs and a **solid gold collar**. The team calls it the first phase of its reveal, with an alternate and other jerseys still to come, and it will be worn at the Seals' new home, **Frontwave Arena**. San Diego opens **Saturday at Toronto**.
+**Purple**, with the **crowned Salty** logo on the chest, **SD in gold script** on both shoulders, **gold and white stripes** at the hem and cuffs and a **solid gold collar**. The team calls it the first phase of its reveal, with an alternate and other jerseys still to come, and it will be worn at the Seals' new home, **Frontwave Arena**. San Diego opened **Saturday, November 28, at Toronto**.
 
 ## Saskatchewan Rush
 
@@ -147,7 +147,7 @@ The biggest change in the league. The jerseys are part of Rochester's **rebrand 
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The league's Saskatchewan close-up, via <a href="https://x.com/NLL" target="_blank" rel="noopener">@NLL</a></p>
 
-The league's close-up shows **green** with a **black collar**, and the NLL's opening weekend preview says the Rush wear **neon green** tonight in Oshawa. Saskatchewan and Oshawa play the first game of the season.
+The league's close-up shows **green** with a **black collar**, and the NLL's opening weekend preview said the Rush would wear **neon green** on opening night in Oshawa. Saskatchewan and Oshawa played the first game of the season, on Friday, November 27.
 
 ## Toronto Rock
 
@@ -157,7 +157,7 @@ The league's close-up shows **green** with a **black collar**, and the NLL's ope
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The league's Toronto close-up, via <a href="https://x.com/NLL" target="_blank" rel="noopener">@NLL</a></p>
 
-**Royal blue**, with the **Rock City** shoulder patch: a fist gripping a lacrosse stick, stitched in silver with red and blue streaks behind it. Toronto hosts San Diego **Saturday** at TD Coliseum.
+**Royal blue**, with the **Rock City** shoulder patch: a fist gripping a lacrosse stick, stitched in silver with red and blue streaks behind it. Toronto hosted San Diego **Saturday, November 28**, at TD Coliseum.
 
 ## Vancouver Warriors
 
@@ -180,7 +180,7 @@ All times Eastern, per the NLL.
 | Sat., Nov. 28 | Halifax Thunderbirds at Rochester Knighthawks | Blue Cross Arena | FloLacrosse |
 | Sat., Nov. 28, 7:30 p.m. | San Diego Seals at Toronto Rock | TD Coliseum | FloLacrosse |
 
-Eight of the 12 teams play on opening weekend. Calgary, Colorado, Las Vegas and Vancouver start later.
+Eight of the 12 teams played on opening weekend. Calgary, Colorado, Las Vegas and Vancouver start later.
 
 ## Our Take: The Top 3
 
@@ -190,7 +190,7 @@ Eight of the 12 teams play on opening weekend. Calgary, Colorado, Las Vegas and 
 
 **3. Rochester Knighthawks.** The most meaningful change in the league. Teal and purple is a big swing, and the Haudenosaunee flag on the back gives it a reason beyond the color.
 
-**The one we want to see more of:** Halifax. The league's close-up shows purple with an orange emblem, and that combination is either the best jersey in the league or too much. We will know Saturday.
+**The one we want to see more of:** Halifax. The league's close-up shows purple with an orange emblem, and that combination is either the best jersey in the league or too much.
 
 The bigger point is the reset. Every team changed at once, which almost never happens in a pro league, and the teams that used it for a real redesign, Rochester, Buffalo, Colorado and Las Vegas, are the ones people will remember from this season.
 
@@ -198,7 +198,7 @@ The bigger point is the reset. Every team changed at once, which almost never ha
 
 **Did the NLL get new jerseys for 2026-27?**
 
-Yes. All 12 NLL teams wear new Capelli Sport jerseys in the 2026-27 season. The league revealed them on October 21, 2026, and they debut as the season opens on November 27.
+Yes. All 12 NLL teams wear new Capelli Sport jerseys in the 2026-27 season. The league revealed them on October 21, 2026, and they debuted as the season opened on November 27.
 
 **Who makes NLL jerseys?**
 
@@ -214,7 +214,7 @@ The NLL announced on September 10, 2026, that both clubs discontinued operations
 
 **When does the 2026-27 NLL season start?**
 
-Friday, November 27, 2026, with the Saskatchewan Rush at the Oshawa FireWolves at 7:30 p.m. ET on TSN and FloLacrosse. It is the league's 40th season.
+It started Friday, November 27, 2026, with the Saskatchewan Rush at the Oshawa FireWolves at 7:30 p.m. ET on TSN and FloLacrosse. It is the league's 40th season.
 
 **Why do the Rochester Knighthawks have new colors?**
 

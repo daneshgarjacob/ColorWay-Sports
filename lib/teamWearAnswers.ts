@@ -66,6 +66,18 @@ export function nflCurrentWeek(now: Date): number {
   return Math.max(1, w);
 }
 
+// Grid labels mix the jersey with game context ("1933 Throwback · SNF",
+// "White · TNF"); the window or venue tag is a game note, not part of the
+// uniform's name, so it stays out of the box and the FAQ answers. Same tag
+// list as the week board (lib/nflWeekSlate.ts).
+const NFL_WINDOW_TAG = /^(TNF|SNF|MNF|Wed(nesday)?|Thu(rsday)?|Sat(urday)?|Christmas|Thanksgiving|Black Friday|Netflix|London|Dublin|Paris|Madrid|Munich|Berlin|Melbourne|Rio|São Paulo|Sao Paulo|Mexico City|Toronto)$/i;
+
+/** "1933 Throwback · SNF" -> "1933 Throwback"; "White · Gold Pants" is kept whole. */
+export function nflUniformName(label: string): string {
+  const parts = label.split(/\s*·\s*/).filter(Boolean);
+  return parts.filter((p) => !NFL_WINDOW_TAG.test(p)).join(" · ") || label;
+}
+
 export function buildNflWear(
   entry: NflTeamEntry,
   latest: NflLatest | null,
@@ -92,7 +104,7 @@ export function buildNflWear(
     if (after) {
       headline = {
         question: `What Are the ${n} Wearing Next Game?`,
-        uniform: after.uniform,
+        uniform: nflUniformName(after.uniform),
         confirmed: after.confirmed,
         detail: `Bye this week · Week ${after.week} · ${after.date ?? after.window} · ${after.home ? "vs" : "at"} ${after.opponent}`,
         img: after.img,
@@ -107,14 +119,14 @@ export function buildNflWear(
     const source = game.confirmed ? "The team has confirmed it." : "The team has not confirmed it yet.";
     headline = {
       question: `What Are the ${n} Wearing This Week?`,
-      uniform: game.uniform,
+      uniform: nflUniformName(game.uniform),
       confirmed: game.confirmed,
       detail: `Week ${week} · ${when} · ${game.home ? "vs" : "at"} ${game.opponent}`,
       img: game.img,
       imgAlt: `${entry.name} ${game.uniform.split(" · ")[0]} jersey, ${game.confirmed ? "confirmed" : "expected"} for Week ${week} ${game.home ? "against" : "at"} the ${game.opponent}`,
       opponent: game.opponent,
     };
-    const look = game.uniform.replace(/\s*·\s*/g, ", ");
+    const look = nflUniformName(game.uniform).replace(/\s*·\s*/g, ", ");
     answers.push(
       {
         q: `What jerseys are the ${n} wearing today?`,

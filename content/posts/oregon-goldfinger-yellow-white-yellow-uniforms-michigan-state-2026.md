@@ -85,7 +85,7 @@ Michigan State has not posted its uniform yet. It is a Friday night home game, a
 - **Stadium:** Spartan Stadium, East Lansing, Michigan
 - **Oregon's ranking:** No. 14 in the AP poll of November 16
 
-It is Oregon's first trip to East Lansing since 2015. For every other look this weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026). For the rest of Oregon's season, including [Mummy Mode 2.0 at Ohio State](/stories/oregon-mummy-mode-2-uniforms-ohio-state-2026) and the [Origin of Speed uniforms](/stories/oregon-origin-of-speed-uniforms-2026), see the [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
+It was Oregon's first trip to East Lansing since 2015. For every other look that weekend, see our [Week 12 college football uniforms guide](/stories/college-football-week-12-uniforms-2026). For the rest of Oregon's season, including [Mummy Mode 2.0 at Ohio State](/stories/oregon-mummy-mode-2-uniforms-ohio-state-2026) and the [Origin of Speed uniforms](/stories/oregon-origin-of-speed-uniforms-2026), see the [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
 
 ## Frequently Asked Questions
 

@@ -141,6 +141,7 @@ In football, usually yes. The break at the waist is what gives a player proporti
 
 ## More NFL Uniform Coverage
 
+- [NFL Week 13 Uniforms 2026: What Every Team Is Wearing](/stories/nfl-week-13-uniforms-2026): all 14 games, with grades
 - [Rams And Chargers Gold Uniforms: Both Los Angeles Teams Wear Yellow In Week 13, 2026](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026): the Chargers' gold at Tampa Bay and the Rams' Classic Sol throwback the same week
 - [Monochrome NFL Uniforms Look Like Pajamas, and There Is an Actual Design Reason Why](/stories/monochrome-nfl-uniforms-why-they-look-bad) — the full case against one-color kits
 - [2026 NFL Alternate Uniform Tracker](/stories/nfl-alternate-uniform-tracker-2026) — every new alternate jersey and helmet of 2026, graded, newest first

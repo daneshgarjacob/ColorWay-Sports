@@ -12,4 +12,4 @@ take: "Interesting call. I would have thought they'd go with the usual home unif
 
 The Rams wear the gold Classic Sol for the first time on Monday night against the Giants. It is a tribute to the 1951 NFL championship team: royal triple striping on the sleeves, block numbers, and white pants with a blue, gold, blue stripe down each leg.
 
-It is also the first gold jersey the Rams have worn since the all-gold Color Rush set in 2015. They wear it twice this season, both in prime time, with the second date December 3 against the Chiefs on Thursday night.
+It is also the first gold jersey the Rams have worn since the all-gold Color Rush set in 2019. They wear it twice this season, both in prime time, with the second date December 3 against the Chiefs on Thursday night.

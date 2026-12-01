@@ -29,7 +29,7 @@ teams: ["buffalo-bills", "miami-dolphins"]
 - **When was the last one?** Thurman Thomas' No. 34, in 2018.
 - **Where will it hang?** In the rafters at the new Highmark Stadium. The Bills say 83 is the first number retired at the new building.
 - **How did Reed find out?** Bills owner Terry Pegula told him, with Kelly and Thomas there to surprise him.
-- **Is Reed speaking this weekend?** Yes. The Bills say he will hold a press conference at Highmark Stadium on Sunday, November 22, before the Week 11 game against the Miami Dolphins.
+- **When was Reed's press conference?** The Bills scheduled it for Sunday, November 22, at Highmark Stadium, before the Week 11 game against the Miami Dolphins.
 
 ## What The Bills Announced
 

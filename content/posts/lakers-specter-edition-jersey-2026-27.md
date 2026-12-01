@@ -112,7 +112,7 @@ No. It leaked in April labeled as a Christmas jersey, but the Lakers' three Spec
 
 **Is the Lakers Specter jersey the same as the City Edition?**
 
-No. The Lakers have a separate black City Edition with gold LAKERS this season, worn 12 times starting January 14. The Specter is its own jersey.
+No. The Lakers have a separate black City Edition with gold LAKERS this season, scheduled for 12 games starting January 14. The Specter is its own jersey.
 
 **Why do the Lakers have a Specter jersey and the Clippers don't?**
 

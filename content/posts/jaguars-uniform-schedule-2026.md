@@ -16,7 +16,7 @@ teams: ["jacksonville-jaguars"]
 
 Jacksonville has named a uniform for exactly one game in 2026, and it is the right one: the brand-new Bold City Rivalries jersey, revealed August 25, against Indianapolis in Week 8. The rest of the schedule is teal at home and white on the road, with the Prowler throwback back for Week 14 against Pittsburgh, the black alternate at Dallas in Week 16, and one genuine oddity in the middle, back-to-back home games played in London. Here is the full Jacksonville Jaguars 2026 uniform schedule: the confirmed date first, then a week-by-week outlook for the teal home set and the white road set.
 
-**Update, November 28: what the Jaguars wear this week.** Jacksonville hosts the **Tennessee Titans on Sunday, November 29 at 1:00 p.m. ET on FOX**, and the team's [Week 12 Uni Combo post](https://x.com/Jaguars/status/2126347655425171600) on November 27 confirms the **teal jersey, black pants and teal socks**; the graphic does not show the helmet. Tennessee is expected in white. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+**Update, November 30: what the Jaguars wore in Week 12.** Jacksonville beat the **Tennessee Titans on Sunday, November 29**, **Jaguars 37, Titans 20**, in the **black helmet, teal jersey and black pants**, the look from the team's [Week 12 Uni Combo post](https://x.com/Jaguars/status/2126347655425171600) on November 27, with the helmet confirmed from the game photos. Tennessee wore the white helmet, white jersey and light blue pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 Want them graded instead? Here is [every Jacksonville Jaguars jersey ranked](/stories/jaguars-jerseys-2026-ranked), worst to best.
 

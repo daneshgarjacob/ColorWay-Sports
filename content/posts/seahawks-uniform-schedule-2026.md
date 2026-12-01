@@ -17,7 +17,7 @@ teams: ["seattle-seahawks"]
 
 The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know is Christmas Day: the grey Rivalries jersey with the green chrome helmet against the Rams, who go all black. Every Seahawks game is below, with what they wore and what's next.
 
-**Update, November 28: what the Seahawks wear this week.** Seattle plays at the **San Francisco 49ers on Sunday, November 29 at 4:25 p.m. ET on FOX**, and the team's ["White on Navy threads" post](https://x.com/Seahawks/status/2125696025952407790) on November 25 confirms the **navy helmet, white jersey and navy pants**. San Francisco has scheduled scarlet at home. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+**Update, November 30: what the Seahawks wore in Week 12.** Seattle lost at the **San Francisco 49ers on Sunday, November 29**, **49ers 20, Seahawks 17**, in the **navy helmet, white jersey and navy pants** from the team's ["White on Navy threads" post](https://x.com/Seahawks/status/2125696025952407790) on November 25. San Francisco wore the gold helmet, scarlet jersey and gold pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 Want them graded instead? Here is [every Seattle Seahawks jersey ranked](/stories/seahawks-jerseys-2026-ranked), worst to best.
 

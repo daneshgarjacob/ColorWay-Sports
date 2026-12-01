@@ -1,5 +1,5 @@
 ---
-title: "Maryland Basketball Wears Black For The First Time This Season On Thanksgiving"
+title: "Maryland Basketball Wore Black For The First Time This Season On Thanksgiving"
 at: "2026-11-30T18:30:00-08:00"
 tag: "College"
 league: "cbb"

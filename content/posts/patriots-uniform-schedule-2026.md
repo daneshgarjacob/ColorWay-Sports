@@ -16,7 +16,7 @@ teams: ["new-england-patriots"]
 
 New England owns two of the better alternate uniforms in the AFC, and as of the end of August both have dates. The red **Pat Patriot** throwback comes out twice: Week 5 against the Raiders on Sunday, October 11, the day the team honors the 25th anniversary of the 2001 Super Bowl champions, and Week 14 against the Vikings on Thursday night, December 10. The Storm Blue **Nor'easter** Rivalries uniform gets Week 13 against Buffalo. Here is the full New England Patriots 2026 uniform schedule, week by week, with the three alternate dates first.
 
-**Update, November 28: what the Patriots wear this week.** New England plays at the **Los Angeles Chargers on Sunday, November 29 at 4:05 p.m. ET on CBS**, and the team's [Week 12 uniform post](https://x.com/Patriots/status/2126331041480684020) on November 27, "White On Blue," confirms the **silver helmet, white jersey and navy pants**. The Chargers wear the all-navy Super Chargers set. Every Sunday look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+**Update, November 30: what the Patriots wore in Week 12.** New England won at the **Los Angeles Chargers on Sunday, November 29**, **Patriots 35, Chargers 10**, in the **silver helmet, white jersey and navy pants** from the team's [Week 12 uniform post](https://x.com/Patriots/status/2126331041480684020) on November 27, "White On Blue." The Chargers wore the all-navy Super Chargers set. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 Want them graded instead? Here is [every New England Patriots jersey ranked](/stories/patriots-jerseys-2026-ranked), worst to best.
 

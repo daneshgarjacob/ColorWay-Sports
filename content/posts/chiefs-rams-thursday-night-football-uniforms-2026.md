@@ -91,6 +91,7 @@ White at San Francisco in Week 14 and white again at home against Dallas in Week
 
 ## More For Week 13
 
+- Every Week 13 game, with grades: [NFL Week 13 uniforms 2026](/stories/nfl-week-13-uniforms-2026)
 - Season by season: [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) and [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026)
 - What every team wore, week by week: [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)
 - Both Los Angeles teams in gold this week: [Rams and Chargers gold uniforms, Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026)
