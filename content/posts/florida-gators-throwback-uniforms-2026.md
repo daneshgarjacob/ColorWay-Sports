@@ -99,6 +99,8 @@ Florida built the best throwback of the college football offseason and pinned it
 
 Florida is not the only program that spent this offseason digging through its own closet. Georgia unveiled [the first white helmet in Bulldogs history](/stories/georgia-all-white-uniforms-2026) and Vanderbilt brought back [old gold for the first time since 2020](/stories/vanderbilt-gold-uniforms-2026), both of which we graded. For the wider picture, see [every college football brand switch in 2026, ranked](/stories/college-football-brand-switches-2026-ranked), [Nebraska's full uniform rebrand](/stories/nebraska-football-new-uniforms-2026), and [Notre Dame's refreshed green jerseys](/stories/notre-dame-irish-wear-green-2026).
 
+Florida basketball has a throwback this season too: the [1994 Final Four uniforms the Gators wear against Duke](/stories/florida-basketball-throwback-uniforms-2026).
+
 ## Frequently Asked Questions
 
 **What do Florida's new throwback uniforms look like?**
