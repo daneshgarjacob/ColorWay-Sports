@@ -20,6 +20,8 @@ export const AFFILIATES = {
   schedulePosts: true,
   /** One HOMAGE vintage tee line on the throwback/history posts in HOMAGE_POSTS. */
   homage: true,
+  /** One "Shop ... at BreakingT" line on the news/history posts in BREAKINGT_POSTS. */
+  breakingt: true,
   /** One "Shop the ..." line per pick on the gift-guide posts in SHOP_LIST_POSTS. */
   giftGuides: true,
 };
@@ -87,8 +89,66 @@ export function addHomageLine(html: string, slug: string): { html: string; added
     `<p class="cw-aff" style="font-size: 0.85em; color: #57607a; margin: 1.6em 0;">` +
     `HOMAGE makes <a href="${homageHref(slug, p.collection)}" rel="${AFFILIATE_REL}" target="_blank"${pending} style="${LINK_STYLE}">licensed vintage-style ${p.team} tees</a>. ` +
     `First order there? Code AFF15 works for new customers (not on HOMAGE x Starter).</p>`;
+  return { html: beforeFaq(html, line), added: 1 };
+}
+
+/** Puts `line` just before the FAQ or "More ... Coverage" heading, else at the end. */
+function beforeFaq(html: string, line: string): string {
   const at = html.search(/<h2[^>]*>\s*(Frequently Asked Questions|More [^<]*Coverage)/);
-  return { html: at > 0 ? html.slice(0, at) + line + html.slice(at) : html + line, added: 1 };
+  return at > 0 ? html.slice(0, at) + line + html.slice(at) : html + line;
+}
+
+// ── BreakingT (Refersion, 10%, approved 11/18) ────────────────────────────
+// Officially licensed shirts about players and viral moments. The rfsn code
+// goes on any breakingt.com URL; Refersion's own help page ("What are
+// SubIDs") documents an optional &subid= (alphanumeric, hyphens OK), so the
+// page slug rides along for per-page reporting.
+const BREAKINGT_RFSN = "9408677.d1e2b7";
+
+export function breakingtHref(page: string, path: string): string {
+  const url = new URL(path, "https://breakingt.com");
+  url.searchParams.set("rfsn", BREAKINGT_RFSN);
+  url.searchParams.set("subid", subId(page));
+  return url.toString();
+}
+
+/** News/history posts where a BreakingT collection genuinely matches the
+ *  team. Paths are breakingt.com collections, each listed in the store's live
+ *  collections sitemap on 11/30 and matched to the team by its product pages
+ *  (the Bergeron shirt checked in stock). Never schedule posts or trackers, and
+ *  never a post that already has a HOMAGE line. */
+// BreakingT's NFL shirts are NFLPA (player) licensed and grouped by city
+// ("Detroit Football"), so the NFL lines say "player shirts". Its NBA range
+// is thin (no Knicks or Warriors team match), so no NBA posts for now.
+const BT_DETROIT = { path: "/collections/detroit-football-gear", text: "Shop Lions player shirts at BreakingT" };
+const BT_CHICAGO = { path: "/collections/chicago-football-gear", text: "Shop Bears player shirts at BreakingT" };
+
+export const BREAKINGT_POSTS: Record<string, { path: string; text: string }> = {
+  "why-do-the-lions-wear-honolulu-blue": BT_DETROIT,
+  "why-do-the-lions-wear-1934-throwbacks-on-thanksgiving": BT_DETROIT,
+  "lions-bears-thanksgiving-what-they-wore-2026": BT_DETROIT,
+  "why-bears-wear-gsh-on-sleeves": BT_CHICAGO,
+  "why-do-the-bears-have-an-89-patch-on-their-jerseys": BT_CHICAGO,
+  "bills-cold-front-uniform-dolphins-salute-to-service-2026": { path: "/collections/buffalo-football-gear", text: "Shop Bills player shirts at BreakingT" },
+  "why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026": { path: "/collections/cleveland-football-gear", text: "Shop Browns player shirts at BreakingT" },
+  "steelers-broncos-black-friday-what-they-wore-2026": { path: "/collections/pittsburgh-football-gear", text: "Shop Steelers player shirts at BreakingT" },
+  "eagles-kelly-green-games-2026": { path: "/collections/philadelphia-football-gear", text: "Shop Eagles player shirts at BreakingT" },
+  "why-do-the-packers-wear-a-g-on-their-helmets": { path: "/collections/green-bay-football-gear", text: "Shop Packers player shirts at BreakingT" },
+  "why-cowboys-uniform-colors-do-not-match": { path: "/collections/dallas-football-gear", text: "Shop Cowboys player shirts at BreakingT" },
+  "florida-basketball-throwback-uniforms-2026": { path: "/collections/florida-gators-gear", text: "Shop Florida Gators shirts at BreakingT" },
+  "bruins-retire-patrice-bergeron-number-37-dec-1-2026": { path: "/products/patrice-bergeron-37", text: "Shop the Patrice Bergeron 37 shirt at BreakingT" },
+};
+
+/** One BreakingT line, same look and place as the HOMAGE line. */
+export function addBreakingtLine(html: string, slug: string): { html: string; added: number } {
+  const p = BREAKINGT_POSTS[slug];
+  if (!on("breakingt") || !p || (on("homage") && HOMAGE_POSTS[slug]) || /uniform-schedule|tracker/.test(slug)) {
+    return { html, added: 0 };
+  }
+  const line =
+    `<p class="cw-aff" style="font-size: 0.85em; color: #57607a; margin: 1.6em 0;">` +
+    `<a href="${breakingtHref(slug, p.path)}" rel="${AFFILIATE_REL}" target="_blank" style="${LINK_STYLE}">${p.text}</a></p>`;
+  return { html: beforeFaq(html, line), added: 1 };
 }
 
 // ── Team schedule posts ───────────────────────────────────────────────────
