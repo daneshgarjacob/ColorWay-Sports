@@ -2,8 +2,8 @@
 title: "Sacramento Kings Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-30"
-excerpt: "The Kings uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-01"
+excerpt: "The Kings uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #5A2D81 0%, #63727A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["sacramento-kings"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, November 30.** The Kings wore the black Specter Edition jersey with a purple glow in their last game, a 116-98 loss to the Timberwolves on Sunday, November 29. Next is Monday, November 30 at home against the Pelicans, in the black Specter Edition jersey with a purple glow, with the Pelicans in the white Association Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 1.** The Kings wore the black Specter Edition jersey with a purple glow in their last game, a 116-98 loss to the Timberwolves on Sunday, November 29. Next is Wednesday, December 2 at the Suns, in the black fading to purple Statement Edition jersey, with the Suns in the white Association Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 19 games played, 2-17. They have worn the Association Edition eight times, the Icon Edition seven times, the Statement Edition three times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 31 games. The next special night is **Monday, November 30 vs the Pelicans**: the black Specter Edition jersey with a purple glow, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
+**Season so far:** 19 games played, 2-17. They have worn the Association Edition eight times, the Icon Edition seven times, the Statement Edition three times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 31 games. The next special night is **Wednesday, December 23 vs the Mavericks**: the black Specter Edition jersey with a purple glow, the last Specter Edition game on the schedule. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Update, November 24:** The Kings posted a Specter teaser dated **11.28.26** ("New threads incoming") with a link to their Specter page, a team store sign-up to hear when the jersey drops. Sacramento does not play on November 28, so that is not a game date: the on-court debut is still **November 29 vs the Timberwolves**.
@@ -98,7 +98,7 @@ Association Edition, Icon Edition, Statement Edition, City Edition and Specter E
 
 **What are the Sacramento Kings wearing tonight?**
 
-The next Kings game is Monday, November 30 vs the Pelicans, in the black Specter Edition jersey with a purple glow. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Kings game is Wednesday, December 2 at the Suns, in the black fading to purple Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Sacramento Kings wear in a season?**
 

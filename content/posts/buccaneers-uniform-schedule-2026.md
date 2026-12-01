@@ -4,7 +4,7 @@ title: "Tampa Bay Buccaneers Jerseys & Uniforms 2026: Full Schedule"
 category: "NFL"
 date: "2026-08-13"
 updatedDate: "2026-11-30"
-excerpt: "On Monday Night Football, November 30, the Buccaneers wear the pewter helmet, red jersey and pewter pants against Carolina. Next: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
+excerpt: "On Monday Night Football, November 30, the Buccaneers wore the pewter helmet, red jersey and pewter pants and lost 38-20 to Carolina. Next: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-tampa-bay-buccaneers.png"
@@ -22,7 +22,7 @@ teams: ["tampa-bay-buccaneers"]
 
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
 
-**Update, November 30:** Tonight on Monday Night Football against Carolina (8:15 p.m. ET, ESPN), Tampa Bay wears the **pewter helmet, red jersey and pewter pants**, which the team posted with the line "Red & Pewter at home for Monday Night Football." The Panthers posted their side on Friday: the **black helmet, white jersey and white pants**. We grade the matchup a B. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+**Update, November 30:** On Monday Night Football against Carolina, Tampa Bay wore the **pewter helmet, red jersey and pewter pants**, the look the team posted with the line "Red & Pewter at home for Monday Night Football." The Panthers wore the **black helmet, white jersey and white pants** and won 38-20. We grade the matchup a B. Next: the creamsicle throwbacks against the Chargers on Sunday, December 6. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2125605665594835110"></a></blockquote>
@@ -135,7 +135,7 @@ How does every one of these jerseys stack up? See our [Buccaneers jerseys 2026 r
 
 **What jersey are the Buccaneers wearing today?**
 
-Week 11 at Detroit, November 22, worn: all white, the pewter helmet, white jersey and white pants, as the team announced. The Lions wore their black alternate and won 31-21. We grade the matchup a B-. Next up is Week 12 against Carolina at home on Monday Night Football, November 30: the pewter helmet, red jersey and pewter pants, confirmed in the team's ["Red & Pewter at home for Monday Night Football" post](https://x.com/Buccaneers/status/2125605665594835110) on November 25. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 12 against Carolina, November 30, worn: the pewter helmet, red jersey and pewter pants, as the team announced on November 25 and as ESPN's game photos show. The Panthers wore the black helmet, white jersey and white pants. Final: Panthers 38, Buccaneers 20. We grade the matchup a B. Next up is Week 13 against the Chargers at home on Sunday, December 6, at 1:00 p.m. ET on CBS, in the creamsicle throwbacks. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
 
 **What is the Buccaneers' uniform schedule for 2026?**
 
@@ -167,7 +167,7 @@ Unknown. Only the December 20 game has been confirmed.
 
 **What are the Buccaneers wearing this week?**
 
-Week 11 at Detroit, November 22, worn: all white, the pewter helmet, white jersey and white pants, as the team announced. The Lions wore their black alternate and won 31-21. We grade the matchup a B-. Next up is Week 12 against Carolina at home on Monday Night Football, November 30: the pewter helmet, red jersey and pewter pants, confirmed in the team's ["Red & Pewter at home for Monday Night Football" post](https://x.com/Buccaneers/status/2125605665594835110) on November 25. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 12 against Carolina, November 30, worn: the pewter helmet, red jersey and pewter pants, as the team announced on November 25 and as ESPN's game photos show. The Panthers wore the black helmet, white jersey and white pants. Final: Panthers 38, Buccaneers 20. We grade the matchup a B. Next up is Week 13 against the Chargers at home on Sunday, December 6, at 1:00 p.m. ET on CBS, in the creamsicle throwbacks. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
 
 **What color pants do the Buccaneers wear with the pewter jersey?**
 

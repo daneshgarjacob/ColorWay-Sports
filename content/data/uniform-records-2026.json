@@ -2,12 +2,12 @@
  "league": "nfl",
  "season": 2026,
  "throughWeek": 12,
- "built": "2026-11-30",
+ "built": "2026-12-01",
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 178,
-  "teamGamesCounted": 356,
+  "gamesPlayed": 179,
+  "teamGamesCounted": 358,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -983,9 +983,9 @@
    "key": "panthers",
    "name": "Carolina Panthers",
    "nickname": "Panthers",
-   "gamesPlayed": 10,
-   "gamesCounted": 10,
-   "w": 5,
+   "gamesPlayed": 11,
+   "gamesCounted": 11,
+   "w": 6,
    "l": 5,
    "t": 0,
    "missing": [],
@@ -1160,6 +1160,35 @@
        "home": false,
        "teamScore": 25,
        "oppScore": 14,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "white-black-white",
+     "helmet": "Black",
+     "jersey": "White",
+     "jerseyName": "White",
+     "jerseyKey": "panthers-white-road",
+     "pants": "White",
+     "hexes": [
+      "#101820",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/panthers-white-road.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 12,
+       "date": "2026-11-30",
+       "opponent": "Tampa Bay Buccaneers",
+       "home": false,
+       "teamScore": 38,
+       "oppScore": 20,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -6539,10 +6568,10 @@
    "key": "buccaneers",
    "name": "Tampa Bay Buccaneers",
    "nickname": "Buccaneers",
-   "gamesPlayed": 10,
-   "gamesCounted": 10,
+   "gamesPlayed": 11,
+   "gamesCounted": 11,
    "w": 3,
-   "l": 7,
+   "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
@@ -6699,6 +6728,35 @@
        "teamScore": 24,
        "oppScore": 16,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "red-pewter-pewter",
+     "helmet": "Pewter",
+     "jersey": "Red",
+     "jerseyName": "Red",
+     "jerseyKey": "buccaneers-red-home",
+     "pants": "Pewter",
+     "hexes": [
+      "#34302B",
+      "#D50A0A",
+      "#34302B"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/buccaneers-red-home.jpg",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 12,
+       "date": "2026-11-30",
+       "opponent": "Carolina Panthers",
+       "home": true,
+       "teamScore": 20,
+       "oppScore": 38,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]

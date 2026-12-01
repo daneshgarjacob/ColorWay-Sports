@@ -4171,6 +4171,90 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Jazz white Association, Suns black PHOENIX Statement; https://www.espn.com/nba/game/_/gameId/401910053)"
+    },
+    "2026-11-30 BOS@DAL": {
+      "score": {
+        "away": 125,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Celtics white Association; Mavericks royal blue Icon; https://www.espn.com/nba/game/_/gameId/401910065)"
+    },
+    "2026-11-30 DEN@DET": {
+      "score": {
+        "away": 99,
+        "home": 112
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Nuggets navy Icon; Pistons white Association; https://www.espn.com/nba/game/_/gameId/401910062)"
+    },
+    "2026-11-30 LAL@HOU": {
+      "score": {
+        "away": 105,
+        "home": 110
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (color vs color: Lakers gold Icon, Rockets red Icon; https://www.espn.com/nba/game/_/gameId/401910064)"
+    },
+    "2026-11-30 OKC@BKN": {
+      "score": {
+        "away": 109,
+        "home": 101
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Thunder orange Statement; Nets white Association; https://www.espn.com/nba/game/_/gameId/401910063)"
+    },
+    "2026-11-30 SAS@MIL": {
+      "score": {
+        "away": 125,
+        "home": 132
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Spurs black Icon; Bucks white Association; https://www.espn.com/nba/game/_/gameId/401910066)"
+    },
+    "2026-11-30 WAS@CHA": {
+      "score": {
+        "away": 103,
+        "home": 115
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Wizards navy Statement; Hornets white Association; https://www.espn.com/nba/game/_/gameId/401910061)"
     }
   }
 }

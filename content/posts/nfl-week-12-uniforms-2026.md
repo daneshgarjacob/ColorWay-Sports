@@ -162,7 +162,7 @@ Navy head to toe against white is clean, and it is a far better Chargers look th
 - **Thursday, 8:20 p.m. ET, NBC:** Chiefs at Bills, white against blue over blue. Both worn as expected. Final: Bills 13, Chiefs 10.
 - **Friday, 3:00 p.m. ET, Prime Video:** Broncos at Steelers, Summit White against the all-black Color Rush. Final: Steelers 27, Broncos 5.
 - **Sunday, 8:20 p.m. ET, NBC:** Raiders at Browns, flexed into Sunday night, white against the all-brown Alpha Dawg, which Cleveland had not announced. Final: Raiders 16, Browns 13.
-- **Monday, 8:15 p.m. ET, ESPN:** Panthers at Buccaneers, white over white (confirmed) against red.
+- **Monday, final:** Panthers 38, Buccaneers 20. Carolina wore white over white with the black helmet, Tampa Bay wore red with pewter pants.
 
 Every player in the three Thanksgiving Day games wears the round [John Madden Thanksgiving patch](/stories/john-madden-thanksgiving-patch-2026), which the NFL confirmed on November 19.
 
@@ -220,7 +220,7 @@ Every player in the three Thanksgiving Day games wears the round [John Madden Th
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/panthers-white-road.jpg" alt="Carolina Panthers white road jersey, confirmed with the black helmet and white pants at Tampa Bay on Monday Night Football in Week 12 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Panthers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/buccaneers-red-home.jpg" alt="Tampa Bay Buccaneers red home jersey, confirmed with the pewter helmet and pewter pants against the Panthers on Monday Night Football in Week 12 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Buccaneers &middot; Confirmed</figcaption></figure></div>
 
-**Monday, 8:15 p.m. ET, ESPN.** Carolina published the jersey for all 17 games on September 4, and this trip is **white**. On Friday the Panthers **confirmed** the full look in their ["Game Threads" graphic](https://x.com/Panthers/status/2126422955919868016): the **black helmet, white jersey, white pants and white socks**. Tampa Bay has not published a week-by-week schedule, but on Wednesday it **confirmed** this one in a ["Red & Pewter at home for Monday Night Football" graphic](https://x.com/Buccaneers/status/2125605665594835110): the **pewter helmet, red jersey and pewter pants**. Its white creamsicle throwback is dated for Week 13 against the Chargers. Our matchup grade: **B**. See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026) and the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
+**Final: Panthers 38, Buccaneers 20.** Both teams wore what they announced, checked against ESPN's game photos: Carolina in the black helmet, white jersey and white pants, Tampa Bay in the pewter helmet, red jersey and pewter pants. Carolina published the jersey for all 17 games on September 4, and this trip is **white**. On Friday the Panthers **confirmed** the full look in their ["Game Threads" graphic](https://x.com/Panthers/status/2126422955919868016): the **black helmet, white jersey, white pants and white socks**. Tampa Bay has not published a week-by-week schedule, but on Wednesday it **confirmed** this one in a ["Red & Pewter at home for Monday Night Football" graphic](https://x.com/Buccaneers/status/2125605665594835110): the **pewter helmet, red jersey and pewter pants**. Its white creamsicle throwback is dated for Week 13 against the Chargers. Our matchup grade: **B**. See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026) and the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
 
 ## Every Week 12 Game
 
@@ -253,7 +253,7 @@ Every player in the three Thanksgiving Day games wears the round [John Madden Th
 
 ### Monday, November 30
 
-- **Carolina Panthers at Tampa Bay Buccaneers**, 8:15 p.m. ET, ESPN. Panthers: black helmet, white jersey, white pants (confirmed). Buccaneers: pewter helmet, red jersey, pewter pants (confirmed). Matchup grade: B.
+- **Carolina Panthers at Tampa Bay Buccaneers**, final: Panthers 38, Buccaneers 20. Panthers: black helmet, white jersey, white pants (worn). Buccaneers: pewter helmet, red jersey, pewter pants (worn). Matchup grade: B.
 
 ### Byes
 
@@ -269,7 +269,7 @@ Week 12 has more holiday football than any week of the year, and its two best lo
 
 **What uniforms are NFL teams wearing in Week 12 of 2026?**
 
-Week 12 is Thanksgiving week. The Rams wore Fearsome White and beat the Packers 26-13 on Wednesday night, the Lions wore Honolulu blue, not a throwback, in a 39-35 loss to the Bears on Thanksgiving afternoon, the Cowboys wore their 1960s Classic throwback in a 39-38 loss to the Eagles on Thanksgiving, the Bills wore blue over blue and beat the Chiefs 13-10 on Thanksgiving night, and the Steelers wore the all-black Color Rush and beat the Broncos 27-5 on Black Friday. On Sunday, November 29: the Cardinals went all black against Washington in white over burgundy (Commanders 27-17), the Chargers wore navy Super Chargers against New England in white over navy (Patriots 35-10), the Jets went green on green at Miami (Jets 23-12), the Saints wore all white at Cincinnati against the Bengals' black jersey and orange pants (Bengals 19-9), the Texans went all navy against the Ravens in white over black (Texans 26-23 in overtime), the Vikings went all purple instead of the white pants on their schedule (Vikings 28-14), and on Sunday night the Browns wore the all-brown Alpha Dawg, unannounced, against the Raiders in white (Raiders 16-13). On Monday night the Panthers wear the black helmet, white jersey and white pants at Tampa Bay. Most other teams wear their standard sets, home in color and visitors in white.
+Week 12 is Thanksgiving week. The Rams wore Fearsome White and beat the Packers 26-13 on Wednesday night, the Lions wore Honolulu blue, not a throwback, in a 39-35 loss to the Bears on Thanksgiving afternoon, the Cowboys wore their 1960s Classic throwback in a 39-38 loss to the Eagles on Thanksgiving, the Bills wore blue over blue and beat the Chiefs 13-10 on Thanksgiving night, and the Steelers wore the all-black Color Rush and beat the Broncos 27-5 on Black Friday. On Sunday, November 29: the Cardinals went all black against Washington in white over burgundy (Commanders 27-17), the Chargers wore navy Super Chargers against New England in white over navy (Patriots 35-10), the Jets went green on green at Miami (Jets 23-12), the Saints wore all white at Cincinnati against the Bengals' black jersey and orange pants (Bengals 19-9), the Texans went all navy against the Ravens in white over black (Texans 26-23 in overtime), the Vikings went all purple instead of the white pants on their schedule (Vikings 28-14), and on Sunday night the Browns wore the all-brown Alpha Dawg, unannounced, against the Raiders in white (Raiders 16-13). On Monday night the Panthers wore the black helmet, white jersey and white pants at Tampa Bay against the Buccaneers in red and pewter (Panthers 38-20). Most other teams wear their standard sets, home in color and visitors in white.
 
 **What did the Steelers wear on Black Friday?**
 
@@ -325,7 +325,7 @@ White with midnight green pants and the midnight green helmet, confirmed by the 
 
 **What is on Monday Night Football in Week 12?**
 
-The Carolina Panthers at the Tampa Bay Buccaneers, 8:15 p.m. ET on ESPN. Carolina wears the black helmet, white jersey and white pants, confirmed by the Panthers on November 27, and Tampa Bay wears the pewter helmet, red jersey and pewter pants, confirmed by the Buccaneers on November 25.
+The Carolina Panthers at the Tampa Bay Buccaneers, 8:15 p.m. ET on ESPN. Carolina wore the black helmet, white jersey and white pants, and Tampa Bay wore the pewter helmet, red jersey and pewter pants, as both teams announced. The Panthers won 38-20.
 
 **What are the Texans wearing against the Ravens?**
 

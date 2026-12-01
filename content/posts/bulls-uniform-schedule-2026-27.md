@@ -2,8 +2,8 @@
 title: "Bulls Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-30"
-excerpt: "The Bulls uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-01"
+excerpt: "The Bulls uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["chicago-bulls"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, November 30.** The Bulls wore the white Association Edition jersey in their last game, a 108-107 win over the Pacers on Saturday, November 28. Next is Tuesday, December 1 at home against the Knicks, in the black pinstriped Statement Edition jersey, with the Knicks in the white Association Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 1.** The Bulls wore the white Association Edition jersey in their last game, a 108-107 win over the Pacers on Saturday, November 28. Next is Tuesday, December 1 at home against the Knicks, in the black pinstriped Statement Edition jersey, with the Knicks in the white Association Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

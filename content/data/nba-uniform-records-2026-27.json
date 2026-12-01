@@ -1,13 +1,13 @@
 {
  "league": "nba",
  "season": "2026-27",
- "through": "2026-11-29",
- "built": "2026-11-30",
+ "through": "2026-11-30",
+ "built": "2026-12-01",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 592,
-  "teamGamesUnlogged": 0
+  "teamGamesCounted": 604,
+  "teamGamesUnlogged": 2
  },
  "teams": [
   {
@@ -277,9 +277,9 @@
    "key": "celtics",
    "name": "Boston Celtics",
    "nickname": "Celtics",
-   "gamesPlayed": 20,
-   "gamesCounted": 20,
-   "w": 12,
+   "gamesPlayed": 21,
+   "gamesCounted": 21,
+   "w": 13,
    "l": 8,
    "t": 0,
    "missing": [],
@@ -298,7 +298,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/celtics-association.jpg",
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0,
      "games": [
@@ -408,6 +408,16 @@
        "home": false,
        "teamScore": 131,
        "oppScore": 116,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Dallas Mavericks",
+       "home": false,
+       "teamScore": 125,
+       "oppScore": 101,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -550,10 +560,10 @@
    "key": "nets",
    "name": "Brooklyn Nets",
    "nickname": "Nets",
-   "gamesPlayed": 19,
-   "gamesCounted": 19,
+   "gamesPlayed": 20,
+   "gamesCounted": 20,
    "w": 5,
-   "l": 14,
+   "l": 15,
    "t": 0,
    "missing": [],
    "combos": [
@@ -792,7 +802,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/nets-association.jpg",
      "w": 1,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "games": [
       {
@@ -824,6 +834,16 @@
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Oklahoma City Thunder",
+       "home": true,
+       "teamScore": 101,
+       "oppScore": 109,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
       }
      ]
     }
@@ -833,9 +853,9 @@
    "key": "hornets",
    "name": "Charlotte Hornets",
    "nickname": "Hornets",
-   "gamesPlayed": 18,
-   "gamesCounted": 18,
-   "w": 4,
+   "gamesPlayed": 19,
+   "gamesCounted": 19,
+   "w": 5,
    "l": 14,
    "t": 0,
    "missing": [],
@@ -854,7 +874,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/hornets-association.jpg",
-     "w": 1,
+     "w": 2,
      "l": 7,
      "t": 0,
      "games": [
@@ -935,6 +955,16 @@
        "teamScore": 111,
        "oppScore": 117,
        "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Washington Wizards",
+       "home": true,
+       "teamScore": 115,
+       "oppScore": 103,
+       "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -1622,10 +1652,10 @@
    "key": "mavericks",
    "name": "Dallas Mavericks",
    "nickname": "Mavericks",
-   "gamesPlayed": 19,
-   "gamesCounted": 19,
+   "gamesPlayed": 20,
+   "gamesCounted": 20,
    "w": 12,
-   "l": 7,
+   "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
@@ -1824,7 +1854,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/mavericks-icon.jpg",
      "w": 2,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "games": [
       {
@@ -1876,6 +1906,16 @@
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Boston Celtics",
+       "home": true,
+       "teamScore": 101,
+       "oppScore": 125,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
       }
      ]
     }
@@ -1885,10 +1925,10 @@
    "key": "nuggets",
    "name": "Denver Nuggets",
    "nickname": "Nuggets",
-   "gamesPlayed": 18,
-   "gamesCounted": 18,
+   "gamesPlayed": 19,
+   "gamesCounted": 19,
    "w": 11,
-   "l": 7,
+   "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
@@ -1983,6 +2023,86 @@
      ]
     },
     {
+     "id": "navy",
+     "jerseyName": "Navy",
+     "edition": "Icon Edition",
+     "jerseyKey": "nuggets-icon",
+     "helmet": "",
+     "jersey": "Navy",
+     "pants": "",
+     "hexes": [
+      "#0C2340",
+      "#0C2340",
+      "#0C2340"
+     ],
+     "img": "/images/posts/nba-daily-tracker/nuggets-icon.jpg",
+     "w": 5,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "date": "2026-10-24",
+       "opponent": "New Orleans Pelicans",
+       "home": true,
+       "teamScore": 141,
+       "oppScore": 135,
+       "result": "W",
+       "ot": true,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-28",
+       "opponent": "New Orleans Pelicans",
+       "home": false,
+       "teamScore": 104,
+       "oppScore": 91,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-04",
+       "opponent": "Toronto Raptors",
+       "home": true,
+       "teamScore": 128,
+       "oppScore": 109,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-18",
+       "opponent": "Boston Celtics",
+       "home": true,
+       "teamScore": 105,
+       "oppScore": 101,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-22",
+       "opponent": "Chicago Bulls",
+       "home": false,
+       "teamScore": 151,
+       "oppScore": 145,
+       "result": "W",
+       "ot": true,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Detroit Pistons",
+       "home": false,
+       "teamScore": 99,
+       "oppScore": 112,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      }
+     ]
+    },
+    {
      "id": "royal-blue",
      "jerseyName": "Royal Blue",
      "edition": "Statement Edition",
@@ -2061,76 +2181,6 @@
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
      ]
-    },
-    {
-     "id": "navy",
-     "jerseyName": "Navy",
-     "edition": "Icon Edition",
-     "jerseyKey": "nuggets-icon",
-     "helmet": "",
-     "jersey": "Navy",
-     "pants": "",
-     "hexes": [
-      "#0C2340",
-      "#0C2340",
-      "#0C2340"
-     ],
-     "img": "/images/posts/nba-daily-tracker/nuggets-icon.jpg",
-     "w": 5,
-     "l": 0,
-     "t": 0,
-     "games": [
-      {
-       "date": "2026-10-24",
-       "opponent": "New Orleans Pelicans",
-       "home": true,
-       "teamScore": 141,
-       "oppScore": 135,
-       "result": "W",
-       "ot": true,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-28",
-       "opponent": "New Orleans Pelicans",
-       "home": false,
-       "teamScore": 104,
-       "oppScore": 91,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-04",
-       "opponent": "Toronto Raptors",
-       "home": true,
-       "teamScore": 128,
-       "oppScore": 109,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-18",
-       "opponent": "Boston Celtics",
-       "home": true,
-       "teamScore": 105,
-       "oppScore": 101,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-22",
-       "opponent": "Chicago Bulls",
-       "home": false,
-       "teamScore": 151,
-       "oppScore": 145,
-       "result": "W",
-       "ot": true,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      }
-     ]
     }
    ]
   },
@@ -2138,9 +2188,9 @@
    "key": "pistons",
    "name": "Detroit Pistons",
    "nickname": "Pistons",
-   "gamesPlayed": 19,
-   "gamesCounted": 19,
-   "w": 12,
+   "gamesPlayed": 20,
+   "gamesCounted": 20,
+   "w": 13,
    "l": 7,
    "t": 0,
    "missing": [],
@@ -2159,7 +2209,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/pistons-association.jpg",
-     "w": 7,
+     "w": 8,
      "l": 3,
      "t": 0,
      "games": [
@@ -2259,6 +2309,16 @@
        "home": false,
        "teamScore": 104,
        "oppScore": 86,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Denver Nuggets",
+       "home": true,
+       "teamScore": 112,
+       "oppScore": 99,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -2714,9 +2774,9 @@
    "key": "rockets",
    "name": "Houston Rockets",
    "nickname": "Rockets",
-   "gamesPlayed": 20,
-   "gamesCounted": 20,
-   "w": 15,
+   "gamesPlayed": 21,
+   "gamesCounted": 21,
+   "w": 16,
    "l": 5,
    "t": 0,
    "missing": [],
@@ -2735,7 +2795,7 @@
       "#C8102E"
      ],
      "img": "/images/posts/nba-daily-tracker/rockets-icon.jpg",
-     "w": 10,
+     "w": 11,
      "l": 1,
      "t": 0,
      "games": [
@@ -2845,6 +2905,16 @@
        "home": true,
        "teamScore": 116,
        "oppScore": 104,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Los Angeles Lakers",
+       "home": true,
+       "teamScore": 110,
+       "oppScore": 105,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -3543,10 +3613,10 @@
    "key": "lakers",
    "name": "Los Angeles Lakers",
    "nickname": "Lakers",
-   "gamesPlayed": 20,
-   "gamesCounted": 20,
+   "gamesPlayed": 21,
+   "gamesCounted": 21,
    "w": 16,
-   "l": 4,
+   "l": 5,
    "t": 0,
    "missing": [],
    "combos": [
@@ -3665,7 +3735,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/lakers-icon.jpg",
      "w": 5,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -3724,6 +3794,16 @@
        "home": true,
        "teamScore": 97,
        "oppScore": 109,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Houston Rockets",
+       "home": false,
+       "teamScore": 105,
+       "oppScore": 110,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -4382,9 +4462,9 @@
    "key": "bucks",
    "name": "Milwaukee Bucks",
    "nickname": "Bucks",
-   "gamesPlayed": 21,
-   "gamesCounted": 21,
-   "w": 3,
+   "gamesPlayed": 22,
+   "gamesCounted": 22,
+   "w": 4,
    "l": 18,
    "t": 0,
    "missing": [],
@@ -4403,7 +4483,7 @@
       "#EEE1C6"
      ],
      "img": "/images/posts/nba-daily-tracker/bucks-association.jpg",
-     "w": 1,
+     "w": 2,
      "l": 8,
      "t": 0,
      "games": [
@@ -4494,6 +4574,16 @@
        "teamScore": 98,
        "oppScore": 113,
        "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "San Antonio Spurs",
+       "home": true,
+       "teamScore": 132,
+       "oppScore": 125,
+       "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -4948,12 +5038,18 @@
    "key": "pelicans",
    "name": "New Orleans Pelicans",
    "nickname": "Pelicans",
-   "gamesPlayed": 21,
+   "gamesPlayed": 22,
    "gamesCounted": 21,
    "w": 6,
    "l": 15,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-11-30",
+     "opponent": "Sacramento Kings",
+     "home": false
+    }
+   ],
    "combos": [
     {
      "id": "white",
@@ -5524,9 +5620,9 @@
    "key": "thunder",
    "name": "Oklahoma City Thunder",
    "nickname": "Thunder",
-   "gamesPlayed": 20,
-   "gamesCounted": 20,
-   "w": 10,
+   "gamesPlayed": 21,
+   "gamesCounted": 21,
+   "w": 11,
    "l": 10,
    "t": 0,
    "missing": [],
@@ -5755,7 +5851,7 @@
       "#F58426"
      ],
      "img": "/images/posts/nba-daily-tracker/thunder-statement.jpg",
-     "w": 1,
+     "w": 2,
      "l": 2,
      "t": 0,
      "games": [
@@ -5786,6 +5882,16 @@
        "teamScore": 111,
        "oppScore": 119,
        "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Brooklyn Nets",
+       "home": false,
+       "teamScore": 109,
+       "oppScore": 101,
+       "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -6879,12 +6985,18 @@
    "key": "kings",
    "name": "Sacramento Kings",
    "nickname": "Kings",
-   "gamesPlayed": 19,
+   "gamesPlayed": 20,
    "gamesCounted": 19,
    "w": 2,
    "l": 17,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-11-30",
+     "opponent": "New Orleans Pelicans",
+     "home": true
+    }
+   ],
    "combos": [
     {
      "id": "white",
@@ -7162,13 +7274,123 @@
    "key": "spurs",
    "name": "San Antonio Spurs",
    "nickname": "Spurs",
-   "gamesPlayed": 21,
-   "gamesCounted": 21,
+   "gamesPlayed": 22,
+   "gamesCounted": 22,
    "w": 17,
-   "l": 4,
+   "l": 5,
    "t": 0,
    "missing": [],
    "combos": [
+    {
+     "id": "black",
+     "jerseyName": "Black",
+     "edition": "Icon Edition",
+     "jerseyKey": "spurs-icon",
+     "helmet": "",
+     "jersey": "Black",
+     "pants": "",
+     "hexes": [
+      "#111111",
+      "#111111",
+      "#111111"
+     ],
+     "img": "/images/posts/nba-daily-tracker/spurs-icon.jpg",
+     "w": 7,
+     "l": 2,
+     "t": 0,
+     "games": [
+      {
+       "date": "2026-10-23",
+       "opponent": "Houston Rockets",
+       "home": true,
+       "teamScore": 110,
+       "oppScore": 114,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-28",
+       "opponent": "Utah Jazz",
+       "home": false,
+       "teamScore": 117,
+       "oppScore": 111,
+       "result": "W",
+       "ot": true,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-31",
+       "opponent": "Minnesota Timberwolves",
+       "home": true,
+       "teamScore": 121,
+       "oppScore": 111,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-02",
+       "opponent": "Utah Jazz",
+       "home": true,
+       "teamScore": 119,
+       "oppScore": 97,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-07",
+       "opponent": "Portland Trail Blazers",
+       "home": false,
+       "teamScore": 125,
+       "oppScore": 103,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-11",
+       "opponent": "Chicago Bulls",
+       "home": false,
+       "teamScore": 124,
+       "oppScore": 119,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "LA Clippers",
+       "home": true,
+       "teamScore": 124,
+       "oppScore": 112,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Boston Celtics",
+       "home": true,
+       "teamScore": 126,
+       "oppScore": 105,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Milwaukee Bucks",
+       "home": false,
+       "teamScore": 125,
+       "oppScore": 132,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      }
+     ]
+    },
     {
      "id": "white",
      "jerseyName": "White",
@@ -7274,106 +7496,6 @@
        "teamScore": 111,
        "oppScore": 116,
        "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "black",
-     "jerseyName": "Black",
-     "edition": "Icon Edition",
-     "jerseyKey": "spurs-icon",
-     "helmet": "",
-     "jersey": "Black",
-     "pants": "",
-     "hexes": [
-      "#111111",
-      "#111111",
-      "#111111"
-     ],
-     "img": "/images/posts/nba-daily-tracker/spurs-icon.jpg",
-     "w": 7,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "date": "2026-10-23",
-       "opponent": "Houston Rockets",
-       "home": true,
-       "teamScore": 110,
-       "oppScore": 114,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-28",
-       "opponent": "Utah Jazz",
-       "home": false,
-       "teamScore": 117,
-       "oppScore": 111,
-       "result": "W",
-       "ot": true,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-31",
-       "opponent": "Minnesota Timberwolves",
-       "home": true,
-       "teamScore": 121,
-       "oppScore": 111,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-02",
-       "opponent": "Utah Jazz",
-       "home": true,
-       "teamScore": 119,
-       "oppScore": 97,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-07",
-       "opponent": "Portland Trail Blazers",
-       "home": false,
-       "teamScore": 125,
-       "oppScore": 103,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-11",
-       "opponent": "Chicago Bulls",
-       "home": false,
-       "teamScore": 124,
-       "oppScore": 119,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-19",
-       "opponent": "LA Clippers",
-       "home": true,
-       "teamScore": 124,
-       "oppScore": 112,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-29",
-       "opponent": "Boston Celtics",
-       "home": true,
-       "teamScore": 126,
-       "oppScore": 105,
-       "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -8011,10 +8133,10 @@
    "key": "wizards",
    "name": "Washington Wizards",
    "nickname": "Wizards",
-   "gamesPlayed": 20,
-   "gamesCounted": 20,
+   "gamesPlayed": 21,
+   "gamesCounted": 21,
    "w": 7,
-   "l": 13,
+   "l": 14,
    "t": 0,
    "missing": [],
    "combos": [
@@ -8143,7 +8265,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/wizards-statement.jpg",
      "w": 3,
-     "l": 4,
+     "l": 5,
      "t": 0,
      "games": [
       {
@@ -8212,6 +8334,16 @@
        "home": true,
        "teamScore": 91,
        "oppScore": 116,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Charlotte Hornets",
+       "home": false,
+       "teamScore": 103,
+       "oppScore": 115,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"

@@ -2,8 +2,8 @@
 title: "Pelicans Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-11-30"
-excerpt: "The Pelicans uniform schedule for 2026-27, updated November 30: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-01"
+excerpt: "The Pelicans uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #0C2340 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["new-orleans-pelicans"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, November 30.** The Pelicans wore the navy Icon Edition jersey in their last game, a 112-109 loss at the Trail Blazers on Sunday, November 29. Next is Monday, November 30 at the Kings, in the white Association Edition jersey, with the Kings in the black Specter Edition jersey with a purple glow. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 1.** The Pelicans wore the navy Icon Edition jersey in their last game, a 112-109 loss at the Trail Blazers on Sunday, November 29. Next is Wednesday, December 2 at home against the Lakers, in the red Crescent City Statement Edition jersey, with the Lakers in the gold Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -83,7 +83,7 @@ Statement Edition, Association Edition, Icon Edition and City Edition. Four jers
 
 **What are the New Orleans Pelicans wearing tonight?**
 
-The next Pelicans game is Monday, November 30 at the Kings, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Pelicans game is Wednesday, December 2 vs the Lakers, in the red Crescent City Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the New Orleans Pelicans wear in a season?**
 
