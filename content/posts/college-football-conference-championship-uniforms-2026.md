@@ -3,7 +3,7 @@ title: "College Football Conference Championship Uniforms 2026: What Every Team 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-28"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team is expected to wear in all ten title games on December 4 and 5."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 cardStyle: words
@@ -40,7 +40,7 @@ At a neutral site, the conference names a designated home team, and that team ge
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">MAC: Toledo vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: Indiana vs. UCLA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: UCLA vs. Indiana</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Crimson</td></tr>
 </tbody></table></div>
 
 Dates, kickoff times, TV networks and sites are from ESPN's championship week schedule. Every look in this table is Expected unless the game section below says otherwise.
@@ -63,13 +63,13 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 *Saturday, December 5, 8 p.m. ET on FOX, Lucas Oil Stadium, Indianapolis.*
 
-**Both teams are in.** It came down to the final night. UCLA lost to USC 45-10 on Saturday afternoon, then Indiana beat Purdue 41-14 and Oregon lost to Washington 33-27 in two overtimes. Under the scenarios the Big Ten posted after Ohio State's win over Michigan, an Oregon loss with an Indiana win sends UCLA and Indiana, and ESPN's championship schedule now lists Indiana vs. UCLA, with UCLA as the designated home team.
+**Both teams are in.** It came down to the final night. UCLA lost to USC 45-10 on Saturday afternoon, then Indiana beat Purdue 41-14 and Oregon lost to Washington 33-27 in two overtimes. Under the scenarios the Big Ten posted after Ohio State's win over Michigan, an Oregon loss with an Indiana win sends UCLA and Indiana, and the Big Ten title game is Indiana vs. UCLA. UCLA's own release on November 28 says Indiana is the No. 1 seed and UCLA the No. 2 seed, and as of December 1 ESPN's listing has Indiana as the designated home team. In the two earlier Big Ten title games without divisions, the No. 1 seed was the home team in ESPN's listing both times: Oregon in 2024 and Ohio State in 2025. Neither school has posted its uniform for the game yet.
 
-**UCLA: gold helmet, blue jersey, gold pants (Expected).** UCLA wears blue as the home team and keeps the gold helmet and gold pants every week; it wore exactly that against USC on Saturday. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
+**Indiana: crimson helmet, crimson jersey, white pants (Expected).** As the designated home team, Indiana gets first choice of color and is expected in its standard home set, the same look it wore in the Bucket game on Saturday. Indiana has not worn an alternate jersey in three seasons under Curt Cignetti. [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
-**Indiana: crimson helmet, white jersey (Expected).** As the designated road team, Indiana is expected in its white road set, the one with HOOSIERS across the chest, under the crimson helmet. Indiana has not worn an alternate jersey in three seasons under Curt Cignetti, and it wore the crimson helmet, crimson jersey and white pants in the Bucket game on Saturday. [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
+**UCLA: gold helmet, white jersey, gold pants (Expected).** As the designated road team, UCLA is expected in its white road set, the look it wore at Cal, Maryland, Oregon, Minnesota and Michigan this season. UCLA keeps the gold helmet and gold pants every week. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
 
-<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/ucla-bruins-blue.jpg" alt="UCLA blue jersey, expected for the 2026 Big Ten Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">UCLA · Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/ucla-bruins-white.jpg" alt="UCLA white jersey, expected for the 2026 Big Ten Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">UCLA · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/indiana-hoosiers-crimson.jpg" alt="Indiana crimson jersey, expected for the 2026 Big Ten Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Indiana · Expected</figcaption></figure></div>
 
 ## Big 12 Championship Game: Texas Tech Vs. Utah
 
@@ -195,7 +195,7 @@ Indiana and UCLA, on Saturday, December 5, at Lucas Oil Stadium in Indianapolis,
 
 **What is UCLA wearing in the Big Ten Championship Game?**
 
-Blue is expected: the gold helmet, blue jersey and gold pants, with UCLA as the designated home team in ESPN's listing. Indiana is expected in white under the crimson helmet.
+White is expected: the gold helmet, white jersey and gold pants, UCLA's road set. Indiana is the No. 1 seed and the designated home team in ESPN's listing, so Indiana is expected in crimson: the crimson helmet, crimson jersey and white pants.
 
 **Who plays in the Mountain West Championship Game?**
 
@@ -208,6 +208,7 @@ North Texas at UTSA on Saturday, December 5, 8 p.m. Eastern on ABC at the Alamod
 ## More For Championship Week
 
 - **Rivalry Week:** [College Football Rivalry Week Uniforms 2026](/stories/college-football-rivalry-week-uniforms-2026), with every final and what was worn.
+- **The playoff contenders, ranked by uniform:** [The College Football Playoff Top 12, Ranked By Uniform (Plus Boise State)](/stories/college-football-playoff-top-12-uniforms-ranked-2026).
 - **Where the colors came from:** [How every college football team got its colors](/stories/how-every-college-football-team-got-its-colors).
 
 We update this page as each school posts its uniform during championship week, and again after every game with what was actually worn.

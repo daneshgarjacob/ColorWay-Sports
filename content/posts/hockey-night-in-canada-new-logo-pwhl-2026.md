@@ -63,7 +63,7 @@ A new league is a natural moment for a new look, and CBC went back in time inste
 
 It is a big night for both teams. Montréal is the **reigning Walter Cup champion**, and the PWHL's opening-weekend page says the Victoire hold a **banner unveiling** before the game. Hamilton is one of the PWHL's new teams for 2026-27, and Dec. 5 is the **Havoc's first game**.
 
-The rest of the PWHL's opening Saturday: the **Seattle Torrent** at the **Vancouver Goldeneyes** at 3 p.m. ET, and the **Minnesota Frost** at the **San Jose Sea Lions** at 7 p.m. ET, San Jose's debut. Seattle opens in its new crested road jersey, which we covered in our [Seattle Torrent jersey breakdown](/stories/seattle-torrent-jerseys-pwhl-2026-27).
+The rest of the PWHL's opening Saturday: the **Seattle Torrent** at the **Vancouver Goldeneyes** at 3 p.m. ET, and the **Minnesota Frost** at the **San Jose Sea Lions** at 7 p.m. ET, San Jose's debut in its [orange home jersey](/stories/san-jose-sea-lions-jerseys-logo-colors-pwhl-2026-27). Seattle opens in its new crested road jersey, which we covered in our [Seattle Torrent jersey breakdown](/stories/seattle-torrent-jerseys-pwhl-2026-27).
 
 ## Our Take
 
@@ -78,7 +78,7 @@ Our one knock is the wordmark. The heavy stacked type is fine, but it is plain n
 ## More Hockey Logo And Jersey Coverage
 
 - The team on the first HNIC broadcast: the [Hamilton Havoc jerseys, logo and colors](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27).
-- The PWHL's other new arrivals: the [Detroit Clutch jerseys, logo and colors](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), and the [Vancouver Goldeneyes' first crested jerseys](/stories/vancouver-goldeneyes-jerseys-logo-pwhl-2026-27) for year two.
+- The PWHL's other new arrivals: the [Detroit Clutch jerseys, logo and colors](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), and the [Vancouver Goldeneyes' first crested jerseys](/stories/vancouver-goldeneyes-jerseys-logo-pwhl-2026-27) for year two, plus the [San Jose Sea Lions jerseys, logo and colors](/stories/san-jose-sea-lions-jerseys-logo-colors-pwhl-2026-27) and the [Vegas Vanguards jerseys, logo and colors](/stories/vegas-vanguards-jerseys-logo-colors-pwhl-2026-27).
 - The PWHL's Seattle team just put its logo on its chest: the [Seattle Torrent's new wave "S" jerseys](/stories/seattle-torrent-jerseys-pwhl-2026-27).
 - In junior hockey, [Team CHL wears the French LCH logo for the 2026 CHL USA Prospects Challenge](/stories/team-chl-jerseys-chl-usa-prospects-challenge-2026).
 - The WHL's newest team revealed its look: the [Chilliwack Rapids logo](/stories/chilliwack-rapids-logo-whl-2027-28).

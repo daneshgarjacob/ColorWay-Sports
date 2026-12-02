@@ -3,7 +3,7 @@ title: "UCLA Uniform Schedule 2026: Every Jersey and When the Bruins Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "What jersey is UCLA wearing this week? The full UCLA uniform schedule for 2026: powder blue home jerseys, white road uniforms, the throwback alternate and every game."
 gradient: "linear-gradient(135deg, #2774AE 0%, #005587 55%, #FFD100 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 UCLA wears its powder blue jersey at the Rose Bowl and white on the road, both under a metallic gold helmet and almost always with gold pants. That is the short answer. This is the full UCLA 2026 uniform schedule: the blue home set, the white road set, the 1954 throwback the Bruins have pulled out once a season for three years running, and a week-by-week outlook for all twelve games of Bob Chesney's first season. Two games are in the books and both uniforms are confirmed from the broadcast. We update this page as each combination is confirmed.
 
-**Update, November 28:** UCLA wore the **gold helmet, blue jersey and gold pants** against USC at the Rose Bowl, confirmed from the team's pregame photos, and lost **45-10**. USC wore the cardinal helmet, cardinal jersey and gold pants. Oregon then lost to Washington in two overtimes, which put UCLA in the **Big Ten Championship Game against Indiana** on Saturday, December 5, at Lucas Oil Stadium, 8 p.m. Eastern on FOX, as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**Update, November 28:** UCLA wore the **gold helmet, blue jersey and gold pants** against USC at the Rose Bowl, confirmed from the team's pregame photos, and lost **45-10**. USC wore the cardinal helmet, cardinal jersey and gold pants. Oregon then lost to Washington in two overtimes, which put UCLA in the **Big Ten Championship Game against Indiana** on Saturday, December 5, at Lucas Oil Stadium, 8 p.m. Eastern on FOX, as the No. 2 seed. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** UCLA wore the **gold helmet, white jersey and gold pants** at Michigan, confirmed from game photos and the CBS broadcast, and lost **18-16 in triple overtime**, its first loss of the season. Michigan wore the winged helmet, navy jersey and maize pants.
 
@@ -84,7 +84,7 @@ The base sets are Jordan Brand, which took over UCLA in 2021 and put the Jumpman
 
 **November 28 vs. USC.** ★ **Worn: gold helmet, blue jersey, gold pants**, confirmed from UCLA's own [pregame photos](https://x.com/UCLAFootball/status/2126769497982001480). USC wore the cardinal helmet, cardinal jersey and gold pants. With both teams ranked and both in color, it is our matchup of the day: **A+**. Blue was expected, and so was USC in cardinal. This is the one game on the schedule where the visitor does not switch to white. The two schools shared the Coliseum from 1928 through 1981 and both wore home jerseys in every meeting. The NCAA's visitors-in-white rule ended that in 1982, the programs defied it in 2008, and the NCAA has allowed both teams to wear color in this game since. We expect UCLA blue against USC cardinal at the Rose Bowl, with the Victory Bell on the line. **Final: USC 45, UCLA 10.**
 
-**December 5 vs. Indiana, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team in ESPN's listing, so blue is expected, with the gold helmet and gold pants. Indiana is expected in white. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Indiana, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. Indiana is the No. 1 seed and UCLA the No. 2 seed, per UCLA's release of November 28, and as of December 1 ESPN's listing has Indiana as the designated home team. That gives Indiana first choice of color, so UCLA is expected in its white road set: gold helmet, white jersey, gold pants. Indiana is expected in crimson. UCLA has not posted its uniform for the game yet. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -94,7 +94,7 @@ UCLA runs one of the tightest uniform rotations in the Big Ten: one gold helmet,
 
 **What jersey is UCLA wearing this week?**
 
-UCLA wore the gold helmet, blue jersey and gold pants against USC at the Rose Bowl on Saturday, November 28, confirmed from the team's pregame photos, and lost 45-10. Oregon's loss to Washington still sent UCLA to the Big Ten Championship Game against Indiana on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team in ESPN's listing, so blue is expected: the gold helmet, blue jersey and gold pants.
+UCLA wore the gold helmet, blue jersey and gold pants against USC at the Rose Bowl on Saturday, November 28, confirmed from the team's pregame photos, and lost 45-10. Oregon's loss to Washington still sent UCLA to the Big Ten Championship Game against Indiana on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. Indiana is the designated home team in ESPN's listing, so UCLA is expected in its white road set: the gold helmet, white jersey and gold pants.
 
 **What are UCLA's football uniforms for 2026?**
 

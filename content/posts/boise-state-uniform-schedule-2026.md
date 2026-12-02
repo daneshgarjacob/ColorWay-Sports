@@ -3,7 +3,7 @@ title: "Boise State Uniform Schedule 2026: Every Jersey and When the Broncos Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-01"
 excerpt: "Every Boise State jersey and uniform in 2026: blue on The Blue, white on the road, the 40th anniversary helmet, and the full Broncos schedule week by week."
 gradient: "linear-gradient(135deg, #0033A0 0%, #10275C 55%, #D64309 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Boise State wears blue at home and white on the road, and the blue at home is the whole point: a blue jersey over blue pants on a blue field is the most recognizable look in college football. This is the full Boise State 2026 uniform schedule, with every combination confirmed so far. **The Broncos wore a blue helmet, white jersey and blue pants at Oregon on September 5**, then **debuted the hand-painted 40th anniversary helmet with blue jerseys and blue pants against Memphis on September 12**. Below is every date of the first Pac-12 season, including the bye and the flex game that closes the regular season. We update this page as each combination is confirmed.
 
-**Update, November 21:** Boise State went **all blue**, a blue helmet, blue jersey and blue pants, against San Diego State in its final home game, confirmed from San Diego State's game photos, and lost **22-20**.
+**Update, December 1:** Boise State beat **Colorado State 49-28** in Fort Collins on November 28 in the Pac-12 flex game, and hosts **San Diego State in the Pac-12 Championship Game** on Friday, December 4. The Broncos are not in the committee's top 25 this week, but the playoff's last automatic bid goes to the highest-ranked team from the American, Conference USA, the MAC, the Mountain West, the Pac-12 and the Sun Belt, and Boise State is No. 23 in the AP poll. Every title game is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
+**Update, November 21:** Boise State went **all blue**, a blue helmet, blue jersey and blue pants, against San Diego State in its final regular-season home game, confirmed from San Diego State's game photos, and lost **22-20**.
 
 **Update, November 14:** Boise State went **all blue**, a blue helmet, blue jersey and blue pants, against Oregon State, confirmed from the team's game photos, and won **46-41**.
 
@@ -25,6 +27,8 @@ Boise State wears blue at home and white on the road, and the blue at home is th
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2118396821101826192"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Boise State's color rush at Colorado State: orange helmet, blue jersey, orange pants, via @BroncoSportsFB</p>
+
+**Update, October 31:** Boise State went **all black** for Halloween against Texas State: black helmet, black jersey, black pants, confirmed from ESPN's game highlights, and won **46-45** after blowing a 25-point halftime lead.
 
 **Update, October 24:** Boise State wore its posted **white helmet, white jersey and blue pants** at Washington State, confirmed from the team's halftime photos, and won **31-10**. Washington State wore all crimson for Homecoming.
 
@@ -50,11 +54,11 @@ The base sets come from Nike and date to the refresh Boise State previewed in th
   <div style="background: #f1f3f8; color: #333; border: 2px solid #D64309; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Fresno State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #D64309; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 24</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Washington State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / Blue</div></div>
-  <div style="background: #0033A0; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
+  <div style="background: #111111; color: #ffffff; border: 2px solid #D64309; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
   <div style="background: #0033A0; color: #ffffff; border: 2px solid #FA4616; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colorado State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Orange / Blue / Orange</div></div>
   <div style="background: #0033A0; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Oregon State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / Blue / Blue</div></div>
   <div style="background: #0033A0; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs San Diego State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / Blue / Blue</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Flex Opponent (TBD)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colorado State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
 **September 5 at Oregon.** ★ Confirmed from the broadcast: **blue helmet, white jersey, blue pants.** Oregon won 34-27 at Autzen Stadium. White over blue pants is the Broncos' standard road look, and against the Ducks in yellow helmets, green jerseys and yellow pants it made for one of the loudest color matchups of opening weekend. The Oregon side of the day is on our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
@@ -85,15 +89,15 @@ The base sets come from Nike and date to the refresh Boise State previewed in th
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Washington State uniform reveal, via @BroncoSportsFB</p>
 
-**October 31 vs. Texas State.** Blue expected. Halloween night, and the school's fan call for this game is black. Boise State has worn black pants before, so this is the home date we are watching most closely for an alternate.
+**October 31 vs. Texas State.** Blue expected. Halloween night, and the school's fan call for this game is black. Boise State has worn black pants before, so this is the home date we are watching most closely for an alternate. ★ **Worn: black helmet, black jersey, black pants**, an all-black Halloween look on the blue turf, confirmed from ESPN's game highlights of The CW broadcast. Texas State wore all white. Boise State blew a 25-point halftime lead and rallied to win. **Final: Boise State 46, Texas State 45.**
 
 **November 7 at Colorado State.** ★ Confirmed by Boise State ("Color rush on the road"): **orange helmet with the blue Broncos script, blue jersey with silver numbers, orange pants.** We had white down; the Broncos wear their color on the road instead, at Canvas Stadium. Colorado State's view of the game is on our [Colorado State 2026 uniform schedule](/stories/colorado-state-uniform-schedule-2026). **Final: Boise State 64, Colorado State 38.** We have not checked this game against game photos.
 
 **November 14 vs. Oregon State.** Blue expected, with a blue fan scheme to match. ★ **Worn: blue helmet, blue jersey, blue pants**, all blue on the blue turf, confirmed from Boise State's own game photography, dated to the day of the game. Oregon State wore a black helmet and white jersey. **Final: Boise State 46, Oregon State 41.**
 
-**November 21 vs. San Diego State.** Blue expected. The final home game and the end of Pac-12 conference play. **Worn: blue helmet, blue jersey, blue pants**, confirmed from San Diego State's game photos, dated to the day of the game. San Diego State wore its red and black Glyphs helmet, a white jersey and red pants. **Final: San Diego State 22, Boise State 20.**
+**November 21 vs. San Diego State.** Blue expected. The final regular-season home game and the end of Pac-12 conference play. **Worn: blue helmet, blue jersey, blue pants**, confirmed from San Diego State's game photos, dated to the day of the game. San Diego State wore its red and black Glyphs helmet, a white jersey and red pants. **Final: San Diego State 22, Boise State 20.**
 
-**November 28, flex game.** White expected. The regular season ends on the road against a Pac-12 opponent, Colorado State, Fresno State, Utah State or Washington State, set by the conference no later than six days before kickoff. The game counts as nonconference. Utah State's own home schedule graphic already lists Boise State for the date, a rematch of the October 3 game in Boise played in Logan, but the conference has not announced any flex pairings yet. The Pac-12 Championship follows on December 4.
+**November 28, flex game.** White expected. The regular season ends on the road against a Pac-12 opponent, Colorado State, Fresno State, Utah State or Washington State, set by the conference no later than six days before kickoff. The game counts as nonconference. Utah State's own home schedule graphic already lists Boise State for the date, a rematch of the October 3 game in Boise played in Logan, but the conference has not announced any flex pairings yet. The Pac-12 Championship follows on December 4. **Update:** the flex game was **at Colorado State**, a second trip to Canvas Stadium three weeks after the color rush game there. We have not yet confirmed what Boise State wore. **Final: Boise State 49, Colorado State 28.**
 
 ## The Bottom Line
 
@@ -103,7 +107,7 @@ Through the games we have logged, Boise State has mostly done what its closet pr
 
 **What jersey is Boise State wearing this week?**
 
-Boise State went all blue, a blue helmet, blue jersey and blue pants, against San Diego State at Albertsons Stadium on Saturday, November 21, confirmed from San Diego State's game photos, and lost 22-20. It was the same all blue look the Broncos wore against Oregon State on November 14 in a 46-41 win. The week before that was color rush at Colorado State on November 7: an orange helmet with the blue Broncos script, a blue jersey with silver numbers and orange pants, confirmed by the team's game-week post, in a 64-38 win. Next is the flex game on the road on November 28, where white is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Boise State went all blue, a blue helmet, blue jersey and blue pants, against San Diego State at Albertsons Stadium on Saturday, November 21, confirmed from San Diego State's game photos, and lost 22-20. It was the same all blue look the Broncos wore against Oregon State on November 14 in a 46-41 win. The week before that was color rush at Colorado State on November 7: an orange helmet with the blue Broncos script, a blue jersey with silver numbers and orange pants, confirmed by the team's game-week post, in a 64-38 win. The flex game on November 28 was at Colorado State, a 49-28 win; we have not yet confirmed what Boise State wore there. Next is San Diego State again, at home in the Pac-12 Championship Game on Friday, December 4. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Boise State's football uniforms for 2026?**
 
@@ -111,7 +115,7 @@ A royal blue home jersey with BOISE STATE across the chest and orange trim, a wh
 
 **Does Boise State have a new alternate uniform in 2026?**
 
-The new piece is a helmet: the hand-painted 40th anniversary helmet for The Blue, created by artist Armando Villarreal and worn in the home opener against Memphis. It has seven hashmarks for the seven turf installations, a 40 in the 1986 turf numerals, and the historic Idaho bronco. No new alternate jersey has been announced.
+The new piece is a helmet: the hand-painted 40th anniversary helmet for The Blue, created by artist Armando Villarreal and worn in the home opener against Memphis. It has seven hashmarks for the seven turf installations, a 40 in the 1986 turf numerals, and the historic Idaho bronco. No new alternate jersey was announced before the season. Boise State did wear an all-black uniform, black helmet, black jersey and black pants, on Halloween against Texas State.
 
 **What did Boise State wear against Oregon?**
 

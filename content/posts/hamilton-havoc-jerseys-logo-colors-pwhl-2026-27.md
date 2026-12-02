@@ -100,7 +100,7 @@ Replica home jerseys, including player versions for Jenner, Müller, Gosling and
 ## More PWHL And Hockey Jersey Coverage
 
 - The show Hamilton debuts on: the [new Hockey Night in Canada logo](/stories/hockey-night-in-canada-new-logo-pwhl-2026).
-- Hamilton's fellow expansion team: the [Detroit Clutch jerseys, logo and colors](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27).
+- Hamilton's fellow expansion teams: the [Detroit Clutch jerseys, logo and colors](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), the [San Jose Sea Lions jerseys, logo and colors](/stories/san-jose-sea-lions-jerseys-logo-colors-pwhl-2026-27) and the [Vegas Vanguards jerseys, logo and colors](/stories/vegas-vanguards-jerseys-logo-colors-pwhl-2026-27).
 - Year two in the West: the [Vancouver Goldeneyes' first crested jerseys](/stories/vancouver-goldeneyes-jerseys-logo-pwhl-2026-27) and the [Seattle Torrent's wave "S" jerseys](/stories/seattle-torrent-jerseys-pwhl-2026-27).
 
 ## Frequently Asked Questions

@@ -3,7 +3,7 @@ title: "Indiana Uniform Schedule 2026: Every Jersey and When the Hoosiers Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "What Indiana wears every game in 2026: the crimson home jersey, the white Hoosiers road set, and the full Hoosiers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #990000 0%, #b71c1c 55%, #EDEBEB 130%)"
 cardStyle: words
@@ -58,7 +58,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
   <div style="background: #990000; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">SEP 25 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Northwestern</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / Crimson / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 3</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Rutgers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Nebraska</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / White / White</div></div>
-  <div style="background: #990000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Ohio State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Crimson</div></div>
+  <div style="background: #990000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Ohio State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / Crimson / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #990000; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 24</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Michigan</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / White / White</div></div>
   <div style="background: #990000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Minnesota</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Crimson (Homecoming)</div></div>
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
@@ -79,7 +79,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/IndianaFootball/status/2098562239037141366"></a></blockquote>
 </div>
 
-**September 19 vs. Western Kentucky.** ★ Confirmed from Indiana's own game photography: **crimson helmet with the white stripe, crimson jersey, white pants**, the standard home set. Indiana won the non-conference finale 38-0 in a 4 p.m. Eastern kickoff on Peacock. Indiana has not lost at home under Cignetti, a streak that now runs seventeen games and is the longest active home winning streak in the country, so the crimson jersey is undefeated in Bloomington across three seasons.
+**September 19 vs. Western Kentucky.** ★ Confirmed from Indiana's own game photography: **crimson helmet with the white stripe, crimson jersey, white pants**, the standard home set. Indiana won the non-conference finale 38-0 in a 4 p.m. Eastern kickoff on Peacock. The win ran Indiana's home winning streak under Cignetti to seventeen games, the longest active home streak in the country at the time. The streak ended on October 17, when Ohio State won 19-15 in Bloomington.
 
 **September 25 vs. Northwestern.** ★ Confirmed from Indiana's game photography: **crimson helmet with the white IU, crimson jersey, white pants**, the same home set as the first two games. The Big Ten and FOX flexed this one to Friday night, 8 p.m. Eastern, a rare prime-time Friday at Memorial Stadium and the first conference game of the year. Northwestern wore the purple helmet, white jersey and purple pants and made it close, but Lee Beebe Jr. ran for 203 yards and Indiana won 29-23 to move to 4-0. More: [Northwestern uniform schedule](/stories/northwestern-uniform-schedule-2026).
 
@@ -87,7 +87,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 
 **October 10 at Nebraska.** ★ Confirmed from a game photo: **crimson helmet, white jersey, white pants**, the road jersey with HOOSIERS across the chest and the crimson helmet back on after the white helmet at Rutgers. Nebraska wore the white helmet, scarlet jersey and white pants. Indiana trailed 10-3 at halftime, scored 14 in the fourth quarter at Memorial Stadium in Lincoln and won 20-17 to move to 6-0. See the [Nebraska 2026 uniform schedule](/stories/nebraska-uniform-schedule-2026).
 
-**October 17 vs. Ohio State.** Crimson expected. The biggest home game on the board and the sort of night that usually produces a special jersey somewhere else in the country. Indiana's answer so far has mostly been to wear the same thing it always wears. Our [Ohio State 2026 uniform schedule](/stories/ohio-state-uniform-schedule-2026) tracks the Buckeyes.
+**October 17 vs. Ohio State.** Crimson expected. The biggest home game on the board and the sort of night that usually produces a special jersey somewhere else in the country. Indiana's answer so far has mostly been to wear the same thing it always wears. Our [Ohio State 2026 uniform schedule](/stories/ohio-state-uniform-schedule-2026) tracks the Buckeyes. ★ **Worn: crimson helmet, crimson jersey, white pants**, confirmed in our [Week 7 guide](/stories/college-football-week-7-uniforms-2026). Ohio State wore its silver helmet, white jersey and gray pants. **Final: Ohio State 19, Indiana 15**, Indiana's first home loss under Cignetti.
 
 **October 24 at Michigan**, noon ET on FOX at Michigan Stadium. ★ Confirmed from Indiana's own game photo: **crimson helmet, white jersey, white pants**, the standard road set, against Michigan's maize winged helmet, navy jersey and navy pants. Every Week 8 look is in [our Week 8 uniform guide](/stories/college-football-week-8-uniforms-2026), with the [Michigan 2026 uniform schedule](/stories/michigan-uniform-schedule-2026) on the other side. **Worn as confirmed**: crimson helmet, white jersey and white pants, from the team's game photos. Michigan wore its maize winged helmet and navy jersey. **Final: Indiana 13, Michigan 6 (OT).**
 
@@ -97,7 +97,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">First quarter in Ann Arbor, via @IndianaFootball</p>
 
-**October 31 vs. Minnesota.** Crimson expected. Homecoming, which is historically the date Indiana has used for something different. The candy stripe alternate came out on Homecoming in 2016. If a 2026 alternate exists at all, this is the most likely Saturday for it, and we will update the cell the moment anything is announced. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) has the visitors.
+**October 31 vs. Minnesota.** Crimson expected. Homecoming, which is historically the date Indiana has used for something different. The candy stripe alternate came out on Homecoming in 2016. If a 2026 alternate exists at all, this is the most likely Saturday for it, and we will update the cell the moment anything is announced. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) has the visitors. **Final: Indiana 23, Minnesota 16.**
 
 **November 7.** Bye.
 
@@ -107,7 +107,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 
 **November 28 vs. Purdue.** Crimson expected. The Old Oaken Bucket game, at home, to close the regular season. Indiana has beaten Purdue by a combined 122-3 over the last two meetings, and the Bucket is the other date worth watching for a throwback. The [Purdue 2026 uniform schedule](/stories/purdue-uniform-schedule-2026) tracks the Boilermakers. **Worn: crimson helmet, crimson jersey, white pants**, no throwback, confirmed from Indiana's in-game photos. Purdue wore its posted black helmet, white jersey and black pants. **Final: Indiana 41, Purdue 14**, which sent Indiana to the Big Ten Championship Game.
 
-**December 5 vs. UCLA, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team in ESPN's listing, so Indiana is expected in the white road set with HOOSIERS across the chest, under the crimson helmet. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. UCLA, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. Indiana is the No. 1 seed, per UCLA's release of November 28, and the designated home team in ESPN's listing as of December 1, so crimson is expected: the crimson helmet, crimson jersey and white pants, the same home set Indiana wore against Purdue. UCLA is expected in its white road set. Indiana has not posted its uniform for the game yet. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -117,7 +117,7 @@ Indiana is the most predictable uniform team in the Big Ten and it is not an acc
 
 **What jersey is Indiana wearing this week?**
 
-Indiana wore the crimson helmet, crimson jersey and white pants against Purdue on Saturday, November 28, confirmed from the team's in-game photos, and won 41-14. Next is the Big Ten Championship Game against UCLA on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. UCLA is the designated home team, so Indiana is expected in the white road jersey under the crimson helmet.
+Indiana wore the crimson helmet, crimson jersey and white pants against Purdue on Saturday, November 28, confirmed from the team's in-game photos, and won 41-14. Next is the Big Ten Championship Game against UCLA on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, 8 p.m. Eastern on FOX. Indiana is the No. 1 seed and the designated home team in ESPN's listing, so it is expected in the crimson helmet, crimson jersey and white pants, with UCLA in white.
 
 **What are Indiana's football uniforms for 2026?**
 

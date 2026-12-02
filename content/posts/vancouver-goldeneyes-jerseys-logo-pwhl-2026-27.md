@@ -94,7 +94,7 @@ The home and away jerseys, including personalized player versions for Sarah Nurs
 ## More PWHL And Hockey Jersey Coverage
 
 - Vancouver's opening-day opponent: the [Seattle Torrent's wave "S" jerseys](/stories/seattle-torrent-jerseys-pwhl-2026-27).
-- The PWHL's new teams: the [Hamilton Havoc](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27) and the [Detroit Clutch](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), with their first jerseys.
+- The PWHL's new teams: the [Hamilton Havoc](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27) and the [Detroit Clutch](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), with their first jerseys, plus the [San Jose Sea Lions jerseys, logo and colors](/stories/san-jose-sea-lions-jerseys-logo-colors-pwhl-2026-27) and the [Vegas Vanguards jerseys, logo and colors](/stories/vegas-vanguards-jerseys-logo-colors-pwhl-2026-27), who visit Vancouver Dec. 12.
 - The PWHL on Saturday nights: the [new Hockey Night in Canada logo](/stories/hockey-night-in-canada-new-logo-pwhl-2026).
 - Vancouver's NHL team: the [Canucks 2026-27 uniform schedule](/stories/canucks-uniform-schedule-2026-27).
 

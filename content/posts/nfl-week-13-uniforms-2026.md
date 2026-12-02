@@ -208,6 +208,8 @@ Four teams are off in Week 13: the Baltimore Ravens, Indianapolis Colts, New Yor
 
 Week 13 is stacked with alternates and throwbacks: two gold jerseys in Los Angeles, the creamsicle in Tampa, the 1966 Falcons, Legacy Blue at MetLife, Nor'easter in Foxborough and the royal blue Seahawks on Monday night. The best game to look at is Chargers at Buccaneers, gold against the creamsicle. The open question is Sunday night: the Steelers have a gold helmet and a 1933 throwback they have promised for this season and still have not dated. If you missed last week, our [Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026) has every Thanksgiving week look, final and grade. We log what every team actually wears, and grade every matchup, in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
+Every unbeaten and winless uniform on the field this week, from the Dolphins' 0-9 white to the Broncos' 3-0 Sunset Orange, is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
+
 <span id="faq"></span>
 
 ## Frequently Asked Questions

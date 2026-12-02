@@ -15,7 +15,7 @@ hub: "more-sports"
 hubGroup: "women"
 ---
 
-**Detroit's PWHL team has a name, a logo and a black jersey, and it plays its first game this weekend.** The **Detroit Clutch** open at the **Vegas Vanguards** on **Sunday, December 6, at 8 p.m. ET** at T-Mobile Arena, a game between two expansion teams on the PWHL's opening weekend. The night before, fellow newcomer Hamilton debuts on [Hockey Night in Canada](/stories/hockey-night-in-canada-new-logo-pwhl-2026).
+**Detroit's PWHL team has a name, a logo and a black jersey, and it plays its first game this weekend.** The **Detroit Clutch** open at the [Vegas Vanguards](/stories/vegas-vanguards-jerseys-logo-colors-pwhl-2026-27) on **Sunday, December 6, at 8 p.m. ET** at T-Mobile Arena, a game between two expansion teams on the PWHL's opening weekend. The night before, fellow newcomer Hamilton debuts on [Hockey Night in Canada](/stories/hockey-night-in-canada-new-logo-pwhl-2026).
 
 The Clutch's first jerseys are **black at home** and **white on the road**, with **DETROIT** stitched on a diagonal across the front, **silver metallic** trim, and **white, silver and red stripes** that the league says are a callback to the **313** area code.
 
@@ -64,7 +64,11 @@ Every detail here comes from the PWHL's jersey announcement and the league's own
 </table>
 </div>
 
-The PWHL says the black home jersey makes its first on-ice appearance at the home opener on December 12, so the white away jersey is the one to expect in Las Vegas. You can see both in the [PWHL's Detroit jersey gallery](https://www.thepwhl.com/en/teams/detroit-clutch/image-gallery/take-a-look-at-the-detroit-clutch-jerseys-for-their-inaugural-season).
+The PWHL says the black home jersey makes its first on-ice appearance at the home opener on December 12, so the white away jersey is the one to expect in Las Vegas. You can see both in the [PWHL's Detroit jersey gallery](https://www.thepwhl.com/en/teams/detroit-clutch/image-gallery/take-a-look-at-the-detroit-clutch-jerseys-for-their-inaugural-season), and side by side in the league's reveal photos below.
+
+<div style="display: flex; justify-content: center; margin: 1.75em 0;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/pwhl__detroit/status/2108210618952249540"></a></blockquote></div>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The black home and white away jerseys, October 8, via <a href="https://x.com/pwhl__detroit" target="_blank" rel="noopener">@pwhl__detroit</a></p>
 
 ## The Name And The Wheel Logo
 
@@ -102,7 +106,8 @@ Replica black home jerseys, including a Hilary Knight version, are on the PWHL's
 
 ## More PWHL And Hockey Jersey Coverage
 
-- Detroit's fellow expansion team: the [Hamilton Havoc jerseys, logo and colors](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27).
+- Detroit's opening-night opponent: the [Vegas Vanguards jerseys, logo and colors](/stories/vegas-vanguards-jerseys-logo-colors-pwhl-2026-27).
+- The other two expansion teams: the [Hamilton Havoc jerseys, logo and colors](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27) and the [San Jose Sea Lions jerseys, logo and colors](/stories/san-jose-sea-lions-jerseys-logo-colors-pwhl-2026-27).
 - Year two in the West: the [Vancouver Goldeneyes' first crested jerseys](/stories/vancouver-goldeneyes-jerseys-logo-pwhl-2026-27) and the [Seattle Torrent's wave "S" jerseys](/stories/seattle-torrent-jerseys-pwhl-2026-27).
 - The PWHL is on Saturday nights in Canada now: the [new Hockey Night in Canada logo](/stories/hockey-night-in-canada-new-logo-pwhl-2026).
 - Detroit's NHL team: the [Red Wings 2026-27 uniform schedule](/stories/red-wings-uniform-schedule-2026-27).
