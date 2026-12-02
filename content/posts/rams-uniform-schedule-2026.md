@@ -3,7 +3,7 @@ topViewsRank: 12
 title: "Rams Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-07-24"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Rams uniform schedule 2026: royal five times, white eight including at home vs. Dallas, plus Classic Sol, Fearsome White and Midnight Mode. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 coverImage: "/images/posts/rams-leaked-alternate-jerseys-2026/rams-five-uniforms-lineup.jpg"
@@ -19,6 +19,8 @@ homepageFeature: true
 The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every one of the 17 games has a jersey. The alternate dates were set in August: the gold **Classic Sol** twice, both in prime time, the royal-and-white **Fearsome White** once on the holiday slate, and the black **Midnight Mode** Rivalries jersey on Christmas Day at Seattle. The September 1 release filled in the other 13: primary royal five times, primary white eight times, and the white count includes one home game, Week 15 against Dallas, where the Rams are wearing white on purpose to make the Cowboys wear navy. Here is the full Rams 2026 uniform schedule, week by week, as the team announced it.
 
 **Update, November 30:** Los Angeles confirmed the gold **Classic Sol** throwback for Week 13 against Kansas City on Thursday, December 3 (8:15 p.m. ET, Prime Video), with a game-week video of players in the **gold jersey and the royal helmet with the yellow horns**, worn with white pants against the Giants in Week 2. It is the second and last Classic Sol date of 2026. [What both teams wear on Thursday night](/stories/chiefs-rams-thursday-night-football-uniforms-2026), and why [both Los Angeles teams wear gold in Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
+
+**Week 13:** the Rams host the Chiefs on Thursday, December 3. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2127447576165453945"></a></blockquote>

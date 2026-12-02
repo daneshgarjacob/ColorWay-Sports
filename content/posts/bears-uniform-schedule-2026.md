@@ -3,7 +3,7 @@ topViewsRank: 1
 title: "Chicago Bears Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-12"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-01"
 excerpt: "The Bears' new Rivalries uniform is out: navy and burnt orange, the 1983 GSH patch, orange pants. They wear it once, on Christmas Day against the Packers."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
@@ -18,6 +18,8 @@ teams: ["chicago-bears"]
 The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it, so they barely touch it. The one date to circle is Christmas Day: the new navy and burnt orange Rivalries uniform against the Packers at Soldier Field. They wear it once. Every Bears game is below, with what they wore, updated after every game.
 
 **Update, November 22:** Week 11 against New Orleans was the standard home set, confirmed from the Bears' own photos from the game: **navy helmet, navy jersey and white pants**. The Saints wore the gold helmet, white jersey and white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
+
+**Week 13:** the Bears host the Jaguars on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Chicago Bears jersey ranked](/stories/bears-jerseys-2026-ranked), worst to best.
 

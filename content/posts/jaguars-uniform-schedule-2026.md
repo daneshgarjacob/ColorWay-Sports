@@ -2,7 +2,7 @@
 title: "Jacksonville Jaguars Jerseys & Uniforms 2026: Full Schedule"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "The Jaguars' 2026 uniform schedule: the new Bold City Rivalries jersey and its date against the Colts, two London home games, and the teal and white sets week by week."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,8 @@ teams: ["jacksonville-jaguars"]
 Jacksonville has named a uniform for exactly one game in 2026, and it is the right one: the brand-new Bold City Rivalries jersey, revealed August 25, against Indianapolis in Week 8. The rest of the schedule is teal at home and white on the road, with the Prowler throwback back for Week 14 against Pittsburgh, the black alternate at Dallas in Week 16, and one genuine oddity in the middle, back-to-back home games played in London. Here is the full Jacksonville Jaguars 2026 uniform schedule: the confirmed date first, then a week-by-week outlook for the teal home set and the white road set.
 
 **Update, November 30: what the Jaguars wore in Week 12.** Jacksonville beat the **Tennessee Titans on Sunday, November 29**, **Jaguars 37, Titans 20**, in the **black helmet, teal jersey and black pants**, the look from the team's [Week 12 Uni Combo post](https://x.com/Jaguars/status/2126347655425171600) on November 27, with the helmet confirmed from the game photos. Tennessee wore the white helmet, white jersey and light blue pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Jaguars play at the Bears on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Jacksonville Jaguars jersey ranked](/stories/jaguars-jerseys-2026-ranked), worst to best.
 

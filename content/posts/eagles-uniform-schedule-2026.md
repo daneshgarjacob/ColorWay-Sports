@@ -2,7 +2,7 @@
 title: "Eagles Uniform Schedule 2026: Kelly Green Games and Every Jersey"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-01"
 excerpt: "Eagles uniform schedule 2026: Kelly Green is Week 9 vs. the Giants and Week 16 vs. the Texans, all-black is Week 15 vs. Seattle. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
 cardStyle: words
@@ -16,6 +16,8 @@ teams: ["philadelphia-eagles"]
 ---
 
 No alternate jersey in the NFL generates the reaction Kelly Green does, and the Eagles know it, which is why they ration it to about three games a year. For 2026 the closet is midnight green at home, white on the road, Kelly Green for a small number of showcase dates, and the black alternate for one. The first Kelly Green date is now official: Week 9 against the Giants on November 8, with New York in its Vintage White throwback. The wordmark got a subtle update this year too. Here is the Eagles 2026 uniform schedule week by week, plus the games the Kelly Greens are most likely to land on.
+
+**Week 13:** the Eagles play at the Cardinals on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Philadelphia Eagles jersey ranked](/stories/eagles-jerseys-2026-ranked), worst to best.
 

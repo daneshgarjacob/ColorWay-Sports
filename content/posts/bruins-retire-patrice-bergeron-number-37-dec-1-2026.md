@@ -3,8 +3,8 @@ title: "Bruins Retire Patrice Bergeron's No. 37 On Dec. 1: Ceremony Time, TV And
 author: "colorway-sports-staff"
 category: NHL
 date: "2026-11-24"
-updatedDate: "2026-11-24"
-excerpt: "The Boston Bruins retire Patrice Bergeron's No. 37 on Tuesday, Dec. 1, 2026, before the Avalanche game at TD Garden. The ceremony starts around 6:10 p.m. ET on NESN, puck drop is 8 p.m. on TNT and NESN, and Andrew Ference hosts. Bergeron becomes the 14th retired number in Bruins history. Here is the full schedule, every Bruins retired number, who wore 37 before him and the sweaters he wore in 20 years."
+updatedDate: "2026-12-01"
+excerpt: "The Boston Bruins retired Patrice Bergeron's No. 37 on Tuesday, Dec. 1, 2026, before the Avalanche game at TD Garden: a round white banner with PATRICE BERGERON across the top and 2003-2023 across the bottom. Boston wore its black home sweater and lost 6-3. Bergeron is the 14th retired number in Bruins history. Here is the full schedule, every Bruins retired number, who wore 37 before him and the sweaters he wore in 20 years."
 gradient: "linear-gradient(135deg, #111111 0%, #2a2a2a 55%, #FFB81C 130%)"
 cardStyle: words
 kicker: "Retired Jerseys"
@@ -15,6 +15,8 @@ teams: ["boston-bruins", "colorado-avalanche"]
 ---
 
 **The Boston Bruins retire Patrice Bergeron's No. 37 on Tuesday, December 1, 2026.** The ceremony is at TD Garden before Boston plays the **Colorado Avalanche**. It starts at about **6:10 p.m. ET** and airs only on **NESN**, with puck drop at **8 p.m.** on NESN and TNT. Bergeron becomes the **14th player in Bruins history with a retired number**, and the second this year after Zdeno Chara's No. 33 went up in January.
+
+**Update, December 1: No. 37 is in the rafters.** Bergeron and his family raised the banner before the game, as the NHL's video of the ceremony shows. It is **round and white with a gold rim**, with **PATRICE BERGERON** in black letters across the top, **2003-2023** across the bottom, and a black **37** on a gold panel in the middle of a black spoked wheel. Bergeron spoke at a podium in front of a giant lit-up gold 37, with guests seated on the ice, a few of them in white Bruins sweaters. The Bruins then wore their **black home sweater with gold trim**, as expected, and the Avalanche wore their road white, both confirmed from the game's highlights. It did not go Boston's way: **Avalanche 6, Bruins 3**, with two goals from Cale Makar. We have not seen the team post a special patch or warmup jersey for the night. Boston's record in every sweater is in [the Bruins' record in every sweater](/stories/bruins-record-in-every-sweater-2026-27).
 
 The Bruins started the countdown on Tuesday morning:
 
@@ -112,11 +114,11 @@ A few things stand out. Boston went **14 years without retiring a number**, betw
 
 No Bruins star wore it before him, which is part of why the number is so clearly his. Hockey-Reference lists 13 Bruins in 37 before him, starting in 1985-86: Dave Pasin, Paul Beraldo, Alain Cote, Moe Lemay, Paul Guay, Lou Crawford, Wes Walz, Ralph Barahona, Dominic Lavoie, Vincent Riendeau, Clayton Beddoes, Mattias Timander and **Lee Goren**, who wore it through 2002-03, the season before Bergeron arrived. None of them wore it for more than three seasons. Bergeron wore it for 19.
 
-## What Goes Up On Dec. 1
+## What Went Up On Dec. 1
 
-The Bruins have not shown the No. 37 banner ahead of time, and we will not guess at its design. It joins the 13 retired numbers already hanging in the TD Garden rafters. Based on the team's release, the night follows the pattern of Chara's ceremony in January: the same host, alumni arriving on a gold carpet, and the banner raised before the game. We will add what the banner looks like, who carried it and what the Bruins wore once it goes up.
+The No. 37 banner joins the 13 retired numbers already hanging in the TD Garden rafters. It is round and white with a gold rim, **PATRICE BERGERON** in black across the top, **2003-2023** across the bottom, and a black **37** on a gold panel inside a black spoked wheel. Bergeron and his family raised it before the game, following the pattern of Chara's ceremony in January, with the same host and alumni arriving on a gold carpet.
 
-On the jersey side, our [Bruins uniform schedule](/stories/bruins-uniform-schedule-2026-27) has Boston **expected in its black home sweater** for the Avalanche game. The team has not confirmed it, and Boston's brown Varsity Sweater is not scheduled for that night.
+On the jersey side, Boston wore its **black home sweater**, as our [Bruins uniform schedule](/stories/bruins-uniform-schedule-2026-27) expected, confirmed from the game's highlights. The Avalanche wore their road white and won 6-3.
 
 ## The Sweaters Bergeron Wore In 20 Years
 

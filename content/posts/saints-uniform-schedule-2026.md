@@ -2,7 +2,7 @@
 title: "Saints Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "Saints uniform schedule 2026: the gold jersey once under the black helmet, white at home twice, the white helmet three times. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,8 @@ teams: ["new-orleans-saints"]
 The Saints published their full 2026 uniform schedule on September 7, and the plan is built on helmets rather than jerseys. The **gold jersey comes out once**, against Cleveland under the black helmet, **white gets two home dates**, black travels to Baltimore, and all three helmets are on the calendar: the gold shell as the base, the white shell three times, the black shell twice. The one thing the team left open is pants, which the captains pick the week of each game. Here is the full New Orleans Saints 2026 uniform schedule, week by week, every game confirmed by the club.
 
 **Update, November 30: what the Saints wore in Week 12.** New Orleans lost at the **Cincinnati Bengals on Sunday, November 29**, **Bengals 19, Saints 9**, in the all-white alternate from the team's [Week 12 uniform post](https://x.com/Saints/status/2126088666284245258) on November 26: **white helmet, white jersey with gold numbers and white pants**, the second of its three dates after Week 6 at the Giants. The Bengals wore the striped orange helmet, black jersey and orange pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Saints host the Packers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** Week 11 at Chicago was the standard road set, confirmed from the Saints' own photos from the game: **gold helmet, white jersey and white pants**. The Bears wore navy over white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 

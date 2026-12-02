@@ -1390,11 +1390,11 @@
     "date": "2026-12-01",
     "matchup": "vs. Duke, 9:30 p.m. ET on ESPN (SEC/ACC Challenge)",
     "status": "Confirmed",
-    "note": "Posted by Florida's men's basketball account on November 29, in a reveal video and a locker room video of players trying the uniform on."
+    "note": "Worn as announced, confirmed from ESPN's game highlights: the royal blue 1994 Final Four throwback with FLORIDA in white outlined in orange and the block F on the shorts. Duke wore white. Final: Duke 74, Florida 63."
    },
    "why": "I really like this blue Florida uniform. It is one of my favorites in college basketball. Blue and orange are great colors together, and they were the original colors of this site.",
    "colorwayGrade": "A",
-   "story": "Florida wears its 1994 Final Four throwback against Duke at the O'Connell Center in Gainesville: a royal blue Jordan jersey with FLORIDA in white letters outlined in orange, white numbers outlined in orange, orange and white trim, white side panels, and blue shorts with the old block F on a white panel. It honors Florida's 1993-94 team, the program's first Final Four team, which lost to Duke 70-65 in the national semifinal in Charlotte.",
+   "story": "Florida wore its 1994 Final Four throwback against Duke at the O'Connell Center in Gainesville: a royal blue Jordan jersey with FLORIDA in white letters outlined in orange, white numbers outlined in orange, orange and white trim, white side panels, and blue shorts with the old block F on a white panel. It honors Florida's 1993-94 team, the program's first Final Four team, which lost to Duke 70-65 in the national semifinal in Charlotte. Duke, in white, won again, 74-63.",
    "scheduleSlug": "florida-basketball-throwback-uniforms-2026",
    "scheduleLabel": "Every detail of Florida's 1994 throwback",
    "related": [
@@ -1408,6 +1408,49 @@
     }
    ],
    "shop": false
+  },
+  "2026-12-02": {
+   "team": "Atlanta Hawks",
+   "teamShort": "Hawks",
+   "league": "NBA",
+   "season": "2026-27",
+   "edition": "Specter Edition (debut)",
+   "jerseyName": "Specter Edition (Black With Blue, Teal and Lime Brushstrokes)",
+   "image": "/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg",
+   "imageAlt": "The Atlanta Hawks Specter Edition jersey: black with bright blue, teal and lime brushstrokes across the front",
+   "imagePosition": "center 45%",
+   "credit": {
+    "text": "NBA",
+    "license": "via NBA"
+   },
+   "tweet": {
+    "url": "https://x.com/ATLHawks/status/2124931927429808335",
+    "label": "The Hawks' official Specter Edition photo"
+   },
+   "worn": {
+    "date": "2026-12-02",
+    "matchup": "vs. Indiana Pacers, 8:00 p.m. ET at State Farm Arena",
+    "status": "Announced",
+    "note": "On the NBA's official game-by-game uniform schedule: the Hawks' first game in the Specter Edition, at home, with the Pacers in their yellow Statement Edition."
+   },
+   "why": "The brightest jersey in the Specter set. Every other team got a black jersey with a little color on it, and Atlanta got actual color.",
+   "whyPlaceholder": true,
+   "colorwayGrade": "A-",
+   "_editorNote": "DRAFT for Jake's OK (added in the Dec 1 night pass). Alternative: Celtics Specter debut vs Hornets (B+). Grade A- is the existing pre-court grade on the site; swap the image for a team game photo after the game.",
+   "story": "The Hawks wear their Nike Specter Edition jersey for the first time against the Pacers at State Farm Arena: a black jersey with bright blue and teal brushstrokes across the front, flashes of lime green low on the jersey, numbers outlined in white and white piping. It is No. 1 of 8 in our Specter ranking. Indiana wears its yellow Statement Edition. The Hawks wear the Specter twice more, on December 23 against the Pistons and December 29 against the Bulls.",
+   "scheduleSlug": "hawks-uniform-schedule-2026-27",
+   "scheduleLabel": "Hawks 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "celtics-hawks-specter-jersey-debut-december-2-2026",
+     "label": "Celtics and Hawks Specter debut Wednesday"
+    },
+    {
+     "slug": "nba-specter-edition-jerseys-ranked",
+     "label": "NBA Specter Edition jerseys, ranked"
+    }
+   ],
+   "shopQuery": "Atlanta Hawks Specter Edition jersey"
   }
  }
 }

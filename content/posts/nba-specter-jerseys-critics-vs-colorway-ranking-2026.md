@@ -2,6 +2,7 @@
 title: "NBA Specter Jerseys: What Critics And Fans Say Vs. Our Ranking (Sports Illustrated's No. 1 Is 0-2)"
 category: "NBA"
 date: "2026-12-01"
+updatedDate: "2026-12-01"
 excerpt: "Sports Illustrated ranked the Kings' Specter jersey No. 1 and the 76ers' last. Another SI writer gave the Warriors his best grade and flunked four teams. Fans were furious about the Lakers. Here is what the critics said about all eight Nike Specter Edition jerseys, where ColorWay agrees, where we think they got it wrong, and what the first five games on the court have shown."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #c8102e 130%)"
 author: "colorway-sports-staff"
@@ -23,7 +24,7 @@ Here is what the critics and fans said, where ColorWay agrees with them, and whe
 - **Which one did the harshest critic like?** The Warriors'. SI's Andy Nesbitt gave it a B, his best grade, and gave four teams an F.
 - **Which one made fans angriest?** The Lakers'. Fan reaction on social media was loud enough that several outlets wrote stories about it.
 - **Where does ColorWay disagree most?** The Kings, the Hawks and the Knicks. Our full ranking and grades are in the box below: Hawks first (A-), Lakers last (C).
-- **How have the jerseys done on the court?** 1-4 through November 30. The Kings, SI's No. 1, are 0-2 in theirs.
+- **How have the jerseys done on the court?** 2-5 through December 1. The Kings, SI's No. 1, are 0-2 in theirs. The 76ers, SI's last, won their debut.
 
 ## What The Critics Said
 
@@ -47,8 +48,8 @@ That is the fan side in one sentence. The reaction was loudest about the Lakers,
 <p style="margin: 8px 0;"><strong>Celtics (black and glowing green):</strong> SI ranking No. 2. SI grade F. <strong>ColorWay No. 2, B+.</strong> Debuts December 2.</p>
 <p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 3, B+.</strong> 0-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Pistons (black, red-orange-yellow flames):</strong> SI ranking No. 3. SI grade D+. <strong>ColorWay No. 4, B.</strong> 0-1 on court.</p>
-<p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 5, B.</strong> Debuts December 1.</p>
-<p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 6, B.</strong> 1-0 on court.</p>
+<p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 5, B.</strong> 1-0 on court.</p>
+<p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 6, B.</strong> 1-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Kings (black, purple glow):</strong> SI ranking No. 1. SI grade F. <strong>ColorWay No. 7, B-.</strong> 0-2 on court.</p>
 <p style="margin: 8px 0;"><strong>Lakers (black, purple streaks, gold trim):</strong> SI ranking No. 7. SI grade D-. <strong>ColorWay No. 8, C.</strong> Debuts December 14.</p>
 <p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>, which follows our letter grades. We gave the Pistons an A from the official photos and lowered it to a B after seeing it on court. Records through November 30, from our game-by-game log.</p>
@@ -78,7 +79,7 @@ Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We giv
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Warriors' official Specter photo, via <a href="https://x.com/warriors" target="_blank" rel="noopener">@warriors</a></p>
 
-But the blue only runs down one side. From one angle a Warriors player is in blue and black. From the other he is in a plain black jersey. It is the Warriors' third black jersey this season, for a team with one of the best blue and gold sets in the league. Yes, through November 30 it is the only Specter jersey with a win, 105-103 over the Clippers at the buzzer. A buzzer-beater does not finish a graphic, and a jersey that is only finished on one side is not the best in the set.
+But the blue only runs down one side. From one angle a Warriors player is in blue and black. From the other he is in a plain black jersey. It is the Warriors' third black jersey this season, for a team with one of the best blue and gold sets in the league. Yes, it won its debut, 105-103 over the Clippers at the buzzer, though it lost its second game, 114-110 to the Jazz on December 1. A buzzer-beater does not finish a graphic, and a jersey that is only finished on one side is not the best in the set.
 
 ### Atlanta Hawks: The Brightest Jersey Got The Worst Grades
 
@@ -100,7 +101,7 @@ Dierberger ranked the 76ers last and Nesbitt gave them an F. The stars down the 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 76ers' official Specter photos, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
 
-The critics have a point about the middle of the jersey, which is plain black on a team with red, white and royal blue to work with. That makes it a middle-of-the-pack jersey, a B and No. 5 in our ranking, not the worst of eight. The 76ers wear it for the first time on Tuesday, December 1, against the Grizzlies.
+The critics have a point about the middle of the jersey, which is plain black on a team with red, white and royal blue to work with. That makes it a middle-of-the-pack jersey, a B and No. 5 in our ranking, not the worst of eight. The 76ers wore it for the first time on Tuesday, December 1, and beat the Grizzlies 103-97.
 
 ### New York Knicks: Better Than The Critics Said
 
@@ -174,15 +175,15 @@ No. The Lakers are the last of the eight to wear it, starting Monday, December 1
 
 **What is the record in Specter Edition jerseys?**
 
-1-4 through November 30. The Warriors won 105-103 over the Clippers. The Knicks and Pistons lost their only games, and the Kings lost both of theirs.
+2-5 through December 1. The Warriors are 1-1, after a 105-103 win over the Clippers and a 114-110 loss to the Jazz. The 76ers won their debut 103-97 over the Grizzlies. The Knicks and Pistons lost their only games, and the Kings lost both of theirs.
 
 **Which Specter jersey looked best on the court?**
 
-By our grades, the Knicks', a B+. The Pistons' flames were the easiest Specter graphic to read on a wide broadcast shot, but on TV the numbers and the logo look dull, so we grade them a B. Four teams had worn theirs through November 30.
+By our grades, the Knicks', a B+. The Pistons' flames were the easiest Specter graphic to read on a wide broadcast shot, but on TV the numbers and the logo look dull, so we grade them a B. Five teams had worn theirs through December 1.
 
 **Which Specter jerseys have not been worn yet?**
 
-Through November 30: the 76ers (debut December 1), Celtics and Hawks (both December 2) and Lakers (December 14).
+Through December 1: the Celtics and Hawks (both debut December 2) and the Lakers (December 14).
 
 **Why are all the Specter jerseys black?**
 

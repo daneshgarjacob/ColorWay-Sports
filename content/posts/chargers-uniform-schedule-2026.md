@@ -2,7 +2,7 @@
 title: "Chargers Uniform & Jersey Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Chargers uniform schedule 2026: every jersey and pants combo for all 17 games, from powder blue at home to the Super Chargers navy nights. Week by week."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,8 @@ teams: ["los-angeles-chargers"]
 The Chargers did the thing we wish every team would do: on September 1 they published the entire 2026 uniform schedule, jersey and pants, for all 17 games. No projections needed anymore. Powder blue gets five of the eight home dates, the white road set covers eight of the nine away games, and the four alternate games we already knew about hold their spots: three all-navy Super Chargers nights at SoFi and the gold Charger Power trip to Tampa. Even the pants are locked in, and the pants are where this schedule gets interesting, because Los Angeles runs three different pant colors under each of its base jerseys. Here is the full Los Angeles Chargers 2026 uniform schedule, week by week, combo by combo.
 
 **Update, November 30: what the Chargers wore in Week 12.** Los Angeles hosted the **New England Patriots on Sunday, November 29** and lost, **Patriots 35, Chargers 10**. The Chargers wore the all-navy Super Chargers set, **navy helmet, navy jersey and navy pants**, its second of three dates, as the team's [Week 12 Threads post](https://x.com/chargers/status/2126481449385635966) on November 27, "Navy Alternate Uniforms vs Patriots," said. The Patriots wore the silver helmet, white jersey and navy pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Chargers play at the Buccaneers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** the helmet is the **white helmet**, shown with the powder blue jersey in the Chargers' locker room photos on Sunday ("serving powders"), so Week 11 against the Jets was white helmet, powder blue jersey and powder blue pants, and ESPN's game photos confirm it. **Final: Jets 27, Chargers 24.**
 

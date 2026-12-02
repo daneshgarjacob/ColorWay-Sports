@@ -2,8 +2,8 @@
 title: "Pistons Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
-excerpt: "The Pistons uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-02"
+excerpt: "The Pistons uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D42BA 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["detroit-pistons"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 1.** The Pistons wore the white Association Edition jersey in their last game, a 112-99 win over the Nuggets on Monday, November 30. Next is Wednesday, December 2 at home against the Grizzlies, in the royal blue Icon Edition jersey, with the Grizzlies in the white Association Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 2.** The Pistons wore the white Association Edition jersey in their last game, a 112-99 win over the Nuggets on Monday, November 30. Next is Wednesday, December 2 at home against the Grizzlies, in the royal blue Icon Edition jersey, with the Grizzlies in the white Association Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

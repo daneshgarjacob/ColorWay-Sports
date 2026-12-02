@@ -2,7 +2,7 @@
 title: "Nets Uniform Schedule 2026-27: Every Jersey for All 82 Games, Including 17 Classic Nights"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Nets uniform schedule for 2026-27: what they wore last game, what they wear next, and the jersey for every game: 22 Association, 18 Statement, 17 Classic, 14 Icon, 11 City."
 gradient: "linear-gradient(135deg, #000000 0%, #FFFFFF 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["brooklyn-nets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 1.** The Nets wore the white Association Edition jersey in their last game, a 109-101 loss to the Thunder on Monday, November 30. Next is Wednesday, December 2 at the Thunder, in the black Statement Edition jersey with NETS, with the Thunder in the orange Statement Edition jersey.
+**Updated Wednesday, December 2.** The Nets wore the white Association Edition jersey in their last game, a 109-101 loss to the Thunder on Monday, November 30. Next is Wednesday, December 2 at the Thunder, in the black Statement Edition jersey with NETS, with the Thunder in the orange Statement Edition jersey.
 
 **Season so far:** 20 games played, 5-15. They have worn the Statement Edition six times, the Classic Edition six times, the Association Edition four times and the Icon Edition four times, every game as scheduled. For the full season the Association Edition is scheduled most, 22 games. The next special night is **Friday, December 18 vs the Magic**: the white Classic Edition jersey with red Nets script, the first of 11 Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->

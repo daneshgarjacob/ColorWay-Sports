@@ -3,7 +3,7 @@ topViewsRank: 8
 title: "Texans Uniform & Jersey Schedule 2026: Battle Red Dates"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "Texans uniform schedule 2026, week by week: next is Week 13 at Pittsburgh on Sunday night, Dec. 6, white expected. Last game, the navy helmet, Deep Steel Blue jersey and navy pants beat the Ravens 26-23 in overtime on Nov. 29. Every game with what Houston wore and the result, the 5-6 record by uniform, Battle Red, the white-helmet HOUSTON/US Rivalries uniform and Week 13 at Pittsburgh on Sunday night."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["houston-texans"]
 ---
 
 **Final, November 29:** Week 12 against Baltimore, November 29, worn: the navy helmet, Deep Steel Blue jersey and navy pants, as the team announced on November 26 and as its game photos show. The Ravens wore the black helmet, white jersey and black pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC.
+
+**Week 13:** the Texans play at the Steelers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **The Texans wore the navy helmet, Deep Steel Blue jersey and navy pants against the Baltimore Ravens on Sunday, November 29** (NRG Stadium), as Houston posted in its "Deep Steel Sunday" Week 12 Threads graphic on Thanksgiving morning, with the 25th season patch on the chest, and won 26-23 in overtime. It was the first time this season Houston paired the navy jersey with navy pants, and it was the team's Salute to Service home game. Baltimore wore what it announced: the black helmet, white jersey, black pants and black socks, from the Ravens' [Gameday Threads post](https://x.com/Ravens/status/2125620726757744683) on November 25, so it was navy against white and black. **Next: Week 13 at the Pittsburgh Steelers on Sunday Night Football, December 6, 8:20 p.m. ET on NBC.** Houston has not posted that uniform yet; we expect **white**, because Pittsburgh hosts in color (our [Steelers schedule](/stories/steelers-uniform-schedule-2026) has the 1933 throwback that night, our projection, not a team announcement), and we will confirm it here when the Texans post their game-week look. The week before, Week 11 against the Colts, Houston debuted the white-helmet HOUSTON/US Rivalries uniform and won 26-3.
 

@@ -3,7 +3,7 @@ title: "Cleveland Browns Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Browns have worn the all-brown Alpha Dawg three times in 2026 and are 2-1 in it. Next is Cincinnati at home on December 6. Here is the full 2026 jersey schedule, week by week."
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -17,6 +17,8 @@ teams: ["cleveland-browns"]
 **The Browns have worn Alpha Dawg three times in 2026 and are 2-1 in it:** the all-brown look, with the brown helmet and its orange center stripes, the brown jersey with orange numbers, brown pants and brown socks. They beat Pittsburgh 27-24 on Thursday night in Week 4, beat Houston 27-24 in Week 10, and lost 16-13 to Las Vegas on Sunday Night Football in Week 12, a game the team never announced it for. The league caps alternate helmets at three games a season, so we expect the orange helmet and brown jersey for the rest of the home schedule, starting with Cincinnati in Week 13 on December 6. Cleveland has not published a 2026 uniform schedule, so the rest of this page is the week-by-week grid with our calls, plus the rest of the closet and where it fits.
 
 **Update, October 22: a new road combo for Week 7.** At Tennessee on Sunday, October 25 (1:00 p.m. ET, CBS), the Browns wear the **orange helmet, white jersey and brown pants**, which the team calls a new road combo. It is the first time Cleveland has worn white over brown in a regular-season game since January 7, 2024: [when the Browns last wore brown pants with white jerseys](/stories/browns-brown-pants-white-jerseys-week-7-2026). Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
+
+**Week 13:** the Browns host the Bengals on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Browns/status/2113329545596359104"></a></blockquote>

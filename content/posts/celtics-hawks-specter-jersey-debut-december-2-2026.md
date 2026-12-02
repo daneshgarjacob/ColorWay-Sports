@@ -2,7 +2,8 @@
 title: "Celtics And Hawks Specter Jersey Debut Wednesday: What They Look Like, Game Times And Every Specter Date Left"
 category: "NBA"
 date: "2026-12-01"
-excerpt: "The Celtics and Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2: Boston in black and glowing green against the Hornets in teal, Atlanta in black with blue, teal and lime streaks against the Pacers in yellow. Tip times, what each jersey looks like, how the first five Specter games went (1-4) and every Specter date left for all eight teams."
+updatedDate: "2026-12-01"
+excerpt: "The Celtics and Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2: Boston in black and glowing green against the Hornets in teal, Atlanta in black with blue, teal and lime streaks against the Pacers in yellow. Tip times, what each jersey looks like, how the first seven Specter games went (2-5) and every Specter date left for all eight teams."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0b3b22 55%, #1f8fd6 130%)"
 author: "colorway-sports-staff"
 cardStyle: words
@@ -12,18 +13,18 @@ league: "nba"
 teams: ["boston-celtics", "atlanta-hawks", "charlotte-hornets", "indiana-pacers", "los-angeles-lakers", "philadelphia-76ers", "golden-state-warriors", "detroit-pistons", "new-york-knicks", "sacramento-kings"]
 ---
 
-**The Boston Celtics and Atlanta Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2, both at home.** The Celtics host the Charlotte Hornets at TD Garden at 7:30 p.m. ET, and the Hawks host the Indiana Pacers at State Farm Arena at 8:00 p.m. ET. They will be the sixth and seventh teams to wear the Specter. That leaves only the Lakers, who wait until December 14.
+**The Boston Celtics and Atlanta Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2, both at home.** The Celtics host the Charlotte Hornets at TD Garden at 7:30 p.m. ET, and the Hawks host the Indiana Pacers at State Farm Arena at 8:00 p.m. ET. They will be the sixth and seventh teams to wear the Specter, after the 76ers debuted theirs on Tuesday. That leaves only the Lakers, who wait until December 14.
 
-So far the Specter has not been a winning jersey. Teams are **1-4** in it through Monday, November 30, and the only win was the Warriors' buzzer-beater over the Clippers. We log what every NBA team wears in every game and match it to the final score, so that record comes straight from our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).
+So far the Specter has not been a winning jersey. Teams are **2-5** in it through Tuesday, December 1. The wins are the Warriors' buzzer-beater over the Clippers on November 29 and the 76ers' 103-97 debut win over the Grizzlies on December 1. We log what every NBA team wears in every game and match it to the final score, so that record comes straight from our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).
 
 ## Quick Answers
 
 - **When do the Celtics wear the Specter jersey for the first time?** Wednesday, December 2, at home against the Hornets, 7:30 p.m. ET.
-- **When do the Hawks wear it for the first time?** Wednesday, December 2, at home against the Pacers, 8:00 p.m. ET. It is the second night of a back-to-back for Atlanta, which plays at Miami on Tuesday.
+- **When do the Hawks wear it for the first time?** Wednesday, December 2, at home against the Pacers, 8:00 p.m. ET. It is the second night of a back-to-back for Atlanta, which lost 105-100 at Miami on Tuesday, in white.
 - **What does the Celtics Specter look like?** A dark base, close to black at the top, with a big glowing Celtics green sweep across the front, dark numbers outlined in white and white piping.
 - **What does the Hawks Specter look like?** Black with bright blue and teal streaks across the front, flashes of lime green low on the jersey, numbers outlined in white and white piping.
 - **What do the opponents wear?** The Hornets wear their teal Icon Edition with white pinstripes. The Pacers wear their yellow Statement Edition with navy pinstripes.
-- **How have teams done in the Specter so far?** 1-4. The Warriors won. The Knicks, Pistons and Kings lost, and the Kings lost twice.
+- **How have teams done in the Specter so far?** 2-5. The Warriors are 1-1 and the 76ers 1-0. The Knicks and Pistons lost their debuts, and the Kings lost twice.
 - **Who is left after Wednesday?** Only the Lakers, on December 14 against the Pelicans.
 
 ## Boston Celtics: Black And Glowing Green Vs. The Hornets
@@ -52,7 +53,7 @@ So far the Specter has not been a winning jersey. Teams are **1-4** in it throug
 
 ## Atlanta Hawks: Black With Blue, Teal And Lime Streaks Vs. The Pacers
 
-**Wednesday, December 2, 8:00 p.m. ET, State Farm Arena.** Hawks (13-6 going into Tuesday's game at Miami) vs. Pacers (6-14).
+**Wednesday, December 2, 8:00 p.m. ET, State Farm Arena.** Hawks (13-7) vs. Pacers (7-14).
 
 **What it looks like:** a **black** jersey with **bright blue and teal streaks** running across the whole front, like brushstrokes, and **flashes of lime green** low on the jersey. The numbers are **black with a white outline**, a small **ATLANTA** wordmark sits in a box under the Nike logo, and **white piping** runs around the neck, the arm holes and in a curve across the chest. It is the most colorful jersey of the eight, and the blue, teal and lime are not the Hawks' usual red.
 
@@ -70,22 +71,24 @@ So far the Specter has not been a winning jersey. Teams are **1-4** in it throug
 
 **What we are watching:** the Hawks' streaks are bright, which is exactly what worked for the Pistons' flames on night one. The risk is the other direction: the Knicks' stripes blurred into one dark blue on TV, and Atlanta's streaks use a similar spray texture. If they hold their color on a wide shot, this could be the best-looking Specter yet.
 
-**Hawks in each jersey this season:** 7-3 in white, 4-2 in their black Statement and 2-1 in red, through November 30. They wore white when they beat the Knicks, 132-108, in the Knicks' Specter debut on November 29. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27), and every record by jersey is on [the Hawks uniform records page](/uniform-records/atlanta-hawks).
+**Hawks in each jersey this season:** 7-4 in white, 4-2 in their black Statement and 2-1 in red, through December 1, after the 105-100 loss at Miami in white. They wore white when they beat the Knicks, 132-108, in the Knicks' Specter debut on November 29. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27), and every record by jersey is on [the Hawks uniform records page](/uniform-records/atlanta-hawks).
 
 **Hawks Specter nights:** December 2 vs. the Pacers, December 23 vs. the Pistons and December 29 vs. the Bulls, all at State Farm Arena.
 
-## How The First Five Specter Games Went
+## How The First Seven Specter Games Went
 
-Five Specter games have been played, all at home, and every opponent wore its white Association Edition. Teams are **1-4**.
+Seven Specter games have been played, all at home, and every opponent wore its white Association Edition. Teams are **2-5**.
 
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition Results So Far</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Sun, Nov 29: Warriors 105, Clippers 103.</strong> The only Specter win through November 30, on a Gui Santos layup at the buzzer.</p>
+<p style="margin: 8px 0;"><strong>Sun, Nov 29: Warriors 105, Clippers 103.</strong> The first Specter win, on a Gui Santos layup at the buzzer.</p>
 <p style="margin: 8px 0;"><strong>Sun, Nov 29: Hawks 132, Knicks 108.</strong> Knicks' debut, at Madison Square Garden.</p>
 <p style="margin: 8px 0;"><strong>Sun, Nov 29: Magic 108, Pistons 101.</strong> Pistons' debut.</p>
 <p style="margin: 8px 0;"><strong>Sun, Nov 29: Timberwolves 116, Kings 98.</strong> Kings' debut.</p>
 <p style="margin: 8px 0;"><strong>Mon, Nov 30: Pelicans 113, Kings 105.</strong> The Kings' second Specter night. They are 0-2 in it.</p>
+<p style="margin: 8px 0;"><strong>Tue, Dec 1: 76ers 103, Grizzlies 97.</strong> 76ers' debut, closing on a 15-2 run.</p>
+<p style="margin: 8px 0;"><strong>Tue, Dec 1: Jazz 114, Warriors 110.</strong> The Warriors' second Specter night. They are 1-1 in it.</p>
 </div>
 </div>
 
@@ -117,7 +120,9 @@ Five Specter games have been played, all at home, and every opponent wore its wh
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Kings' Specter in the game, via <a href="https://x.com/SacramentoKings" target="_blank" rel="noopener">@SacramentoKings</a></p>
 
-The full breakdown of all four debuts is in [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026). On Tuesday night the 76ers debut their black jersey with red stars against the Grizzlies, and the Warriors wear theirs for the second time against the Jazz. Both results go into our tracker the morning after.
+**76ers: black with red stars down the sides.** In the December 1 game highlights the red stars showed clearly on the sides and down the shorts, while the middle of the jersey read as plain black.
+
+The full breakdown of all five debuts is in [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 ## Every Specter Date Left, All 8 Teams
 
@@ -151,9 +156,9 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 - **Celtics:** December 2, 14 and 20.
 - **Hawks:** December 2, 23 and 29.
 - **Lakers:** December 14, 21 and 23. They have not worn it yet.
-- **76ers:** December 12 and 17, after Tuesday's debut.
+- **76ers:** December 12 and 17, after a 103-97 debut win on December 1.
 - **Pistons:** December 14 and 18.
-- **Warriors:** December 22, after Tuesday's second wear.
+- **Warriors:** December 22, their third and last, after a 114-110 loss to the Jazz in their second.
 - **Knicks:** December 23 and 27.
 - **Kings:** December 23, their third and last.
 
@@ -199,7 +204,7 @@ No. The Lakers are the last of the eight teams to wear it. Their first Specter g
 
 **What is the record in Specter Edition jerseys?**
 
-1-4 through November 30. The Warriors beat the Clippers 105-103. The Knicks, Pistons and Kings lost their debuts, and the Kings also lost their second Specter game, 113-105 to the Pelicans.
+2-5 through December 1. The Warriors beat the Clippers 105-103 and the 76ers beat the Grizzlies 103-97. The Knicks, Pistons and Kings lost their debuts, the Kings also lost their second Specter game, 113-105 to the Pelicans, and the Warriors lost their second, 114-110 to the Jazz.
 
 **Do the Celtics and Hawks ever wear the Specter against each other?**
 

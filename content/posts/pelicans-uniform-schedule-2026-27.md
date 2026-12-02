@@ -2,8 +2,8 @@
 title: "Pelicans Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
-excerpt: "The Pelicans uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-02"
+excerpt: "The Pelicans uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #0C2340 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["new-orleans-pelicans"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 1.** The Pelicans wore the white Association Edition jersey in their last game, a 113-105 win at the Kings on Monday, November 30. Next is Wednesday, December 2 at home against the Lakers, in the red Crescent City Statement Edition jersey, with the Lakers in the gold Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 2.** The Pelicans wore the white Association Edition jersey in their last game, a 113-105 win at the Kings on Monday, November 30. Next is Wednesday, December 2 at home against the Lakers, in the red Crescent City Statement Edition jersey, with the Lakers in the gold Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

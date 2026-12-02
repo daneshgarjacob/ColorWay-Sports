@@ -2,7 +2,7 @@
 title: "Dallas Cowboys Uniform Schedule 2026: What Jersey They Are Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-01"
 excerpt: "Dallas Cowboys jersey schedule 2026: white ten times, navy three, the all-white Color Rush three, plus the Thanksgiving Classic vs. Philadelphia. Week by week."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
 cardStyle: words
@@ -18,6 +18,8 @@ teams: ["dallas-cowboys"]
 The Cowboys published their full 2026 uniform schedule on Wednesday, September 2, and it confirms the thing this page has argued from the start: Dallas is a white-jersey team. **White goes ten times**, at home by choice and on the road because the host almost always picks dark and leaves the visitor in white. The **navy primary gets three road dates**, each one a trip to a host that wears white at home. The **all-white Color Rush goes three times**, including a Monday night in Philadelphia. And the **Thanksgiving Classic is official**, Week 12 against the Eagles on November 26. Here is the whole schedule, game by game, with the seven dates that are not plain white marked.
 
 **Update, November 22:** Week 11 against Tennessee was the white jersey as published, confirmed from the Cowboys' own photos from the game: **silver star helmet, white jersey and silver-green pants**. The Titans wore light blue over light blue. **Final: Cowboys 51, Titans 30.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
+
+**Week 13:** the Cowboys play at the Seahawks on Monday, December 7. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Dallas Cowboys jersey ranked](/stories/cowboys-jerseys-2026-ranked), worst to best.
 

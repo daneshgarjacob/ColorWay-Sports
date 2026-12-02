@@ -2,7 +2,7 @@
 title: "49ers Uniform & Jersey Schedule 2026: 1994 Throwback Dates"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "49ers uniform schedule 2026: the 1994 throwbacks come out three times, and the all-black Rivalries uniform returns Week 14 vs. the Rams. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ teams: ["san-francisco-49ers"]
 ---
 
 The 49ers released their 2026 uniform schedule, and it is a tale of two alternates: the look everybody loves and the look nobody asked for. San Francisco will break out its gorgeous 1994 throwbacks three separate times, and it will also bring back the all-black Rivalries uniform that has divided the fan base since the day it dropped. Here is every special look on the calendar and what we make of each.
+
+**Week 13:** the 49ers play at the Giants on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every San Francisco 49ers jersey ranked](/stories/49ers-jerseys-2026-ranked), worst to best.
 

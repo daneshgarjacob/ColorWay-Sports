@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "teams": {
     "duke": {
       "key": "duke",
@@ -244,7 +244,13 @@
           "city": "Gainesville, FL",
           "tv": "ESPN",
           "event": "SEC/ACC Men's Challenge",
-          "worn": null
+          "final": {
+            "us": 74,
+            "them": 63
+          },
+          "worn": "white",
+          "source": "ESPN game highlights",
+          "opponentWore": "Florida wore its royal blue 1994 Final Four throwback"
         },
         {
           "espnId": "401909569",

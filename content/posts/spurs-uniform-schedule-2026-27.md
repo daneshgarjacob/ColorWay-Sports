@@ -2,8 +2,8 @@
 title: "Spurs Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
-excerpt: "The Spurs uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-02"
+excerpt: "The Spurs uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #C4CED4 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["san-antonio-spurs"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 1.** The Spurs wore the black Icon Edition jersey in their last game, a 132-125 loss at the Bucks on Monday, November 30. Next is Wednesday, December 2 at home against the Raptors, in the white Association Edition jersey, with the Raptors in the black Statement Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 2.** The Spurs wore the black Icon Edition jersey in their last game, a 132-125 loss at the Bucks on Monday, November 30. Next is Wednesday, December 2 at home against the Raptors, in the white Association Edition jersey, with the Raptors in the black Statement Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

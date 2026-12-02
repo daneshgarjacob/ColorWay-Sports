@@ -2,7 +2,7 @@
 title: "Kansas City Chiefs Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-01"
 excerpt: "The Chiefs 2026 uniform schedule: red at home, white on the road except red at Miami, no new alternate, and the one combination that passes for variety."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 cardStyle: words
@@ -15,6 +15,8 @@ teams: ["kansas-city-chiefs"]
 While Buffalo was unveiling a gray alternate and a new blue helmet, and the Bears and Packers were being fitted for brand-new Rivalries uniforms, the Kansas City Chiefs announced nothing at all. That is not an oversight. The Chiefs are the most conservative uniform team in the league, and going into 2026 they have no new alternate, no throwback, and no announced plans for either. What they have is red for home, white for the road, and one combination that passes for variety. Here is the full Chiefs 2026 uniform schedule week by week.
 
 **Update, November 22:** Week 11 against Arizona was red over white, confirmed from the Chiefs' own photos from the game: **red helmet, red jersey and white pants**. The Cardinals wore all white. **Final: Chiefs 34, Cardinals 7.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
+
+**Week 13:** the Chiefs play at the Rams on Thursday, December 3. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Kansas City Chiefs jersey ranked](/stories/chiefs-jerseys-2026-ranked), worst to best.
 

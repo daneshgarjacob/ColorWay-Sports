@@ -1,9 +1,9 @@
 ---
-title: "NBA Specter Edition Jerseys On The Court: How The Knicks, Pistons, Warriors And Kings Looked In Their First Games"
+title: "NBA Specter Edition Jerseys On The Court: How The Knicks, Pistons, Warriors, Kings And 76ers Looked In Their First Games"
 category: "NBA"
 date: "2026-11-30"
 updatedDate: "2026-12-01"
-excerpt: "Four NBA teams wore their Nike Specter Edition jerseys for the first time on Sunday, November 29: the Knicks, Pistons, Warriors and Kings. Only the Warriors won. What each jersey looks like by color, the final scores, what every opponent wore, how each one read on the floor, our grades, and the dated list of who wears theirs next."
+excerpt: "Five NBA teams have now worn their Nike Specter Edition jerseys: the Knicks, Pistons, Warriors and Kings on November 29, and the 76ers on December 1, a 103-97 win over the Grizzlies. Teams are 2-5 in them. What each jersey looks like by color, the final scores, what every opponent wore, how each one read on the floor, our grades, and the dated list of who wears theirs next."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
 cardStyle: words
@@ -13,17 +13,17 @@ league: "nba"
 teams: ["new-york-knicks", "detroit-pistons", "golden-state-warriors", "sacramento-kings", "philadelphia-76ers", "boston-celtics", "atlanta-hawks", "los-angeles-lakers"]
 ---
 
-**Four of the eight NBA Specter Edition jerseys have now been worn in a game.** On Sunday, November 29, the Knicks, Pistons, Warriors and Kings all wore theirs for the first time, each at home, and every opponent wore its white Association Edition. Only one of the four won: the Warriors beat the Clippers 105-103 on a Gui Santos layup at the buzzer. The Hawks beat the Knicks 132-108, the Magic beat the Pistons 108-101 and the Timberwolves beat the Kings 116-98. Every jersey below is confirmed from the team's own game posts and ESPN's game highlights.
+**Five of the eight NBA Specter Edition jerseys have now been worn in a game, and teams are 2-5 in them through December 1.** The 76ers debuted their black jersey with red stars on Tuesday, December 1, and beat the Grizzlies 103-97. The same night, the Warriors wore theirs for the second time and lost 114-110 to the Jazz. On Sunday, November 29, the Knicks, Pistons, Warriors and Kings all wore theirs for the first time, each at home, and every opponent wore its white Association Edition. Only one of the four won: the Warriors beat the Clippers 105-103 on a Gui Santos layup at the buzzer. The Hawks beat the Knicks 132-108, the Magic beat the Pistons 108-101 and the Timberwolves beat the Kings 116-98. Every jersey below is confirmed from the team's own game posts and ESPN's game highlights.
 
 On the floor, the Pistons' flames were the easiest graphic to read, though the numbers and the logo looked dull on TV. The Warriors' one-sided blue streaks looked better moving than they did in the photos, the Knicks' blue and black stripes blurred into one dark blue on TV, and the Kings' purple glow mostly disappeared into the black.
 
 ## Quick Answers
 
-- **Which teams have worn the Specter Edition?** The Knicks, Pistons, Warriors and Kings, all on November 29. The Kings wore theirs again on Monday, November 30, a 113-105 loss to the Pelicans.
-- **Who won in the Specter jersey?** Only the Warriors, 105-103 over the Clippers. The other three lost.
+- **Which teams have worn the Specter Edition?** The Knicks, Pistons, Warriors and Kings, all on November 29, and the 76ers on December 1. The Kings wore theirs again on November 30, a 113-105 loss to the Pelicans, and the Warriors wore theirs again on December 1, a 114-110 loss to the Jazz.
+- **Who won in the Specter jersey?** The Warriors, 105-103 over the Clippers on November 29, and the 76ers, 103-97 over the Grizzlies on December 1. Teams are 2-5 in it.
 - **Which one looked best on the court?** The Knicks' and the Pistons' were the closest. The Pistons' red, orange and yellow flames were the easiest Specter graphic to read on a wide shot, but the numbers and the logo look dull on TV. The Knicks' orange trim kept their dark stripes looking like the Knicks.
-- **Who debuts next?** The 76ers tonight, Tuesday, December 1 vs the Grizzlies, then the Celtics and Hawks on Wednesday, December 2. The Lakers are last, on December 14.
-- **Our grades:** Knicks B+, Pistons B (an A from the official photos, lowered after seeing it on court), Warriors B, Kings B-. The full order of all eight is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked): Hawks, Celtics, Knicks, Pistons, 76ers, Warriors, Kings, Lakers.
+- **Who debuts next?** The Celtics and Hawks on Wednesday, December 2. The Lakers are last, on December 14.
+- **Our grades:** Knicks B+, Pistons B (an A from the official photos, lowered after seeing it on court), 76ers B, Warriors B, Kings B-. The full order of all eight is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked): Hawks, Celtics, Knicks, Pistons, 76ers, Warriors, Kings, Lakers.
 
 ## Every Specter Edition Game So Far
 
@@ -34,6 +34,15 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 <p style="margin: 8px 0;"><strong>Pistons vs Magic, Little Caesars Arena.</strong> Final: Magic 108, Pistons 101. Magic in their white pinstripe Association Edition. Grade: B.</p>
 <p style="margin: 8px 0;"><strong>Warriors vs Clippers, Chase Center.</strong> Final: Warriors 105, Clippers 103. Clippers in their white Association Edition. Grade: B.</p>
 <p style="margin: 8px 0;"><strong>Kings vs Timberwolves, Golden 1 Center.</strong> Final: Timberwolves 116, Kings 98. Timberwolves in their white Association Edition. Grade: B-.</p>
+</div>
+</div>
+
+<div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
+<div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Since Then</div>
+<div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
+<p style="margin: 8px 0;"><strong>Mon, Nov 30: Kings vs Pelicans.</strong> Final: Pelicans 113, Kings 105. The Kings' second Specter night. Pelicans in white.</p>
+<p style="margin: 8px 0;"><strong>Tue, Dec 1: 76ers vs Grizzlies.</strong> Final: 76ers 103, Grizzlies 97. <strong>76ers' debut.</strong> Grizzlies in white. Grade: B.</p>
+<p style="margin: 8px 0;"><strong>Tue, Dec 1: Warriors vs Jazz.</strong> Final: Jazz 114, Warriors 110. The Warriors' second Specter night. Jazz in white.</p>
 </div>
 </div>
 
@@ -74,7 +83,7 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Our grade: B.** Same as before. The blue looks good, the half-and-half layout does not, and it is the Warriors' third black jersey this season. It is No. 6 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked). Our full breakdown is in [the Warriors Specter Edition jersey](/stories/warriors-specter-edition-jersey-2026-27).
 
-**Next Warriors Specter nights:** Tuesday, December 1 vs the Jazz and December 22 vs the Mavericks, both at Chase Center. Every Warriors game is in our [Warriors uniform schedule](/stories/warriors-uniform-schedule-2026-27).
+**Second night, Tuesday, December 1:** the Warriors wore the Specter again at home against the Jazz, who wore their white Association Edition and won 114-110, confirmed from ESPN's game highlights. Ace Bailey scored 26 for Utah, and Yaxel Lendeborg had 22 for Golden State. That makes the Warriors 1-1 in it. **Next Warriors Specter night:** December 22 vs the Mavericks at Chase Center. Every Warriors game is in our [Warriors uniform schedule](/stories/warriors-uniform-schedule-2026-27).
 
 ## New York Knicks: Royal Blue And Black Stripes
 
@@ -115,6 +124,23 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Second night, Monday, November 30:** the Kings wore the Specter again at home against the Pelicans, who wore their white Association Edition and won 113-105, confirmed from ESPN's game highlights. That makes the Kings 0-2 in it. **Next Kings Specter night:** December 23 vs the Mavericks at Golden 1 Center. Every Kings game is in our [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
 
+## Philadelphia 76ers: Red Stars On Black
+
+**Final: 76ers 103, Grizzlies 97.** Philadelphia closed the game on a 15-2 run. Tyrese Maxey scored 29, LeBron James added 20, and Joel Embiid had 14 points and 11 rebounds. Cedric Coward led Memphis with 24.
+
+**What it looks like:** a **black** jersey with **red star outlines** running down both sides, **black numbers outlined in gold**, a small **gold SIXERS** wordmark in a gold-bordered box under the Nike logo, and **thin gold piping** at the neck, the arms and down the sides. The shorts are black with the same red stars down the legs. The 76ers posted their official photos on November 30, captioned "worn with obsession."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 76ers' Specter photos, posted November 30, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
+
+**How it looked on the floor:** in ESPN's game highlights, the red stars show clearly on the sides of the jersey and down the shorts, and they stand out most when a player is moving. From the front, the middle of the jersey is plain black, and the gold numbers and wordmark are thin and small on TV. The Grizzlies' white made it a dark-against-white game, like every Specter debut so far.
+
+**Our grade: B**, from the official photos. It is No. 5 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked).
+
+**Next 76ers Specter nights:** December 12 vs the Magic and December 17 vs the Mavericks, both at home. Every 76ers game is in our [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
+
 ## Who Wears The Specter Next
 
 From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter game is a home game, and the opponent's jersey is listed after each one.
@@ -122,8 +148,6 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition Games Still To Come</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Tue, Dec 1: 76ers vs Grizzlies.</strong> <strong>76ers' debut.</strong> Grizzlies in white Association.</p>
-<p style="margin: 8px 0;"><strong>Tue, Dec 1: Warriors vs Jazz.</strong> Warriors' second. Jazz in white Association.</p>
 <p style="margin: 8px 0;"><strong>Wed, Dec 2: Celtics vs Hornets.</strong> <strong>Celtics' debut.</strong> Hornets in their Icon Edition.</p>
 <p style="margin: 8px 0;"><strong>Wed, Dec 2: Hawks vs Pacers.</strong> <strong>Hawks' debut.</strong> Pacers in their Statement Edition.</p>
 <p style="margin: 8px 0;"><strong>Sat, Dec 12: 76ers vs Magic.</strong> Magic in white Association.</p>
@@ -144,14 +168,7 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 </div>
 </div>
 
-### The Four Still To Debut
-
-**Philadelphia 76ers, December 1 vs the Grizzlies.** The 76ers were the last team to post official photos, on Monday, November 30, captioned "worn with obsession." The jersey is **black with glowing red stars** across the shoulders and down the sides, **black numbers outlined in gold**, a small **gold SIXERS** wordmark and **gold piping**. Our grade: **B**, No. 5 of 8. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
-
-<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
-<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2127419848359657508"></a></blockquote>
-</div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 76ers' Specter photos, posted November 30, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
+### The Three Still To Debut
 
 **Boston Celtics, December 2 vs the Hornets.** Mostly **Celtics green**, with a darker green glow through it and dark green numbers outlined in white. It is the one Specter that still looks like its team from a distance, so it should read well on the floor. Our grade: **B+**, No. 2 of 8. [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27).
 
@@ -178,7 +195,7 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 
 The template is the same for all eight: a black base, one glowing graphic, the Nike logo in the middle of the chest, a small wordmark and the player's name under the number on the back. Night one showed that the graphic has to be big and bright to survive a broadcast, and the rest of the jersey has to hold up too. Detroit's flames were bright, but the numbers and the logo looked dull, which is why we lowered the Pistons from an A to a B. Golden State's blue streaks were bright, on one side. New York's stripes and Sacramento's glow were too dark, and both jerseys leaned on their trim color, orange and white, to be recognizable. That is a good sign for Atlanta's bright brushstrokes and Boston's green, and a bad one for the Lakers' dark purple.
 
-All four debuts were black against white, because every opponent wore its Association Edition. That will hold for most of the 19 Specter games left after the Kings' second night: 17 of the 24 opponents on the schedule wear white.
+All four debuts were black against white, because every opponent wore its Association Edition. That held on December 1, when the Grizzlies and Jazz both wore white, and it will hold for most of the 17 Specter games left: 17 of the 24 opponents on the schedule wear white.
 
 ## Frequently Asked Questions
 
@@ -188,7 +205,7 @@ A fifth jersey Nike made for 2026-27, only for the NBA's eight oldest franchises
 
 **Which teams have worn the Specter Edition jersey?**
 
-The Knicks, Pistons, Warriors and Kings, all for the first time on Sunday, November 29, 2026.
+The Knicks, Pistons, Warriors and Kings, all for the first time on Sunday, November 29, 2026, and the 76ers on Tuesday, December 1. The Celtics and Hawks debut theirs on December 2, and the Lakers on December 14.
 
 **When did the Specter Edition jerseys debut?**
 
@@ -196,7 +213,15 @@ Sunday, November 29, 2026: Pistons vs Magic, Knicks vs Hawks, Warriors vs Clippe
 
 **Did the Warriors win in their Specter jerseys?**
 
-Yes, 105-103 over the Clippers on a Gui Santos layup at the buzzer. They were the only one of the four debut teams to win.
+Yes, 105-103 over the Clippers on a Gui Santos layup at the buzzer in their debut. They were the only one of the four November 29 debut teams to win. They lost their second Specter game, 114-110 to the Jazz on December 1.
+
+**Did the 76ers win in their Specter jersey?**
+
+Yes. The 76ers beat the Grizzlies 103-97 in their debut on December 1, closing the game on a 15-2 run. Memphis wore white.
+
+**What is the record in the Specter Edition jerseys?**
+
+2-5 through December 1. The Warriors (1-1) and 76ers (1-0) have won. The Knicks (0-1), Pistons (0-1) and Kings (0-2) have not.
 
 **When do the Lakers wear the Specter jersey?**
 
@@ -204,7 +229,7 @@ Three home games: December 14 vs the Pelicans (their first), December 21 vs the 
 
 **When do the 76ers wear the Specter jersey?**
 
-December 1 vs the Grizzlies, December 12 vs the Magic and December 17 vs the Mavericks, all at home.
+December 1 vs the Grizzlies (a 103-97 win in their debut), December 12 vs the Magic and December 17 vs the Mavericks, all at home.
 
 **When do the Celtics and Hawks wear the Specter jersey?**
 
@@ -237,4 +262,4 @@ Yes. The Kings put theirs on sale November 28, the Warriors started selling thei
 - [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27)
 - [NBA Uniform Tracker 2026-27: What Every Team Wore](/stories/nba-uniform-tracker-2026-27)
 
-*Sources: the New York Knicks', Detroit Pistons', Golden State Warriors', Sacramento Kings', Philadelphia 76ers', Boston Celtics', Atlanta Hawks' and Los Angeles Lakers' posts on X (November 23 to 30, 2026), ESPN's game highlights and box scores for all four November 29 games, the Atlanta Hawks' Specter page on NBA.com and the NBA's 2026-27 game-by-game uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA, Nike or any team.*
+*Sources: the New York Knicks', Detroit Pistons', Golden State Warriors', Sacramento Kings', Philadelphia 76ers', Boston Celtics', Atlanta Hawks' and Los Angeles Lakers' posts on X (November 23 to 30, 2026), ESPN's game highlights and box scores for all four November 29 games and the November 30 and December 1 games, the Atlanta Hawks' Specter page on NBA.com and the NBA's 2026-27 game-by-game uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA, Nike or any team.*

@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-30"
 updatedDate: "2026-12-01"
-excerpt: "Florida men's basketball will wear 1994 Final Four throwback uniforms against Duke on Tuesday, December 1, in Gainesville: a royal blue Jordan jersey with FLORIDA in white outlined in orange, white side panels, and blue shorts with the old block F on a white panel. Duke beat Florida 70-65 in the 1994 national semifinal. Every detail from the Gators' own reveal videos."
+excerpt: "Florida men's basketball wore 1994 Final Four throwback uniforms against Duke on Tuesday, December 1, in Gainesville, and lost 74-63 with Duke in white: a royal blue Jordan jersey with FLORIDA in white outlined in orange, white side panels, and blue shorts with the old block F on a white panel. Duke beat Florida 70-65 in the 1994 national semifinal. Every detail from the Gators' own reveal videos and the game."
 gradient: "linear-gradient(135deg, #0021A5 0%, #06103a 55%, #FA4616 130%)"
 cardStyle: words
 kicker: "Uniform News"
@@ -24,6 +24,8 @@ teams: ["florida-gators", "duke-blue-devils", "sec"]
 
 **Florida basketball is wearing 1994 throwbacks against Duke.** The Gators posted the uniform on Sunday, November 29, and wear it on Tuesday, December 1, when Duke visits Gainesville in the SEC/ACC Challenge, 9:30 p.m. Eastern on ESPN. It is a **royal blue Jordan jersey** with **FLORIDA in white letters outlined in orange**, white numbers outlined in orange, orange and white trim, white side panels, and **blue shorts with the old block F** on a white side panel. The uniform honors Florida's 1994 team, the program's first Final Four team, which lost to Duke 70-65 in the national semifinal in Charlotte.
 
+**Update, December 1: Florida wore them, and Duke won again.** The Gators wore the royal blue 1994 throwback as announced, with FLORIDA in white outlined in orange and the block F on the shorts, confirmed from ESPN's game highlights. Duke wore **white** with royal blue DUKE and numbers, not its usual royal blue road look, so it was blue against white. **Final: Duke 74, Florida 63.** Thirty-two years after the 1994 national semifinal, Duke beat Florida in the throwback game too.
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GatorsMBK/status/2127116137242746914"></a></blockquote>
 </div>
@@ -31,10 +33,11 @@ teams: ["florida-gators", "duke-blue-devils", "sec"]
 
 ## Quick Answers
 
-- **When does Florida wear the throwbacks?** Tuesday, December 1, 2026, at home against Duke in the SEC/ACC Challenge. Tip is 9:30 p.m. Eastern on ESPN.
+- **When did Florida wear the throwbacks?** Tuesday, December 1, 2026, at home against Duke in the SEC/ACC Challenge, on ESPN. Duke won 74-63.
+- **What did Duke wear?** White, with royal blue DUKE and numbers, confirmed from ESPN's game highlights.
 - **What do they look like?** A royal blue jersey with FLORIDA in white block letters outlined in orange, white numbers outlined in orange, a V-neck and armholes trimmed in orange and white, and white panels down the sides. Blue shorts with a white side panel carrying a blue block F outlined in orange.
 - **What are they honoring?** Florida's 1993-94 team, coached by Lon Kruger, which went 29-8 and made the program's first Final Four.
-- **Why Duke?** Duke ended that 1994 run, winning the national semifinal 70-65 at the Charlotte Coliseum. Tuesday is also Duke's first trip to Gainesville since 1937.
+- **Why Duke?** Duke ended that 1994 run, winning the national semifinal 70-65 at the Charlotte Coliseum. Tuesday was also Duke's first trip to Gainesville since 1937.
 - **Has Florida worn a 1994 throwback before?** Yes. Florida first wore Jordan Brand throwbacks styled after its 1994 uniforms in February 2019, for the 25th anniversary of that Final Four run.
 
 ## What Florida's 1994 Throwback Looks Like
@@ -71,19 +74,19 @@ It was the first Final Four in Florida history. The program later won national t
 
 ## When Florida Wears The Throwbacks
 
-The one confirmed date is **Tuesday, December 1, against Duke** at the O'Connell Center in Gainesville, 9:30 p.m. Eastern on ESPN. It is the first night of the SEC/ACC Challenge and a rematch of last season's meeting in Durham, which Duke won 67-66. Florida has not said whether the throwbacks come back later in the season. We will add any new date to our coverage as soon as the team posts it.
+The one date was **Tuesday, December 1, against Duke** at the O'Connell Center in Gainesville, 9:30 p.m. Eastern on ESPN. It was the first night of the SEC/ACC Challenge and a rematch of last season's meeting in Durham, which Duke won 67-66. Florida has not said whether the throwbacks come back later in the season. We will add any new date to our coverage as soon as the team posts it.
 
-Duke has not posted its uniform for the game. Duke's usual road uniform is royal blue, which would put two blue teams on the floor, so with Florida in royal blue we expect Duke in white or black. We will confirm it from game photos. Duke's full season is in our [Duke basketball uniform schedule](/stories/duke-basketball-uniform-schedule-2026-27).
+Duke's usual road uniform is royal blue, which would have put two blue teams on the floor, so Duke wore its white uniform instead, with royal blue DUKE and numbers, confirmed from ESPN's game highlights. Duke won 74-63. Duke's full season is in our [Duke basketball uniform schedule](/stories/duke-basketball-uniform-schedule-2026-27).
 
 ## Frequently Asked Questions
 
 **Does Florida basketball have throwback uniforms?**
 
-Yes. Florida will wear a 1994 Final Four throwback against Duke on December 1, 2026: a royal blue Jordan jersey with FLORIDA in white outlined in orange and blue shorts with the old block F.
+Yes. Florida wore a 1994 Final Four throwback against Duke on December 1, 2026: a royal blue Jordan jersey with FLORIDA in white outlined in orange and blue shorts with the old block F.
 
-**When does Florida wear the 1994 throwback uniforms?**
+**When did Florida wear the 1994 throwback uniforms?**
 
-Tuesday, December 1, 2026, at home against Duke in the SEC/ACC Challenge, 9:30 p.m. Eastern on ESPN. Florida has not posted any other throwback dates.
+Tuesday, December 1, 2026, at home against Duke in the SEC/ACC Challenge, on ESPN. Duke won 74-63. Florida has not posted any other throwback dates.
 
 **What do Florida's throwback basketball uniforms look like?**
 
@@ -113,13 +116,13 @@ It is an old-school block F, blue with an orange outline, on the white side pane
 
 Jordan Brand. The Jumpman logo is on the chest of the throwback jersey.
 
-**What will Duke wear at Florida?**
+**What did Duke wear at Florida?**
 
-Duke has not said. Duke usually wears royal blue on the road, but Florida is in royal blue, so we expect Duke in white or black. We will confirm it from game photos.
+White, with royal blue DUKE and numbers. Duke usually wears royal blue on the road, but Florida was in royal blue, so Duke went with white. Duke won 74-63.
 
 **Is this Duke's first game in Gainesville?**
 
-No, but it is the first in a long time. It is Duke's first trip to Gainesville since 1937.
+No, but it was the first in a long time. It was Duke's first trip to Gainesville since 1937.
 
 ## More Florida And College Basketball Uniform Coverage
 
@@ -129,4 +132,4 @@ No, but it is the first in a long time. It is Duke's first trip to Gainesville s
 - [Florida State basketball turquoise uniforms](/stories/florida-state-basketball-turquoise-uniforms-2026)
 - [Kentucky basketball uniform schedule 2026-27](/stories/kentucky-basketball-uniform-schedule-2026-27)
 
-*Sources: @GatorsMBK on X (November 29, 2026, two posts); Sports Illustrated, "Duke, Florida, and Tennessee Debut Alternate Basketball Uniforms"; WCJB, "Florida students line up outside O'Dome for multiple days ahead of Duke game" (November 30, 2026); Saturday Down South, ESPN tipoff times for the 2026 SEC/ACC Challenge; Florida Athletics, "Florida to Honor 1994 Final Four Team" (floridagators.com, February 2019) and "Find A Way: Gators to Welcome '93-94 Mojo vs Mizzou" (February 20, 2019); 1993-94 season results. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the University of Florida, Duke University or Jordan Brand.*
+*Sources: @GatorsMBK on X (November 29, 2026, two posts); ESPN game highlights and box score (December 1, 2026); Sports Illustrated, "Duke, Florida, and Tennessee Debut Alternate Basketball Uniforms"; WCJB, "Florida students line up outside O'Dome for multiple days ahead of Duke game" (November 30, 2026); Saturday Down South, ESPN tipoff times for the 2026 SEC/ACC Challenge; Florida Athletics, "Florida to Honor 1994 Final Four Team" (floridagators.com, February 2019) and "Find A Way: Gators to Welcome '93-94 Mojo vs Mizzou" (February 20, 2019); 1993-94 season results. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the University of Florida, Duke University or Jordan Brand.*

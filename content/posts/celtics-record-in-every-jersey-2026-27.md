@@ -105,7 +105,7 @@ It will not be a home jersey for long. The next two black games are on the road,
 
 The Celtics' Specter jersey **debuts Wednesday, December 2** at home against the Hornets. The base is dark, close to black around the collar and shoulders, with a big sweep of glowing Celtics green across the front. The numbers are dark with a white outline, a small BOSTON wordmark sits on the chest, and white piping runs around the neck and arms.
 
-The Celtics wear it three times, all at home: December 2 against Charlotte, December 14 against Washington and December 20 against Detroit. We gave it a **B+**, second of the eight Specter jerseys. Teams are 1-4 in the Specter through November 30. Everything about debut night is in our [Celtics and Hawks Specter debut story](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
+The Celtics wear it three times, all at home: December 2 against Charlotte, December 14 against Washington and December 20 against Detroit. We gave it a **B+**, second of the eight Specter jerseys. Teams are 2-5 in the Specter through December 1. Everything about debut night is in our [Celtics and Hawks Specter debut story](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
 
 ## Our Take
 

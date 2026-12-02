@@ -3,7 +3,7 @@ topViewsRank: 11
 title: "Pittsburgh Steelers Jerseys & Uniforms 2026: Full Schedule"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-27"
+updatedDate: "2026-12-01"
 excerpt: "The Steelers wore the all-black Color Rush on Black Friday and beat Denver 27-5, and the 1933 throwback with the gold helmet is still to come. Here is the full 2026 jersey schedule, week by week."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 coverImage: "/images/posts/steelers-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["pittsburgh-steelers"]
 ---
 
 **Update, November 27: the Steelers wore the all-black Color Rush on Black Friday and beat Denver 27-5**, in front of end zones painted black. Black helmet, black jersey with gold numbers, black pants, as the team announced on November 24, its first Color Rush game of 2026. What both teams wore and each team's record by uniform: [what the Steelers wore on Black Friday](/stories/steelers-broncos-black-friday-what-they-wore-2026). We had the 1933 throwback on that date; it is not. The team has also confirmed that the **1933 throwback and its gold helmet are coming back in 2026**, without a date, and we now have it nine days later on Sunday night against Houston in Week 13. In the meantime, here is the full Pittsburgh Steelers 2026 uniform schedule, week by week, with a clear line between what the team has actually said and what is still a projection.
+
+**Week 13:** the Steelers host the Texans on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Pittsburgh Steelers jersey ranked](/stories/steelers-jerseys-2026-ranked), worst to best.
 

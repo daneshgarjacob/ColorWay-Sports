@@ -2,7 +2,7 @@
 title: "Miami Dolphins Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "The Dolphins' 2026 uniform schedule: confirmed dates for the white throwback jersey and the Dark Water Rivalries uniform, plus a week-by-week look at the aqua and white sets."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 coverImage: "/images/posts/dolphins-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,8 @@ teams: ["miami-dolphins"]
 Miami has confirmed two uniform games for 2026, and they sit at opposite ends of the taste spectrum. The white throwback comes out in Week 14 against Chicago, and it is still the best thing the franchise owns. The Dark Water Rivalries uniform closes the home schedule against Buffalo on January 3, and we have already said our piece about that one. Here is the full Miami Dolphins 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the aqua and white sets.
 
 **Update, November 30: what the Dolphins wore in Week 12.** Miami hosted the **New York Jets on Sunday, November 29** and lost, **Jets 23, Dolphins 12**. The Dolphins wore the **white helmet, white jersey and aqua pants**, from the team's game photos; its ["Week 12's threads" post](https://x.com/MiamiDolphins/status/2127057261877227583) that morning had shown only the helmet and jersey. The Jets wore the green helmet, green jersey and green pants. Every game that week is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Dolphins play at the Broncos on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** Week 11 at Buffalo was aqua head to toe below the helmet: the **white helmet, aqua jersey and aqua pants**, confirmed from the Dolphins' own photos from the game. The Bills wore Cold Front, their all-white Rivalries uniform. **Final: Bills 26, Dolphins 9.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 

@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: Every Jersey by Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "Arizona Cardinals uniform schedule 2026: the desert Rivalries jersey once, black twice, red seven times including two road games, white seven times. Week by week."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,8 @@ teams: ["arizona-cardinals"]
 Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey comes out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
 
 **Update, November 30: what the Cardinals wore in Week 12.** Arizona hosted the **Washington Commanders on Sunday, November 29** and lost, **Commanders 27, Cardinals 17**. The Cardinals wore the **black helmet, black jersey and black pants**, as the team's [Week 12 Gameday Threads post](https://x.com/AZCardinals/status/2126395743280022007) on November 27, "All black for #WASvsAZ," said, the same all-black look as Week 5 against the Lions. Washington wore the burgundy helmet, white jersey and burgundy pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Cardinals host the Eagles on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 19:** Arizona confirmed its Week 11 look at Kansas City on Sunday, November 22 (1:00 p.m. ET, CBS): **all white again**, the **white helmet, white jersey and white pants**, from the team's "Week 11 Uniform" gameday threads graphic. Kansas City is expected in red at Arrowhead. Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 

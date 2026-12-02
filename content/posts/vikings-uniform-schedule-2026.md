@@ -3,7 +3,7 @@ title: "Vikings Uniform & Jersey Schedule 2026: Throwback Dates"
 category: "NFL"
 homepageFeature: true
 date: "2026-07-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-01"
 excerpt: "Vikings uniform schedule 2026: Classic throwbacks vs. Green Bay, the new Rivalries jersey vs. Detroit and the Winter Warrior whiteout. Every jersey, week by week."
 gradient: "linear-gradient(135deg, #4F2683 0%, #1a0d2e 55%, #FFC62F 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -18,6 +18,8 @@ teams: ["minnesota-vikings"]
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -2em; margin-bottom: 2.5em;">via the Minnesota Vikings</p>
 
 Most teams let their uniform news trickle out one week at a time. The Vikings did not. Minnesota published its [2026 home game themes](https://www.vikings.com/news/2026-game-themes-us-bank-stadium) on vikings.com on July 28 with a jersey and pants combination attached to every single home date, which means the U.S. Bank Stadium half of this schedule is confirmed rather than projected. Three of the nine are genuine uniform changes: the **Classic** throwback opens the season against Green Bay on the 25th anniversary of 9/11, the brand-new **Rivalries** jersey debuts against Detroit on Sunday Night Football in Week 15, and the **Winter Warrior** whiteout returns against Washington in Week 16. Add the all-purple combo the team listed for the Colts game ("Purple/Purple" in the team's table; on the day, Minnesota wore white pants instead) and the purple-over-white primary for the rest, and here is the full Vikings 2026 uniform schedule, week by week.
+
+**Week 13:** the Vikings host the Panthers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Minnesota Vikings jersey ranked](/stories/vikings-jerseys-2026-ranked), worst to best.
 

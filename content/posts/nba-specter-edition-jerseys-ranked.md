@@ -84,7 +84,7 @@ Black, with a gold Warriors wordmark and gold numbers, and a royal blue bridge g
 
 Glowing red stars down the sides of a black jersey. The stars are the best detail in the whole Specter set, and they actually tie to the team's look. The problem is everything else. The 76ers have red, white and royal blue to work with, and the middle of this jersey is just black.
 
-**Our grade: B.** The 76ers debut it tonight, December 1, against the Grizzlies.
+**Our grade: B.** The 76ers debuted it on December 1 and beat the Grizzlies 103-97.
 
 The 76ers posted their official photos on November 30. Up close, the numbers are black outlined in gold, the small SIXERS wordmark is gold in a gold-bordered box under the Swoosh, the player names on the back are gold, and thin gold piping runs around the collar and arm holes and down the sides.
 

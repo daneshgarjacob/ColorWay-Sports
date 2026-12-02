@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Detroit Lions Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-01"
 excerpt: "Detroit debuts its Rivalries uniform on November 1 against the Vikings. Here is the full 2026 Lions jersey schedule, week by week, with Munich and Thanksgiving explained."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -18,6 +18,8 @@ teams: ["detroit-lions"]
 Honolulu blue and silver is one of the best color combos in sports, and the Lions' blue home jersey is still their best. The silver Rivalries uniform already came and went, on November 1 against the Vikings. Every Lions game is below, with what they wore and what's next.
 
 **Update, November 26 (Thanksgiving): Bears 39, Lions 35.** Detroit wore **Honolulu blue with silver pants and the silver helmet**, not the 1934 throwback, as the team posted that morning in its ["Thanksgiving Threads" post](https://x.com/Lions/status/2125953219213824130) and as ESPN's game photos confirm. Chicago wore the navy helmet, white jersey and navy pants and won on a touchdown with 3 seconds left. The Lions added a black **"MFF" decal** on the back of the helmet for owner Martha Firestone Ford, who died this week, [per the team](https://x.com/Lions/status/2125992981895495707), and say a jersey patch for her debuts at Atlanta on December 6. Every detail: [what the Lions wore on Thanksgiving](/stories/lions-bears-thanksgiving-uniforms-2026).
+
+**Week 13:** the Lions play at the Falcons on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** the pants are in: the Lions' own photos from the Tampa Bay game show **black pants**, so Week 11 was the full black set, the **Honolulu blue helmet, black jersey and black pants**, as in Week 7 against Green Bay. The Buccaneers wore all white. **Final: Lions 31, Buccaneers 21.**
 

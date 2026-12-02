@@ -2,7 +2,7 @@
 title: "Panthers Jersey & Uniform Schedule 2026: Every Week's Look"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Carolina Panthers jersey schedule 2026: black six times at home, Panther blue three, white on every road trip. Every uniform, week by week, confirmed."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 coverImage: "/images/posts/panthers-uniform-schedule-2026/cover.jpg"
@@ -18,6 +18,8 @@ teams: ["carolina-panthers"]
 Carolina was the hardest team in the NFL to predict week to week, and now it is not. The Panthers spent years treating **black and Panther blue as co-primaries**, wearing both at home and announcing the choice a few days out, which made them the one club nobody could schedule around. On September 4 they [published the whole thing](https://www.panthers.com/news/carolina-panthers-release-the-2026-jersey-schedule-uniforms-alternates): every jersey, every week, all seventeen games.
 
 **Update, November 30: what the Panthers wore on Monday night.** Carolina beat the **Tampa Bay Buccaneers 38-20 on Monday Night Football** in the **black helmet, white jersey and white pants**, the look in the team's [Game Threads graphic](https://x.com/Panthers/status/2126422955919868016) from November 27. Tampa Bay wore the pewter helmet, red jersey and pewter pants. Next is Week 13 at Minnesota on Sunday, December 6, in white. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Panthers play at the Vikings on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Carolina Panthers jersey ranked](/stories/panthers-jerseys-2026-ranked), worst to best.
 

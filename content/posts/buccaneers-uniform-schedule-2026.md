@@ -3,7 +3,7 @@ topViewsRank: 4
 title: "Tampa Bay Buccaneers Jerseys & Uniforms 2026: Full Schedule"
 category: "NFL"
 date: "2026-08-13"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "On Monday Night Football, November 30, the Buccaneers wore the pewter helmet, red jersey and pewter pants and lost 38-20 to Carolina. Next: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -23,6 +23,8 @@ teams: ["tampa-bay-buccaneers"]
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
 
 **Update, November 30:** On Monday Night Football against Carolina, Tampa Bay wore the **pewter helmet, red jersey and pewter pants**, the look the team posted with the line "Red & Pewter at home for Monday Night Football." The Panthers wore the **black helmet, white jersey and white pants** and won 38-20. We grade the matchup a B. Next: the creamsicle throwbacks against the Chargers on Sunday, December 6. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+
+**Week 13:** the Buccaneers host the Chargers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2125605665594835110"></a></blockquote>

@@ -204,7 +204,7 @@ These are not Atlanta's colors, and it does not matter. Every other team got a b
 
 <p style="margin: 0.4em 0 1em; font-size: 1.05em;"><strong style="display: inline-block; min-width: 2.6em; padding: 2px 10px; border-radius: 8px; background: #0B1F4A; color: #ffffff; text-align: center;">B</strong> &nbsp;<strong>Black, red, orange and yellow flames, teal trim</strong></p>
 
-Flames are usually a bad idea on a jersey, but this is the Motor City, and hot-rod flames are part of Detroit. **Update, Dec. 1:** we gave it an A from the official photos and a B after seeing it on court on Nov. 29. On TV the numbers and the logo look dull. The flames still look good. It hit the court on **Nov. 29**; we have not seen a confirmed retail date, so this one may be a Christmas buy rather than a Black Friday one. [Our full Pistons Specter review](/stories/pistons-christmas-jersey-2026).
+Flames are usually a bad idea on a jersey, but this is the Motor City, and hot-rod flames are part of Detroit. **Update, Dec. 1:** we gave it an A from the official photos and a B after seeing it on court on Nov. 29. On TV the numbers and the logo look dull. The flames still look good. It hit the court on **Nov. 29**, and the Specter jerseys went on sale online on **Nov. 30**, the Monday after Black Friday, so this one is a Christmas buy rather than a Black Friday one. [Our full Pistons Specter review](/stories/pistons-christmas-jersey-2026).
 
 ### NBA City Edition 2026-27: Wait Until January
 

@@ -2,8 +2,8 @@
 title: "Hornets Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
-excerpt: "The Hornets uniform schedule for 2026-27, updated December 1: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-02"
+excerpt: "The Hornets uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #1D1160 0%, #00788C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["charlotte-hornets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 1.** The Hornets wore the white Association Edition jersey with teal pinstripes in their last game, a 115-103 win over the Wizards on Monday, November 30. Next is Wednesday, December 2 at the Celtics, in the teal pinstriped Icon Edition jersey, with the Celtics in the black and neon green spray Specter Edition jersey. This page has every jersey in the Hornets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 2.** The Hornets wore the white Association Edition jersey with teal pinstripes in their last game, a 115-103 win over the Wizards on Monday, November 30. Next is Wednesday, December 2 at the Celtics, in the teal pinstriped Icon Edition jersey, with the Celtics in the black and neon green spray Specter Edition jersey. This page has every jersey in the Hornets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
