@@ -99,7 +99,7 @@ Every Bengals game in 2026 is played in a striped helmet. The orange shell goes 
 
 ## Our Take
 
-The striped helmet is the best in the NFL, and the reason is simple: it is the name. Most teams put a logo on a helmet. Cincinnati made the whole shell into the animal, so you know who it is from the upper deck, from a phone screen, from a blurry photo. That is exactly what Paul Brown asked for in 1981. The fact that the team has redesigned everything else three times and left the helmet alone every time tells you the Bengals know it too. The White Bengal proves the point: the stripes work on any color.
+The striped helmet is the best in the NFL, and the reason is simple: it is the name. Most teams put a logo on a helmet. Cincinnati made the whole shell into the animal, so you know who it is from the upper deck, from a phone screen, from a blurry photo. That is exactly what Paul Brown asked for in 1981. The fact that the team has redesigned everything else three more times since then and left the helmet alone every time tells you the Bengals know it too. The White Bengal proves the point: the stripes work on any color.
 
 ## Frequently Asked Questions
 

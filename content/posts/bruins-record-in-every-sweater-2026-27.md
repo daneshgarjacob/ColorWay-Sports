@@ -187,6 +187,8 @@ From ColorWay Sports' own NHL uniform log: the sweater the Bruins wore in every 
 - [NHL Hometown Remix record: every team](/stories/nhl-hometown-remix-jerseys-record-2026-27)
 - [Boston Bruins uniform history](/stories/boston-bruins-uniform-history)
 - [Maple Leafs record in every sweater](/stories/maple-leafs-record-in-every-sweater-2026-27)
+- [The Rangers are 8-2 in blue: record in every sweater](/stories/new-york-rangers-record-in-every-sweater-2026-27)
+- [Red Wings record in every sweater](/stories/red-wings-record-in-every-sweater-2026-27)
 - [The 2026-27 NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27)
 
 *Sources: ColorWay Sports NHL game-by-game uniform log, regular season through December 1, 2026, confirmed from game photos and paired with final scores. ColorWay Sports is an independent design site and is not affiliated with the Bruins or the NHL.*

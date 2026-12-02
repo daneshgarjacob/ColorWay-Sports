@@ -221,5 +221,11 @@ From ColorWay Sports' own NBA uniform log: the jersey every team wore in every g
 - [The Timberwolves are 8-0 in blue: record in every jersey](/stories/timberwolves-record-in-every-jersey-2026-27)
 - [Maple Leafs record in every sweater](/stories/maple-leafs-record-in-every-sweater-2026-27)
 - [Bruins record in every sweater](/stories/bruins-record-in-every-sweater-2026-27)
+- [The Rockets are 16-1 in red and black: record in every jersey](/stories/rockets-record-in-every-jersey-2026-27)
+- [The Trail Blazers are 7-0 in red: record in every jersey](/stories/trail-blazers-record-in-every-jersey-2026-27)
+- [The 76ers are 11-1 in color: record in every jersey](/stories/76ers-record-in-every-jersey-2026-27)
+- [The Mavericks are 6-1 in navy: record in every jersey](/stories/mavericks-record-in-every-jersey-2026-27)
+- [The Rangers are 8-2 in blue: record in every sweater](/stories/new-york-rangers-record-in-every-sweater-2026-27)
+- [Red Wings record in every sweater](/stories/red-wings-record-in-every-sweater-2026-27)
 
 *Sources: ColorWay Sports NBA game-by-game uniform log, regular season through December 1, 2026, confirmed from game photos and paired with final scores. Jersey names are Nike's. ColorWay Sports is an independent design site and is not affiliated with the NBA or its teams.*

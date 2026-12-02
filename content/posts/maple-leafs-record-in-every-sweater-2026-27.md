@@ -181,6 +181,8 @@ From ColorWay Sports' own NHL uniform log: the sweater the Leafs wore in every g
 - [NHL Hometown Remix record: every team](/stories/nhl-hometown-remix-jerseys-record-2026-27)
 - [All 32 Hometown Remix jerseys, ranked](/stories/nhl-hometown-remix-jerseys-ranked)
 - [Bruins record in every sweater](/stories/bruins-record-in-every-sweater-2026-27)
+- [The Rangers are 8-2 in blue: record in every sweater](/stories/new-york-rangers-record-in-every-sweater-2026-27)
+- [Red Wings record in every sweater](/stories/red-wings-record-in-every-sweater-2026-27)
 - [The 2026-27 NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27)
 
 *Sources: ColorWay Sports NHL game-by-game uniform log, regular season through November 30, 2026, confirmed from game photos and paired with final scores. ColorWay Sports is an independent design site and is not affiliated with the Maple Leafs or the NHL.*
