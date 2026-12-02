@@ -2,7 +2,7 @@
 title: "Why Did Only 8 NBA Teams Get Specter Edition Jerseys? The Reason Nike Picked These Eight"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-01"
 excerpt: "Only eight NBA teams have a Specter Edition jersey: the Kings, Pistons, Celtics, Knicks, Warriors, Hawks, 76ers and Lakers. Nike gave it to the league's oldest franchises, and these eight are every team still around from the first NBA season in 1949-50. Each team's founding year, why the Bulls, Heat and Spurs missed out, every Specter date and when the jerseys go on sale."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -198,7 +198,7 @@ The Hawks' official Specter page says the jerseys and apparel are available **on
 
 Picking the oldest teams is a good rule. It is simple, it is easy to explain, and it gives a jersey line a reason to exist beyond selling a fifth shirt. The eight franchises that survived 1949 really are a club of their own, and it is fun to see the Kings and Hawks treated the same as the Celtics and Lakers.
 
-The problem is what Nike did with the idea. A collection built on history has almost no history in it. All eight jerseys are black, all eight have a glowing streak graphic, and none of them uses a Rochester Royals script, a Fort Wayne piston, a Minneapolis Lakers stripe or a Syracuse Nationals logo. The teams were picked because they are old, and then they were dressed like they are brand new. Our ranking of the designs, Pistons first and Warriors last, is in [every Specter jersey ranked](/stories/nba-specter-edition-jerseys-ranked).
+The problem is what Nike did with the idea. A collection built on history has almost no history in it. All eight jerseys are black, all eight have a glowing streak graphic, and none of them uses a Rochester Royals script, a Fort Wayne piston, a Minneapolis Lakers stripe or a Syracuse Nationals logo. The teams were picked because they are old, and then they were dressed like they are brand new. Our ranking of the designs, Hawks first and Lakers last, is in [every Specter jersey ranked](/stories/nba-specter-edition-jerseys-ranked).
 
 Five of these eight teams play on Christmas Day, and none of them is scheduled to wear Specter that day. Here is [what every NBA team is wearing on December 25](/stories/nba-christmas-day-jerseys-2026).
 
@@ -258,7 +258,7 @@ Yes, on Monday, November 30, a week after the other seven teams. Their post is a
 
 **Which Specter Edition jersey is the best?**
 
-In our ranking, the Pistons' flames are No. 1 and the Hawks' brushstrokes are No. 2. The Warriors are last. [All eight ranked](/stories/nba-specter-edition-jerseys-ranked).
+In our ranking, the Hawks' brushstrokes are No. 1 (A-) and the Celtics' green is No. 2 (B+). The Lakers are last (C). The Pistons' flames were our No. 1 from the official photos, then dropped to No. 4 (B) after their first game. [All eight ranked](/stories/nba-specter-edition-jerseys-ranked).
 
 ## More Specter Edition Coverage
 

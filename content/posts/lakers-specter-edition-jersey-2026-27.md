@@ -2,7 +2,7 @@
 title: "Lakers Specter Edition Jersey: What The Black And Gold Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-01"
 excerpt: "The Lakers posted official photos of their Nike Specter Edition jersey on November 23: black, with purple light streaks across the front, black numbers outlined in gold and a gold LAKERS wordmark. They wear it three times at home, December 14 vs the Pelicans, December 21 vs the Pacers and December 23 vs the Nuggets. On sale November 30. Our grade: C."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1250 55%, #552583 100%)"
 author: "colorway-sports-staff"
@@ -35,7 +35,7 @@ teams: ["los-angeles-lakers"]
 - **When is the first game?** Monday, December 14, against New Orleans. The Lakers are the last of the eight Specter teams to debut theirs.
 - **When does it go on sale?** November 30, the date the Specter jerseys go on sale (per the Hawks' official page). The Lakers have not posted their own sale details yet.
 - **Why do the Lakers have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Lakers date back to the 1946 Detroit Gems. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
-- **Our grade:** C. No. 5 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+- **Our grade:** C. No. 8 of 8, last, in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 ## What The Jersey Looks Like
 
@@ -78,7 +78,7 @@ The Specter Edition is only for the league's eight oldest franchises, and the La
 
 The official photos look better than the leak images did. There is more purple than we thought, and the light streaks have some motion to them. The gold outline on the numbers looks sharp up close.
 
-It is still a black jersey for a team that should never need one. Purple and gold is one of the best color combinations in sports, and here the purple is a blur and the gold is an outline. From the upper deck or on a TV screen, this is going to look like a black jersey with a little color in it. The Lakers also already have a black City Edition this season, so this is the second black jersey in the closet. We gave it a **C** when it leaked in April ([our first review](/stories/lakers-christmas-jersey-2026)), and the photos do not change that. In [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked) it is No. 5, right in the middle.
+It is still a black jersey for a team that should never need one. Purple and gold is one of the best color combinations in sports, and here the purple is a blur and the gold is an outline. From the upper deck or on a TV screen, this is going to look like a black jersey with a little color in it. The Lakers also already have a black City Edition this season, so this is the second black jersey in the closet. We gave it a **C** when it leaked in April ([our first review](/stories/lakers-christmas-jersey-2026)), and the photos do not change that. In [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked) it is No. 8, last of the eight.
 
 ## Frequently Asked Questions
 

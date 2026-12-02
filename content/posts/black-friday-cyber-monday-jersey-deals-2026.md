@@ -43,9 +43,9 @@ These are the jerseys we graded highest in 2026. Each grade links to the full re
 
 - **Utah Mammoth Winter Classic, A+.** Mountain Blue with brown and beige trim. The best new jersey of the year.
 - **Atlanta Braves City Connect, A+.** Powder blue with an Atlanta script.
-- **Detroit Pistons Specter Edition, A.** It debuted November 29.
 - **Chicago Bears Rivalries, A-.** Navy with burnt orange numbers. The best new NFL jersey.
 - **Miami Heat Vice City, A-.** Black with neon pink trim.
+- **Atlanta Hawks Specter Edition, A-.** Bright blue, teal and lime brushstrokes on black, No. 1 in our [Specter ranking](/stories/nba-specter-edition-jerseys-ranked). It debuts December 2.
 - **Pittsburgh Penguins Hometown Remix.** A pop-art penguin on deep blue, No. 1 of 32 in our ranking.
 
 All of them, and the four new jerseys we would skip, are in [Black Friday Jerseys 2026: Every New Jersey Worth Buying, Graded](/stories/black-friday-jerseys-2026-new-jerseys-graded). If you want a classic instead of a new release, start with [The Best Jerseys To Give As Gifts In 2026](/stories/best-jerseys-to-give-as-gifts-2026).

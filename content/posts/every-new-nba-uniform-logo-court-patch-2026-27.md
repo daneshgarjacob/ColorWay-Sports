@@ -43,22 +43,22 @@ Houston went back to ketchup and mustard. The rebrand brings a new Nose Cone bad
 
 ### The Specter Edition: D+ as a Collection
 
-Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**, with Detroit on top at an **A** and the Lakers last at a **C**. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
+Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**, with Atlanta on top at an **A-** and the Lakers last at a **C**. Detroit was our A from the photos and is a B after its first game. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
 
 ## League-Wide Sets and When Each Team Wears Them
 
 ### Specter Edition Debut Dates
 
-Each of the eight teams wears its Specter Edition three times. Here is every grade and every debut, from our Specter guide.
+Each of the eight teams wears its Specter Edition three times. Here is every grade and every debut, from our Specter guide, in the order of [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). We lowered the Pistons from an A to a B after their first game: on TV the numbers and the logo look dull.
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Team</th><th style="padding: 10px 12px; text-align: left;">Our Grade</th><th style="padding: 10px 12px; text-align: left;">Specter Debut</th></tr></thead>
 <tbody>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Detroit Pistons</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Magic</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Atlanta Hawks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Thu, Dec 3 vs Pacers</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Boston Celtics</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Hornets</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">New York Knicks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Hawks</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Atlanta Hawks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Pacers</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Boston Celtics</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Hornets</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">New York Knicks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Hawks</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Detroit Pistons</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Magic</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Philadelphia 76ers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tue, Dec 1 vs Grizzlies</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Golden State Warriors</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Clippers</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Sacramento Kings</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Timberwolves</td></tr>
@@ -129,7 +129,7 @@ City: the 2018-19 white Rainbow Skyline, graded **B**, third best in the league.
 
 ### Detroit Pistons
 
-City: the red 2021-22 Mixtape set with teal trim, graded **B+**, second best in the league. Debuts **Jan 14 vs the Mavericks**, 14 games. The Pistons' Specter is the best of the eight (A) and debuts Nov 29. Closet: **B**. [Pistons uniform schedule](/stories/pistons-uniform-schedule-2026-27).
+City: the red 2021-22 Mixtape set with teal trim, graded **B+**, second best in the league. Debuts **Jan 14 vs the Mavericks**, 14 games. The Pistons' Specter (B, an A from the official photos) debuted Nov 29. Closet: **B**. [Pistons uniform schedule](/stories/pistons-uniform-schedule-2026-27).
 
 ### Golden State Warriors
 

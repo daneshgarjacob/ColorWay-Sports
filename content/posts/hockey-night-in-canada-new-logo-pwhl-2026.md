@@ -77,6 +77,8 @@ Our one knock is the wordmark. The heavy stacked type is fine, but it is plain n
 
 ## More Hockey Logo And Jersey Coverage
 
+- The team on the first HNIC broadcast: the [Hamilton Havoc jerseys, logo and colors](/stories/hamilton-havoc-jerseys-logo-colors-pwhl-2026-27).
+- The PWHL's other new arrivals: the [Detroit Clutch jerseys, logo and colors](/stories/detroit-clutch-jerseys-logo-colors-pwhl-2026-27), and the [Vancouver Goldeneyes' first crested jerseys](/stories/vancouver-goldeneyes-jerseys-logo-pwhl-2026-27) for year two.
 - The PWHL's Seattle team just put its logo on its chest: the [Seattle Torrent's new wave "S" jerseys](/stories/seattle-torrent-jerseys-pwhl-2026-27).
 - In junior hockey, [Team CHL wears the French LCH logo for the 2026 CHL USA Prospects Challenge](/stories/team-chl-jerseys-chl-usa-prospects-challenge-2026).
 - The WHL's newest team revealed its look: the [Chilliwack Rapids logo](/stories/chilliwack-rapids-logo-whl-2027-28).

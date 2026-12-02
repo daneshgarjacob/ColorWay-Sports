@@ -89,7 +89,7 @@ Five Specter games have been played, all at home, and every opponent wore its wh
 </div>
 </div>
 
-**Pistons: black with red, orange and yellow flames.** The best of the first four on the floor. The flames were big and bright enough to read on a wide broadcast shot.
+**Pistons: black with red, orange and yellow flames.** The flames were big and bright enough to read on a wide broadcast shot, but on TV the numbers and the logo look dull. We lowered it from an A to a B after seeing it on court.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitPistons/status/2127202978306437589"></a></blockquote>
@@ -161,7 +161,7 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 
 Wednesday is the best test the Specter has had. On night one, all four teams wore it against white, and the two jerseys with dark graphics, the Knicks' and the Kings', mostly turned into black jerseys on TV. Boston and Atlanta have the two biggest, brightest graphics in the set. If the Specter is going to look good anywhere, it is in these two games. If the Celtics' green and the Hawks' streaks also fade into black under arena lights, the problem is the template, not the teams.
 
-Our full order of all eight designs is in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked). Tell us after Wednesday if we got the Celtics and Hawks right.
+Our full order of all eight designs is in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked). The Hawks are No. 1 there with an A-, and the Celtics are No. 2 with a B+, both graded from the official photos. Tell us after Wednesday if we got the Celtics and Hawks right.
 
 ## Frequently Asked Questions
 
