@@ -2,7 +2,7 @@
 title: "Every Pittsburgh Steelers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-11-24"
+updatedDate: "2026-12-02"
 excerpt: "Pittsburgh Steelers jerseys 2026, ranked: the black home and white road jerseys graded, plus where the 1933 throwback and Color Rush stand."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 author: "colorway-sports-staff"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["pittsburgh-steelers"]
 ---
 
-Pittsburgh owns the most conservative wardrobe in the NFL, and it is one of the best. We put the Steelers seventh in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at an A-, mostly on the strength of a helmet with the logo on one side only. There are four uniforms in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback with the gold helmet. Only the first two have games on the 2026 calendar, so those are the two we rank here. The team has confirmed the 1933 throwback returns this season but has not named the game.
+Pittsburgh owns the most conservative wardrobe in the NFL, and it is one of the best. We put the Steelers seventh in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at an A-, mostly on the strength of a helmet with the logo on one side only. There are four uniforms in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback with the gold helmet. Only the first two have games on the 2026 calendar, so those are the two we rank here. The 1933 throwback is confirmed for Sunday night against Houston on December 6.
 
 Here are the Pittsburgh Steelers jerseys on the 2026 schedule, ranked and graded, with the helmet and pants each one wears. For the full jersey schedule 2026, week by week, see the [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026).
 
@@ -54,7 +54,7 @@ It grades an A, the top mark in the closet. It looks like football, which is the
 
 ## The Steelers Uniforms Without a 2026 Date
 
-Two more uniforms are in Pittsburgh's closet, and neither is in this ranking yet. Team president Art Rooney II has confirmed that the **1933 throwback**, the gold jersey with black stripes and the matte gold helmet, returns in 2026, but the team has not picked the game. **Update, November 24:** the **all-black Color Rush** now has a date: the Steelers announced it for Black Friday against Denver on November 27, their first Color Rush game of 2026. [What the Steelers are wearing on Black Friday](/stories/steelers-broncos-black-friday-uniforms-2026).
+Two more uniforms are in Pittsburgh's closet, and neither is in this ranking yet. Team president Art Rooney II has confirmed that the **1933 throwback**, the gold jersey with black stripes and the matte gold helmet, returns in 2026. **Update, December 1:** the team named the game: Sunday Night Football against Houston on December 6, the uniform's first wearing of 2026 ([every detail](/stories/steelers-1933-throwback-texans-sunday-night-football-2026)). **Update, November 24:** the **all-black Color Rush** now has a date: the Steelers announced it for Black Friday against Denver on November 27, their first Color Rush game of 2026. [What the Steelers are wearing on Black Friday](/stories/steelers-broncos-black-friday-uniforms-2026).
 
 ## Every Pittsburgh Steelers Jersey in 2026, at a Glance
 
@@ -62,7 +62,7 @@ Two more uniforms are in Pittsburgh's closet, and neither is in this ranking yet
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Black Home</strong> · A · eight home games plus Week 10 at Cincinnati</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. White Road</strong> · A- · eight road games, including Paris</p>
   <p style="margin: 0 0 0; color: #000000; font-size: 0.98em;"><strong>Color Rush</strong> · not ranked yet · Black Friday vs. Broncos, Week 12</p>
-  <p style="margin: 10px 0 0; color: #000000; font-size: 0.98em;"><strong>Not yet scheduled</strong> · 1933 throwback</p>
+  <p style="margin: 10px 0 0; color: #000000; font-size: 0.98em;"><strong>Week 13 vs. Texans, December 6</strong> · 1933 throwback</p>
 </div>
 
 For the week-by-week plan, the [Pittsburgh Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026) has every game, and the [Steelers uniform calendar](/nfl-tracker/steelers) lays all 18 weeks out at a glance. Once a game is played, our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) logs what Pittsburgh actually wore and grades the matchup.
@@ -77,7 +77,7 @@ There is no weak jersey here, and no gimmick either. The only question left for 
 
 **What jerseys do the Steelers have in 2026?**
 
-Four uniforms are in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback. The black and white jerseys carry most of the schedule, and the Color Rush is confirmed for Black Friday against Denver. The 1933 throwback has no date yet.
+Four uniforms are in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback. The black and white jerseys carry most of the schedule, and the Color Rush is confirmed for Black Friday against Denver. The 1933 throwback is confirmed for Sunday night against Houston on December 6.
 
 **What is the best Steelers jersey?**
 
@@ -93,7 +93,7 @@ No. Nothing new has been announced. The 1933 throwback, which debuted on October
 
 **When do the Steelers wear the 1933 throwback in 2026?**
 
-The team has confirmed it returns this season but has not announced the game. Our [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026) will add the date as soon as it is official.
+Week 13, Sunday Night Football against the Houston Texans on December 6, 2026, as the team announced on December 1. It is the uniform's first game of 2026; Pittsburgh lost its only previous game in it, 35-25 to Green Bay in 2025. Details: [the Steelers' 1933 throwback against the Texans](/stories/steelers-1933-throwback-texans-sunday-night-football-2026).
 
 **Will the Steelers wear the Color Rush uniform in 2026?**
 

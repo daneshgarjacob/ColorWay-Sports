@@ -3,8 +3,8 @@ topViewsRank: 11
 title: "Pittsburgh Steelers Jerseys & Uniforms 2026: Full Schedule"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-01"
-excerpt: "The Steelers wore the all-black Color Rush on Black Friday and beat Denver 27-5, and the 1933 throwback with the gold helmet is still to come. Here is the full 2026 jersey schedule, week by week."
+updatedDate: "2026-12-02"
+excerpt: "Confirmed: the Steelers wear the 1933 throwback and gold helmet against Houston on Sunday Night Football, December 6, after the all-black Color Rush beat Denver 27-5 on Black Friday. Here is the full 2026 jersey schedule, week by week."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 coverImage: "/images/posts/steelers-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -14,6 +14,8 @@ logoSrc2: "/logos/teams/nfl-pittsburgh-steelers.png"
 league: nfl
 teams: ["pittsburgh-steelers"]
 ---
+
+**Update, December 1: the Steelers confirmed the 1933 throwback and gold helmet for Sunday night against Houston**, the game we had projected for it, the uniform's first wearing of 2026. Every detail and its 0-1 record: [the Steelers' 1933 throwback against the Texans](/stories/steelers-1933-throwback-texans-sunday-night-football-2026).
 
 **Update, November 27: the Steelers wore the all-black Color Rush on Black Friday and beat Denver 27-5**, in front of end zones painted black. Black helmet, black jersey with gold numbers, black pants, as the team announced on November 24, its first Color Rush game of 2026. What both teams wore and each team's record by uniform: [what the Steelers wore on Black Friday](/stories/steelers-broncos-black-friday-what-they-wore-2026). We had the 1933 throwback on that date; it is not. The team has also confirmed that the **1933 throwback and its gold helmet are coming back in 2026**, without a date, and we now have it nine days later on Sunday night against Houston in Week 13. In the meantime, here is the full Pittsburgh Steelers 2026 uniform schedule, week by week, with a clear line between what the team has actually said and what is still a projection.
 
@@ -42,7 +44,7 @@ Eight home games at Acrisure Stadium, nine on the road, and a Week 9 bye. One of
   <div style="background: #101820; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bengals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black · SNF</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Gold Pants</div></div>
   <div style="background: #000000; color: #FFB612; border: 2px solid #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Broncos</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Color Rush · W 27-5</div></div>
-  <div style="background: #FFB612; color: #101820; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">1933 Throwback · SNF</div></div>
+  <div style="background: #FFB612; color: #101820; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ 1933 Throwback · SNF</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White · MNF</div></div>
   <div style="background: #101820; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black</div></div>
   <div style="background: #101820; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black</div></div>
@@ -50,15 +52,15 @@ Eight home games at Acrisure Stadium, nine on the road, and a Week 9 bye. One of
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
-**Starred weeks are confirmed; the rest of the grid is not.** Week 4 at Cleveland is confirmed as black helmet, white jersey, gold pants and black socks. Week 7 in Paris is confirmed as black helmet, white jersey and **black pants**, a combination the team calls new. Week 11 at Philadelphia is confirmed as black helmet, white jersey and gold pants. Week 12 against Denver on Black Friday is confirmed as the all-black Color Rush. Pittsburgh has published its 2026 game themes, and unlike a number of clubs this year, that announcement names no jerseys at all. The grid is our call: black at Acrisure and white on the road, with black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, and the 1933 throwback on Sunday night against Houston in Week 13.
+**Starred weeks are confirmed; the rest of the grid is not.** Week 4 at Cleveland is confirmed as black helmet, white jersey, gold pants and black socks. Week 7 in Paris is confirmed as black helmet, white jersey and **black pants**, a combination the team calls new. Week 11 at Philadelphia is confirmed as black helmet, white jersey and gold pants. Week 12 against Denver on Black Friday is confirmed as the all-black Color Rush. Week 13 against Houston on Sunday night is confirmed as the 1933 throwback with the gold helmet, announced December 1. Pittsburgh has published its 2026 game themes, and unlike a number of clubs this year, that announcement names no jerseys at all. The grid is our call: black at Acrisure and white on the road, with black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, and the 1933 throwback on Sunday night against Houston in Week 13, now confirmed.
 
-## The 1933 Throwback Is Confirmed for the Season, Not for a Game
+## The 1933 Throwback Is Confirmed for Sunday Night Against Houston
 
-This is the actual news. Team president Art Rooney II has confirmed that the **1933 throwback returns in 2026**, and that the **gold helmet comes with it**. What has not been decided, in the team's own words, is which game.
+**The team announced it on December 1:** the 1933 throwback and the matte gold helmet, with beige pants, against the Texans on Sunday Night Football on December 6, its first game of 2026. Team president Art Rooney II had confirmed before the season that the **1933 throwback returns in 2026** with the **gold helmet**, without naming the game. Pittsburgh is 0-1 in it, a 35-25 loss to Green Bay on October 26, 2025. [Every detail of the uniform and the game](/stories/steelers-1933-throwback-texans-sunday-night-football-2026).
 
 The uniform is a replica of what the franchise wore in its first season in 1933, when it was still the Pittsburgh Pirates, and it is the single best thing any NFL team has pulled out of its archive in the last decade. The gold helmet is the reason. Pittsburgh has worn the same black helmet with a logo on one side since 1962, so a gold shell is the only thing that genuinely changes the silhouette of this team, and it only gets three outings a season under the league's alternate-helmet rule.
 
-**We now have it for Week 13, Sunday Night Football against Houston on December 6.** We had it on Black Friday, and the team gave that game to the Color Rush instead. Houston on Sunday night is the only home primetime game left, the kind of slot a club dresses up for, and the gold jersey would make it the brightest game on the Steelers' calendar. It stays our call until the team names the date.
+**We had it for Week 13, Sunday Night Football against Houston on December 6, and that is the game the team picked.** We first had it on Black Friday, and the team gave that game to the Color Rush instead. Houston on Sunday night is the only home primetime game left, the kind of slot a club dresses up for.
 
 ## The Color Rush On Black Friday (Week 12 Against Denver)
 
@@ -110,7 +112,7 @@ That means Pittsburgh wears white and the Saints wear black. It also means the g
 
 1. **Black at home, white on the road**, unless the team designates otherwise.
 2. **The all-black Color Rush goes to Black Friday** against Denver in Week 12, confirmed by the team.
-3. **The 1933 throwback and gold helmet are confirmed to return**, and we have them in Week 13 against Houston, the only home night game.
+3. **The 1933 throwback and gold helmet are confirmed for Week 13** against Houston, the only home night game.
 4. **Paris is a road game.** White, not black, and with black pants, confirmed by the team.
 5. **Pants and helmet combinations** are a week-of call, as they are for every club.
 
@@ -118,7 +120,7 @@ That means Pittsburgh wears white and the Saints wear black. It also means the g
 
 Pittsburgh owns the most conservative wardrobe in the NFL and the best throwback in it, and the interesting part of every Steelers season is the same question: which week do we get the gold helmet.
 
-For 2026 the Color Rush has Black Friday against Denver, confirmed, and our answer for the gold helmet is Sunday night against Houston. The rest of the calendar is black at home and white on the road, done as well as anyone has ever done it, with black on the road at Tampa Bay and Cincinnati.
+For 2026 the Color Rush has Black Friday against Denver, confirmed, and the gold helmet has Sunday night against Houston, also confirmed. The rest of the calendar is black at home and white on the road, done as well as anyone has ever done it, with black on the road at Tampa Bay and Cincinnati.
 
 How does every one of these jerseys stack up? See our [Steelers jerseys 2026 ranking](/stories/steelers-jerseys-2026-ranked), every jersey in the closet graded from best to worst.
 
@@ -126,11 +128,11 @@ How does every one of these jerseys stack up? See our [Steelers jerseys 2026 ran
 
 **What jersey are the Steelers wearing today?**
 
-Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC; the team has not named that uniform. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC, in the 1933 throwback with the gold helmet, as the team announced on December 1. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What jerseys are the Steelers wearing this week?**
 
-Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC; the team has not named that uniform. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC, in the 1933 throwback with the gold helmet, as the team announced on December 1. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What uniform did the Steelers wear last week?**
 
@@ -146,11 +148,11 @@ Four uniforms in the closet, and all four have games. The black home set, the bl
 
 **Are the Steelers wearing the 1933 throwback in 2026?**
 
-Yes. The team has confirmed the 1933 throwback and the gold helmet return this season but has not named the game. It is not Black Friday, which is the Color Rush; we have it in Week 13, the Sunday night home game against Houston on December 6.
+Yes. The team announced on December 1 that it wears the 1933 throwback and the gold helmet in Week 13, the Sunday night home game against Houston on December 6, its first wearing of 2026.
 
 **When do the Steelers wear the gold helmet?**
 
-The gold helmet is worn with the 1933 throwback, which we have on Sunday night against Houston in Week 13, December 6. League rules allow an alternate helmet in up to three games per season.
+The gold helmet is worn with the 1933 throwback, confirmed for Sunday night against Houston in Week 13, December 6. League rules allow an alternate helmet in up to three games per season.
 
 **Will the Steelers wear the Color Rush uniform in 2026?**
 
@@ -166,11 +168,11 @@ The all-black Color Rush, at home against Denver in Week 12 on November 27, as t
 
 **How many uniforms do the Steelers have in 2026?**
 
-Four in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback with the gold helmet. The Color Rush is confirmed for Black Friday in Week 12, and we have the throwback on Sunday night in Week 13.
+Four in the closet: the black home set, the white road set, the all-black Color Rush and the 1933 throwback with the gold helmet. The Color Rush was worn on Black Friday in Week 12, and the throwback is confirmed for Sunday night in Week 13.
 
 **Why are the Steelers wearing yellow uniforms?**
 
-The gold look is the 1933 throwback: a gold jersey with black stripes, beige pants and a matte gold helmet, honoring the franchise's first season and its ties to Pittsburgh. It debuted on October 26, 2025 against Green Bay. It returns in 2026, and we have it on Sunday night against Houston in Week 13.
+The gold look is the 1933 throwback: a gold jersey with black stripes, beige pants and a matte gold helmet, honoring the franchise's first season and its ties to Pittsburgh. It debuted on October 26, 2025 against Green Bay. It returns on Sunday night against Houston in Week 13, December 6, as the team announced on December 1.
 
 <div data-division-crosslinks style="margin: 2.25em 0; padding: 1.35em 1.5em; background: #f6f7f9; border: 1px solid #e3e7ec; border-radius: 12px;"><p style="font-size: 0.7em; font-weight: 800; letter-spacing: 2.2px; text-transform: uppercase; color: #5f7085; margin: 0 0 0.35em;">The rest of the AFC North</p><p style="font-size: 0.9em; color: #5f7085; margin: 0 0 0.9em; line-height: 1.5;">Every division rival's jersey calendar for 2026.</p><a href="/stories/ravens-uniform-schedule-2026" style="display: block; padding: 9px 0; border-bottom: 1px solid #e3e7ec; color: #14284b; font-weight: 700; text-decoration: none;">Baltimore Ravens 2026 Uniform Schedule</a><a href="/stories/bengals-uniform-schedule-2026" style="display: block; padding: 9px 0; border-bottom: 1px solid #e3e7ec; color: #14284b; font-weight: 700; text-decoration: none;">Cincinnati Bengals 2026 Uniform Schedule</a><a href="/stories/browns-uniform-schedule-2026" style="display: block; padding: 9px 0; border-bottom: 1px solid #e3e7ec; color: #14284b; font-weight: 700; text-decoration: none;">Cleveland Browns 2026 Uniform Schedule</a><a href="/stories/nfl-uniform-schedule-2026" style="display: block; margin-top: 12px; padding: 11px 14px; background: #14284b; border-radius: 8px; color: #ffffff; font-weight: 800; font-size: 13.5px; text-decoration: none; text-align: center; letter-spacing: 0.3px;">All 32 teams &middot; the 2026 NFL Uniform Schedule &rarr;</a></div>
 

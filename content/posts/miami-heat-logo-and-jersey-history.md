@@ -3,7 +3,7 @@ title: "Miami Heat Logo And Jersey History: Every Look Since 1988"
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-11-07"
-updatedDate: "2026-11-07"
+updatedDate: "2026-12-02"
 excerpt: "Every Miami Heat logo and jersey since 1988: the original orange flaming ball, the 1999 redesign still in use today, the HEAT and MIAMI road jerseys, Vice, Vice Nights, ViceWave, ViceVersa, Miami Mashup, HEAT Culture and the new Vice City uniform."
 gradient: "linear-gradient(135deg, #000000 0%, #98002E 65%, #F9A01B 140%)"
 coverImage: "/images/posts/miami-heat-logo-and-jersey-history/cover.jpg"
@@ -68,6 +68,8 @@ That logo has now been the Heat's primary mark for 28 seasons, through all three
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Image: <a href="https://commons.wikimedia.org/wiki/File:Miami_Heat_wordmark.gif" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, public domain</p>
 
 The other mark worth knowing is the HEAT wordmark, with a flame coming off the top of the T. It goes across the chest of the white jersey, and the Heat's mid-1990s throwbacks used the original "flaming T" version.
+
+**The 2028 All-Star logo.** On November 30, 2026, the NBA named Miami host of the 2028 All-Star Game, the city's first since 1990, on February 20, 2028, at Kaseya Center. The event logo it released borrows the Vice palette: "ALL-STAR" in black block letters around a pink star, "2028" in light blue, and "Miami" in white script on a black banner trimmed in pink and light blue, with speed lines trailing a pink basketball.
 
 ## Miami Heat Jersey History
 

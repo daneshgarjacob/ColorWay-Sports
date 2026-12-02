@@ -3,8 +3,8 @@ topViewsRank: 9
 title: "Seahawks Jerseys & Uniforms 2026: Schedule and This Week's Look"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-01"
-excerpt: "The Seahawks' 2026 uniform schedule: confirmed dates for two royal blue throwback games and the Christmas Day Rivalries jersey, plus the college navy and white sets."
+updatedDate: "2026-12-02"
+excerpt: "The Seahawks' 2026 uniform schedule: the royal blue throwback is confirmed for Monday Night Football against Dallas on December 7, its third and last game of 2026, plus the throwback games and the Christmas Day Rivalries jersey, plus the college navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -19,7 +19,7 @@ The royal blue throwback is the best thing the Seahawks own, and they should wea
 
 **Update, November 30: what the Seahawks wore in Week 12.** Seattle lost at the **San Francisco 49ers on Sunday, November 29**, **49ers 20, Seahawks 17**, in the **navy helmet, white jersey and navy pants** from the team's ["White on Navy threads" post](https://x.com/Seahawks/status/2125696025952407790) on November 25. San Francisco wore the gold helmet, scarlet jersey and gold pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Week 13:** the Seahawks host the Cowboys on Monday, December 7. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 2:** the Seahawks host the Cowboys on Monday, December 7, in the **royal blue throwback with silver pants and the silver helmet** ("Old school threads"). Per the team, it is the third and final throwback game of 2026 and the tenth since 2023, and Seattle is 5-4 in it. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Seattle Seahawks jersey ranked](/stories/seahawks-jerseys-2026-ranked), worst to best.
 

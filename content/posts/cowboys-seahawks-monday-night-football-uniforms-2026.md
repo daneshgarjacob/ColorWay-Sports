@@ -3,8 +3,8 @@ title: "Cowboys Vs. Seahawks Uniforms: What Both Teams Are Wearing On Monday Nig
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-11-29"
-excerpt: "Cowboys vs. Seahawks uniforms for Monday Night Football, December 7, 2026: Dallas is in its primary white on the schedule the team posted, and Seattle is expected in the royal blue throwback at Lumen Field. Kickoff, TV, each team's record in these looks and what to watch for."
+updatedDate: "2026-12-02"
+excerpt: "Cowboys vs. Seahawks uniforms for Monday Night Football, December 7, 2026: Dallas is in its primary white on the schedule the team posted, and Seattle confirmed the royal blue throwback at Lumen Field on December 2. Kickoff, TV, each team's record in these looks and what to watch for."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0b1a33 55%, #869397 130%)"
 cardStyle: words
 kicker: "Monday Night Football"
@@ -15,7 +15,7 @@ teams: ["seattle-seahawks", "dallas-cowboys"]
 resurfaceOnUpdate: true
 ---
 
-**The Cowboys wear white at Seattle on Monday Night Football, and the Seahawks are expected in their royal blue throwback.** Dallas put "DAL @ SEA, Primary White" on the uniform schedule it posted on September 2, and Seattle has this game on its list of royal blue throwback nights. The game is **Monday, December 7, at 8:15 p.m. Eastern (5:15 p.m. Pacific) on ESPN from Lumen Field.** That makes it royal blue and silver against white and silver.
+**The Cowboys wear white at Seattle on Monday Night Football, and the Seahawks wear their royal blue throwback.** Dallas put "DAL @ SEA, Primary White" on the uniform schedule it posted on September 2, and Seattle confirmed the throwback on Wednesday, December 2, with an "Old school threads" post and a team story: royal blue jerseys and silver pants, the third and final throwback game of 2026. The game is **Monday, December 7, at 8:15 p.m. Eastern (5:15 p.m. Pacific) on ESPN from Lumen Field.** That makes it royal blue and silver against white and silver.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/dallascowboys/status/2095278463485653498"></a></blockquote>
@@ -26,7 +26,7 @@ resurfaceOnUpdate: true
 ## Quick Answers
 
 - **What are the Cowboys wearing at Seattle?** Confirmed on the team's schedule: primary white, with the silver star helmet and silver pants.
-- **What are the Seahawks wearing against Dallas?** Expected: the royal blue throwback with the silver helmet and silver pants.
+- **What are the Seahawks wearing against Dallas?** Confirmed by the team on December 2: the royal blue throwback with the silver helmet and silver pants.
 - **When is Cowboys vs. Seahawks?** Monday, December 7, 8:15 p.m. ET, ESPN, Lumen Field in Seattle.
 - **Is Dallas off the next week?** Yes. Week 14 is the Cowboys' bye.
 
@@ -38,29 +38,29 @@ The Cowboys posted their whole 2026 uniform schedule on September 2, and they ha
 
 **Record in primary white this season:** 1-6. With silver-green pants: losses to the Giants, Baltimore, Tampa Bay, Green Bay and Arizona, and a 51-30 win over Tennessee. With plain silver pants: a 46-40 loss to San Francisco. Dallas is 4-1 in everything else, including 2-0 in the all-white Color Rush and 2-0 in navy.
 
-## What The Seahawks Are Wearing: Royal Blue Throwback (Expected)
+## What The Seahawks Are Wearing: Royal Blue Throwback (Confirmed)
 
 **Helmet:** silver. **Jersey:** royal blue. **Pants:** silver.
 
-Seattle's royal blue and silver set, with the original logo and green trim, is the look the franchise wore in the 1990s, brought back in 2023. In 2026 the team has given it three prime-time dates: Week 6 at Denver, Week 7 at home against Kansas City on Sunday night, and this Monday night game against Dallas, per our [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026). We list it as Expected until Seattle posts its game-week uniform, as it did with "Throwback threads for SNF" four days before the Chiefs game.
+Seattle's royal blue and silver set, with the original logo and green trim, is the look the franchise wore in the 1990s, brought back in 2023. In 2026 the team has given it three prime-time dates: Week 6 at Denver, Week 7 at home against Kansas City on Sunday night, and this Monday night game against Dallas, per our [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026). Seattle posted "Old school threads" on December 2, and its team story confirms royal blue jerseys and silver pants for Dallas. Per the team, it is the tenth game in the uniform since 2023, and the last of 2026; the white 1990s throwback follows in 2027.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
-  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2112966029823586573"></a></blockquote>
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2128188370237190321"></a></blockquote>
 </div>
 
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The royal blue throwback for the Chiefs game on October 25, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">"Old school threads" for the Cowboys game, December 2, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
 
-**Record in this uniform this season:** 1-1. A 17-14 loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7.
+**Record in this uniform this season:** 1-1. A 17-14 loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. **All-time, per the team:** 5-4 since the 2023 debut.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue throwback jersey, expected against the Cowboys on December 7, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-white-home.jpg" alt="Dallas Cowboys primary white jersey, scheduled at Seattle on December 7, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue throwback jersey, confirmed against the Cowboys on December 7, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-white-home.jpg" alt="Dallas Cowboys primary white jersey, scheduled at Seattle on December 7, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Confirmed</figcaption></figure></div>
 
 ## What To Watch For
 
-This is our read, and none of it is confirmed until Seattle posts.
+This is our read. Both jerseys are now confirmed; the Cowboys' pants are the one open piece.
 
 - **Two silver helmets.** Both teams should be in silver shells, with Seattle's royal blue jersey and Dallas's white jersey doing the work of telling them apart.
 - **The Cowboys' pants.** Silver-green has been the road choice. Plain silver would match the Seahawks' throwback pants almost exactly.
-- **Seattle's third throwback night.** If the throwback comes out, it is the last scheduled royal blue game of 2026. Christmas Day against the Rams is the gray Rivalries uniform.
+- **Seattle's third throwback night.** It is the last royal blue game of 2026, per the team. Christmas Day against the Rams is the gray Rivalries uniform.
 
 ## Frequently Asked Questions
 
@@ -70,7 +70,7 @@ Primary white: the silver star helmet, white jersey and silver pants, from the u
 
 **Are the Seahawks wearing throwbacks against the Cowboys?**
 
-That is the plan on our Seahawks schedule: the royal blue throwback with the silver helmet and silver pants. We will mark it Confirmed when Seattle posts its game-week uniform.
+Yes. Seattle confirmed on December 2 that it wears the royal blue throwback with the silver helmet and silver pants on Monday, December 7. The team is 5-4 in it since 2023.
 
 **What time is Cowboys vs. Seahawks, and what channel?**
 

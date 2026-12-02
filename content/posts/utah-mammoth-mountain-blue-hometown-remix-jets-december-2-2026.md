@@ -3,7 +3,7 @@ title: "Utah Mammoth Mountain Blue Hometown Remix Jersey Returns Wednesday Vs. J
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-01"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Utah Mammoth are set to wear their Mountain Blue Hometown Remix jersey for the third time on Wednesday, Dec. 2, against the Winnipeg Jets at Delta Center. Utah is 0-0-2 in it, an overtime loss in Montreal and a 1-0 shootout loss to St. Louis, and one of seven NHL teams still without a Remix win. What the jersey looks like, every date it is worn, how the league is doing in the Remix and our matchup grade."
 gradient: "linear-gradient(135deg, #0b0f14 0%, #1d3f63 55%, #6fa8dc 130%)"
 cardStyle: words
@@ -25,9 +25,14 @@ Utah is **0-0-2** in Mountain Blue: a **5-4 overtime loss** at Montreal in the d
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Mammoth's Remix reveal on Nov. 2, via <a href="https://x.com/utahmammoth" target="_blank" rel="noopener">@utahmammoth</a></p>
 
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/utahmammoth/status/2128158418875932923"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Suiting up in our hometown remix," game day, December 2, via <a href="https://x.com/utahmammoth" target="_blank" rel="noopener">@utahmammoth</a></p>
+
 ## Quick Answers
 
-- **What are the Mammoth wearing Wednesday?** The Mountain Blue Hometown Remix jersey, per the team's posted Remix schedule. Our tracker lists it as **Expected** until game photos confirm it.
+- **What are the Mammoth wearing Wednesday?** The Mountain Blue Hometown Remix jersey. The team's game-day post on Wednesday morning says it: "Suiting up in our hometown remix." Our tracker logs it as worn once game photos confirm it.
 - **What are the Jets wearing?** **Expected**: the white road sweater.
 - **What does the Remix look like?** Mountain blue with black and white. The U-and-tusk logo is on the chest, the stripes form rising tusks when the arms hang down, and the Wasatch Range is printed inside the hem.
 - **How many times do the Mammoth wear it?** Five: Nov. 5 at Montreal, Nov. 12 vs. St. Louis, Dec. 2 vs. Winnipeg, Feb. 12 vs. Calgary and March 13 vs. Philadelphia.

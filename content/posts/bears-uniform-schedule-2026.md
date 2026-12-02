@@ -3,7 +3,7 @@ topViewsRank: 1
 title: "Chicago Bears Jerseys & Uniforms 2026: Week-by-Week Schedule"
 category: NFL
 date: "2026-08-12"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Bears' new Rivalries uniform is out: navy and burnt orange, the 1983 GSH patch, orange pants. They wear it once, on Christmas Day against the Packers."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
@@ -19,7 +19,7 @@ The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it
 
 **Update, November 22:** Week 11 against New Orleans was the standard home set, confirmed from the Bears' own photos from the game: **navy helmet, navy jersey and white pants**. The Saints wore the gold helmet, white jersey and white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
-**Week 13:** the Bears host the Jaguars on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, December 2 update:** the Bears host the Jaguars on Sunday, December 6, in the **classic white throwback**, the game we had projected for it. On December 2 the Bears posted "Bringing back the classics" with four photos of it (navy helmet with the orange center stripe, white jersey with navy and orange sleeve stripes, navy pants, striped socks), and USA Today's Bears Wire reports it is for the Jaguars game. The team's post does not name the opponent, so it stays reported, not confirmed, until the Bears say so. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Chicago Bears jersey ranked](/stories/bears-jerseys-2026-ranked), worst to best.
 
@@ -52,7 +52,7 @@ Seven home games in navy, seven road games in white, one road game in navy becau
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
-Only Week 16 is confirmed by the Bears themselves. Everything else follows the standard rule, which for Chicago is about as reliable as it gets: navy at Soldier Field, white on the road. The one road exception is Week 14 in Miami, and it is set by the other side: **the Dolphins have confirmed their white throwback for December 13**, and since the home team picks first and both clubs cannot wear white, Chicago wears navy at Hard Rock Stadium. The other break from the pattern is at home: in Week 13 against Jacksonville, Chicago wears its classic throwback in white at Soldier Field, and the Jaguars wear teal.
+Only Week 16 is confirmed by the Bears themselves, and Week 13's throwback is now reported (see the update above). Everything else follows the standard rule, which for Chicago is about as reliable as it gets: navy at Soldier Field, white on the road. The one road exception is Week 14 in Miami, and it is set by the other side: **the Dolphins have confirmed their white throwback for December 13**, and since the home team picks first and both clubs cannot wear white, Chicago wears navy at Hard Rock Stadium. The other break from the pattern is at home: in Week 13 against Jacksonville, Chicago wears its classic throwback in white at Soldier Field, and the Jaguars wear teal.
 
 ## The Rivalries Uniform, Revealed (Week 16, Christmas Day)
 
