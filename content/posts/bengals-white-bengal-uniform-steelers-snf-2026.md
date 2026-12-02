@@ -3,7 +3,7 @@ title: "Bengals Wear The White Bengal Vs. Steelers On Sunday Night Football: The
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-15"
-updatedDate: "2026-11-15"
+updatedDate: "2026-12-02"
 excerpt: "The Bengals wore the White Bengal against the Steelers on Sunday Night Football and won 38-18: white helmet with black tiger stripes, white jersey and white pants. What the uniform is, every game Cincinnati has worn it (now 6-1), what Pittsburgh wore, and our matchup grade: A-."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #101820 55%, #ffffff 130%)"
 cardStyle: words
@@ -52,7 +52,7 @@ The set has changed once. In 2022 the Bengals wore the white helmet with their w
   <div style="padding: 10px 16px; background: #fff4ee;"><strong>Sunday, Nov. 15, 2026</strong> · vs. Pittsburgh Steelers · Sunday Night Football · <strong>W 38-18</strong></div>
 </div>
 
-Pittsburgh is the most common opponent. Sunday was the third White Bengal game against the Steelers, and Cincinnati has won all three: at Acrisure Stadium in 2022, at home on a Thursday night last October, and 38-18 on Sunday night. The first two came at Acrisure Stadium in 2022 and at home on a Thursday night last October.
+Pittsburgh is the most common opponent. Sunday was the third White Bengal game against the Steelers, and Cincinnati has won all three: at Acrisure Stadium in 2022, at home on a Thursday night last October, and 38-18 on Sunday night.
 
 The day before that first trip to Pittsburgh in 2022, the Bengals posted a hype video for the uniform's second game.
 

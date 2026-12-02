@@ -178,6 +178,7 @@ The gold look is the 1933 throwback: a gold jersey with black stripes, beige pan
 
 ## More NFL Coverage
 
+- [Pittsburgh Steelers Logo And Jersey History](/stories/pittsburgh-steelers-logo-and-jersey-history) — every logo and uniform since the 1933 Pirates, from the Steelmark to the gold helmet
 - [Bengals 2026 Uniform Schedule](/stories/bengals-uniform-schedule-2026) — the twice-a-year AFC North opponent, with two confirmed dates
 - [Browns 2026 Uniform Schedule](/stories/browns-uniform-schedule-2026) — the Week 4 Thursday nighter and the Week 8 rematch
 - [Texans 2026 Uniform Schedule](/stories/texans-uniform-schedule-2026) — Battle Red, and the Week 13 Sunday night visit

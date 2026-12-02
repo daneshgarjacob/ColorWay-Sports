@@ -3,7 +3,7 @@ title: "Why Do The Bears Have An 89 Patch On Their Jerseys? The Mike Ditka Tribu
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-02"
 excerpt: "The football-shaped 89 patch on the Bears' jerseys honors Mike Ditka, the Hall of Fame tight end and Super Bowl XX coach, who died in October 2026 at 86. Chicago debuted it at Atlanta on October 18, Ditka's birthday, after wearing 89 helmet stickers the week before. From our own game-by-game log: the Bears are 6-0 with the patch on, including Thursday's 39-35 Thanksgiving win in Detroit."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0B162A 55%, #C83803 130%)"
 cardStyle: words
@@ -92,7 +92,7 @@ Yes. No. 89 was retired in 2013.
 
 **What other memorial do the Bears wear?**
 
-The GSH initials of founder George S. Halas, on the left sleeve of every Bears jersey since 1984, the season after Halas died.
+The GSH initials of founder George S. Halas, on the left sleeve of the Bears' regular jerseys since 1984, the season after Halas died.
 
 **Did the Bears wear the 89 patch on Thanksgiving?**
 

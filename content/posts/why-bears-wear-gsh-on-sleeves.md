@@ -3,7 +3,7 @@ title: "Why Do The Bears Wear GSH On Their Sleeves? George Halas, The 1983 Patch
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-19"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-02"
 excerpt: "GSH on the Bears jersey stands for George Stanley Halas, the man who started the team, coached it and owned it until he died on Oct. 31, 1983. The Bears wore a football-shaped patch for him that season and put his initials on the left sleeve in 1984. They have never come off."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 cardStyle: words
@@ -26,7 +26,7 @@ So why do the Bears wear GSH on their sleeves? Halas died on Oct. 31, 1983, in t
 - **Which sleeve?** The left one, inside the stripes.
 - **When did George Halas die?** Oct. 31, 1983, at his home in Chicago. He was 88.
 - **What did the Bears wear in 1983?** An orange football-shaped patch on the front of the jersey, with a big H between the G and the S.
-- **Is GSH on every Bears jersey?** Since 2024, yes. That year the team added it to the throwback, the one jersey that had been missing it.
+- **Is GSH on every Bears jersey?** Every jersey except the 2026 Rivalries jersey, which moves the initials from the sleeve to a football-shaped patch on the chest. The throwback got GSH on the sleeve in 2024.
 - **Where did the Bears' colors come from?** Halas brought navy and orange from the University of Illinois, where he played.
 - **What are the Bears wearing on Thanksgiving?** The white road jersey with the navy helmet at Detroit, Thursday, Nov. 26. **Expected.**
 - **Our take (opinion):** it is the best detail on any NFL uniform. It is small, it is permanent, and it means something.
@@ -58,8 +58,8 @@ The patch came off after the season. The initials did not. In 1984 the Bears put
 Since then:
 
 - **2012:** Nike took over the NFL uniform contract, and the Bears' Nike update made the GSH larger, according to the team's 2012 uniform release as cited by Wikipedia. We have not seen that release directly.
-- **2024:** The Bears added GSH to the throwback jersey, which had gone without it. With that change, every jersey the team wears carries the memorial.
-- **2026:** The Rivalries uniform debuts on Christmas Day against Green Bay with a replica of the 1983 football patch on the chest. We have not confirmed whether it also has GSH on the sleeve.
+- **2024:** The Bears added GSH to the throwback jersey, which had gone without it. With that change, every jersey the team wore at the time carried the memorial on the sleeve.
+- **2026:** The Rivalries uniform debuts on Christmas Day against Green Bay with a replica of the 1983 football patch on the chest. The Chicago Sun-Times reports the initials come off the sleeve on that jersey, so the chest patch takes their place.
 
 Most teams wear a memorial patch for one season and then retire it. The Bears have worn this one for more than 40 years.
 
@@ -73,7 +73,7 @@ Halas played football, baseball and basketball at the University of Illinois, an
 
 ## The Wishbone C: 1962
 
-The orange C on the navy helmet came later, after Halas had been running the team for 40 years. The Bears put the wishbone C on the helmet in 1962. It was white at first and turned orange in the 1970s; most accounts say 1974, a few say 1973.
+The orange C on the navy helmet came later, after Halas had been running the team for 40 years. The Bears put the wishbone C on the helmet in 1962. It was white at first and turned orange in the 1970s; the Bears' own history and the Chicago Tribune say 1973, and many logo histories say 1974.
 
 The shape is not a Bears invention. Uni Watch traced the wishbone-style C to the University of Chicago around 1898, and the Cincinnati Reds were the first pro team to wear one, in 1905.
 
@@ -130,7 +130,7 @@ Six NFL championships as the Bears' head coach, with 324 total wins in 40 season
 
 **Is GSH on every Bears jersey?**
 
-Yes, since 2024, when the team added it to the throwback. The navy home, white road and throwback jerseys all carry it. The 2026 Rivalries jersey carries a replica of the 1983 football patch on the chest.
+All but one. The navy home, white road and throwback jerseys carry GSH on the sleeve; the throwback got it in 2024. The 2026 Rivalries jersey moves it to the chest, as a replica of the 1983 football patch, with no initials on the sleeve, per the Chicago Sun-Times.
 
 **What was the 1983 Bears patch?**
 
@@ -169,4 +169,4 @@ Yes. The Bears beat the Lions 19-16 on Thanksgiving 1934 at the University of De
 - [Every Bears jersey, ranked](/stories/bears-jerseys-2026-ranked)
 - [More uniform questions, explained](/explained)
 
-*Sources: Pro Football Hall of Fame, George Halas biography and "Thanksgiving and the NFL"; NBC Chicago, "Here's what the GSH on the Bears uniforms stands for"; Britannica and contemporary UPI reporting (Nov. 1, 1983) on Halas's death; Jonathon Berlin, Chicago Tribune (Aug. 30, 2019), on a century of Bears uniforms; ChicagoBears.com, "Bears unveil Rivalries uniform" (2026) and the 2025 announcement of the Virginia Halas McCaskey patch; Yardbarker (May 2024) on the throwback update; Paul Lukas, Uni Watch on ESPN (Oct. 10, 2012), on the wishbone C; Wikipedia, "Logos and uniforms of the Chicago Bears," for the 2012 Nike change and the orange C. Thanksgiving assignments from our Bears and Lions 2026 uniform schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears or the National Football League.*
+*Sources: Pro Football Hall of Fame, George Halas biography and "Thanksgiving and the NFL"; NBC Chicago, "Here's what the GSH on the Bears uniforms stands for"; Britannica and contemporary UPI reporting (Nov. 1, 1983) on Halas's death; Jonathon Berlin, Chicago Tribune (Aug. 30, 2019), on a century of Bears uniforms; ChicagoBears.com, "Bears unveil Rivalries uniform" (2026); Chicago Sun-Times (Aug. 25, 2026) on the Rivalries chest patch and the 2025 announcement of the Virginia Halas McCaskey patch; Yardbarker (May 2024) on the throwback update; Paul Lukas, Uni Watch on ESPN (Oct. 10, 2012), on the wishbone C; Wikipedia, "Logos and uniforms of the Chicago Bears," for the 2012 Nike change and the orange C. Thanksgiving assignments from our Bears and Lions 2026 uniform schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears or the National Football League.*

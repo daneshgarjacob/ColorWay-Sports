@@ -19,7 +19,7 @@ The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it
 
 **Update, November 22:** Week 11 against New Orleans was the standard home set, confirmed from the Bears' own photos from the game: **navy helmet, navy jersey and white pants**. The Saints wore the gold helmet, white jersey and white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
-**Week 13, December 2 update:** the Bears host the Jaguars on Sunday, December 6, in the **classic white throwback**, the game we had projected for it. On December 2 the Bears posted "Bringing back the classics" with four photos of it (navy helmet with the orange center stripe, white jersey with navy and orange sleeve stripes, navy pants, striped socks), and USA Today's Bears Wire reports it is for the Jaguars game. The team's post does not name the opponent, so it stays reported, not confirmed, until the Bears say so. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, December 2 update:** the Bears host the Jaguars on Sunday, December 6, in the **classic white throwback**, the game we had projected for it. On December 2 the Bears posted "Bringing back the classics" with four photos of it (navy helmet with three orange stripes, white jersey with navy and orange sleeve stripes, navy pants, striped socks), and USA Today's Bears Wire reports it is for the Jaguars game. The team's post does not name the opponent, so it stays reported, not confirmed, until the Bears say so. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Chicago Bears jersey ranked](/stories/bears-jerseys-2026-ranked), worst to best.
 
@@ -192,6 +192,7 @@ The No. 76 decal honors Steve McMichael, the Hall of Fame defensive tackle from 
 
 ## More NFL Coverage
 
+- [Chicago Bears Logo And Jersey History](/stories/chicago-bears-logo-and-jersey-history) — every logo and uniform since the 1920 Staleys
 - [Packers 2026 Uniform Schedule](/stories/packers-uniform-schedule-2026) — the other half of the Rivalries split, week by week
 - [Seahawks 2026 Uniform Schedule](/stories/seahawks-uniform-schedule-2026) — the Week 8 Monday night opponent
 - [What Is the NFL Rivalries Uniform Program?](/stories/what-is-the-nfl-rivalries-uniform-program) — how the one-game alternates work

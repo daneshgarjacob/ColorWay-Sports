@@ -172,7 +172,7 @@ Nine at Lumen Field, in Weeks 1, 4, 5, 7, 8, 9, 13, 14, and 16. The bye is Week 
 
 **Is the full Seahawks 2026 uniform schedule official?**
 
-No. Three games are confirmed by the team: the throwback in Weeks 7 and 13 and Rivalries in Week 16. Seattle announced themes for all nine home games, but the others are promotional platforms rather than uniform announcements, so everything else is our projection based on the standard home-and-away convention.
+No. Four games are confirmed by the team: the royal blue throwback in Weeks 6, 7 and 13 and Rivalries in Week 16, and games already played show what Seattle wore. Seattle announced themes for all nine home games, but the others are promotional platforms rather than uniform announcements, so everything else is our projection based on the standard home-and-away convention.
 
 **Why do the Seahawks wear the number 12?**
 
@@ -194,6 +194,7 @@ The bright color is Action Green, Seattle's accent color. It became a full head-
 
 ## More NFL Coverage
 
+- [Seattle Seahawks Logo And Jersey History](/stories/seattle-seahawks-logo-and-jersey-history) — every logo and uniform since 1976, from royal blue to College Navy
 - [Seahawks White Throwback Uniforms Are Coming in 2027](/stories/seahawks-white-throwback-uniforms-2027) — the new owners are completing the throwback set with the 1983 to 2001 road white
 - [Arizona Cardinals 2026 Uniform Schedule](/stories/arizona-cardinals-uniform-schedule-2026) — the NFC West rival with its own Rivalries date
 - [Los Angeles Rams 2026 Uniform Schedule](/stories/rams-uniform-schedule-2026) — the Christmas Day opponent, seen twice in three weeks

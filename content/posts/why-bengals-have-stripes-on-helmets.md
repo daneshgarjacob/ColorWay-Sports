@@ -3,7 +3,7 @@ title: "Why Do The Bengals Have Stripes On Their Helmets? Paul Brown, The Browns
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-18"
-updatedDate: "2026-11-18"
+updatedDate: "2026-12-02"
 excerpt: "Why do the Cincinnati Bengals have tiger stripes on their helmets? For 13 seasons the helmet was plain orange with BENGALS on the side, and Paul Brown said that from far away it looked like Cleveland's. The stripes arrived in 1981, and the Bengals went to the Super Bowl that season."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #101820 60%, #000000 130%)"
 cardStyle: words
@@ -54,7 +54,7 @@ Bengals.com also says Brown wanted something in the spirit of the Baltimore Colt
 
 The 1981 uniform was a full makeover, and the helmet was the loudest part. Per the Bengals, the shell stayed orange and kept its black facemask, and the block-letter "Bengals" was replaced by **six black tiger stripes that run from one side of the helmet to the other**. The same tiger pattern went on the jersey shoulders and straight down the full length of each pant leg.
 
-**Who designed it?** The team's history says the design was chosen by Paul Brown. The drawing itself is credited to **Bruce Claypool**, who worked for NFL Properties, the league's design and licensing arm, in 1981. Adweek described the helmet in 2022 as his best-known work and said the wrap-around design of the Los Angeles Rams' horns helmet was his inspiration. Claypool has also said publicly that he has no paperwork proving it, only his own account, so we treat it as credited rather than documented.
+**Who designed it?** The team's history says the design was chosen by Paul Brown. The drawing itself is credited to **Bruce Claypool**, who worked for NFL Properties, the league's design and licensing arm, in 1981. Adweek described the helmet in 2022 as his best-known work and said the wrap-around design of the Los Angeles Rams' horns helmet was his inspiration. That credit comes from Claypool's own account in Adweek, so we treat it as credited rather than documented.
 
 Not everyone loved it at first. The Bengals' history recalls that the Cincinnati Enquirer quoted an NFL Properties source saying the design "was not our first choice" among several shown to the team, then adding that "these helmets will definitely get recognized." That part turned out to be right.
 
@@ -164,4 +164,4 @@ No. They have played in three, all in the striped helmet: Super Bowl XVI (1981 s
 - [NFL uniform mysteries, explained](/stories/nfl-uniform-mysteries-explained)
 - [The 2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)
 
-*Sources: Bengals.com uniform history ("The Originals," "1980: Before The Stripes," "1981-96: First Stripes," "1981"); the Bengals media guide section "Bengals Uniforms: Then & Now" (1968-79, 1981-96, 1997-2003 and 2004 eras); "Bengals New Stripes: Bold, Sleek, Iconic," Bengals.com, April 19, 2021; Christopher Heine, Adweek (2022), on Bruce Claypool; Pro Football Hall of Fame, 49ers.com and Bengals.com on Super Bowl XVI and the 1981 AFC Championship Game. 2026 assignments from the Bengals' announcements and our NFL uniform tracker. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Cincinnati Bengals, the Cleveland Browns or the National Football League.*
+*Sources: Bengals.com uniform history (<a href="https://www.bengals.com/uniforms/the-originals" target="_blank" rel="noopener">"The Originals"</a>, <a href="https://www.bengals.com/uniforms/1980-before-the-stripes" target="_blank" rel="noopener">"1980: Before The Stripes"</a>, <a href="https://www.bengals.com/uniforms/first-stripes" target="_blank" rel="noopener">"First Stripes"</a>, <a href="https://www.bengals.com/news/1981" target="_blank" rel="noopener">"1981"</a>); the Bengals media guide section "Bengals Uniforms: Then & Now" (1968-79, 1981-96, 1997-2003 and 2004 eras); <a href="https://www.bengals.com/news/bengals-new-stripes-bold-sleek-iconic" target="_blank" rel="noopener">"Bengals New Stripes: Bold, Sleek, Iconic"</a>, Bengals.com, April 19, 2021; Christopher Heine, <a href="https://www.adweek.com/brand-marketing/bengals-clownish-helmet-history-innovative-brand/" target="_blank" rel="noopener">Adweek</a> (February 11, 2022), on Bruce Claypool; Pro Football Hall of Fame, 49ers.com and Bengals.com on Super Bowl XVI and the 1981 AFC Championship Game. 2026 assignments from the Bengals' announcements and our NFL uniform tracker. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Cincinnati Bengals, the Cleveland Browns or the National Football League.*

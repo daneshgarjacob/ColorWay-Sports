@@ -3,7 +3,7 @@ title: "How Every NFL Team Got Its Name: The Origin Story Behind All 32"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-15"
-updatedDate: "2026-10-15"
+updatedDate: "2026-12-02"
 excerpt: "Where every NFL team name came from, all 32. Fan contests, a used set of college jerseys, an Edgar Allan Poe poem, a stove, a New Deal poster and a mayor called the Chief. Plus which names were picked by fans and which ones moved cities."
 gradient: "linear-gradient(135deg, #013369 0%, #020b1c 70%, #D50A0A 140%)"
 coverImage: "/images/posts/how-every-nfl-team-got-its-name/cover.jpg"
@@ -77,8 +77,8 @@ After the Browns moved to Baltimore, the team's new name went to a vote. Focus g
 
 No contest here. Paul Brown picked the name himself when his expansion team was approved in 1967. He revived the Cincinnati Bengals who played in the 1930s and early 1940s, "to give it a link with past professional football in Cincinnati." That original team's founder, Hal Pennington, said he took the name from the Bengal tiger trademark on his mother's stove. [Cincinnati Bengals uniform schedule 2026](/stories/bengals-uniform-schedule-2026)
 
-<img src="/images/posts/how-every-nfl-team-got-its-name/bengals-logo-history.jpg" alt="Cincinnati Bengals logo history from the 1968 wordmark to the striped B logo" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Bengals marks, 1968 to today.</p>
+<img src="/images/posts/how-every-nfl-team-got-its-name/bengals-logo-history.jpg" alt="Cincinnati Bengals wordmarks and the striped B logo used since 2004" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Bengals wordmarks and the striped B (2004 to today). The wordmark year ranges are approximate; from 1968 to 1980 the orange helmet itself was the main mark, and the leaping tiger logo of 1997-2003 is not shown. Every logo is in our <a href="/stories/cincinnati-bengals-logo-and-jersey-history">Bengals logo and jersey history</a>.</p>
 <img src="/images/posts/how-every-nfl-team-got-its-name/bengals-1920-bengal-stove-ad.jpg" alt="A 1920 newspaper ad for the Triplex Bengal kitchen range, with the Bengal tiger trademark and the slogan America&#x27;s Best" style="width:100%;border-radius:10px;display:block;margin:1.2em auto 0;max-width:420px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">A 1920 ad for a &quot;Bengal&quot; kitchen range, the kind of stove behind the name. The Bridgeport Times, via the Library of Congress. Public domain.</p>
 
@@ -216,8 +216,8 @@ The franchise started in 1932 as the Boston Braves, borrowing the name of the ba
 
 George Halas's team started as the Decatur Staleys in 1920 and played 1921 as the Chicago Staleys. In 1922 Halas renamed it. The team played at the Cubs' ballpark, and his logic was simple: football players are bigger than baseball players, so the football team should be the Bears. [Chicago Bears uniform schedule 2026](/stories/bears-uniform-schedule-2026)
 
-<img src="/images/posts/how-every-nfl-team-got-its-name/bears-logo-history.jpg" alt="Chicago Bears logo evolution, left to right: Wishbone C (since 1962) (1974-present); Bear head, primary since 2023 (1999-present); 100th season mark (2019)" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Bears logos, 1974 to today.</p>
+<img src="/images/posts/how-every-nfl-team-got-its-name/bears-logo-history.jpg" alt="Chicago Bears logos, left to right: the orange wishbone C (the C dates to 1962 and turned orange in 1973, per the team; some sources say 1974); the orange bear head (from about 1999, listed as the primary logo since 2023); the 100th season mark (2019)" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Bears logos, from the orange C (1973, per the team; the graphic uses the 1974 date some sources give) to today.</p>
 <img src="/images/posts/how-every-nfl-team-got-its-name/bears-decatur-staleys-1920.jpg" alt="The 1920 Decatur Staleys team photo, the franchise that became the Chicago Bears" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 1920 Decatur Staleys, two years before they became the Bears. Public domain.</p>
 
@@ -393,6 +393,6 @@ Rams: https://en.wikipedia.org/wiki/Cleveland_Rams | https://en.wikipedia.org/wi
 Seahawks: https://www.seahawks.com/news/the-a-z-on-how-the-seahawks-got-their-name-95956 | https://www.historylink.org/File/7633
 -->
 
-<img src="/images/posts/how-every-nfl-team-got-its-name/seahawks-logo-history.jpg" alt="Seattle Seahawks logo evolution, left to right: Original wordmark (1976-2001); Second wordmark (2002-2011); Seahawk head (2012-present); Current wordmark (2012-present)" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Seahawks marks, 1976 to today.</p>
+<img src="/images/posts/how-every-nfl-team-got-its-name/seahawks-logo-history.jpg" alt="Seattle Seahawks wordmarks and the current Seahawk head logo, left to right: original wordmark (1976-2001); second wordmark (2002-2011); Seahawk head (2012-present); current wordmark (2012-present)" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Seahawks wordmarks, 1976 to today, and the current Seahawk head. The original 1976-2001 hawk logo and the 2002-2011 hawk are not shown; both are in our <a href="/stories/seattle-seahawks-logo-and-jersey-history">Seahawks logo and jersey history</a>.</p>
 

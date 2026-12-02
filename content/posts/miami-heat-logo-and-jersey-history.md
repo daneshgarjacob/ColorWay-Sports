@@ -69,7 +69,7 @@ That logo has now been the Heat's primary mark for 28 seasons, through all three
 
 The other mark worth knowing is the HEAT wordmark, with a flame coming off the top of the T. It goes across the chest of the white jersey, and the Heat's mid-1990s throwbacks used the original "flaming T" version.
 
-**The 2028 All-Star logo.** On November 30, 2026, the NBA named Miami host of the 2028 All-Star Game, the city's first since 1990, on February 20, 2028, at Kaseya Center. The event logo it released borrows the Vice palette: "ALL-STAR" in black block letters around a pink star, "2028" in light blue, and "Miami" in white script on a black banner trimmed in pink and light blue, with speed lines trailing a pink basketball.
+**The 2028 All-Star logo.** On November 30, 2026, the NBA named Miami host of the 2028 All-Star Game, the city's first since 1990, on February 20, 2028, at Kaseya Center. The event logo it released borrows the Vice palette: "ALL-STAR" in black block letters with a small pink star between ALL and STAR, "2028" in light blue, and "Miami" in white script on a black banner trimmed in pink and light blue, with speed lines trailing a pink basketball.
 
 ## Miami Heat Jersey History
 

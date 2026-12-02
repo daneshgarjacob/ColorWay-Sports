@@ -2,7 +2,7 @@
 title: "Seahawks White Throwback Uniforms Are Coming in 2027: The New Owners' First Move"
 category: "NFL"
 date: "2026-09-09"
-updatedDate: "2026-09-09"
+updatedDate: "2026-12-02"
 excerpt: "Seattle's new owners are bringing back the 1983 to 2001 white throwback jersey for 2027. The full uniform set returns, home blue and road white."
 gradient: "linear-gradient(135deg, #4B7BB5 0%, #0B2265 55%, #A5D044 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -25,7 +25,7 @@ Vice chair Neal Khosla confirmed on Wednesday, September 9, that the 1990s-era t
 
 Seattle wore the white road jersey from **1983 through 2001**, the last season before the move to the NFC West and the rebrand that followed. It is the road half of the same set most fans know from the royal blue home jersey: the silver helmet with the blue and green logo, big block numbers, and the green and blue sleeve stripes that make the whole thing read at distance.
 
-The blue home version already came back. Seattle reintroduced it in **2023**, and it has been in the rotation ever since, including two dates on the [2026 Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026). The white road jersey never came with it. That is the gap this closes, and it is why the reaction has been what it has been.
+The blue home version already came back. Seattle reintroduced it in **2023**, and it has been in the rotation ever since, including three dates on the [2026 Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026). The white road jersey never came with it. That is the gap this closes, and it is why the reaction has been what it has been.
 
 ## Why the White One Matters More Than People Expect
 
@@ -37,7 +37,7 @@ There is also a design argument. White jerseys are where striping does its best 
 
 ## When You Will See It
 
-The set debuts in the **2027 season**. Nothing about Seattle's 2026 rotation changes, so the royal blue throwback stays on its two scheduled dates this year and the white does not appear until next season.
+The set debuts in the **2027 season**. Nothing about Seattle's 2026 rotation changes, so the royal blue throwback stays on its three 2026 dates (October 15 at Denver, October 25 against Kansas City and December 7 against Dallas) and the white does not appear until next season.
 
 Seattle has opened a notification list for anyone who wants to know when the jerseys go on sale, at `seahawks.com/throwback-uniforms/interest` or by texting THROWBACK to 712-11.
 
@@ -79,6 +79,6 @@ That is tracked game by game on our [2026 Seahawks uniform schedule](/stories/se
 
 ## More NFL Coverage
 
-- [Seattle Seahawks 2026 Uniform Schedule](/stories/seahawks-uniform-schedule-2026) — every confirmed jersey this season, including the two royal blue throwback dates
+- [Seattle Seahawks 2026 Uniform Schedule](/stories/seahawks-uniform-schedule-2026) — every confirmed jersey this season, including the three royal blue throwback dates
 - [2026 NFL Uniform Tracker](/stories/nfl-uniform-tracker-2026) — what all 32 teams wear, game by game, graded
 - [What Is the NFL Rivalries Uniform Program?](/stories/what-is-the-nfl-rivalries-uniform-program) — the Nike program behind the league's other new looks

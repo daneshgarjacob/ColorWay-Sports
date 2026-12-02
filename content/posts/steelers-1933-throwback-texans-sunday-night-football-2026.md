@@ -34,7 +34,7 @@ The team's description, piece by piece:
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:stretch;"><div style="background:#FFB612;color:#101820;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.9;">Steelers &middot; Confirmed</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Matte gold helmet, gold 1933 jersey with black stripes, beige pants</div></div><div style="background:#ffffff;color:#03202F;border:2px solid #03202F;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.85;">Texans &middot; Expected</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Navy helmet, white jersey</div></div></div>
 
-- **Helmet:** gold with a **matte finish**, a **gray facemask** and a **black stripe** down the middle. No logo. It is the only helmet Pittsburgh owns besides the black one, and each game in it counts toward the three alternate-helmet games the league allows a team each season.
+- **Helmet:** gold with a **matte finish**, a **gray facemask** and a **black stripe** down the middle, and the Steelers logo on one side, as on the black helmet. It is the only helmet Pittsburgh owns besides the black one, and each game in it counts toward the three alternate-helmet games the league allows a team each season.
 - **Jersey:** gold with **black horizontal stripes**, **large white block letters trimmed in black** on the front, the **City of Pittsburgh crest** on the left shoulder, and **large black block numbers** on the back.
 - **Pants:** **beige**, the color of the canvas pants worn in the 1930s.
 
@@ -72,7 +72,7 @@ Yes. The Steelers wear the 1933 throwback with the matte gold helmet and beige p
 
 **Why do the Steelers have a gold helmet?**
 
-The gold helmet is part of the 1933 throwback, a recreation of what the franchise wore in its first season. It has a matte finish, a gray facemask and a black center stripe, and no logo.
+The gold helmet is part of the 1933 throwback, a recreation of what the franchise wore in its first season. It has a matte finish, a gray facemask, a black center stripe and the Steelers logo on one side, as on the black helmet.
 
 **What do the Steelers' 1933 throwbacks look like?**
 
