@@ -36,7 +36,7 @@ These records come from our own log. ColorWay Sports records the jersey the Lake
 | White (Association) | **5-1** | 1-0 | 4-1 | 118.8 | 115.7 | +3.2 |
 | **All games** | **16-5** | 8-2 | 8-3 | 116.8 | 111.1 | +5.7 |
 
-The game-by-game list and every team's records are on our [Lakers uniform records page](/uniform-records/los-angeles-lakers). League-wide, NBA teams are 100-80 in their Icon jerseys and 118-132 in white; that story is [here](/stories/nba-record-by-jersey-2026-27).
+The game-by-game list and every team's records are on our [Lakers uniform records page](/uniform-records/los-angeles-lakers). League-wide, NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1; that story is [here](/stories/nba-record-by-jersey-2026-27).
 
 ## Best Jersey: White, The One They Wear On The Road
 

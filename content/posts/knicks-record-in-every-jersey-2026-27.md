@@ -39,7 +39,7 @@ These records come from our own log. ColorWay Sports records the jersey the Knic
 | Royal blue and black Specter | **0-1** | 0-1 | 0-0 | 108.0 | 132.0 | -24.0 |
 | **All games** | **12-9** | 7-5 | 5-4 | 109.7 | 105.7 | +4.0 |
 
-The game-by-game list and every team's records are on our [Knicks uniform records page](/uniform-records/new-york-knicks). League-wide, NBA teams are 100-80 in their Icon jerseys and 118-132 in white; that story is [here](/stories/nba-record-by-jersey-2026-27).
+The game-by-game list and every team's records are on our [Knicks uniform records page](/uniform-records/new-york-knicks). League-wide, NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1; that story is [here](/stories/nba-record-by-jersey-2026-27).
 
 ## Best Record: Royal Blue, The Road Jersey Nobody Sees At The Garden
 

@@ -36,7 +36,7 @@ These records come from our own log. ColorWay Sports records the jersey the Celt
 | Black (Statement) | **2-1** | 2-1 | 0-0 | 114.0 | 97.3 | +16.7 |
 | **All games** | **13-8** | 6-2 | 7-6 | 111.3 | 103.1 | +8.2 |
 
-The game-by-game list and every team's records are on our [Celtics uniform records page](/uniform-records/boston-celtics). League-wide, NBA teams are 100-80 in their Icon jerseys and 118-132 in white; that story is [here](/stories/nba-record-by-jersey-2026-27).
+The game-by-game list and every team's records are on our [Celtics uniform records page](/uniform-records/boston-celtics). League-wide, NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1; that story is [here](/stories/nba-record-by-jersey-2026-27).
 
 ## Most Worn: White, The Road Jersey
 

@@ -39,7 +39,7 @@ These records come from our own log. ColorWay Sports records the jersey the Warr
 | Black Specter | **1-1** | 1-1 | 0-0 | 107.5 | 108.5 | -1.0 |
 | **All games** | **11-10** | 9-2 | 2-8 | 110.9 | 111.8 | -0.9 |
 
-The game-by-game list and every team's records are on our [Warriors uniform records page](/uniform-records/golden-state-warriors). League-wide, NBA teams are 100-80 in their Icon jerseys and 118-132 in white; that story is [here](/stories/nba-record-by-jersey-2026-27).
+The game-by-game list and every team's records are on our [Warriors uniform records page](/uniform-records/golden-state-warriors). League-wide, NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1; that story is [here](/stories/nba-record-by-jersey-2026-27).
 
 ## It's Not The Jersey, It's The Building
 
