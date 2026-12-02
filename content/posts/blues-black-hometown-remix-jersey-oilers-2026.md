@@ -1,9 +1,9 @@
 ---
-title: "Blues Black Hometown Remix Jersey: What It Looks Like, Every Date And The 2-0 Record So Far"
+title: "Blues Black Hometown Remix Jersey: What It Looks Like, Every Date And The 3-0-1 Record So Far"
 category: "NHL"
 date: "2026-11-23"
-updatedDate: "2026-11-23"
-excerpt: "The St. Louis Blues wore their black Hometown Remix sweater for the second time on Sunday and came back from 4-1 down in the third period to beat the Oilers 5-4 in a shootout. What the jersey looks like in plain colors, the 2-0 record in it, the eight Remix dates left on the team's schedule and our grade."
+updatedDate: "2026-12-02"
+excerpt: "The St. Louis Blues wore their black Hometown Remix sweater for the second time on November 22 and came back from 4-1 down in the third period to beat the Oilers 5-4 in a shootout. What the jersey looks like in plain colors, the 3-0-1 record in it through four games, the six Remix dates left, starting Wednesday, December 2 against the Penguins, on the team's schedule and our grade."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #102a5c 60%, #6fb6e8 130%)"
 author: "colorway-sports-staff"
 cardStyle: words
@@ -14,7 +14,7 @@ league: "nhl"
 teams: ["st-louis-blues", "edmonton-oilers"]
 ---
 
-**The St. Louis Blues are 2-0 in their black Hometown Remix jersey.** They wore it for the second time on Sunday, November 22, at Enterprise Center, fell behind the Edmonton Oilers 4-1 early in the third period, then scored three goals in just over five minutes and won **5-4 in a shootout**. The team says it was the first time in Blues history they came back from three goals down in the final 10 minutes of regulation to win. The debut, on November 17, was an 8-6 win over Anaheim. Eight Remix nights are left, and the team has published every one of them.
+**The St. Louis Blues are 3-0-1 in their black Hometown Remix jersey, and they wear it again tonight, Wednesday, December 2, against the Pittsburgh Penguins.** The team confirmed it Wednesday morning with a black game day graphic and the words "Back in black." Since the first two wins, the Blues lost 3-2 in a shootout at the Islanders on November 25 and beat the Stars 5-3 on November 27, both in the black Remix. The best night in it is still the second one. They wore it for the second time on Sunday, November 22, at Enterprise Center, fell behind the Edmonton Oilers 4-1 early in the third period, then scored three goals in just over five minutes and won **5-4 in a shootout**. The team says it was the first time in Blues history they came back from three goals down in the final 10 minutes of regulation to win. The debut, on November 17, was an 8-6 win over Anaheim. Six Remix nights are left, and the team has published every one of them.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/StLouisBlues/status/2124699618126536838"></a></blockquote>
@@ -25,8 +25,8 @@ teams: ["st-louis-blues", "edmonton-oilers"]
 
 - **What color is the Blues Hometown Remix jersey?** **Black**, with **blue** stripes and trim and **silver** accents. The team says it is the first Blues uniform to put black and silver together.
 - **How many times have the Blues worn it?** Twice: November 17 against Anaheim and November 22 against Edmonton.
-- **Record in it:** **2-0**. An 8-6 win over the Ducks and a 5-4 shootout win over the Oilers.
-- **How many Remix games are left?** **Eight**, starting Wednesday, November 25 at the Islanders, the only road date.
+- **Record in it:** **3-0-1**. An 8-6 win over the Ducks, a 5-4 shootout win over the Oilers, a 3-2 shootout loss at the Islanders and a 5-3 win over the Stars.
+- **How many Remix games are left?** **Six**, starting tonight, Wednesday, December 2, against the Penguins.
 - **Our grade:** **C+.** A good crest on a jersey in a color the Blues have never really owned.
 
 ## What The Blues Wore Against The Oilers
@@ -74,6 +74,8 @@ From our game-by-game log, every sweater confirmed from game photos:
 <tbody>
 <tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Tue., Nov. 17</td><td style="padding: 8px; border-bottom: 1px solid #eee;">vs. Anaheim Ducks (debut)</td><td style="padding: 8px; border-bottom: 1px solid #eee;">White</td><td style="padding: 8px; border-bottom: 1px solid #eee;"><strong>W 8-6</strong></td></tr>
 <tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Sun., Nov. 22</td><td style="padding: 8px; border-bottom: 1px solid #eee;">vs. Edmonton Oilers</td><td style="padding: 8px; border-bottom: 1px solid #eee;">White</td><td style="padding: 8px; border-bottom: 1px solid #eee;"><strong>W 5-4 SO</strong></td></tr>
+<tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Wed., Nov. 25</td><td style="padding: 8px; border-bottom: 1px solid #eee;">at New York Islanders</td><td style="padding: 8px; border-bottom: 1px solid #eee;">White Hometown Remix</td><td style="padding: 8px; border-bottom: 1px solid #eee;"><strong>L 2-3 SO</strong></td></tr>
+<tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Fri., Nov. 27</td><td style="padding: 8px; border-bottom: 1px solid #eee;">vs. Dallas Stars</td><td style="padding: 8px; border-bottom: 1px solid #eee;">White Hometown Remix</td><td style="padding: 8px; border-bottom: 1px solid #eee;"><strong>W 5-3</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -82,11 +84,9 @@ How the rest of the league has done in these sweaters is in our [Hometown Remix 
 
 ## When Do The Blues Wear The Hometown Remix Next?
 
-Unlike some teams, the Blues published all 10 Remix dates on September 29, in their 2026-27 sweater schedule. Eight are left:
+Unlike some teams, the Blues published all 10 Remix dates on September 29, in their 2026-27 sweater schedule. Six are left:
 
-- **Wednesday, November 25** at New York Islanders (the only road date)
-- **Friday, November 27** vs. Dallas Stars
-- **Wednesday, December 2** vs. Pittsburgh Penguins
+- **Wednesday, December 2** vs. Pittsburgh Penguins (tonight, confirmed by the team)
 - **Sunday, December 13** vs. Tampa Bay Lightning
 - **Tuesday, January 26** vs. Chicago Blackhawks
 - **Saturday, January 30** vs. Vancouver Canucks
@@ -116,10 +116,10 @@ Not as a main color. The team says the Remix is the first Blues uniform to pair 
 The black Hometown Remix, on Sunday, November 22, 2026. The Oilers wore white. The Blues won 5-4 in a shootout.
 
 **What is the Blues' record in the Hometown Remix jersey?**
-2-0. They beat Anaheim 8-6 on November 17 and Edmonton 5-4 in a shootout on November 22.
+3-0-1. They beat Anaheim 8-6 on November 17 and Edmonton 5-4 in a shootout on November 22, lost 3-2 in a shootout at the Islanders on November 25 and beat Dallas 5-3 on November 27.
 
 **How many times will the Blues wear the Hometown Remix?**
-Ten times in 2026-27, according to the team's sweater schedule. Two are done, so eight are left.
+Ten times in 2026-27, according to the team's sweater schedule. Four are done, so six are left.
 
 **When do the Blues wear the Hometown Remix next?**
 Wednesday, November 25 at the New York Islanders, then Friday, November 27 at home against Dallas.

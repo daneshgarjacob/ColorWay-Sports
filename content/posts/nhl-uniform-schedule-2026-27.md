@@ -2,7 +2,7 @@
 title: "NHL Uniform Schedule 2026-27: Every Team's Sweaters and When They Wear Them"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "Every NHL team's 2026-27 uniform schedule in one place: what all 32 clubs wore last game, what they wear next, this week's special sweater nights and the full game-by-game log for each team."
 gradient: "linear-gradient(135deg, #0038A8 0%, #14284b 100%)"
 cardStyle: words
@@ -13,7 +13,7 @@ teams: []
 ---
 
 <!-- nhl-hub-top:start -->
-Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, December 1, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 444 games so far, each from game photos.
+Every NHL club's 2026-27 uniform schedule, in one place, updated Wednesday, December 2, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 444 games so far, each from game photos.
 
 **Last game day, Tuesday, December 1:** 9 games logged. The special looks: [Washington Capitals](/stories/capitals-uniform-schedule-2026-27) in the blue Hometown Remix sweater vs. the Canucks; [Seattle Kraken](/stories/seattle-kraken-uniform-schedule-2026-27) in the black third jersey vs. the Stars. Everyone else wore the usual dark at home and white on the road.
 
@@ -24,6 +24,7 @@ Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, Decemb
 - **Friday, December 4:** [Vancouver Canucks](/stories/canucks-uniform-schedule-2026-27) in the navy Hometown Remix sweater vs. the Sabres.
 - **Saturday, December 5:** [Nashville Predators](/stories/predators-uniform-schedule-2026-27) in the navy Hometown Remix sweater vs. the Blue Jackets; [Boston Bruins](/stories/bruins-uniform-schedule-2026-27) in the brown Hometown Remix Varsity Sweater vs. the Red Wings; [Carolina Hurricanes](/stories/hurricanes-uniform-schedule-2026-27) in the storm gray Hometown Remix sweater vs. the Maple Leafs; [Calgary Flames](/stories/flames-uniform-schedule-2026-27) in the red Hometown Remix sweater with the gold Flaming C vs. the Capitals.
 - **Sunday, December 6:** [Pittsburgh Penguins](/stories/penguins-uniform-schedule-2026-27) in the blue pop-art Hometown Remix sweater vs. the Sharks; [Anaheim Ducks](/stories/ducks-uniform-schedule-2026-27) in the green Hometown Remix sweater vs. the Jets.
+- **Tuesday, December 8:** [Calgary Flames](/stories/flames-uniform-schedule-2026-27) in the red Hometown Remix sweater with the gold Flaming C vs. the Predators; [San Jose Sharks](/stories/sharks-uniform-schedule-2026-27) in the teal Hometown Remix sweater vs. the Kraken; [Montreal Canadiens](/stories/canadiens-uniform-schedule-2026-27) in the white Hometown Remix sweater vs. the Golden Knights.
 
 **Outdoor games:**
 
@@ -43,7 +44,7 @@ Every new sweater, throwback and alternate announced so far is rounded up in [Ne
 ## Every NHL Team's 2026-27 Uniform Schedule
 
 <!-- nhl-hub-teams:start -->
-<div style="margin: 1.5em 0 2.5em; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;"><div style="background: #0038A8; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">All 32 clubs, updated Dec 1</div>
+<div style="margin: 1.5em 0 2.5em; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;"><div style="background: #0038A8; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">All 32 clubs, updated Dec 2</div>
 <div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap;"><a href="/stories/ducks-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Anaheim Ducks</a><span style="font-size: 12px; color: #8a919e;">Last: orange home sweater · Next: Dec 4 vs Kraken</span></div>
 <div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap;"><a href="/stories/bruins-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Boston Bruins</a><span style="font-size: 12px; color: #8a919e;">Last: black home sweater · Next: Dec 5 vs Red Wings</span></div>
 <div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap;"><a href="/stories/sabres-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Buffalo Sabres</a><span style="font-size: 12px; color: #8a919e;">Last: white road sweater · Next: Dec 3 at Flames</span></div>

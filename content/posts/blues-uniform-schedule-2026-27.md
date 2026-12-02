@@ -2,7 +2,7 @@
 title: "Blues Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "What the Blues wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #002F87 0%, #FCB514 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["st-louis-blues"]
 ---
 
 <!-- nhl-top:start -->
-The St. Louis Blues wore the blue home sweater in their last game, a 4-1 loss to the Washington Capitals at Enterprise Center on Saturday, November 28. Next up is Wednesday, December 2, at home against the Pittsburgh Penguins at Enterprise Center, and the Blues are scheduled to wear the black Hometown Remix sweater.
+The St. Louis Blues wore the blue home sweater in their last game, a 4-1 loss to the Washington Capitals at Enterprise Center on Saturday, November 28. Next up is tonight, Wednesday, December 2, at home against the Pittsburgh Penguins at Enterprise Center, and the Blues are scheduled to wear the black Hometown Remix sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Blues Sweater Check, Updated Tuesday, December 1, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>12</strong>, the blue home sweater <strong>11</strong>, the black Hometown Remix sweater <strong>4</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Wednesday, December 2 vs. the Pittsburgh Penguins: the black Hometown Remix sweater, its 5th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Blues Sweater Check, Updated Wednesday, December 2, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>12</strong>, the blue home sweater <strong>11</strong>, the black Hometown Remix sweater <strong>4</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Wednesday, December 2 vs. the Pittsburgh Penguins: the black Hometown Remix sweater, its 5th night this season.</span></div></div>
 
 This is the full St. Louis Blues uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -48,7 +48,7 @@ St. Louis brought back its round "ST. LOUIS BLUES" crest with the Gateway Arch a
 
 It debuted Tuesday, Nov. 17 against the Anaheim Ducks. The Blues wear it 10 times this season: Nov. 17 vs. Ducks, Nov. 22 vs. Oilers, Nov. 25 at Islanders, Nov. 27 vs. Stars, Dec. 2 vs. Penguins, Dec. 13 vs. Lightning, Jan. 26 vs. Blackhawks, Jan. 30 vs. Canucks, Feb. 25 vs. Canucks and March 13 vs. Ducks. Each one is marked in the game log below.
 
-**Record in it: 2-0** after a comeback shootout win over Edmonton on Nov. 22. [The full Remix story: what it looks like, the record and every date left](/stories/blues-black-hometown-remix-jersey-oilers-2026).
+**Record in it: 3-0-1** through four games, after a 5-3 win over Dallas on Nov. 27. The Blues confirmed it for Wednesday, Dec. 2 against the Penguins. [The full Remix story: what it looks like, the record and every date left](/stories/blues-black-hometown-remix-jersey-oilers-2026).
 
 **Our ranking: No. 20 of 32.** See where it lands in [our ranking of all 32 Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-ranked), and every design and debut date in [our NHL Hometown Remix guide](/stories/nhl-hometown-remix-2026-27).
 
@@ -71,7 +71,7 @@ The home dark, the road white, and the Royal (Former Home) third. The league-wid
 
 **What are the St. Louis Blues wearing tonight?**
 
-Next game, Wednesday, December 2, at home against the Pittsburgh Penguins: scheduled to wear the black Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Blues have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Pittsburgh Penguins: scheduled to wear the black Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Blues have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the St. Louis Blues Hometown Remix jersey look like?**
 

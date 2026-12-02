@@ -3,7 +3,8 @@ title: "NBA Teams Win More In Their Icon Jerseys Than In White: Every Team's Rec
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-excerpt: "NBA teams are 102-81 in their Icon jerseys and 120-136 in white through December 1. The Timberwolves are 8-0 in blue, the Trail Blazers 7-0 in red, the Rockets 12-1 in red and 1-4 in white, the Bucks 0-5 in black and the Kings 1-7 in white. Every jersey type's record from our own game-by-game log, the home and road split, and why the jersey is only part of the story."
+updatedDate: "2026-12-02"
+excerpt: "NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1. The Timberwolves are 8-0 in blue, the Trail Blazers 7-0 in red, the Rockets 12-1 in red and 1-4 in white, the Bucks 0-5 in black and the Kings 1-7 in white. Every jersey type's record from our own game-by-game log, the home and road split, and why the jersey is only part of the story."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1d428a 55%, #c8102e 130%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -12,32 +13,32 @@ league: "nba"
 teams: ["minnesota-timberwolves", "portland-trail-blazers", "houston-rockets", "philadelphia-76ers", "new-york-knicks", "san-antonio-spurs", "milwaukee-bucks", "charlotte-hornets", "sacramento-kings", "utah-jazz", "los-angeles-lakers"]
 ---
 
-**NBA teams are 102-81 in their Icon jerseys this season and 120-136 in their white Association jerseys.** The Icon is the team's main color jersey: the Lakers' gold, the Celtics' green, the Rockets' red. Through Tuesday, December 1, it is the only one of the three everyday NBA jerseys with a clearly winning record.
+**NBA teams are 102-82 in their Icon jerseys this season and 121-136 in their white Association jerseys.** The Icon is the team's main color jersey: the Lakers' gold, the Celtics' green, the Rockets' red. Through Tuesday, December 1, it is the only one of the three everyday NBA jerseys with a clearly winning record.
 
-These numbers come from our own log. ColorWay Sports records the jersey every NBA team wears in every game, checks it against game photos, and pairs it with the final score. That is all 310 games and 620 team-games of the 2026-27 season through December 1, and the totals match the standings: 310 wins and 310 losses. One December 1 game, Timberwolves at Trail Blazers, was still being played when we built these numbers and is not included.
+These numbers come from our own log. ColorWay Sports records the jersey every NBA team wears in every game, checks it against game photos, and pairs it with the final score. That is all 311 games and 622 team-games of the 2026-27 season through December 1, and the totals match the standings: 311 wins and 311 losses.
 
 ## Quick Answers
 
-- **Record in Icon jerseys (the main color):** **102-81**, a .557 winning percentage.
-- **Record in white Association jerseys:** **120-136**, a .469 winning percentage. The Bucks' cream counts here, since it is their Association jersey.
+- **Record in Icon jerseys (the main color):** **102-82**, a .554 winning percentage.
+- **Record in white Association jerseys:** **121-136**, a .471 winning percentage. The Bucks' cream counts here, since it is their Association jersey.
 - **Record in Statement jerseys (the alternate color):** **80-80**, exactly .500.
 - **Unbeaten (3+ games):** Timberwolves blue **8-0**, Trail Blazers red **7-0**, Rockets black **4-0**, 76ers red **4-0**, Knicks blue **3-0**, Spurs silver **3-0**.
 - **Winless (3+ games):** Bucks black **0-5**, Hornets purple **0-4**, Kings purple **0-3**, Jazz black **0-3**. All four are Statement jerseys.
 - **The biggest split:** the Rockets are **12-1 in red** and **4-0 in black**, and **1-4 in white**.
 - **The worst jersey with real volume:** the Kings' white, **1-7**.
-- **Is it the jersey?** Partly no. Teams wear their Icon at home more often, and two very good teams (the Rockets and Timberwolves) wear it most. Without those two, the Icon is 82-80. Even so, the Icon beats white on the road too, 46-41 against 75-86.
+- **Is it the jersey?** Partly no. Teams wear their Icon at home more often, and two very good teams (the Rockets and Timberwolves) wear it most. Without those two, the Icon is 82-81. Even so, the Icon beats white on the road too, 46-41 against 76-86.
 
 ## The Record In Every Type Of NBA Jersey
 
 | Jersey type | What it is | Record | Win % | At home | On the road | Points for / against |
 |---|---|---|---|---|---|---|
-| Icon | The main team color | **102-81** | .557 | 56-40 | 46-41 | 114.5 / 112.4 |
+| Icon | The main team color | **102-82** | .554 | 56-41 | 46-41 | 114.4 / 112.5 |
 | Statement | The alternate color | **80-80** | .500 | 55-51 | 25-29 | 112.3 / 112.1 |
-| Association | White (cream for the Bucks) | **120-136** | .469 | 45-50 | 75-86 | 112.0 / 113.1 |
+| Association | White (cream for the Bucks) | **121-136** | .471 | 45-50 | 76-86 | 112.0 / 113.1 |
 | Classic | Throwbacks | **5-8** | .385 | 1-4 | 4-4 | 109.7 / 115.4 |
 | Specter | Nike's new alternate for eight teams | **2-5** | .286 | 2-5 | none | 104.3 / 111.9 |
 | City | City Edition | **1-0** | 1.000 | 1-0 | none | 137.0 / 130.0 |
-| **All games** | | **310-310** | .500 | 160-150 | 150-160 | |
+| **All games** | | **311-311** | .500 | 160-151 | 151-160 | |
 
 Teams in their Icon jerseys outscore their opponents by 2.0 points a game. In white, they get outscored by 1.1. In the Statement, it is a wash.
 
@@ -47,26 +48,26 @@ Every team's own record in each of its jerseys is on our [NBA uniform records pa
 
 Here is the honest catch. In the NBA, the home team picks its jersey first and the road team wears something that contrasts. So white is mostly a road jersey now. In our log:
 
-- **The road team wore white in 161 of 310 games.**
+- **The road team wore white in 162 of 311 games.**
 - **The home team wore white in 95.**
 - **Neither team wore white in 54**, color against color.
 - No game had both teams in white.
 
-Road teams lose more than home teams (home teams are 160-150 this season), so white starts with a built-in handicap. The Icon is the opposite: 96 of its 183 games were at home.
+Road teams lose more than home teams (home teams are 160-151 this season), so white starts with a built-in handicap. The Icon is the opposite: 97 of its 184 games were at home.
 
 But the home court does not explain all of it. Compare each jersey against itself, home with home and road with road:
 
 | Jersey type | At home | Home win % | On the road | Road win % |
 |---|---|---|---|---|
-| Icon | 56-40 | .583 | 46-41 | .529 |
+| Icon | 56-41 | .577 | 46-41 | .529 |
 | Statement | 55-51 | .519 | 25-29 | .463 |
-| White | 45-50 | .474 | 75-86 | .466 |
+| White | 45-50 | .474 | 76-86 | .469 |
 
-The Icon wins more at home and on the road. When a home team wears white, it is 45-50. When a home team wears any color, it is 115-100.
+The Icon wins more at home and on the road. When a home team wears white, it is 45-50. When a home team wears any color, it is 115-101.
 
-Then there is team quality. If every team won at its season winning percentage in every jersey, the Icon would be about 95-88, not 102-81, and white would be about 128-128, not 120-136. So the Icon is about seven wins better than the teams wearing it, and white is about eight wins worse. The Statement lands right where it should, 80 wins against about 79 expected.
+Then there is team quality. If every team won at its season winning percentage in every jersey, the Icon would be about 96-88, not 102-82, and white would be about 128-129, not 121-136. So the Icon is about six wins better than the teams wearing it, and white is about seven wins worse. The Statement lands right where it should, 80 wins against about 79 expected.
 
-Most of the Icon's edge belongs to two teams. The Rockets are 12-1 in red and the Timberwolves are 8-0 in blue. Take them out and the rest of the league is 82-80 in its Icon. When an Icon jersey meets a white one head to head, the Icon team is 71-51.
+Most of the Icon's edge belongs to two teams. The Rockets are 12-1 in red and the Timberwolves are 8-0 in blue. Take them out and the rest of the league is 82-81 in its Icon. When an Icon jersey meets a white one head to head, the Icon team is 71-52.
 
 **Our read:** the white jersey is not cursed. It is the jersey of the road team, and road teams lose. The Icon is not magic either. It is the jersey good teams wear when it matters, and right now two of the best teams in the league wear theirs a lot.
 
@@ -74,8 +75,8 @@ Most of the Icon's edge belongs to two teams. The Rockets are 12-1 in red and th
 
 | Team | Jersey | Record | Home / road | Team record |
 |---|---|---|---|---|
-| [Timberwolves](/uniform-records/minnesota-timberwolves) | Blue Icon | **8-0** | 5-0 / 3-0 | 15-6 |
-| [Trail Blazers](/uniform-records/portland-trail-blazers) | Red Statement | **7-0** | 3-0 / 4-0 | 14-6 |
+| [Timberwolves](/uniform-records/minnesota-timberwolves) | Blue Icon | **8-0** | 5-0 / 3-0 | 16-6 |
+| [Trail Blazers](/uniform-records/portland-trail-blazers) | Red Statement | **7-0** | 3-0 / 4-0 | 14-7 |
 | [Rockets](/uniform-records/houston-rockets) | Black Statement | **4-0** | 4-0 / none | 17-5 |
 | [76ers](/uniform-records/philadelphia-76ers) | Red Statement | **4-0** | 2-0 / 2-0 | 17-5 |
 | [Knicks](/uniform-records/new-york-knicks) | Blue Icon | **3-0** | none / 3-0 | 12-9 |
@@ -84,9 +85,9 @@ Most of the Icon's edge belongs to two teams. The Rockets are 12-1 in red and th
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:660px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-icon.jpg" alt="Minnesota Timberwolves blue Icon Edition jersey, 8-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Timberwolves blue &middot; 8-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/trail-blazers-statement.jpg" alt="Portland Trail Blazers red Statement Edition jersey, 7-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Trail Blazers red &middot; 7-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/rockets-statement.jpg" alt="Houston Rockets black Statement Edition jersey, 4-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Rockets black &middot; 4-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/76ers-statement.jpg" alt="Philadelphia 76ers red Statement Edition jersey, 4-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">76ers red &middot; 4-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/knicks-icon.jpg" alt="New York Knicks blue Icon Edition jersey, 3-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Knicks blue &middot; 3-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/spurs-statement.jpg" alt="San Antonio Spurs silver Statement Edition jersey, 3-0 in 2026-27 through December 1" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Spurs silver &middot; 3-0</figcaption></figure></div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The six NBA jerseys worn at least three times without a loss, through December 1. None of the six was worn on December 1.</p>
 
-**The Timberwolves** have won by 17.5 points a game in blue. They are 12-1 in their two dark jerseys (blue and black) and 3-5 in white, including 0-3 in white at home.
+**The Timberwolves** have won by 17.5 points a game in blue. They are 12-1 in their two dark jerseys (blue and black) and 4-5 in white, including 0-3 in white at home.
 
-**The Trail Blazers' red** might be the best story on this list. Portland is 14-6, but only 7-6 in everything else. In red it is 7-0, and four of those wins came on the road, at Sacramento, Utah, Denver and Phoenix.
+**The Trail Blazers' red** might be the best story on this list. Portland is 14-7, but only 7-7 in everything else. In red it is 7-0, and four of those wins came on the road, at Sacramento, Utah, Denver and Phoenix.
 
 **The Knicks** have worn blue three times, all on the road, and won all three: at Cleveland, at Toronto and at Minnesota.
 
@@ -113,10 +114,10 @@ The Bucks' black is the worst of the four. Milwaukee has lost by 12.8 points a g
 
 Houston is 17-5, and almost all of it came in color. The Rockets are **12-1 in the red Icon**, 7-0 at home and 5-1 on the road, winning by 10.8 points a game. They are **4-0 in the black Statement**, all at home, by 19.5 a game. In **white they are 1-4**: 1-1 at home and 0-3 on the road. Their last red game was a 119-114 win over Toronto on Tuesday, December 1. Every Rockets game and jersey is on the [Rockets uniform schedule](/stories/rockets-uniform-schedule-2026-27).
 
-## The Timberwolves: 12-1 In Color, 3-5 In White
+## The Timberwolves: 12-1 In Color, 4-5 In White
 
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:660px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-icon.jpg" alt="Minnesota Timberwolves blue Icon Edition jersey, 8-0 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Blue &middot; 8-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-statement.jpg" alt="Minnesota Timberwolves black Statement Edition jersey, 4-1 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Black &middot; 4-1</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-association.jpg" alt="Minnesota Timberwolves white Association Edition jersey, 3-5 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 3-5</figcaption></figure></div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Timberwolves in every jersey they have worn, through November 30.</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:660px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-icon.jpg" alt="Minnesota Timberwolves blue Icon Edition jersey, 8-0 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Blue &middot; 8-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-statement.jpg" alt="Minnesota Timberwolves black Statement Edition jersey, 4-1 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Black &middot; 4-1</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-association.jpg" alt="Minnesota Timberwolves white Association Edition jersey, 4-5 in 2026-27" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 4-5</figcaption></figure></div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Timberwolves in every jersey they have worn, through December 1.</p>
 
 Minnesota is the other team carrying the Icon number. Blue is 8-0, black is 4-1, and every one of the five black games was at home. The odd part is white at home: the Wolves are 0-3 when they wear white at Target Center. See the [Timberwolves uniform schedule](/stories/timberwolves-uniform-schedule-2026-27) for every game.
 
@@ -151,21 +152,21 @@ And some teams should put a jersey away for a while. The Bucks are 0-5 in black 
 
 ## How We Count
 
-Every record comes from our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27). We log the jersey each team actually wore, confirm it from game photos, and pair it with the final score. "Icon," "Association," "Statement," "Classic," "City" and "Specter" are Nike's names for each type of jersey. The Bucks' cream jersey counts as Association, because that is their Association jersey. Records here run through the games of Tuesday, December 1, 2026, except Timberwolves at Trail Blazers, which was still being played. The "expected" numbers above give every team its season winning percentage in every game; they are a rough check on team quality, not a model.
+Every record comes from our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27). We log the jersey each team actually wore, confirm it from game photos, and pair it with the final score. "Icon," "Association," "Statement," "Classic," "City" and "Specter" are Nike's names for each type of jersey. The Bucks' cream jersey counts as Association, because that is their Association jersey. Records here run through the games of Tuesday, December 1, 2026. The "expected" numbers above give every team its season winning percentage in every game; they are a rough check on team quality, not a model.
 
 ## Frequently Asked Questions
 
 **Do NBA teams win more in their Icon jerseys?**
 
-So far in 2026-27, yes. Through December 1, NBA teams are 102-81 (.557) in their Icon jerseys, 80-80 in their Statement jerseys and 120-136 (.469) in white. Part of that is home court and team quality: the Rockets and Timberwolves alone are 20-1 in their Icons.
+So far in 2026-27, yes. Through December 1, NBA teams are 102-82 (.554) in their Icon jerseys, 80-80 in their Statement jerseys and 121-136 (.471) in white. Part of that is home court and team quality: the Rockets and Timberwolves alone are 20-1 in their Icons.
 
 **What is the NBA record in white jerseys this season?**
 
-120-136 through December 1. White is mostly worn by the road team now: road teams wore white in 161 of 310 games, and home teams wore it in 95.
+121-136 through December 1. White is mostly worn by the road team now: road teams wore white in 162 of 311 games, and home teams wore it in 95.
 
 **Do NBA home teams wear white?**
 
-Sometimes, but not usually. Through December 1, the home team wore white in 95 of 310 games. In 161 the home team wore a color and the road team wore white, and in 54 both teams wore color. Home teams are 45-50 in white and 115-100 in color.
+Sometimes, but not usually. Through December 1, the home team wore white in 95 of 311 games. In 162 the home team wore a color and the road team wore white, and in 54 both teams wore color. Home teams are 45-50 in white and 115-101 in color.
 
 **Which NBA jerseys are undefeated in 2026-27?**
 
@@ -197,7 +198,7 @@ Among jerseys worn at least three times: the Bucks' black Statement (0-5), the H
 
 **What is the Timberwolves' record in blue?**
 
-8-0 in the blue Icon through November 30, the best unbeaten jersey in the league. Minnesota is 4-1 in black and 3-5 in white.
+8-0 in the blue Icon through December 1, the best unbeaten jersey in the league. Minnesota is 4-1 in black and 4-5 in white.
 
 **What is the record in the NBA Specter Edition jerseys?**
 
@@ -205,7 +206,7 @@ Among jerseys worn at least three times: the Bucks' black Statement (0-5), the H
 
 **Where does this data come from?**
 
-From ColorWay Sports' own NBA uniform log: the jersey every team wore in every game, confirmed from game photos and paired with the final score. The totals match the standings, 310 wins and 310 losses through December 1.
+From ColorWay Sports' own NBA uniform log: the jersey every team wore in every game, confirmed from game photos and paired with the final score. The totals match the standings, 311 wins and 311 losses through December 1.
 
 ## More NBA Uniform Data
 
@@ -221,4 +222,4 @@ From ColorWay Sports' own NBA uniform log: the jersey every team wore in every g
 - [Maple Leafs record in every sweater](/stories/maple-leafs-record-in-every-sweater-2026-27)
 - [Bruins record in every sweater](/stories/bruins-record-in-every-sweater-2026-27)
 
-*Sources: ColorWay Sports NBA game-by-game uniform log, regular season through December 1, 2026, except Timberwolves at Trail Blazers, confirmed from game photos and paired with final scores. Jersey names are Nike's. ColorWay Sports is an independent design site and is not affiliated with the NBA or its teams.*
+*Sources: ColorWay Sports NBA game-by-game uniform log, regular season through December 1, 2026, confirmed from game photos and paired with final scores. Jersey names are Nike's. ColorWay Sports is an independent design site and is not affiliated with the NBA or its teams.*

@@ -4326,6 +4326,20 @@
       "confirmed": true,
       "source": "ESPN game highlights (Grizzlies white Association; 76ers black Specter with the red ember pattern, first game in it; https://www.espn.com/nba/game/_/gameId/401910069)"
     },
+    "2026-12-01 MIN@POR": {
+      "score": {
+        "away": 113,
+        "home": 104
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game photos and highlights (Timberwolves white Association with WOLVES in navy and green trim; Trail Blazers black Icon with the red and white sash; https://www.espn.com/nba/game/_/gameId/401910074)"
+    },
     "2026-12-01 NYK@CHI": {
       "score": {
         "away": 117,

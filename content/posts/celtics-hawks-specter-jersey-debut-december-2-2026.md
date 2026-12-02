@@ -2,24 +2,32 @@
 title: "Celtics And Hawks Specter Jersey Debut Wednesday: What They Look Like, Game Times And Every Specter Date Left"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Celtics and Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2: Boston in black and glowing green against the Hornets in teal, Atlanta in black with blue, teal and lime streaks against the Pacers in yellow. Tip times, what each jersey looks like, how the first seven Specter games went (2-5) and every Specter date left for all eight teams."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0b3b22 55%, #1f8fd6 130%)"
 author: "colorway-sports-staff"
 cardStyle: words
 kicker: Debut Night
 logoSrc: "/logos/leagues/nba.png"
+coverImage: "/images/posts/celtics-hawks-specter-jersey-debut-december-2-2026/cover.jpg"
+coverImagePosition: "center 40%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Boston Celtics"
+  url: "https://x.com/celtics/status/2128146000900665404"
+  license: "via the team"
+homepageHero: "2026-12-02"
 league: "nba"
 teams: ["boston-celtics", "atlanta-hawks", "charlotte-hornets", "indiana-pacers", "los-angeles-lakers", "philadelphia-76ers", "golden-state-warriors", "detroit-pistons", "new-york-knicks", "sacramento-kings"]
 ---
 
-**The Boston Celtics and Atlanta Hawks wear their Nike Specter Edition jerseys for the first time on Wednesday, December 2, both at home.** The Celtics host the Charlotte Hornets at TD Garden at 7:30 p.m. ET, and the Hawks host the Indiana Pacers at State Farm Arena at 8:00 p.m. ET. They will be the sixth and seventh teams to wear the Specter, after the 76ers debuted theirs on Tuesday. That leaves only the Lakers, who wait until December 14.
+**The Boston Celtics and Atlanta Hawks wear their Nike Specter Edition jerseys for the first time tonight, Wednesday, December 2, both at home.** The Celtics host the Charlotte Hornets at TD Garden at 7:30 p.m. ET, and the Hawks host the Indiana Pacers at State Farm Arena at 8:00 p.m. ET. They will be the sixth and seventh teams to wear the Specter, after the 76ers debuted theirs on Tuesday. That leaves only the Lakers, who wait until December 14. The Celtics confirmed it on Wednesday morning with new photos of the jersey and the words "Specter debuts on court TONIGHT."
 
 So far the Specter has not been a winning jersey. Teams are **2-5** in it through Tuesday, December 1. The wins are the Warriors' buzzer-beater over the Clippers on November 29 and the 76ers' 103-97 debut win over the Grizzlies on December 1. We log what every NBA team wears in every game and match it to the final score, so that record comes straight from our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).
 
 ## Quick Answers
 
-- **When do the Celtics wear the Specter jersey for the first time?** Wednesday, December 2, at home against the Hornets, 7:30 p.m. ET.
+- **When do the Celtics wear the Specter jersey for the first time?** Tonight, Wednesday, December 2, at home against the Hornets, 7:30 p.m. ET. The team confirmed it Wednesday morning.
 - **When do the Hawks wear it for the first time?** Wednesday, December 2, at home against the Pacers, 8:00 p.m. ET. It is the second night of a back-to-back for Atlanta, which lost 105-100 at Miami on Tuesday, in white.
 - **What does the Celtics Specter look like?** A dark base, close to black at the top, with a big glowing Celtics green sweep across the front, dark numbers outlined in white and white piping.
 - **What does the Hawks Specter look like?** Black with bright blue and teal streaks across the front, flashes of lime green low on the jersey, numbers outlined in white and white piping.
@@ -37,6 +45,13 @@ So far the Specter has not been a winning jersey. Teams are **2-5** in it throug
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' official Specter photo, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+**Confirmed for tonight:** the Celtics posted four new photos of players in the jersey on Wednesday morning and wrote that the Specter "debuts on court TONIGHT."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2128146000900665404"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics confirm the Specter for Wednesday night, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
 
 **What the Hornets wear:** the **teal Icon Edition**, with white pinstripes and a white HORNETS wordmark, per the NBA's game-by-game uniform schedule. That makes it a color-on-color game: dark green against teal. It should still read, because the Celtics' jersey is so much darker at the top.
 

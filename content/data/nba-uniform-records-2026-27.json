@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 620,
-  "teamGamesUnlogged": 2
+  "teamGamesCounted": 622,
+  "teamGamesUnlogged": 0
  },
  "teams": [
   {
@@ -4846,18 +4846,122 @@
    "name": "Minnesota Timberwolves",
    "nickname": "Timberwolves",
    "gamesPlayed": 22,
-   "gamesCounted": 21,
-   "w": 15,
+   "gamesCounted": 22,
+   "w": 16,
    "l": 6,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-12-01",
-     "opponent": "Portland Trail Blazers",
-     "home": false
-    }
-   ],
+   "missing": [],
    "combos": [
+    {
+     "id": "white",
+     "jerseyName": "White",
+     "edition": "Association Edition",
+     "jerseyKey": "timberwolves-association",
+     "helmet": "",
+     "jersey": "White",
+     "pants": "",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nba-daily-tracker/timberwolves-association.jpg",
+     "w": 4,
+     "l": 5,
+     "t": 0,
+     "games": [
+      {
+       "date": "2026-10-26",
+       "opponent": "Cleveland Cavaliers",
+       "home": false,
+       "teamScore": 125,
+       "oppScore": 127,
+       "result": "L",
+       "ot": true,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-28",
+       "opponent": "Golden State Warriors",
+       "home": true,
+       "teamScore": 114,
+       "oppScore": 119,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-31",
+       "opponent": "San Antonio Spurs",
+       "home": false,
+       "teamScore": 111,
+       "oppScore": 121,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-06",
+       "opponent": "New Orleans Pelicans",
+       "home": false,
+       "teamScore": 115,
+       "oppScore": 109,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-14",
+       "opponent": "Chicago Bulls",
+       "home": true,
+       "teamScore": 106,
+       "oppScore": 117,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "New York Knicks",
+       "home": true,
+       "teamScore": 99,
+       "oppScore": 102,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Oklahoma City Thunder",
+       "home": false,
+       "teamScore": 113,
+       "oppScore": 106,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Sacramento Kings",
+       "home": false,
+       "teamScore": 116,
+       "oppScore": 98,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-01",
+       "opponent": "Portland Trail Blazers",
+       "home": false,
+       "teamScore": 113,
+       "oppScore": 104,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      }
+     ]
+    },
     {
      "id": "blue",
      "jerseyName": "Blue",
@@ -4952,106 +5056,6 @@
        "home": true,
        "teamScore": 106,
        "oppScore": 105,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "white",
-     "jerseyName": "White",
-     "edition": "Association Edition",
-     "jerseyKey": "timberwolves-association",
-     "helmet": "",
-     "jersey": "White",
-     "pants": "",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nba-daily-tracker/timberwolves-association.jpg",
-     "w": 3,
-     "l": 5,
-     "t": 0,
-     "games": [
-      {
-       "date": "2026-10-26",
-       "opponent": "Cleveland Cavaliers",
-       "home": false,
-       "teamScore": 125,
-       "oppScore": 127,
-       "result": "L",
-       "ot": true,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-28",
-       "opponent": "Golden State Warriors",
-       "home": true,
-       "teamScore": 114,
-       "oppScore": 119,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-31",
-       "opponent": "San Antonio Spurs",
-       "home": false,
-       "teamScore": 111,
-       "oppScore": 121,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-06",
-       "opponent": "New Orleans Pelicans",
-       "home": false,
-       "teamScore": 115,
-       "oppScore": 109,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-14",
-       "opponent": "Chicago Bulls",
-       "home": true,
-       "teamScore": 106,
-       "oppScore": 117,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-19",
-       "opponent": "New York Knicks",
-       "home": true,
-       "teamScore": 99,
-       "oppScore": 102,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-25",
-       "opponent": "Oklahoma City Thunder",
-       "home": false,
-       "teamScore": 113,
-       "oppScore": 106,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-29",
-       "opponent": "Sacramento Kings",
-       "home": false,
-       "teamScore": 116,
-       "oppScore": 98,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -6863,17 +6867,11 @@
    "name": "Portland Trail Blazers",
    "nickname": "Trail Blazers",
    "gamesPlayed": 21,
-   "gamesCounted": 20,
+   "gamesCounted": 21,
    "w": 14,
-   "l": 6,
+   "l": 7,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-12-01",
-     "opponent": "Minnesota Timberwolves",
-     "home": true
-    }
-   ],
+   "missing": [],
    "combos": [
     {
      "id": "white",
@@ -7100,7 +7098,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/trail-blazers-icon.jpg",
      "w": 2,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -7129,6 +7127,16 @@
        "home": false,
        "teamScore": 96,
        "oppScore": 97,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-01",
+       "opponent": "Minnesota Timberwolves",
+       "home": true,
+       "teamScore": 104,
+       "oppScore": 113,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
