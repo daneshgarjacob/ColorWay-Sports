@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 642,
-  "teamGamesUnlogged": 2
+  "teamGamesCounted": 644,
+  "teamGamesUnlogged": 0
  },
  "teams": [
   {
@@ -3531,17 +3531,11 @@
    "name": "LA Clippers",
    "nickname": "Clippers",
    "gamesPlayed": 21,
-   "gamesCounted": 20,
+   "gamesCounted": 21,
    "w": 5,
-   "l": 15,
+   "l": 16,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-12-02",
-     "opponent": "Minnesota Timberwolves",
-     "home": true
-    }
-   ],
+   "missing": [],
    "combos": [
     {
      "id": "white",
@@ -3668,7 +3662,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/clippers-icon.jpg",
      "w": 1,
-     "l": 5,
+     "l": 6,
      "t": 0,
      "games": [
       {
@@ -3727,6 +3721,16 @@
        "home": true,
        "teamScore": 107,
        "oppScore": 132,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-02",
+       "opponent": "Minnesota Timberwolves",
+       "home": true,
+       "teamScore": 122,
+       "oppScore": 124,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -5002,17 +5006,11 @@
    "name": "Minnesota Timberwolves",
    "nickname": "Timberwolves",
    "gamesPlayed": 23,
-   "gamesCounted": 22,
-   "w": 16,
+   "gamesCounted": 23,
+   "w": 17,
    "l": 6,
    "t": 0,
-   "missing": [
-    {
-     "date": "2026-12-02",
-     "opponent": "LA Clippers",
-     "home": false
-    }
-   ],
+   "missing": [],
    "combos": [
     {
      "id": "white",
@@ -5028,7 +5026,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/timberwolves-association.jpg",
-     "w": 4,
+     "w": 5,
      "l": 5,
      "t": 0,
      "games": [
@@ -5118,6 +5116,16 @@
        "home": false,
        "teamScore": 113,
        "oppScore": 104,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-02",
+       "opponent": "LA Clippers",
+       "home": false,
+       "teamScore": 124,
+       "oppScore": 122,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"

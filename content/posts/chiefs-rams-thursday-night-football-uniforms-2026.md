@@ -3,7 +3,7 @@ title: "Chiefs Vs. Rams Uniforms: What Both Teams Are Wearing On Thursday Night 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-03"
 excerpt: "Chiefs vs. Rams uniforms for Thursday Night Football, December 3, 2026: the Rams confirmed the gold Classic Sol throwback at SoFi Stadium, and Kansas City is expected in white. Kickoff, TV, each team's record in these looks and what to watch for."
 gradient: "linear-gradient(135deg, #FFD100 0%, #003594 55%, #E31837 130%)"
 cardStyle: words
@@ -13,6 +13,14 @@ logoSrc2: "/logos/teams/nfl-kansas-city-chiefs.png"
 league: "nfl"
 teams: ["los-angeles-rams", "kansas-city-chiefs"]
 resurfaceOnUpdate: true
+coverImage: "/images/posts/chiefs-rams-thursday-night-football-uniforms-2026/cover.jpg"
+coverImagePosition: "center 25%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Los Angeles Rams"
+  url: "https://x.com/RamsNFL/status/2102226713749201156"
+  license: "via the team"
+homepageHero: "2026-12-03"
 ---
 
 **The Rams wear the gold Classic Sol throwback against the Chiefs on Thursday Night Football, and the team confirmed it on Monday, November 30, with a game-week video of its players in the gold jersey and royal helmet.** Los Angeles put the gold jersey on two dates when it set its 2026 uniform schedule, and this is the second and last one: **Thursday, December 3, at 8:15 p.m. Eastern (5:15 p.m. Pacific) on Prime Video from SoFi Stadium.** Kansas City is expected in its white road jersey, so it should be gold against white under the lights.

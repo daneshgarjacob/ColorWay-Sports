@@ -3,7 +3,7 @@ title: "NBA Teams Win More In Their Icon Jerseys Than In White: Every Team's Rec
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "NBA teams are 106-84 in their Icon jerseys and 124-139 in white through December 2. The Timberwolves are 8-0 in blue, the Trail Blazers 7-0 in red, the Rockets 12-1 in red and 1-4 in white, the Bucks 0-5 in black and the Kings 1-7 in white. Every jersey type's record from our own game-by-game log, the home and road split, and why the jersey is only part of the story."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1d428a 55%, #c8102e 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ teams: ["minnesota-timberwolves", "portland-trail-blazers", "houston-rockets", "
 
 **NBA teams are 106-84 in their Icon jerseys this season and 124-139 in their white Association jerseys.** The Icon is the team's main color jersey: the Lakers' gold, the Celtics' green, the Rockets' red. Through Wednesday, December 2, it is the only one of the three everyday NBA jerseys with a clearly winning record.
 
-These numbers come from our own log. ColorWay Sports records the jersey every NBA team wears in every game, checks it against game photos, and pairs it with the final score. That is all 321 completed games and 642 team-games of the 2026-27 season through December 2, and the totals match the standings: 321 wins and 321 losses. Timberwolves at Clippers on December 2 was still being played and is not included.
+These numbers come from our own log. ColorWay Sports records the jersey every NBA team wears in every game, checks it against game photos, and pairs it with the final score. That is all 321 completed games and 642 team-games of the 2026-27 season through December 2, and the totals match the standings: 321 wins and 321 losses. Timberwolves at Clippers on December 2 ended after this count (Minnesota won 124-122 in white, with the Clippers in navy) and goes into the next update.
 
 ## Quick Answers
 

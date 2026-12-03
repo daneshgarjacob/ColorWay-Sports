@@ -1,7 +1,7 @@
 {
  "note": "NHL final scores and a standings snapshot from ESPN's public API, cached by scripts/build-uniform-records.mjs. The site build reads the records file built from this and never calls ESPN.",
  "season": "2026-27",
- "fetched": "2026-12-03T05:46:15.638Z",
+ "fetched": "2026-12-03T15:38:39.963Z",
  "standings": {
   "CAR": {
    "w": 21,

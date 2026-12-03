@@ -4466,6 +4466,20 @@
       "confirmed": true,
       "source": "ESPN game highlights (Grizzlies white Association; Pistons blue Icon; https://www.espn.com/nba/game/_/gameId/401910076)"
     },
+    "2026-12-02 MIN@LAC": {
+      "score": {
+        "away": 124,
+        "home": 122
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Timberwolves white Association; Clippers navy Icon; https://www.espn.com/nba/game/_/gameId/401910084)"
+    },
     "2026-12-02 NYK@MIL": {
       "score": {
         "away": 103,

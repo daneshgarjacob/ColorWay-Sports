@@ -1,10 +1,10 @@
 ---
-title: "Utah Mammoth Mountain Blue Hometown Remix Jersey Returns Wednesday Vs. Jets: Still Looking For Its First Win"
+title: "Utah Mammoth Mountain Blue Hometown Remix Jersey Gets Its First Win: 6-5 Over The Jets In A Shootout"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-01"
-updatedDate: "2026-12-02"
-excerpt: "The Utah Mammoth are set to wear their Mountain Blue Hometown Remix jersey for the third time on Wednesday, Dec. 2, against the Winnipeg Jets at Delta Center. Utah is 0-0-2 in it, an overtime loss in Montreal and a 1-0 shootout loss to St. Louis, and one of seven NHL teams still without a Remix win. What the jersey looks like, every date it is worn, how the league is doing in the Remix and our matchup grade."
+updatedDate: "2026-12-03"
+excerpt: "The Utah Mammoth wore their Mountain Blue Hometown Remix jersey for the third time on Wednesday, Dec. 2, and beat the Winnipeg Jets 6-5 in a shootout at Delta Center, their first win in it. Utah is now 1-0-2 in Mountain Blue, after an overtime loss in Montreal and a 1-0 shootout loss to St. Louis. What the jersey looks like, every date it is worn, how the league is doing in the Remix and our matchup grade."
 gradient: "linear-gradient(135deg, #0b0f14 0%, #1d3f63 55%, #6fa8dc 130%)"
 cardStyle: words
 kicker: "NHL Uniforms"
@@ -34,11 +34,11 @@ Utah is **0-0-2** in Mountain Blue: a **5-4 overtime loss** at Montreal in the d
 
 ## Quick Answers
 
-- **What are the Mammoth wearing Wednesday?** The Mountain Blue Hometown Remix jersey. The team's game-day post on Wednesday morning says it: "Suiting up in our hometown remix." Our tracker logs it as worn once game photos confirm it.
-- **What are the Jets wearing?** **Expected**: the white road sweater.
+- **What did the Mammoth wear Wednesday?** The Mountain Blue Hometown Remix jersey, confirmed from game photos. The team's game-day post on Wednesday morning said it: "Suiting up in our hometown remix."
+- **What did the Jets wear?** The white road sweater, confirmed from game photos.
 - **What does the Remix look like?** Mountain blue with black and white. The U-and-tusk logo is on the chest, the stripes form rising tusks when the arms hang down, and the Wasatch Range is printed inside the hem.
 - **How many times do the Mammoth wear it?** Five: Nov. 5 at Montreal, Nov. 12 vs. St. Louis, Dec. 2 vs. Winnipeg, Feb. 12 vs. Calgary and March 13 vs. Philadelphia.
-- **Utah's record in it:** **0-0-2**, two points from two games, both lost after regulation.
+- **Utah's record in it:** **1-0-2** after Wednesday's 6-5 shootout win. Before the game it was 0-0-2, both lost after regulation.
 - **League-wide Remix record at home:** **33-28-7** through Nov. 30.
 - **Our ranking:** No. 8 of 32 in [our Hometown Remix ranking](/stories/nhl-hometown-remix-jerseys-ranked).
 - **Our matchup grade for Wednesday:** **B+**.
@@ -65,7 +65,7 @@ From our [Mammoth uniform schedule](/stories/utah-mammoth-uniform-schedule-2026-
 <thead><tr><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#1d3f63;">Date</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#1d3f63;">Game</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#1d3f63;">Status</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#1d3f63;">Result</th></tr></thead><tbody>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Thu, Nov. 5</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">at Montreal Canadiens (debut)</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#1a7f37;font-weight:700;">Confirmed</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Lost 5-4 in overtime</td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Thu, Nov. 12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. St. Louis Blues</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#1a7f37;font-weight:700;">Confirmed</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Lost 1-0 in a shootout</td></tr>
-<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Wed, Dec. 2</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Winnipeg Jets</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#8892a0;font-weight:700;">Expected</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">7:30 p.m. MT</td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Wed, Dec. 2</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Winnipeg Jets</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#1a7f37;font-weight:700;">Confirmed</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">Won 6-5 in a shootout</td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Fri, Feb. 12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Calgary Flames</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#8892a0;font-weight:700;">Expected</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;"></td></tr>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;font-weight:700;">Sat, March 13</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;">vs. Philadelphia Flyers</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;color:#8892a0;font-weight:700;">Expected</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;font-size:0.9em;"></td></tr>
 </tbody></table></div>
@@ -110,7 +110,7 @@ It is not an A because there is no contrast story: one team in a bright special 
 
 **What jersey are the Utah Mammoth wearing against the Jets?**
 
-The Mountain Blue Hometown Remix jersey, per the team's posted Remix schedule for Wednesday, December 2, 2026, at Delta Center. Our tracker confirms it from game photos the morning after.
+The Mountain Blue Hometown Remix jersey. Utah wore it on Wednesday, December 2, 2026, at Delta Center and won 6-5 in a shootout, confirmed from game photos.
 
 **What does the Utah Mammoth Hometown Remix jersey look like?**
 
@@ -118,7 +118,7 @@ Mountain blue with black and white. The U-and-tusk logo is on the chest, the arm
 
 **What is the Mammoth's record in the Hometown Remix jersey?**
 
-0-0-2: a 5-4 overtime loss at Montreal on November 5 and a 1-0 shootout loss to St. Louis on November 12.
+1-0-2: a 5-4 overtime loss at Montreal on November 5, a 1-0 shootout loss to St. Louis on November 12 and a 6-5 shootout win over Winnipeg on December 2.
 
 **How many times will the Mammoth wear the Hometown Remix jersey?**
 
@@ -136,9 +136,9 @@ Mountain Blue, the team's name for it, with black and white trim. It is the club
 
 No. Both are mountain blue, but the Winter Classic jersey for December 31 has brown, an arched UTAH and stripes from Hygeia Iceland, Utah's first rink.
 
-**What are the Jets wearing in Utah?**
+**What did the Jets wear in Utah?**
 
-The Jets are expected in their white road sweater.
+The Jets wore their white road sweater, confirmed from game photos.
 
 **How have NHL teams done in the Hometown Remix jerseys?**
 
