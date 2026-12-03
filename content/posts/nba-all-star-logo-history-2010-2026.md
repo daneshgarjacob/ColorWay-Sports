@@ -18,6 +18,8 @@ The NBA All-Star logo used to be one of the best assignments in sports design. E
 
 We graded all seventeen of them from 2010 to 2026. Below is every logo in the classic bespoke era graded one by one, and the case for why the entire modern template era earns an F. For the rest of the league's championship branding, see our [NBA Finals logo history](/stories/nba-finals-logo-history-1986-2025) and [World Series logo history](/stories/world-series-logo-history-1986-2025) breakdowns.
 
+**New, December 2:** we ranked ten All-Star logos from 2015 to 2028, including Miami's new 2028 logo and the Charlotte 2017 logo that was never used: [NBA All-Star Game Logos Ranked, 2015 To 2028](/stories/nba-all-star-game-logos-ranked-2015-2028).
+
 ## Era 1 · 2010 to 2017 · A Different Logo Every Year
 
 This is the good era, the stretch where the league still treated the All-Star logo like a bespoke emblem and built something new for every city. Not all of them land, but the ambition is the whole point, and the best of them are the reason we wish the NBA still did it this way. Here is every logo from the classic era, graded.
