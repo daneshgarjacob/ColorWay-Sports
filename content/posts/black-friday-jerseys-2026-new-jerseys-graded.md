@@ -3,7 +3,7 @@ title: "Black Friday Jerseys 2026: Every New Jersey Worth Buying, Graded (And 4 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-19"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The best new jerseys of 2026 to buy on Black Friday, graded A+ to F: the Utah Mammoth Winter Classic, the Penguins Hometown Remix, the Bears and Texans Rivalries sets, the Braves City Connect, the Heat Vice City and the Hawks and Pistons Specter jerseys, plus the four new jerseys we would skip."
 gradient: "linear-gradient(135deg, #0B1F4A 0%, #1a2f5e 55%, #C8102E 130%)"
 cardStyle: words
@@ -49,7 +49,7 @@ We do not list prices or discounts here. They change by the hour during Black Fr
 - **Best new NHL Hometown Remix:** Pittsburgh Penguins, a pop-art penguin on deep blue. No. 1 of 32 in [our ranking](/stories/nhl-hometown-remix-jerseys-ranked).
 - **Best new NBA jersey:** Miami Heat Vice City, **A-**. Black with neon pink trim. The fan version has not had an online release.
 - **Best MLB jersey to buy in the offseason:** Atlanta Braves City Connect, **A+**. Powder blue with an Atlanta script.
-- **Worth waiting for:** the Hawks Specter Edition, **A-**, which debuted Dec. 2, the Pistons Specter Edition, **B** after its Nov. 29 debut (an A from the photos), and the NBA City Editions, which do not hit the floor until **Jan. 14, 2027**.
+- **Worth waiting for:** the Hawks Specter Edition, **B** after its Dec. 2 debut (an A- from the photos), the Pistons Specter Edition, **B** after its Nov. 29 debut (an A from the photos), and the NBA City Editions, which do not hit the floor until **Jan. 14, 2027**.
 - **Skip:** the Packers, Vikings and Colts Rivalries sets, all graded **F**, and the Golden Knights Hometown Remix, last of 32.
 
 ## NHL: Winter Classic And Hometown Remix
@@ -191,9 +191,9 @@ The neon pink on black is Miami, it is Grand Theft Auto's Vice City, and it is t
 
 ### Atlanta Hawks Specter Edition Jersey
 
-<p style="margin: 0.4em 0 1em; font-size: 1.05em;"><strong style="display: inline-block; min-width: 2.6em; padding: 2px 10px; border-radius: 8px; background: #0B1F4A; color: #ffffff; text-align: center;">A-</strong> &nbsp;<strong>Black, bright blue, teal and lime brushstrokes</strong></p>
+<p style="margin: 0.4em 0 1em; font-size: 1.05em;"><strong style="display: inline-block; min-width: 2.6em; padding: 2px 10px; border-radius: 8px; background: #0B1F4A; color: #ffffff; text-align: center;">B</strong> &nbsp;<strong>Black, bright blue, teal and lime brushstrokes</strong></p>
 
-These are not Atlanta's colors, and it does not matter. Every other team got a black jersey with a little color on it; Atlanta got actual color, and it is the most fun of the eight. It is No. 1 in our Specter ranking. First Specter night is Dec. 2. [Our full Hawks Specter review](/stories/hawks-christmas-jersey-2026) · [all eight Specter jerseys, ranked](/stories/nba-specter-edition-jerseys-ranked).
+These are not Atlanta's colors, and it does not matter. Every other team got a black jersey with a little color on it; Atlanta got actual color, and it is the most fun of the eight. We graded it an A- from the photos and lowered it to a B after seeing it on court in its Dec. 2 debut, a 127-119 loss to the Pacers. It is No. 2 in our Specter ranking, behind the Knicks. [Our full Hawks Specter review](/stories/hawks-christmas-jersey-2026) · [all eight Specter jerseys, ranked](/stories/nba-specter-edition-jerseys-ranked).
 
 ### Detroit Pistons Specter Edition Jersey
 
@@ -298,7 +298,7 @@ When we checked, the Heat had only announced the Vice City script jersey for sal
 
 **When do the NBA Specter Edition jerseys come out?**
 
-They hit the court between Nov. 29 and Dec. 29, three home games per team. The Pistons, Warriors, Knicks and Kings go first on Nov. 29. The Hawks' brushstrokes are the best of the eight, an A-. The Pistons' flames were an A from the photos and are a B after their first game.
+They hit the court between Nov. 29 and Dec. 29, three home games per team. The Pistons, Warriors, Knicks and Kings go first on Nov. 29. The Knicks' blue stripes are the best of the eight, a B+. The Hawks' brushstrokes were an A- from the photos and are a B after their first game. The Pistons' flames were an A from the photos and are a B after their first game.
 
 **Are the 2027 NBA City Edition jerseys out for Black Friday?**
 

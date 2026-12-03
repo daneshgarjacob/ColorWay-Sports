@@ -2,8 +2,8 @@
 title: "Atlanta Hawks Specter Edition Jersey 2026-27: Colorful Brushstrokes Stand Out"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-09-10"
-excerpt: "The Hawks' Specter Edition jersey uses blue and green brushstroke patterns that make it one of the most colorful designs in Nike's holiday collection."
+updatedDate: "2026-12-02"
+excerpt: "The Hawks' Specter Edition jersey uses blue and green brushstroke patterns that make it one of the most colorful designs in Nike's holiday collection. We graded it an A- from the photos. After seeing it on court, we grade it a B."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #26282A 100%)"
 coverImage: "/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg"
 coverImagePosition: "center 55%"
@@ -11,6 +11,15 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["atlanta-hawks"]
 ---
+
+<div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
+  <div style="background: #C8102E; padding: 9px 16px;">
+    <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 2, 2026</span>
+  </div>
+  <div style="padding: 1.4em; background: #ffffff;">
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey an A- from the photos below. The Hawks wore it for the first time on December 2 and lost 127-119 to the Pacers. It is now No. 2 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Knicks. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+  </div>
+</div>
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">
@@ -46,9 +55,10 @@ Check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-j
 
 ## The Grade
 
-The Atlanta Hawks 2026 Christmas Day jersey earns an A- from us. The brushstroke pattern is bold, the color palette is unexpected, and it has more personality than any other jersey in the collection. It is not perfect because it still sits on that same black base that holds the whole set back, but the execution here is strong enough to overcome that.
+The Atlanta Hawks 2026 Christmas Day jersey earned an A- from us when it leaked; after seeing it on court on December 2, our grade is a B. The brushstroke pattern is bold, the color palette is unexpected, and it has more personality than any other jersey in the collection. It is not perfect because it still sits on that same black base that holds the whole set back, but the execution here is strong enough to overcome that.
 
 <div style="background: linear-gradient(135deg, #E03A3E, #26282A); border-radius: 12px; padding: 24px 32px; text-align: center; min-width: 180px; margin: 2em auto; max-width: 220px;">
 <div style="font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(255,255,255,0.6); margin-bottom: 4px;">Hawks Christmas Jersey</div>
-<div style="font-size: 3em; font-weight: 800; color: #fff;">A-</div>
+<div style="font-size: 3em; font-weight: 800; color: #fff;">B</div>
+<div style="font-size: 0.7em; color: rgba(255,255,255,0.7); margin-top: 4px;">A- from the photos, B after seeing it on court.</div>
 </div>

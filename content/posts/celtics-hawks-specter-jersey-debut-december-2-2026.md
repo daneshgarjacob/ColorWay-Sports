@@ -62,7 +62,9 @@ So far the Specter has not been a winning jersey. Teams are **3-6** in it throug
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hornets' teal Icon Edition jersey</p>
 
-**How it looked on the floor:** in ESPN's game highlights, the base reads close to black under the TD Garden lights, and the green glow shows across the chest, the sides and the shorts in close shots. On the wide shot it is a dark green uniform, and the white outline on the numbers is what reads first. The green held up better than the Kings' purple did, but it is darker on TV than in the official photos. Our grade stays a B+.
+**How it looked on the floor:** in ESPN's game highlights, the base reads close to black under the TD Garden lights, and the green glow shows across the chest, the sides and the shorts in close shots. On the wide shot it is a dark green uniform, and the white outline on the numbers is what reads first. The green held up better than the Kings' purple did, but it is darker on TV than in the official photos.
+
+**Update, December 2:** after seeing it on court, we lowered the Celtics' grade from a B+ to a B. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." The Celtics drop from No. 2 to No. 3 in our Specter ranking.
 
 **Celtics in each jersey this season:** 7-5 in white, 4-2 in green, 2-1 in black and 1-0 in the Specter, through December 2. Every Celtics game is in our [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27), and every record by jersey is on [the Celtics uniform records page](/uniform-records/boston-celtics).
 
@@ -86,7 +88,9 @@ So far the Specter has not been a winning jersey. Teams are **3-6** in it throug
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Pacers' yellow Statement Edition jersey</p>
 
-**How it looked on the floor:** in ESPN's game highlights, the blue and teal streaks are brightest on the sides of the jersey and the shorts, and they read clearly in close shots. On the wide shot the jersey reads dark, more navy and black than color, with the white numbers doing most of the work. Our grade stays an A-.
+**How it looked on the floor:** in ESPN's game highlights, the blue and teal streaks are brightest on the sides of the jersey and the shorts, and they read clearly in close shots. On the wide shot the jersey reads dark, more navy and black than color, with the white numbers doing most of the work.
+
+**Update, December 2:** after seeing it on court, we lowered the Hawks' grade from an A- to a B. The Hawks drop from No. 1 to No. 2 in our Specter ranking, behind the Knicks.
 
 **Hawks in each jersey this season:** 7-4 in white, 4-2 in their black Statement, 2-1 in red and 0-1 in the Specter, through December 2. They wore white when they beat the Knicks, 132-108, in the Knicks' Specter debut on November 29. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27), and every record by jersey is on [the Hawks uniform records page](/uniform-records/atlanta-hawks).
 
@@ -181,9 +185,9 @@ From the NBA's official 2026-27 game-by-game uniform schedule. Every Specter gam
 
 ## Our Take
 
-Wednesday was the best test the Specter has had. On night one, all four teams wore it against white, and the two jerseys with dark graphics, the Knicks' and the Kings', mostly turned into black jerseys on TV. Boston and Atlanta have the two biggest, brightest graphics in the set, and both held their color better than New York and Sacramento did. Both still read darker on TV than in the official photos, which says more about the template than the teams.
+Wednesday was the best test the Specter has had. On night one, all four teams wore it against white, and the two jerseys with dark graphics, the Knicks' and the Kings', mostly turned into black jerseys on TV. Boston and Atlanta have the two biggest, brightest graphics in the set, and both read darker on TV than in the official photos, which says more about the template than the teams.
 
-Our full order of all eight designs is in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked). The Hawks stay No. 1 there with an A-, and the Celtics stay No. 2 with a B+. The 76ers dropped to No. 6 with a B- after their on-court debut. Tell us if we got the Celtics and Hawks right.
+Our full order of all eight designs is in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked). After Wednesday's debuts, the Knicks are No. 1 with a B+, the Hawks No. 2 with a B (down from an A-), and the Celtics No. 3 with a B (down from a B+). The 76ers dropped to No. 6 with a B- after their on-court debut. Tell us if we got the Celtics and Hawks right.
 
 ## Frequently Asked Questions
 

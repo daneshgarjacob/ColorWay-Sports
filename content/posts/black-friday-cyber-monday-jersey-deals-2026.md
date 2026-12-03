@@ -3,7 +3,7 @@ title: "Black Friday And Cyber Monday 2026 Jersey Deals: What The Sales Were And
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-25"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Black Friday and Cyber Monday 2026 jersey sales ended on Monday night, November 30: Fanatics code CYBER60 (up to 60% off), the HOMAGE Cyber Monday sale (up to 40% off) and BreakingT's 15% off. What each store offered and when it ended, HOMAGE's new-customer code that still works, and the jerseys we graded highest this year."
 gradient: "linear-gradient(135deg, #0B1F4A 0%, #1a2f5e 55%, #C8102E 130%)"
 cardStyle: words
@@ -45,7 +45,7 @@ These are the jerseys we graded highest in 2026. Each grade links to the full re
 - **Atlanta Braves City Connect, A+.** Powder blue with an Atlanta script.
 - **Chicago Bears Rivalries, A-.** Navy with burnt orange numbers. The best new NFL jersey.
 - **Miami Heat Vice City, A-.** Black with neon pink trim.
-- **Atlanta Hawks Specter Edition, A-.** Bright blue, teal and lime brushstrokes on black, No. 1 in our [Specter ranking](/stories/nba-specter-edition-jerseys-ranked). It debuted on court December 2.
+- **Atlanta Hawks Specter Edition, B.** Bright blue, teal and lime brushstrokes on black, No. 2 in our [Specter ranking](/stories/nba-specter-edition-jerseys-ranked). It debuted on court December 2, and after seeing it there we lowered it from an A- to a B.
 - **Pittsburgh Penguins Hometown Remix.** A pop-art penguin on deep blue, No. 1 of 32 in our ranking.
 
 All of them, and the four new jerseys we would skip, are in [Black Friday Jerseys 2026: Every New Jersey Worth Buying, Graded](/stories/black-friday-jerseys-2026-new-jerseys-graded). If you want a classic instead of a new release, start with [The Best Jerseys To Give As Gifts In 2026](/stories/best-jerseys-to-give-as-gifts-2026).

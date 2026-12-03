@@ -2,7 +2,7 @@
 title: "Knicks Wear Specter Edition Jerseys For The First Time Vs. Hawks: How They Looked, The Final Score And When They Wear Them Next"
 category: "NBA"
 date: "2026-11-29"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Knicks wore their royal blue and black Specter Edition jerseys for the first time on November 29 at Madison Square Garden, and the Hawks, in their white Association Edition, won 132-108. How the jersey looked on the floor, and the two Specter nights left: December 23 vs the Jazz and December 27 vs the Nets."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0d2a6b 55%, #F58426 100%)"
 author: "colorway-sports-staff"
@@ -61,7 +61,7 @@ Nike made the Specter Edition only for the NBA's eight oldest franchises: the Ki
 
 ## Where It Ranks
 
-We grade the Knicks' Specter a **B+**, and it sits **No. 3 of 8** in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). Up close it has more team color than any of the eight, and the vertical stripes read like oversized pinstripes, a very New York idea. From the upper deck, the spray texture turns muddy, and the NEW YORK wordmark is shrunk to a label. On the broadcast, the stripes did blur into one dark blue, which is what we expected; the orange trim is what made it read as the Knicks. Our full breakdown is in [the Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27), and all eight teams are in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27).
+We grade the Knicks' Specter a **B+**, and it sits **No. 1 of 8** in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). Up close it has more team color than any of the eight, and the vertical stripes read like oversized pinstripes, a very New York idea. From the upper deck, the spray texture turns muddy, and the NEW YORK wordmark is shrunk to a label. On the broadcast, the stripes did blur into one dark blue, which is what we expected; the orange trim is what made it read as the Knicks. Our full breakdown is in [the Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27), and all eight teams are in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27).
 
 ## When The Knicks Wear It Next
 
@@ -101,6 +101,6 @@ Nike made the Specter Edition only for the NBA's eight oldest franchises, and th
 
 **Is the Knicks Specter jersey good?**
 
-We grade it a B+, No. 3 of the eight Specter jerseys. It has the most team color of the group, but the blurry stripes get muddy from a distance.
+We grade it a B+, No. 1 of the eight Specter jerseys. It has the most team color of the group, but the blurry stripes get muddy from a distance.
 
 *Sources: the New York Knicks' posts on November 23 and November 29, 2026, the Knicks' gameday graphic, ESPN's game highlights and box score, and the NBA's 2026-27 game-by-game uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the New York Knicks, Nike or the NBA.*

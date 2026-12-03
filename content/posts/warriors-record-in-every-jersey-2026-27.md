@@ -3,7 +3,7 @@ title: "Warriors Record In Every Jersey 2026-27: 9-2 At Home, 2-8 On The Road, A
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Warriors are 11-10 through December 1: 4-4 in white, 4-3 in royal blue, 2-2 in black and 1-1 in the black Specter with the blue streaks, a buzzer-beater over the Clippers and a 114-110 loss to the Jazz. The regular jerseys are winning or even at home and losing on the road, royal blue has a winning record and the worst point margin, and the Specter has one game left, December 22. Every Warriors game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0f2147 55%, #FFC72C 130%)"
 cardStyle: words
@@ -56,7 +56,7 @@ So when you read the records below, read them with that in mind. The Warriors ha
 
 The Warriors debuted their Specter jersey on Sunday, November 29 at home against the Clippers and won **105-103** on a Gui Santos layup at the buzzer. The second Specter night went the other way: on Tuesday, December 1, the Jazz, in white, won **114-110** at Chase Center. Ace Bailey scored 26 for Utah, and Yaxel Lendeborg had 22 for Golden State. Across the league, teams are 2-5 in the Specter through December 1.
 
-The jersey is black with royal blue light streaks down one side, black numbers outlined in gold and a small gold WARRIORS wordmark. It looked better moving on the court than it did in the photos. Our grade is a **B**, sixth of the eight Specter jerseys. Photos and details are in our [Warriors Specter jersey story](/stories/warriors-specter-edition-jersey-2026-27).
+The jersey is black with royal blue light streaks down one side, black numbers outlined in gold and a small gold WARRIORS wordmark. It looked better moving on the court than it did in the photos. Our grade is a **B**, fifth of the eight Specter jerseys. Photos and details are in our [Warriors Specter jersey story](/stories/warriors-specter-edition-jersey-2026-27).
 
 The Warriors wear it three times, all at home. The last is December 22 against the Mavericks.
 

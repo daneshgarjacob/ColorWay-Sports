@@ -2,7 +2,7 @@
 title: "Why Did Only 8 NBA Teams Get Specter Edition Jerseys? The Reason Nike Picked These Eight"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "Only eight NBA teams have a Specter Edition jersey: the Kings, Pistons, Celtics, Knicks, Warriors, Hawks, 76ers and Lakers. Nike gave it to the league's oldest franchises, and these eight are every team still around from the first NBA season in 1949-50. Each team's founding year, why the Bulls, Heat and Spurs missed out, every Specter date and when the jerseys go on sale."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -258,7 +258,7 @@ Yes, on Monday, November 30, a week after the other seven teams. Their post is a
 
 **Which Specter Edition jersey is the best?**
 
-In our ranking, the Hawks' brushstrokes are No. 1 (A-) and the Celtics' green is No. 2 (B+). The Lakers are last (C). The Pistons' flames were our No. 1 from the official photos, then dropped to No. 4 (B) after their first game. [All eight ranked](/stories/nba-specter-edition-jerseys-ranked).
+In our ranking, the Knicks' blue stripes are No. 1 (B+), the Hawks' brushstrokes are No. 2 (B, an A- from the photos) and the Celtics' green is No. 3 (B, a B+ from the photos). The Lakers are last (C). The Pistons' flames were our No. 1 from the official photos, then dropped to No. 4 (B) after their first game. [All eight ranked](/stories/nba-specter-edition-jerseys-ranked).
 
 ## More Specter Edition Coverage
 

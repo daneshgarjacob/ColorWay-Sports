@@ -2,8 +2,8 @@
 title: "Boston Celtics Specter Edition Jersey 2026-27: Neon Green on Black Actually Works"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-09-29"
-excerpt: "The Celtics' Specter Edition jersey uses neon green on a black base and it is one of the better designs in Nike's holiday collection. Full review and grade."
+updatedDate: "2026-12-02"
+excerpt: "The Celtics' Specter Edition jersey uses neon green on a black base and it is one of the better designs in Nike's holiday collection. We graded it a B+ from the photos. After seeing it on court, we grade it a B."
 gradient: "linear-gradient(135deg, #007A33 0%, #000000 100%)"
 coverImage: "/images/posts/nba-xmas-2026-celtics/celtics-specter-nba.jpg"
 coverImagePosition: "center 55%"
@@ -11,6 +11,15 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["boston-celtics"]
 ---
+
+<div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
+  <div style="background: #C8102E; padding: 9px 16px;">
+    <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 2, 2026</span>
+  </div>
+  <div style="padding: 1.4em; background: #ffffff;">
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey a B+ from the photos below. The Celtics wore it for the first time on December 2 and beat the Hornets 105-99. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." It is now No. 3 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Knicks and Hawks. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+  </div>
+</div>
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">
@@ -56,10 +65,10 @@ And then there is the Nike swoosh sitting dead center on the chest. We have said
   <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.06; background: repeating-linear-gradient(45deg, transparent, transparent 20px, #fff 20px, #fff 22px);"></div>
   <div style="position: relative; z-index: 1;">
     <div style="font-family: Inter, sans-serif; font-weight: 600; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(255,255,255,0.7); margin-bottom: 0.5em;">Overall Grade</div>
-    <div style="font-family: Inter, sans-serif; font-weight: 900; font-size: 4em; color: #ffffff; line-height: 1; margin-bottom: 0.1em; text-shadow: 0 2px 20px rgba(0,0,0,0.3);">B+</div>
+    <div style="font-family: Inter, sans-serif; font-weight: 900; font-size: 4em; color: #ffffff; line-height: 1; margin-bottom: 0.1em; text-shadow: 0 2px 20px rgba(0,0,0,0.3);">B</div>
     <div style="width: 60px; height: 3px; background: rgba(255,255,255,0.4); margin: 0.5em auto 1em; border-radius: 2px;"></div>
     <div style="font-family: Inter, sans-serif; font-size: 0.75em; color: rgba(255,255,255,0.7); line-height: 1.5;">
-      Neon green on black is a natural fit for the Celtics.<br/>Number placement and centered swoosh hold it back.
+      Neon green on black is a natural fit for the Celtics.<br/>Number placement and centered swoosh hold it back.<br/>B+ from the photos, B after seeing it on court.
     </div>
   </div>
 </div>

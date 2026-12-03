@@ -108,7 +108,7 @@ It will not be a home jersey for long. The next two black games are on the road,
 
 The Celtics wore their Specter jersey for the first time on **Wednesday, December 2** at home against the Hornets and **won 105-99**. Paul George scored 21 and Jayson Tatum had 11 rebounds; Charlotte wore its teal Icon jersey. On TV the base reads close to black, and the green glow shows across the chest, the sides and the shorts in close shots. The base is dark, close to black around the collar and shoulders, with a big sweep of glowing Celtics green across the front. The numbers are dark with a white outline, a small BOSTON wordmark sits on the chest, and white piping runs around the neck and arms.
 
-The Celtics wear it three times, all at home: December 2 against Charlotte, December 14 against Washington and December 20 against Detroit. We gave it a **B+**, second of the eight Specter jerseys. Teams are 3-6 in the Specter through December 2. Everything about debut night is in our [Celtics and Hawks Specter debut story](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
+The Celtics wear it three times, all at home: December 2 against Charlotte, December 14 against Washington and December 20 against Detroit. We gave it a **B+** from the photos and lowered it to a **B** after seeing it on court, third of the eight Specter jerseys. Teams are 3-6 in the Specter through December 2. Everything about debut night is in our [Celtics and Hawks Specter debut story](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
 
 ## Our Take
 

@@ -23,8 +23,8 @@ Here is what the critics and fans said, where ColorWay agrees with them, and whe
 - **Which Specter jersey did Sports Illustrated rank best?** The Kings', in Tom Dierberger's ranking. The 76ers' was last.
 - **Which one did the harshest critic like?** The Warriors'. SI's Andy Nesbitt gave it a B, his best grade, and gave four teams an F.
 - **Which one made fans angriest?** The Lakers'. Fan reaction on social media was loud enough that several outlets wrote stories about it.
-- **Where does ColorWay disagree most?** The Kings, the Hawks and the Knicks. Our full ranking and grades are in the box below: Hawks first (A-), Lakers last (C).
-- **How have the jerseys done on the court?** 3-6 through December 2. The Kings, SI's No. 1, are 0-2 in theirs. The 76ers, SI's last, won their debut. The Celtics won theirs on December 2, and the Hawks, our No. 1, lost theirs.
+- **Where does ColorWay disagree most?** The Kings, the Hawks and the Knicks. Our full ranking and grades are in the box below: Knicks first (B+), Lakers last (C).
+- **How have the jerseys done on the court?** 3-6 through December 2. The Kings, SI's No. 1, are 0-2 in theirs. The 76ers, SI's last, won their debut. The Celtics won theirs on December 2, and the Hawks, our No. 2, lost theirs.
 
 ## What The Critics Said
 
@@ -44,15 +44,15 @@ That is the fan side in one sentence. The reaction was loudest about the Lakers,
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition: SI Ranking, SI Grade, Our Ranking And Grade, On-Court Record</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Hawks (black, blue-teal-lime streaks):</strong> SI ranking No. 5. SI grade F. <strong>ColorWay No. 1, A-.</strong> 0-1 on court.</p>
-<p style="margin: 8px 0;"><strong>Celtics (black and glowing green):</strong> SI ranking No. 2. SI grade F. <strong>ColorWay No. 2, B+.</strong> 1-0 on court.</p>
-<p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 3, B+.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 1, B+.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Hawks (black, blue-teal-lime streaks):</strong> SI ranking No. 5. SI grade F. <strong>ColorWay No. 2, B.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Celtics (black and glowing green):</strong> SI ranking No. 2. SI grade F. <strong>ColorWay No. 3, B.</strong> 1-0 on court.</p>
 <p style="margin: 8px 0;"><strong>Pistons (black, red-orange-yellow flames):</strong> SI ranking No. 3. SI grade D+. <strong>ColorWay No. 4, B.</strong> 0-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 5, B.</strong> 1-1 on court.</p>
 <p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 6, B-.</strong> 1-0 on court.</p>
 <p style="margin: 8px 0;"><strong>Kings (black, purple glow):</strong> SI ranking No. 1. SI grade F. <strong>ColorWay No. 7, B-.</strong> 0-2 on court.</p>
 <p style="margin: 8px 0;"><strong>Lakers (black, purple streaks, gold trim):</strong> SI ranking No. 7. SI grade D-. <strong>ColorWay No. 8, C.</strong> Debuts December 14.</p>
-<p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>, which follows our letter grades. We gave the Pistons an A from the official photos and lowered it to a B after seeing it on court, and gave the 76ers a B from the photos and lowered it to a B- after seeing it on court. Records through December 2, from our game-by-game log.</p>
+<p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>, which follows our letter grades. We gave the Hawks an A- and the Celtics a B+ from the official photos and lowered both to a B after seeing them on court on December 2, gave the Pistons an A from the official photos and lowered it to a B after seeing it on court, and gave the 76ers a B from the photos and lowered it to a B- after seeing it on court. Records through December 2, from our game-by-game log.</p>
 </div>
 </div>
 <!-- END COLORWAY RANKING BLOCK -->
@@ -72,7 +72,7 @@ Then it hit the floor. In the game photos from November 29 and 30, the purple mo
 
 ### Golden State Warriors: The Harshest Critic's Best Grade Is Half A Jersey
 
-Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We give it a B too, so we agree on the grade. We see the appeal: gold numbers on black is a sharp look, and on the court the royal blue streaks looked better moving than they did in the photos. Where we disagree is that it is the best of the eight. We have it sixth.
+Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We give it a B too, so we agree on the grade. We see the appeal: gold numbers on black is a sharp look, and on the court the royal blue streaks looked better moving than they did in the photos. Where we disagree is that it is the best of the eight. We have it fifth.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/2124933501468217774"></a></blockquote>
@@ -83,14 +83,14 @@ But the blue only runs down one side. From one angle a Warriors player is in blu
 
 ### Atlanta Hawks: The Brightest Jersey Got The Worst Grades
 
-Nesbitt gave the Hawks an F. Dierberger put them fifth. We think they are both wrong, and we rank the Hawks first, with an A-. Every other Specter team got a black jersey with a little color on it. Atlanta got actual color: bright blue and teal streaks across the whole front, with lime flashes low on the jersey.
+Nesbitt gave the Hawks an F. Dierberger put them fifth. We think they are both too harsh, and we rank the Hawks second, with a B. Every other Specter team got a black jersey with a little color on it. Atlanta got actual color: bright blue and teal streaks across the whole front, with lime flashes low on the jersey.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ATLHawks/status/2124931927429808335"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
 
-The fair criticism is that blue, teal and lime are not Hawks colors. The answer is the first five games: the Specter jerseys that read on TV were the ones with big, bright graphics. The Hawks have the brightest one. They wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers in yellow. On TV the blue and teal streaks showed on the sides and in close shots, and the jersey read darker on wide shots. It stays our No. 1. [Everything about the Hawks and Celtics debuts](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
+The fair criticism is that blue, teal and lime are not Hawks colors. The Hawks wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers in yellow. On TV the blue and teal streaks showed on the sides and in close shots, and the jersey read darker on wide shots. After seeing it on court we lowered it from an A- to a B, and it moves from No. 1 to No. 2, behind the Knicks. [Everything about the Hawks and Celtics debuts](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
 
 ### Philadelphia 76ers: Last Place Is Too Harsh
 
@@ -105,7 +105,7 @@ The critics have a point about the middle of the jersey, which is plain black on
 
 ### New York Knicks: Better Than The Critics Said
 
-Dierberger ranked the Knicks sixth and Nesbitt gave them a D-. We have them third, with a B+. The blurry royal blue and black stripes are a smart nod to Knicks pinstripes, and it has the most team color of the eight. On the broadcast on November 29 the stripes blurred into one dark blue, but the orange trim kept it looking like the Knicks. Of the four jerseys worn so far, it is the one we grade highest.
+Dierberger ranked the Knicks sixth and Nesbitt gave them a D-. We have them first, with a B+. The blurry royal blue and black stripes are a smart nod to Knicks pinstripes, and it has the most team color of the eight. On the broadcast on November 29 the stripes blurred into one dark blue, but the orange trim kept it looking like the Knicks. Of the seven jerseys worn so far, it is the one we grade highest, and after the Hawks and Celtics were regraded on court on December 2, it is our No. 1.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2124935522992988453"></a></blockquote>
@@ -125,7 +125,7 @@ The fans who were angry in September have it right. This is a black jersey for a
 
 ### Boston Celtics: Green Saves It
 
-Dierberger ranked the Celtics second, and so do we, with a B+. We agree they are near the top, for a simple reason: Boston let its green take over the dark template, and it is the one Specter that still looks like its team from a distance. Nesbitt's F is the outlier here.
+Dierberger ranked the Celtics second, and we have them third, with a B. We gave them a B+ from the official photos and lowered it after their debut on December 2. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." We agree they are near the top, for a simple reason: Boston let its green take over the dark template, and it is the one Specter that still looks like its team from a distance. Nesbitt's F is the outlier here.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
@@ -163,7 +163,7 @@ The 76ers' was last in Dierberger's ranking. Nesbitt gave F grades to the Hawks,
 
 **What is ColorWay's best Specter Edition jersey?**
 
-The Atlanta Hawks', black with bright blue, teal and lime brushstrokes. Our grade is an A-, and it held after the Hawks' debut on December 2, a 127-119 loss to the Pacers. The Pistons were our No. 1 with an A from the photos, then dropped to a B and No. 4 after their first game. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+The New York Knicks', black with blurry royal blue stripes and orange trim. Our grade is a B+. The Hawks were our No. 1 with an A- from the photos, then dropped to a B and No. 2 after their debut on December 2, a 127-119 loss to the Pacers. The Pistons were our No. 1 before that with an A from the photos, then dropped to a B and No. 4 after their first game. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 **Why were fans upset about the Lakers Specter jersey?**
 

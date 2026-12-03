@@ -43,7 +43,7 @@ Houston went back to ketchup and mustard. The rebrand brings a new Nose Cone bad
 
 ### The Specter Edition: D+ as a Collection
 
-Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**, with Atlanta on top at an **A-** and the Lakers last at a **C**. Detroit was our A from the photos and is a B after its first game. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
+Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**, with the Knicks on top at a **B+** and the Lakers last at a **C**. Detroit was our A from the photos and is a B after its first game. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
 
 ## League-Wide Sets and When Each Team Wears Them
 
@@ -55,12 +55,12 @@ Each of the eight teams wears its Specter Edition three times. Here is every gra
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Team</th><th style="padding: 10px 12px; text-align: left;">Our Grade</th><th style="padding: 10px 12px; text-align: left;">Specter Debut</th></tr></thead>
 <tbody>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Atlanta Hawks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Pacers</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Boston Celtics</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Hornets</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">New York Knicks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Hawks</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Atlanta Hawks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A- from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Pacers</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Boston Celtics</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (B+ from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Hornets</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Detroit Pistons</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Magic</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Philadelphia 76ers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tue, Dec 1 vs Grizzlies</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Golden State Warriors</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Clippers</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Golden State Warriors</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Clippers</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Philadelphia 76ers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B- (B from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tue, Dec 1 vs Grizzlies</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Sacramento Kings</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Timberwolves</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Los Angeles Lakers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">C</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Mon, Dec 14 vs Pelicans</td></tr>
 </tbody>
@@ -97,11 +97,11 @@ Year ten of the City Edition program means all 30 teams are bringing back a favo
 
 ### Atlanta Hawks
 
-City: the 2020-21 MLK uniform, made with Dr. King's estate, graded **F** as a uniform (we graded the design, not the tribute). Debuts **Jan 18 vs the 76ers**, 8 games. The Hawks also get a Specter (A-) and keep their Paze patch. Closet: **B**. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
+City: the 2020-21 MLK uniform, made with Dr. King's estate, graded **F** as a uniform (we graded the design, not the tribute). Debuts **Jan 18 vs the 76ers**, 8 games. The Hawks also get a Specter (B, an A- from the photos) and keep their Paze patch. Closet: **B**. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
 
 ### Boston Celtics
 
-City: the 2018-19 kelly green Earned Edition with gold BOSTON, graded **B-**. Debuts **Jan 20 vs the Pacers**, 11 games. Specter (B+) debuts Dec 2. Closet: **B**. [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27).
+City: the 2018-19 kelly green Earned Edition with gold BOSTON, graded **B-**. Debuts **Jan 20 vs the Pacers**, 11 games. Specter (B, a B+ from the photos) debuted Dec 2. Closet: **B**. [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27).
 
 ### Brooklyn Nets
 
@@ -185,7 +185,7 @@ City: last season's platinum "Magic" script set, graded **C+**. Debuts **Jan 14 
 
 ### Philadelphia 76ers
 
-City: the 2017-18 cream "Phila" set, graded **D+**. Debuts **Jan 14 vs the Nets**, 10 games. Specter (B) debuts Dec 1, and the black Iverson-era Hardwood Classic returns later in the season. New patch: **Bloom Energy**. Closet: **A**, the best in the league. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
+City: the 2017-18 cream "Phila" set, graded **D+**. Debuts **Jan 14 vs the Nets**, 10 games. Specter (B-, a B from the photos) debuted Dec 1, and the black Iverson-era Hardwood Classic returns later in the season. New patch: **Bloom Energy**. Closet: **A**, the best in the league. [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
 
 ### Phoenix Suns
 

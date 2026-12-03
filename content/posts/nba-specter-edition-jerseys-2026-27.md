@@ -124,7 +124,7 @@ Our read: the shorts are better than the jerseys, and it is not close. The spray
 
 ## Every Specter Edition Design, Graded
 
-We reviewed all eight when they leaked in April, when the world thought they were Christmas jerseys. The designs have not changed, so the grades stand as our first look, except one. After seeing the Pistons on court on November 29, we lowered them from an A to a B, and the list below follows the grades. The collection as a whole earned a **D+** from us then, and nothing Nike has said since has moved it.
+We reviewed all eight when they leaked in April, when the world thought they were Christmas jerseys. The designs have not changed, so the grades stand as our first look, except four we changed after seeing the jerseys on court: the Pistons from an A to a B (November 29), the 76ers from a B to a B- (December 1), the Hawks from an A- to a B and the Celtics from a B+ to a B (both December 2). The list below follows the grades. The collection as a whole earned a **D+** from us then, and nothing Nike has said since has moved it.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitPistons/status/2098160051328344074"></a></blockquote>
@@ -133,9 +133,9 @@ We reviewed all eight when they leaked in April, when the world thought they wer
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition, ranked</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>1. Atlanta Hawks, A-.</strong> The most colorful of the eight, with the blue and green brushstrokes doing real work against the black. <a href="/stories/hawks-christmas-jersey-2026">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>2. Boston Celtics, B+.</strong> Neon green on black is a better fit for this concept than it has any right to be. <a href="/stories/celtics-christmas-jersey-2026">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>3. New York Knicks, B+.</strong> The lightest design in the set, which is exactly why it stands out from it. <a href="/stories/knicks-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>1. New York Knicks, B+.</strong> The lightest design in the set, which is exactly why it stands out from it. <a href="/stories/knicks-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>2. Atlanta Hawks, B.</strong> The most colorful of the eight, with the blue and green brushstrokes doing real work against the black. An A- from the photos, lowered to a B after seeing it on court on December 2. <a href="/stories/hawks-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>3. Boston Celtics, B.</strong> Neon green on black is a better fit for this concept than it has any right to be. A B+ from the photos, lowered to a B after seeing it on court on December 2: in Jake's words, "green doesn't pop as much on the court but looks better than some of the other Specters on the court." <a href="/stories/celtics-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>4. Detroit Pistons, B.</strong> The flames and the teal piping made this our A from the photos, and Detroit was the first of the eight to show its own, above. On court, the grade drops to a B: on TV the numbers and the logo look dull. The flames still look good. <a href="/stories/pistons-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>5. Golden State Warriors, B.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. <a href="/stories/warriors-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>6. Philadelphia 76ers, B-.</strong> The glowing stars are a nice touch that needed more color around them. A B from the photos, lowered to a B- after seeing it on court on December 1. <a href="/stories/sixers-christmas-jersey-2026">Full review</a>.</p>
@@ -148,7 +148,7 @@ We reviewed all eight when they leaked in April, when the world thought they wer
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LADEig/status/2097839374645723309"></a></blockquote>
 </div>
 
-Each team link above opens the full review with that design shown in detail. The official team photos from November 23 are in the section above. The only grade that has changed is the Pistons', from an A to a B after their first game. How the first four looked in their debuts: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
+Each team link above opens the full review with that design shown in detail. The official team photos from November 23 are in the section above. Four grades have changed after on-court debuts: the Pistons, 76ers, Hawks and Celtics. How the first four looked in their debuts: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 ## What We Got Wrong, in Order
 
@@ -156,7 +156,7 @@ We owe readers the record. In April we published the eight designs as the 2026 C
 
 ## The Bottom Line
 
-The Specter Edition is a new fifth uniform for the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, built by Nike on one dark, streetwear-first template with the Swoosh centred and the player name dropped below the number. It debuts on court on November 29 and goes on sale November 30, separately from the City Edition, which every team still has. Our grades run from an A- for Atlanta down to a C for the Lakers, with the collection at a D+, and the fairest summary of the set is that it makes eight famous teams look like one brand.
+The Specter Edition is a new fifth uniform for the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, built by Nike on one dark, streetwear-first template with the Swoosh centred and the player name dropped below the number. It debuts on court on November 29 and goes on sale November 30, separately from the City Edition, which every team still has. Our grades run from a B+ for the Knicks down to a C for the Lakers, with the collection at a D+, and the fairest summary of the set is that it makes eight famous teams look like one brand.
 
 **Will the Specter teams wear it on Christmas?** No. Five Specter teams play on December 25, and all five are scheduled for regular jerseys that day. See [what every team is wearing on Christmas Day 2026](/stories/nba-christmas-day-jerseys-2026).
 

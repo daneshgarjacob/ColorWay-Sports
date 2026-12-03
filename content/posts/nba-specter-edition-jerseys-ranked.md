@@ -3,7 +3,7 @@ title: "NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best (The Lakers
 category: "NBA"
 date: "2026-11-04"
 updatedDate: "2026-12-02"
-excerpt: "Jake Daneshgar ranks all eight Nike NBA Specter Edition jerseys, worst to best, with a letter grade for each. The Hawks' bright brushstrokes are No. 1 (A-), the Celtics' green is No. 2, the Pistons' flames fell to No. 4 after a dull look on TV, the 76ers fell to No. 6 (B-), and the Lakers' too-dark purple is last (C). Plus every team's Specter dates."
+excerpt: "Jake Daneshgar ranks all eight Nike NBA Specter Edition jerseys, worst to best, with a letter grade for each, updated after seeing them on court. The Knicks' blue stripes are No. 1 (B+), the Hawks fell to No. 2 and the Celtics to No. 3 (both B), the Pistons' flames are No. 4, the 76ers fell to No. 6 (B-), and the Lakers' too-dark purple is last (C). Plus every team's Specter dates."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "jake-daneshgar"
 logoSrc: "/logos/leagues/nba.png"
@@ -15,15 +15,15 @@ teams: ["detroit-pistons", "atlanta-hawks", "boston-celtics", "philadelphia-76er
 
 Nike's Specter Edition is a dark fifth jersey for the NBA's eight oldest teams: the Celtics, Hawks, Kings, Knicks, Lakers, Pistons, 76ers and Warriors. All eight share the same template, a black base with one glowing graphic, and they hit the court between November 29 and December 29. (They're also the eight jerseys that went around in early November as ["Christmas jerseys"](/stories/nba-christmas-day-jerseys-2026). None are scheduled for Christmas Day.)
 
-**Update, November 23:** the teams posted their official Specter photos on Monday, and we have added each team's post below its spot in the countdown. The 76ers posted theirs on November 30, and it is added below too. **Update, December 1:** the ranking now follows our letter grades, and the Pistons moved from No. 1 to No. 4. We gave their flames an A from the official photos, but on TV the numbers and the logo look dull, so the on-court grade is a B. The Hawks, at A-, are the new No. 1. **Update, December 2:** after seeing the 76ers' jersey on court, its grade is now a B- (it was a B), so the 76ers move from No. 5 to No. 6 and the Warriors move up to No. 5. The Celtics and Hawks wore theirs for the first time on December 2: the Celtics beat the Hornets 105-99, and the Hawks lost 127-119 to the Pacers. How every Specter game has gone: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
+**Update, November 23:** the teams posted their official Specter photos on Monday, and we have added each team's post below its spot in the countdown. The 76ers posted theirs on November 30, and it is added below too. **Update, December 1:** the ranking now follows our letter grades, and the Pistons moved from No. 1 to No. 4. We gave their flames an A from the official photos, but on TV the numbers and the logo look dull, so the on-court grade is a B. The Hawks, at A-, are the new No. 1. **Update, December 2:** after seeing the 76ers' jersey on court, its grade is now a B- (it was a B), so the 76ers move from No. 5 to No. 6 and the Warriors move up to No. 5. The Celtics and Hawks wore theirs for the first time on December 2: the Celtics beat the Hornets 105-99, and the Hawks lost 127-119 to the Pacers. After seeing both on court, the Hawks drop from an A- to a B and the Celtics from a B+ to a B. The Knicks, at B+, are the new No. 1, the Hawks are No. 2 and the Celtics No. 3. How every Specter game has gone: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 Same template, very different results. A few are great, a couple are fun, and a few look like nobody finished them. Here are all eight, counted down from the worst to the best.
 
 ## Quick Answers
 
-- **What is the best Specter Edition jersey?** The Atlanta Hawks', with bright blue, teal and lime brushstrokes on black. Our grade: A-. They wore it for the first time on December 2 and lost 127-119 to the Pacers.
+- **What is the best Specter Edition jersey?** The New York Knicks', black with blurry royal blue stripes and orange trim. Our grade: B+. The Hawks were No. 1 until we saw their jersey on court on December 2; they are now No. 2 with a B.
 - **What is the worst?** The Los Angeles Lakers'. The purple is so dark it reads almost black. Our grade: C.
-- **What are all eight grades?** Hawks A-, Celtics B+, Knicks B+, Pistons B, Warriors B, 76ers B-, Kings B-, Lakers C.
+- **What are all eight grades?** Knicks B+, Hawks B, Celtics B, Pistons B, Warriors B, 76ers B-, Kings B-, Lakers C.
 - **What makes the good ones work?** A real idea tied to the team (Detroit's hot-rod flames, Boston's green) or real color (Atlanta).
 - **When do teams wear them?** Three home games each, between November 29 and December 29. The Pistons, Warriors, Knicks and Kings go first on November 29.
 - **When do they go on sale?** November 30. The Hawks' official page says online that day and in their arena from December 3.
@@ -113,7 +113,43 @@ From the official photos, this was our No. 1, with an A. Then we saw it on court
 
 **Specter nights (all at home):** Nov. 29, Dec. 14, Dec. 18. [Pistons uniform schedule](/stories/pistons-uniform-schedule-2026-27)
 
-## 3. New York Knicks
+## 3. Boston Celtics
+
+<img src="/images/posts/nba-xmas-2026-celtics/celtics-specter-nba.jpg" alt="Boston Celtics Specter Edition jersey: green with a dark green glow pattern, dark green numbers outlined in white and black trim" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
+
+Mostly Celtics green, with a darker green glow swirling through it and dark green numbers outlined in white. It's the one jersey in the set that still looks exactly like the team from a distance. Boston owns that green, and letting it take over the dark template was the right call. A little busy up close, but it works. The Celtics wore it for the first time on Wednesday, December 2, and beat the Hornets 105-99. On TV the base reads black, and the green glow shows across the chest and the shorts in close shots.
+
+**Update, December 2:** after seeing it on court, we lowered the Celtics' grade from a B+ to a B. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." The Celtics drop from No. 2 to No. 3.
+
+**Our grade: B** on court (B+ from the official photos).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Celtics' official Specter photo, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+**Specter nights (all at home):** Dec. 2, Dec. 14, Dec. 20. [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27)
+
+## 2. Atlanta Hawks
+
+<img src="/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg" alt="Atlanta Hawks Specter Edition jersey: black with bright blue, teal and lime brushstrokes across the front" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
+
+Bright blue, teal and lime brushstrokes across the whole front. These aren't Atlanta's colors, and it doesn't matter, because it's the brightest and most fun jersey in the set. Every other team got a black jersey with a little color on it. Atlanta got actual color. The Hawks wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers, who wore yellow. On TV the blue and teal streaks show on the sides and in close shots, and the jersey reads dark on wide shots.
+
+**Update, December 2:** after seeing it on court, we lowered the Hawks' grade from an A- to a B, and the Hawks drop from No. 1 to No. 2.
+
+**Our grade: B** on court (A- from the official photos).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ATLHawks/status/2124931927429808335"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
+
+**Specter nights (all at home):** Dec. 2, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
+
+## 1. New York Knicks
 
 <img src="/images/posts/nba-xmas-2026-knicks/knicks-specter-nba.jpg" alt="New York Knicks Specter Edition jersey under a blue and orange Knicks jacket on the runway" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
@@ -122,6 +158,8 @@ From the official photos, this was our No. 1, with an A. Then we saw it on court
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">The jersey without the jacket. Image: Nike/NBA</p>
 
 Hard to see on the runway, because the model wore a jacket over it. Flat, it's black with blurry royal blue stripes running top to bottom, orange trim at the neck and arms, and a small "NEW YORK" over an orange number. The stripes are a fun nod to classic Knicks pinstripes, and it's the lightest jersey in the set. It has the most team color of the eight. Blurry blue on black can read as muddy from a distance, and on TV the stripes blurred into one dark blue, but the orange trim kept it looking like the Knicks.
+
+After the Hawks and Celtics were regraded on court on December 2, the Knicks are the only B+ left in the set, which makes them No. 1.
 
 **Our grade: B+.**
 
@@ -132,41 +170,9 @@ Hard to see on the runway, because the model wore a jacket over it. Flat, it's b
 
 **Specter nights (all at home):** Nov. 29, Dec. 23, Dec. 27. [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27)
 
-## 2. Boston Celtics
-
-<img src="/images/posts/nba-xmas-2026-celtics/celtics-specter-nba.jpg" alt="Boston Celtics Specter Edition jersey: green with a dark green glow pattern, dark green numbers outlined in white and black trim" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
-
-Mostly Celtics green, with a darker green glow swirling through it and dark green numbers outlined in white. It's the one jersey in the set that still looks exactly like the team from a distance. Boston owns that green, and letting it take over the dark template was the right call. A little busy up close, but it works. The Celtics wore it for the first time on Wednesday, December 2, and beat the Hornets 105-99. On TV the base reads black, and the green glow shows across the chest and the shorts in close shots.
-
-**Our grade: B+.**
-
-<div style="display: flex; justify-content: center; margin: 1.5em 0;">
-<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
-</div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Celtics' official Specter photo, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
-
-**Specter nights (all at home):** Dec. 2, Dec. 14, Dec. 20. [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27)
-
-## 1. Atlanta Hawks
-
-<img src="/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg" alt="Atlanta Hawks Specter Edition jersey: black with bright blue, teal and lime brushstrokes across the front" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
-
-Bright blue, teal and lime brushstrokes across the whole front. These aren't Atlanta's colors, and it doesn't matter, because it's the brightest and most fun jersey in the set. Every other team got a black jersey with a little color on it. Atlanta got actual color. That is why it is No. 1. The Hawks wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers, who wore yellow. On TV the blue and teal streaks show on the sides and in close shots, and the jersey reads dark on wide shots.
-
-**Our grade: A-.**
-
-<div style="display: flex; justify-content: center; margin: 1.5em 0;">
-<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ATLHawks/status/2124931927429808335"></a></blockquote>
-</div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
-
-**Specter nights (all at home):** Dec. 2, Dec. 23, Dec. 29. [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27)
-
 ## The Bottom Line
 
-The Specter template is dark, and most teams didn't fight it. The three best (Atlanta, Boston and New York) are the ones that brought enough color to beat the black: real color, a green everybody already knows, and the most team color in the set. Detroit's flames looked like the best of all in the photos, but on TV the numbers and the logo look dull. The rest are black jerseys with a little team color on them, and the Lakers' purple is so dark it barely shows.
+The Specter template is dark, and most teams didn't fight it. The top three (New York, Atlanta and Boston) are the ones that brought the most color to the black: the most team color in the set, real color, and a green everybody already knows. After seeing them on court, we lowered the Hawks and the Celtics to a B, and the Knicks finished No. 1. Detroit's flames looked like the best of all in the photos, but on TV the numbers and the logo look dull. The rest are black jerseys with a little team color on them, and the Lakers' purple is so dark it barely shows.
 
 Want the design breakdown and every date in one place? See our [Specter Edition explainer](/stories/nba-specter-edition-jerseys-2026-27). Wondering why only these eight teams got one? [Here is the answer](/stories/why-only-8-nba-teams-got-specter-edition-jerseys). And the Lakers' version up close: [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27).
 
@@ -174,7 +180,15 @@ Want the design breakdown and every date in one place? See our [Specter Edition 
 
 **What is the best NBA Specter Edition jersey?**
 
-The Atlanta Hawks'. Bright blue, teal and lime brushstrokes across the whole front, the most colorful jersey in the set. Our grade is an A-. The Hawks wore it for the first time on December 2, a 127-119 loss to the Pacers.
+The New York Knicks'. Black with blurry royal blue stripes running top to bottom and orange trim, the most team color in the set. Our grade is a B+. The Knicks wore it for the first time on November 29.
+
+**Why did the Hawks drop from No. 1?**
+
+We gave the Hawks' jersey an A- from the official photos. After seeing it on court on December 2, we lowered it to a B, and the Hawks drop to No. 2, behind the Knicks.
+
+**Why did the Celtics drop to No. 3?**
+
+We gave the Celtics' jersey a B+ from the official photos. After seeing it on court on December 2, we lowered it to a B. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court."
 
 **What is the worst NBA Specter Edition jersey?**
 
