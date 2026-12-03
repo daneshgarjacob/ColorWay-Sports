@@ -5,6 +5,8 @@ const navLinks = [
   { label: "Home", href: "/" },
   { label: "Stories", href: "/news" },
   { label: "Today's Uniforms", href: "/tonight" },
+  { label: "Weekend Uniforms", href: "/weekend" },
+  { label: "Bowl Uniforms", href: "/bowl-games" },
   { label: "All Stories", href: "/stories" },
   { label: "Newsletter", href: "/newsletter" },
   { label: "About", href: "/about" },

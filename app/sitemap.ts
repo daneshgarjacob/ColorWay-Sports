@@ -10,6 +10,7 @@ import { getAllQuizzes } from "@/lib/quiz";
 import { allRecordTeamSlugs } from "@/lib/uniformRecords";
 import { browsePaths } from "@/lib/browse";
 import teamPageIds from "@/content/data/team-page-ids.json";
+import { getBowlGames } from "@/lib/bowlGames";
 
 // Built once per deploy and served from the CDN. Without this the sitemap was
 // rendered on demand for every crawler hit, re-parsing all posts each time.
@@ -293,6 +294,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: "daily" as const,
         priority: 0.7,
       })),
+    // Weekend + bowl hubs (12/2). A bowl game page joins only once both teams are set (noindex until then).
+    { url: "https://www.colorwaysports.com/weekend", lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.8 },
+    { url: "https://www.colorwaysports.com/bowl-games", lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.8 },
+    ...getBowlGames().filter((g) => g.indexable).map((g) => ({ url: `https://www.colorwaysports.com/bowl-games/${g.slug}`, lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.7 })),
     ...teamUrls,
     ...postUrls,
   ];
