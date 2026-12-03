@@ -2,7 +2,7 @@
 title: "Atlanta Hawks Specter Edition Jersey 2026-27: Colorful Brushstrokes Stand Out"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "The Hawks' Specter Edition jersey uses blue and green brushstroke patterns that make it one of the most colorful designs in Nike's holiday collection. We graded it an A- from the photos. After seeing it on court, we grade it a B."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #26282A 100%)"
 coverImage: "/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg"
@@ -17,7 +17,7 @@ teams: ["atlanta-hawks"]
     <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 2, 2026</span>
   </div>
   <div style="padding: 1.4em; background: #ffffff;">
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey an A- from the photos below. The Hawks wore it for the first time on December 2 and lost 127-119 to the Pacers. It is now No. 2 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Knicks. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey an A- from the photos below. The Hawks wore it for the first time on December 2 and lost 127-119 to the Pacers. It is No. 2 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Pistons, in Jake's final order from December 3. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
   </div>
 </div>
 

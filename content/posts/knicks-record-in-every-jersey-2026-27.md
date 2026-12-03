@@ -102,7 +102,7 @@ Black has mostly been a home jersey, five of six games. It goes quiet now: the n
 
 The Knicks debuted their Specter jersey on Sunday, November 29 at home against Atlanta, and it went badly. The Hawks won **132-108**. That 24-point loss is the Knicks' worst of the season, and the 132 points are the most they have allowed in any game.
 
-The jersey has grainy royal blue and black vertical stripes, black numbers outlined in orange and an orange NEW YORK wordmark. On TV the stripes blurred into one dark blue. We still like it: our grade is a **B+**, first of the eight Specter jerseys. Photos and details are in our [Knicks Specter jersey story](/stories/knicks-specter-edition-jersey-2026-27), and the debut night is in [our first-games story](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
+The jersey has grainy royal blue and black vertical stripes, black numbers outlined in orange and an orange NEW YORK wordmark. On TV the stripes blurred into one dark blue. We gave it a **B+** from the photos and lowered it to a **B-** after seeing it on court, fourth of the eight Specter jerseys. Photos and details are in our [Knicks Specter jersey story](/stories/knicks-specter-edition-jersey-2026-27), and the debut night is in [our first-games story](/stories/nba-specter-edition-jerseys-on-court-first-games-2026).
 
 | Date | Opponent | Where | Final | Result |
 |---|---|---|---|---|

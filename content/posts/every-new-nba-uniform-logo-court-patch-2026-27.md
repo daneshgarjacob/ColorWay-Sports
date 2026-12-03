@@ -43,25 +43,25 @@ Houston went back to ketchup and mustard. The rebrand brings a new Nose Cone bad
 
 ### The Specter Edition: D+ as a Collection
 
-Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**, with the Knicks on top at a **B+** and the Lakers last at a **C**. Detroit was our A from the photos and is a B after its first game. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
+Nike's new Specter Edition is a fifth uniform for the eight oldest franchises: the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings. These are the dark designs that leaked in the spring as "Christmas jerseys." We graded the collection a **D+**. In Jake's final ranking on December 3, after seeing seven of the eight on court, the Pistons are on top at a **B** and the Lakers last at a **C**. Detroit was our A from the photos and is a B after its first game. All 24 Specter games are home games between **Sunday, November 29 and Tuesday, December 29**. Full breakdown: [NBA Specter Edition jerseys](/stories/nba-specter-edition-jerseys-2026-27).
 
 ## League-Wide Sets and When Each Team Wears Them
 
 ### Specter Edition Debut Dates
 
-Each of the eight teams wears its Specter Edition three times. Here is every grade and every debut, from our Specter guide, in the order of [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). We lowered the Pistons from an A to a B after their first game: on TV the numbers and the logo look dull.
+Each of the eight teams wears its Specter Edition three times. Here is every grade and every debut, from our Specter guide, in the order of [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). We lowered the Pistons from an A to a B after their first game: on TV the numbers and the logo look dull, but the fire still looks good, and they are No. 1 in Jake's final order from December 3.
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Team</th><th style="padding: 10px 12px; text-align: left;">Our Grade</th><th style="padding: 10px 12px; text-align: left;">Specter Debut</th></tr></thead>
 <tbody>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">New York Knicks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B+</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Hawks</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Detroit Pistons</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Magic</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Atlanta Hawks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A- from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Pacers</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Boston Celtics</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (B+ from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wed, Dec 2 vs Hornets</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Detroit Pistons</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B (A from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Magic</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Golden State Warriors</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Clippers</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Philadelphia 76ers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B- (B from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tue, Dec 1 vs Grizzlies</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Sacramento Kings</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B-</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Timberwolves</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">New York Knicks</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B- (B+ from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Hawks</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Philadelphia 76ers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">B- (B from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tue, Dec 1 vs Grizzlies</td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Sacramento Kings</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">C+ (B- from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Timberwolves</td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Golden State Warriors</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">C (B from photos)</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Sun, Nov 29 vs Clippers</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;">Los Angeles Lakers</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">C</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Mon, Dec 14 vs Pelicans</td></tr>
 </tbody>
 </table>
@@ -133,7 +133,7 @@ City: the red 2021-22 Mixtape set with teal trim, graded **B+**, second best in 
 
 ### Golden State Warriors
 
-City: the black 2023-24 "San Francisco" set, graded **D**. Debuts **Jan 22 vs the Bucks**, 11 games. Specter (B) debuts Nov 29. New patch: **IREN**, plus a "Nellie" band for Don Nelson all season. Closet: **C+**. [Warriors uniform schedule](/stories/warriors-uniform-schedule-2026-27).
+City: the black 2023-24 "San Francisco" set, graded **D**. Debuts **Jan 22 vs the Bucks**, 11 games. Specter (C, a B from the photos) debuted Nov 29. New patch: **IREN**, plus a "Nellie" band for Don Nelson all season. Closet: **C+**. [Warriors uniform schedule](/stories/warriors-uniform-schedule-2026-27).
 
 ### Houston Rockets
 
@@ -173,7 +173,7 @@ City: the black 2023-24 NOLA set with the "Skelican" shorts, graded **D-**. Debu
 
 ### New York Knicks
 
-The champions open in gold. On ring night, Oct 20, the Knicks wear their Association white with a gold NEW YORK, gold names and numbers, a gold 2025-26 Champions patch on the back and a gold "3" tag at the collar. We gave it an **A+**: [Knicks gold ring night uniforms](/stories/knicks-gold-championship-uniforms-ring-night-2026). City: the 2021-22 Mixtape by Kith, graded **C**, debuting **Jan 14 vs the Heat**, 11 games. Specter (B+) debuts Nov 29. Closet: **B-**. [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27).
+The champions open in gold. On ring night, Oct 20, the Knicks wear their Association white with a gold NEW YORK, gold names and numbers, a gold 2025-26 Champions patch on the back and a gold "3" tag at the collar. We gave it an **A+**: [Knicks gold ring night uniforms](/stories/knicks-gold-championship-uniforms-ring-night-2026). City: the 2021-22 Mixtape by Kith, graded **C**, debuting **Jan 14 vs the Heat**, 11 games. Specter (B-, a B+ from the photos) debuted Nov 29. Closet: **B-**. [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27).
 
 ### Oklahoma City Thunder
 
@@ -197,7 +197,7 @@ City: the cream 2019-20 "Rip City" set, graded **D+**. Debuts **Jan 15 vs the Ki
 
 ### Sacramento Kings
 
-City: the black 2020-21 SACTOWN set, graded **D**. Debuts **Jan 15 at the Trail Blazers**, 10 games. Specter (B-) debuts Nov 29. New patch: **Sutter Health**, plus a black band for Rick Adelman. Closet: **C**. [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
+City: the black 2020-21 SACTOWN set, graded **D**. Debuts **Jan 15 at the Trail Blazers**, 10 games. Specter (C+, a B- from the photos) debuted Nov 29. New patch: **Sutter Health**, plus a black band for Rick Adelman. Closet: **C**. [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
 
 ### San Antonio Spurs
 

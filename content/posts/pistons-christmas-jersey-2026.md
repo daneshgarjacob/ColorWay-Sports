@@ -2,7 +2,7 @@
 title: "Detroit Pistons Specter Edition Jersey 2026-27: Motor City Flames, Graded"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-03"
 excerpt: "The Pistons' Specter Edition jersey features Motor City flames and turquoise accents on a black base. We called it the best of all eight leaked designs in April, an A. After seeing it on court, we grade it a B: on TV the numbers and the logo look dull, but the flames still look good."
 gradient: "linear-gradient(135deg, #C8102E 0%, #006BB6 50%, #000000 100%)"
 coverImage: "/images/posts/nba-xmas-2026-pistons/pistons-specter-nba.jpg"
@@ -17,7 +17,7 @@ teams: ["detroit-pistons"]
     <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 1, 2026</span>
   </div>
   <div style="padding: 1.4em; background: #ffffff;">
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey an A from the photos below. The Pistons wore it for the first time on November 29. On TV the numbers and the logo look dull. The flames still look good. It is now No. 4 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Knicks, Hawks and Celtics. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B.</strong> We gave this jersey an A from the photos below. The Pistons wore it for the first time on November 29. On TV the numbers and the logo look dull. The flames still look good. On December 3, after seeing seven of the eight on court, Jake moved it to No. 1 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, ahead of the Hawks and Celtics, also at B. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
   </div>
 </div>
 
@@ -74,6 +74,6 @@ If Nike is going to force every team into an all-black template for Christmas Da
   </div>
 </div>
 
-In April this was the best of all eight by a wide margin. After its first game we lowered it to a B, and it is No. 4 of 8 in [our current Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The April list is in our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).
+In April this was the best of all eight by a wide margin. After its first game we lowered it to a B, and on December 3 it moved back to No. 1 of 8 in [our current Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The April list is in our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).
 
 *Image via NBA*

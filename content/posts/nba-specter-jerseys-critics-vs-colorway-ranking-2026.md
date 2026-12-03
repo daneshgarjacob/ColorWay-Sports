@@ -2,7 +2,7 @@
 title: "NBA Specter Jerseys: What Critics And Fans Say Vs. Our Ranking (Sports Illustrated's No. 1 Is 0-2)"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "Sports Illustrated ranked the Kings' Specter jersey No. 1 and the 76ers' last. Another SI writer gave the Warriors his best grade and flunked four teams. Fans were furious about the Lakers. Here is what the critics said about all eight Nike Specter Edition jerseys, where ColorWay agrees, where we think they got it wrong, and what the first five games on the court have shown."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #c8102e 130%)"
 author: "colorway-sports-staff"
@@ -23,8 +23,8 @@ Here is what the critics and fans said, where ColorWay agrees with them, and whe
 - **Which Specter jersey did Sports Illustrated rank best?** The Kings', in Tom Dierberger's ranking. The 76ers' was last.
 - **Which one did the harshest critic like?** The Warriors'. SI's Andy Nesbitt gave it a B, his best grade, and gave four teams an F.
 - **Which one made fans angriest?** The Lakers'. Fan reaction on social media was loud enough that several outlets wrote stories about it.
-- **Where does ColorWay disagree most?** The Kings, the Hawks and the Knicks. Our full ranking and grades are in the box below: Knicks first (B+), Lakers last (C).
-- **How have the jerseys done on the court?** 3-6 through December 2. The Kings, SI's No. 1, are 0-2 in theirs. The 76ers, SI's last, won their debut. The Celtics won theirs on December 2, and the Hawks, our No. 2, lost theirs.
+- **Where does ColorWay disagree most?** The Kings, the Hawks and the 76ers. Our final ranking and grades, set by Jake on December 3 after seeing seven of the eight on court, are in the box below: Pistons first (B), Lakers last (C).
+- **How have the jerseys done on the court?** 3-6 through December 2. The Kings, SI's No. 1, are 0-2 in theirs. The 76ers, SI's last, won their debut. The Celtics won theirs on December 2, and the Hawks, our No. 2, lost theirs. Our No. 1, the Pistons, lost their debut.
 
 ## What The Critics Said
 
@@ -44,15 +44,15 @@ That is the fan side in one sentence. The reaction was loudest about the Lakers,
 <div style="margin: 1.5em 0; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden;">
 <div style="background: #14284b; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Specter Edition: SI Ranking, SI Grade, Our Ranking And Grade, On-Court Record</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
-<p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 1, B+.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>Pistons (black, red-orange-yellow flames):</strong> SI ranking No. 3. SI grade D+. <strong>ColorWay No. 1, B.</strong> 0-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Hawks (black, blue-teal-lime streaks):</strong> SI ranking No. 5. SI grade F. <strong>ColorWay No. 2, B.</strong> 0-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Celtics (black and glowing green):</strong> SI ranking No. 2. SI grade F. <strong>ColorWay No. 3, B.</strong> 1-0 on court.</p>
-<p style="margin: 8px 0;"><strong>Pistons (black, red-orange-yellow flames):</strong> SI ranking No. 3. SI grade D+. <strong>ColorWay No. 4, B.</strong> 0-1 on court.</p>
-<p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 5, B.</strong> 1-1 on court.</p>
-<p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 6, B-.</strong> 1-0 on court.</p>
-<p style="margin: 8px 0;"><strong>Kings (black, purple glow):</strong> SI ranking No. 1. SI grade F. <strong>ColorWay No. 7, B-.</strong> 0-2 on court.</p>
+<p style="margin: 8px 0;"><strong>Knicks (royal blue and black stripes):</strong> SI ranking No. 6. SI grade D-. <strong>ColorWay No. 4, B-.</strong> 0-1 on court.</p>
+<p style="margin: 8px 0;"><strong>76ers (black, red stars):</strong> SI ranking No. 8. SI grade F. <strong>ColorWay No. 5, B-.</strong> 1-0 on court.</p>
+<p style="margin: 8px 0;"><strong>Kings (black, purple glow):</strong> SI ranking No. 1. SI grade F. <strong>ColorWay No. 6, C+.</strong> 0-2 on court.</p>
+<p style="margin: 8px 0;"><strong>Warriors (black, blue streaks on one side):</strong> SI ranking No. 4. SI grade B. <strong>ColorWay No. 7, C.</strong> 1-1 on court.</p>
 <p style="margin: 8px 0;"><strong>Lakers (black, purple streaks, gold trim):</strong> SI ranking No. 7. SI grade D-. <strong>ColorWay No. 8, C.</strong> Debuts December 14.</p>
-<p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>, which follows our letter grades. We gave the Hawks an A- and the Celtics a B+ from the official photos and lowered both to a B after seeing them on court on December 2, gave the Pistons an A from the official photos and lowered it to a B after seeing it on court, and gave the 76ers a B from the photos and lowered it to a B- after seeing it on court. Records through December 2, from our game-by-game log.</p>
+<p style="margin: 8px 0; font-size: 13px; color: #5b6474;">SI ranking: Tom Dierberger, September 15. SI grade: Andy Nesbitt, September 10. ColorWay: <a href="/stories/nba-specter-edition-jerseys-ranked">our Specter ranking</a>, Jake's final order from December 3, after seeing seven of the eight on court. We gave the Hawks an A- and the Celtics a B+ from the official photos and lowered both to a B after seeing them on court on December 2, gave the Pistons an A from the official photos and lowered it to a B after seeing it on court, and gave the 76ers a B from the photos and lowered it to a B- after seeing it on court. On December 3 Jake lowered the Knicks from a B+ to a B-, the Kings from a B- to a C+ and the Warriors from a B to a C. Records through December 2, from our game-by-game log.</p>
 </div>
 </div>
 <!-- END COLORWAY RANKING BLOCK -->
@@ -68,11 +68,11 @@ The Kings' jersey is the best example of why September takes aged badly. In the 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Kings' official Specter photos, via <a href="https://x.com/SacramentoKings" target="_blank" rel="noopener">@SacramentoKings</a></p>
 
-Then it hit the floor. In the game photos from November 29 and 30, the purple mostly showed on the shorts and the bottom of the jersey. From the chest up it was a black jersey with white piping. A jersey that only works in a posed studio photo is not a top jersey. Our call: the Kings' Specter is forgettable, and the first two games proved it. They lost both.
+Then it hit the floor. In the game photos from November 29 and 30, the purple mostly showed on the shorts and the bottom of the jersey. From the chest up it was a black jersey with white piping. A jersey that only works in a posed studio photo is not a top jersey. Our call: the Kings' Specter is forgettable, and the first two games proved it. They lost both. **Update, December 3:** after seeing it on court, Jake lowered the Kings' grade from a B- to a C+. They are No. 6 of 8 in our ranking.
 
 ### Golden State Warriors: The Harshest Critic's Best Grade Is Half A Jersey
 
-Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We give it a B too, so we agree on the grade. We see the appeal: gold numbers on black is a sharp look, and on the court the royal blue streaks looked better moving than they did in the photos. Where we disagree is that it is the best of the eight. We have it fifth.
+Nesbitt flunked four teams and gave his best grade, a B, to the Warriors. We gave it a B from the official photos too. We see the appeal: gold numbers on black is a sharp look, and on the court the royal blue streaks looked better moving than they did in the photos. Where we disagree is that it is the best of the eight. **Update, December 3:** after seeing it on court, Jake lowered the Warriors' grade from a B to a C. We have it seventh, one spot ahead of the Lakers, also a C.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/2124933501468217774"></a></blockquote>
@@ -90,7 +90,7 @@ Nesbitt gave the Hawks an F. Dierberger put them fifth. We think they are both t
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' official Specter photo, via <a href="https://x.com/ATLHawks" target="_blank" rel="noopener">@ATLHawks</a></p>
 
-The fair criticism is that blue, teal and lime are not Hawks colors. The Hawks wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers in yellow. On TV the blue and teal streaks showed on the sides and in close shots, and the jersey read darker on wide shots. After seeing it on court we lowered it from an A- to a B, and it moves from No. 1 to No. 2, behind the Knicks. [Everything about the Hawks and Celtics debuts](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
+The fair criticism is that blue, teal and lime are not Hawks colors. The Hawks wore it for the first time on Wednesday, December 2, and lost 127-119 to the Pacers in yellow. On TV the blue and teal streaks showed on the sides and in close shots, and the jersey read darker on wide shots. After seeing it on court we lowered it from an A- to a B, and it moved from No. 1 to No. 2. In Jake's final ranking on December 3 the Hawks stay No. 2, behind the Pistons and ahead of the Celtics, all three at B: in his words, "the Celtics and the Hawks ones look better on the court compared to the other ones." [Everything about the Hawks and Celtics debuts](/stories/celtics-hawks-specter-jersey-debut-december-2-2026).
 
 ### Philadelphia 76ers: Last Place Is Too Harsh
 
@@ -101,11 +101,11 @@ Dierberger ranked the 76ers last and Nesbitt gave them an F. The stars down the 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 76ers' official Specter photos, via <a href="https://x.com/sixers" target="_blank" rel="noopener">@sixers</a></p>
 
-The critics have a point about the middle of the jersey, which is plain black on a team with red, white and royal blue to work with. The 76ers wore it for the first time on Tuesday, December 1, and beat the Grizzlies 103-97. After seeing it on court we lowered it from a B to a B-, and it is No. 6 in our ranking, behind the Warriors and ahead of the Kings. That is still not the worst of eight.
+The critics have a point about the middle of the jersey, which is plain black on a team with red, white and royal blue to work with. The 76ers wore it for the first time on Tuesday, December 1, and beat the Grizzlies 103-97. After seeing it on court we lowered it from a B to a B-, and it is No. 5 in our ranking, behind the Knicks (also a B-) and ahead of the Kings. That is still not the worst of eight.
 
 ### New York Knicks: Better Than The Critics Said
 
-Dierberger ranked the Knicks sixth and Nesbitt gave them a D-. We have them first, with a B+. The blurry royal blue and black stripes are a smart nod to Knicks pinstripes, and it has the most team color of the eight. On the broadcast on November 29 the stripes blurred into one dark blue, but the orange trim kept it looking like the Knicks. Of the seven jerseys worn so far, it is the one we grade highest, and after the Hawks and Celtics were regraded on court on December 2, it is our No. 1.
+Dierberger ranked the Knicks sixth and Nesbitt gave them a D-. We gave them a B+ from the official photos. The blurry royal blue and black stripes are a smart nod to Knicks pinstripes, and it has the most team color of the eight. On the broadcast on November 29 the stripes blurred into one dark blue, but the orange trim kept it looking like the Knicks. **Update, December 3:** after seeing it on court, Jake lowered the Knicks' grade from a B+ to a B-. They drop from No. 1 to No. 4, ahead of the 76ers, also a B-. That is still well above the critics' D- and sixth place.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2124935522992988453"></a></blockquote>
@@ -125,7 +125,7 @@ The fans who were angry in September have it right. This is a black jersey for a
 
 ### Boston Celtics: Green Saves It
 
-Dierberger ranked the Celtics second, and we have them third, with a B. We gave them a B+ from the official photos and lowered it after their debut on December 2. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." We agree they are near the top, for a simple reason: Boston let its green take over the dark template, and it is the one Specter that still looks like its team from a distance. Nesbitt's F is the outlier here.
+Dierberger ranked the Celtics second, and we have them third, with a B, behind the Pistons and the Hawks. We gave them a B+ from the official photos and lowered it after their debut on December 2. In Jake's words: "green doesn't pop as much on the court but looks better than some of the other Specters on the court." We agree they are near the top, for a simple reason: Boston let its green take over the dark template, and it is the one Specter that still looks like its team from a distance. Nesbitt's F is the outlier here.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2124936497262739796"></a></blockquote>
@@ -134,7 +134,7 @@ Dierberger ranked the Celtics second, and we have them third, with a B. We gave 
 
 ### Detroit Pistons: The Flames Work, The Rest Looks Dull On TV
 
-Dierberger had the Pistons third and questioned the color choice, while noting the flames nod to an old Pistons logo. Nesbitt gave them a D+. From the official photos we gave the Pistons an A and ranked them first. After seeing it on court on November 29, we lowered it to a B, and it is now fourth, one spot from Dierberger. On TV the numbers and the logo look dull. The flames still look good: they were the easiest Specter graphic to read on a wide broadcast shot, and hot-rod flames belong to the Motor City. Nesbitt's D+ is still too harsh.
+Dierberger had the Pistons third and questioned the color choice, while noting the flames nod to an old Pistons logo. Nesbitt gave them a D+. From the official photos we gave the Pistons an A and ranked them first. After seeing it on court on November 29, we lowered it to a B and dropped it to fourth. On TV the numbers and the logo look dull, but in Jake's words, "the fire still looks good": the flames were the easiest Specter graphic to read on a wide broadcast shot, and hot-rod flames belong to the Motor City. On December 3, after seeing seven of the eight on court, Jake moved the Pistons back to No. 1, two spots above Dierberger, ahead of the Hawks and the Celtics, all three at B. Nesbitt's D+ is still too harsh.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitPistons/status/2124946113744523729"></a></blockquote>
@@ -145,7 +145,7 @@ Dierberger had the Pistons third and questioned the color choice, while noting t
 
 The critics were right about the big picture. One dark Nike template on eight of the most famous color schemes in basketball makes eight teams look like one brand. We have been hard on the set as a whole too, in [our Specter explainer](/stories/nba-specter-edition-jerseys-2026-27).
 
-Where they went wrong was grading photos. The on-court test is simple: does the team's color survive a TV broadcast? The Pistons' flames did, even if the numbers and the logo looked dull. The Kings' glow did not. The Knicks' stripes blurred, but their orange trim carried them. The critics' No. 1 has lost twice, and their best grade went to a jersey that is only finished on one side. Tell us who got it right after the Celtics, Hawks and 76ers debuts this week.
+Where they went wrong was grading photos. The on-court test is simple: does the team's color survive a TV broadcast? The Pistons' flames did, even if the numbers and the logo looked dull. The Kings' glow did not. The Knicks' stripes blurred into one dark blue. The critics' No. 1 has lost twice, and their best grade went to a jersey that is only finished on one side. Tell us who got it right now that seven of the eight have been worn.
 
 ## Frequently Asked Questions
 
@@ -163,7 +163,7 @@ The 76ers' was last in Dierberger's ranking. Nesbitt gave F grades to the Hawks,
 
 **What is ColorWay's best Specter Edition jersey?**
 
-The New York Knicks', black with blurry royal blue stripes and orange trim. Our grade is a B+. The Hawks were our No. 1 with an A- from the photos, then dropped to a B and No. 2 after their debut on December 2, a 127-119 loss to the Pacers. The Pistons were our No. 1 before that with an A from the photos, then dropped to a B and No. 4 after their first game. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+The Detroit Pistons', black with red, orange and yellow flames. Our grade is a B. In Jake's final ranking on December 3, the Pistons are No. 1, the Hawks No. 2 and the Celtics No. 3, all at B, and the Knicks, our No. 1 on December 2, dropped to No. 4 with a B-. The Pistons were also our No. 1 from the official photos, with an A, then dropped to a B and No. 4 after their first game. The full order is in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 **Why were fans upset about the Lakers Specter jersey?**
 
@@ -179,7 +179,7 @@ No. The Lakers are the last of the eight to wear it, starting Monday, December 1
 
 **Which Specter jersey looked best on the court?**
 
-By our grades, the Knicks', a B+. The Pistons' flames were the easiest Specter graphic to read on a wide broadcast shot, but on TV the numbers and the logo look dull, so we grade them a B. Seven teams had worn theirs through December 2.
+The Pistons', No. 1 in Jake's final ranking. The flames were the easiest Specter graphic to read on a wide broadcast shot, and while the numbers and the logo look dull on TV, the fire still looks good, so we grade them a B. In Jake's words, "the Celtics and the Hawks ones look better on the court compared to the other ones"; they are No. 2 and No. 3, also at B. Seven teams had worn theirs through December 2.
 
 **Which Specter jerseys have not been worn yet?**
 

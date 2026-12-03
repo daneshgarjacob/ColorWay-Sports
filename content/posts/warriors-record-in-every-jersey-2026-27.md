@@ -56,7 +56,7 @@ So when you read the records below, read them with that in mind. The Warriors ha
 
 The Warriors debuted their Specter jersey on Sunday, November 29 at home against the Clippers and won **105-103** on a Gui Santos layup at the buzzer. The second Specter night went the other way: on Tuesday, December 1, the Jazz, in white, won **114-110** at Chase Center. Ace Bailey scored 26 for Utah, and Yaxel Lendeborg had 22 for Golden State. Across the league, teams are 2-5 in the Specter through December 1.
 
-The jersey is black with royal blue light streaks down one side, black numbers outlined in gold and a small gold WARRIORS wordmark. It looked better moving on the court than it did in the photos. Our grade is a **B**, fifth of the eight Specter jerseys. Photos and details are in our [Warriors Specter jersey story](/stories/warriors-specter-edition-jersey-2026-27).
+The jersey is black with royal blue light streaks down one side, black numbers outlined in gold and a small gold WARRIORS wordmark. It looked better moving on the court than it did in the photos. We gave it a **B** from the photos and lowered it to a **C** after seeing it on court, seventh of the eight Specter jerseys. Photos and details are in our [Warriors Specter jersey story](/stories/warriors-specter-edition-jersey-2026-27).
 
 The Warriors wear it three times, all at home. The last is December 22 against the Mavericks.
 

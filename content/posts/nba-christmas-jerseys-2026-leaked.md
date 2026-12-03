@@ -2,7 +2,7 @@
 title: "Nike NBA Specter Edition Jerseys 2026-27 Leaked: Rankings, Reviews, and Grades for Every Design"
 category: "NBA"
 date: "2026-04-08"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "The eight dark Nike designs that leaked in April are the new Specter Edition, confirmed September 10. All black bases with neon graphics. We reviewed every design and gave the collection a D+."
 gradient: "linear-gradient(135deg, #1D428A 0%, #C8102E 50%, #000000 100%)"
 coverImage: "/images/posts/nba-christmas-jerseys-2026/all-8-christmas-grid.jpg"
@@ -99,7 +99,7 @@ The Adidas era is still the gold standard for NBA Christmas Day uniforms, and it
 
 ## Individual Rankings (April 2026)
 
-**Update, December 1, 2026:** this is our April list, graded from the leak photos. After seeing the Pistons on court on November 29, we lowered them from an A to a B. On TV the numbers and the logo look dull. The flames still look good. After their on-court debuts, we also lowered the 76ers from a B to a B- (December 1), the Hawks from an A- to a B and the Celtics from a B+ to a B (December 2). Our current order is Knicks (B+), Hawks (B), Celtics (B), Pistons (B), Warriors (B), 76ers (B-), Kings (B-) and Lakers (C), in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked).
+**Update, December 1, 2026:** this is our April list, graded from the leak photos. After seeing the Pistons on court on November 29, we lowered them from an A to a B. On TV the numbers and the logo look dull. The flames still look good. After their on-court debuts, we also lowered the 76ers from a B to a B- (December 1), the Hawks from an A- to a B and the Celtics from a B+ to a B (December 2), and the Knicks from a B+ to a B-, the Kings from a B- to a C+ and the Warriors from a B to a C (December 3). Our final order, set by Jake on December 3, is Pistons (B), Hawks (B), Celtics (B), Knicks (B-), 76ers (B-), Kings (C+), Warriors (C) and Lakers (C), in [NBA Specter Edition Jerseys Ranked](/stories/nba-specter-edition-jerseys-ranked).
 
 1. **Detroit Pistons: A** -- The flames and turquoise piping make this the clear winner. [Full Review](/stories/pistons-christmas-jersey-2026)
 2. **Atlanta Hawks: A-** -- The most colorful of the bunch, and it works. [Full Review](/stories/hawks-christmas-jersey-2026)

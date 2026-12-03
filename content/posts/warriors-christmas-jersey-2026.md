@@ -2,8 +2,8 @@
 title: "Golden State Warriors Specter Edition Jersey 2026-27: Bay Bridge Design Falls Flat"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-11-24"
-excerpt: "The Warriors' Specter Edition jersey features a Bay Bridge-inspired pattern on a black base with gold accents. The concept is interesting but the execution is a bit boring."
+updatedDate: "2026-12-03"
+excerpt: "The Warriors' Specter Edition jersey features a Bay Bridge-inspired pattern on a black base with gold accents. The concept is interesting but the execution is a bit boring. We graded it a B from the photos. After seeing it on court, we grade it a C."
 gradient: "linear-gradient(135deg, #1D428A 0%, #FFC72C 100%)"
 coverImage: "/images/posts/nba-xmas-2026-warriors/warriors-specter-nba.jpg"
 coverImagePosition: "center 55%"
@@ -11,6 +11,15 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["golden-state-warriors"]
 ---
+
+<div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
+  <div style="background: #C8102E; padding: 9px 16px;">
+    <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 3, 2026</span>
+  </div>
+  <div style="padding: 1.4em; background: #ffffff;">
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: C.</strong> We gave this jersey a B from the photos below. The Warriors wore it for the first time on November 29 and beat the Clippers 105-103. It is now No. 7 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, ahead of the Lakers, also a C. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+  </div>
+</div>
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">
@@ -44,11 +53,12 @@ The other problem is that this does not feel like a Christmas jersey at all. The
 
 ## The Grade
 
-The Warriors' 2026 Christmas jersey has the bones of a good design but does not follow through. The gold on black is clean, the Bay Bridge concept is interesting, and the overall color palette is strong. But the asymmetric layout holds it back, and there is nothing here that feels like Christmas. It is a jersey that could have been great but settled for just okay.
+The Warriors' 2026 Christmas jersey has the bones of a good design but does not follow through. The gold on black is clean, the Bay Bridge concept is interesting, and the overall color palette is strong. But the asymmetric layout holds it back, and there is nothing here that feels like Christmas. It is a jersey that could have been great but settled for just okay. We graded it a B from the photos; after seeing it on court, our grade is a C.
 
 <div style="background: linear-gradient(135deg, #1D428A, #FFC72C); border-radius: 12px; padding: 24px 32px; text-align: center; min-width: 180px; margin: 2em auto; max-width: 220px;">
 <div style="font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(255,255,255,0.6); margin-bottom: 4px;">Warriors Christmas Jersey</div>
-<div style="font-size: 3em; font-weight: 800; color: #fff;">B</div>
+<div style="font-size: 3em; font-weight: 800; color: #fff;">C</div>
+<div style="font-size: 0.75em; color: rgba(255,255,255,0.8);">B from the photos, C after seeing it on court.</div>
 </div>
 
 For our grades on every leaked 2026 NBA Christmas jersey, check out the [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).

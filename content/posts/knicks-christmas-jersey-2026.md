@@ -2,8 +2,8 @@
 title: "New York Knicks Specter Edition Jersey 2026-27: The Lightest of Nike's Dark Collection"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-09-29"
-excerpt: "The Knicks' Specter Edition jersey is the lightest design in Nike's all-dark holiday collection. The blue and orange stripes with the New York wordmark give it some life."
+updatedDate: "2026-12-03"
+excerpt: "The Knicks' Specter Edition jersey is the lightest design in Nike's all-dark holiday collection. The blue and orange stripes with the New York wordmark give it some life. We graded it a B+ from the photos. After seeing it on court, we grade it a B-."
 gradient: "linear-gradient(135deg, #006BB6 0%, #F58426 100%)"
 coverImage: "/images/posts/nba-xmas-2026-knicks/knicks-specter-nba.jpg"
 coverImagePosition: "center 55%"
@@ -11,6 +11,15 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["new-york-knicks"]
 ---
+
+<div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
+  <div style="background: #C8102E; padding: 9px 16px;">
+    <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 3, 2026</span>
+  </div>
+  <div style="padding: 1.4em; background: #ffffff;">
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B-.</strong> We gave this jersey a B+ from the photos below. The Knicks wore it for the first time on November 29 and lost 132-108 to the Hawks. It is now No. 4 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Pistons, Hawks and Celtics and ahead of the 76ers, also a B-. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+  </div>
+</div>
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">
@@ -44,19 +53,20 @@ The striping is the best part. It ties the jersey back to the classic Knicks loo
 
 ## What Doesn't Work
 
-The same problem that plagues the entire collection still applies here. Christmas jerseys should feel like Christmas. Think about the Adidas era, those bright, bold, monochromatic designs that made Christmas Day basketball feel like an event. These Nike jerseys look like they were designed for Halloween, not December 25th. Even the Knicks version, which is the best of the bunch, still trends darker than a Christmas jersey should.
+The same problem that plagues the entire collection still applies here. Christmas jerseys should feel like Christmas. Think about the Adidas era, those bright, bold, monochromatic designs that made Christmas Day basketball feel like an event. These Nike jerseys look like they were designed for Halloween, not December 25th. Even the Knicks version, one of the best of the bunch, still trends darker than a Christmas jersey should.
 
 We would have loved to see Nike lean into a brighter palette across the board. Give us whites, golds, greens, reds. Give us something that actually screams holiday basketball. Instead, we got eight dark jerseys that blend together on the court.
 
 ## Our Grade
 
-The Knicks got the best hand in a weak deal. The stripes and wordmark save it from the generic feel that drags down the rest of the set, and the lighter base gives it some separation. But it is still part of a collection that missed the mark on what Christmas Day jerseys should be.
+The Knicks got one of the better hands in a weak deal. The stripes and wordmark save it from the generic feel that drags down the rest of the set, and the lighter base gives it some separation. But it is still part of a collection that missed the mark on what Christmas Day jerseys should be.
 
-**Grade: B+**
+**Grade: B+ from the photos, B- after seeing it on court**
 
 <div style="margin: 2em 0; padding: 1.5em; border-radius: 12px; background: linear-gradient(135deg, #006BB6, #F58426); color: white; text-align: center;">
   <span style="font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600;">ColorWay Sports Grade</span>
-  <div style="font-size: 3em; font-weight: 800; line-height: 1.2;">B+</div>
+  <div style="font-size: 3em; font-weight: 800; line-height: 1.2;">B-</div>
+  <div style="font-size: 0.8em; opacity: 0.85;">B+ from the photos, B- after seeing it on court.</div>
 </div>
 
 For the full breakdown of all eight leaked designs, check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).

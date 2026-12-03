@@ -2,7 +2,7 @@
 title: "Philadelphia 76ers Specter Edition Jersey 2026-27: Glowing Stars on Black"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "The 76ers' Specter Edition jersey wraps glowing neon-red stars around the sides of a black base. The concept is nice but we wish there was more color throughout. We graded it a B from the photos. After seeing it on court, we grade it a B-."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 coverImage: "/images/posts/nba-xmas-2026-sixers/sixers-specter-nba.jpg"
@@ -17,7 +17,7 @@ teams: ["philadelphia-76ers"]
     <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 2, 2026</span>
   </div>
   <div style="padding: 1.4em; background: #ffffff;">
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B-.</strong> We gave this jersey a B from the photos below. The 76ers wore it for the first time on December 1 and beat the Grizzlies 103-97. The stars are still the best detail in the Specter set, but the plain black middle holds it back. It is now No. 6 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Warriors and ahead of the Kings. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: B-.</strong> We gave this jersey a B from the photos below. The 76ers wore it for the first time on December 1 and beat the Grizzlies 103-97. The stars are still the best detail in the Specter set, but the plain black middle holds it back. It is No. 5 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the Knicks (also a B-) and ahead of the Kings, in Jake's final order from December 3. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
   </div>
 </div>
 

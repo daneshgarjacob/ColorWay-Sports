@@ -2,8 +2,8 @@
 title: "Sacramento Kings Specter Edition Jersey 2026-27: Light the Beam on a Black Base"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-09-10"
-excerpt: "The Kings' Specter Edition jersey features a purple Light the Beam-inspired gradient on a black base. Simple and not bad, but nothing special either."
+updatedDate: "2026-12-03"
+excerpt: "The Kings' Specter Edition jersey features a purple Light the Beam-inspired gradient on a black base. Simple and not bad, but nothing special either. We graded it a B- from the photos. After seeing it on court, we grade it a C+."
 gradient: "linear-gradient(135deg, #5A2D81 0%, #000000 100%)"
 coverImage: "/images/posts/nba-xmas-2026-kings/kings-specter-nba.jpg"
 coverImagePosition: "center 55%"
@@ -11,6 +11,15 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["sacramento-kings"]
 ---
+
+<div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
+  <div style="background: #C8102E; padding: 9px 16px;">
+    <span style="font-size: 0.7em; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: #ffffff;">Update &middot; December 3, 2026</span>
+  </div>
+  <div style="padding: 1.4em; background: #ffffff;">
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>New grade after seeing it on court: C+.</strong> We gave this jersey a B- from the photos below. The Kings wore it for the first time on November 29 and lost 116-98 to the Timberwolves. It is now No. 6 of 8 in <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">our Specter ranking</a>, behind the 76ers and ahead of the Warriors. How it looked in the game: <a href="/stories/nba-specter-edition-jerseys-on-court-first-games-2026" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys On The Court</a>.</p>
+  </div>
+</div>
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">
@@ -50,12 +59,12 @@ Will the Kings even play on Christmas? Sacramento has not been a regular on the 
   <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.06; background: repeating-linear-gradient(45deg, transparent, transparent 20px, #fff 20px, #fff 22px);"></div>
   <div style="position: relative; z-index: 1;">
     <div style="font-family: Inter, sans-serif; font-weight: 600; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.15em; color: rgba(255,255,255,0.7); margin-bottom: 0.5em;">Overall Grade</div>
-    <div style="font-family: Inter, sans-serif; font-weight: 900; font-size: 4em; color: #ffffff; line-height: 1; margin-bottom: 0.1em; text-shadow: 0 2px 20px rgba(0,0,0,0.3);">B-</div>
+    <div style="font-family: Inter, sans-serif; font-weight: 900; font-size: 4em; color: #ffffff; line-height: 1; margin-bottom: 0.1em; text-shadow: 0 2px 20px rgba(0,0,0,0.3);">C+</div>
     <div style="width: 60px; height: 3px; background: rgba(255,255,255,0.4); margin: 0.5em auto 1em; border-radius: 2px;"></div>
     <div style="font-family: Inter, sans-serif; font-size: 0.75em; color: rgba(255,255,255,0.7); line-height: 1.5;">
-      Simple and clean. Purple pops.<br/>But nothing says Christmas.
+      Simple and clean. Purple pops.<br/>But nothing says Christmas.<br/>B- from the photos, C+ after seeing it on court.
     </div>
   </div>
 </div>
 
-The Kings' Christmas jersey is not great and not bad. The Light the Beam concept is smart, the purple gradient looks good, and it is one of the cleaner designs in a collection that mostly misses. But it still falls into the same trap as the rest of the 2026 Christmas batch. It does not feel like a Christmas jersey. It feels like a City Edition that happens to have a holiday patch on it. For a team that probably will not even play on December 25th, a B- feels about right.
+The Kings' Christmas jersey is not great and not bad. The Light the Beam concept is smart, the purple gradient looks good, and it is one of the cleaner designs in a collection that mostly misses. But it still falls into the same trap as the rest of the 2026 Christmas batch. It does not feel like a Christmas jersey. It feels like a City Edition that happens to have a holiday patch on it. For a team that probably will not even play on December 25th, a B- felt about right from the photos. After seeing it on court, our grade is a C+.
