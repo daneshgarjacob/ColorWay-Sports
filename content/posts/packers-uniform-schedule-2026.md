@@ -18,7 +18,7 @@ Green Bay is getting a new uniform this year, and now we have seen all of it. Th
 
 **Update, October 22: Week 7 is confirmed.** At Detroit on Sunday, October 25 (4:25 p.m. ET, FOX), the Packers wear the **gold helmet, white jersey and gold pants**. The Lions go black. Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
 
-**Week 13, confirmed December 3:** the Packers play at the Saints on Sunday, December 6, in the **gold helmet, white jersey, gold pants and white socks**, from the team's ["Southern swagger" Week 13 Threads post](https://x.com/packers/status/2128549831694266471) on December 3. New Orleans is scheduled in black. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 3:** the Packers play at the Saints on Sunday, December 6, in the **gold helmet, white jersey, gold pants and white socks**, from the team's ["Southern swagger" Week 13 Threads post](https://x.com/packers/status/2128549831694266471) on December 3. New Orleans wears the gold helmet, black jersey and black pants, as the Saints posted the same day. We grade the Packers' look an A-, white with gold pants looks amazing, and the matchup a B. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2113299351120629904"></a></blockquote>

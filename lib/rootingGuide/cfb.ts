@@ -42,6 +42,25 @@ export function fieldToday(d: CfbData): Field {
     const best = [...ts].sort((a, b) => pct(b.confW, b.confL) - pct(a.confW, a.confL) || r(a.id) - r(b.id) || a.confSeed - b.confSeed)[0];
     if (best) leaders.set(conf, best.id);
   }
+  // Title games (12/3): once they are set, the stand-in champion is the
+  // winner when played, else the higher-ranked of the two teams in the game,
+  // not the standings leader (Iowa led the Big Ten table in 2026 but Indiana
+  // and UCLA played for the title).
+  const confOf = new Map(d.teams.map((t) => [t.id, t.confId]));
+  for (const g of d.games) {
+    if (!g.championship || g.week > d.week) continue;
+    const conf = confOf.get(g.home.id) ?? confOf.get(g.away.id);
+    if (!conf || conf === "18") continue;
+    let champ: string;
+    if (g.state === "post") champ = (g.home.score ?? 0) >= (g.away.score ?? 0) ? g.home.id : g.away.id;
+    else {
+      const prev = leaders.get(conf);
+      const ra = r(g.away.id);
+      const rh = r(g.home.id);
+      champ = ra < rh ? g.away.id : rh < ra ? g.home.id : prev === g.away.id ? g.away.id : g.home.id;
+    }
+    leaders.set(conf, champ);
+  }
   const auto = new Set<string>();
   for (const [conf, id] of leaders) if (CFB_POWER.has(conf)) auto.add(id);
   const g6 = [...leaders].filter(([conf]) => !CFB_POWER.has(conf)).map(([, id]) => id).sort((a, b) => r(a) - r(b))[0];
@@ -237,6 +256,61 @@ function pickGame(c: Ctx, g: SlimGame, i: number, nextWeek = false): RootGame | 
   return row({ game: g, root: sideName(Y.id, Y), over: ranked(c, X.id, X), matchup: m, when, reason, weight: wx - 0.3 * wy });
 }
 
+/**
+ * Conference title games (12/3). The four Power 4 champions and the best other
+ * champion get in on their own, so a title game matters to another team in
+ * two ways: an upset by a team outside the field adds a team (one open spot
+ * fewer), and a game between two teams already in the field opens nothing by
+ * itself but can drop the loser in Sunday's final rankings. Title games
+ * outside the Power 4 only decide who takes the reserved spot, which is filled
+ * either way, so they are left off for Power 4 teams.
+ */
+function pickTitleGame(c: Ctx, g: SlimGame): RootGame | undefined {
+  const { T, f, rT } = c;
+  const N = T.location;
+  const [A, B] = r(c, g.away.id) <= r(c, g.home.id) ? [g.away, g.home] : [g.home, g.away];
+  const At = c.byId.get(A.id);
+  const Bt = c.byId.get(B.id);
+  if (!At || !Bt) return undefined;
+  if (!CFB_POWER.has(At.confId) && CFB_POWER.has(T.confId)) return undefined;
+  if (!CFB_POWER.has(At.confId)) return pickGame(c, g, 0);
+  const rB = r(c, B.id);
+  const inA = f.field.has(A.id);
+  const inB = f.field.has(B.id);
+  const conf = At.conf;
+  const m = matchupLine(c, g);
+  const when = whenLine(g);
+  const sideOf = (s: SlimGame["home"]) => ({ name: nameOf(c, s.id, s), abbr: s.abbr, displayName: c.byId.get(s.id)?.displayName ?? s.displayName });
+  const rankWord = (k: number) => (k === 99 ? "unranked" : `No. ${k}`);
+  const aBeatT = resultsBetween(c.d.games, T.id, A.id).find((x) => x.winner === A.id);
+
+  if (inA && !inB) {
+    // An upset adds a team from outside the field.
+    let weight: number;
+    if (c.inField) weight = rT >= f.cutRank - 2 ? 3.0 : rT >= f.cutRank - 4 ? 2.0 : 0;
+    else weight = rT <= f.cutRank + 3 ? 3.0 : rT <= f.cutRank + 6 ? 2.0 : 1.0;
+    if (!weight) return undefined;
+    let reason = `${Bt.location} is ${rankWord(rB)}, outside the field today. A ${Bt.location} win makes it the ${conf} champion and puts it in on its own, which takes one of the open spots`;
+    reason += c.inField ? ` and could bump ${N} out.` : `. ${N} would then need two teams ahead of it to fall, not one.`;
+    if (!c.inField && aBeatT) reason += ` ${At.location} beat ${N} ${aBeatT.ws}-${aBeatT.ls} in ${MONTH(aBeatT.game.date)}, so even after a loss it would likely stay ahead of ${N}.`;
+    reason += ` ${At.location} winning keeps the field as it is.`;
+    return row({ game: g, root: sideOf(A), over: ranked(c, B.id, B), matchup: m, when, reason, weight });
+  }
+  if (inA && inB && !c.inField) {
+    // Nothing opens by itself; the loser might fall behind T. The lower-ranked
+    // team is the likelier to drop, and only an at-large team that is ahead of
+    // T counts.
+    if (f.auto.has(B.id) || rB > rT) return undefined;
+    const weight = rB >= f.cutRank - 3 ? 2.0 : 1.0;
+    const nth = lossWord(Bt.l + 1);
+    const lossGap = T.l - (Bt.l + 1);
+    const record = lossGap > 0 ? `${Bt.location} would still have fewer losses than ${N}, so it is a long shot` : `${Bt.location} would have as many losses as ${N}`;
+    const reason = `Both teams are in the field today, so this game does not open a spot by itself. ${Bt.location} is ${rankWord(rB)} and holds an open spot. A ${nth} loss, the more one-sided the better, is the way it could fall behind ${N} in the final rankings. ${record}.`;
+    return row({ game: g, root: sideOf(A), over: ranked(c, B.id, B), matchup: m, when, reason, weight });
+  }
+  return undefined;
+}
+
 export function cfbSupportedSlugs(d: CfbData): string[] {
   const byId = new Map(d.teams.map((t) => [t.id, t]));
   return d.ranked.map((id) => byId.get(id)).filter((t): t is CfbTeam => !!t).map((t) => siteSlug(t.displayName));
@@ -247,7 +321,11 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
   const T = d.teams.find((t) => siteSlug(t.displayName) === slug);
   if (!T) return { kind: "updating", key };
   const pollName = d.poll === "cfp" ? "College Football Playoff rankings" : "AP Top 25";
-  const weekLabel = `Week ${d.week}`;
+  // Title week (12/3): the week holds conference title games and the final
+  // rankings come out Sunday, so there is no "next week" list.
+  const titleGames = d.games.filter((g) => g.week === d.week && g.championship);
+  const titleWeek = titleGames.length > 0;
+  const weekLabel = titleWeek ? "Championship Week" : `Week ${d.week}`;
   if (!d.ranked.includes(T.id))
     return {
       kind: "outside",
@@ -262,8 +340,9 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
   const { f, rT } = c;
   const N = T.location;
   const mine = (g: SlimGame) => [g.home.id, g.away.id].includes(T.id);
-  const weekGames = d.games.filter((g) => g.week === d.week && !g.championship);
+  const weekGames = d.games.filter((g) => g.week === d.week && (titleWeek || !g.championship));
   const own = weekGames.find(mine);
+  const ownTitle = !!own?.championship;
   const left = d.games.filter((g) => mine(g) && !g.championship && g.state !== "post" && g.week >= d.week).sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
   const nextAfter = d.games.filter((g) => mine(g) && !g.championship && g.week > d.week).sort((a, b) => a.week - b.week)[0];
 
@@ -281,7 +360,11 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
     need = `As the rankings stand today, ${N} is in ${how}. The last open spot goes to No. ${f.cutRank}. ${committee}`;
   } else {
     const beat = left.length ? `has to beat ${andList(left.map(oppName))}, then pass` : "is done with the regular season, so it needs to pass";
-    need = `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} ${beat} about ${numWord(pass)} team${pass === 1 ? "" : "s"}. ${committee}`;
+    need = ownTitle
+      ? `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} plays for the ${T.conf} title, and the champion gets in on its own. ${committee}`
+      : titleWeek && !own
+        ? `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} is done, so it needs about ${numWord(pass)} team${pass === 1 ? "" : "s"} ahead of it to fall behind it in Sunday's final rankings, and no team from outside the field to win a Power 4 title. ${committee}`
+        : `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} ${beat} about ${numWord(pass)} team${pass === 1 ? "" : "s"}. ${committee}`;
   }
   const facts = [
     { label: "Record", value: recOf(T) },
@@ -292,7 +375,14 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
 
   // Own game
   let ownBlk: Guide["own"];
-  if (!own) {
+  if (!own && titleWeek) {
+    ownBlk = {
+      label: `${N} Is Done`,
+      matchup: `${N} finished ${recOf(T)} and is not in a title game`,
+      when: "Final rankings: Sunday",
+      reason: `${N} cannot add to its case now. The conference title games below decide how Sunday's final rankings look.`,
+    };
+  } else if (!own) {
     ownBlk = {
       label: `${N} Is Off This Week`,
       matchup: "Bye Week",
@@ -320,9 +410,15 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
       label: `First, ${N} Has To Win`,
       matchup: matchupLine(c, own),
       when: whenLine(own),
-      reason: c.inField
-        ? `Win and ${N} stays in the field. A loss would put every game below in play.`
-        : `A ${nth} loss ends the playoff talk.${nextBig}`,
+      reason: ownTitle
+        ? c.inField
+          ? f.auto.has(T.id)
+            ? `Win and ${N} is the ${T.conf} champion and in on its own. A loss sends it into the at-large group.`
+            : `Win and ${N} is the ${T.conf} champion and in on its own. A loss leaves it waiting on Sunday's final rankings.`
+          : `Win and ${N} is the ${T.conf} champion and in on its own. A ${nth} loss ends the playoff talk.`
+        : c.inField
+          ? `Win and ${N} stays in the field. A loss would put every game below in play.`
+          : `A ${nth} loss ends the playoff talk.${nextBig}`,
     };
   }
 
@@ -332,7 +428,7 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
   let i = 0;
   for (const g of [...weekGames].sort((a, b) => Date.parse(a.date) - Date.parse(b.date))) {
     if (g === own) continue;
-    const p = pickGame(c, g, i);
+    const p = g.championship ? pickTitleGame(c, g) : pickGame(c, g, i);
     if (!p) continue;
     i++;
     if (g.state !== "post") {
@@ -361,6 +457,7 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
     for (const id of d.ranked) {
       const k = r(c, id);
       if (!f.auto.has(id) || k <= f.cutRank - 2 || k >= rT) continue;
+      if (titleGames.some((g) => g.home.id === id || g.away.id === id)) continue; // its title game is on the list
       const X = c.byId.get(id);
       if (!X) continue;
       notes.push(
@@ -376,7 +473,15 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
   ];
 
   // Next week
-  if (d.week < d.lastWeek) {
+  if (titleWeek && CFB_POWER.has(T.confId) && !ownTitle) {
+    const others = titleGames.filter((g) => !CFB_POWER.has(c.byId.get(g.home.id)?.confId ?? "") && !CFB_POWER.has(c.byId.get(g.away.id)?.confId ?? ""));
+    if (others.length)
+      notes.push(
+        `The other ${numWord(others.length)} title games are not on this list. One spot is saved for the best champion outside the four biggest conferences, and it is filled whichever team wins, so they do not change ${possessive(N)} chances.`,
+      );
+    sections[0].footnote = notes.join(" ") || undefined;
+  }
+  if (d.week < d.lastWeek && !titleWeek) {
     const nw = d.week + 1;
     const ng = d.games.filter((g) => g.week === nw && !g.championship && g.state === "pre");
     const mineNext = ng.find(mine);
@@ -418,11 +523,11 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
 
   const first = sections[0].games;
   const picks = first.slice(0, 3).map((g) => g.root);
-  const title = `${N} Rooting Guide, Week ${d.week}: Who To Root For To Help ${N} Make The Playoff`;
+  const title = `${N} Rooting Guide, ${weekLabel}: Who To Root For To Help ${N} Make The Playoff`;
   const pairs = first.slice(0, 3).map((g) => `${g.root} over ${g.over}`);
   const description = pairs.length
-    ? `${N} fans, Week ${d.week}: root for ${andList(pairs)}. ${N} is ${recOf(T)} and No. ${rT} in the ${pollName}; the last open playoff spot today is No. ${f.cutRank}.`
-    : `${N} is ${recOf(T)} and No. ${rT} in the ${pollName}. Where ${N} stands in the playoff race in Week ${d.week}.`;
+    ? `${N} fans, ${weekLabel}: root for ${andList(pairs)}. ${N} is ${recOf(T)} and No. ${rT} in the ${pollName}; the last open playoff spot today is No. ${f.cutRank}.`
+    : `${N} is ${recOf(T)} and No. ${rT} in the ${pollName}. Where ${N} stands in the playoff race in ${weekLabel}.`;
   const nextGame = left[0];
   const faq: Guide["faq"] = [
     {
@@ -432,7 +537,12 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
         : `${tag === "Long Shot" ? "It is a long shot" : "Yes, but it needs help"}. ${N} is ${recOf(T)} and No. ${rT}, and as the rankings stand today the last open spot goes to No. ${f.cutRank}. ${committee}`,
     },
   ];
-  if (pairs.length) faq.push({ q: `Who Should ${N} Fans Root For This Week?`, a: `In Week ${d.week}, ${andList(pairs)} matter most${own && own.state === "pre" ? `, after ${possessive(N)} own game` : ""}. Every game is ranked on this page by how much it helps.` });
+  if (pairs.length) faq.push({ q: `Who Should ${N} Fans Root For This Week?`, a: `In ${weekLabel}, ${andList(pairs)} matter most${own && own.state === "pre" ? `, after ${possessive(N)} own game` : ""}. Every game is ranked on this page by how much it helps.` });
+  if (titleWeek)
+    faq.push({
+      q: `Is The College Football Playoff Field Set Yet?`,
+      a: `No. The committee releases its final rankings and the 12-team field on Sunday, after this week's conference title games. The four Power 4 champions and the best champion from the other conferences get in on their own, and the seven highest-ranked teams left get the open spots.`,
+    });
   if (nextGame) {
     const home = nextGame.home.id === T.id;
     faq.push({ q: `Who Does ${N} Play Next?`, a: `${N} ${nextGame.neutral ? "plays" : home ? "hosts" : "visits"} ${oppName(nextGame)}${nextGame.neutral ? " at a neutral site" : ""}: ${whenLine(nextGame, true)}.` });

@@ -176,7 +176,7 @@ Here is what the Bears own in 2026 and when each piece is on the field:
 
 - **Navy home:** navy helmet with the orange C, navy jersey, white or navy pants. Worn at Soldier Field, and on the road at Miami in Week 14 because the Dolphins wear white.
 - **White road:** navy helmet, white jersey, navy or white pants. Worn on the road.
-- **1936 Classic:** navy striped helmet, white striped jersey, navy pants, striped socks. Reported for Week 13 against Jacksonville on December 6.
+- **1936 Classic:** navy striped helmet, white striped jersey, navy pants, striped socks. Confirmed for Week 13 against Jacksonville on December 6.
 - **Rivalries:** orange helmet, navy jersey, orange pants. Once, Christmas Day against Green Bay.
 - **Orange alternate and orange helmet:** still in the closet, no 2026 date announced.
 
@@ -215,7 +215,7 @@ The 1936 Classic: a white jersey with navy and orange stripes over the shoulders
 
 **When are the Bears wearing throwbacks in 2026?**
 
-The Bears posted the white throwback on December 2, and USA Today's Bears Wire reports it is for Sunday, December 6, against Jacksonville at Soldier Field. The team has not named the game.
+The Bears posted the white throwback on December 2, and it is for Sunday, December 6, against Jacksonville at Soldier Field: on December 3 the Jaguars posted the black helmet, teal jersey and teal pants for the game, which puts Chicago in white.
 
 **When did the Bears wear orange jerseys?**
 
