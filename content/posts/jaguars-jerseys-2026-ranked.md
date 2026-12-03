@@ -2,7 +2,7 @@
 title: "Every Jacksonville Jaguars Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-03"
 excerpt: "Jacksonville Jaguars jerseys 2026, ranked: teal, white and the new Bold City Rivalries uniform, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 author: "colorway-sports-staff"
@@ -29,7 +29,7 @@ Here are all three Jacksonville Jaguars jerseys for 2026, ranked worst to first 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2088278784810033642"></a></blockquote>
 </div>
 
-White is the road jersey, worn under the black helmet. It projects to eight of the nine road games: at the Broncos in Week 2, the Bengals, Ravens, Titans, Giants, Bears and Texans, and the Week 18 finale at Indianapolis. The ninth, Week 16 at Dallas on Sunday, December 27, is open, because the Cowboys wear white at home and that is the one road game where Jacksonville could wear teal. None of the road jerseys is team-confirmed, so these follow the standard convention and are our projection.
+White is the road jersey, worn under the black helmet. It projects to seven of the nine road games: at the Broncos in Week 2, the Bengals, Ravens, Titans, Giants and Texans, and the Week 18 finale at Indianapolis. The exceptions: the team confirmed teal, with the black helmet and teal pants, for Week 13 at Chicago on December 6, with the Bears in their white 1936 Classic throwback, and Week 16 at Dallas on Sunday, December 27, is open, because the Cowboys wear white at home.
 
 The problem is what the white jersey does with the franchise's best asset. Black carries most of the design, and teal shows up only in small doses, so the jersey reads as black and white with a few shades of teal thrown in. The jaguar logo on the side of the jersey has not worked for years either. Put this set on a broadcast next to a team in color and it could belong to almost anyone.
 

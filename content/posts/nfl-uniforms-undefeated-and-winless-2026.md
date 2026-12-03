@@ -106,7 +106,7 @@ Here is what is at stake in each Week 13 game, using the look each team has anno
 
 - **Chiefs at Rams (Thursday):** Chiefs white jersey with red pants (expected), **2-2**. Rams Classic Sol (confirmed), **1-0**.
 - **Lions at Falcons:** Lions white (expected), **1-2**. Falcons 1966 throwback (confirmed), **1-0**.
-- **Jaguars at Bears:** Jaguars teal (expected), **3-1**, all four at home, so this would be its first road game in teal this season. Bears classic throwback in white (reported), a look Chicago has not worn this season. The Bears are 9-2 in their two regular combinations.
+- **Jaguars at Bears:** Jaguars teal with teal pants (confirmed), **3-1** in teal, all four at home, so this is its first road game in teal this season and its first game in teal pants. Bears 1936 Classic throwback in white (confirmed), a look Chicago has not worn this season. The Bears are 9-2 in their two regular combinations.
 - **Bengals at Browns:** Bengals white with black pants (confirmed), **4-2**. Browns brown jersey with the orange helmet and orange pants (confirmed), **3-0**, twice at home and once at Tampa Bay. Counting the all-brown Alpha Dawg (2-1), Cleveland is **5-1 in brown** and 1-4 in white.
 - **Commanders at Titans:** Commanders white (scheduled), **1-2-1**. Titans light blue (expected), **0-5**.
 - **Packers at Saints:** Packers white with gold pants (confirmed), **1-2**. Saints black (scheduled), **1-4**.

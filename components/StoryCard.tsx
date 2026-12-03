@@ -20,6 +20,9 @@ interface StoryCardProps {
   bodyPreview?: string;
   showDate?: boolean;
   compact?: boolean;
+  /** Smaller copies of the cover (lib/imageVariants srcSetFor), with the card's rendered width. */
+  coverSrcSet?: string;
+  coverSizes?: string;
 }
 
 export default function StoryCard({
@@ -42,6 +45,8 @@ export default function StoryCard({
   bodyPreview,
   showDate,
   compact,
+  coverSrcSet,
+  coverSizes,
 }: StoryCardProps) {
   const displayDate = updatedDate || date;
   const formattedDate = displayDate
@@ -113,6 +118,8 @@ export default function StoryCard({
           {coverImage ? (
             <img
               src={coverImage}
+              srcSet={coverSrcSet}
+              sizes={coverSrcSet ? coverSizes : undefined}
               alt=""
               loading="lazy"
               decoding="async"

@@ -7,13 +7,16 @@
 //      strip metadata). Opaque PNGs become JPG; transparent PNGs stay PNG.
 //   2. Rewrite all /images/... references in content/, app/, components/, lib/,
 //      scripts/ for any file whose extension changed.
-//   3. Integrity check: every image path referenced anywhere must exist on disk.
+//   3. Write 800px WebP copies of recent story covers (scripts/image-variants.mjs)
+//      so the homepage can serve a smaller lead photo via srcset.
+//   4. Integrity check: every image path referenced anywhere must exist on disk.
 //
 // Originals are recoverable from git history. Pass --dry-run to preview.
 
 import sharp from "sharp";
 import { promises as fs } from "fs";
 import path from "path";
+import { makeImageVariants } from "./image-variants.mjs";
 
 const ROOT = process.cwd();
 const PUBLIC = path.join(ROOT, "public");
@@ -197,6 +200,9 @@ async function main() {
       if (changed) await fs.writeFile(f, text, "utf8");
     }
   }
+
+  // ---- phase 2b: smaller copies for the homepage (scripts/image-variants.mjs) ----
+  await makeImageVariants({ dry: DRY });
 
   // ---- phase 3: integrity check ----
   const missing = [];

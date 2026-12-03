@@ -17,7 +17,7 @@ Week 13 of the 2026 NFL season runs from Thursday, December 3 to Monday, Decembe
 
 **Update, Wednesday, December 2:** the Steelers **confirmed the 1933 throwback and gold helmet** for Sunday night against Houston (the game we had projected for it), the Seahawks confirmed the royal blue throwback for Monday night, the Bengals posted white over black pants for Cleveland, and the Bears posted their white throwback, which USA Today's Bears Wire reports is for the Jaguars game. Every change is marked below. All four of our projections for these games held.
 
-**Update, Thursday, December 3:** five more looks are in from the teams. The **Texans** posted "All white for Sunday night" (navy helmet, white jersey, white pants) for the Steelers game, the **Browns** posted the orange helmet, brown jersey and **orange pants** for the Bengals, the **Packers** posted white over gold pants for New Orleans, the **Giants** posted "Legacy helmets this week," and the **Falcons**' game-week graphic shows the 1966 throwback. Every one matches what we had; the Browns' orange pants are the one piece we had not called.
+**Update, Thursday, December 3:** six more looks are in from the teams. The **Texans** posted "All white for Sunday night" (navy helmet, white jersey, white pants) for the Steelers game, the **Browns** posted the orange helmet, brown jersey and **orange pants** for the Bengals, the **Packers** posted white over gold pants for New Orleans, the **Giants** posted "Legacy helmets this week," and the **Falcons**' game-week graphic shows the 1966 throwback. The **Jaguars** posted their Week 13 uniform combination for Chicago, the **black helmet, teal jersey and teal pants**, which settles the Bears in white and their 1936 Classic throwback. Every one matches what we had; the Browns' orange pants and the Jaguars' teal pants are the pieces we had not called.
 
 Below is every Week 13 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look.
 
@@ -141,16 +141,21 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ## The Rest Of Week 13
 
-### Jacksonville Jaguars At Chicago Bears: The White Throwback
+### Jacksonville Jaguars At Chicago Bears: The 1936 Classic Throwback Against All Teal
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2128163127762325740"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Bringing back the classics," December 2, via <a href="https://x.com/ChicagoBears" target="_blank" rel="noopener">@ChicagoBears</a></p>
 
-<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-home.jpg" alt="Jacksonville Jaguars teal jersey, expected at Chicago in Week 13 of 2026 while the Bears wear their classic throwback in white" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2128591458341143038"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Jaguars' Week 13 uniform combination, December 3, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** Our [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) had Chicago in its **classic throwback in white** at Soldier Field, and it is now **reported**: on Wednesday, December 2, the Bears posted "Bringing back the classics" with four photos of the white throwback, the **navy helmet with three orange stripes, a white jersey with navy and orange sleeve stripes, navy pants and striped orange and navy socks**, and USA Today's Bears Wire reports it is for Sunday's game. The team's post does not name the opponent, so we will mark it Confirmed when it does. A white jersey at home puts the visitor in color, so Jacksonville is **expected** in **teal**, the one road game on our [Jaguars schedule](/stories/jaguars-uniform-schedule-2026) where it wears teal. If the Bears wear navy instead, the Jaguars go back to white. Our matchup grade: **B+**.
+<div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-home.jpg" alt="Jacksonville Jaguars teal jersey, confirmed with the black helmet and teal pants at Chicago in Week 13 of 2026 while the Bears wear their 1936 Classic throwback in white" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Confirmed</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, FOX.** **Both confirmed.** Our [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) had Chicago in its **1936 Classic throwback in white** at Soldier Field. On Wednesday, December 2, the Bears posted "Bringing back the classics" with four photos of it: the **navy helmet with three orange stripes, a white jersey with navy and orange sleeve stripes, navy pants and striped orange and navy socks**. On Thursday, December 3, the Jaguars posted their Week 13 uniform combination with the Bears logo on it: the **black helmet, teal jersey and teal pants**. A visitor in teal means the home team is in white, so the two posts settle the game. It is the Classic's first game since November 24, 2024, against Minnesota, and Jacksonville's first game in teal pants this season. The teal jersey is **3-1** in 2026, all four at home, so this is its first road trip. Our grades: the Bears' look gets an **A-**, a really nice jersey; the Jaguars' all-teal look gets a **C+**, not a set we love. Our matchup grade: **B**.
 
 ### Cincinnati Bengals At Cleveland Browns
 
@@ -228,7 +233,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 ### Sunday, December 6
 
 - **Detroit Lions at Atlanta Falcons**, 1:00 p.m. ET, CBS. Lions: white jersey (expected). Falcons: 1966 throwback, red helmet, black jersey, white pants (confirmed). Matchup grade: A-.
-- **Jacksonville Jaguars at Chicago Bears**, 1:00 p.m. ET, FOX. Jaguars: teal jersey (expected). Bears: classic throwback in white (reported). Matchup grade: B+.
+- **Jacksonville Jaguars at Chicago Bears**, 1:00 p.m. ET, FOX. Jaguars: black helmet, teal jersey, teal pants (confirmed). Bears: 1936 Classic throwback, navy helmet, white jersey, navy pants (confirmed). Matchup grade: B.
 - **Cincinnati Bengals at Cleveland Browns**, 1:00 p.m. ET, CBS. Bengals: white jersey, black pants (confirmed). Browns: orange helmet, brown jersey, orange pants (confirmed). Matchup grade: B.
 - **Washington Commanders at Tennessee Titans**, 1:00 p.m. ET, CBS. Commanders: white jersey (scheduled). Titans: Titans Blue jersey (expected). Matchup grade: B-.
 - **Green Bay Packers at New Orleans Saints**, 1:00 p.m. ET, FOX. Packers: gold helmet, white jersey, gold pants (confirmed). Saints: black jersey (scheduled). Matchup grade: B.
@@ -304,7 +309,7 @@ The gold helmet, white jersey, gold pants and white socks, from Green Bay's Week
 
 **What are the Bears wearing against the Jaguars?**
 
-The classic white throwback, by every sign: the Bears posted "Bringing back the classics" with photos of it on December 2, and USA Today's Bears Wire reports it is for Sunday. That should put Jacksonville in teal.
+The 1936 Classic throwback in white: a navy helmet with three orange stripes, a white jersey with navy and orange sleeve stripes and navy pants. The Bears posted it on December 2, and on December 3 the Jaguars posted their combination for the game, the black helmet, teal jersey and teal pants. We grade the Bears' look an A-, the Jaguars' a C+ and the matchup a B.
 
 **What are the Bengals wearing against the Browns?**
 
@@ -326,4 +331,4 @@ The Houston Texans at the Pittsburgh Steelers, 8:20 p.m. ET on NBC on Sunday, De
 
 The Dallas Cowboys at the Seattle Seahawks, 8:15 p.m. ET on Monday, December 7, on ESPN and ABC.
 
-*Sources: each team's published uniform schedule and posts, including the Rams' November 30 Classic Sol video, the Steelers' December 1 announcement on Steelers.com, the Seahawks' and Bengals' game-week posts, the Bears' December 2 post and USA Today's Bears Wire report, the Texans', Browns', Packers' and Falcons' December 3 posts and the Giants' December 2 post, the Buccaneers' and Chargers' July 22 announcements and the Patriots' August 25 post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
+*Sources: each team's published uniform schedule and posts, including the Rams' November 30 Classic Sol video, the Steelers' December 1 announcement on Steelers.com, the Seahawks' and Bengals' game-week posts, the Bears' December 2 post and USA Today's Bears Wire report, the Jaguars' December 3 uniform combination post, the Texans', Browns', Packers' and Falcons' December 3 posts and the Giants' December 2 post, the Buccaneers' and Chargers' July 22 announcements and the Patriots' August 25 post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*

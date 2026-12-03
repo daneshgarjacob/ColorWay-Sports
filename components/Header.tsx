@@ -65,6 +65,8 @@ const leagues: NavLeague[] = [
     // The current week's guide (was the Thanksgiving hub through Week 12).
     extraLinks: [
       { label: "NFL Week 13 Uniforms", href: "/stories/nfl-week-13-uniforms-2026" },
+      // 12/3: every NFL, college, NBA and NHL game Friday to Monday (moves on its own each Tuesday).
+      { label: "This Weekend's Uniforms", href: "/weekend" },
       // Site plan 11/16 item 6: win-loss in every uniform, from our own game logs.
       { label: "Uniform Records", href: "/uniform-records" },
     ],
@@ -216,6 +218,8 @@ const navLinks = [
   // and The Wire, and /stories is still reached from there and the footer.
   { label: "My Teams", href: "/my-teams" },
   { label: "Today's Uniforms", href: "/tonight" },
+  // Weekend hub (Jake approved 12/3): Friday to Monday across the four leagues.
+  { label: "This Weekend", href: "/weekend" },
   { label: "Stories", href: "/news" },
   { label: "Contact", href: "/contact" },
 ];
@@ -760,13 +764,23 @@ export default function Header() {
       {/* Phone/tablet quick bar (Jake 11/4, ESPN app style): the three places
           a fan goes most, one tap from every page. Outside the sticky header (Jake 11/13 concept): it scrolls away and only the blue row stays pinned. Not pinned to the bottom of
           the screen, where Mediavine's sticky phone ad lives. */}
+      {/* 12/3: five items with This Weekend. Full labels from 640px; on phones
+          "Today" and "This Weekend" pair up (and "Weekend" under 375px) so the
+          bar stays one 40px line at 390px. */}
       <nav className="lg:hidden bg-white border-b border-black/[0.08] flex justify-around h-[40px] items-stretch">
-        {[{ label: "Trackers", href: "/trackers" }, { label: "My Teams", href: "/my-teams" }, { label: "Today's Uniforms", short: "Today", href: "/tonight" }, { label: "Stories", href: "/news" }].map((l: { label: string; short?: string; href: string }) => (
-          <Link prefetch={false} key={l.href} href={l.href} className="flex items-center px-3 max-[374px]:px-2 text-[13px] font-extrabold text-[#0b0b0f]" style={{ fontFamily: "var(--font-display)" }}>
-            {l.short ? (
+        {[
+          { label: "Trackers", href: "/trackers" },
+          { label: "My Teams", href: "/my-teams" },
+          { label: "Today's Uniforms", phone: "Today", href: "/tonight" },
+          { label: "This Weekend", short: "Weekend", href: "/weekend" },
+          { label: "Stories", href: "/news" },
+        ].map((l: { label: string; phone?: string; short?: string; href: string }) => (
+          <Link prefetch={false} key={l.href} href={l.href} className="flex items-center whitespace-nowrap px-2 sm:px-3 max-[374px]:px-1.5 text-[13px] font-extrabold text-[#0b0b0f]" style={{ fontFamily: "var(--font-display)" }}>
+            {l.phone || l.short ? (
               <>
-                <span className="max-[374px]:hidden">{l.label}</span>
-                <span className="hidden max-[374px]:inline">{l.short}</span>
+                <span className="hidden sm:inline">{l.label}</span>
+                <span className="sm:hidden max-[374px]:hidden">{l.phone ?? l.label}</span>
+                <span className="hidden max-[374px]:inline">{l.short ?? l.phone}</span>
               </>
             ) : (
               l.label

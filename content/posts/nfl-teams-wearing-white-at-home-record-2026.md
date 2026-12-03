@@ -3,7 +3,7 @@ title: "NFL Teams Wearing White At Home Are 7-21-1 In 2026, But They Have Won 4 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-17"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-03"
 excerpt: "When an NFL team picks white for a home game in 2026, it has 7 wins, 21 losses and 1 tie. It was 3-20-1 through Week 10, then the Texans, Bills, Cowboys and Rams all won at home in white. The Dolphins are still 0-5 at home in white. Every white home game through Week 12, from our own game-by-game uniform log, the two white home games coming in Week 13, and what it does and does not prove."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 cardStyle: words
@@ -40,7 +40,7 @@ We log the uniform every NFL team wears in every game, then match it to the fina
 - **How do those teams do in other games?** 22-24 at home in color and 36-35-1 on the road. So they still win more often on the road than at home in white.
 - **What about the rest of the league at home?** The other 19 teams are 62-42 at home.
 - **Is white at home cursed?** No. The sample is small and several of these teams are losing teams. But the split between home white and road games is hard to ignore.
-- **Which white home games are coming in Week 13?** Two: the Buccaneers' creamsicle throwback against the Chargers (confirmed) and the Bears' classic throwback in white against the Jaguars (our expected call, not announced).
+- **Which white home games are coming in Week 13?** Two: the Buccaneers' creamsicle throwback against the Chargers (confirmed) and the Bears' 1936 Classic throwback in white against the Jaguars (confirmed: the Bears posted it on December 2, and the Jaguars posted teal for the game on December 3).
 - **Our take (opinion):** a team that loses in white at home should try its color at home before it tries anything else.
 
 ## How We Count

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { preload } from "react-dom";
+import { srcSetFor } from "@/lib/imageVariants";
 import { imgFitClass, type JotdEntry } from "@/lib/jerseyOfTheDay";
 import type { PostMeta } from "@/lib/posts";
 import { getAuthor } from "@/lib/authors";
@@ -59,16 +61,36 @@ export function TodayBrief({ day, lines }: { day: string; lines: string[] }) {
 }
 
 /* ── 2. Lead story, stacked (image over headline) to sit beside the rail ── */
+// The lead photo's rendered width: 2/3 of the 1160px row (minus the 32px gap) on
+// desktop, the full column (100vw minus 2 x 20px padding) below lg.
+const LEAD_SIZES = "(min-width: 1200px) 752px, (min-width: 1024px) calc((100vw - 72px) * 2 / 3), calc(100vw - 40px)";
+
 export function LeadStory({ post, compact = false }: { post: PostMeta; compact?: boolean }) {
   const author = getAuthor(post.author);
+  // The lead photo is the page's largest paint (12/3: ~11 s in Google's lab
+  // test). Serve the 800px copy where it exists, and ask for it first: a
+  // preload in <head> plus fetchpriority, so it starts before the scripts, ads
+  // and lazy thumbnails rather than queueing behind them.
+  const srcSet = srcSetFor(post.coverImage);
+  if (post.coverImage && !compact) {
+    preload(post.coverImage, {
+      as: "image",
+      fetchPriority: "high",
+      ...(srcSet ? { imageSrcSet: srcSet, imageSizes: LEAD_SIZES } : {}),
+    });
+  }
   return (
     <Link prefetch={false} href={`/stories/${post.slug}`} className="group block">
       <div className="relative aspect-[3/2] overflow-hidden rounded-xl bg-[#0b1730]">
         {post.coverImage && (
           <img
             src={post.coverImage}
+            srcSet={srcSet}
+            sizes={srcSet ? LEAD_SIZES : undefined}
             alt=""
             loading="eager"
+            fetchPriority={compact ? undefined : "high"}
+            decoding={compact ? "async" : undefined}
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
             style={post.coverImagePosition ? { objectPosition: post.coverImagePosition } : undefined}
           />
@@ -214,7 +236,7 @@ export function LatestRail({ posts, jotd }: { posts: PostMeta[]; jotd?: JotdEntr
         <div className="mb-6 rounded-xl border border-border bg-white p-3">
           <Link prefetch={false} href="/jersey-of-the-day" className="group flex gap-4 no-underline">
             <div className="relative w-[92px] shrink-0 aspect-[4/5] rounded-lg bg-[#f1f3f8] overflow-hidden">
-              <img src={jotd.image} alt={jotd.imageAlt} loading="lazy" decoding="async" className={`absolute inset-0 w-full h-full ${imgFitClass(jotd)}`} style={jotd.imagePosition ? { objectPosition: jotd.imagePosition } : undefined} />
+              <img src={jotd.image} srcSet={srcSetFor(jotd.image)} sizes="92px" alt={jotd.imageAlt} loading="lazy" decoding="async" className={`absolute inset-0 w-full h-full ${imgFitClass(jotd)}`} style={jotd.imagePosition ? { objectPosition: jotd.imagePosition } : undefined} />
             </div>
             <div className="min-w-0">
               <p className="m-0 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">Jersey of the Day</p>

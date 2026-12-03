@@ -3,7 +3,7 @@ title: "Chicago Bears Logo And Jersey History: Every Look Since The 1920 Staleys
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-02"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "Every Chicago Bears logo and jersey since the 1920 Decatur Staleys: the red-to-navy switch, the striped 1936 look, the 1962 white wishbone C and its turn to orange, the bear head, GSH on the sleeve since 1984, the orange alternate, the 1940s and 1936 throwbacks, the 2022 orange helmet, the 2026 Rivalries set and the white 1936 throwback the Bears just posted for Jaguars week."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0B162A 55%, #C83803 130%)"
 cardStyle: words
@@ -14,7 +14,7 @@ league: "nfl"
 teams: ["chicago-bears"]
 ---
 
-**The Bears are bringing back their oldest-looking uniform this week.** On Wednesday, December 2, the team posted ["Bringing back the classics"](/news/2026-12-02-bears-white-throwback-jaguars) with four photos of its white throwback: a navy helmet with orange stripes running front to back, a white jersey with navy and orange stripes over the shoulders and down the sleeves, navy pants and navy-and-orange striped socks. It is the team's recreation of the uniform it wore for one season, 1936. USA Today's Bears Wire reports it is for Sunday, December 6, against the Jacksonville Jaguars at Soldier Field. The team's post does not name the opponent, so for now it is reported, not confirmed. Every week's look is on our [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026).
+**The Bears are bringing back their oldest-looking uniform this week.** On Wednesday, December 2, the team posted ["Bringing back the classics"](/news/2026-12-02-bears-white-throwback-jaguars) with four photos of its white throwback: a navy helmet with orange stripes running front to back, a white jersey with navy and orange stripes over the shoulders and down the sleeves, navy pants and navy-and-orange striped socks. It is the team's recreation of the uniform it wore for one season, 1936. It is for Sunday, December 6, against the Jacksonville Jaguars at Soldier Field: on December 3 the Jaguars posted their combination for the game, the black helmet, teal jersey and teal pants, which puts Chicago in white. Every week's look is on our [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2128163127762325740"></a></blockquote>
@@ -59,7 +59,7 @@ That throwback is one stop in a history that goes back to 1920 and a team that d
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:800;white-space:nowrap;">2022</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Orange alternate helmet with a navy C.</td></tr>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:800;white-space:nowrap;">2023-2024</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">The bear head becomes the primary logo (2023). GSH added to the 1936 throwback (2024).</td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:800;white-space:nowrap;">2025</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">VMH patch for Virginia Halas McCaskey. No alternates or throwbacks all season.</td></tr>
-<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:800;white-space:nowrap;">2026</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">89 patch for Mike Ditka, the Rivalries uniform for Christmas Day, and the 1936 throwback back for Jaguars week (reported).</td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:800;white-space:nowrap;">2026</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">89 patch for Mike Ditka, the Rivalries uniform for Christmas Day, and the 1936 throwback back for Jaguars week (confirmed).</td></tr>
 </tbody></table></div>
 
 ## Chicago Bears Logo History
@@ -149,7 +149,7 @@ For the 100th season, the Bears unveiled their "classic" uniform on June 7, 2019
 
 The 1936 uniform comes from the years when NFL teams kept Black players out of the league, 1934 through 1945. Uni Watch's Paul Lukas, writing for Sports Illustrated, noted that the Bears addressed that history head-on when they brought it back, with McCaskey saying in a team video, "Integration of the NFL, and the Bears, was too long in coming."
 
-The Classic has come back in later seasons, including Christmas Eve 2023 against Arizona and November 24, 2024 against Minnesota. In May 2024 the team added GSH to its left sleeve, which had been blank since 2019. The Bears wore no throwbacks or alternates in 2025, the season they wore the VMH patch for Virginia Halas McCaskey. December 6, 2026 against Jacksonville would be its first game since 2024.
+The Classic has come back in later seasons, including Christmas Eve 2023 against Arizona and November 24, 2024 against Minnesota. In May 2024 the team added GSH to its left sleeve, which had been blank since 2019. The Bears wore no throwbacks or alternates in 2025, the season they wore the VMH patch for Virginia Halas McCaskey. December 6, 2026 against Jacksonville is its first game since 2024.
 
 ### The Orange Helmet (2022-Today)
 

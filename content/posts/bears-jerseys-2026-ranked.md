@@ -2,7 +2,7 @@
 title: "Bears Jerseys 2026: Every Chicago Bears Uniform Ranked, Worst To Best"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 author: "colorway-sports-staff"
 excerpt: "Chicago Bears jerseys 2026, ranked and graded: the navy home, the white road and the Christmas Day Rivalries set, with every date each one is worn."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
@@ -74,7 +74,7 @@ The navy home jersey is the best thing the Bears own and one of the most recogni
 
 It pairs with the navy helmet and its orange wishbone C, a logo that has not needed a redesign since 1962, and white pants are our read for the home dates. Nothing about the set is trying to be clever, and that is the point: the same navy and orange for decades is what makes it feel permanent.
 
-When it is worn in 2026: eight games. Seven are at Soldier Field, in Weeks 2 (Vikings), 3 (Eagles, Monday night), 4 (Jets), 7 (Patriots, Thursday night), 9 (Buccaneers, Sunday night), 11 (Saints) and 17 (Lions). Week 13 against Jacksonville is reported for the white 1936 Classic throwback instead: the Bears posted it on December 2, and USA Today's Bears Wire reports it is for that game, though the team has not named the opponent. The eighth navy game is on the road in Week 14 at Miami on December 13, because the Dolphins have confirmed their white throwback and the visitor has to wear color.
+When it is worn in 2026: eight games. Seven are at Soldier Field, in Weeks 2 (Vikings), 3 (Eagles, Monday night), 4 (Jets), 7 (Patriots, Thursday night), 9 (Buccaneers, Sunday night), 11 (Saints) and 17 (Lions). Week 13 against Jacksonville is the white 1936 Classic throwback instead, confirmed: the Bears posted it on December 2, and on December 3 the Jaguars posted the black helmet, teal jersey and teal pants for the game. The eighth navy game is on the road in Week 14 at Miami on December 13, because the Dolphins have confirmed their white throwback and the visitor has to wear color.
 
 ## Every Chicago Bears Jersey in 2026, at a Glance
 
@@ -96,7 +96,7 @@ Chicago's approach is the opposite of most of the league: few jerseys, no gimmic
 
 **What jerseys do the Bears have in 2026?**
 
-Three: the navy home jersey, the white road jersey, and the new "Return of the Monsters" Rivalries uniform. All three are on the 2026 schedule. The white 1936 Classic throwback, not ranked here, is reported for Week 13 against Jacksonville.
+Three: the navy home jersey, the white road jersey, and the new "Return of the Monsters" Rivalries uniform. All three are on the 2026 schedule. The white 1936 Classic throwback, not ranked here, is confirmed for Week 13 against Jacksonville, and we grade that look an A-.
 
 **What is the best Bears jersey?**
 

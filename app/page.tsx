@@ -16,6 +16,7 @@ import FromTheTeams from "@/components/FromTheTeams";
 import { recentNewsWithThumbs } from "@/lib/news";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import { srcSetFor } from "@/lib/imageVariants";
 import DailyLogoCard from "@/components/quiz/daily/DailyLogoCard";
 import { DAILY_EPOCH, dailyKeys } from "@/lib/dailyLogo";
 import { pickFor } from "@/lib/jerseyOfTheDay";
@@ -408,7 +409,13 @@ export default async function Home() {
             <hr className="border-border mb-6" />
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {gridPosts.map((post) => (
-                <StoryCard key={post.slug} {...post} compact />
+                <StoryCard
+                  key={post.slug}
+                  {...post}
+                  compact
+                  coverSrcSet={srcSetFor(post.coverImage)}
+                  coverSizes="(min-width: 1200px) 371px, (min-width: 1024px) calc((100vw - 88px) / 3), (min-width: 640px) calc((100vw - 64px) / 2), calc(100vw - 40px)"
+                />
               ))}
             </div>
           </section>
