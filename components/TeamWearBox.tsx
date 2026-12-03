@@ -3,6 +3,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import type { WearAnswer, WearHeadline } from "@/lib/teamWearAnswers";
 import WearQuickAnswers from "@/components/WearQuickAnswers";
+import { RecordLine } from "@/components/ThisWeekStrip";
+import type { NextRecord } from "@/lib/scheduleExtras";
 
 /**
  * Live "what are they wearing" box for NFL and college football schedule posts.
@@ -22,6 +24,7 @@ export default function TeamWearBox({
   confirmedLabel = "Confirmed by the team",
   signup,
   nextOpponent,
+  record,
 }: {
   accent?: string;
   badge: string;
@@ -42,6 +45,8 @@ export default function TeamWearBox({
   signup?: ReactNode;
   /** The next opponent's own schedule post. Only passed when that post exists. */
   nextOpponent?: { href: string; label: string } | null;
+  /** The club's record in the jersey it wears next, from /uniform-records data. */
+  record?: NextRecord | null;
 }) {
   if (!headline && !lastGame) return null;
   const title = headline?.question ?? answers[answers.length - 1]?.q ?? "";
@@ -97,6 +102,8 @@ export default function TeamWearBox({
               </div>
             </div>
           )}
+
+          {headline && record && <RecordLine record={record} accent={accent} className="-mt-2 mb-4" />}
 
           {nextOpponent && (
             <Link

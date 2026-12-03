@@ -55,6 +55,16 @@ import AuthorBio from "@/components/AuthorBio";
 import FollowCard from "@/components/FollowCard";
 import { addNflGameDays, nflGridEnd } from "@/lib/nflGridGameDays";
 import UniformLogBox from "@/components/UniformLogBox";
+import UniformRecordCard from "@/components/UniformRecordCard";
+import { NflThisWeekStrip, WinterThisWeekStrip } from "@/components/ThisWeekStrip";
+import {
+  nbaNextRecord,
+  nflNextRecord,
+  nflThisWeek,
+  uniformRecordCard,
+  winterThisWeek,
+} from "@/lib/scheduleExtras";
+import { mlbEtToday } from "@/lib/mlbConfirmed";
 import { nflUniformLog, winterUniformLog } from "@/lib/uniformLog";
 import { getAuthor, authorSchema } from "@/lib/authors";
 import CyberWeekLine from "@/components/CyberWeekLine";
@@ -424,6 +434,29 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   // Both indexes were already built above for this post, so this is only counting.
   const uniformLog = nflTeam ? nflUniformLog(nflTeam) : winterTeam ? winterUniformLog(winterTeam) : null;
 
+  // Record in every uniform + "This Week" strip (Jake 12/2). Both read the
+  // /uniform-records data files and the existing schedule indexes; a team with
+  // no data gets nothing (lib/scheduleExtras.ts).
+  const recordCard = nflTeam
+    ? uniformRecordCard("nfl", nflTeam.name)
+    : winterTeam
+      ? uniformRecordCard(winterTeam.league, winterTeam.name)
+      : null;
+  const nflNextRec =
+    nflTeam && nflWear?.headline
+      ? nflNextRecord(
+          nflTeam.name,
+          nflTeam.nickname,
+          nflWear.headline.uniform,
+          Number(/Week (\d+)/.exec(nflWear.headline.detail)?.[1] ?? 0),
+        )
+      : null;
+  const nflWeekStrip = nflTeam ? nflThisWeek(nflTeam, now) : null;
+  const winterWeek = winterTeam ? winterThisWeek(winterTeam, now) : null;
+  const nbaNextDate = winterTeam?.games.find((g) => g.date >= mlbEtToday(now))?.date ?? "";
+  const nbaNextRec =
+    nbaNext && winterTeam ? nbaNextRecord(winterTeam.name, winterTeam.nickname, nbaNext.jersey, nbaNextDate, winterTeam) : null;
+
   // "More For Your Team" (plan 11/16 item 2): team schedule posts close with
   // the next opponent, the rival, the team's why story and the league tracker.
   // The calendar is skipped: these posts already carry it.
@@ -640,7 +673,12 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           extraLinks={nflExtraLinks}
           nextOpponent={nflWear.headline ? nextOpp("nfl", nflWear.headline.opponent) : null}
           signup={boxSignup("nfl")}
+          record={nflNextRec}
         />
+      )}
+
+      {nflTeam && nflWeekStrip && (
+        <NflThisWeekStrip data={nflWeekStrip} nickname={nflTeam.nickname} accent={nflTeam.color} />
       )}
 
       {nbaNext && (
@@ -667,7 +705,12 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           link={{ href: nbaNext.opp.href, label: `See every ${nbaNext.opp.name} jersey this season` }}
           nextOpponent={nextOpp("nba", nbaNext.opp.name)}
           signup={boxSignup("nba")}
+          record={nbaNextRec}
         />
+      )}
+
+      {winterTeam && winterWeek && (
+        <WinterThisWeekStrip data={winterWeek} accent={winterTeam.color} showRecord={winterTeam.league === "nhl"} />
       )}
 
       {nflWeekSlate && nflWeekSlate.games.length > 0 && (
@@ -777,6 +820,12 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
                 className="prose prose-lg max-w-none text-foreground leading-relaxed"
                 dangerouslySetInnerHTML={{ __html: bodyRest }}
               />
+            )}
+            {/* After the article text (Jake 12/2): adds nothing above any in-content ad. */}
+            {recordCard && (
+              <div className="mt-10">
+                <UniformRecordCard data={recordCard} />
+              </div>
             )}
             <TwitterEmbed />
             <InstagramEmbed />

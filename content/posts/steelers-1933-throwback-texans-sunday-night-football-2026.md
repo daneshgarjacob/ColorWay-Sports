@@ -52,7 +52,7 @@ How the rest of the closet has gone this season, from our own game-by-game log i
 
 ## We Called This Game
 
-Art Rooney II confirmed before the season that the 1933 throwback and gold helmet would return in 2026 but said the game had not been picked. Our Steelers schedule put it here, Week 13 at home against Houston on Sunday night, once the Color Rush was announced for Black Friday: it is Pittsburgh's only home night game, the slot a club dresses up for. That held. Our [Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026) graded the matchup a B+ and said it would go to an A if Pittsburgh announced the throwback. It did, so the grade is now an **A**: bright gold against Houston's white, under the lights.
+Art Rooney II confirmed before the season that the 1933 throwback and gold helmet would return in 2026 but said the game had not been picked. Our Steelers schedule put it here, Week 13 at home against Houston on Sunday night, once the Color Rush was announced for Black Friday: it is Pittsburgh's only home night game, the slot a club dresses up for. That held. Our [Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026) grades the matchup a **B+**: bright gold against Houston's white, under the lights.
 
 We have said before that this is the best thing any NFL team has pulled out of its archive in the last decade, and the reason is the helmet. Pittsburgh has worn the same black helmet with the logo on one side since 1962. A gold shell is the only thing that changes the silhouette of this team.
 
