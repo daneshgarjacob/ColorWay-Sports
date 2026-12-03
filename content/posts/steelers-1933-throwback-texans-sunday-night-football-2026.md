@@ -3,7 +3,7 @@ title: "Steelers Wear The 1933 Throwback And Gold Helmet Vs. The Texans On Sunda
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-02"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "The Pittsburgh Steelers wear their 1933 throwback against the Houston Texans on Sunday Night Football on December 6, 2026: the matte gold helmet, gold jersey with black stripes, City of Pittsburgh crest and beige pants. It is the uniform's first game of 2026, Pittsburgh lost its only game in it, and here is every detail, what Houston wears and when to watch."
 gradient: "linear-gradient(135deg, #FFB612 0%, #101820 60%, #C8B58A 130%)"
 cardStyle: words
@@ -26,13 +26,13 @@ resurfaceOnUpdate: true
 - **When is the game?** Sunday, December 6, 2026, 8:20 p.m. ET, NBC, at Acrisure Stadium. Week 13.
 - **Is this the first time in 2026?** Yes, per the team.
 - **What is the Steelers' record in the 1933 throwback?** 0-1. They lost 35-25 to the Green Bay Packers in the uniform's debut on Sunday Night Football on October 26, 2025.
-- **What will Houston wear?** The Texans have not posted their look. The home team is in color, so Houston is expected in white.
+- **What will Houston wear?** All white, confirmed by the Texans on December 3: the navy helmet, white jersey and white pants.
 
 ## Every Detail Of The Uniform
 
 The team's description, piece by piece:
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:stretch;"><div style="background:#FFB612;color:#101820;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.9;">Steelers &middot; Confirmed</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Matte gold helmet, gold 1933 jersey with black stripes, beige pants</div></div><div style="background:#ffffff;color:#03202F;border:2px solid #03202F;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.85;">Texans &middot; Expected</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Navy helmet, white jersey</div></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:stretch;"><div style="background:#FFB612;color:#101820;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.9;">Steelers &middot; Confirmed</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Matte gold helmet, gold 1933 jersey with black stripes, beige pants</div></div><div style="background:#ffffff;color:#03202F;border:2px solid #03202F;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.85;">Texans &middot; Confirmed</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Navy helmet, white jersey, white pants</div></div></div>
 
 - **Helmet:** gold with a **matte finish**, a **gray facemask** and a **black stripe** down the middle, and the Steelers logo on one side, as on the black helmet. It is the only helmet Pittsburgh owns besides the black one, and each game in it counts toward the three alternate-helmet games the league allows a team each season.
 - **Jersey:** gold with **black horizontal stripes**, **large white block letters trimmed in black** on the front, the **City of Pittsburgh crest** on the left shoulder, and **large black block numbers** on the back.
@@ -58,7 +58,12 @@ We have said before that this is the best thing any NFL team has pulled out of i
 
 ## What Houston Wears
 
-The Texans had not posted their uniform for Sunday as of Wednesday. Pittsburgh is in color, so Houston is **expected** in its **white** road jersey with the navy helmet. Houston wore the navy helmet, Deep Steel Blue jersey and navy pants in its last game, a 26-23 overtime win over Baltimore. See the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026); we will update this page when Houston posts its game-week look.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2128504760617881837"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"All white for Sunday night," December 3, via <a href="https://x.com/HoustonTexans" target="_blank" rel="noopener">@HoustonTexans</a></p>
+
+**Confirmed.** On Thursday, December 3, the Texans posted their Week 13 Threads graphic, captioned "All white for Sunday night": the **navy helmet, white jersey and white pants**, the look we expected opposite Pittsburgh's gold. Houston wore the navy helmet, Deep Steel Blue jersey and navy pants in its last game, a 26-23 overtime win over Baltimore. See the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 ## Frequently Asked Questions
 
@@ -88,7 +93,7 @@ Yes. The franchise played as the Pittsburgh Pirates from 1933 through 1939 befor
 
 **What are the Texans wearing against the Steelers?**
 
-Houston has not announced it. The home team is in color, so the Texans are expected in white.
+All white: the navy helmet, white jersey and white pants, as the Texans posted on December 3 ("All white for Sunday night").
 
 **What time is Texans vs. Steelers?**
 

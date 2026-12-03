@@ -3,7 +3,7 @@ title: "North Texas Uniform Schedule 2026: Every Jersey and When the Mean Green 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-03"
 excerpt: "North Texas 2026 uniform schedule: the green home set, white road set, Icy Whites at Texas State, both helmets, and what the Mean Green wear every game."
 gradient: "linear-gradient(135deg, #00853E 0%, #0aa152 55%, #0b3d24 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 North Texas has played six games under Neal Brown and worn five different combinations, including the all-white Icy Whites at Texas State and all green against Charlotte. This is the full North Texas 2026 uniform schedule: the green home set, the white road set, the green and white helmets, the Icy Whites, and a week-by-week outlook for all twelve games, including two Thursday night games in October. We update this page as each combination is confirmed.
 
-**Update, November 28:** North Texas wore **all black**, a black helmet, black jersey with green numbers and black pants, against UAB, confirmed from ESPN's game highlights, and won **23-8** to reach the **American Championship Game at UTSA** on Saturday, December 5, 8 p.m. Eastern on ABC. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**Update, November 28:** North Texas wore **all black**, a black helmet, black jersey with green numbers and black pants, against UAB, confirmed from ESPN's game highlights, and won **23-8** to reach the **American Championship Game at UTSA** on Saturday, December 5, 8 p.m. Eastern on ABC, where it wears **all green**, as it posted on December 3. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** North Texas wore a **green helmet, white jersey and green pants** at Tulane, confirmed from the game broadcast, and lost **28-24**. Tulane wore a white helmet, green jersey and white pants.
 
@@ -104,7 +104,7 @@ North Texas posted the Week 3 uniform on Thursday, September 17 with two words: 
 
 **November 28 vs. UAB.** Green expected. The regular season finale at home, which North Texas has marked as its Salute to Service game. **Worn: black helmet, black jersey with green numbers, black pants**, all black rather than the green we expected, confirmed from ESPN's game highlights. UAB wore a gold helmet, white jersey and white pants. **Final: North Texas 23, UAB 8**, which, with East Carolina's loss, sent North Texas to the American Championship Game.
 
-**December 5 at UTSA, American Championship Game**, the Alamodome, San Antonio, 8 p.m. Eastern on ABC. UTSA hosts in navy, so white is expected for North Texas. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 at UTSA, American Championship Game**, the Alamodome, San Antonio, 8 p.m. Eastern on ABC. **Confirmed December 3: all green**, not the white we expected: the green helmet with white wing stripes, a green jersey with the American Football Championship patch and green pants, from the team's ["Weekend fit"](https://x.com/MeanGreenFB/status/2128559426856444316) post. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -114,7 +114,7 @@ North Texas has used both jerseys, both pant colors and three helmets already, t
 
 **What is North Texas wearing this week?**
 
-North Texas wore all black against UAB on Saturday, November 28, a black helmet, black jersey with green numbers and black pants, confirmed from ESPN's game highlights, and won 23-8. Next is the American Championship Game at UTSA on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, where white is expected since UTSA hosts.
+North Texas wore all black against UAB on Saturday, November 28, a black helmet, black jersey with green numbers and black pants, confirmed from ESPN's game highlights, and won 23-8. Next is the American Championship Game at UTSA on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, in all green (green helmet with white wing stripes, green jersey, green pants), as the team posted on December 3.
 
 **What are North Texas's football uniforms for 2026?**
 

@@ -3,8 +3,8 @@ title: "College Football Conference Championship Uniforms 2026: What Every Team 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-28"
-updatedDate: "2026-12-01"
-excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team is expected to wear in all ten title games on December 4 and 5."
+updatedDate: "2026-12-03"
+excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team wears in all ten title games on December 4 and 5, with North Texas in all green and New Mexico in turquoise."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 cardStyle: words
 kicker: "Championship Week"
@@ -13,6 +13,8 @@ teams: ["georgia-bulldogs", "texas-longhorns", "indiana-hoosiers", "ucla-bruins"
 ---
 
 College football's conference championship week is Friday, December 4 and Saturday, December 5, 2026: ten title games, from Conference USA in Lynchburg on Friday night to the Big Ten in Indianapolis on Saturday night. Below is every matchup, who is the designated home team, and what each team is expected to wear, with each program's full uniform schedule one tap away.
+
+**Update, Thursday, December 3: six schools have posted.** Boise State posted its Pac-12 Championship uniform (blue helmet, blue jersey, blue pants), North Dakota State its "Championship Game combo" (green helmet, white jersey, green pants), Jacksonville State its "Championship Threads" (white helmet, white jersey) and Texas Tech a video of the **black helmet** with the white jersey and a Big 12 Championship patch. Two of our projections were wrong: **North Texas** goes **all green**, not white, at UTSA, and **New Mexico** posted "One last ride in turquoise," not cherry red. Each game below is marked.
 
 **All ten title games are set, Sunday, November 29.** Saturday's results filled the last three spots: Indiana beat Purdue and Oregon lost to Washington in two overtimes, which put **Indiana against UCLA** in the Big Ten Championship Game; **North Texas** beat UAB after East Carolina lost, and meets UTSA in the American; and **North Dakota State** is New Mexico's opponent in the Mountain West, per ESPN's championship week schedule. The other seven were already set: the SEC (Georgia vs. Texas), Big 12 (Utah vs. Texas Tech), ACC (Miami vs. Wake Forest), MAC (Toledo vs. Buffalo), Pac-12 (Boise State vs. San Diego State), Sun Belt (Georgia Southern vs. Louisiana Tech) and Conference USA (Liberty vs. Jacksonville State).
 
@@ -30,20 +32,20 @@ At a neutral site, the conference names a designated home team, and that team ge
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Visitor expected</th><th style="padding: 10px 12px; text-align: left;">Home team expected</th></tr></thead>
 <tbody>
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Friday, December 4</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Conference USA: Jacksonville State at Liberty</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Conference USA: Jacksonville State at Liberty</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Sun Belt: Louisiana Tech at Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big 12: Texas Tech vs. Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Pac-12: San Diego State at Boise State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Mountain West: North Dakota State at New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cherry red</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big 12: Texas Tech vs. Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White, black helmet (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Pac-12: San Diego State at Boise State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue (confirmed)</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Mountain West: North Dakota State at New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Turquoise (confirmed)</td></tr>
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Saturday, December 5</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">ACC: Wake Forest vs. Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Orange</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">MAC: Toledo vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Green (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: UCLA vs. Indiana</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Crimson</td></tr>
 </tbody></table></div>
 
-Dates, kickoff times, TV networks and sites are from ESPN's championship week schedule. Every look in this table is Expected unless the game section below says otherwise.
+Dates, kickoff times, TV networks and sites are from ESPN's championship week schedule. Every look in this table is Expected unless it is marked confirmed; the game sections below have the details.
 
 ## SEC Championship Game: Texas Vs. Georgia
 
@@ -79,11 +81,16 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Utah: red helmet, red jersey, red pants (Expected).** Utah's biggest home dates this season, the Arkansas Red Out and the Holy War against BYU, were both all red. It closed the regular season in all black, a black helmet, black jersey and black pants, in a 52-28 win over West Virginia on Black Friday, so black is the other real option. The helmet is the piece Utah changes most. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
 
-**Texas Tech: red helmet, white jersey, black pants (Expected).** Texas Tech closed the regular season in all black at home against TCU on Thanksgiving night. The look above is what it wore in its last road game, at Baylor on November 21; at Oklahoma State a week earlier it wore the white helmet with the same white jersey and black pants. [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026).
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128297312984150025"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The mission is black and white," December 2, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
+
+**Texas Tech: black helmet, white jersey (Confirmed).** On Wednesday, December 2, Texas Tech posted a video captioned "The mission is black and white": the **black helmet** with the red and white center stripe and the **white jersey** with black numbers trimmed in red and a Big 12 Championship patch. The video does not show the pants clearly; Texas Tech wore black pants with the white jersey at Baylor and Oklahoma State. We had projected the red helmet. Texas Tech closed the regular season in all black at home against TCU on Thanksgiving night. [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026).
 
 **What Texas Tech wore in last year's title game.** In the 2025 Big 12 Championship Game against BYU, Texas Tech was the designated home team and wore a black helmet, red jersey and black pants, and BYU wore all white, from ESPN's game highlights. Texas Tech won 34-7 for its first Big 12 title.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white jersey, expected for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas Tech · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/utah-utes-red.jpg" alt="Utah red jersey, expected for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Utah · Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white jersey, confirmed with the black helmet for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas Tech · Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/utah-utes-red.jpg" alt="Utah red jersey, expected for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Utah · Expected</figcaption></figure></div>
 
 ## ACC Championship Game: Wake Forest Vs. Miami
 
@@ -105,7 +112,12 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **UTSA: navy helmet, navy jersey (Expected).** Navy at home is the rule UTSA has followed this season, with navy or white pants. [UTSA 2026 uniform schedule](/stories/utsa-uniform-schedule-2026).
 
-**North Texas: white jersey (Expected).** North Texas wears white on the road, with green or white pants and a helmet it picks each week. It clinched in all black, a black helmet, black jersey with green numbers and black pants, at home against UAB. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MeanGreenFB/status/2128559426856444316"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Weekend fit," December 3, via <a href="https://x.com/MeanGreenFB" target="_blank" rel="noopener">@MeanGreenFB</a></p>
+
+**North Texas: green helmet, green jersey, green pants (Confirmed).** We had North Texas in white on the road; it is not. On Thursday, December 3, the Mean Green posted "Wings and Green in the Championship Game" and a "Weekend fit" set: the **green helmet with white wing stripes**, a **green jersey** with white sleeve stripes and the American Football Championship patch, and **green pants**. Both teams will be in color. It clinched in all black, a black helmet, black jersey with green numbers and black pants, at home against UAB. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
 
 ## MAC Championship Game: Toledo Vs. Buffalo
 
@@ -125,11 +137,16 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Both teams clinched.** The Pac-12 set this one on November 21, when San Diego State won 22-20 at Boise State. Two weeks later the teams meet again on the same blue turf, with Boise State hosting.
 
-**Boise State: blue helmet, blue jersey, blue pants (Expected).** Blue on blue is Boise State's home look on the blue turf. [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026).
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2128550745553215808"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The Pac-12 Championship uniform," December 3, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
+
+**Boise State: blue helmet, blue jersey, blue pants (Confirmed).** Boise State posted "The Pac-12 Championship uniform" on Thursday, December 3: blue on blue on blue, its home look on the blue turf. [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026).
 
 **San Diego State: white jersey, white pants (Expected).** White is the road set, with the red and black Glyphs helmet. [San Diego State 2026 uniform schedule](/stories/san-diego-state-uniform-schedule-2026).
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/san-diego-state-aztecs-white.jpg" alt="San Diego State white jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">San Diego State · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Boise State · Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/san-diego-state-aztecs-white.jpg" alt="San Diego State white jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">San Diego State · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Boise State · Confirmed</figcaption></figure></div>
 
 ## Mountain West Championship Game: North Dakota State At New Mexico
 
@@ -137,9 +154,19 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Both teams are in.** New Mexico beat Air Force on November 27 for its 10th win, which clinched a spot and hosting rights, per the Mountain West. UNLV then beat Nevada 34-14 on Saturday night, which left North Dakota State, UNLV and Wyoming tied for second at 6-2, the case the Mountain West said would be settled by composite computer metrics. ESPN's championship schedule now lists North Dakota State at New Mexico. New Mexico beat North Dakota State during the regular season.
 
-**New Mexico: cherry red (Expected).** The home team wears color in Albuquerque.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UNMLoboFB/status/2128242598691364899"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"One last ride in turquoise," December 2, via <a href="https://x.com/UNMLoboFB" target="_blank" rel="noopener">@UNMLoboFB</a></p>
 
-**North Dakota State: white (Expected).** The visitor.
+**New Mexico: turquoise, with the white Lobos script helmet (Confirmed).** We had cherry red; New Mexico posted "One last ride in turquoise" on Wednesday, December 2, with a video that ends on the **white helmet with the red Lobos script**. The pants are not shown.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NDSUfootball/status/2128247334974660740"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Championship Game combo," December 2, via <a href="https://x.com/NDSUfootball" target="_blank" rel="noopener">@NDSUfootball</a></p>
+
+**North Dakota State: green helmet, white jersey, green pants (Confirmed).** The Bison posted their "Championship Game combo" on December 2: the **green helmet with the gold bison**, the **white jersey** with green and gold trim, and **green pants with a gold stripe**.
 
 ## Sun Belt Championship Game: Louisiana Tech At Georgia Southern
 
@@ -161,7 +188,12 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Liberty: red jersey (Expected).** Red is Liberty's home default, though the navy alternate has also been worn at home this season. [Liberty 2026 uniform schedule](/stories/liberty-uniform-schedule-2026).
 
-**Jacksonville State: white (Expected).** The visitor in Lynchburg.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/JaxStateFB/status/2128262980416557202"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Championship Threads," December 2, via <a href="https://x.com/JaxStateFB" target="_blank" rel="noopener">@JaxStateFB</a></p>
+
+**Jacksonville State: white helmet, white jersey (Confirmed).** "Championship Threads," posted December 2: the **white helmet with the red gamecock** and red facemask, and the **white jersey** with red numbers and the Conference USA patch.
 
 ## Frequently Asked Questions
 
@@ -183,7 +215,7 @@ Red is expected, with Utah as the designated home team at AT&T Stadium. Utah's t
 
 **What is Texas Tech wearing in the Big 12 Championship Game?**
 
-White is expected, as the designated road team against Utah. In its last road game, at Baylor, Texas Tech wore a red helmet, white jersey and black pants. In last year's title game, as the home team, it wore a black helmet, red jersey and black pants.
+The black helmet and white jersey, from the video Texas Tech posted on December 2, "The mission is black and white." In its last road game, at Baylor, Texas Tech wore a red helmet, white jersey and black pants. In last year's title game, as the home team, it wore a black helmet, red jersey and black pants.
 
 **What is Miami wearing in the ACC Championship Game?**
 
@@ -203,7 +235,7 @@ North Dakota State at New Mexico on Friday, December 4, 9 p.m. Eastern on FOX. U
 
 **Who plays in the American Championship Game?**
 
-North Texas at UTSA on Saturday, December 5, 8 p.m. Eastern on ABC at the Alamodome. UTSA is expected in navy and North Texas in white.
+North Texas at UTSA on Saturday, December 5, 8 p.m. Eastern on ABC at the Alamodome. UTSA is expected in navy. North Texas posted on December 3 that it wears all green: green helmet with white wing stripes, green jersey and green pants.
 
 ## More For Championship Week
 

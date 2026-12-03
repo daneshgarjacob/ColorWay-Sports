@@ -3,7 +3,7 @@ title: "NFL Week 13 Uniforms 2026: What Every Team Is Wearing, Including Both Lo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-01"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-03"
 excerpt: "NFL Week 13 uniforms (Dec. 3-7): the Rams wear the gold Classic Sol throwback against the Chiefs on Thursday night, the Chargers wear gold Charger Power at Tampa Bay against the Bucs' white creamsicle throwback, the Patriots wear their Nor'easter Rivalries uniform against the Bills, plus the Steelers' confirmed 1933 throwback and gold helmet on Sunday night, the Bears' white throwback, the Falcons' 1966 throwback, the Giants in Legacy Blue, the Seahawks' royal blue throwback on Monday night and every other game, with grades."
 gradient: "linear-gradient(135deg, #FFD100 0%, #0C1526 55%, #FF7900 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -16,6 +16,8 @@ resurfaceOnUpdate: true
 Week 13 of the 2026 NFL season runs from Thursday, December 3 to Monday, December 7: 14 games, with the Ravens, Colts, Jets and Raiders on bye. It is a loaded week for alternates. **Both Los Angeles teams wear gold**: the Rams confirmed the gold Classic Sol throwback for Thursday night against the Chiefs with a game-week video on Monday, and the Chargers take their gold Charger Power jersey to Tampa Bay, where the Buccaneers wear the white **creamsicle throwback**. The Patriots wear their Storm Blue **Nor'easter** Rivalries uniform against the Bills, the Falcons bring back the **1966 throwback** against Detroit, the Giants wear **Legacy Blue** against San Francisco, and the Seahawks confirmed their **royal blue throwback** for Monday night against Dallas.
 
 **Update, Wednesday, December 2:** the Steelers **confirmed the 1933 throwback and gold helmet** for Sunday night against Houston (the game we had projected for it), the Seahawks confirmed the royal blue throwback for Monday night, the Bengals posted white over black pants for Cleveland, and the Bears posted their white throwback, which USA Today's Bears Wire reports is for the Jaguars game. Every change is marked below. All four of our projections for these games held.
+
+**Update, Thursday, December 3:** five more looks are in from the teams. The **Texans** posted "All white for Sunday night" (navy helmet, white jersey, white pants) for the Steelers game, the **Browns** posted the orange helmet, brown jersey and **orange pants** for the Bengals, the **Packers** posted white over gold pants for New Orleans, the **Giants** posted "Legacy helmets this week," and the **Falcons**' game-week graphic shows the 1966 throwback. Every one matches what we had; the Browns' orange pants are the one piece we had not called.
 
 Below is every Week 13 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look.
 
@@ -78,11 +80,16 @@ Weathered blue against white in a division game in December is how a Rivalries u
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Falcons' 1966 throwback before the 49ers game in Week 7, October 24, via <a href="https://x.com/AtlantaFalcons" target="_blank" rel="noopener">@AtlantaFalcons</a></p>
 
-**Sunday, 1:00 p.m. ET, CBS.** Atlanta published all 17 games on September 10, and Week 13 is the second of two dates for the **1966 throwback**, **scheduled**: the **red helmet, black jersey and white pants** with tri-color red, black and white socks. They are the only two games all season where the Falcons wear black. In the first, against San Francisco in Week 7, Atlanta won 29-20.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AtlantaFalcons/status/2128512081649336617"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Battle in the 404," the Lions game-week graphic, December 3, via <a href="https://x.com/AtlantaFalcons" target="_blank" rel="noopener">@AtlantaFalcons</a></p>
+
+**Sunday, 1:00 p.m. ET, CBS.** Atlanta published all 17 games on September 10, and Week 13 is the second of two dates for the **1966 throwback**, now **confirmed**: the **red helmet, black jersey and white pants** with tri-color red, black and white socks, the look the team's "Battle in the 404" game-week graphic shows on December 3. They are the only two games all season where the Falcons wear black. In the first, against San Francisco in Week 7, Atlanta won 29-20.
 
 Detroit is **expected** in **white**, its road set; the Lions announce one game at a time and have not posted this one. The team says a **Martha Firestone Ford jersey patch** debuts at this game.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, expected at Atlanta in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-black-throwback.jpg" alt="Atlanta Falcons black 1966 throwback jersey, scheduled with the red helmet against the Lions in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, expected at Atlanta in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-black-throwback.jpg" alt="Atlanta Falcons black 1966 throwback jersey, confirmed with the red helmet against the Lions in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; Confirmed</figcaption></figure></div>
 
 Red over black over white is one of the best throwbacks in the league, and white with Honolulu blue and silver is a clean foil for it. Our matchup grade: **A-**. See the [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026) and the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
 
@@ -93,11 +100,16 @@ Red over black over white is one of the best throwbacks in the league, and white
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Giants' Legacy Blue set for Legacy Week, September 30, via <a href="https://x.com/Giants" target="_blank" rel="noopener">@Giants</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** New York published all 17 assignments on September 2, and this is the second of two Legacy Games, **scheduled**: **Legacy Blue**, the look the club wore from 1980 through 1999, with the **navy GIANTS wordmark helmet and white facemask, a royal blue jersey with red and white trim, and white pants with red and blue stripes**. The Giants wore it for the 49ers game in 2025 as well. The first 2026 date was Week 4 against Arizona, when the 1986 team was honored at halftime.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Giants/status/2128251613164769775"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Legacy helmets this week," December 2, via <a href="https://x.com/Giants" target="_blank" rel="noopener">@Giants</a></p>
+
+**Sunday, 1:00 p.m. ET, FOX.** New York published all 17 assignments on September 2, and this is the second of two Legacy Games, now **confirmed**: the team posted "Legacy helmets this week" on December 2. It is **Legacy Blue**, the look the club wore from 1980 through 1999, with the **navy GIANTS wordmark helmet and white facemask, a royal blue jersey with red and white trim, and white pants with red and blue stripes**. The Giants wore it for the 49ers game in 2025 as well. The first 2026 date was Week 4 against Arizona, when the 1986 team was honored at halftime.
 
 San Francisco is **scheduled** in **white** on the uniform schedule it released before the season.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-road.jpg" alt="San Francisco 49ers white road jersey, scheduled at the Giants in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-royal-legacy-alternate.jpg" alt="New York Giants Legacy Blue throwback jersey, scheduled against the 49ers in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-road.jpg" alt="San Francisco 49ers white road jersey, scheduled at the Giants in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-royal-legacy-alternate.jpg" alt="New York Giants Legacy Blue throwback jersey, confirmed against the 49ers in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Confirmed</figcaption></figure></div>
 
 The wordmark helmet and striped pants are the best thing in the Giants' closet, and white and gold is a good opponent for royal blue. Our matchup grade: **B+**. See the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026) and the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
 
@@ -124,7 +136,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 ## The Prime-Time Games
 
 - **Thursday, 8:15 p.m. ET, Prime Video:** Chiefs at Rams, white against the gold Classic Sol throwback. Rams confirmed, Chiefs expected.
-- **Sunday, 8:20 p.m. ET, NBC:** Texans at Steelers, white against the 1933 throwback and gold helmet. Steelers confirmed, Texans expected.
+- **Sunday, 8:20 p.m. ET, NBC:** Texans at Steelers, all white against the 1933 throwback and gold helmet. Both confirmed.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Cowboys at Seahawks, white against the royal blue throwback. Seahawks confirmed, Cowboys scheduled.
 
 ## The Rest Of Week 13
@@ -147,9 +159,14 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Battle of Ohio threads," December 1, via <a href="https://x.com/Bengals" target="_blank" rel="noopener">@Bengals</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white road jersey, confirmed with black pants at Cleveland in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-brown-home.jpg" alt="Cleveland Browns brown home jersey, expected against the Bengals in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Browns/status/2128564938234876342"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"home field fit," the Browns' Week 13 Threads, December 3, via <a href="https://x.com/Browns" target="_blank" rel="noopener">@Browns</a></p>
 
-**Sunday, 1:00 p.m. ET, CBS.** Cleveland has not published a 2026 uniform schedule, so **brown** at home with the orange helmet is **expected**. The Browns wore the all-brown Alpha Dawg on Sunday night against the Raiders without announcing it; the league caps alternate helmets at three games a season, so we expect the orange helmet from here. Cincinnati **confirmed** its look on Monday, December 1: the **striped orange helmet, white jersey, black pants with orange stripes and white socks**. Per the team, it has worn that combination 14 times since the 2021 redesign and is **7-7** in it, including Week 3 against Pittsburgh this season. Our matchup grade: **B**. See the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) and the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white road jersey, confirmed with black pants at Cleveland in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-brown-home.jpg" alt="Cleveland Browns brown home jersey, confirmed with orange pants against the Bengals in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Confirmed</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, CBS.** Cleveland has not published a 2026 uniform schedule, but it posted this one on Thursday, December 3, **confirmed**: the **orange helmet, brown jersey, orange pants and brown socks with orange and white stripes** ("home field fit"). We had brown with the orange helmet; the orange pants are new to our line. The Browns wore the all-brown Alpha Dawg on Sunday night against the Raiders without announcing it, and the league caps alternate helmets at three games a season. Cincinnati **confirmed** its look on Monday, December 1: the **striped orange helmet, white jersey, black pants with orange stripes and white socks**. Per the team, it has worn that combination 14 times since the 2021 redesign and is **7-7** in it, including Week 3 against Pittsburgh this season. Our matchup grade: **B**. See the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) and the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
 
 ### Washington Commanders At Tennessee Titans
 
@@ -159,9 +176,14 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ### Green Bay Packers At New Orleans Saints
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, expected at New Orleans in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/saints-black-home.jpg" alt="New Orleans Saints black home jersey, scheduled against the Packers in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Saints &middot; Scheduled</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2128549831694266471"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Southern swagger," the Packers' Week 13 Threads, December 3, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** New Orleans published its jersey and helmet plan on September 7, and this game is the **black** jersey, **scheduled**; the captains pick the pants during the week. Green Bay has not published a game-by-game schedule, so **white** on the road is **expected**. The Packers' 1923 throwback comes the next week, at home against Buffalo. Our matchup grade: **B**. See the [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026) and the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026).
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, confirmed with gold pants at New Orleans in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/saints-black-home.jpg" alt="New Orleans Saints black home jersey, scheduled against the Packers in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Saints &middot; Scheduled</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, FOX.** New Orleans published its jersey and helmet plan on September 7, and this game is the **black** jersey, **scheduled**; the captains pick the pants during the week. Green Bay **confirmed** its look on Thursday, December 3, with a Week 13 Threads graphic captioned "Southern swagger": the **gold helmet, white jersey, gold pants and white socks**. The Packers' 1923 throwback comes the next week, at home against Buffalo. Our matchup grade: **B**. See the [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026) and the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026).
 
 ### Miami Dolphins At Denver Broncos
 
@@ -188,9 +210,14 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Throwback Week," December 1, via <a href="https://x.com/steelers" target="_blank" rel="noopener">@steelers</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white road jersey, expected at Pittsburgh on Sunday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-gold-1933-throwback.jpg" alt="Pittsburgh Steelers gold 1933 throwback jersey with black stripes, confirmed against the Texans on Sunday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Confirmed</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2128504760617881837"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"All white for Sunday night," December 3, via <a href="https://x.com/HoustonTexans" target="_blank" rel="noopener">@HoustonTexans</a></p>
 
-**Sunday, 8:20 p.m. ET, NBC.** **Confirmed.** On Tuesday, December 1, the Steelers announced the **1933 throwback** for this game, its first wearing of 2026: the **matte gold helmet with a gray facemask and a black center stripe, a gold jersey with black stripes, white block letters trimmed in black and the City of Pittsburgh crest on the shoulder, and beige pants**. Our [Steelers schedule](/stories/steelers-uniform-schedule-2026) had it in this game, Pittsburgh's only home night game, since the summer. The Steelers are **0-1** in it, a 35-25 loss to Green Bay on October 26, 2025. The host is in color, so Houston is **expected** in **white**. Our matchup grade: **B+**. Every detail is in [the Steelers' 1933 throwback against the Texans](/stories/steelers-1933-throwback-texans-sunday-night-football-2026). See the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white road jersey, confirmed with white pants at Pittsburgh on Sunday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-gold-1933-throwback.jpg" alt="Pittsburgh Steelers gold 1933 throwback jersey with black stripes, confirmed against the Texans on Sunday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Confirmed</figcaption></figure></div>
+
+**Sunday, 8:20 p.m. ET, NBC.** **Confirmed.** On Tuesday, December 1, the Steelers announced the **1933 throwback** for this game, its first wearing of 2026: the **matte gold helmet with a gray facemask and a black center stripe, a gold jersey with black stripes, white block letters trimmed in black and the City of Pittsburgh crest on the shoulder, and beige pants**. Our [Steelers schedule](/stories/steelers-uniform-schedule-2026) had it in this game, Pittsburgh's only home night game, since the summer. The Steelers are **0-1** in it, a 35-25 loss to Green Bay on October 26, 2025. Houston **confirmed** its side on Thursday, December 3, with a Week 13 Threads post captioned "All white for Sunday night": the **navy helmet, white jersey and white pants**. Our matchup grade: **B+**. Every detail is in [the Steelers' 1933 throwback against the Texans](/stories/steelers-1933-throwback-texans-sunday-night-football-2026). See the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 ## Every Week 13 Game
 
@@ -200,18 +227,18 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ### Sunday, December 6
 
-- **Detroit Lions at Atlanta Falcons**, 1:00 p.m. ET, CBS. Lions: white jersey (expected). Falcons: 1966 throwback, red helmet, black jersey, white pants (scheduled). Matchup grade: A-.
+- **Detroit Lions at Atlanta Falcons**, 1:00 p.m. ET, CBS. Lions: white jersey (expected). Falcons: 1966 throwback, red helmet, black jersey, white pants (confirmed). Matchup grade: A-.
 - **Jacksonville Jaguars at Chicago Bears**, 1:00 p.m. ET, FOX. Jaguars: teal jersey (expected). Bears: classic throwback in white (reported). Matchup grade: B+.
-- **Cincinnati Bengals at Cleveland Browns**, 1:00 p.m. ET, CBS. Bengals: white jersey, black pants (confirmed). Browns: orange helmet, brown jersey (expected). Matchup grade: B.
+- **Cincinnati Bengals at Cleveland Browns**, 1:00 p.m. ET, CBS. Bengals: white jersey, black pants (confirmed). Browns: orange helmet, brown jersey, orange pants (confirmed). Matchup grade: B.
 - **Washington Commanders at Tennessee Titans**, 1:00 p.m. ET, CBS. Commanders: white jersey (scheduled). Titans: Titans Blue jersey (expected). Matchup grade: B-.
-- **Green Bay Packers at New Orleans Saints**, 1:00 p.m. ET, FOX. Packers: white jersey (expected). Saints: black jersey (scheduled). Matchup grade: B.
-- **San Francisco 49ers at New York Giants**, 1:00 p.m. ET, FOX. 49ers: white jersey (scheduled). Giants: Legacy Blue, navy wordmark helmet, royal blue jersey, striped white pants (scheduled). Matchup grade: B+.
+- **Green Bay Packers at New Orleans Saints**, 1:00 p.m. ET, FOX. Packers: gold helmet, white jersey, gold pants (confirmed). Saints: black jersey (scheduled). Matchup grade: B.
+- **San Francisco 49ers at New York Giants**, 1:00 p.m. ET, FOX. 49ers: white jersey (scheduled). Giants: Legacy Blue, navy wordmark helmet, royal blue jersey, striped white pants (confirmed). Matchup grade: B+.
 - **Los Angeles Chargers at Tampa Bay Buccaneers**, 1:00 p.m. ET, CBS. Chargers: white helmet, gold Charger Power jersey, white pants (confirmed). Buccaneers: creamsicle throwback, white helmet, white jersey, white pants (confirmed). Matchup grade: A-.
 - **Miami Dolphins at Denver Broncos**, 4:05 p.m. ET, FOX. Dolphins: white jersey (expected). Broncos: Sunset Orange jersey (scheduled). Matchup grade: B+.
 - **Philadelphia Eagles at Arizona Cardinals**, 4:05 p.m. ET, FOX. Eagles: midnight green helmet, white jersey (expected). Cardinals: Cardinal Red jersey (scheduled). Matchup grade: B.
 - **Carolina Panthers at Minnesota Vikings**, 4:25 p.m. ET, CBS. Panthers: white jersey (scheduled). Vikings: purple jersey, white pants (scheduled). Matchup grade: B.
 - **Buffalo Bills at New England Patriots**, 4:25 p.m. ET, CBS. Bills: white jersey (expected). Patriots: Nor'easter, white helmet, Storm Blue jersey, white pants (confirmed). Matchup grade: B+.
-- **Houston Texans at Pittsburgh Steelers**, 8:20 p.m. ET, NBC. Texans: white jersey (expected). Steelers: 1933 throwback with the gold helmet (confirmed). Matchup grade: B+.
+- **Houston Texans at Pittsburgh Steelers**, 8:20 p.m. ET, NBC. Texans: navy helmet, white jersey, white pants (confirmed). Steelers: 1933 throwback with the gold helmet (confirmed). Matchup grade: B+.
 
 ### Monday, December 7
 
@@ -257,7 +284,7 @@ Twice, both at home: Week 7 against the 49ers, a 29-20 win, and Week 13 against 
 
 **Are the Giants wearing throwbacks against the 49ers?**
 
-Yes, Legacy Blue, on the schedule the Giants published September 2: the navy GIANTS wordmark helmet, a royal blue jersey with red and white trim and striped white pants. It is the second Legacy Game of 2026, after Week 4 against Arizona.
+Yes, Legacy Blue, on the schedule the Giants published September 2 and confirmed with "Legacy helmets this week" on December 2: the navy GIANTS wordmark helmet, a royal blue jersey with red and white trim and striped white pants. It is the second Legacy Game of 2026, after Week 4 against Arizona.
 
 **Are the Seahawks wearing throwbacks on Monday Night Football?**
 
@@ -267,13 +294,21 @@ Yes. Seattle confirmed on December 2 that it wears the royal blue throwback with
 
 Yes. The Steelers announced on December 1 that they wear the 1933 throwback, with the matte gold helmet and beige pants, against Houston on Sunday, December 6. It is the uniform's first game of 2026; Pittsburgh lost its only previous game in it, 35-25 to Green Bay in 2025.
 
+**What are the Texans wearing against the Steelers?**
+
+All white: the navy helmet, white jersey and white pants. Houston posted it on Thursday, December 3, captioned "All white for Sunday night."
+
+**What are the Packers wearing against the Saints?**
+
+The gold helmet, white jersey, gold pants and white socks, from Green Bay's Week 13 Threads post on December 3. The Saints are scheduled in black.
+
 **What are the Bears wearing against the Jaguars?**
 
 The classic white throwback, by every sign: the Bears posted "Bringing back the classics" with photos of it on December 2, and USA Today's Bears Wire reports it is for Sunday. That should put Jacksonville in teal.
 
 **What are the Bengals wearing against the Browns?**
 
-The striped orange helmet, white jersey, black pants with orange stripes and white socks, which the Bengals posted on December 1. They are 7-7 in that combination since 2021.
+The striped orange helmet, white jersey, black pants with orange stripes and white socks, which the Bengals posted on December 1. They are 7-7 in that combination since 2021. Cleveland posted its side on December 3: the orange helmet, brown jersey and orange pants.
 
 **Which NFL teams are on bye in Week 13?**
 
@@ -291,4 +326,4 @@ The Houston Texans at the Pittsburgh Steelers, 8:20 p.m. ET on NBC on Sunday, De
 
 The Dallas Cowboys at the Seattle Seahawks, 8:15 p.m. ET on Monday, December 7, on ESPN and ABC.
 
-*Sources: each team's published uniform schedule and posts, including the Rams' November 30 Classic Sol video, the Steelers' December 1 announcement on Steelers.com, the Seahawks' and Bengals' game-week posts, the Bears' December 2 post and USA Today's Bears Wire report, the Buccaneers' and Chargers' July 22 announcements and the Patriots' August 25 post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
+*Sources: each team's published uniform schedule and posts, including the Rams' November 30 Classic Sol video, the Steelers' December 1 announcement on Steelers.com, the Seahawks' and Bengals' game-week posts, the Bears' December 2 post and USA Today's Bears Wire report, the Texans', Browns', Packers' and Falcons' December 3 posts and the Giants' December 2 post, the Buccaneers' and Chargers' July 22 announcements and the Patriots' August 25 post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*

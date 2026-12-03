@@ -3,8 +3,8 @@ topViewsRank: 8
 title: "Texans Uniform & Jersey Schedule 2026: Battle Red Dates"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-01"
-excerpt: "Texans uniform schedule 2026, week by week: next is Week 13 at Pittsburgh on Sunday night, Dec. 6, white expected. Last game, the navy helmet, Deep Steel Blue jersey and navy pants beat the Ravens 26-23 in overtime on Nov. 29. Every game with what Houston wore and the result, the 5-6 record by uniform, Battle Red, the white-helmet HOUSTON/US Rivalries uniform and Week 13 at Pittsburgh on Sunday night."
+updatedDate: "2026-12-03"
+excerpt: "Texans uniform schedule 2026, week by week: next is Week 13 at Pittsburgh on Sunday night, Dec. 6, confirmed all white: navy helmet, white jersey, white pants. Last game, the navy helmet, Deep Steel Blue jersey and navy pants beat the Ravens 26-23 in overtime on Nov. 29. Every game with what Houston wore and the result, the 5-6 record by uniform, Battle Red, the white-helmet HOUSTON/US Rivalries uniform and Week 13 at Pittsburgh on Sunday night."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,9 +15,9 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
-**Final, November 29:** Week 12 against Baltimore, November 29, worn: the navy helmet, Deep Steel Blue jersey and navy pants, as the team announced on November 26 and as its game photos show. The Ravens wore the black helmet, white jersey and black pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC.
+**Final, November 29:** Week 12 against Baltimore, November 29, worn: the navy helmet, Deep Steel Blue jersey and navy pants, as the team announced on November 26 and as its game photos show. The Ravens wore the black helmet, white jersey and black pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC, in the navy helmet, white jersey and white pants, as the team posted on December 3.
 
-**Week 13:** the Texans play at the Steelers on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 3:** the Texans play at the Steelers on Sunday night, December 6, in **all white**: the **navy helmet, white jersey and white pants**, from the team's ["All white for Sunday night"](https://x.com/HoustonTexans/status/2128504760617881837) Week 13 Threads post on December 3. Pittsburgh wears its gold 1933 throwback. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **The Texans wore the navy helmet, Deep Steel Blue jersey and navy pants against the Baltimore Ravens on Sunday, November 29** (NRG Stadium), as Houston posted in its "Deep Steel Sunday" Week 12 Threads graphic on Thanksgiving morning, with the 25th season patch on the chest, and won 26-23 in overtime. It was the first time this season Houston paired the navy jersey with navy pants, and it was the team's Salute to Service home game. Baltimore wore what it announced: the black helmet, white jersey, black pants and black socks, from the Ravens' [Gameday Threads post](https://x.com/Ravens/status/2125620726757744683) on November 25, so it was navy against white and black. **Next: Week 13 at the Pittsburgh Steelers on Sunday Night Football, December 6, 8:20 p.m. ET on NBC.** Houston has not posted that uniform yet; we expect **white**, because Pittsburgh hosts in color (our [Steelers schedule](/stories/steelers-uniform-schedule-2026) has the 1933 throwback that night, our projection, not a team announcement), and we will confirm it here when the Texans post their game-week look. The week before, Week 11 against the Colts, Houston debuted the white-helmet HOUSTON/US Rivalries uniform and won 26-3.
 
@@ -29,7 +29,7 @@ Houston published one of the more useful uniform announcements in the league thi
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #A71930;">Texans Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>This Week (Week 13 at Steelers, Sun., Dec. 6, SNF):</strong> White expected. Not yet posted by the team.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>This Week (Week 13 at Steelers, Sun., Dec. 6, SNF):</strong> Confirmed: navy helmet, white jersey, white pants ("All white for Sunday night"), posted by the team on December 3.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 12 vs. Ravens, Nov. 29):</strong> Navy helmet, Deep Steel Blue jersey, navy pants. Won 26-23 in overtime. The Ravens wore the black helmet, white jersey and black pants.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-4, Battle Red 0-1, Deep Steel Blue 1-1. Full breakdown below.</p>
 </div>
@@ -88,7 +88,7 @@ Here is the whole season at a glance, with the final score under every game play
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Browns</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: L 27-24</div></div>
   <div style="background: #0d3a52; color: #ffd0d7; border: 2px solid #A71930; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Colts</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Rivalries · White Helmet</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: W 26-3</div></div>
   <div style="background: #03202F; color: #A5ACAF; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Ravens</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Deep Steel Blue · Navy Pants</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: W 26-23 (OT)</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Steelers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White (Expected) · SNF</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Steelers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White · SNF</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Commanders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #03202F; color: #A5ACAF; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Deep Steel Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
@@ -201,11 +201,11 @@ Houston is 5-6, with four wins in white and one in navy. The Rivalries uniform d
 
 **What are the Texans wearing today?**
 
-Week 12 against Baltimore, November 29, worn: the navy helmet, Deep Steel Blue jersey and navy pants, as the team announced on November 26 and as its game photos show. The Ravens wore the black helmet, white jersey and black pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC. The week before, in Week 11 against the Colts, Houston debuted the HOUSTON/US Rivalries set with the first white helmet in team history and won 26-3; the full look is in [how the Texans' white helmet looked in the game](/stories/texans-white-helmet-houston-us-rivalries-uniform-colts-what-they-wore-2026). This answer updates every week.
+Week 12 against Baltimore, November 29, worn: the navy helmet, Deep Steel Blue jersey and navy pants, as the team announced on November 26 and as its game photos show. The Ravens wore the black helmet, white jersey and black pants. Final: Texans 26, Ravens 23 (OT). We grade the matchup a B-. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC, in the navy helmet, white jersey and white pants, as the team posted on December 3. The week before, in Week 11 against the Colts, Houston debuted the HOUSTON/US Rivalries set with the first white helmet in team history and won 26-3; the full look is in [how the Texans' white helmet looked in the game](/stories/texans-white-helmet-houston-us-rivalries-uniform-colts-what-they-wore-2026). This answer updates every week.
 
 **What color jersey are the Texans wearing this week?**
 
-Against Baltimore on Sunday, November 29, Houston wore its Deep Steel Blue home jersey with navy pants and the navy helmet, all navy from top to bottom, as the team posted on November 26, and won 26-23 in overtime. It was the first time this season the Texans paired the navy jersey with navy pants. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC.
+Against Baltimore on Sunday, November 29, Houston wore its Deep Steel Blue home jersey with navy pants and the navy helmet, all navy from top to bottom, as the team posted on November 26, and won 26-23 in overtime. It was the first time this season the Texans paired the navy jersey with navy pants. Next up is Week 13 at Pittsburgh on Sunday night, December 6, at 8:20 p.m. ET on NBC, in the navy helmet, white jersey and white pants, as the team posted on December 3.
 
 **Texans uniform schedule 2026: what do they wear every week?**
 
@@ -217,7 +217,7 @@ Week 12 against the Baltimore Ravens on Sunday, November 29: the navy helmet, De
 
 **What are the Texans wearing next week?**
 
-Week 13 at the Pittsburgh Steelers on Sunday Night Football, December 6 (8:20 p.m. ET, NBC). Houston has not posted that uniform yet. We expect the white road jersey, because the Steelers host in color, and we will confirm the helmet and pants when the Texans post their game-week look.
+Week 13 at the Pittsburgh Steelers on Sunday Night Football, December 6 (8:20 p.m. ET, NBC). Houston posted its Week 13 Threads on December 3, captioned "All white for Sunday night": the navy helmet, white jersey and white pants. The Steelers wear their gold 1933 throwback.
 
 **What is the Texans' record in each uniform in 2026?**
 
@@ -229,7 +229,7 @@ The navy helmet, Deep Steel Blue jersey and navy pants, in Week 12 at NRG Stadiu
 
 **What are the Texans wearing against the Steelers?**
 
-Week 13 at Pittsburgh on Sunday night, December 6: white expected, since the Steelers host in color. Houston has not announced it yet.
+Week 13 at Pittsburgh on Sunday night, December 6: all white, the navy helmet, white jersey and white pants, as the Texans posted on December 3. Pittsburgh wears the gold 1933 throwback with the gold helmet.
 
 **What jerseys do the Texans have in 2026?**
 

@@ -3,8 +3,8 @@ topViewsRank: 4
 title: "Tampa Bay Buccaneers Jerseys & Uniforms 2026: Full Schedule"
 category: "NFL"
 date: "2026-08-13"
-updatedDate: "2026-12-01"
-excerpt: "On Monday Night Football, November 30, the Buccaneers wore the pewter helmet, red jersey and pewter pants and lost 38-20 to Carolina. Next: the creamsicle throwbacks on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
+updatedDate: "2026-12-03"
+excerpt: "On Monday Night Football, November 30, the Buccaneers wore the pewter helmet, red jersey and pewter pants and lost 38-20 to Carolina. Next: the white 1976 creamsicle throwback on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-tampa-bay-buccaneers.png"
@@ -49,7 +49,7 @@ Tampa Bay has not published a full week-by-week uniform schedule. Most NFL teams
 
 ## The Confirmed Dates
 
-**December 6 vs the Los Angeles Chargers: the creamsicle throwbacks.** The white shell, Bucco Bruce on the side, and the orange the franchise wore from 1976 through 1996. We broke down [that matchup in full when it was announced](/stories/chargers-bucs-uniforms-december-2026), including what the Chargers are wearing opposite it: the gold Charger Power jersey with white pants, one of two gold uniforms Los Angeles teams wear in Week 13 ([Rams and Chargers gold uniforms](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026)).
+**December 6 vs the Los Angeles Chargers: the white 1976 creamsicle throwback.** It is the **white** version of the set, not the orange jersey: the white helmet with Bucco Bruce on the side, a **white jersey with orange numbers outlined in red**, and **white pants**, the road look the franchise wore from 1976 through 1996. The team opened game week on December 2 with ["It's Creamsicle Week!"](https://x.com/Buccaneers/status/2128144572945686929), and its July 22 announcement of "The '76 Jersey" shows the white jersey. We broke down [that matchup in full when it was announced](/stories/chargers-bucs-uniforms-december-2026), including what the Chargers are wearing opposite it: the gold Charger Power jersey with white pants, one of two gold uniforms Los Angeles teams wear in Week 13 ([Rams and Chargers gold uniforms](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026)).
 
 **December 20 vs the New Orleans Saints — the all-pewter set.** Head to toe, and the newest addition to the wardrobe. Kickoff is 1:00 PM.
 
@@ -119,7 +119,7 @@ White at home through the early-season heat, red at Raymond James from there, wh
   <div style="background: #eceff3; color: #98a0ac; border: 1px dashed #cdd3db; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
   <div style="background: #D50A0A; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Red · Pewter Pants</div></div>
-  <div style="background: #E87722; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chargers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Creamsicle Throwback</div></div>
+  <div style="background: #ffffff; color: #E87722; border: 2px solid #E87722; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chargers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White 1976 Throwback</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #34302B; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Saints</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All-Pewter</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
@@ -153,7 +153,7 @@ Sunday, December 20, 2026, against the New Orleans Saints at Raymond James Stadi
 
 **When will the Buccaneers wear the creamsicle uniforms?**
 
-December 6, 2026, against the Los Angeles Chargers.
+December 6, 2026, against the Los Angeles Chargers, in the white version of the 1976 set: white helmet with Bucco Bruce, white jersey with orange numbers outlined in red, white pants. The orange creamsicle jersey is not part of this game.
 
 **What do the Buccaneers' pewter uniforms look like?**
 

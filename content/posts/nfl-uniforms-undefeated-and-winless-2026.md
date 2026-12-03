@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-03"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants and the Chiefs are 6-0 in red over white. The Dolphins are 0-9 in white, and on Sunday they wear it at Denver, where the Broncos are 3-0 in Sunset Orange. Every unbeaten and winless NFL uniform combination through Week 12, from our own game-by-game log of 358 team-games, plus every record on the line in Week 13: the Rams' 1-0 Classic Sol, the Falcons' 1-0 1966 throwback, the Titans' 0-5 light blue, the Bills' 5-0 white and the Cowboys' 1-6 white."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -105,19 +105,19 @@ Here is what is at stake in each Week 13 game, using the look each team has anno
 ### Every Week 13 Game
 
 - **Chiefs at Rams (Thursday):** Chiefs white jersey with red pants (expected), **2-2**. Rams Classic Sol (confirmed), **1-0**.
-- **Lions at Falcons:** Lions white (expected), **1-2**. Falcons 1966 throwback (scheduled), **1-0**.
-- **Jaguars at Bears:** Jaguars teal (expected), **3-1**, all four at home, so this would be its first road game in teal this season. Bears classic throwback in white (expected), a look Chicago has not worn this season. The Bears are 9-2 in their two regular combinations.
-- **Bengals at Browns:** Bengals white (expected), **4-2**. Browns brown jersey with the orange helmet (expected), **3-0**, twice at home and once at Tampa Bay. Counting the all-brown Alpha Dawg (2-1), Cleveland is **5-1 in brown** and 1-4 in white.
+- **Lions at Falcons:** Lions white (expected), **1-2**. Falcons 1966 throwback (confirmed), **1-0**.
+- **Jaguars at Bears:** Jaguars teal (expected), **3-1**, all four at home, so this would be its first road game in teal this season. Bears classic throwback in white (reported), a look Chicago has not worn this season. The Bears are 9-2 in their two regular combinations.
+- **Bengals at Browns:** Bengals white with black pants (confirmed), **4-2**. Browns brown jersey with the orange helmet and orange pants (confirmed), **3-0**, twice at home and once at Tampa Bay. Counting the all-brown Alpha Dawg (2-1), Cleveland is **5-1 in brown** and 1-4 in white.
 - **Commanders at Titans:** Commanders white (scheduled), **1-2-1**. Titans light blue (expected), **0-5**.
-- **Packers at Saints:** Packers white (expected), **1-2**. Saints black (scheduled), **1-4**.
-- **49ers at Giants:** 49ers white (scheduled), **2-1**, the only jersey San Francisco has lost in. Giants Legacy Blue (scheduled), **1-0**, a 36-24 win over Arizona in Week 4.
+- **Packers at Saints:** Packers white with gold pants (confirmed), **1-2**. Saints black (scheduled), **1-4**.
+- **49ers at Giants:** 49ers white (scheduled), **2-1**, the only jersey San Francisco has lost in. Giants Legacy Blue (confirmed), **1-0**, a 36-24 win over Arizona in Week 4.
 - **Chargers at Buccaneers:** Chargers gold Charger Power (confirmed), **first game of 2026**. The Chargers are 1-10: 1-4 in white, 0-4 in powder blue and 0-2 in the navy Super Chargers set. Buccaneers creamsicle throwback (confirmed), **first game of 2026**. It is a white jersey with white pants, and the Bucs are 0-4 in their regular white jersey with white pants and 1-5 at home this season.
 - **Dolphins at Broncos:** Dolphins white (expected), **0-9**. Broncos Sunset Orange (scheduled), **3-0**.
 - **Eagles at Cardinals:** Eagles white (expected), **2-3**. Cardinals Cardinal Red (scheduled), **1-2**. Arizona is **0-5 at home** this season; all three of its wins came on the road.
 - **Panthers at Vikings:** Panthers white (scheduled), **4-2**, and 2-3 in everything else. Vikings purple jersey with white pants (scheduled), **3-1**.
 - **Bills at Patriots:** Bills white (expected), **5-0** across the regular white and the Cold Front Rivalries set. Buffalo's only loss of the season came in royal blue, 29-26 at home to New England in Week 4. Patriots Nor'easter (confirmed), **first game of 2026**.
-- **Texans at Steelers (Sunday night):** Texans white (expected), **4-4**. Steelers 1933 throwback with the gold helmet (expected, not announced), not worn this season. Pittsburgh is 5-0 at home and 6-1 in black jerseys.
-- **Cowboys at Seahawks (Monday night):** Cowboys white (scheduled), **1-6**. Seahawks royal blue throwback (scheduled), **1-1**.
+- **Texans at Steelers (Sunday night):** Texans all white (confirmed), **4-4**. Steelers 1933 throwback with the gold helmet (confirmed), not worn this season. Pittsburgh is 5-0 at home and 6-1 in black jerseys.
+- **Cowboys at Seahawks (Monday night):** Cowboys white (scheduled), **1-6**. Seahawks royal blue throwback (confirmed), **1-1**.
 - **Byes:** Ravens, Colts, Jets and Raiders.
 
 Our take: the safest bet on the board is not a jersey that is 1-0. It is Buffalo in white. The Bills have worn a white jersey five times and won five times, four of them on the road. The shakiest is Miami's white, and the Dolphins are stuck with it. Tell us we are wrong.
