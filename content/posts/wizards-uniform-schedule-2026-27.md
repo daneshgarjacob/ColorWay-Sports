@@ -2,8 +2,8 @@
 title: "Wizards Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-02"
-excerpt: "The Wizards uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-03"
+excerpt: "The Wizards uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #002B5C 0%, #E31837 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["washington-wizards"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 2.** The Wizards wore the navy Statement Edition jersey with the District in their last game, a 115-103 loss at the Hornets on Monday, November 30. Next is Thursday, December 3 at the Heat, in the navy Statement Edition jersey with the District, with the Heat in the white Association Edition jersey. This page has every jersey in the Wizards closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 3.** The Wizards wore the navy Statement Edition jersey with the District in their last game, a 115-103 loss at the Hornets on Monday, November 30. Next is Thursday, December 3 at the Heat, in the navy Statement Edition jersey with the District, with the Heat in the white Association Edition jersey. This page has every jersey in the Wizards closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

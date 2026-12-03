@@ -2,7 +2,7 @@
 title: "Warriors Specter Edition Jersey: What The Black And Blue Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-24"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "The Warriors posted official photos of their Nike Specter Edition jersey on November 23: black, with royal blue light streaks running down one side, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. They wear it three times at home, November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. On sale November 30. Our grade: B."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0f2350 55%, #1D428A 100%)"
 author: "colorway-sports-staff"
@@ -28,7 +28,7 @@ teams: ["golden-state-warriors"]
 - **When was the first game?** Sunday, November 29, against the Clippers. The Warriors wore it as scheduled and won 105-103 on a Gui Santos layup at the buzzer ([how all four debut jerseys looked on the court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026)).
 - **When does it go on sale?** On sale now. The Warriors said on November 29 that it was available that day at Golden State Shop at Thrive City and online from November 30.
 - **Why do the Warriors have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Warriors date back to the 1946 Philadelphia Warriors. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
-- **Our grade:** B, the same grade we gave it in April. It is No. 6 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+- **Our grade:** B, the same grade we gave it in April. It is No. 5 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 ## What The Jersey Looks Like
 
@@ -110,7 +110,7 @@ The official photos look better than the leak image did. The blue streaks are br
 
 The problem is the same one we had in April. All of the blue is on one side. The left half of the jersey has a big royal blue graphic and the right half is plain black, so it still looks half finished. The Warriors have one of the best color sets in the league, royal and gold, and this is their third black jersey of the season. The gold WARRIORS is so small you will not be able to read it on TV.
 
-We gave it a **B** when it leaked in April ([our first review](/stories/warriors-christmas-jersey-2026)), and the official photos keep it there. It is No. 6 in [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked).
+We gave it a **B** when it leaked in April ([our first review](/stories/warriors-christmas-jersey-2026)), and the official photos keep it there. It is No. 5 in [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked).
 
 ## Frequently Asked Questions
 
@@ -160,7 +160,7 @@ Five: Association (white), Icon (royal blue), Statement (black with gold GOLDEN 
 
 **Is the Warriors Specter jersey any good?**
 
-We grade it a B, the same as in April. The blue streaks look better in the official photos than in the leak, but the graphic only covers one side, and it is the third black jersey for a royal and gold team. It is No. 6 in our ranking of the eight.
+We grade it a B, the same as in April. The blue streaks look better in the official photos than in the leak, but the graphic only covers one side, and it is the third black jersey for a royal and gold team. It is No. 5 in our ranking of the eight.
 
 ## More Warriors And Specter Coverage
 

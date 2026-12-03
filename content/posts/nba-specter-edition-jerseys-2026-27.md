@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded"
 category: "NBA"
 date: "2026-09-10"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-02"
 excerpt: "Nike's Specter Edition is a fifth uniform for the NBA's eight oldest franchises. All eight teams' official photos, every date from the November 29 debut to December 29, the November 30 on-sale date, why only eight teams got one, and a grade for each design."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 logoSrc: "/logos/leagues/nba.png"
@@ -137,8 +137,8 @@ We reviewed all eight when they leaked in April, when the world thought they wer
 <p style="margin: 8px 0;"><strong>2. Boston Celtics, B+.</strong> Neon green on black is a better fit for this concept than it has any right to be. <a href="/stories/celtics-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>3. New York Knicks, B+.</strong> The lightest design in the set, which is exactly why it stands out from it. <a href="/stories/knicks-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>4. Detroit Pistons, B.</strong> The flames and the teal piping made this our A from the photos, and Detroit was the first of the eight to show its own, above. On court, the grade drops to a B: on TV the numbers and the logo look dull. The flames still look good. <a href="/stories/pistons-christmas-jersey-2026">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>5. Philadelphia 76ers, B.</strong> The glowing stars are a nice touch that needed more color around them. <a href="/stories/sixers-christmas-jersey-2026">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>6. Golden State Warriors, B.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. <a href="/stories/warriors-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>5. Golden State Warriors, B.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. <a href="/stories/warriors-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>6. Philadelphia 76ers, B-.</strong> The glowing stars are a nice touch that needed more color around them. A B from the photos, lowered to a B- after seeing it on court on December 1. <a href="/stories/sixers-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>7. Sacramento Kings, B-.</strong> A Light the Beam gradient on black, simple and inoffensive, and nothing more. <a href="/stories/kings-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>8. Los Angeles Lakers, C.</strong> Far too dark for the purple and gold, and the Minneapolis stripe cannot rescue it. <a href="/stories/lakers-christmas-jersey-2026">Full review</a>.</p>
 </div>

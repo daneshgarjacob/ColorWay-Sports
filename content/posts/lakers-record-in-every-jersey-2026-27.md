@@ -3,7 +3,8 @@ title: "Lakers Record In Every Jersey 2026-27: Purple, Gold, White And What's Ne
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-excerpt: "The Lakers are 16-5 through November 30: 6-2 in purple, 5-2 in gold and 5-1 in white. White has the best record, gold has the best point margin and has lost two straight, and the black Specter jersey debuts December 14 against the Pelicans. Every Lakers game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
+updatedDate: "2026-12-02"
+excerpt: "The Lakers are 17-5 through December 2: 6-2 in purple, 6-2 in gold and 5-1 in white. White has the best record, gold has the best point margin and snapped a two-game skid with a 129-123 win at New Orleans, and the black Specter jersey debuts December 14 against the Pelicans. Every Lakers game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
 gradient: "linear-gradient(135deg, #552583 0%, #2a1250 55%, #FDB927 130%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -13,34 +14,34 @@ league: "nba"
 teams: ["los-angeles-lakers"]
 ---
 
-**The Lakers are 16-5 through Monday, November 30, and they have won in all three jerseys they have worn.** They are **6-2 in purple**, **5-2 in gold** and **5-1 in white**. The black Specter jersey and the black City Edition jersey have not been worn yet.
+**The Lakers are 17-5 through Wednesday, December 2, and they have won in all three jerseys they have worn.** They are **6-2 in purple**, **6-2 in gold** and **5-1 in white**. The black Specter jersey and the black City Edition jersey have not been worn yet.
 
-These records come from our own log. ColorWay Sports records the jersey the Lakers wear in every game, checks it against game photos, and pairs it with the final score. Every number below runs through the 110-105 loss at Houston on November 30. The Lakers do not play tonight; their next game is Wednesday at New Orleans, in gold.
+These records come from our own log. ColorWay Sports records the jersey the Lakers wear in every game, checks it against game photos, and pairs it with the final score. Every number below runs through the 129-123 win at New Orleans on December 2, in gold, when Luka Doncic scored 45. The next game is Sunday at Oklahoma City, in white.
 
 ## Quick Answers
 
 - **Lakers record in purple (Statement):** **6-2**, 5-1 at home and 1-1 on the road.
-- **Lakers record in gold (Icon):** **5-2**, 2-1 at home and 3-1 on the road.
+- **Lakers record in gold (Icon):** **6-2**, 2-1 at home and 4-1 on the road.
 - **Lakers record in white (Association):** **5-1**, 1-0 at home and 4-1 on the road.
-- **Best record:** white, 5-1. **Best point margin:** gold, plus 9.4 a game.
-- **Fewest points allowed:** gold, 106.1 a game. **Most allowed:** white, 115.7.
-- **Cold right now:** gold. It started 5-0 and has lost the last two, to Utah at home and at Houston.
-- **Next in each jersey:** gold Wednesday, December 2 at the Pelicans; white Sunday, December 6 at the Thunder; purple Thursday, December 10 vs. the Jazz; the black Specter Monday, December 14 vs. the Pelicans; the black City Edition Thursday, January 14 vs. the Magic.
+- **Best record:** white, 5-1. **Best point margin:** gold, plus 9.0 a game.
+- **Fewest points allowed:** gold, 108.2 a game. **Most allowed:** white, 115.7.
+- **Back on track:** gold. It started 5-0, lost two straight, to Utah at home and at Houston, then won 129-123 at New Orleans on December 2.
+- **Next in each jersey:** white Sunday, December 6 at the Thunder; purple Thursday, December 10 vs. the Jazz; gold Wednesday, December 16 at the Timberwolves; the black Specter Monday, December 14 vs. the Pelicans; the black City Edition Thursday, January 14 vs. the Magic.
 
 ## The Lakers' Record In Every Jersey
 
 | Jersey | Record | Home | Road | Points for | Points allowed | Margin |
 |---|---|---|---|---|---|---|
 | Purple (Statement) | **6-2** | 5-1 | 1-1 | 116.4 | 112.0 | +4.4 |
-| Gold (Icon) | **5-2** | 2-1 | 3-1 | 115.6 | 106.1 | +9.4 |
+| Gold (Icon) | **6-2** | 2-1 | 4-1 | 117.2 | 108.2 | +9.0 |
 | White (Association) | **5-1** | 1-0 | 4-1 | 118.8 | 115.7 | +3.2 |
-| **All games** | **16-5** | 8-2 | 8-3 | 116.8 | 111.1 | +5.7 |
+| **All games** | **17-5** | 8-2 | 9-3 | 117.4 | 111.6 | +5.7 |
 
-The game-by-game list and every team's records are on our [Lakers uniform records page](/uniform-records/los-angeles-lakers). League-wide, NBA teams are 102-82 in their Icon jerseys and 121-136 in white through December 1; that story is [here](/stories/nba-record-by-jersey-2026-27).
+The game-by-game list and every team's records are on our [Lakers uniform records page](/uniform-records/los-angeles-lakers). League-wide records by jersey type, through December 2, are [here](/stories/nba-record-by-jersey-2026-27).
 
 ## Best Jersey: White, The One They Wear On The Road
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-association.jpg" alt="Los Angeles Lakers white Association Edition jersey, 5-1 in 2026-27 through November 30" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 5-1</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-association.jpg" alt="Los Angeles Lakers white Association Edition jersey, 5-1 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 5-1</figcaption></figure></div>
 
 The white jersey has the best record, **5-1**, and five of its six games were on the road. The Lakers won at Utah, Detroit, Phoenix and Memphis in it, and beat Toronto 131-125 in the only home game. The one loss was 112-95 at Golden State on October 30.
 
@@ -59,7 +60,7 @@ That is about to change. The NBA's posted schedule has the Lakers in white for 1
 
 ## Most Worn: Purple, The New Home Jersey
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-statement.jpg" alt="Los Angeles Lakers purple Statement Edition jersey, 6-2 in 2026-27 through November 30" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Purple &middot; 6-2</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-statement.jpg" alt="Los Angeles Lakers purple Statement Edition jersey, 6-2 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Purple &middot; 6-2</figcaption></figure></div>
 
 Purple has been the Lakers' main home jersey this season. They have worn it in six of their ten home games, more than gold (three) and white (one). They are **5-1 at home in purple**. The only home loss in it was 136-129 to Portland on October 27, and the Lakers beat the Trail Blazers in purple ten days later, 124-118.
 
@@ -78,11 +79,11 @@ Purple wins close. Three of the six wins came by six points or fewer, including 
 
 ## Best Margin, Worst Record: Gold
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-icon.jpg" alt="Los Angeles Lakers gold Icon Edition jersey, 5-2 in 2026-27 through November 30" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Gold &middot; 5-2</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/lakers-icon.jpg" alt="Los Angeles Lakers gold Icon Edition jersey, 6-2 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Gold &middot; 6-2</figcaption></figure></div>
 
-Here is the strange one. Gold has the **lowest winning percentage** of the three (5-2, .714) and the **best point margin by far**, plus 9.4 a game. It also allows the fewest points, 106.1. The Lakers opened the season in gold with a 127-105 win over Golden State, then won their first five gold games by an average of 16.6 points, including 103-87 at the Clippers.
+Here is the strange one. Gold is tied with purple for the **lowest winning percentage** of the three (6-2, .750) and has the **best point margin by far**, plus 9.0 a game. It also allows the fewest points, 108.2. The Lakers opened the season in gold with a 127-105 win over Golden State, then won their first five gold games by an average of 16.6 points, including 103-87 at the Clippers.
 
-Then it stopped. Utah won 109-97 at home on November 18, and Houston won 110-105 on Monday. Gold has lost two straight, and gold is the jersey the Lakers wear most for the rest of the season: 21 more games, 15 of them on the road.
+Then it stopped. Utah won 109-97 at home on November 18, and Houston won 110-105 on November 30. Gold got back on track on December 2, 129-123 at New Orleans, with Luka Doncic scoring 45 against the Pelicans in red. Gold is the jersey the Lakers wear most for the rest of the season: 20 more games, 14 of them on the road.
 
 | Date | Opponent | Where | Final | Result |
 |---|---|---|---|---|
@@ -93,10 +94,11 @@ Then it stopped. Utah won 109-97 at home on November 18, and Houston won 110-105
 | Nov. 11 | Bucks | Road | 123-112 | W |
 | Nov. 18 | Jazz | Home | 97-109 | L |
 | Nov. 30 | Rockets | Road | 105-110 | L |
+| Dec. 2 | Pelicans | Road | 129-123 | W |
 
 ## Our Take
 
-If we had to pick one jersey for a big game, it would be gold. It has blown teams out and kept them under 107 a game, and two losses in a row is not a trend. The white record is the shakiest of the three, even at 5-1. It has given up the most points, and it has almost never been worn at home.
+If we had to pick one jersey for a big game, it would be gold. It has the best margin in the closet, and the two-game skid ended in New Orleans. The white record is the shakiest of the three, even at 5-1. It has given up the most points, and it has almost never been worn at home.
 
 And yes, the Lakers in purple at home six times out of ten feels wrong. Gold at home is the Lakers. Tell us we are wrong.
 
@@ -107,9 +109,9 @@ And yes, the Lakers in purple at home six times out of ten feels wrong. Gold at 
 
 | Jersey | Next game | Then | Games left |
 |---|---|---|---|
-| Gold (Icon) | Wed., Dec. 2 at Pelicans | Dec. 16 and 18 at Timberwolves, Dec. 19 at Nuggets | 21 |
 | White (Association) | Sun., Dec. 6 at Thunder | Dec. 25 vs. 76ers, Dec. 27 vs. Grizzlies | 13 |
 | Purple (Statement) | Thu., Dec. 10 vs. Jazz | Dec. 29 vs. Rockets, Dec. 31 at Pelicans | 12 |
+| Gold (Icon) | Wed., Dec. 16 at Timberwolves | Dec. 18 at Timberwolves, Dec. 19 at Nuggets | 20 |
 | Black Specter | Mon., Dec. 14 vs. Pelicans | Dec. 21 vs. Pacers, Dec. 23 vs. Nuggets | 3 |
 | Black City Edition | Thu., Jan. 14 vs. Magic | Jan. 21 at Warriors, Jan. 28 at Pacers | 12 |
 
@@ -121,17 +123,17 @@ Every date for every jersey is on the [Lakers uniform schedule](/stories/lakers-
 
 ## How We Count
 
-Every game is logged in our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27). We record the jersey the Lakers actually wore, confirm it from game photos, and pair it with the final score. Points for and points allowed are per-game averages in that jersey. Upcoming jerseys come from the NBA's posted game-by-game uniform schedule and can change. Records run through November 30, 2026.
+Every game is logged in our [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27). We record the jersey the Lakers actually wore, confirm it from game photos, and pair it with the final score. Points for and points allowed are per-game averages in that jersey. Upcoming jerseys come from the NBA's posted game-by-game uniform schedule and can change. Records run through December 2, 2026.
 
 ## Frequently Asked Questions
 
 **What is the Lakers' record in their purple jerseys?**
 
-6-2 through November 30, 2026: 5-1 at home and 1-1 on the road. The purple is the Lakers' Statement Edition jersey, and they have worn it more than any other this season, eight times.
+6-2 through December 2, 2026: 5-1 at home and 1-1 on the road. The purple is the Lakers' Statement Edition jersey, and they have worn it more than any other this season, eight times.
 
 **What is the Lakers' record in their gold jerseys?**
 
-5-2 in the gold Icon jersey: 2-1 at home and 3-1 on the road. The Lakers have outscored teams by 9.4 points a game in gold, their best margin in any jersey, but they lost the last two gold games, to Utah and at Houston.
+6-2 in the gold Icon jersey: 2-1 at home and 4-1 on the road. The Lakers have outscored teams by 9.0 points a game in gold, their best margin in any jersey. They lost two straight gold games, to Utah and at Houston, then won 129-123 at New Orleans on December 2.
 
 **What is the Lakers' record in their white jerseys?**
 
@@ -139,15 +141,15 @@ Every game is logged in our [NBA uniform tracker](/stories/nba-uniform-tracker-2
 
 **Which Lakers jersey has the best record?**
 
-White, at 5-1. Gold has the best point margin, plus 9.4 a game, and allows the fewest points, 106.1.
+White, at 5-1. Gold has the best point margin, plus 9.0 a game, and allows the fewest points, 108.2.
 
 **What is the Lakers' record this season?**
 
-16-5 through November 30: 8-2 at home and 8-3 on the road.
+17-5 through December 2: 8-2 at home and 9-3 on the road.
 
 **What jersey are the Lakers wearing next?**
 
-Gold, Wednesday, December 2 at New Orleans. Then white on December 6 at Oklahoma City and purple on December 10 against Utah.
+White, Sunday, December 6 at Oklahoma City. Then purple on December 10 against Utah and the black Specter on December 14 against New Orleans.
 
 **When do the Lakers wear the black Specter jersey?**
 
@@ -163,7 +165,7 @@ White, at home against the 76ers on December 25, according to the NBA's posted u
 
 **Do the Lakers wear gold or purple at home?**
 
-Both, but purple more this season. Through November 30, the Lakers wore purple in six of their ten home games, gold in three and white in one.
+Both, but purple more this season. Through December 2, the Lakers wore purple in six of their ten home games, gold in three and white in one.
 
 **Where does this data come from?**
 
@@ -184,9 +186,9 @@ From ColorWay Sports' own NBA uniform log: the jersey the Lakers wore in every g
 - [Bruins record in every sweater](/stories/bruins-record-in-every-sweater-2026-27)
 - [The Rockets are 16-1 in red and black: record in every jersey](/stories/rockets-record-in-every-jersey-2026-27)
 - [The Trail Blazers are 7-0 in red: record in every jersey](/stories/trail-blazers-record-in-every-jersey-2026-27)
-- [The 76ers are 11-1 in color: record in every jersey](/stories/76ers-record-in-every-jersey-2026-27)
+- [The 76ers are 12-1 in color: record in every jersey](/stories/76ers-record-in-every-jersey-2026-27)
 - [The Mavericks are 6-1 in navy: record in every jersey](/stories/mavericks-record-in-every-jersey-2026-27)
 - [The Rangers are 8-2 in blue: record in every sweater](/stories/new-york-rangers-record-in-every-sweater-2026-27)
 - [Red Wings record in every sweater](/stories/red-wings-record-in-every-sweater-2026-27)
 
-*Sources: ColorWay Sports NBA game-by-game uniform log, regular season through November 30, 2026, confirmed from game photos and paired with final scores. Upcoming jerseys from the NBA's posted uniform schedule. Jersey names are Nike's. ColorWay Sports is an independent design site and is not affiliated with the Lakers or the NBA.*
+*Sources: ColorWay Sports NBA game-by-game uniform log, regular season through December 2, 2026, confirmed from game photos and paired with final scores. Upcoming jerseys from the NBA's posted uniform schedule. Jersey names are Nike's. ColorWay Sports is an independent design site and is not affiliated with the Lakers or the NBA.*

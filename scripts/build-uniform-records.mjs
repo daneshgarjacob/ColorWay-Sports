@@ -89,6 +89,9 @@ const JERSEY_NAMES = {
   "steelers-black-alternate": "Color Rush", // Steelers.com: "Steelers to wear Color Rush uniforms on Black Friday" (Nov. 24, 2026)
   "vikings-purple-classic": "Classic Purple Throwback",
   "cowboys-1960s-classic": "1960s Classic Throwback",
+  "bills-cold-front-white": "Cold Front", // Bills Rivalries uniform, worn Week 11 vs. Miami (tracker + Bills schedule post, team photos)
+  "texans-white-rivalries": "HOUSTON/US Rivalries", // Texans Rivalries uniform, worn Week 11 vs. Indianapolis (tracker + Texans schedule post)
+  "titans-light-blue-home": "Titans Blue", // the Titans' home jersey; schedule post and team call it Titans Blue (cards say "Light Blue" or "Titans Blue")
 };
 // Photos that show the same jersey as another photo: count them as one jersey.
 const JERSEY_ALIASES = {

@@ -16,6 +16,8 @@ teams:
   - winnipeg-jets
 ---
 
+**Final update, Wednesday night: the Mammoth wore the Mountain Blue Hometown Remix and beat the Jets 6-5 in a shootout, their first win in it.** Utah is now **1-0-2** in Mountain Blue. Winnipeg wore its white road sweater. Both sweaters are confirmed from ESPN's game highlights, and the game is logged in our [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
+
 **The Utah Mammoth bring back their Mountain Blue Hometown Remix jersey on Wednesday, December 2, against the Winnipeg Jets at Delta Center (7:30 p.m. MT).** It is the third of the five Remix dates on Utah's posted schedule, and the Mammoth are still waiting for their first win in it.
 
 Utah is **0-0-2** in Mountain Blue: a **5-4 overtime loss** at Montreal in the debut on November 5, and a **1-0 shootout loss** to St. Louis in the first home game in it on November 12. That makes the Mammoth one of **seven NHL teams without a Remix win**. In their black home sweater, they are **7-3-1** and won their last game there 1-0 in overtime against Montreal on Monday.

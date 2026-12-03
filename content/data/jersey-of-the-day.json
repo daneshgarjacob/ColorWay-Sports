@@ -1430,18 +1430,18 @@
    "worn": {
     "date": "2026-12-02",
     "matchup": "vs. Indiana Pacers, 8:00 p.m. ET at State Farm Arena",
-    "status": "Announced",
-    "note": "On the NBA's official game-by-game uniform schedule: the Hawks' first game in the Specter Edition, at home, with the Pacers in their yellow Statement Edition."
+    "status": "Confirmed",
+    "note": "Worn as scheduled, confirmed from ESPN's game highlights: the black Specter Edition with the blue and teal streaks, the Hawks' first game in it. Indiana wore its yellow Statement Edition. Final: Pacers 127, Hawks 119."
    },
    "why": "The brightest jersey in the Specter set. Every other team got a black jersey with a little color on it, and Atlanta got actual color.",
    "colorwayGrade": "A-",
-   "story": "The Hawks wear their Nike Specter Edition jersey for the first time against the Pacers at State Farm Arena: a black jersey with bright blue and teal brushstrokes across the front, flashes of lime green low on the jersey, numbers outlined in white and white piping. It is No. 1 of 8 in our Specter ranking. Indiana wears its yellow Statement Edition. The Hawks wear the Specter twice more, on December 23 against the Pistons and December 29 against the Bulls.",
+   "story": "The Hawks wore their Nike Specter Edition jersey for the first time against the Pacers at State Farm Arena: a black jersey with bright blue and teal brushstrokes across the front, flashes of lime green low on the jersey, numbers outlined in white and white piping. On TV the streaks showed best on the sides and in close shots. Indiana wore its yellow Statement Edition and won 127-119. It is No. 1 of 8 in our Specter ranking. The Hawks wear the Specter twice more, on December 23 against the Pistons and December 29 against the Bulls.",
    "scheduleSlug": "hawks-uniform-schedule-2026-27",
    "scheduleLabel": "Hawks 2026-27 uniform schedule",
    "related": [
     {
      "slug": "celtics-hawks-specter-jersey-debut-december-2-2026",
-     "label": "Celtics and Hawks Specter debut Wednesday"
+     "label": "Celtics and Hawks Specter debut: how they looked"
     },
     {
      "slug": "nba-specter-edition-jerseys-ranked",
@@ -1449,6 +1449,49 @@
     }
    ],
    "shopQuery": "Atlanta Hawks Specter Edition jersey"
+  },
+  "2026-12-03": {
+   "team": "Los Angeles Rams",
+   "teamShort": "Rams",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "Classic Sol throwback (Thursday Night Football)",
+   "jerseyName": "Classic Sol (Royal Helmet With Yellow Horns, Gold Jersey, White Pants)",
+   "colorwayGrade": "B-",
+   "image": "/images/posts/rams-uniform-schedule-2026/classic-sol.jpg",
+   "imageAlt": "The Rams' Classic Sol schedule graphic: No. 17 in the royal blue helmet with yellow horns and a gold jersey with royal blue numbers and royal sleeve stripes, with the two Classic Sol dates, Week 2 vs. the Giants and Week 13 vs. the Chiefs",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Los Angeles Rams",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/RamsNFL/status/2127447576165453945",
+    "label": "\"You don't just wear the uniform. You carry the legacy.\" The Rams' Classic Sol video for the Chiefs game"
+   },
+   "worn": {
+    "date": "2026-12-03",
+    "matchup": "vs. Kansas City Chiefs, 8:15 p.m. ET on Prime Video (Thursday Night Football)",
+    "status": "Confirmed",
+    "note": "Confirmed by the Rams on November 30 with a game-week video of players in the gold jersey and royal helmet, and on the Rams' published 2026 uniform schedule. Kansas City is expected in its red helmet, white jersey and red pants."
+   },
+   "why": "Gold against white under the lights on a Thursday night. It is the second and last time the Rams wear the gold this season.",
+   "whyPlaceholder": true,
+   "story": "The Rams wear the Classic Sol throwback against the Chiefs on Thursday Night Football at SoFi Stadium: the royal blue helmet with yellow horns, a gold jersey with royal blue numbers and royal sleeve stripes, and white pants with stripes. It honors the 1951 World Champion Rams. It is the second and last Classic Sol game of 2026, after a 28-6 win over the Giants in Week 2, the first gold jersey the Rams had worn since the all-yellow Color Rush uniform in 2019. Kansas City is expected in white. Our matchup grade: B+.",
+   "scheduleSlug": "rams-uniform-schedule-2026",
+   "scheduleLabel": "Rams 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "chiefs-rams-thursday-night-football-uniforms-2026",
+     "label": "Chiefs vs. Rams: what both teams wear Thursday"
+    },
+    {
+     "slug": "rams-jerseys-2026-ranked",
+     "label": "Every Rams jersey ranked"
+    }
+   ],
+   "shopQuery": "Los Angeles Rams Classic Sol jersey",
+   "_editorNote": "DRAFT for Thu 12/3, needs Jake's OK. 'why' is a placeholder in our voice; Jake to replace. colorwayGrade B- is the Classic Sol grade from our Rams jersey ranking (rams-jerseys-2026-ranked); remove it if Jake wants to grade fresh. The B+ in the story is Jake's Chiefs at Rams matchup grade (Week 13 guide). Image is the Rams' own schedule graphic already on the site (rams-uniform-schedule-2026, credit Los Angeles Rams). Tweet 2127447576165453945 verified via syndication: @RamsNFL, Nov 30 2026, video. Alternate tweet with game photos: x.com/RamsNFL/status/2102226713749201156 (Week 2 vs Giants, 4 photos). Flip worn.note to the game result Thursday night after checking ESPN photos; the Chiefs' side is expected, not confirmed."
   }
  }
 }

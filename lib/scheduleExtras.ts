@@ -97,8 +97,8 @@ function nflJerseyLabel(c: Pick<RecordCombo, "jersey" | "jerseyName">, teamName?
  * (each checked week by week: the schedule post's label for a game and the
  * records file's jersey for that game agree). `display` is shown wherever the
  * jersey is named, carrying both names because fans search both. Leave a pair
- * out unless it is certainly one jersey (Bills Cold Front is logged as plain
- * White, so it is not aliased; its record would mix with the everyday white).
+ * out unless it is certainly one jersey. (Bills Cold Front, Texans HOUSTON/US and
+ * Titans Blue get their own record names in scripts/build-uniform-records.mjs.)
  */
 const NFL_ALIASES: Record<string, { record: string; schedule: string[]; display?: string }[]> = {
   "Baltimore Ravens": [{ record: "Black", schedule: ["Darkness Falls"], display: "Black Darkness Falls" }],

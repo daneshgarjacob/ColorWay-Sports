@@ -2,7 +2,7 @@
  "league": "nfl",
  "season": 2026,
  "throughWeek": 12,
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
@@ -891,6 +891,35 @@
      ]
     },
     {
+     "id": "cold-front-metal-flake-white-white",
+     "helmet": "Metal-Flake White",
+     "jersey": "White",
+     "jerseyName": "Cold Front",
+     "jerseyKey": "bills-cold-front-white",
+     "pants": "White",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/bills-cold-front-white.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 11,
+       "date": "2026-11-22",
+       "opponent": "Miami Dolphins",
+       "home": true,
+       "teamScore": 26,
+       "oppScore": 9,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "nickel-city-gray-royal-gray",
      "helmet": "Royal",
      "jersey": "Gray",
@@ -943,35 +972,6 @@
        "home": false,
        "teamScore": 33,
        "oppScore": 30,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "white-metal-flake-white-white",
-     "helmet": "Metal-Flake White",
-     "jersey": "White",
-     "jerseyName": "White",
-     "jerseyKey": "bills-cold-front-white",
-     "pants": "White",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/bills-cold-front-white.jpg",
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "games": [
-      {
-       "week": 11,
-       "date": "2026-11-22",
-       "opponent": "Miami Dolphins",
-       "home": true,
-       "teamScore": 26,
-       "oppScore": 9,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -2996,10 +2996,10 @@
      ]
     },
     {
-     "id": "white-white-white",
+     "id": "houston-us-rivalries-white-white",
      "helmet": "White",
      "jersey": "White",
-     "jerseyName": "White",
+     "jerseyName": "HOUSTON/US Rivalries",
      "jerseyKey": "texans-white-rivalries",
      "pants": "White",
      "hexes": [
@@ -3054,10 +3054,10 @@
      ]
     },
     {
-     "id": "navy-navy-white",
+     "id": "deep-steel-blue-navy-white",
      "helmet": "Navy",
-     "jersey": "Navy",
-     "jerseyName": "Navy",
+     "jersey": "Deep Steel Blue",
+     "jerseyName": "Deep Steel Blue",
      "jerseyKey": "texans-navy-htown",
      "pants": "White",
      "hexes": [
@@ -6834,10 +6834,10 @@
      ]
     },
     {
-     "id": "light-blue-white-white",
+     "id": "titans-blue-white-white",
      "helmet": "White",
      "jersey": "Light Blue",
-     "jerseyName": "Light Blue",
+     "jerseyName": "Titans Blue",
      "jerseyKey": "titans-light-blue-home",
      "pants": "White",
      "hexes": [

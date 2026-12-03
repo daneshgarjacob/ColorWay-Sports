@@ -49,7 +49,7 @@ We do not list prices or discounts here. They change by the hour during Black Fr
 - **Best new NHL Hometown Remix:** Pittsburgh Penguins, a pop-art penguin on deep blue. No. 1 of 32 in [our ranking](/stories/nhl-hometown-remix-jerseys-ranked).
 - **Best new NBA jersey:** Miami Heat Vice City, **A-**. Black with neon pink trim. The fan version has not had an online release.
 - **Best MLB jersey to buy in the offseason:** Atlanta Braves City Connect, **A+**. Powder blue with an Atlanta script.
-- **Worth waiting for:** the Hawks Specter Edition, **A-**, which debuts Dec. 2, the Pistons Specter Edition, **B** after its Nov. 29 debut (an A from the photos), and the NBA City Editions, which do not hit the floor until **Jan. 14, 2027**.
+- **Worth waiting for:** the Hawks Specter Edition, **A-**, which debuted Dec. 2, the Pistons Specter Edition, **B** after its Nov. 29 debut (an A from the photos), and the NBA City Editions, which do not hit the floor until **Jan. 14, 2027**.
 - **Skip:** the Packers, Vikings and Colts Rivalries sets, all graded **F**, and the Golden Knights Hometown Remix, last of 32.
 
 ## NHL: Winter Classic And Hometown Remix

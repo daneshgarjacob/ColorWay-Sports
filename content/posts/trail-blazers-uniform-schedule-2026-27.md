@@ -2,8 +2,8 @@
 title: "Trail Blazers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-02"
-excerpt: "The Trail Blazers uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-03"
+excerpt: "The Trail Blazers uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["portland-trail-blazers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 2.** The Trail Blazers wore the black Icon Edition jersey in their last game, a 113-104 loss to the Timberwolves on Tuesday, December 1. Next is Thursday, December 3 at home against the Jazz, in the white Association Edition jersey, with the Jazz in the black Statement Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 3.** The Trail Blazers wore the black Icon Edition jersey in their last game, a 113-104 loss to the Timberwolves on Tuesday, December 1. Next is Thursday, December 3 at home against the Jazz, in the white Association Edition jersey, with the Jazz in the black Statement Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

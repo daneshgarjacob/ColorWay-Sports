@@ -14,6 +14,8 @@ league: "nhl"
 teams: ["st-louis-blues", "edmonton-oilers"]
 ---
 
+**Final update, Wednesday night: the Blues wore the black Hometown Remix against the Penguins and lost 3-2 in regulation, so they are now 3-1-1 in it.** Pittsburgh wore its gold third sweater on the road, color against color, confirmed from the game highlights. Five Remix games are left.
+
 **The St. Louis Blues are 3-0-1 in their black Hometown Remix jersey, and they wear it again tonight, Wednesday, December 2, against the Pittsburgh Penguins.** The team confirmed it Wednesday morning with a black game day graphic and the words "Back in black." Since the first two wins, the Blues lost 3-2 in a shootout at the Islanders on November 25 and beat the Stars 5-3 on November 27, both in the black Remix. The best night in it is still the second one. They wore it for the second time on Sunday, November 22, at Enterprise Center, fell behind the Edmonton Oilers 4-1 early in the third period, then scored three goals in just over five minutes and won **5-4 in a shootout**. The team says it was the first time in Blues history they came back from three goals down in the final 10 minutes of regulation to win. The debut, on November 17, was an 8-6 win over Anaheim. Six Remix nights are left, and the team has published every one of them.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">

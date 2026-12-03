@@ -2,8 +2,8 @@
 title: "Rockets Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-02"
-excerpt: "The Rockets uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-03"
+excerpt: "The Rockets uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["houston-rockets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 2.** The Rockets wore the red Icon Edition jersey in their last game, a 119-114 win over the Raptors on Tuesday, December 1. Next is Sunday, December 6 at home against the Suns, in the red Icon Edition jersey, with the Suns in the black Statement Edition jersey with PHOENIX. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 3.** The Rockets wore the red Icon Edition jersey in their last game, a 119-114 win over the Raptors on Tuesday, December 1. Next is Sunday, December 6 at home against the Suns, in the red Icon Edition jersey, with the Suns in the black Statement Edition jersey with PHOENIX. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

@@ -2,8 +2,8 @@
 title: "Timberwolves Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-02"
-excerpt: "The Timberwolves uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-03"
+excerpt: "The Timberwolves uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #0C2340 0%, #236192 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["minnesota-timberwolves"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 2.** The Timberwolves wore the white Association Edition jersey in their last game, a 113-104 win at the Trail Blazers on Tuesday, December 1. Next is Wednesday, December 2 at the Clippers, in the white Association Edition jersey, with the Clippers in the royal blue Icon Edition jersey. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 3.** The Timberwolves wore the white Association Edition jersey in their last game, a 113-104 win at the Trail Blazers on Tuesday, December 1. Next is Sunday, December 6 at home against the Clippers, in the black Statement Edition jersey, with the Clippers in the red Statement Edition jersey with Los Angeles script. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -92,7 +92,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the Minnesota Timberwolves wearing tonight?**
 
-The next Timberwolves game is Wednesday, December 2 at the Clippers, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Timberwolves game is Sunday, December 6 vs the Clippers, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Minnesota Timberwolves wear in a season?**
 

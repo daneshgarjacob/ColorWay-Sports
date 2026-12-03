@@ -2,8 +2,8 @@
 title: "Clippers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-02"
-excerpt: "The Clippers uniform schedule for 2026-27, updated December 2: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-03"
+excerpt: "The Clippers uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D428A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["la-clippers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 2.** The Clippers wore the white Association Edition jersey in their last game, a 104-94 win at the Suns on Tuesday, December 1. Next is Wednesday, December 2 at home against the Timberwolves, in the royal blue Icon Edition jersey, with the Timberwolves in the white Association Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 3.** The Clippers wore the white Association Edition jersey in their last game, a 104-94 win at the Suns on Tuesday, December 1. Next is Sunday, December 6 at the Timberwolves, in the red Statement Edition jersey with Los Angeles script, with the Timberwolves in the black Statement Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -88,7 +88,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the LA Clippers wearing tonight?**
 
-The next Clippers game is Wednesday, December 2 vs the Timberwolves, in the royal blue Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Clippers game is Sunday, December 6 at the Timberwolves, in the red Statement Edition jersey with Los Angeles script. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the LA Clippers wear in a season?**
 
