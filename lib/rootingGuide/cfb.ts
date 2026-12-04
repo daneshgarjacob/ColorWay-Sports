@@ -359,28 +359,28 @@ export function cfbGuide(d: CfbData, slug: string): GuideResult {
     const how = f.auto.has(T.id) ? `as the ${T.conf} leader, which stands in for the champion` : "with one of the open spots";
     need = `As the rankings stand today, ${N} is in ${how}. The last open spot goes to No. ${f.cutRank}. ${committee}`;
   } else {
-    const beat = left.length ? `has to beat ${andList(left.map(oppName))}, then pass` : "is done with the regular season, so it needs to pass";
+    const beat = left.length ? `has to beat ${andList(left.map(oppName))}, then pass` : "has finished its regular season, so it needs to pass";
     need = ownTitle
       ? `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} plays for the ${T.conf} title, and the champion gets in on its own. ${committee}`
       : titleWeek && !own
-        ? `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} is done, so it needs about ${numWord(pass)} team${pass === 1 ? "" : "s"} ahead of it to fall behind it in Sunday's final rankings, and no team from outside the field to win a Power 4 title. ${committee}`
+        ? `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} has no game this week, so it needs about ${numWord(pass)} team${pass === 1 ? "" : "s"} ahead of it to fall behind it in Sunday's final rankings, and no team from outside the field to win a Power 4 title. ${committee}`
         : `As the rankings stand today, the last open spot goes to No. ${f.cutRank}. ${N} ${beat} about ${numWord(pass)} team${pass === 1 ? "" : "s"}. ${committee}`;
   }
   const facts = [
     { label: "Record", value: recOf(T) },
     { label: d.poll === "cfp" ? "Playoff Ranking" : "AP Ranking", value: `No. ${rT}` },
     { label: "Last Spot Today", value: `No. ${f.cutRank}` },
-    { label: "Games Left", value: String(left.length) },
+    { label: titleWeek ? "Games Before Final Rankings" : "Games Left", value: String(left.length) },
   ];
 
   // Own game
   let ownBlk: Guide["own"];
   if (!own && titleWeek) {
     ownBlk = {
-      label: `${N} Is Done`,
-      matchup: `${N} finished ${recOf(T)} and is not in a title game`,
+      label: `${N} Has No Game This Week`,
+      matchup: `${N} finished the regular season ${recOf(T)} and is not in a title game`,
       when: "Final rankings: Sunday",
-      reason: `${N} cannot add to its case now. The conference title games below decide how Sunday's final rankings look.`,
+      reason: `${N}'s season is not over. The final rankings come out Sunday, and the conference title games below decide where ${N} lands. A playoff or bowl game follows either way.`,
     };
   } else if (!own) {
     ownBlk = {
