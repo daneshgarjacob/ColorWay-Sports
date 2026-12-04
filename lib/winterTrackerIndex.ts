@@ -119,6 +119,14 @@ export function nhlTeams(): Record<string, NhlTeam> {
 
 /** "<tri>|<date>" -> announced non-default call, filled by nhlConfirmedByTeamDate. */
 const expectedCalls = new Map<string, string>();
+/** "<tri>|<date>" -> tile for that announced special: the log entry's own image,
+ *  or the club's Hometown Remix tile for a Remix night. Only files that exist. */
+const expectedTiles = new Map<string, string>();
+function specialTile(teams: Record<string, NhlTeam>, tri: string, side: NhlSide | undefined): string {
+  const t = teams[tri];
+  const img = side?.image ?? (t && /Hometown Remix/.test(side?.call ?? "") ? `${NHL_TILES}/${t.key}-remix.jpg` : "");
+  return img && nhlTileExists(img) ? img : "";
+}
 
 /** "<tri>|<date>" -> what that club wore that night, for confirmed games only. */
 function nhlConfirmedByTeamDate(): Map<string, { uniform: string; image: string; swatch: string }> {
@@ -133,6 +141,10 @@ function nhlConfirmedByTeamDate(): Map<string, { uniform: string; image: string;
       const [, d, aw, hm] = m;
       if (entry.home?.call) expectedCalls.set(`${hm}|${d}`, entry.home.call);
       if (entry.away?.call) expectedCalls.set(`${aw}|${d}`, entry.away.call);
+      const ht = specialTile(teams, hm, entry.home);
+      const at = specialTile(teams, aw, entry.away);
+      if (ht) expectedTiles.set(`${hm}|${d}`, ht);
+      if (at) expectedTiles.set(`${aw}|${d}`, at);
     }
     if (!m || !entry.confirmed) continue;
     const [, date, away, home] = m;
@@ -274,6 +286,7 @@ export function buildWinterIndex(): WinterTeamEntry[] {
           game.expected = special ?? (game.home ? nhl.homeLabel : "Road White");
           const tile = `${NHL_TILES}/${nhl.key}-${game.home ? "home" : "road"}.jpg`;
           if (!special && nhlTileExists(tile)) game.expectedImage = tile;
+          else if (special && expectedTiles.has(`${nhl.tri}|${g.d}`)) game.expectedImage = expectedTiles.get(`${nhl.tri}|${g.d}`);
         }
         const nbaTri = t.league === "nba" ? NBA_TRI[slug] : undefined;
         const nba = nbaTri ? nbaState.get(`${nbaTri}|${g.d}`) : undefined;
@@ -341,6 +354,7 @@ function oppSide(
   side.swatch = oppHome ? team.homeSwatch : "#ffffff";
   const tile = `${NHL_TILES}/${team.key}-${oppHome ? "home" : "road"}.jpg`;
   if (!special && nhlTileExists(tile)) side.image = tile;
+  else if (special && expectedTiles.has(`${tri}|${g.d}`)) side.image = expectedTiles.get(`${tri}|${g.d}`);
   return side;
 }
 

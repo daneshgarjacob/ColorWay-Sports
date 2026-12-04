@@ -537,10 +537,10 @@ const NHL_SPECIALS = {
 const NHL_CALL_KEYS = {
   "WPG|Heritage Classic": "jets-heritage-classic", // the white outdoor sweater; the tile shows the navy alternate
   "MTL|Heritage Classic": "canadiens-heritage-classic",
-  "CHI|Centennial Jersey": "blackhawks-centennial", // 2025-26 Centennial, worn 2026-11-17; tile is the near-identical home red
+  "CHI|Centennial Jersey": "blackhawks-centennial", // 2025-26 Centennial, worn 2026-11-17; own tile since 12/4
 };
 // Tile photo for an override key (none for the Jets' white Heritage Classic: no tile of it exists).
-const NHL_KEY_TILE = { "canadiens-heritage-classic": "canadiens-heritage.jpg", "blackhawks-centennial": "blackhawks-home.jpg" };
+const NHL_KEY_TILE = { "canadiens-heritage-classic": "canadiens-heritage.jpg" };
 
 const nhlErrors = [];
 const nhlWarn = [];

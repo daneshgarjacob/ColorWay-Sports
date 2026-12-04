@@ -12478,7 +12478,8 @@
         {
           "espnId": "401920893",
           "date": "2026-11-02",
-          "worn": null,
+          "worn": "white",
+          "source": "Wisconsin game photo (uwbadgers.com Denver recap)",
           "time": "7:30 PM",
           "opponent": "Denver",
           "site": "home",
@@ -17130,7 +17131,8 @@
           "site": "home",
           "venue": "Matthew Knight Arena",
           "tv": null,
-          "city": "Eugene, OR"
+          "city": "Eugene, OR",
+          "canceled": true
         },
         {
           "espnId": "401930884",
