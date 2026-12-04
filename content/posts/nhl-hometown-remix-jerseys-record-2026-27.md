@@ -195,7 +195,7 @@ The Canadiens are still the strangest case. In their white Remix they are 0-2-1 
 
 ## Who Is Next To Wear The Remix?
 
-The Canucks wear theirs Friday, Dec. 4 against Buffalo. On Saturday, Dec. 5 the Predators, Bruins, Hurricanes and Flames all wear theirs at home, and the Penguins and Ducks follow on Sunday. The Red Wings and Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
+The Canucks wear theirs Friday, Dec. 4 against Buffalo. On Saturday, Dec. 5 the Predators, Bruins, Hurricanes and Flames all wear theirs at home, and the Penguins and Ducks follow on Sunday. Times, opponents and each sweater's record for all seven are in [NHL Hometown Remix jerseys this weekend](/stories/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026). The Red Wings and Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
 
 ## Our Take
 

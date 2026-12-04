@@ -1,9 +1,9 @@
 ---
-title: "NBA Cup Quarterfinals 2026: What Every Team Is Wearing And All Four Courts"
+title: "NBA Cup Quarterfinals 2026 Uniforms: What Every Team Wears, Its Record In That Jersey And All Four Courts"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-11-30"
-excerpt: "The NBA Cup quarterfinals are December 4 and 5: 76ers at Hawks, Spurs at Mavericks, Celtics at Pistons and Grizzlies at Trail Blazers, all on Prime Video. All four home teams wear their Statement Edition jerseys on their painted Cup courts, and all four road teams wear white. Every jersey and court described by color, with tip times and TV."
+updatedDate: "2026-12-04"
+excerpt: "NBA Cup quarterfinal uniforms for December 4 and 5: 76ers at Hawks, Spurs at Mavericks, Celtics at Pistons and Grizzlies at Trail Blazers, all on Prime Video. Every home team wears its Statement jersey on its painted Cup court and every visitor wears white. The Trail Blazers are 7-0 in red and the Mavericks 6-1 in navy; the Pistons have worn black only twice. Every jersey by color, each team's record in it, tip times, TV and the Hinkle Fieldhouse final court."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #1d3f7a 55%, #C8A24A 130%)"
 cardStyle: words
 kicker: "NBA Cup"
@@ -22,6 +22,7 @@ teams: ["atlanta-hawks", "philadelphia-76ers", "dallas-mavericks", "san-antonio-
 - **Saturday, December 5, 7:30 p.m. ET:** Celtics at Pistons. Pistons in **black**, Celtics in **white**. Royal blue Cup court with a red apron at Little Caesars Arena.
 - **Saturday, December 5, 10 p.m. ET:** Grizzlies at Trail Blazers. Trail Blazers in **red**, Grizzlies in **white**. Gray Cup court with a black apron at Moda Center.
 - **TV:** Prime Video for all four, per NBA.com.
+- **Best record in tonight's jersey:** the Trail Blazers, **7-0** in red. The Mavericks are **6-1** in navy. The Pistons have worn their black Statement only twice (1-1).
 - **What comes next:** the semifinals are December 8 or 9 at the higher seed's arena, and the championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -46,12 +47,21 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 
 **The court:** a red floor with the Hawks head logo on the gold NBA Cup trophy at center court, a bright yellow apron and black HAWKS wordmarks on each baseline. We graded it a C- in our [NBA Cup court rankings](/stories/nba-cup-courts-2026-ranked): the yellow is so loud the red floor feels secondary.
 
+<div style="display: flex; justify-content: center; gap: 12px; max-width: 440px; margin: 1.25em auto 1.5em;">
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/hawks-statement.jpg" alt="Atlanta Hawks black Statement Edition jersey with HAWKS in gold letters outlined in red" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">HAWKS · BLACK · SCHEDULED</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/76ers-association.jpg" alt="Philadelphia 76ers white Association Edition jersey with PHILA in blue letters" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">76ERS · WHITE · SCHEDULED</figcaption></figure>
+</div>
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2110038194599457101"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' NBA Cup court, via <a href="https://x.com/NBA" target="_blank" rel="noopener">@NBA</a></p>
 
-**How it will look:** black and gold against white and blue on a red and yellow floor. The Hawks have worn the black Statement six times in their first 19 games. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27), and every 76ers game in our [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27). The 76ers come in at 16-5, the Hawks at 13-6.
+**How it will look:** black and gold against white and blue on a red and yellow floor.
+
+**Record in these jerseys this season:** the Hawks are **4-2 in black**, the six times they have worn it in 21 games. The 76ers are **6-4 in white**, and 12-1 in everything else (7-1 in blue, 4-0 in red, 1-0 in the Specter), so white is easily their worst jersey this season. The 76ers come in at 18-5, the Hawks at 13-8. Records run through December 3, from our own game-by-game log.
+
+Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27) and every record by jersey on [the Hawks uniform records page](/uniform-records/atlanta-hawks). For Philadelphia: [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27), [76ers record in every jersey](/stories/76ers-record-in-every-jersey-2026-27) and the [76ers jersey tracker](/nba-tracker/76ers).
 
 ## Spurs At Mavericks: Friday, December 4
 
@@ -64,12 +74,21 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 
 **The court:** a royal blue floor with the horse-head logo on the gold trophy, a black apron with white DALLAS wordmarks on the baselines and a spaced-out MAVERICKS wordmark along the sideline with DALLAS tucked between the letters. We graded it a B, No. 7 of 30.
 
+<div style="display: flex; justify-content: center; gap: 12px; max-width: 440px; margin: 1.25em auto 1.5em;">
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/mavericks-statement.jpg" alt="Dallas Mavericks navy Statement Edition jersey with MAVS in white letters" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">MAVERICKS · NAVY · SCHEDULED</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/spurs-association.jpg" alt="San Antonio Spurs white Association Edition jersey with the black SPURS wordmark" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">SPURS · WHITE · SCHEDULED</figcaption></figure>
+</div>
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2110038214727639418"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Mavericks' NBA Cup court, via <a href="https://x.com/NBA" target="_blank" rel="noopener">@NBA</a></p>
 
-**How it will look:** navy on a bright blue floor is the one home matchup where the jersey and the court are close in color, so the Spurs' white will do most of the work on TV. Dallas is the only quarterfinalist that went 4-0 in group play; the other seven went 3-1. The Spurs come in at 17-4, the best record of the eight. Every game: [Mavericks uniform schedule](/stories/mavericks-uniform-schedule-2026-27) and [Spurs uniform schedule](/stories/spurs-uniform-schedule-2026-27).
+**How it will look:** navy on a bright blue floor is the one home matchup where the jersey and the court are close in color, so the Spurs' white will do most of the work on TV. Dallas is the only quarterfinalist that went 4-0 in group play; the other seven went 3-1. The Spurs come in at 18-5, tied with the 76ers for the best record of the eight; Dallas is 12-9.
+
+**Record in these jerseys this season:** the Mavericks are **6-1 in navy** and 6-8 in everything else (4-3 in white, 2-5 in royal blue), so the navy jersey is the one Dallas wants tonight. The Spurs are **7-3 in white**, and 11-2 in their other jerseys. Through December 3.
+
+Every game: [Mavericks uniform schedule](/stories/mavericks-uniform-schedule-2026-27), [Mavericks record in every jersey](/stories/mavericks-record-in-every-jersey-2026-27), [Spurs uniform schedule](/stories/spurs-uniform-schedule-2026-27) and the [Spurs jersey tracker](/nba-tracker/spurs).
 
 ## Celtics At Pistons: Saturday, December 5
 
@@ -82,12 +101,21 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 
 **The court:** a royal blue floor with the red Detroit Pistons ball logo on the gold trophy, a red apron with white PISTONS wordmarks, and "IN IT FOR MY CITY." along the sideline between red, white and blue stripes. We graded it an A-, No. 3 of 30, the best floor of the eight quarterfinal hosts.
 
+<div style="display: flex; justify-content: center; gap: 12px; max-width: 440px; margin: 1.25em auto 1.5em;">
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/pistons-statement.jpg" alt="Detroit Pistons black Statement Edition jersey with DET and a blue and red chest stripe" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">PISTONS · BLACK · SCHEDULED</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/celtics-association.jpg" alt="Boston Celtics white Association Edition jersey with CELTICS arched in green" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">CELTICS · WHITE · SCHEDULED</figcaption></figure>
+</div>
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2110038222235648402"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Pistons' NBA Cup court, via <a href="https://x.com/NBA" target="_blank" rel="noopener">@NBA</a></p>
 
-**How it will look:** the Pistons' black jersey has the same blue and red as the floor, so this is the most matched home look of the round. The Celtics' plain white with green lettering is the simplest jersey in the field. Both teams also have black Specter Edition jerseys this season, and neither wears it here. Every game: [Pistons uniform schedule](/stories/pistons-uniform-schedule-2026-27) and [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27).
+**How it will look:** the Pistons' black jersey has the same blue and red as the floor, so this is the most matched home look of the round. The Celtics' plain white with green lettering is the simplest jersey in the field. Both teams also have black Specter Edition jerseys this season, and neither wears it here.
+
+**Record in these jerseys this season:** this is the rarest home jersey of the round. The Pistons have worn the black Statement only **twice**, and they are **1-1** in it. Most of their games have been in white (8-3) and blue (5-2). The Celtics are **7-5 in white**, their most-worn jersey. Detroit is 14-7 and Boston 14-8, through December 3.
+
+Every game: [Pistons uniform schedule](/stories/pistons-uniform-schedule-2026-27), [Pistons jersey tracker](/nba-tracker/pistons), [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27) and [Celtics record in every jersey](/stories/celtics-record-in-every-jersey-2026-27).
 
 ## Grizzlies At Trail Blazers: Saturday, December 5
 
@@ -100,12 +128,21 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 
 **The court:** a gray floor with the red, white and black pinwheel on the gold trophy, a black apron with white TRAIL BLAZERS wordmarks, and "ripcity runs deep" along the sideline between red stripes. We graded it a D-, No. 28 of 30, because it has almost no Blazers red.
 
+<div style="display: flex; justify-content: center; gap: 12px; max-width: 440px; margin: 1.25em auto 1.5em;">
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/trail-blazers-statement.jpg" alt="Portland Trail Blazers red Statement Edition jersey with a large black pinwheel logo" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">TRAIL BLAZERS · RED · SCHEDULED</figcaption></figure>
+<figure style="margin: 0; flex: 1 1 0; max-width: 200px; text-align: center;"><img src="/images/posts/nba-daily-tracker/grizzlies-association.jpg" alt="Memphis Grizzlies white Association Edition jersey with MEMPHIS in navy" style="display: block; width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" /><figcaption style="font-size: 0.72em; font-weight: 700; color: #555; margin-top: 6px; letter-spacing: 0.5px;">GRIZZLIES · WHITE · SCHEDULED</figcaption></figure>
+</div>
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2110038809585049971"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Trail Blazers' NBA Cup court, via <a href="https://x.com/NBA" target="_blank" rel="noopener">@NBA</a></p>
 
-**How it will look:** this is where the red jersey helps the court. The Blazers' red Statement is the brightest jersey in the round and it supplies the red the gray floor is missing. The Grizzlies, who have worn their light blue Statement more than any other jersey this season, are in white for this one. Every game: [Trail Blazers uniform schedule](/stories/trail-blazers-uniform-schedule-2026-27) and [Grizzlies uniform schedule](/stories/grizzlies-uniform-schedule-2026-27).
+**How it will look:** this is where the red jersey helps the court. The Blazers' red Statement is the brightest jersey in the round and it supplies the red the gray floor is missing. The Grizzlies have worn their light blue Statement as often as white this season, nine times each, and they are in white for this one.
+
+**Record in these jerseys this season:** the Trail Blazers are **7-0 in red**, the best record any of the eight teams has in its quarterfinal jersey, and 8-7 in everything else. The Grizzlies are **6-3 in white**. Portland is 15-7 and Memphis 15-8, through December 3. The full breakdown is in [the Trail Blazers are 7-0 in red](/stories/trail-blazers-record-in-every-jersey-2026-27).
+
+Every game: [Trail Blazers uniform schedule](/stories/trail-blazers-uniform-schedule-2026-27), [Trail Blazers jersey tracker](/nba-tracker/trail-blazers), [Grizzlies uniform schedule](/stories/grizzlies-uniform-schedule-2026-27) and [Grizzlies jersey tracker](/nba-tracker/grizzlies).
 
 ## All Four Games At A Glance
 
@@ -115,6 +152,25 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 <div style="display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 1 1 200px; font-weight: 800; color: #14284b;">Sat, Dec 5 · 7:30 p.m. ET · Prime Video</span><span style="flex: 2 1 300px; color: #14284b;">Celtics (white) at Pistons (black), royal blue Cup court</span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 10px 4px;"><span style="flex: 1 1 200px; font-weight: 800; color: #14284b;">Sat, Dec 5 · 10 p.m. ET · Prime Video</span><span style="flex: 2 1 300px; color: #14284b;">Grizzlies (white) at Trail Blazers (red), gray Cup court</span></div>
 </div>
+
+## Every Quarterfinal Jersey And Its Record This Season
+
+| Team | Game | Jersey | Record In It | Overall |
+|---|---|---|---|---|
+| Trail Blazers | vs. Grizzlies, Sat | Red Statement | **7-0** | 15-7 |
+| Mavericks | vs. Spurs, Fri | Navy Statement | **6-1** | 12-9 |
+| Spurs | at Mavericks, Fri | White Association | 7-3 | 18-5 |
+| Grizzlies | at Trail Blazers, Sat | White Association | 6-3 | 15-8 |
+| Hawks | vs. 76ers, Fri | Black Statement | 4-2 | 13-8 |
+| 76ers | at Hawks, Fri | White Association | 6-4 | 18-5 |
+| Celtics | at Pistons, Sat | White Association | 7-5 | 14-8 |
+| Pistons | vs. Celtics, Sat | Black Statement | 1-1 | 14-7 |
+
+Records come from ColorWay's own log of the jersey every NBA team wears in every game, checked against game photos, through December 3. Every team's log is in the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27). Sunday's seven games, and every jersey all weekend, are in [NBA jerseys this weekend](/stories/nba-jerseys-this-weekend-dec-4-6-2026).
+
+## The Final Is On A Brand New Court At Hinkle Fieldhouse
+
+The quarterfinals are the last NBA Cup games on the teams' own painted courts. The championship on Friday, December 11 is at Hinkle Fieldhouse in Indianapolis, Butler's 98-year-old brick gym, on a court the NBA revealed this morning: tan hardwood with a brick pattern across the middle, a gold Cup trophy at center court and a black surround. It is the first NBA Cup final played outside Las Vegas. Our take is that the bricks are the best part and there is way too much black. The full look, with the NBA's photo, is in [the NBA Cup championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
 
 ## What Happens After The Quarterfinals
 
@@ -154,8 +210,40 @@ No. The quarterfinals and semifinals count as regular-season games, but the cham
 
 The Pistons. We graded Detroit's royal blue and red court an A-, No. 3 of all 30. The Mavericks are next at B, then the Hawks at C- and the Trail Blazers at D-.
 
+**What is each team's record in its NBA Cup quarterfinal jersey?**
+
+Through December 3: Trail Blazers 7-0 in red, Mavericks 6-1 in navy, Spurs 7-3 in white, Grizzlies 6-3 in white, Hawks 4-2 in black, 76ers 6-4 in white, Celtics 7-5 in white and Pistons 1-1 in black.
+
+**What jersey are the Mavericks wearing against the Spurs?**
+
+The navy Statement Edition, with MAVS in tall white letters. Dallas is 6-1 in it this season. The Spurs wear their white Association Edition, in which they are 7-3.
+
+**What are the Trail Blazers wearing against the Grizzlies?**
+
+The red Statement Edition with the big black pinwheel logo on the chest. Portland is 7-0 in red this season, the best record of any quarterfinal jersey. Memphis wears white.
+
+**What are the Pistons wearing against the Celtics?**
+
+The black Statement Edition with DET and a blue and red stripe across the chest. It is only the third time Detroit has worn it this season; the Pistons are 1-1 in it. Boston wears white with green lettering.
+
+**What are the Hawks and 76ers wearing in the NBA Cup quarterfinal?**
+
+The Hawks wear the black Statement Edition with gold HAWKS lettering (4-2 this season). The 76ers wear their white Association Edition with PHILA in blue (6-4 this season, their worst record in any jersey).
+
+**Are the Spurs wearing a special jersey in the NBA Cup?**
+
+No. The Spurs wear their regular white Association Edition at Dallas, per the NBA's uniform schedule. The road team wears white in all four quarterfinals.
+
+**What does the NBA Cup championship court look like?**
+
+Tan hardwood with a brick pattern across the middle for Hinkle Fieldhouse, a gold NBA Cup trophy at center court and a black surround. The NBA revealed it on December 4. Our full take is in [the championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
+
+**Do teams wear special NBA Cup jerseys?**
+
+Not this season. The Cup has its own courts, but teams wear their regular jerseys. In the knockout rounds the home team wears its Statement Edition.
+
 **What does the Hawks' Statement jersey look like?**
 
 Black, with HAWKS in gold letters outlined in red, gold numbers outlined in red, and red and gold stripes down the sides.
 
-*Sources: NBA.com Emirates NBA Cup key dates and schedule; the NBA's 2026-27 game-by-game uniform schedule (LockerVision) as listed on NBA.com team schedules on November 30, 2026; ESPN's NBA Cup format and schedule page; @NBA court reveal posts on X, October 13, 2026. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA, Emirates or any NBA team.*
+*Sources: NBA.com Emirates NBA Cup key dates and schedule; ESPN scoreboard for December 4 and 5 (tip times, TV and team records); ColorWay Sports' own jersey log for records in each jersey; the NBA's 2026-27 game-by-game uniform schedule (LockerVision) as listed on NBA.com team schedules on November 30, 2026; ESPN's NBA Cup format and schedule page; @NBA court reveal posts on X, October 13, 2026. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA, Emirates or any NBA team.*

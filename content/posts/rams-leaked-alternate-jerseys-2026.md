@@ -1,9 +1,9 @@
 ---
 title: "Rams New Alternate Jerseys 2026: Fearsome White and Classic Sol Revealed, All 5 Uniforms Graded"
 category: NFL
-date: "2026-07-16"
-updatedDate: "2026-07-24"
-excerpt: "The Rams officially revealed two new alternate jerseys, Fearsome White and Classic Sol. We grade both, plus all five 2026 Rams uniforms in the rotation."
+date: "2026-07-23"
+updatedDate: "2026-12-04"
+excerpt: "The Rams officially revealed two new alternate jerseys, Fearsome White and Classic Sol, on Thursday night, July 23. We grade both, plus all five 2026 Rams uniforms in the rotation."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 kicker: Reveal
 logoSrc: "/logos/leagues/nfl.png"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["los-angeles-rams"]
 ---
 
-It is official. The Los Angeles Rams pulled the covers off two brand-new alternate uniforms, and the pair could not be more different: a clean royal-and-white set called **Fearsome White**, and a mustard-gold throwback called **Classic Sol**. Both were teased under the "Threaded with Greatness" banner, both are on the field this season, and both are exactly the kind of heritage-driven swing this franchise has needed. One of them is the best new alternate the Rams have dropped in years. The other is a fun classic that we like more than we expected to.
+It is official. On Thursday night, July 23, the Los Angeles Rams pulled the covers off two brand-new alternate uniforms, and the pair could not be more different: a clean royal-and-white set called **Fearsome White**, and a mustard-gold throwback called **Classic Sol**. Both were teased under the "Threaded with Greatness" banner, both are on the field this season, and both are exactly the kind of heritage-driven swing this franchise has needed. One of them is the best new alternate the Rams have dropped in years. The other is a fun classic that we like more than we expected to.
 
 We are grading both new jerseys below, and then we are grading the whole closet, all five uniforms the Rams will roll out in 2026, from the A-tier white to the black Midnight Mode rivalry set.
 
@@ -56,7 +56,7 @@ We were less excited about the yellow one going in, and it won us over anyway. *
 <img src="/images/posts/rams-leaked-alternate-jerseys-2026/classic-sol-usc-sleeve-detail.jpg" alt="Los Angeles Rams Classic Sol jersey sleeve detail showing the traditional three-stripe color blocking that nods to USC" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via the Los Angeles Rams</p>
 
-The helmet here is the standard Rams shell with the "RAMS" bumper, and the gold-with-white-pants combination reads cleaner than we feared. It is not our favorite jersey in the league, and yellow is always a hard color to carry over a full uniform, but the throwback striping gives it a genuinely classic, nostalgic charm. We want to see it under the lights before we fall all the way in, but this is a nice, warm nod to the franchise's roots.
+The helmet here is the standard royal Rams shell with yellow horns, but the nose bumper is different: per NFL.com, it uses a simpler wordmark font inspired by the team's 1951 NFL Championship banner instead of the new italic RAMS. The gold-with-white-pants combination reads cleaner than we feared. It is not our favorite jersey in the league, and yellow is always a hard color to carry over a full uniform, but the throwback striping gives it a genuinely classic, nostalgic charm. We want to see it under the lights before we fall all the way in, but this is a nice, warm nod to the franchise's roots.
 
 <img src="/images/posts/rams-leaked-alternate-jerseys-2026/classic-sol-history-1951.jpg" alt="Los Angeles Rams Classic Sol uniform history graphic honoring the 1951 World Champions with white pants" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via the Los Angeles Rams</p>
@@ -125,7 +125,7 @@ This is a strong reveal. The Fearsome White is the identity we wish the Rams wou
 ## Frequently Asked Questions
 
 **What are the new Rams alternate jerseys for 2026?**
-The Los Angeles Rams officially revealed two new alternate uniforms: Fearsome White, a clean royal-and-white jersey with white pants and a white-horn, white-facemask helmet, and Classic Sol, a gold throwback with royal-blue numbers and multi-striped white pants. Both were unveiled under the team's "Threaded with Greatness" campaign.
+The Los Angeles Rams officially revealed two new alternate uniforms: Fearsome White, a clean royal-and-white jersey with white pants and a white-horn, white-facemask helmet, and Classic Sol, a gold throwback with royal-blue numbers and multi-striped white pants. Both were unveiled on Thursday night, July 23, 2026, under the team's "Threaded with Greatness" campaign.
 
 **Why is the Rams white jersey called Fearsome White?**
 The name honors the Fearsome Foursome, the dominant 1960s Rams defensive line of Deacon Jones, Merlin Olsen, Rosey Grier, and Lamar Lundy. The uniform blends that heritage with modern details like a continuous Rams Royal shoulder stripe, centered sleeve numbers, and a new white-horn helmet.
@@ -134,7 +134,7 @@ The name honors the Fearsome Foursome, the dominant 1960s Rams defensive line of
 Classic Sol is a throwback to the 1951 World Champions Los Angeles Rams. It layers Rams Royal satin onto the team's gold "Sol" base, brings back the original multi-striped white pants, and uses three-stripe sleeve blocking that nods to the era and to USC, the Rams' longtime Los Angeles Coliseum ally.
 
 **Did the Rams change their helmet for the new alternates?**
-For the Fearsome White look, yes. It uses the modern Rams Royal shell but adds white horns, a white facemask, and new 3D bumper logos. The Classic Sol pairs with the standard Rams helmet and the "RAMS" front bumper.
+For the Fearsome White look, yes. It uses the modern Rams Royal shell but adds white horns, a white facemask, and new 3D bumper logos. The Classic Sol pairs with the standard royal Rams helmet, but its nose bumper wordmark is in a simpler font inspired by the 1951 NFL Championship banner, per NFL.com, rather than the standard italic RAMS.
 
 **When will the Rams wear the new alternate jerseys in 2026?**
 The Rams will wear Classic Sol in Week 2 at home vs. the New York Giants (September 21) and Week 13 at home vs. the Kansas City Chiefs (December 3). They will wear Fearsome White in Week 12 at home vs. the Green Bay Packers (November 25).

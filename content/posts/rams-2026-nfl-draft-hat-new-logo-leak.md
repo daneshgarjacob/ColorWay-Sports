@@ -2,6 +2,7 @@
 title: "Rams 2026 NFL Draft Hat Leaks a New Logo and Wordmark"
 category: "NFL"
 date: "2026-03-31"
+updatedDate: "2026-12-04"
 excerpt: "The Rams' 2026 NFL Draft hat just leaked, and it reveals a brand new LA logo without the gradient. We break down what this means for the upcoming rebrand."
 gradient: "linear-gradient(135deg, #003594 0%, #FFD100 100%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -25,7 +26,7 @@ We really like this. The new wordmark has some attitude to it. It's going to be 
 <img src="/images/posts/rams-new-uniforms-2026-review/HGCYhDTbcAAgtIc.jpg" alt="Los Angeles Rams new italicized RAMS wordmark, 2026 blueprint" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">The new RAMS wordmark as officially revealed. Image via Los Angeles Rams</p>
 
-The evolution is pretty clear. The 2017-2020 wordmark was curvy and scripted. The 2020-2026 version went the complete opposite direction with a plain block text that felt corporate and forgettable. This new 2026 version actually has some personality to it. It's sharp, it's dynamic, and it feels like it belongs on an NFL uniform.
+The evolution is pretty clear. The script "Rams" wordmark that dates to the St. Louis years, and stayed on the uniform into the first seasons back in Los Angeles, was curvy and scripted. The 2020-2026 version went the complete opposite direction with a plain block text that felt corporate and forgettable. This new 2026 version actually has some personality to it. It's sharp, it's dynamic, and it feels like it belongs on an NFL uniform.
 
 ## The Interior
 
