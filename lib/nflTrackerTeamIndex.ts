@@ -147,6 +147,7 @@ const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["vikings", /winter warrior/, "vikings-white-alternate.jpg"],
   ["patriots", /pat patriot/, "patriots-red-throwback.jpg"],
   ["saints", /white alt/, "saints-white-alternate.jpg"],
+  ["buccaneers", /white 19?76/, "buccaneers-white-76.jpg"],
 ];
 
 const JERSEY_DIR = path.join(process.cwd(), "public/images/posts/nfl-tracker-jerseys");

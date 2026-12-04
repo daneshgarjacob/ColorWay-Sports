@@ -38,7 +38,7 @@ Kansas City is **expected** in its road set, the **red helmet, white jersey and 
 
 Gold against white and red under the lights is the right stage for the best jersey the Rams own, and Kansas City's red helmet and pants give it more to play off than the Giants' plain road set did in September. Our matchup grade: **B+**. Every detail is in [Chiefs vs. Rams on Thursday Night Football](/stories/chiefs-rams-thursday-night-football-uniforms-2026), and both gold uniforms are side by side in [Rams and Chargers gold uniforms, Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026). See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) and the [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026).
 
-### Los Angeles Chargers At Tampa Bay Buccaneers: Gold Against The Creamsicle Throwback
+### Los Angeles Chargers At Tampa Bay Buccaneers: Gold Against The White Creamsicle Throwback
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2079937006428410342"></a></blockquote>
