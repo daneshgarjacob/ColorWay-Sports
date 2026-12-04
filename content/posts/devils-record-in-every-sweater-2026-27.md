@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-03"
 updatedDate: "2026-12-03"
-excerpt: "The New Jersey Devils are 13-2-0 in their red home sweater through December 2 and have won 11 straight in it, the longest win streak in any one sweater in the NHL this season. In the white road sweater they are 5-5-0, and in the black Hometown Remix 2-1-0. Every Devils game by sweater from our own log, and when red is back."
+excerpt: "The New Jersey Devils are 13-2-0 in their red home sweater through December 3 and have won 11 straight in it, the longest win streak in any one sweater in the NHL this season. In the white road sweater they are 6-5-0, and in the black Hometown Remix 2-1-0. Every Devils game by sweater from our own log, and when red is back."
 gradient: "linear-gradient(135deg, #CE1126 0%, #CE1126 55%, #000000 130%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -14,35 +14,35 @@ league: "nhl"
 teams: ["new-jersey-devils"]
 ---
 
-**The New Jersey Devils have won 11 straight games in their red home sweater.** They are **13-2-0** in red this season, an .867 points percentage, and they have outscored opponents **60-33** in it. The 11-game run is the longest win streak in any single sweater in the NHL this season, and the 13 wins are tied for the most by any sweater, with Minnesota's white.
+**The New Jersey Devils have won 11 straight games in their red home sweater.** They are **13-2-0** in red this season, an .867 points percentage, and they have outscored opponents **60-33** in it. The 11-game run is the longest win streak in any single sweater in the NHL this season, and the 13 wins are second only to Minnesota's white road sweater, which has 14.
 
-In white the story is different. The Devils are **5-5-0** in the white road sweater and have been outscored 43-37. In the black Hometown Remix they are **2-1-0**. They are **20-8-0** overall, and one of two NHL teams, with Washington, that has not lost a game in overtime or a shootout.
+In white the story is different. The Devils are **6-5-0** in the white road sweater and have been outscored 44-42, even after a 5-1 win at Ottawa on Thursday. In the black Hometown Remix they are **2-1-0**. They are **21-8-0** overall, and one of two NHL teams, with Washington, that has not lost a game in overtime or a shootout.
 
-These records come from our own log. ColorWay Sports records the sweater the Devils wear in every game, checks it against game photos, and pairs it with the final score. NHL records are wins, regulation losses and overtime or shootout losses. Every number below runs through December 2, ending with the 5-2 win over San Jose on Tuesday, December 1, in red. **The Devils play tonight, Thursday, December 3, at Ottawa**, expected in white, and that game is not counted here.
+These records come from our own log. ColorWay Sports records the sweater the Devils wear in every game, checks it against game photos, and pairs it with the final score. NHL records are wins, regulation losses and overtime or shootout losses. Every number below runs through December 3, ending with the 5-1 win at Ottawa on Thursday, December 3, in white, confirmed from the TSN broadcast frames. The last red game was the 5-2 win over San Jose on Tuesday, December 1.
 
 ## Quick Answers
 
 - **Devils record in the red home sweater:** **13-2-0**, an .867 points percentage. 11-2-0 at home and 2-0-0 on the road.
 - **Win streak in red:** **11 straight**, from October 15 through December 1, the longest by any sweater in the NHL this season.
-- **Devils record in the white road sweater:** **5-5-0**, a .500 points percentage. All 10 games on the road.
+- **Devils record in the white road sweater:** **6-5-0**, a .545 points percentage. All 11 games on the road, with two straight wins.
 - **Devils record in the black Hometown Remix:** **2-1-0**, all at home, with two straight wins.
 - **Best sweater:** red, with 4.00 goals for and 2.20 against a game.
-- **Next in each sweater:** white tonight at Ottawa; red Wednesday, December 9 vs. the Red Wings; the black Remix Tuesday, December 15 vs. the Rangers.
+- **Next in each sweater:** white Saturday, December 5 at Pittsburgh; red Wednesday, December 9 vs. the Red Wings; the black Remix Tuesday, December 15 vs. the Rangers.
 
 ## The Devils' Record In Every Sweater
 
 | Sweater | Record | Points % | Home | Road | Goals for / game | Goals against / game | Goal diff |
 |---|---|---|---|---|---|---|---|
 | Red home | **13-2-0** | .867 | 11-2-0 | 2-0-0 | 4.00 | 2.20 | +27 |
-| White road | **5-5-0** | .500 | none | 5-5-0 | 3.70 | 4.30 | -6 |
+| White road | **6-5-0** | .545 | none | 6-5-0 | 3.82 | 4.00 | -2 |
 | Black Hometown Remix | **2-1-0** | .667 | 2-1-0 | none | 3.00 | 2.33 | +2 |
-| **All games** | **20-8-0** | .714 | 13-3-0 | 7-5-0 | 3.79 | 2.96 | +23 |
+| **All games** | **21-8-0** | .724 | 13-3-0 | 8-5-0 | 3.83 | 2.90 | +27 |
 
 The game-by-game list is on our [Devils uniform records page](/uniform-records/new-jersey-devils), and every NHL team is on our [NHL uniform records page](/uniform-records#nhl). For how the league has done in its new Remix sweaters, see our [Hometown Remix record story](/stories/nhl-hometown-remix-jerseys-record-2026-27).
 
 ## Red: 13-2-0 And 11 Straight Wins
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-home.jpg" alt="New Jersey Devils red home sweater with black shoulders and the NJ crest, 13-2-0 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Red &middot; 13-2-0</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-home.jpg" alt="New Jersey Devils red home sweater with black shoulders and the NJ crest, 13-2-0 in 2026-27 through December 3" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Red &middot; 13-2-0</figcaption></figure></div>
 
 The red sweater with black shoulders and the NJ crest is the Devils' standard home look. It lost two of its first five games, 5-3 to Utah on October 6 and 4-1 to Ottawa on October 12. It has not lost since.
 
@@ -72,7 +72,7 @@ A sweater does not win hockey games, and 13 of the 15 red games were at Prudenti
 
 ## Black Hometown Remix: 2-1-0
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-remix.jpg" alt="New Jersey Devils black Hometown Remix sweater with an enlarged red NJ, 2-1-0 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Black Remix &middot; 2-1-0</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-remix.jpg" alt="New Jersey Devils black Hometown Remix sweater with an enlarged red NJ, 2-1-0 in 2026-27 through December 3" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">Black Remix &middot; 2-1-0</figcaption></figure></div>
 
 The black Remix, with an enlarged red NJ and angled red sleeve stripes, [debuted November 18](/stories/devils-hometown-remix-jersey-debut-canadiens-2026) in a 3-2 loss to Montreal. It has won both games since, on back-to-back nights: 5-3 over Calgary on November 27 and 2-1 over Winnipeg on November 28. It is back December 15 against the Rangers, the fourth of its 10 dates.
 
@@ -82,11 +82,11 @@ The black Remix, with an enlarged red NJ and angled red sleeve stripes, [debuted
 | Nov. 27 | Flames | Home | 5-3 | W |
 | Nov. 28 | Jets | Home | 2-1 | W |
 
-## White: 5-5-0 On The Road
+## White: 6-5-0 On The Road
 
-<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-road.jpg" alt="New Jersey Devils white road sweater with black shoulders and the NJ crest, 5-5-0 in 2026-27 through December 2" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 5-5-0</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:220px;margin:1em auto 0.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nhl-daily-tracker/devils-road.jpg" alt="New Jersey Devils white road sweater with black shoulders and the NJ crest, 6-5-0 in 2026-27 through December 3" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#5b6474;">White &middot; 6-5-0</figcaption></figure></div>
 
-White has been a coin flip. It opened with the worst loss of the season, **6-0 at the Islanders on October 3**, and it was also the sweater for the 9-6 loss at St. Louis on November 21. Three of the five white wins went past regulation: 5-4 in overtime at Detroit and at the Islanders, and 3-2 in a shootout at Columbus on November 25, the last white game.
+White has been a coin flip. It opened with the worst loss of the season, **6-0 at the Islanders on October 3**, and it was also the sweater for the 9-6 loss at St. Louis on November 21. Three of the six white wins went past regulation: 5-4 in overtime at Detroit and at the Islanders, and 3-2 in a shootout at Columbus on November 25. The latest was the easiest: **5-1 at Ottawa on December 3**.
 
 The best white night was **7-4 at Washington on November 14**. Red beat the Capitals 5-2 at home two days earlier.
 
@@ -102,28 +102,29 @@ The best white night was **7-4 at Washington on November 14**. Red beat the Capi
 | Nov. 14 | Capitals | Road | 7-4 | W |
 | Nov. 21 | Blues | Road | 6-9 | L |
 | Nov. 25 | Blue Jackets | Road | 3-2 | W (SO) |
+| Dec. 3 | Senators | Road | 5-1 | W |
 
 ## When Is Red Back?
 
-Not for a week. The Devils start a three-game road trip tonight at Ottawa, then play Saturday at Pittsburgh and Monday at the Rangers, all expected in white. **Red is next on Wednesday, December 9 against Detroit**, the first chance to make it 12 straight.
+Not for a week. The Devils opened a three-game road trip with the 5-1 win at Ottawa on Thursday, in white, and play Saturday at Pittsburgh and Monday at the Rangers, both expected in white. **Red is next on Wednesday, December 9 against Detroit**, the first chance to make it 12 straight.
 
 | Sweater | Next game | Then | Games left |
 |---|---|---|---|
-| White road | Thu., Dec. 3 at Senators (tonight) | Dec. 5 at Penguins, Dec. 7 at Rangers | 30 |
+| White road | Sat., Dec. 5 at Penguins | Dec. 7 at Rangers, Dec. 12 at Bruins | 29 |
 | Red home | Wed., Dec. 9 vs. Red Wings | Dec. 19 vs. Bruins, Dec. 20 vs. Predators | 19 |
 | Black Hometown Remix | Tue., Dec. 15 vs. Rangers | Dec. 17 vs. Maple Leafs, Jan. 16 vs. Islanders | 7 |
 
-Games left count every game from December 3 on. Upcoming sweaters are expected, from the usual home and road pattern and the team's Remix dates, and can change. Every date for every sweater is on the [Devils uniform schedule](/stories/devils-uniform-schedule-2026-27).
+Games left count every game from December 4 on. Upcoming sweaters are expected, from the usual home and road pattern and the team's Remix dates, and can change. Every date for every sweater is on the [Devils uniform schedule](/stories/devils-uniform-schedule-2026-27).
 
 ## How We Count
 
-Every game is logged in our [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27). We record the sweater the Devils actually wore, confirm it from game photos, and pair it with the final score, checked against ESPN's box scores. NHL records are wins, regulation losses and overtime or shootout losses. Points percentage is points earned (2 for a win, 1 for an overtime or shootout loss) divided by points possible. League comparisons use every team's sweaters in the same log. Records run through December 2, 2026; tonight's game at Ottawa is not included.
+Every game is logged in our [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27). We record the sweater the Devils actually wore, confirm it from game photos, and pair it with the final score, checked against ESPN's box scores. NHL records are wins, regulation losses and overtime or shootout losses. Points percentage is points earned (2 for a win, 1 for an overtime or shootout loss) divided by points possible. League comparisons use every team's sweaters in the same log. Records run through December 3, 2026, including the 5-1 win at Ottawa.
 
 ## Frequently Asked Questions
 
 **What is the Devils' record in their red jerseys?**
 
-13-2-0 in the red home sweater through December 2, 2026: 11-2-0 at home and 2-0-0 on the road, with 4.00 goals for and 2.20 against a game.
+13-2-0 in the red home sweater through December 3, 2026: 11-2-0 at home and 2-0-0 on the road, with 4.00 goals for and 2.20 against a game.
 
 **How many straight games have the Devils won in red?**
 
@@ -139,7 +140,7 @@ Wednesday, December 9 against the Detroit Red Wings at Prudential Center, then D
 
 **What is the Devils' record in their white jerseys?**
 
-5-5-0 in the white road sweater, all on the road. Three of the five wins came in overtime or a shootout.
+6-5-0 in the white road sweater, all on the road, after a 5-1 win at Ottawa on December 3. Three of the six wins came in overtime or a shootout.
 
 **What is the Devils' record in the Hometown Remix jersey?**
 
@@ -147,11 +148,11 @@ Wednesday, December 9 against the Detroit Red Wings at Prudential Center, then D
 
 **What is the Devils' record this season?**
 
-20-8-0 through December 2, a .714 points percentage: 13-3-0 at home and 7-5-0 on the road.
+21-8-0 through December 3, a .724 points percentage: 13-3-0 at home and 8-5-0 on the road.
 
-**What do the Devils wear tonight at Ottawa?**
+**What did the Devils wear at Ottawa?**
 
-They are expected in the white road sweater, with the Senators at home.
+The white road sweater, with the Senators in their black home sweater, on Thursday, December 3. New Jersey won 5-1.
 
 **Does the red jersey make the Devils win?**
 
@@ -172,4 +173,4 @@ From ColorWay Sports' own NHL uniform log: the sweater the Devils wore in every 
 - [Hurricanes record in every sweater](/stories/hurricanes-record-in-every-sweater-2026-27)
 - [The 2026-27 NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27)
 
-*Sources: ColorWay Sports NHL game-by-game uniform log, regular season through December 2, 2026, confirmed from game photos and paired with ESPN final scores; Devils schedule from ESPN; Hometown Remix dates from the Devils. ColorWay Sports is an independent design site and is not affiliated with the Devils or the NHL.*
+*Sources: ColorWay Sports NHL game-by-game uniform log, regular season through December 3, 2026, confirmed from game photos and paired with ESPN final scores; Devils schedule from ESPN; Hometown Remix dates from the Devils. ColorWay Sports is an independent design site and is not affiliated with the Devils or the NHL.*

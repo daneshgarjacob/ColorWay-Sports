@@ -4535,6 +4535,48 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Raptors black Statement; Spurs white Association; https://www.espn.com/nba/game/_/gameId/401910088)"
+    },
+    "2026-12-03 CLE@CHI": {
+      "score": {
+        "away": 116,
+        "home": 104
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Cavaliers black Statement; Bulls white Association; https://www.espn.com/nba/game/_/gameId/401910087)"
+    },
+    "2026-12-03 UTA@POR": {
+      "score": {
+        "away": 109,
+        "home": 118
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Jazz black Statement with purple side panels; Trail Blazers white Association; https://www.espn.com/nba/game/_/gameId/401910089)"
+    },
+    "2026-12-03 WAS@MIA": {
+      "score": {
+        "away": 121,
+        "home": 125
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Wizards navy District Statement; Heat white Association; https://www.espn.com/nba/game/_/gameId/401910086)"
     }
   }
 }

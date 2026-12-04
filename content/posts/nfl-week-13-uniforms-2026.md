@@ -13,7 +13,7 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 13 of the 2026 NFL season runs from Thursday, December 3 to Monday, December 7: 14 games, with the Ravens, Colts, Jets and Raiders on bye. It is a loaded week for alternates. **Both Los Angeles teams wear gold**: the Rams confirmed the gold Classic Sol throwback for Thursday night against the Chiefs with a game-week video on Monday, and the Chargers take their gold Charger Power jersey to Tampa Bay, where the Buccaneers wear the white **creamsicle throwback**. The Patriots wear their Storm Blue **Nor'easter** Rivalries uniform against the Bills, the Falcons bring back the **1966 throwback** against Detroit, the Giants wear **Legacy Blue** against San Francisco, and the Seahawks confirmed their **royal blue throwback** for Monday night against Dallas.
+Week 13 of the 2026 NFL season runs from Thursday, December 3 to Monday, December 7: 14 games, with the Ravens, Colts, Jets and Raiders on bye. It is a loaded week for alternates. **Both Los Angeles teams wear gold**: the Rams wore the gold Classic Sol throwback on Thursday night and lost 17-10 to the Chiefs, and the Chargers take their gold Charger Power jersey to Tampa Bay, where the Buccaneers wear the white **creamsicle throwback**. The Patriots wear their Storm Blue **Nor'easter** Rivalries uniform against the Bills, the Falcons bring back the **1966 throwback** against Detroit, the Giants wear **Legacy Blue** against San Francisco, and the Seahawks confirmed their **royal blue throwback** for Monday night against Dallas.
 
 **Update, Wednesday, December 2:** the Steelers **confirmed the 1933 throwback and gold helmet** for Sunday night against Houston (the game we had projected for it), the Seahawks confirmed the royal blue throwback for Monday night, the Bengals posted white over black pants for Cleveland, and the Bears posted their white throwback, which USA Today's Bears Wire reports is for the Jaguars game. Every change is marked below. All four of our projections for these games held.
 
@@ -23,18 +23,18 @@ Below is every Week 13 look we know, special ones first and then the rest of the
 
 ## The Week 13 Alternates And Throwbacks
 
-### Kansas City Chiefs At Los Angeles Rams: Classic Sol On Thursday Night
+### Kansas City Chiefs At Los Angeles Rams: Classic Sol On Thursday Night (Final: Chiefs 17, Rams 10)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2127447576165453945"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rams' Classic Sol video for the Chiefs game, November 30, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
-**Thursday, 8:15 p.m. ET, Prime Video.** The Rams set two dates for the gold **Classic Sol** throwback in August, and this is the second and last. On Monday, November 30, the team confirmed it with a video that opens on the "World Champions 1951 Rams" banner and shows players in the gold jersey: the **royal helmet with the yellow horns, a gold jersey and white pants with stripes**. The Rams wore it once before, a 28-6 win over the Giants in Week 2.
+**Thursday, 8:15 p.m. ET, Prime Video. Final: Chiefs 17, Rams 10.** The Rams set two dates for the gold **Classic Sol** throwback in August, and this is the second and last. On Monday, November 30, the team confirmed it with a video that opens on the "World Champions 1951 Rams" banner and shows players in the gold jersey: the **royal helmet with the yellow horns, a gold jersey and white pants with stripes**. The Rams wore it once before, a 28-6 win over the Giants in Week 2, and wore exactly that look on Thursday, as ESPN's game photos show.
 
-Kansas City is **expected** in its road set, the **red helmet, white jersey and red pants**. The Chiefs have paired the white jersey with red pants in four road games and with white pants once, at Seattle in Week 7.
+Kansas City wore its road set, the **red helmet, white jersey and red pants**, confirmed from ESPN's game photos. The Chiefs have now paired the white jersey with red pants in five road games, 3-2 in that look, and with white pants once, at Seattle in Week 7. Kenneth Walker III's fourth-quarter touchdown run and Travis Kelce's two-point catch won it for Kansas City, 17-10.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chiefs-white-road.jpg" alt="Kansas City Chiefs white road jersey, expected at the Rams on Thursday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chiefs &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg" alt="Los Angeles Rams gold Classic Sol throwback jersey, confirmed against the Chiefs on Thursday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chiefs-white-road.jpg" alt="Kansas City Chiefs white road jersey, worn with red pants at the Rams on Thursday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chiefs &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg" alt="Los Angeles Rams gold Classic Sol throwback jersey, worn against the Chiefs on Thursday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Worn</figcaption></figure></div>
 
 Gold against white and red under the lights is the right stage for the best jersey the Rams own, and Kansas City's red helmet and pants give it more to play off than the Giants' plain road set did in September. Our matchup grade: **B+**. Every detail is in [Chiefs vs. Rams on Thursday Night Football](/stories/chiefs-rams-thursday-night-football-uniforms-2026), and both gold uniforms are side by side in [Rams and Chargers gold uniforms, Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026). See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) and the [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026).
 
@@ -135,7 +135,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ## The Prime-Time Games
 
-- **Thursday, 8:15 p.m. ET, Prime Video:** Chiefs at Rams, white against the gold Classic Sol throwback. Rams confirmed, Chiefs expected.
+- **Thursday, 8:15 p.m. ET, Prime Video:** Chiefs at Rams, white against the gold Classic Sol throwback. Both worn as listed. Final: Chiefs 17, Rams 10.
 - **Sunday, 8:20 p.m. ET, NBC:** Texans at Steelers, all white against the 1933 throwback and gold helmet. Both confirmed.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Cowboys at Seahawks, white against the royal blue throwback. Seahawks confirmed, Cowboys scheduled.
 
@@ -233,7 +233,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ### Thursday, December 3
 
-- **Kansas City Chiefs at Los Angeles Rams**, 8:15 p.m. ET, Prime Video. Chiefs: red helmet, white jersey, red pants (expected). Rams: Classic Sol, royal helmet with yellow horns, gold jersey, white pants (confirmed). Matchup grade: B+.
+- **Kansas City Chiefs at Los Angeles Rams**, 8:15 p.m. ET, Prime Video. Chiefs: red helmet, white jersey, red pants (worn). Rams: Classic Sol, royal helmet with yellow horns, gold jersey, white pants (worn). Matchup grade: B+. Final: Chiefs 17, Rams 10, both looks confirmed from ESPN's game photos.
 
 ### Sunday, December 6
 
@@ -270,15 +270,15 @@ Every unbeaten and winless uniform on the field this week, from the Dolphins' 0-
 
 **What uniforms are NFL teams wearing in Week 13 of 2026?**
 
-The Rams wear the gold Classic Sol throwback against the Chiefs on Thursday night. On Sunday the Chargers wear gold Charger Power at Tampa Bay while the Buccaneers wear their white creamsicle throwback, the Patriots wear the Nor'easter Rivalries uniform against Buffalo, the Falcons wear the 1966 throwback against Detroit and the Giants wear Legacy Blue against San Francisco. On Sunday night the Steelers wear the 1933 throwback with the gold helmet against Houston, and on Monday night the Seahawks wear their royal blue throwback against Dallas. Most other teams wear their standard sets, home in color and visitors in white.
+The Rams wore the gold Classic Sol throwback and lost 17-10 to the Chiefs on Thursday night. On Sunday the Chargers wear gold Charger Power at Tampa Bay while the Buccaneers wear their white creamsicle throwback, the Patriots wear the Nor'easter Rivalries uniform against Buffalo, the Falcons wear the 1966 throwback against Detroit and the Giants wear Legacy Blue against San Francisco. On Sunday night the Steelers wear the 1933 throwback with the gold helmet against Houston, and on Monday night the Seahawks wear their royal blue throwback against Dallas. Most other teams wear their standard sets, home in color and visitors in white.
 
 **Are the Rams and Chargers both wearing gold this week?**
 
-Yes. The Rams wear the gold Classic Sol throwback against the Chiefs on Thursday, December 3, and the Chargers wear the gold Charger Power jersey with white pants at Tampa Bay on Sunday, December 6. Both are in our [Rams and Chargers gold uniforms story](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
+Yes. The Rams wore the gold Classic Sol throwback against the Chiefs on Thursday, December 3, and the Chargers wear the gold Charger Power jersey with white pants at Tampa Bay on Sunday, December 6. Both are in our [Rams and Chargers gold uniforms story](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
 
-**What are the Rams wearing against the Chiefs?**
+**What did the Rams wear against the Chiefs?**
 
-The Classic Sol throwback: royal helmet with the yellow horns, gold jersey and white pants with stripes. The Rams confirmed it with a game-week video on November 30. Kansas City is expected in the red helmet, white jersey and red pants.
+The Classic Sol throwback: royal helmet with the yellow horns, gold jersey and white pants with stripes. The Rams confirmed it with a game-week video on November 30 and wore it on Thursday night. Kansas City wore the red helmet, white jersey and red pants and won 17-10.
 
 **Are the Buccaneers wearing creamsicle uniforms against the Chargers?**
 

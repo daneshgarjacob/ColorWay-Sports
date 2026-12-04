@@ -2,8 +2,8 @@
 title: "Timberwolves Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The Timberwolves uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The Timberwolves uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #0C2340 0%, #236192 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,18 +14,18 @@ teams: ["minnesota-timberwolves"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The Timberwolves wore the white Association Edition jersey in their last game, a 113-104 win at the Trail Blazers on Tuesday, December 1. Next is Sunday, December 6 at home against the Clippers, in the black Statement Edition jersey, with the Clippers in the red Statement Edition jersey with Los Angeles script. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The Timberwolves wore the white Association Edition jersey in their last game, a 124-122 win at the Clippers on Wednesday, December 2. Next is Sunday, December 6 at home against the Clippers, in the black Statement Edition jersey, with the Clippers in the red Statement Edition jersey with Los Angeles script. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 22 games played, 16-6. They have worn the Association Edition nine times, the Icon Edition eight times and the Statement Edition five times, every game as scheduled. For the full season the Association Edition is scheduled most, 30 games. The next special night is **Wednesday, January 20 vs the Rockets**: the white City Edition jersey with pink Wolves script, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
+**Season so far:** 23 games played, 17-6. They have worn the Association Edition ten times, the Icon Edition eight times and the Statement Edition five times, every game as scheduled. For the full season the Association Edition is scheduled most, 30 games. The next special night is **Wednesday, January 20 vs the Rockets**: the white City Edition jersey with pink Wolves script, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
 ## How Many Times the Timberwolves Wear Each Jersey in 2026-27
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
-  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">30</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 21 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
+  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">30</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 21 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">17 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 5 so far</div></div>
   <div style="background: #1F4FA3; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">17</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 8 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">11</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">4 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
@@ -75,7 +75,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 <!-- nba-uniform-counts:faq:start -->
 **What jersey do the Minnesota Timberwolves wear the most in 2026-27?**
 
-The Association Edition, scheduled for 30 of 82 games with a posted call (9 home, 21 road), and worn nine times so far. Then it goes Statement Edition 24, Icon Edition 17, City Edition 11.
+The Association Edition, scheduled for 30 of 82 games with a posted call (9 home, 21 road), and worn ten times so far. Then it goes Statement Edition 24, Icon Edition 17, City Edition 11.
 
 **When do the Minnesota Timberwolves wear their City Edition jersey?**
 
@@ -100,10 +100,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Minnesota Timberwolves wore last game?**
 
-Right here. Last game, a 113-104 win at the Trail Blazers on December 1, the Timberwolves wore the white Association Edition jersey. This page is the Timberwolves uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 124-122 win at the Clippers on December 2, the Timberwolves wore the white Association Edition jersey. This page is the Timberwolves uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Timberwolves are 16-6 through 22 games, and the Association Edition has been on the floor most, nine times. For the full season it is an Association Edition year first, 30 games, with 24 Statement Edition, 17 Icon Edition and 11 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Timberwolves are 17-6 through 23 games, and the Association Edition has been on the floor most, ten times. For the full season it is an Association Edition year first, 30 games, with 24 Statement Edition, 17 Icon Edition and 11 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

@@ -2,8 +2,8 @@
 title: "Mavericks Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The Mavericks uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The Mavericks uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #00538C 0%, #002B5E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["dallas-mavericks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The Mavericks wore the royal blue Icon Edition jersey in their last game, a 104-96 loss to the Magic on Wednesday, December 2. Next is Friday, December 4 at home against the Spurs in the NBA Cup quarterfinal, in the navy Statement Edition jersey with MAVS, with the Spurs in the white Association Edition jersey. This page has every jersey in the Mavericks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The Mavericks wore the royal blue Icon Edition jersey in their last game, a 104-96 loss to the Magic on Wednesday, December 2. Next is Friday, December 4 at home against the Spurs in the NBA Cup quarterfinal, in the navy Statement Edition jersey with MAVS, with the Spurs in the white Association Edition jersey. This page has every jersey in the Mavericks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

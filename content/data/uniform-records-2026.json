@@ -1,13 +1,13 @@
 {
  "league": "nfl",
  "season": 2026,
- "throughWeek": 12,
- "built": "2026-12-03",
+ "throughWeek": 13,
+ "built": "2026-12-04",
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 179,
-  "teamGamesCounted": 358,
+  "gamesPlayed": 180,
+  "teamGamesCounted": 360,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -3515,9 +3515,9 @@
    "key": "chiefs",
    "name": "Kansas City Chiefs",
    "nickname": "Chiefs",
-   "gamesPlayed": 11,
-   "gamesCounted": 11,
-   "w": 8,
+   "gamesPlayed": 12,
+   "gamesCounted": 12,
+   "w": 9,
    "l": 3,
    "t": 0,
    "missing": [],
@@ -3614,7 +3614,7 @@
       "#E31837"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/chiefs-white-road.jpg",
-     "w": 2,
+     "w": 3,
      "l": 2,
      "t": 0,
      "games": [
@@ -3656,6 +3656,16 @@
        "teamScore": 10,
        "oppScore": 13,
        "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 13,
+       "date": "2026-12-03",
+       "opponent": "Los Angeles Rams",
+       "home": false,
+       "teamScore": 17,
+       "oppScore": 10,
+       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -4122,10 +4132,10 @@
    "key": "rams",
    "name": "Los Angeles Rams",
    "nickname": "Rams",
-   "gamesPlayed": 11,
-   "gamesCounted": 11,
+   "gamesPlayed": 12,
+   "gamesCounted": 12,
    "w": 7,
-   "l": 4,
+   "l": 5,
    "t": 0,
    "missing": [],
    "combos": [
@@ -4238,6 +4248,45 @@
      ]
     },
     {
+     "id": "gold-royal-white",
+     "helmet": "Royal",
+     "jersey": "Gold",
+     "jerseyName": "Gold",
+     "jerseyKey": "rams-classic-sol",
+     "pants": "White",
+     "hexes": [
+      "#003594",
+      "#FFD100",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 2,
+       "date": "2026-09-21",
+       "opponent": "New York Giants",
+       "home": true,
+       "teamScore": 28,
+       "oppScore": 6,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 13,
+       "date": "2026-12-03",
+       "opponent": "Kansas City Chiefs",
+       "home": true,
+       "teamScore": 10,
+       "oppScore": 17,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "white-royal-white",
      "helmet": "Royal",
      "jersey": "White",
@@ -4270,35 +4319,6 @@
        "opponent": "Arizona Cardinals",
        "home": false,
        "teamScore": 34,
-       "oppScore": 6,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "gold-royal-white",
-     "helmet": "Royal",
-     "jersey": "Gold",
-     "jerseyName": "Gold",
-     "jerseyKey": "rams-classic-sol",
-     "pants": "White",
-     "hexes": [
-      "#003594",
-      "#FFD100",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg",
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "games": [
-      {
-       "week": 2,
-       "date": "2026-09-21",
-       "opponent": "New York Giants",
-       "home": true,
-       "teamScore": 28,
        "oppScore": 6,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"

@@ -2,8 +2,8 @@
 title: "76ers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The 76ers uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The 76ers uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["philadelphia-76ers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The 76ers wore the royal blue Icon Edition jersey in their last game, a 119-103 win over the Nuggets on Wednesday, December 2. Next is Friday, December 4 at the Hawks in the NBA Cup quarterfinal, in the white Association Edition jersey, with the Hawks in the black Statement Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The 76ers wore the royal blue Icon Edition jersey in their last game, a 119-103 win over the Nuggets on Wednesday, December 2. Next is Friday, December 4 at the Hawks in the NBA Cup quarterfinal, in the white Association Edition jersey, with the Hawks in the black Statement Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

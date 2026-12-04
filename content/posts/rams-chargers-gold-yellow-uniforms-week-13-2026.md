@@ -3,7 +3,7 @@ title: "Rams And Chargers Gold Uniforms: Both Los Angeles Teams Wear Yellow In W
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-30"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-03"
 excerpt: "Both Los Angeles NFL teams wear gold in Week 13 of 2026: the Rams in the Classic Sol throwback against the Chiefs on Thursday, December 3, and the Chargers in the Charger Power jersey at Tampa Bay on Sunday, December 6. Each uniform by color, each team's record in it and the history of both gold jerseys."
 gradient: "linear-gradient(135deg, #FFD100 0%, #FFC20E 45%, #003594 100%)"
 cardStyle: words
@@ -43,7 +43,7 @@ The Rams set both Classic Sol dates in August, and this is the second and last o
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Classic Sol against the Giants on September 21, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
-The Chiefs are expected in their road set: red helmet, white jersey and red pants. That puts a gold jersey against a white jersey under the lights. Every detail, including Kansas City's pants question, is in our [Chiefs vs. Rams Thursday Night Football uniform story](/stories/chiefs-rams-thursday-night-football-uniforms-2026).
+The Chiefs wore their road set: red helmet, white jersey and red pants, a gold jersey against a white jersey under the lights. Kansas City won 17-10. Every detail is in our [Chiefs vs. Rams Thursday Night Football uniform story](/stories/chiefs-rams-thursday-night-football-uniforms-2026).
 
 ## The Chargers: Charger Power At Tampa Bay (Scheduled)
 
@@ -136,9 +136,9 @@ Once: Week 13 at Tampa Bay. The Chargers' other alternate, the all-navy Super Ch
 
 Because Tampa Bay is wearing white at home. The home team picks first, and the Buccaneers chose their white 1976 creamsicle throwback for this game, which leaves the visitors free to wear a colored jersey.
 
-**What are the Chiefs wearing at the Rams?**
+**What did the Chiefs wear at the Rams?**
 
-Kansas City is expected in its road set: red helmet, white jersey and red pants. We will update our [Chiefs vs. Rams story](/stories/chiefs-rams-thursday-night-football-uniforms-2026) when the Chiefs post.
+Kansas City wore its road set: red helmet, white jersey and red pants, and won 17-10. Both looks are in our [Chiefs vs. Rams story](/stories/chiefs-rams-thursday-night-football-uniforms-2026).
 
 **What are the Buccaneers wearing against the Chargers?**
 

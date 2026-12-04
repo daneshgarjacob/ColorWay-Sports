@@ -2,8 +2,8 @@
 title: "Warriors Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The Warriors uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The Warriors uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #1D428A 0%, #FFC72C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["golden-state-warriors"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The Warriors wore the black Specter Edition jersey with blue side panel in their last game, a 114-110 loss to the Jazz on Tuesday, December 1. Next is Monday, December 7 at the Pelicans, in the royal blue Icon Edition jersey, with the Pelicans in the red Crescent City Statement Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The Warriors wore the black Specter Edition jersey with blue side panel in their last game, a 114-110 loss to the Jazz on Tuesday, December 1. Next is Monday, December 7 at the Pelicans, in the royal blue Icon Edition jersey, with the Pelicans in the red Crescent City Statement Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

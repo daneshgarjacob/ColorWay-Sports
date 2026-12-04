@@ -2,8 +2,8 @@
 title: "Lakers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The Lakers uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The Lakers uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #552583 0%, #FDB927 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["los-angeles-lakers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The Lakers wore the gold Icon Edition jersey in their last game, a 129-123 win at the Pelicans on Wednesday, December 2. Next is Sunday, December 6 at the Thunder, in the white Association Edition jersey, with the Thunder in the orange Statement Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The Lakers wore the gold Icon Edition jersey in their last game, a 129-123 win at the Pelicans on Wednesday, December 2. Next is Sunday, December 6 at the Thunder, in the white Association Edition jersey, with the Thunder in the orange Statement Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

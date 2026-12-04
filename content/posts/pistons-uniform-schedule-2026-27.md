@@ -2,8 +2,8 @@
 title: "Pistons Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
-excerpt: "The Pistons uniform schedule for 2026-27, updated December 3: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-04"
+excerpt: "The Pistons uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D42BA 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["detroit-pistons"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 3.** The Pistons wore the royal blue Icon Edition jersey in their last game, a 97-89 win over the Grizzlies on Wednesday, December 2. Next is Saturday, December 5 at home against the Celtics in the NBA Cup quarterfinal, in the black Statement Edition jersey with DET, with the Celtics in the white Association Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 4.** The Pistons wore the royal blue Icon Edition jersey in their last game, a 97-89 win over the Grizzlies on Wednesday, December 2. Next is Saturday, December 5 at home against the Celtics in the NBA Cup quarterfinal, in the black Statement Edition jersey with DET, with the Celtics in the white Association Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

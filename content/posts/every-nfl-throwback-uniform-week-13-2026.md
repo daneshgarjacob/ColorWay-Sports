@@ -49,13 +49,13 @@ This page lists the looks; it does not rank them. Every game in the week, includ
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rams' Classic Sol video for the Chiefs game, November 30, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
-**Chiefs at Rams, Thursday, December 3, 8:15 p.m. ET, Prime Video, SoFi Stadium. Confirmed.**
+**Chiefs at Rams, Thursday, December 3, 8:15 p.m. ET, Prime Video, SoFi Stadium. Worn. Final: Chiefs 17, Rams 10.**
 
 - **The uniform:** the **royal helmet with the yellow horns, a gold jersey and white pants with stripes**.
 - **What it copies:** Classic Sol honors the **1951 World Champions Rams**. The team's game-week video on November 30 opens on the "World Champions 1951 Rams" banner. When the Rams first wore it this season, it was the first gold jersey the team had worn since the all-yellow Color Rush uniform in 2019.
 - **How often:** the Rams set two dates for it in August, and Thursday night is the second and last.
-- **Record in it this season, going into Thursday:** **1-0**, a 28-6 win over the Giants in Week 2.
-- **The other side:** Kansas City is **expected** in the red helmet, white jersey and red pants.
+- **Record in it this season:** **1-1**, a 28-6 win over the Giants in Week 2 and the 17-10 loss to Kansas City on Thursday.
+- **The other side:** Kansas City wore the red helmet, white jersey and red pants, confirmed from ESPN's game photos.
 - **Our grade:** the matchup gets a **B+**.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg" alt="Los Angeles Rams gold Classic Sol throwback jersey honoring the 1951 champions, confirmed against the Chiefs on Thursday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Classic Sol &middot; Confirmed</figcaption></figure></div>

@@ -1473,17 +1473,17 @@
     "date": "2026-12-03",
     "matchup": "vs. Kansas City Chiefs, 8:15 p.m. ET on Prime Video (Thursday Night Football)",
     "status": "Confirmed",
-    "note": "Confirmed by the Rams on November 30 with a game-week video of players in the gold jersey and royal helmet, and on the Rams' published 2026 uniform schedule. Kansas City is expected in its red helmet, white jersey and red pants."
+    "note": "Worn as announced, confirmed from ESPN's game photos: the royal helmet with the yellow horns, the gold Classic Sol jersey with royal numbers and white pants with stripes. Kansas City wore its red helmet, white jersey and red pants. Final: Chiefs 17, Rams 10."
    },
    "why": "Gold against white under the lights on a Thursday night. It is the second and last time the Rams wear the gold this season.",
    "whyPlaceholder": true,
-   "story": "The Rams wear the Classic Sol throwback against the Chiefs on Thursday Night Football at SoFi Stadium: the royal blue helmet with yellow horns, a gold jersey with royal blue numbers and royal sleeve stripes, and white pants with stripes. It honors the 1951 World Champion Rams. It is the second and last Classic Sol game of 2026, after a 28-6 win over the Giants in Week 2, the first gold jersey the Rams had worn since the all-yellow Color Rush uniform in 2019. Kansas City is expected in white. Our matchup grade: B+.",
+   "story": "The Rams wore the Classic Sol throwback against the Chiefs on Thursday Night Football at SoFi Stadium: the royal blue helmet with yellow horns, a gold jersey with royal blue numbers and royal sleeve stripes, and white pants with stripes. It honors the 1951 World Champion Rams. It was the second and last Classic Sol game of 2026, after a 28-6 win over the Giants in Week 2. Kansas City wore white over red pants and won 17-10 on Kenneth Walker III's fourth-quarter touchdown run, so the gold finishes the year 1-1. Our matchup grade: B+.",
    "scheduleSlug": "rams-uniform-schedule-2026",
    "scheduleLabel": "Rams 2026 uniform schedule",
    "related": [
     {
      "slug": "chiefs-rams-thursday-night-football-uniforms-2026",
-     "label": "Chiefs vs. Rams: what both teams wear Thursday"
+     "label": "Chiefs vs. Rams: what both teams wore Thursday"
     },
     {
      "slug": "rams-jerseys-2026-ranked",
@@ -1491,7 +1491,44 @@
     }
    ],
    "shopQuery": "Los Angeles Rams Classic Sol jersey",
-   "_editorNote": "DRAFT for Thu 12/3, needs Jake's OK. 'why' is a placeholder in our voice; Jake to replace. colorwayGrade B- is the Classic Sol grade from our Rams jersey ranking (rams-jerseys-2026-ranked); remove it if Jake wants to grade fresh. The B+ in the story is Jake's Chiefs at Rams matchup grade (Week 13 guide). Image is the Rams' own schedule graphic already on the site (rams-uniform-schedule-2026, credit Los Angeles Rams). Tweet 2127447576165453945 verified via syndication: @RamsNFL, Nov 30 2026, video. Alternate tweet with game photos: x.com/RamsNFL/status/2102226713749201156 (Week 2 vs Giants, 4 photos). Flip worn.note to the game result Thursday night after checking ESPN photos; the Chiefs' side is expected, not confirmed."
+   "_editorNote": "DRAFT for Thu 12/3, needs Jake's OK. 'why' is a placeholder in our voice; Jake to replace. colorwayGrade B- is the Classic Sol grade from our Rams jersey ranking (rams-jerseys-2026-ranked); remove it if Jake wants to grade fresh. The B+ in the story is Jake's Chiefs at Rams matchup grade (Week 13 guide). Image is the Rams' own schedule graphic already on the site (rams-uniform-schedule-2026, credit Los Angeles Rams). Tweet 2127447576165453945 verified via syndication: @RamsNFL, Nov 30 2026, video. Alternate tweet with game photos: x.com/RamsNFL/status/2102226713749201156 (Week 2 vs Giants, 4 photos). worn.note and story flipped to the final Thursday night (12/3) after checking ESPN's game photos; both teams' looks confirmed."
+  },
+  "2026-12-04": {
+   "team": "Dallas Mavericks",
+   "teamShort": "Mavericks",
+   "league": "NBA",
+   "season": "2026-27",
+   "edition": "Statement Edition (NBA Cup quarterfinal, home)",
+   "jerseyName": "Statement Edition (Navy, MAVS Across the Chest)",
+   "image": "/images/posts/nba-daily-tracker/mavericks-statement.jpg",
+   "imageAlt": "Dallas Mavericks navy Statement Edition jersey with MAVS across the chest",
+   "imagePosition": "center 40%",
+   "credit": {
+    "text": "Product image"
+   },
+   "worn": {
+    "date": "2026-12-04",
+    "matchup": "vs. San Antonio Spurs, 9:30 p.m. ET on Prime Video (NBA Cup West quarterfinal)",
+    "status": "Announced",
+    "note": "On the NBA's official game-by-game uniform schedule: the Mavericks' navy Statement at home, with the Spurs in their white Association jersey. Flip to Confirmed after the game from ESPN's photos."
+   },
+   "why": "The one jersey this Mavericks team keeps winning in: 6-1 in navy, 6-8 in everything else, and Friday it gets a knockout game.",
+   "whyPlaceholder": true,
+   "story": "The Mavericks wear their navy Statement jersey, MAVS across the chest, at home against the Spurs in the NBA Cup West quarterfinal at American Airlines Center. Dallas is 6-1 in navy this season and 6-8 in everything else, and it has outscored teams by 68 points in it. The one navy loss was 112-111 at San Antonio on November 4, so Friday is a rematch in the same jersey. San Antonio wears its white Association jersey.",
+   "scheduleSlug": "mavericks-uniform-schedule-2026-27",
+   "scheduleLabel": "Mavericks 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "mavericks-record-in-every-jersey-2026-27",
+     "label": "The Mavericks are 6-1 in navy: record in every jersey"
+    },
+    {
+     "slug": "nba-record-by-jersey-2026-27",
+     "label": "Every NBA team's record by jersey"
+    }
+   ],
+   "shopQuery": "Dallas Mavericks Statement Edition jersey",
+   "_editorNote": "DRAFT for Fri 12/4, needs Jake's OK. Worn that day: Mavericks navy Statement vs. Spurs, NBA Cup quarterfinal, per the NBA's official uniform schedule (scripts/data/nba-announced-uniforms-2026-27.json, DAL 2026-12-04). 'why' is a placeholder in our voice; Jake to replace. No colorwayGrade: we have no Jake grade for this jersey, so it is left out per the readme. Image is the store product tile already on the site (credit 'Product image', same as earlier NBA picks); no team tweet added (none verified). Alternates offered to Jake: Boise State all blue on the blue turf vs. San Diego State (Pac-12 title, team-confirmed 12/3) and New Mexico turquoise with the white Lobos script helmet vs. North Dakota State (Mountain West title, team-confirmed 12/2). Rejected: Canucks Hometown Remix vs. Buffalo (30th of 32 in our Remix ranking)."
   }
  }
 }

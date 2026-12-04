@@ -22,7 +22,7 @@ A combination here means all three pieces. The Bears in a navy jersey with white
 - **Which NFL uniforms are undefeated in 2026?** 49ers gold helmet, scarlet jersey, gold pants: **7-0**. Chiefs red helmet, red jersey, white pants: **6-0**. Four more are 3-0: Bills all white, Rams white jersey with royal pants, Vikings white jersey with purple pants, Seahawks all navy.
 - **Which NFL uniforms have not won?** Dolphins white jersey: **0-5 with aqua pants and 0-4 with white pants**, 0-9 in all. Titans light blue jersey with white pants: **0-4**. Buccaneers white jersey with white pants: **0-4**. Steelers white jersey with gold pants: **0-3**.
 - **What is the biggest uniform mismatch in Week 13?** Dolphins at Broncos on Sunday: Miami is **0-9 in white**, and Denver is **3-0 in Sunset Orange** and 5-0 at home.
-- **Which unbeaten looks are on the line in Week 13?** The Rams' gold **Classic Sol** (1-0) on Thursday night, the Falcons' **1966 throwback** (1-0), the Giants' **Legacy Blue** (1-0), the Browns' brown jersey with the orange helmet (**3-0**) and the Bills' white jerseys (**5-0**).
+- **Which unbeaten looks are on the line in Week 13?** The Rams' gold **Classic Sol** lost its unbeaten mark on Thursday night, 17-10 to the Chiefs, and is now 1-1. Still on the line: the Falcons' **1966 throwback** (1-0), the Giants' **Legacy Blue** (1-0), the Browns' brown jersey with the orange helmet (**3-0**) and the Bills' white jerseys (**5-0**).
 - **What is the strangest split?** The Seahawks are 3-0 at home in all navy and 0-2 at home in navy with wolf grey pants. The Buccaneers are 2-3 in white with pewter pants and 0-4 in white with white pants. Same jersey, same helmet.
 - **What about the Cowboys?** **1-6** in the white jersey, **4-1** in anything else. They wear white at Seattle on Monday night.
 - **Does helmet color matter?** Teams in white helmets are **23-48**. Teams in navy helmets are **27-15**. That is mostly about which teams wear them.
@@ -97,14 +97,14 @@ Here is what is at stake in each Week 13 game, using the look each team has anno
 ### The Five We Are Watching
 
 1. **Dolphins at Broncos, Sunday.** The worst jersey record in the league against one of the best. Miami is **0-9 in white**. Denver is **3-0 in Sunset Orange**, every time with the navy helmet and white pants, and 5-0 at home. The Dolphins do not get to choose here: with Denver in orange, Miami is expected in white.
-2. **Chiefs at Rams, Thursday night.** The Rams' gold **Classic Sol** is **1-0**, a 28-6 win over the Giants in Week 2, and Thursday is its second and last date. The Rams are 1-3 at home in royal and 2-0 at home in everything else. Kansas City, expected in white over red pants, is **2-2** in that look, and all three Chiefs losses this season came in white.
+2. **Chiefs at Rams, Thursday night. Final: Chiefs 17, Rams 10.** The Rams' gold **Classic Sol** was **1-0**, a 28-6 win over the Giants in Week 2, and Thursday was its second and last date, so it finishes **1-1**. Kansas City wore white over red pants and is now **3-2** in that look; all three Chiefs losses this season came in white.
 3. **Lions at Falcons, Sunday.** The Falcons' **1966 throwback** is **1-0**, and that one win, 29-20 over San Francisco in Week 7, is still the 49ers' only loss of the season. Atlanta is 2-8 in everything else. Detroit, expected in white, is **1-2 in white** and 7-1 in everything else.
 4. **Commanders at Titans, Sunday.** Tennessee is expected in its light blue at home, the jersey it is **0-5** in. Washington, scheduled in white, is 1-2-1 in white.
 5. **Cowboys at Seahawks, Monday night.** Dallas is scheduled in white, the jersey it is **1-6** in and 0-2 in on the road. Seattle's **royal blue throwback** is 1-1.
 
 ### Every Week 13 Game
 
-- **Chiefs at Rams (Thursday):** Chiefs white jersey with red pants (expected), **2-2**. Rams Classic Sol (confirmed), **1-0**.
+- **Chiefs at Rams (Thursday):** Chiefs white jersey with red pants (worn), now **3-2**. Rams Classic Sol (worn), now **1-1**. Final: Chiefs 17, Rams 10.
 - **Lions at Falcons:** Lions white (expected), **1-2**. Falcons 1966 throwback (confirmed), **1-0**.
 - **Jaguars at Bears:** Jaguars teal with teal pants (confirmed), **3-1** in teal, all four at home, so this is its first road game in teal this season and its first game in teal pants. Bears 1936 Classic throwback in white (confirmed), a look Chicago has not worn this season. The Bears are 9-2 in their two regular combinations.
 - **Bengals at Browns:** Bengals white with black pants (confirmed), **4-2**. Browns brown jersey with the orange helmet and orange pants (confirmed), **3-0**, twice at home and once at Tampa Bay. Counting the all-brown Alpha Dawg (2-1), Cleveland is **5-1 in brown** and 1-4 in white.
@@ -154,7 +154,7 @@ White is expected, since Denver is scheduled in Sunset Orange. The Broncos are 3
 
 **What is the Rams' record in the Classic Sol throwback?**
 
-1-0, a 28-6 win over the Giants in Week 2. The Rams wear it for the second and last time against the Chiefs on Thursday, December 3.
+1-1: a 28-6 win over the Giants in Week 2 and a 17-10 loss to the Chiefs on Thursday, December 3, its second and last date of 2026.
 
 **What is the Falcons' record in the 1966 throwback?**
 
