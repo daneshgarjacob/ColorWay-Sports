@@ -139,7 +139,7 @@ const COLOR_WORDS: Record<string, string> = {
 };
 
 // [nickname, label pattern, photo file] for specials the color matcher can't name.
-const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
+export const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["ravens", /darkness/, "ravens-black-alternate.jpg"],
   ["jets", /black on black/, "jets-black-alternate.jpg"],
   ["panthers", /panther blue/, "panthers-blue-alternate.jpg"],
@@ -148,6 +148,16 @@ const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["patriots", /pat patriot/, "patriots-red-throwback.jpg"],
   ["saints", /white alt/, "saints-white-alternate.jpg"],
   ["buccaneers", /white 19?76/, "buccaneers-white-76.jpg"],
+  // 12/3 sweep (scripts/check-jersey-images.mjs). Each pair matches the photo
+  // the club's own logged tracker cards use for that label, or the post's text.
+  ["titans", /titans blue/, "titans-light-blue-home.jpg"], // Wk 2/5/7 cards
+  ["commanders", /hail raiser/, "commanders-black-alternate.jpg"], // Wk 11 card
+  ["texans", /deep steel blue/, "texans-navy-htown.jpg"], // Wk 2/12 cards (TEXANS wordmark navy)
+  ["texans", /^all white/, "texans-white-liberty.jpg"], // Wk 5 card
+  ["texans", /^blue alternate/, "texans-navy-2nd-alternate.jpg"], // the H-Town Blue alternate
+  ["dolphins", /dark water/, "dolphins-navy-rivalries.jpg"], // Dark Water Rivalries
+  ["broncos", /^(orange )?throwback/, "broncos-mile-high-orange.jpg"], // Orange Crush, Wk 6 card
+  ["bills", /^red helmet/, "bills-white-road.jpg"], // Christmas: red helmet with the white set
 ];
 
 const JERSEY_DIR = path.join(process.cwd(), "public/images/posts/nfl-tracker-jerseys");
@@ -201,6 +211,11 @@ function jerseyImage(teamName: string, nickname: string, g: NflGame): string | u
     let score = words.filter((w) => name.includes(w) || (colorOf(w) && fileColors.has(colorOf(w)))).length;
     if (!score) continue;
     if (name.includes(venue)) score += 0.5; // tie-break: the venue's own photo
+    // Next tie-break: the club's everyday photo over a special in the same
+    // color. A plain "White" or "Purple" on the road tied between the regular
+    // jersey and an alternate and took whichever sorted first (12/3: Cowboys
+    // Arctic White, Rams Fearsome White, Ravens purple alternate).
+    else if (name.every((w) => colorOf(w) !== undefined || w === "home" || w === "road" || w === "primary")) score += 0.25;
     if (score > bestScore) {
       best = f;
       bestScore = score;
