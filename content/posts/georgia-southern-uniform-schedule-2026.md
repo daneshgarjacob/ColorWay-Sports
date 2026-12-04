@@ -3,7 +3,7 @@ title: "Georgia Southern Uniform Schedule 2026: Every Jersey and When the Eagles
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-30"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-04"
 excerpt: "What Georgia Southern wears every game in 2026: the navy numbered helmet, navy and white jerseys, the Erk 100 White Out and the full Eagles uniform schedule."
 gradient: "linear-gradient(135deg, #011E41 0%, #0a1a33 55%, #ffffff 130%)"
 cardStyle: words
@@ -76,7 +76,7 @@ This season carries extra weight. Russell would have turned 100 on July 23, 2026
 
 **November 28 vs. Louisiana Tech.** Navy expected. Senior Day, First Responders Appreciation and a Blue Out, with fans asked to wear blue for the regular season home finale. **Worn: navy helmet, navy jersey, white pants**, confirmed from ESPN's game highlights. Louisiana Tech wore a red helmet, white jersey and blue pants. **Final: Georgia Southern 41, Louisiana Tech 3**, clinching the Sun Belt East and hosting rights for the title game.
 
-**December 4 vs. Louisiana Tech, Sun Belt Championship Game**, Paulson Stadium, 7 p.m. Eastern on ESPN. A rematch six days later, with Georgia Southern hosting. Navy expected, with Louisiana Tech in white. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 4 vs. Louisiana Tech, Sun Belt Championship Game**, Paulson Stadium, 7 p.m. Eastern on ESPN. A rematch six days later, with Georgia Southern hosting. Navy expected. Louisiana Tech posted its look on December 2: a white jersey with red pants. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## Will Georgia Southern Wear White Helmets for Erk 100?
 

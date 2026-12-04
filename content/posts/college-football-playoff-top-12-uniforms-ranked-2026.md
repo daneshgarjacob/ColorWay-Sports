@@ -3,7 +3,7 @@ title: "The College Football Playoff Top 12, Ranked By Uniform (Plus Boise State
 author: "jake-daneshgar"
 category: "College"
 date: "2026-12-01"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-04"
 excerpt: "We ranked the uniforms of all 12 teams in the College Football Playoff committee's December 1 ranking, plus Boise State, worst to best with a letter grade for each. USC is No. 1 and would be the first team out if Indiana wins the Big Ten. Boise State, which could take the last playoff spot, is fourth."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -51,7 +51,7 @@ Every school's championship week uniform is in our [conference championship unif
 
 **Our take.** Texas Tech is our least favorite in this group. They're not terrible jerseys, but we just don't like them as much as the others.
 
-**This weekend.** Red helmet, white jersey, black pants expected against Utah in Arlington, the look it wore in its last road game at Baylor.
+**This weekend.** Black helmet and white jersey against Utah in Arlington, from the video Texas Tech posted on December 2. The video does not show the pants.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-black.jpg" alt="Texas Tech black jersey with TEXAS TECH across the chest and white numbers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Black</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white road jersey, expected for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure></div>
 
@@ -74,7 +74,7 @@ Every game: [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-sched
 
 **Our take.** We actually kind of like the gold helmets, but we just don't like Wake Forest's uniforms as much as the others on this list. We typically don't like black and gold as a combo. We like there to be some other spice.
 
-**This weekend.** White expected against Miami in Charlotte, with Miami as the designated home team.
+**This weekend.** Black expected against Miami in Charlotte. Miami posted an all-white uniform on December 3, and Wake Forest has not posted its own.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-black.jpg" alt="Wake Forest black home jersey with old gold numbers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Black</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-white.jpg" alt="Wake Forest white road jersey with black numbers, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure></div>
 
@@ -223,7 +223,7 @@ Every game: [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Our grade: B+.**
 
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:520px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Orange</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-white.jpg" alt="Miami white road jersey with green numbers outlined in orange" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-green.jpg" alt="Miami green alternate jersey with white numbers" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Alternate · Green</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:520px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange home jersey" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Orange</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-white.jpg" alt="Miami white road jersey with green numbers outlined in orange" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-green.jpg" alt="Miami green alternate jersey with white numbers" style="display:block;width:100%;max-width:160px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Alternate · Green</figcaption></figure></div>
 
 *CFP No. 6 · 11-1 · ACC Championship Game vs. Wake Forest, Saturday*
 
@@ -240,7 +240,7 @@ Every game: [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Our take.** Miami's standard home and away jerseys are very nice, with nice colors. That puts Miami right above Iowa.
 
-**This weekend.** White helmet, orange jersey, white pants expected against Wake Forest in Charlotte, with Miami as the designated home team. A championship game is also a spot where another special could appear.
+**This weekend.** All white against Wake Forest in Charlotte: white helmet, white jersey, white pants, from the "Uniform Combo" Miami posted on December 3, even though Miami is the designated home team.
 
 Every game: [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
 
@@ -266,7 +266,7 @@ Boise State is not in the committee's top 12, but it is the team that could take
 
 **Our take.** Boise State is close to being an A-, but it's just a little bit too gimmicky for us, kind of like the Seahawks. Other than that, we really like the colors.
 
-**This weekend.** Blue helmet, blue jersey, blue pants expected at home against San Diego State, the team that beat Boise State 22-20 on the same field on November 21.
+**This weekend.** Blue helmet, blue jersey, blue pants at home against San Diego State, the uniform Boise State posted on December 3. San Diego State is the team that beat Boise State 22-20 on the same field on November 21.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue jersey, expected for the 2026 Pac-12 Championship" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Blue</figcaption></figure></div>
 
@@ -393,11 +393,11 @@ Georgia is expected in the red helmet, red jersey and silver pants as the design
 
 **What will Utah wear in the Big 12 Championship Game?**
 
-All red is expected: red helmet, red jersey, red pants. Utah closed the regular season in all black, so black is the other real option. Texas Tech is expected in a red helmet, white jersey and black pants.
+All red is expected: red helmet, red jersey, red pants. Utah closed the regular season in all black, so black is the other real option. Texas Tech posted a black helmet and white jersey on December 2.
 
 **What will Miami and Wake Forest wear in the ACC Championship Game?**
 
-Miami is expected in the white helmet, orange jersey and white pants as the designated home team, and Wake Forest in white.
+Miami posted its uniform on December 3: the white helmet, white jersey and white pants, even as the designated home team. Wake Forest has not posted; with Miami in white, black is expected.
 
 **What will Indiana wear in the Big Ten Championship Game?**
 

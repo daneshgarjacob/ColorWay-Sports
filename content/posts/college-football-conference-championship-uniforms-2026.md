@@ -3,10 +3,18 @@ title: "College Football Conference Championship Uniforms 2026: What Every Team 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-28"
-updatedDate: "2026-12-03"
-excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team wears in all ten title games on December 4 and 5, with North Texas in all green and New Mexico in turquoise."
+updatedDate: "2026-12-04"
+excerpt: "College football conference championship uniforms for 2026: Georgia vs. Texas in Atlanta, Indiana vs. UCLA in Indianapolis, Utah vs. Texas Tech in Arlington, Miami vs. Wake Forest in Charlotte, and what every team wears in all ten title games on December 4 and 5, with Miami in all white, North Texas in all green and New Mexico in turquoise."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 cardStyle: words
+coverImage: "/images/posts/college-football-conference-championship-uniforms-2026/cover.jpg"
+coverImagePosition: "center 68%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Utah Football"
+  url: "https://x.com/Utah_Football/status/2128700888994976251"
+  license: "via the team"
+homepageHero: "2026-12-04"
 kicker: "Championship Week"
 league: "college"
 teams: ["georgia-bulldogs", "texas-longhorns", "indiana-hoosiers", "ucla-bruins", "utah-utes", "texas-tech-red-raiders", "miami-hurricanes", "wake-forest-demon-deacons", "toledo-rockets", "buffalo-bulls", "liberty-flames", "georgia-southern-eagles", "boise-state-broncos", "san-diego-state-aztecs", "utsa-roadrunners", "north-texas-mean-green"]
@@ -14,7 +22,9 @@ teams: ["georgia-bulldogs", "texas-longhorns", "indiana-hoosiers", "ucla-bruins"
 
 College football's conference championship week is Friday, December 4 and Saturday, December 5, 2026: ten title games, from Conference USA in Lynchburg on Friday night to the Big Ten in Indianapolis on Saturday night. Below is every matchup, who is the designated home team, and what each team is expected to wear, with each program's full uniform schedule one tap away.
 
-**Update, Thursday, December 3: six schools have posted.** Boise State posted its Pac-12 Championship uniform (blue helmet, blue jersey, blue pants), North Dakota State its "Championship Game combo" (green helmet, white jersey, green pants), Jacksonville State its "Championship Threads" (white helmet, white jersey) and Texas Tech a video of the **black helmet** with the white jersey and a Big 12 Championship patch. Two of our projections were wrong: **North Texas** goes **all green**, not white, at UTSA, and **New Mexico** posted "One last ride in turquoise," not cherry red. Each game below is marked.
+**Update, Friday, December 4: eight schools have posted.** Five title games are tonight. **Miami** posted its "Uniform Combo" for the ACC Championship Game on Thursday evening and it is **all white**: white helmet, white jersey, white pants, not the orange we projected. **Louisiana Tech** posted its "Champ Game Threads" video, which opens on the **white jersey with red pants**. Utah, Liberty, Georgia Southern and San Diego State had not posted a uniform as of Friday morning.
+
+**Thursday, December 3: six schools posted.** Boise State posted its Pac-12 Championship uniform (blue helmet, blue jersey, blue pants), North Dakota State its "Championship Game combo" (green helmet, white jersey, green pants), Jacksonville State its "Championship Threads" (white helmet, white jersey) and Texas Tech a video of the **black helmet** with the white jersey and a Big 12 Championship patch. Two of our projections were wrong: **North Texas** goes **all green**, not white, at UTSA, and **New Mexico** posted "One last ride in turquoise," not cherry red. Each game below is marked.
 
 **All ten title games are set, Sunday, November 29.** Saturday's results filled the last three spots: Indiana beat Purdue and Oregon lost to Washington in two overtimes, which put **Indiana against UCLA** in the Big Ten Championship Game; **North Texas** beat UAB after East Carolina lost, and meets UTSA in the American; and **North Dakota State** is New Mexico's opponent in the Mountain West, per ESPN's championship week schedule. The other seven were already set: the SEC (Georgia vs. Texas), Big 12 (Utah vs. Texas Tech), ACC (Miami vs. Wake Forest), MAC (Toledo vs. Buffalo), Pac-12 (Boise State vs. San Diego State), Sun Belt (Georgia Southern vs. Louisiana Tech) and Conference USA (Liberty vs. Jacksonville State).
 
@@ -33,12 +43,12 @@ At a neutral site, the conference names a designated home team, and that team ge
 <tbody>
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Friday, December 4</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Conference USA: Jacksonville State at Liberty</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Sun Belt: Louisiana Tech at Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Sun Belt: Louisiana Tech at Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White, red pants (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big 12: Texas Tech vs. Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White, black helmet (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Pac-12: San Diego State at Boise State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue (confirmed)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Mountain West: North Dakota State at New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Turquoise (confirmed)</td></tr>
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Saturday, December 5</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">ACC: Wake Forest vs. Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Orange</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">ACC: Wake Forest vs. Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Black</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">MAC: Toledo vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Green (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Navy</td></tr>
@@ -98,11 +108,15 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Both teams clinched.** The ACC has been selling the game as Miami vs. Wake Forest since November 23. ESPN's listing has Miami as the designated home team.
 
-**Miami: white helmet, orange jersey, white pants (Expected).** The orange home set, which Miami wore in its 45-11 win over Boston College on November 28. Miami has spent the back half of the season on specials, two 2001 Tribute throwback games and the digital camo Military Appreciation uniform, so a championship game is a spot where the base orange or another special could appear. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/CanesFootball/status/2128630207792009352"></a></blockquote>
 
-**Wake Forest: white jersey (Expected).** Wake Forest closed the regular season at home in the chrome gold helmet, a black jersey with camouflage trim and black pants, beating Duke 31-7. On the road at SMU, Wake Forest wore the shiny gold helmet with a white jersey and white pants; at Georgia Tech it kept the black jersey. Opposite Miami's orange, white is the likely call. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Championship threads," December 3, via <a href="https://x.com/CanesFootball" target="_blank" rel="noopener">@CanesFootball</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-white.jpg" alt="Wake Forest white jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wake Forest · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · Expected</figcaption></figure></div>
+**Miami: white helmet, white jersey, white pants (Confirmed).** We had Miami in orange as the designated home team; it is not. On Thursday, December 3, Miami posted its "Uniform Combo" for the Wake Forest game: the **white helmet** with the orange and green center stripe, the **white jersey** with green and orange shoulder stripes and the ACC Championship patch, and **white pants**. It is the all-white road look fans call the Stormtroopers. Miami wore the orange home set in its 45-11 win over Boston College on November 28. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
+
+**Wake Forest: black jersey (Expected).** Wake Forest has not posted its uniform. With Miami in all white, Wake Forest cannot wear white too, so black, its home color, is now the likely call. Wake Forest closed the regular season at home in the chrome gold helmet, a black jersey with camouflage trim and black pants, beating Duke 31-7, and it kept the black jersey on the road at Georgia Tech. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-black.jpg" alt="Wake Forest black jersey, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wake Forest · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-white.jpg" alt="Miami white jersey, confirmed for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · Confirmed</figcaption></figure></div>
 
 ## American Championship Game: North Texas At UTSA
 
@@ -176,7 +190,11 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Georgia Southern: navy helmet, navy jersey, white pants (Expected).** One helmet all season, the navy shell with the number on the side, and navy over white at home. [Georgia Southern 2026 uniform schedule](/stories/georgia-southern-uniform-schedule-2026).
 
-**Louisiana Tech: red helmet, white jersey, blue pants (Expected).** That is what Louisiana Tech wore in Statesboro on November 28, from ESPN's game highlights, with Georgia Southern in the navy helmet, navy jersey and white pants.
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LATechFB/status/2128262952234959169"></a></blockquote>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Champ Game Threads," December 2, via <a href="https://x.com/LATechFB" target="_blank" rel="noopener">@LATechFB</a></p>
+
+**Louisiana Tech: white jersey, red pants (Confirmed).** Louisiana Tech posted its "Champ Game Threads" video on Wednesday, December 2. It opens on the **white jersey** with blue numbers and LOUISIANA TECH across the chest, over **red pants**. We have not been able to confirm the helmet from the video. In Statesboro on November 28, Louisiana Tech wore a red helmet, white jersey and blue pants, from ESPN's game highlights, so the pants change from blue to red for the rematch.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/georgia-southern-eagles-navy.jpg" alt="Georgia Southern navy jersey, expected for the 2026 Sun Belt Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Georgia Southern · Expected</figcaption></figure></div>
 
@@ -219,7 +237,7 @@ The black helmet and white jersey, from the video Texas Tech posted on December 
 
 **What is Miami wearing in the ACC Championship Game?**
 
-Orange is expected, with Miami as the designated home team in Charlotte: the white helmet, orange jersey and white pants. Wake Forest is expected in white.
+All white: the white helmet, white jersey and white pants, from the "Uniform Combo" Miami posted on December 3. Miami is the designated home team in Charlotte and chose white anyway. Wake Forest has not posted; black is expected.
 
 **Who is in the Big Ten Championship Game?**
 
