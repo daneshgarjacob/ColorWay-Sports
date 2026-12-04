@@ -554,6 +554,15 @@ export const TEAM_LOGO_BY_SLUG: Record<string, string> = {
   "uab-blazers": "/logos/teams/ncaa-uab-blazers.png",
   "western-kentucky-hilltoppers": "/logos/teams/ncaa-western-kentucky-hilltoppers.png",
   "wyoming-cowboys": "/logos/teams/ncaa-wyoming-cowboys.png",
+  // College basketball schools with no FBS football team (ESPN team logos, added 12/4
+  // for the basketball uniform schedule pages). Slug map only: TEAM_LOGOS is read as
+  // the football school list.
+  "creighton-bluejays": "/logos/teams/ncaa-creighton-bluejays.png",
+  "georgetown-hoyas": "/logos/teams/ncaa-georgetown-hoyas.png",
+  "gonzaga-bulldogs": "/logos/teams/ncaa-gonzaga-bulldogs.png",
+  "marquette-golden-eagles": "/logos/teams/ncaa-marquette-golden-eagles.png",
+  "st-johns-red-storm": "/logos/teams/ncaa-st-johns-red-storm.png",
+  "villanova-wildcats": "/logos/teams/ncaa-villanova-wildcats.png",
 };
 
 export const LEAGUE_LOGOS: Record<string, string> = {

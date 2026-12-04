@@ -126,7 +126,7 @@ The take: a throwback should feel like an event, and this one is a plain scarlet
 
 The NCAA rule allowing sponsor patches took effect Aug. 1, 2026, and the top programs signed fast. Wisconsin has Culver's, Gonzaga has Altana, Ohio State has Chase, Arkansas has Tyson Foods, Tennessee has Axle Logistics and Iowa has Bravaroof Tile.
 
-Gonzaga's first season in the Pac-12 comes with a new conference logo on the chest. The jersey is white with GONZAGA in red block letters outlined in navy, navy numbers outlined in red, and a navy V-neck with a red inner collar. The Altana patch sits above the Pac-12 logo.
+Gonzaga's first season in the Pac-12 comes with a new conference logo on the chest. The jersey is white with GONZAGA in red block letters outlined in navy, navy numbers outlined in red, and a navy V-neck with a red inner collar. The Altana patch sits above the Pac-12 logo. Gonzaga opened the season in a second white jersey with ZAGS across the chest against Purdue and has worn navy once, against Kansas State. Every game is in our [Gonzaga basketball uniform schedule](/stories/gonzaga-basketball-uniform-schedule-2026-27).
 
 The red and navy outlines do the work, but the Altana patch and the Pac-12 logo stacked on the chest crowd a jersey that used to be simple.
 
@@ -134,7 +134,7 @@ The red and navy outlines do the work, but the Altana patch and the Pac-12 logo 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ZagMBB/status/2104995159700279474"></a></blockquote>
 </div>
 
-St. John's put AlumniFi on a white adidas jersey with ST. JOHN'S arched in red, red numbers and a navy and red V-neck. The patch is small and sits right above the Big East logo. Tasteful, as patches go.
+St. John's put AlumniFi on a white adidas jersey with ST. JOHN'S arched in red, red numbers and a navy and red V-neck. The patch is small and sits right above the Big East logo. Tasteful, as patches go. St. John's has worn that white jersey in all nine games so far: [St. John's basketball uniform schedule](/stories/st-johns-basketball-uniform-schedule-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/StJohnsBBall/status/2109997238420373625"></a></blockquote>
@@ -148,36 +148,51 @@ Arizona signed Carvana. The patch is the news here, not the jersey, which is the
 
 ## Game-By-Game Uniform Schedules
 
-What thirty of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
+What forty-five of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
 
 - [Alabama Basketball Uniform Schedule 2026-27](/stories/alabama-basketball-uniform-schedule-2026-27)
 - [Arizona Basketball Uniform Schedule 2026-27](/stories/arizona-basketball-uniform-schedule-2026-27)
+- [Arizona State Basketball Uniform Schedule 2026-27](/stories/arizona-state-basketball-uniform-schedule-2026-27)
 - [Arkansas Basketball Uniform Schedule 2026-27](/stories/arkansas-basketball-uniform-schedule-2026-27)
 - [Auburn Basketball Uniform Schedule 2026-27](/stories/auburn-basketball-uniform-schedule-2026-27)
 - [Baylor Basketball Uniform Schedule 2026-27](/stories/baylor-basketball-uniform-schedule-2026-27)
 - [BYU Basketball Uniform Schedule 2026-27](/stories/byu-basketball-uniform-schedule-2026-27)
+- [Creighton Basketball Uniform Schedule 2026-27](/stories/creighton-basketball-uniform-schedule-2026-27)
 - [Duke Basketball Uniform Schedule 2026-27](/stories/duke-basketball-uniform-schedule-2026-27)
 - [Florida Basketball Uniform Schedule 2026-27](/stories/florida-basketball-uniform-schedule-2026-27)
+- [Georgetown Basketball Uniform Schedule 2026-27](/stories/georgetown-basketball-uniform-schedule-2026-27)
+- [Gonzaga Basketball Uniform Schedule 2026-27](/stories/gonzaga-basketball-uniform-schedule-2026-27)
 - [Houston Basketball Uniform Schedule 2026-27](/stories/houston-basketball-uniform-schedule-2026-27)
 - [Illinois Basketball Uniform Schedule 2026-27](/stories/illinois-basketball-uniform-schedule-2026-27)
 - [Indiana Basketball Uniform Schedule 2026-27](/stories/indiana-basketball-uniform-schedule-2026-27)
+- [Iowa Basketball Uniform Schedule 2026-27](/stories/iowa-basketball-uniform-schedule-2026-27)
 - [Iowa State Basketball Uniform Schedule 2026-27](/stories/iowa-state-basketball-uniform-schedule-2026-27)
 - [Kansas Basketball Uniform Schedule 2026-27](/stories/kansas-basketball-uniform-schedule-2026-27)
 - [Kentucky Basketball Uniform Schedule 2026-27](/stories/kentucky-basketball-uniform-schedule-2026-27)
 - [Louisville Basketball Uniform Schedule 2026-27](/stories/louisville-basketball-uniform-schedule-2026-27)
 - [LSU Basketball Uniform Schedule 2026-27](/stories/lsu-basketball-uniform-schedule-2026-27)
+- [Marquette Basketball Uniform Schedule 2026-27](/stories/marquette-basketball-uniform-schedule-2026-27)
 - [Maryland Basketball Uniform Schedule 2026-27](/stories/maryland-basketball-uniform-schedule-2026-27)
+- [Miami Basketball Uniform Schedule 2026-27](/stories/miami-basketball-uniform-schedule-2026-27)
 - [Michigan Basketball Uniform Schedule 2026-27](/stories/michigan-basketball-uniform-schedule-2026-27)
 - [Michigan State Basketball Uniform Schedule 2026-27](/stories/michigan-state-basketball-uniform-schedule-2026-27)
+- [Missouri Basketball Uniform Schedule 2026-27](/stories/missouri-basketball-uniform-schedule-2026-27)
+- [NC State Basketball Uniform Schedule 2026-27](/stories/nc-state-basketball-uniform-schedule-2026-27)
+- [Nebraska Basketball Uniform Schedule 2026-27](/stories/nebraska-basketball-uniform-schedule-2026-27)
 - [North Carolina Basketball Uniform Schedule 2026-27](/stories/north-carolina-basketball-uniform-schedule-2026-27)
 - [Ohio State Basketball Uniform Schedule 2026-27](/stories/ohio-state-basketball-uniform-schedule-2026-27)
+- [Oregon Basketball Uniform Schedule 2026-27](/stories/oregon-basketball-uniform-schedule-2026-27)
 - [Purdue Basketball Uniform Schedule 2026-27](/stories/purdue-basketball-uniform-schedule-2026-27)
+- [St. John's Basketball Uniform Schedule 2026-27](/stories/st-johns-basketball-uniform-schedule-2026-27)
+- [Syracuse Basketball Uniform Schedule 2026-27](/stories/syracuse-basketball-uniform-schedule-2026-27)
 - [Tennessee Basketball Uniform Schedule 2026-27](/stories/tennessee-basketball-uniform-schedule-2026-27)
 - [Texas Basketball Uniform Schedule 2026-27](/stories/texas-basketball-uniform-schedule-2026-27)
 - [Texas Tech Basketball Uniform Schedule 2026-27](/stories/texas-tech-basketball-uniform-schedule-2026-27)
 - [UCLA Basketball Uniform Schedule 2026-27](/stories/ucla-basketball-uniform-schedule-2026-27)
 - [UConn Basketball Uniform Schedule 2026-27](/stories/uconn-basketball-uniform-schedule-2026-27)
+- [USC Basketball Uniform Schedule 2026-27](/stories/usc-basketball-uniform-schedule-2026-27)
 - [Vanderbilt Basketball Uniform Schedule 2026-27](/stories/vanderbilt-basketball-uniform-schedule-2026-27)
+- [Villanova Basketball Uniform Schedule 2026-27](/stories/villanova-basketball-uniform-schedule-2026-27)
 - [Virginia Basketball Uniform Schedule 2026-27](/stories/virginia-basketball-uniform-schedule-2026-27)
 - [Wisconsin Basketball Uniform Schedule 2026-27](/stories/wisconsin-basketball-uniform-schedule-2026-27)
 
