@@ -126,7 +126,9 @@ No, but it was the first in a long time. It was Duke's first trip to Gainesville
 
 ## More Florida And College Basketball Uniform Coverage
 
+- [Florida basketball uniform schedule 2026-27](/stories/florida-basketball-uniform-schedule-2026-27)
 - [Duke basketball uniform schedule 2026-27](/stories/duke-basketball-uniform-schedule-2026-27)
+- [Tennessee basketball uniform schedule 2026-27](/stories/tennessee-basketball-uniform-schedule-2026-27)
 - [College basketball uniforms 2026-27](/stories/college-basketball-uniforms-2026-27)
 - [Florida football's Spurrier throwback uniforms](/stories/florida-gators-throwback-uniforms-2026)
 - [Florida State basketball turquoise uniforms](/stories/florida-state-basketball-turquoise-uniforms-2026)

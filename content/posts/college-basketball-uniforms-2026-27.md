@@ -103,7 +103,7 @@ The take: a new uniform that looks like every Wisconsin uniform before it, with 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BadgerMBB/status/2105810075398894054"></a></blockquote>
 </div>
 
-**Home and away:** every Wisconsin game so far has been at the Kohl Center in white, and the team has not shown the red road jersey yet. We will add it when the Badgers wear it.
+**Home and away:** Wisconsin has worn this white set at home and on the road (at Northwestern on Dec. 1). The red jersey, with WISCONSIN in white, has been worn once, against Murray State in the Bahamas on Nov. 20, seen in Wisconsin's own game photo. Every game is in our [Wisconsin basketball uniform schedule](/stories/wisconsin-basketball-uniform-schedule-2026-27).
 
 
 ## 6. Ohio State: Scarlet Jim Jackson Throwbacks (Scarlet, White And Gray)
@@ -116,7 +116,7 @@ The take: a throwback should feel like an event, and this one is a plain scarlet
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OhioStateHoops/status/2121392768706879578"></a></blockquote>
 </div>
 
-**Home and away:** the Jim Jackson throwback comes in scarlet and gray, with no white version. Ohio State's regular home jersey is white with scarlet lettering, worn against Marshall on Nov. 9. The regular scarlet road jersey, worn at BYU on Nov. 2, has not been posted by the team, so we will add it when it is.
+**Home and away:** the Jim Jackson throwback comes in scarlet and gray, with no white version. Ohio State's regular home jersey is white with scarlet lettering, worn against Marshall on Nov. 9. The regular scarlet jersey, worn against BYU in Salt Lake City on Nov. 2 and at Nebraska on Dec. 2, has not been posted by the team. Every Ohio State game is in our [Ohio State basketball uniform schedule](/stories/ohio-state-basketball-uniform-schedule-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OhioStateHoops/status/2119940279293579754"></a></blockquote>
@@ -148,28 +148,38 @@ Arizona signed Carvana. The patch is the news here, not the jersey, which is the
 
 ## Game-By-Game Uniform Schedules
 
-What twenty of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
+What thirty of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
 
 - [Alabama Basketball Uniform Schedule 2026-27](/stories/alabama-basketball-uniform-schedule-2026-27)
 - [Arizona Basketball Uniform Schedule 2026-27](/stories/arizona-basketball-uniform-schedule-2026-27)
 - [Arkansas Basketball Uniform Schedule 2026-27](/stories/arkansas-basketball-uniform-schedule-2026-27)
+- [Auburn Basketball Uniform Schedule 2026-27](/stories/auburn-basketball-uniform-schedule-2026-27)
+- [Baylor Basketball Uniform Schedule 2026-27](/stories/baylor-basketball-uniform-schedule-2026-27)
+- [BYU Basketball Uniform Schedule 2026-27](/stories/byu-basketball-uniform-schedule-2026-27)
 - [Duke Basketball Uniform Schedule 2026-27](/stories/duke-basketball-uniform-schedule-2026-27)
 - [Florida Basketball Uniform Schedule 2026-27](/stories/florida-basketball-uniform-schedule-2026-27)
 - [Houston Basketball Uniform Schedule 2026-27](/stories/houston-basketball-uniform-schedule-2026-27)
 - [Illinois Basketball Uniform Schedule 2026-27](/stories/illinois-basketball-uniform-schedule-2026-27)
 - [Indiana Basketball Uniform Schedule 2026-27](/stories/indiana-basketball-uniform-schedule-2026-27)
+- [Iowa State Basketball Uniform Schedule 2026-27](/stories/iowa-state-basketball-uniform-schedule-2026-27)
 - [Kansas Basketball Uniform Schedule 2026-27](/stories/kansas-basketball-uniform-schedule-2026-27)
 - [Kentucky Basketball Uniform Schedule 2026-27](/stories/kentucky-basketball-uniform-schedule-2026-27)
 - [Louisville Basketball Uniform Schedule 2026-27](/stories/louisville-basketball-uniform-schedule-2026-27)
+- [LSU Basketball Uniform Schedule 2026-27](/stories/lsu-basketball-uniform-schedule-2026-27)
 - [Maryland Basketball Uniform Schedule 2026-27](/stories/maryland-basketball-uniform-schedule-2026-27)
 - [Michigan Basketball Uniform Schedule 2026-27](/stories/michigan-basketball-uniform-schedule-2026-27)
 - [Michigan State Basketball Uniform Schedule 2026-27](/stories/michigan-state-basketball-uniform-schedule-2026-27)
 - [North Carolina Basketball Uniform Schedule 2026-27](/stories/north-carolina-basketball-uniform-schedule-2026-27)
+- [Ohio State Basketball Uniform Schedule 2026-27](/stories/ohio-state-basketball-uniform-schedule-2026-27)
 - [Purdue Basketball Uniform Schedule 2026-27](/stories/purdue-basketball-uniform-schedule-2026-27)
 - [Tennessee Basketball Uniform Schedule 2026-27](/stories/tennessee-basketball-uniform-schedule-2026-27)
 - [Texas Basketball Uniform Schedule 2026-27](/stories/texas-basketball-uniform-schedule-2026-27)
+- [Texas Tech Basketball Uniform Schedule 2026-27](/stories/texas-tech-basketball-uniform-schedule-2026-27)
 - [UCLA Basketball Uniform Schedule 2026-27](/stories/ucla-basketball-uniform-schedule-2026-27)
 - [UConn Basketball Uniform Schedule 2026-27](/stories/uconn-basketball-uniform-schedule-2026-27)
+- [Vanderbilt Basketball Uniform Schedule 2026-27](/stories/vanderbilt-basketball-uniform-schedule-2026-27)
+- [Virginia Basketball Uniform Schedule 2026-27](/stories/virginia-basketball-uniform-schedule-2026-27)
+- [Wisconsin Basketball Uniform Schedule 2026-27](/stories/wisconsin-basketball-uniform-schedule-2026-27)
 
 ## Dates To Watch
 

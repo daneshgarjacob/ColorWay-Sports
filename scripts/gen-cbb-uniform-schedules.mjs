@@ -152,6 +152,8 @@ function callFor(t, g) {
 const vsAt = (g) => (g.site === "away" ? "at" : "vs.");
 const siteWords = (g) => (g.site === "home" ? "Home" : g.site === "away" ? "Away" : `Neutral${g.city ? `: ${g.city.replace(/, [A-Z]{2}$/, "")}` : ""}`);
 const scoreWords = (g) => `${Math.max(g.final.us, g.final.them)}-${Math.min(g.final.us, g.final.them)}`;
+// "an 87-75 win" but "a 74-63 loss" (eighty-, eleven- and eighteen- take "an").
+const aScore = (g) => `${/^(8\d|1[18])-/.test(scoreWords(g)) ? "an" : "a"} ${scoreWords(g)}`;
 const resultWords = (g) => `${g.final.us > g.final.them ? "W" : "L"} ${g.final.us}-${g.final.them}`;
 const lookWords = (t, id) => closetById(t, id)?.short ?? id;
 
@@ -237,7 +239,7 @@ function buildPost(t) {
 
   const lastLine = (() => {
     if (!last) return `${S} has not played yet.`;
-    const res = `a ${scoreWords(last)} ${last.final.us > last.final.them ? "win over" : "loss to"} ${last.opponent} on ${longDate(last.date)}`;
+    const res = `${aScore(last)} ${last.final.us > last.final.them ? "win over" : "loss to"} ${last.opponent} on ${longDate(last.date)}`;
     if (!last.worn) return `${S}'s last game was ${res}; the uniform is not confirmed yet.`;
     const c = closetById(t, last.worn);
     return `${S} wore the ${lowerFirst(c.short)} ${c.short.toLowerCase().includes("jersey") ? "" : "uniform "}in its last game, ${res}.`.replace(/ {2,}/g, " ");
@@ -292,7 +294,7 @@ function buildPost(t) {
     ? `${S}'s next game is ${longDate(next.date)} ${vsAt(next)} ${next.opponent}${next.time ? ` at ${tipTime(next.time)} Eastern` : ""}${next.tv ? ` on ${next.tv}` : ""}. ${callFor(t, next).status === "Confirmed" ? `${S} has confirmed the ${lowerFirst(lookWords(t, callFor(t, next).id))} uniform.` : `${S} is expected in ${lowerFirst(lookWords(t, callFor(t, next).id))}, ${callFor(t, next).why}. ${S} does not post its uniform ahead of most games, so we confirm it from game photos after the game and update the table.`}`
     : `${S}'s regular season is over.`);
   if (last) q(`What did ${S} wear in its last game?`, last.worn
-    ? `The ${lowerFirst(lookWords(t, last.worn))} uniform${last.wornDetail ? ` (${last.wornDetail})` : ""}, ${longDate(last.date)} ${vsAt(last)} ${last.opponent}, a ${scoreWords(last)} ${last.final.us > last.final.them ? "win" : "loss"}. ${last.opponentWore ? `${last.opponentWore}. ` : ""}Source: ${last.source}.`
+    ? `The ${lowerFirst(lookWords(t, last.worn))} uniform${last.wornDetail ? ` (${last.wornDetail})` : ""}, ${longDate(last.date)} ${vsAt(last)} ${last.opponent}, ${aScore(last)} ${last.final.us > last.final.them ? "win" : "loss"}. ${last.opponentWore ? `${last.opponentWore}. ` : ""}Source: ${last.source}.`
     : `It is not confirmed yet. We mark a game worn only after seeing it in game photos or the team's own posts.`);
   q(`What are ${S}'s basketball uniforms for 2026-27?`, t.closetSeenOnly
     ? `${S} has worn ${NUM[t.closet.length]} different uniforms in games so far this season: ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}. ${t.brand} makes them. ${S} has not posted its full 2026-27 set, so the closet above lists only what we have seen on the court, described by color, and grows as new looks appear.`
