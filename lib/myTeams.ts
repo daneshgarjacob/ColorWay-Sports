@@ -246,7 +246,7 @@ function cfbCards(now: Date, n: number): MyTeamCard[] {
       id: `cfb:${team}`, league: "CFB", name: school, nickname: school, logo,
       href: `/stories/${f.replace(/\.md$/, "")}`, color: postColor(text),
       // Bowls and the playoff follow the regular season, so never "Season over" here.
-      note: "Regular season complete",
+      note: "No game this week",
     };
     out.push(withGames(card, cfbUpcoming(text, team, now, n), n));
   }

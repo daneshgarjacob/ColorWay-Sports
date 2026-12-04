@@ -169,7 +169,7 @@ export const getRootingPicks = unstable_cache(
     for (const t of hub.cfb?.teams ?? []) if (t.picks.length) out[`cfb:${t.slug}`] = t.picks;
     return out;
   },
-  ["rg-picks-v1"],
+  ["rg-picks-v2"],
   { revalidate: 6 * HOUR },
 );
 
