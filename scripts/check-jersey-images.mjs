@@ -46,12 +46,6 @@ const { cfbTeamBySchool } = await jiti.import("@/lib/cfbTeams.ts");
 // Jerseys we have no photo of: [league, team, label pattern, why]. Remove a
 // line once a real photo is in place.
 const KNOWN_GAPS = [
-  ["NFL", "Bears", /1936/i, "no 1936 Classic throwback photo"],
-  ["NFL", "49ers", /red 1994/i, "no red 1994 throwback photo"],
-  ["NFL", "Patriots", /nor.?easter/i, "no Nor'easter photo"],
-  ["NFL", "Titans", /music city/i, "no Music City Rivalries photo (titans-navy-alternate is the old navy)"],
-  ["NHL", "Kraken", /black|third|alternate/i, "no black third sweater tile"],
-  ["NBA", "*", /specter/i, "no Specter Edition tiles"],
 ];
 const knownGap = (league, team, label) =>
   KNOWN_GAPS.find(([l, t, re]) => l === league && (t === "*" || t === team) && re.test(label ?? ""));

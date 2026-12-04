@@ -158,6 +158,11 @@ export const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["dolphins", /dark water/, "dolphins-navy-rivalries.jpg"], // Dark Water Rivalries
   ["broncos", /^(orange )?throwback/, "broncos-mile-high-orange.jpg"], // Orange Crush, Wk 6 card
   ["bills", /^red helmet/, "bills-white-road.jpg"], // Christmas: red helmet with the white set
+  // 12/3 store photos (Fanatics/NFL Shop front laydowns) for the last four gaps.
+  ["bears", /1936/, "bears-white-1936-classic.jpg"], // white 1936 Classic alternate
+  ["patriots", /nor.?easter/, "patriots-blue-rivalries.jpg"], // Storm Blue Rivalries = Nor'easter
+  ["49ers", /red 1994/, "49ers-red-1994-throwback.jpg"], // scarlet 1994 throwback alternate
+  ["titans", /music city/, "titans-navy-music-city.jpg"], // 2026 Rivalries, Music City script
 ];
 
 const JERSEY_DIR = path.join(process.cwd(), "public/images/posts/nfl-tracker-jerseys");

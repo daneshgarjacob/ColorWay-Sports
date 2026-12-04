@@ -3,7 +3,7 @@ import tileFiles from "./nbaTileFiles.json";
 // NBA jersey tiles (480x600 product shots on white) in
 // public/images/posts/nba-daily-tracker/<nickname>-<edition>.jpg.
 // The one place that maps our data's team keys (tricodes) and the official
-// uniform calls to a tile file. Missing tiles (most City / Specter) return "".
+// uniform calls to a tile file. Missing tiles (most City) return "".
 
 const DIR = "/images/posts/nba-daily-tracker";
 
@@ -23,6 +23,7 @@ function edition(call: string): string | null {
   if (/^Statement/.test(call)) return "statement";
   if (/^Classic/.test(call)) return "classic";
   if (/City/.test(call)) return "city";
+  if (/Specter/.test(call)) return "specter";
   return null;
 }
 
