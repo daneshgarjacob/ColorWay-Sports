@@ -23,7 +23,10 @@
           "duke-gray-gold-jersey-army-2026",
           "Duke's Gray and Gold Coach K Jersey, Graded"
         ],
-        ["florida-basketball-throwback-uniforms-2026", "Florida Basketball Throwback Uniforms 2026: The 1994 Final Four Look The Gators Wear Vs. Duke"]
+        [
+          "florida-basketball-throwback-uniforms-2026",
+          "Florida Basketball Throwback Uniforms 2026: The 1994 Final Four Look The Gators Wear Vs. Duke"
+        ]
       ],
       "closet": [
         {
@@ -1187,7 +1190,7 @@
           },
           "worn": "white",
           "source": "ESPN game highlights",
-          "opponentWore": "Houston wore red"
+          "opponentWore": "Houston wore black"
         },
         {
           "espnId": "401909788",
@@ -2966,7 +2969,10 @@
       "home": "white",
       "road": "red",
       "related": [
-        ["maryland-basketball-black-uniforms-2026", "Maryland Basketball Black Uniforms 2026: What The Terps Wore Vs. San Diego State"]
+        [
+          "maryland-basketball-black-uniforms-2026",
+          "Maryland Basketball Black Uniforms 2026: What The Terps Wore Vs. San Diego State"
+        ]
       ],
       "closet": [
         {
@@ -4907,6 +4913,4671 @@
         }
       ],
       "short": "Cardinals"
+    },
+    "houston": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401925811",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "9:00 PM",
+          "opponent": "La Salle",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "CBSSN",
+          "city": "Houston, TX",
+          "final": {
+            "us": 94,
+            "them": 55
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401918053",
+          "date": "2026-11-08",
+          "worn": "white",
+          "time": "8:30 PM",
+          "opponent": "California",
+          "site": "neutral",
+          "venue": "Tahoe Blue Event Center",
+          "tv": "CW",
+          "designated": "home",
+          "city": "Stateline, NV",
+          "final": {
+            "us": 86,
+            "them": 68
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "California wore navy"
+        },
+        {
+          "espnId": "401925702",
+          "date": "2026-11-11",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Jacksonville State",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN+",
+          "city": "Houston, TX",
+          "final": {
+            "us": 92,
+            "them": 46
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401920511",
+          "date": "2026-11-17",
+          "worn": "white",
+          "time": "2:00 PM",
+          "opponent": "Rutgers",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 85,
+            "them": 73
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Rutgers wore scarlet"
+        },
+        {
+          "espnId": "401920514",
+          "date": "2026-11-18",
+          "worn": "black",
+          "time": "4:48 PM",
+          "opponent": "Florida",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 86,
+            "them": 76
+          },
+          "source": "ESPN game photos",
+          "opponentWore": "Florida wore orange"
+        },
+        {
+          "espnId": "401920518",
+          "date": "2026-11-19",
+          "worn": "black",
+          "time": "11:00 PM",
+          "opponent": "Kansas",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 92,
+            "them": 83
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Kansas wore white"
+        },
+        {
+          "espnId": "401925703",
+          "date": "2026-11-27",
+          "worn": "white",
+          "time": "7:30 PM",
+          "opponent": "Oakland",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "CBSSN",
+          "city": "Houston, TX",
+          "final": {
+            "us": 77,
+            "them": 46
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Oakland wore black"
+        },
+        {
+          "espnId": "401922232",
+          "date": "2026-11-29",
+          "worn": "white",
+          "time": "4:00 PM",
+          "opponent": "Queens University",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN+",
+          "city": "Houston, TX",
+          "final": {
+            "us": 95,
+            "them": 60
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401917921",
+          "date": "2026-12-02",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Central Arkansas",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN+",
+          "city": "Houston, TX",
+          "final": {
+            "us": 77,
+            "them": 38
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401925704",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "5:30 PM",
+          "opponent": "Texas State",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN2",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401906764",
+          "date": "2026-12-08",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Alabama",
+          "site": "neutral",
+          "venue": "Madison Square Garden",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "New York, NY"
+        },
+        {
+          "espnId": "401921705",
+          "date": "2026-12-13",
+          "worn": null,
+          "time": "3:30 PM",
+          "opponent": "LSU",
+          "site": "neutral",
+          "venue": "Toyota Center (Houston)",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401909703",
+          "date": "2026-12-20",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Florida State",
+          "site": "neutral",
+          "venue": "VyStar Veterans Memorial Arena",
+          "tv": "ESPN2",
+          "designated": "away",
+          "city": "Jacksonville, FL"
+        },
+        {
+          "espnId": "401925102",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Texas A&M-Corpus Christi",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN+",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922773",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "TCU",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN2",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922778",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Kansas State",
+          "site": "away",
+          "venue": "Bramlage Coliseum",
+          "tv": "FS1",
+          "city": "Manhattan, KS"
+        },
+        {
+          "espnId": "401922792",
+          "date": "2027-01-10",
+          "worn": null,
+          "time": "5:00 PM",
+          "opponent": "Baylor",
+          "site": "away",
+          "venue": "Foster Pavilion",
+          "tv": "ESPN2",
+          "city": "Waco, TX"
+        },
+        {
+          "espnId": "401922800",
+          "date": "2027-01-13",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Iowa State",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "Peacock",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922804",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Colorado",
+          "site": "away",
+          "venue": "CU Events Center",
+          "tv": null,
+          "city": "Boulder, CO"
+        },
+        {
+          "espnId": "401922813",
+          "date": "2027-01-19",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Texas Tech",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": null,
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922818",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Arizona State",
+          "site": "away",
+          "venue": "Desert Financial Arena",
+          "tv": null,
+          "city": "Tempe, AZ"
+        },
+        {
+          "espnId": "401922695",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "BYU",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": null,
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401920523",
+          "date": "2027-02-01",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Kansas",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922710",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": null,
+          "opponent": "Arizona",
+          "site": "away",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922716",
+          "date": "2027-02-10",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "UCF",
+          "site": "away",
+          "venue": "Addition Financial Arena",
+          "tv": "Peacock",
+          "city": "Orlando, FL"
+        },
+        {
+          "espnId": "401922725",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Utah",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN2",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401920525",
+          "date": "2027-02-15",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Texas Tech",
+          "site": "away",
+          "venue": "United Supermarkets Arena",
+          "tv": "ESPN",
+          "city": "Lubbock, TX"
+        },
+        {
+          "espnId": "401922854",
+          "date": "2027-02-21",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Oklahoma State",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "FS1",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922744",
+          "date": "2027-02-24",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Colorado",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": null,
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401922855",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "West Virginia",
+          "site": "away",
+          "venue": "Hope Coliseum",
+          "tv": "CBS",
+          "city": "Morgantown, WV"
+        },
+        {
+          "espnId": "401922756",
+          "date": "2027-03-02",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Cincinnati",
+          "site": "away",
+          "venue": "Fifth Third Arena (OH)",
+          "tv": "Peacock",
+          "city": "Cincinnati, OH"
+        },
+        {
+          "espnId": "401922762",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Arizona",
+          "site": "home",
+          "venue": "Fertitta Center",
+          "tv": "ESPN",
+          "city": "Houston, TX"
+        }
+      ],
+      "key": "houston",
+      "espnId": 248,
+      "school": "Houston",
+      "nickname": "Cougars",
+      "short": "Cougars",
+      "tag": "houston-cougars",
+      "conf": "big-12",
+      "confName": "Big 12",
+      "logo": "/logos/teams/ncaa-houston-cougars.png",
+      "brand": "Jordan Brand",
+      "primary": "#C8102E",
+      "secondary": "#231F20",
+      "arena": "Fertitta Center",
+      "footballSlug": "houston-uniform-schedule-2026",
+      "home": "white",
+      "road": "black",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#C8102E",
+          "text": "#C8102E",
+          "desc": "White jersey with Houston in red script across the chest and red numbers, red trim at the collar and arm holes, with white shorts. Worn at every home game so far.",
+          "short": "White"
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "jersey": "#1a1a1a",
+          "trim": "#C8102E",
+          "text": "#C8102E",
+          "desc": "Black jersey with Houston in red script outlined in white, red numbers outlined in white, and red and white stripes around the collar, the arm holes and down the sides, with black shorts.",
+          "short": "Black"
+        }
+      ],
+      "newThisSeason": "Houston has not posted a new basketball uniform for 2026-27. The two looks seen so far are the white home set with the red Houston script and a black set with the same red script. Houston wore a light blue Houston Blue uniform for one home game in each of the last two seasons (January 2025 and January 2026) but has not announced a Houston Blue date this season."
+    },
+    "florida": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [
+        {
+          "date": "2026-12-01",
+          "uniform": "throwback1994",
+          "label": "1994 Final Four throwback vs. Duke",
+          "sourceLabel": "Florida's own post",
+          "sourceUrl": "https://x.com/GatorsMBK/status/2127116137242746914",
+          "tweet": "https://twitter.com/GatorsMBK/status/2127116137242746914",
+          "credit": "@GatorsMBK"
+        }
+      ],
+      "related": [
+        [
+          "florida-basketball-throwback-uniforms-2026",
+          "Florida Basketball Throwback Uniforms 2026: The 1994 Final Four Look The Gators Wore Vs. Duke"
+        ]
+      ],
+      "games": [
+        {
+          "espnId": "401906769",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "6:00 PM",
+          "opponent": "Miami",
+          "site": "neutral",
+          "venue": "Benchmark International Arena",
+          "tv": "ESPNEWS",
+          "designated": "home",
+          "city": "Tampa, FL",
+          "final": {
+            "us": 77,
+            "them": 67
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Miami wore orange"
+        },
+        {
+          "espnId": "401906770",
+          "date": "2026-11-05",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Jacksonville",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SECN+",
+          "city": "Gainesville, FL",
+          "final": {
+            "us": 88,
+            "them": 57
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401906771",
+          "date": "2026-11-10",
+          "worn": "royal",
+          "time": "6:00 PM",
+          "opponent": "Florida State",
+          "site": "away",
+          "venue": "Donald L. Tucker Center",
+          "tv": "ESPN2",
+          "city": "Tallahassee, FL",
+          "final": {
+            "us": 81,
+            "them": 72
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Florida State wore white"
+        },
+        {
+          "espnId": "401906772",
+          "date": "2026-11-13",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Merrimack",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL",
+          "final": {
+            "us": 83,
+            "them": 54
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Merrimack wore navy"
+        },
+        {
+          "espnId": "401906773",
+          "date": "2026-11-17",
+          "worn": "white",
+          "time": "4:51 PM",
+          "opponent": "Notre Dame",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 86,
+            "them": 78
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Notre Dame wore navy"
+        },
+        {
+          "espnId": "401920514",
+          "date": "2026-11-18",
+          "worn": "orange",
+          "time": "4:48 PM",
+          "opponent": "Houston",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 76,
+            "them": 86
+          },
+          "source": "ESPN game photos",
+          "opponentWore": "Houston wore black"
+        },
+        {
+          "espnId": "401920517",
+          "date": "2026-11-19",
+          "worn": "royal",
+          "time": "2:30 PM",
+          "opponent": "West Virginia",
+          "site": "neutral",
+          "venue": "Michelob ULTRA Arena",
+          "tv": "ESPN",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 85,
+            "them": 72
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "West Virginia wore white"
+        },
+        {
+          "espnId": "401906774",
+          "date": "2026-11-24",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Milwaukee",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SECN+",
+          "city": "Gainesville, FL",
+          "final": {
+            "us": 76,
+            "them": 67
+          },
+          "source": "floridagators.com game photo",
+          "opponentWore": "Milwaukee wore black"
+        },
+        {
+          "espnId": "401906775",
+          "date": "2026-12-01",
+          "worn": "throwback1994",
+          "time": "9:30 PM",
+          "opponent": "Duke",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN",
+          "city": "Gainesville, FL",
+          "final": {
+            "us": 63,
+            "them": 74
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Duke wore white"
+        },
+        {
+          "espnId": "401906776",
+          "date": "2026-12-06",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Vermont",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401920313",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Georgia Tech",
+          "site": "neutral",
+          "venue": "Kia Center",
+          "tv": "ESPNU",
+          "designated": "home",
+          "city": "Orlando, FL"
+        },
+        {
+          "espnId": "401911353",
+          "date": "2026-12-18",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Grand Canyon",
+          "site": "neutral",
+          "venue": "VyStar Veterans Memorial Arena",
+          "tv": "ESPNU",
+          "designated": "home",
+          "city": "Jacksonville, FL"
+        },
+        {
+          "espnId": "401906777",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Florida A&M",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401906778",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Long Island University",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902310",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Texas",
+          "site": "away",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902313",
+          "date": "2027-01-06",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Oklahoma",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN2",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902324",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "11:00 AM",
+          "opponent": "Vanderbilt",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902327",
+          "date": "2027-01-13",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Mississippi State",
+          "site": "away",
+          "venue": "Humphrey Coliseum",
+          "tv": null,
+          "city": "Starkville, MS"
+        },
+        {
+          "espnId": "401902335",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Alabama",
+          "site": "away",
+          "venue": "Coleman Coliseum",
+          "tv": null,
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902348",
+          "date": "2027-01-20",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Texas A&M",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": null,
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902353",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Georgia",
+          "site": "away",
+          "venue": "Stegeman Coliseum",
+          "tv": null,
+          "city": "Athens, GA"
+        },
+        {
+          "espnId": "401902369",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "Tennessee",
+          "site": "away",
+          "venue": "Food City Center",
+          "tv": null,
+          "city": "Knoxville, TN"
+        },
+        {
+          "espnId": "401902377",
+          "date": "2027-02-02",
+          "worn": null,
+          "time": null,
+          "opponent": "South Carolina",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902382",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Texas",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902386",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Auburn",
+          "site": "away",
+          "venue": "Neville Arena",
+          "tv": "ESPN2",
+          "city": "Auburn, AL"
+        },
+        {
+          "espnId": "401902395",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Missouri",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": null,
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902403",
+          "date": "2027-02-17",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "LSU",
+          "site": "away",
+          "venue": "Pete Maravich Assembly Center",
+          "tv": "SEC Network",
+          "city": "Baton Rouge, LA"
+        },
+        {
+          "espnId": "401902411",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Georgia",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "SEC Network",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902421",
+          "date": "2027-02-24",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Ole Miss",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": null,
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902424",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "3:00 PM",
+          "opponent": "Arkansas",
+          "site": "away",
+          "venue": "Bud Walton Arena",
+          "tv": "ABC",
+          "city": "Fayetteville, AR"
+        },
+        {
+          "espnId": "401902438",
+          "date": "2027-03-02",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "South Carolina",
+          "site": "away",
+          "venue": "Colonial Life Arena",
+          "tv": "SEC Network",
+          "city": "Columbia, SC"
+        },
+        {
+          "espnId": "401902444",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": null,
+          "opponent": "Kentucky",
+          "site": "home",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN",
+          "city": "Gainesville, FL"
+        }
+      ],
+      "key": "florida",
+      "espnId": 57,
+      "school": "Florida",
+      "nickname": "Gators",
+      "short": "Gators",
+      "tag": "florida-gators",
+      "conf": "sec",
+      "confName": "SEC",
+      "logo": "/logos/teams/ncaa-florida-gators.png",
+      "brand": "Jordan Brand",
+      "primary": "#0021A5",
+      "secondary": "#FA4616",
+      "arena": "Exactech Arena",
+      "footballSlug": "florida-uniform-schedule-2026",
+      "home": "white",
+      "road": "royal",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#0021A5",
+          "text": "#0021A5",
+          "desc": "White jersey with FLORIDA in royal blue block letters outlined in orange, royal blue numbers, an orange collar and royal blue and orange stripes down the sides. White shorts with a Gator logo on the leg.",
+          "short": "White"
+        },
+        {
+          "id": "royal",
+          "name": "Royal Blue",
+          "jersey": "#0021A5",
+          "trim": "#FA4616",
+          "text": "#FA4616",
+          "desc": "Royal blue jersey with FLORIDA in orange block letters with a thin white outline, orange numbers outlined in white and an orange collar, with royal blue shorts.",
+          "short": "Royal blue"
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "jersey": "#FA4616",
+          "trim": "#0021A5",
+          "text": "#0021A5",
+          "desc": "Orange jersey with Gators in royal blue script outlined in white, royal blue numbers, royal blue collar and arm holes and royal blue and white stripes down the sides. Worn against Houston in Las Vegas.",
+          "short": "Orange"
+        },
+        {
+          "id": "throwback1994",
+          "name": "1994 Final Four Throwback",
+          "jersey": "#0021A5",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Royal blue jersey with FLORIDA in white outlined in orange, white numbers, white side panels and an orange waistband. The royal blue shorts carry the old block F on a white side panel. It honors Florida's 1994 Final Four team.",
+          "short": "Royal blue 1994 throwback",
+          "special": true
+        }
+      ],
+      "newThisSeason": "The one new look so far is the royal blue 1994 Final Four throwback, posted by Florida on November 29 and worn once, against Duke on December 1. Florida has not posted any other throwback dates. The white, royal blue and orange jerseys are the everyday sets."
+    },
+    "illinois": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401913525",
+          "date": "2026-11-02",
+          "worn": "orange",
+          "time": "8:00 PM",
+          "opponent": "Fairleigh Dickinson",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "BTN",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 120,
+            "them": 45
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Fairleigh Dickinson wore navy"
+        },
+        {
+          "espnId": "401913526",
+          "date": "2026-11-05",
+          "worn": "white",
+          "time": "8:30 PM",
+          "opponent": "Pennsylvania",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "FS1",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 112,
+            "them": 70
+          },
+          "source": "fightingillini.com game photo",
+          "opponentWore": "Penn wore navy"
+        },
+        {
+          "espnId": "401913527",
+          "date": "2026-11-10",
+          "worn": "orange",
+          "time": "8:00 PM",
+          "opponent": "Texas Tech",
+          "site": "away",
+          "venue": "United Supermarkets Arena",
+          "tv": "Peacock",
+          "city": "Lubbock, TX",
+          "final": {
+            "us": 78,
+            "them": 84
+          },
+          "source": "fightingillini.com game photo"
+        },
+        {
+          "espnId": "401913528",
+          "date": "2026-11-13",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Sam Houston",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "B1G+",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 108,
+            "them": 86
+          },
+          "source": "ESPN game highlights and fightingillini.com game photo",
+          "opponentWore": "Sam Houston wore orange"
+        },
+        {
+          "espnId": "401909566",
+          "date": "2026-11-17",
+          "worn": "fightingillini",
+          "time": "7:00 PM",
+          "opponent": "Duke",
+          "site": "away",
+          "venue": "Cameron Indoor Stadium",
+          "tv": "ESPN",
+          "city": "Durham, NC",
+          "final": {
+            "us": 99,
+            "them": 78
+          },
+          "source": "ESPN game highlights and goduke.com game photo",
+          "opponentWore": "Duke wore black"
+        },
+        {
+          "espnId": "401913529",
+          "date": "2026-11-20",
+          "worn": "orange",
+          "time": "9:00 PM",
+          "opponent": "Eastern Illinois",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "BTN",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 114,
+            "them": 52
+          },
+          "source": "fightingillini.com game photo",
+          "opponentWore": "Eastern Illinois wore white"
+        },
+        {
+          "espnId": "401913530",
+          "date": "2026-11-23",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Winthrop",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "BTN",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 133,
+            "them": 83
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Winthrop wore black"
+        },
+        {
+          "espnId": "401913531",
+          "date": "2026-11-27",
+          "worn": "white",
+          "time": "6:00 PM",
+          "opponent": "Western Kentucky",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "FS1",
+          "city": "Champaign, IL",
+          "final": {
+            "us": 116,
+            "them": 76
+          },
+          "source": "fightingillini.com game photo"
+        },
+        {
+          "espnId": "401913532",
+          "date": "2026-12-04",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "UConn",
+          "site": "neutral",
+          "venue": "United Center",
+          "tv": "Fox",
+          "designated": "home",
+          "city": "Chicago, IL"
+        },
+        {
+          "espnId": "401921883",
+          "date": "2026-12-08",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Minnesota",
+          "site": "away",
+          "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+          "tv": "Peacock",
+          "city": "Minneapolis, MN"
+        },
+        {
+          "espnId": "401921888",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Penn State",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "FS1",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401913533",
+          "date": "2026-12-20",
+          "worn": null,
+          "time": "7:30 PM",
+          "opponent": "Missouri",
+          "site": "neutral",
+          "venue": "Enterprise Center",
+          "tv": "ESPN2",
+          "designated": "away",
+          "city": "St. Louis, MO"
+        },
+        {
+          "espnId": "401913534",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Seattle U",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "B1G+",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921836",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Wisconsin",
+          "site": "away",
+          "venue": "Kohl Center",
+          "tv": "Fox",
+          "city": "Madison, WI"
+        },
+        {
+          "espnId": "401921900",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Purdue",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "Peacock",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921909",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Ohio State",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "CBS",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921918",
+          "date": "2027-01-13",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Northwestern",
+          "site": "away",
+          "venue": "Welsh-Ryan Arena",
+          "tv": "BTN",
+          "city": "Evanston, IL"
+        },
+        {
+          "espnId": "401921920",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Maryland",
+          "site": "away",
+          "venue": "XFINITY Center",
+          "tv": "Peacock",
+          "city": "College Park, MD"
+        },
+        {
+          "espnId": "401921927",
+          "date": "2027-01-19",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Nebraska",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "Peacock",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921788",
+          "date": "2027-01-24",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Indiana",
+          "site": "away",
+          "venue": "Simon Skjodt Assembly Hall",
+          "tv": "CBS",
+          "city": "Bloomington, IN"
+        },
+        {
+          "espnId": "401921944",
+          "date": "2027-01-27",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "USC",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "BTN",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401912715",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "North Carolina",
+          "site": "neutral",
+          "venue": "Bridgestone Arena",
+          "tv": null,
+          "designated": "away",
+          "city": "Nashville, TN"
+        },
+        {
+          "espnId": "401921952",
+          "date": "2027-02-02",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "UCLA",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "Peacock",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921956",
+          "date": "2027-02-05",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Michigan State",
+          "site": "neutral",
+          "venue": "State Farm Center",
+          "tv": "Fox",
+          "designated": "away",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921963",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Michigan",
+          "site": "away",
+          "venue": "Crisler Center",
+          "tv": "Peacock",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921969",
+          "date": "2027-02-12",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Purdue",
+          "site": "away",
+          "venue": "Mackey Arena",
+          "tv": "Fox",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921975",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Northwestern",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "BTN",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921984",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "5:00 PM",
+          "opponent": "Oregon",
+          "site": "away",
+          "venue": "Matthew Knight Arena",
+          "tv": "Fox",
+          "city": "Eugene, OR"
+        },
+        {
+          "espnId": "401921992",
+          "date": "2027-02-23",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "Washington",
+          "site": "away",
+          "venue": "Alaska Airlines Arena",
+          "tv": "FS1",
+          "city": "Seattle, WA"
+        },
+        {
+          "espnId": "401921870",
+          "date": "2027-02-28",
+          "worn": null,
+          "time": "1:30 PM",
+          "opponent": "Wisconsin",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "CBS",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401922008",
+          "date": "2027-03-03",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Rutgers",
+          "site": "away",
+          "venue": "Jersey Mike’s Arena",
+          "tv": "BTN",
+          "city": "Piscataway, NJ"
+        },
+        {
+          "espnId": "401922011",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Iowa",
+          "site": "home",
+          "venue": "State Farm Center",
+          "tv": "Fox",
+          "city": "Champaign, IL"
+        }
+      ],
+      "key": "illinois",
+      "espnId": 356,
+      "school": "Illinois",
+      "nickname": "Fighting Illini",
+      "short": "Fighting Illini",
+      "tag": "illinois-fighting-illini",
+      "conf": "big-ten",
+      "confName": "Big Ten",
+      "logo": "/logos/teams/ncaa-illinois-fighting-illini.png",
+      "brand": "Nike",
+      "primary": "#E84A27",
+      "secondary": "#13294B",
+      "arena": "State Farm Center",
+      "footballSlug": "illinois-uniform-schedule-2026",
+      "home": "white",
+      "road": "orange",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#13294B",
+          "text": "#E84A27",
+          "desc": "White jersey with Illinois in orange script outlined in navy, navy numbers outlined in orange, and navy collar and arm holes with an orange stripe. White shorts with navy and orange piping and the block I in a diamond on the leg.",
+          "short": "White"
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "jersey": "#E84A27",
+          "trim": "#13294B",
+          "text": "#13294B",
+          "desc": "Orange jersey with Illinois in navy script outlined in white, navy numbers outlined in white and navy and white trim at the collar and arm holes. The shorts carry the block I in a diamond. Illinois wears it at home as well as on the road.",
+          "short": "Orange"
+        },
+        {
+          "id": "fightingillini",
+          "name": "Orange Fighting Illini Alternate",
+          "jersey": "#E84A27",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Orange jersey with FIGHTING arched in white above a white number and ILLINI below it, white names on the back and white side panels on the jersey and shorts. Worn once, at Duke.",
+          "short": "Orange Fighting Illini alternate",
+          "special": true
+        }
+      ],
+      "newThisSeason": "Illinois has not announced a new uniform for 2026-27. The one different look so far is an orange alternate with FIGHTING and ILLINI in white around the number, worn at Duke on November 17. The everyday sets carry the Illinois script."
+    },
+    "texas": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401906863",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "9:00 PM",
+          "opponent": "Chicago State",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SEC Network",
+          "city": "Austin, TX",
+          "final": {
+            "us": 109,
+            "them": 59
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Chicago State wore green"
+        },
+        {
+          "espnId": "401906864",
+          "date": "2026-11-05",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Gardner-Webb",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX",
+          "final": {
+            "us": 98,
+            "them": 50
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Gardner-Webb wore red"
+        },
+        {
+          "espnId": "401906865",
+          "date": "2026-11-09",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Grambling",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SEC Network",
+          "city": "Austin, TX",
+          "final": {
+            "us": 93,
+            "them": 62
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Grambling wore black"
+        },
+        {
+          "espnId": "401906866",
+          "date": "2026-11-15",
+          "worn": "white",
+          "time": "3:00 PM",
+          "opponent": "Baylor",
+          "site": "neutral",
+          "venue": "Frost Bank Center",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "San Antonio, TX",
+          "final": {
+            "us": 75,
+            "them": 72
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Baylor wore green"
+        },
+        {
+          "espnId": "401906867",
+          "date": "2026-11-19",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Southern Utah",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX",
+          "final": {
+            "us": 92,
+            "them": 68
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Southern Utah wore red"
+        },
+        {
+          "espnId": "401906868",
+          "date": "2026-11-22",
+          "worn": "white",
+          "time": "3:00 PM",
+          "opponent": "Southern Indiana",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX",
+          "final": {
+            "us": 97,
+            "them": 61
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Southern Indiana wore red"
+        },
+        {
+          "espnId": "401906869",
+          "date": "2026-11-26",
+          "worn": "white",
+          "time": "2:30 PM",
+          "opponent": "Georgetown",
+          "site": "neutral",
+          "venue": "Jenny Craig Pavilion",
+          "tv": "FS1",
+          "designated": "home",
+          "city": "San Diego, CA",
+          "final": {
+            "us": 92,
+            "them": 83
+          },
+          "source": "texassports.com game photos"
+        },
+        {
+          "espnId": "401921718",
+          "date": "2026-11-27",
+          "worn": "orangescript",
+          "time": "5:00 PM",
+          "opponent": "Saint Mary's",
+          "site": "neutral",
+          "venue": "Jenny Craig Pavilion",
+          "tv": "Fox",
+          "designated": "away",
+          "city": "San Diego, CA",
+          "final": {
+            "us": 76,
+            "them": 73
+          },
+          "source": "texassports.com postgame photo and smcgaels.com game photo",
+          "opponentWore": "Saint Mary's wore white"
+        },
+        {
+          "espnId": "401906870",
+          "date": "2026-12-01",
+          "worn": "orange",
+          "time": "9:00 PM",
+          "opponent": "Louisville",
+          "site": "away",
+          "venue": "KFC Yum! Center",
+          "tv": "ESPN2",
+          "city": "Louisville, KY",
+          "final": {
+            "us": 77,
+            "them": 64
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Louisville wore white"
+        },
+        {
+          "espnId": "401906871",
+          "date": "2026-12-08",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Jackson State",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401906872",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "5:30 PM",
+          "opponent": "Miami",
+          "site": "neutral",
+          "venue": "Toyota Center (Houston)",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Houston, TX"
+        },
+        {
+          "espnId": "401906873",
+          "date": "2026-12-16",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Memphis",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "ESPN2",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401906874",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Prairie View A&M",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401906875",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "East Texas A&M",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "SECN+",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902310",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Florida",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902317",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Georgia",
+          "site": "away",
+          "venue": "Stegeman Coliseum",
+          "tv": null,
+          "city": "Athens, GA"
+        },
+        {
+          "espnId": "401902325",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Ole Miss",
+          "site": "away",
+          "venue": "The Sandy and John Black Pavilion at Ole Miss",
+          "tv": "ESPNU",
+          "city": "Oxford, MS"
+        },
+        {
+          "espnId": "401902334",
+          "date": "2027-01-12",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Auburn",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902342",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Oklahoma",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902343",
+          "date": "2027-01-19",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "LSU",
+          "site": "away",
+          "venue": "Pete Maravich Assembly Center",
+          "tv": "SEC Network",
+          "city": "Baton Rouge, LA"
+        },
+        {
+          "espnId": "401902356",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Arkansas",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902363",
+          "date": "2027-01-27",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "South Carolina",
+          "site": "away",
+          "venue": "Colonial Life Arena",
+          "tv": "SEC Network",
+          "city": "Columbia, SC"
+        },
+        {
+          "espnId": "401902370",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Kentucky",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902382",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Florida",
+          "site": "away",
+          "venue": "Tower Hill Arena",
+          "tv": "ESPN",
+          "city": "Gainesville, FL"
+        },
+        {
+          "espnId": "401902391",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Alabama",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": "ESPN",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902399",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Vanderbilt",
+          "site": "away",
+          "venue": "Memorial Gymnasium (TN)",
+          "tv": null,
+          "city": "Nashville, TN"
+        },
+        {
+          "espnId": "401902406",
+          "date": "2027-02-17",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Texas A&M",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902409",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Oklahoma",
+          "site": "away",
+          "venue": "Lloyd Noble Center",
+          "tv": "ESPN",
+          "city": "Norman, OK"
+        },
+        {
+          "espnId": "401902417",
+          "date": "2027-02-24",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Mississippi State",
+          "site": "away",
+          "venue": "Humphrey Coliseum",
+          "tv": null,
+          "city": "Starkville, MS"
+        },
+        {
+          "espnId": "401902430",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": null,
+          "opponent": "Tennessee",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902435",
+          "date": "2027-03-02",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Missouri",
+          "site": "home",
+          "venue": "Moody Center",
+          "tv": null,
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902443",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Texas A&M",
+          "site": "away",
+          "venue": "Reed Arena",
+          "tv": "SEC Network",
+          "city": "College Station, TX"
+        }
+      ],
+      "key": "texas",
+      "espnId": 251,
+      "school": "Texas",
+      "nickname": "Longhorns",
+      "short": "Longhorns",
+      "tag": "texas-longhorns",
+      "conf": "sec",
+      "confName": "SEC",
+      "logo": "/logos/teams/ncaa-texas-longhorns.png",
+      "brand": "Nike",
+      "primary": "#BF5700",
+      "secondary": "#333F48",
+      "arena": "Moody Center",
+      "footballSlug": "texas-uniform-schedule-2026",
+      "home": "white",
+      "road": "orange",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#BF5700",
+          "text": "#BF5700",
+          "desc": "White jersey with TEXAS arched in burnt orange block letters, burnt orange numbers and names, burnt orange collar and arm holes, and white shorts with angled burnt orange side panels. New this season, posted by Texas on September 23.",
+          "short": "White"
+        },
+        {
+          "id": "orange",
+          "name": "Burnt Orange",
+          "jersey": "#BF5700",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Burnt orange jersey with TEXAS in white block letters, white numbers and names, and white collar and arm holes. Worn at Louisville.",
+          "short": "Burnt orange"
+        },
+        {
+          "id": "orangescript",
+          "name": "Burnt Orange Script",
+          "jersey": "#BF5700",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Burnt orange jersey with Texas in white script instead of block letters, white numbers and white collar trim, with burnt orange shorts trimmed in white. Worn against Saint Mary's in San Diego.",
+          "short": "Burnt orange script",
+          "special": true
+        }
+      ],
+      "embeds": [
+        {
+          "tweet": "https://twitter.com/TexasMBB/status/2102845910489124924",
+          "credit": "@TexasMBB"
+        }
+      ],
+      "newThisSeason": "Yes. Texas posted a new white home uniform on September 23, with TEXAS arched in burnt orange block letters. Texas has also worn two different burnt orange jerseys: one with TEXAS in block letters (at Louisville) and one with Texas in script (against Saint Mary's)."
+    },
+    "arizona": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401909738",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "10:00 PM",
+          "opponent": "UCLA",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "TNT",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 75,
+            "them": 84
+          },
+          "source": "arizonawildcats.com and uclabruins.com game photos",
+          "opponentWore": "UCLA wore blue"
+        },
+        {
+          "espnId": "401909739",
+          "date": "2026-11-05",
+          "worn": "white",
+          "time": "10:30 PM",
+          "opponent": "Cal Poly",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "truTV",
+          "city": "Tucson, AZ",
+          "final": {
+            "us": 104,
+            "them": 84
+          },
+          "source": "arizonawildcats.com game photo",
+          "opponentWore": "Cal Poly wore green"
+        },
+        {
+          "espnId": "401909740",
+          "date": "2026-11-10",
+          "worn": "white",
+          "time": "9:00 PM",
+          "opponent": "Northern Arizona",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN+",
+          "city": "Tucson, AZ",
+          "final": {
+            "us": 90,
+            "them": 59
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Northern Arizona wore navy"
+        },
+        {
+          "espnId": "401909741",
+          "date": "2026-11-13",
+          "worn": "navy",
+          "time": "9:00 PM",
+          "opponent": "Auburn",
+          "site": "away",
+          "venue": "Neville Arena",
+          "tv": "ESPN2",
+          "city": "Auburn, AL",
+          "final": {
+            "us": 80,
+            "them": 69
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Auburn wore white"
+        },
+        {
+          "espnId": "401909742",
+          "date": "2026-11-18",
+          "worn": "red",
+          "time": "9:00 PM",
+          "opponent": "UConn",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "FS1",
+          "city": "Tucson, AZ",
+          "final": {
+            "us": 85,
+            "them": 79
+          },
+          "source": "uconnhuskies.com game photo",
+          "opponentWore": "UConn wore navy"
+        },
+        {
+          "espnId": "401909743",
+          "date": "2026-11-23",
+          "worn": "white",
+          "time": "11:55 PM",
+          "opponent": "Colorado State",
+          "site": "neutral",
+          "venue": "Lahaina Civic Center",
+          "tv": "ESPN2",
+          "designated": "home",
+          "city": "Maui, HI",
+          "final": {
+            "us": 96,
+            "them": 83
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Colorado State wore green"
+        },
+        {
+          "espnId": "401921710",
+          "date": "2026-11-24",
+          "worn": "white",
+          "time": "5:00 PM",
+          "opponent": "Providence",
+          "site": "neutral",
+          "venue": "Lahaina Civic Center",
+          "tv": "ESPN2",
+          "designated": "home",
+          "city": "Maui, HI",
+          "final": {
+            "us": 84,
+            "them": 66
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Providence wore black"
+        },
+        {
+          "espnId": "401921715",
+          "date": "2026-11-25",
+          "worn": "white",
+          "time": "2:30 PM",
+          "opponent": "Ole Miss",
+          "site": "neutral",
+          "venue": "Lahaina Civic Center",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Maui, HI",
+          "final": {
+            "us": 84,
+            "them": 73
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Ole Miss wore powder blue"
+        },
+        {
+          "espnId": "401909744",
+          "date": "2026-12-01",
+          "worn": "white",
+          "time": "9:00 PM",
+          "opponent": "LSU New Orleans",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN+",
+          "city": "Tucson, AZ",
+          "final": {
+            "us": 97,
+            "them": 63
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "New Orleans wore purple"
+        },
+        {
+          "espnId": "401909745",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "St. John's",
+          "site": "away",
+          "venue": "Madison Square Garden",
+          "tv": "Fox",
+          "city": "New York, NY"
+        },
+        {
+          "espnId": "401909746",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "2:30 PM",
+          "opponent": "Tennessee Tech",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "CBSSN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401909747",
+          "date": "2026-12-19",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Arkansas",
+          "site": "neutral",
+          "venue": "Mortgage Matchup Center",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Phoenix, AZ"
+        },
+        {
+          "espnId": "401909748",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Northern Illinois",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "CBSSN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401909749",
+          "date": "2026-12-28",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Incarnate Word",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "truTV",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922769",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Iowa State",
+          "site": "away",
+          "venue": "Hilton Coliseum",
+          "tv": "ESPN",
+          "city": "Ames, IA"
+        },
+        {
+          "espnId": "401922782",
+          "date": "2027-01-06",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "UCF",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "Peacock",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922785",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Kansas State",
+          "site": "away",
+          "venue": "Bramlage Coliseum",
+          "tv": "CBS",
+          "city": "Manhattan, KS"
+        },
+        {
+          "espnId": "401922794",
+          "date": "2027-01-12",
+          "worn": null,
+          "time": "11:00 PM",
+          "opponent": "BYU",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922801",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Arizona State",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": null,
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922816",
+          "date": "2027-01-22",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Texas Tech",
+          "site": "away",
+          "venue": "United Supermarkets Arena",
+          "tv": "Fox",
+          "city": "Lubbock, TX"
+        },
+        {
+          "espnId": "401922823",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "Utah",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "FS1",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922692",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "West Virginia",
+          "site": "away",
+          "venue": "Hope Coliseum",
+          "tv": null,
+          "city": "Morgantown, WV"
+        },
+        {
+          "espnId": "401922700",
+          "date": "2027-02-02",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Cincinnati",
+          "site": "away",
+          "venue": "Fifth Third Arena (OH)",
+          "tv": "Peacock",
+          "city": "Cincinnati, OH"
+        },
+        {
+          "espnId": "401922710",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": null,
+          "opponent": "Houston",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401920524",
+          "date": "2027-02-08",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "TCU",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN2",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922719",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Arizona State",
+          "site": "away",
+          "venue": "Desert Financial Arena",
+          "tv": "Fox",
+          "city": "Tempe, AZ"
+        },
+        {
+          "espnId": "401922727",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Oklahoma State",
+          "site": "away",
+          "venue": "Gallagher-Iba Arena",
+          "tv": null,
+          "city": "Stillwater, OK"
+        },
+        {
+          "espnId": "401922736",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": null,
+          "opponent": "Kansas",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "ESPN",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401920526",
+          "date": "2027-02-22",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "BYU",
+          "site": "away",
+          "venue": "Marriott Center",
+          "tv": "ESPN",
+          "city": "Provo, UT"
+        },
+        {
+          "espnId": "401922750",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Baylor",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "CBS",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922759",
+          "date": "2027-03-03",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Colorado",
+          "site": "home",
+          "venue": "McKale Center at ALKEME Arena",
+          "tv": "FS1",
+          "city": "Tucson, AZ"
+        },
+        {
+          "espnId": "401922762",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Houston",
+          "site": "away",
+          "venue": "Fertitta Center",
+          "tv": "ESPN",
+          "city": "Houston, TX"
+        }
+      ],
+      "key": "arizona",
+      "espnId": 12,
+      "school": "Arizona",
+      "nickname": "Wildcats",
+      "short": "Wildcats",
+      "tag": "arizona-wildcats",
+      "conf": "big-12",
+      "confName": "Big 12",
+      "logo": "/logos/teams/ncaa-arizona-wildcats.png",
+      "brand": "Nike",
+      "primary": "#CC0033",
+      "secondary": "#003366",
+      "arena": "McKale Center",
+      "footballSlug": "arizona-uniform-schedule-2026",
+      "home": "white",
+      "road": "navy",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#CC0033",
+          "text": "#CC0033",
+          "desc": "White jersey with ARIZONA arched in red outlined in navy, red numbers outlined in navy, red collar and arm holes and red side panels. The shorts have a red side panel and two red stripes at the hem. The Carvana patch sits on the chest.",
+          "short": "White"
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "jersey": "#003366",
+          "trim": "#CC0033",
+          "text": "#CC0033",
+          "desc": "Navy jersey with ARIZONA in red outlined in white, red numbers outlined in white and a white stripe down the side. The navy shorts carry CATS in red down the leg. Worn at Auburn.",
+          "short": "Navy"
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "jersey": "#CC0033",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Red jersey, worn at home against UConn on November 18.",
+          "short": "Red"
+        }
+      ],
+      "embeds": [
+        {
+          "tweet": "https://twitter.com/ArizonaMBB/status/2116263101679206578",
+          "credit": "@ArizonaMBB"
+        }
+      ],
+      "newThisSeason": "The jerseys are Arizona's familiar red, white and navy set. What is new is the chest: Arizona signed Carvana as its jersey patch sponsor, announced by the team on October 30, in the first season the NCAA allows sponsor patches."
+    },
+    "michiganstate": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401924856",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Quinnipiac",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "B1G+",
+          "city": "East Lansing, MI",
+          "final": {
+            "us": 96,
+            "them": 59
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Quinnipiac wore navy"
+        },
+        {
+          "espnId": "401925754",
+          "date": "2026-11-05",
+          "worn": "white",
+          "time": "8:00 PM",
+          "opponent": "Toledo",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "Peacock",
+          "city": "East Lansing, MI",
+          "final": {
+            "us": 91,
+            "them": 61
+          },
+          "source": "msuspartans.com game photo",
+          "opponentWore": "Toledo wore gold"
+        },
+        {
+          "espnId": "401909564",
+          "date": "2026-11-10",
+          "worn": "green",
+          "time": "7:00 PM",
+          "opponent": "Duke",
+          "site": "neutral",
+          "venue": "United Center",
+          "tv": "ESPN",
+          "designated": "away",
+          "city": "Chicago, IL",
+          "final": {
+            "us": 79,
+            "them": 73
+          },
+          "source": "ESPN game highlights and goduke.com game photo",
+          "opponentWore": "Duke wore white"
+        },
+        {
+          "espnId": "401925755",
+          "date": "2026-11-13",
+          "worn": "green",
+          "time": "7:00 PM",
+          "opponent": "Northern Iowa",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "FS1",
+          "city": "East Lansing, MI",
+          "final": {
+            "us": 106,
+            "them": 72
+          },
+          "source": "msuspartans.com game photo"
+        },
+        {
+          "espnId": "401906851",
+          "date": "2026-11-17",
+          "worn": "green",
+          "time": "9:00 PM",
+          "opponent": "Tennessee",
+          "site": "away",
+          "venue": "Food City Center",
+          "tv": "ESPN2",
+          "city": "Knoxville, TN",
+          "final": {
+            "us": 46,
+            "them": 61
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Tennessee wore its cream alternate"
+        },
+        {
+          "espnId": "401925756",
+          "date": "2026-11-21",
+          "worn": "white",
+          "time": "12:00 PM",
+          "opponent": "Detroit Mercy",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI",
+          "final": {
+            "us": 91,
+            "them": 70
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Detroit Mercy wore navy"
+        },
+        {
+          "espnId": "401925757",
+          "date": "2026-11-26",
+          "worn": "whitescript",
+          "time": "4:30 PM",
+          "opponent": "Arkansas",
+          "site": "neutral",
+          "venue": "Little Caesars Arena",
+          "tv": "CBS",
+          "designated": "home",
+          "city": "Detroit, MI",
+          "final": {
+            "us": 70,
+            "them": 67
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Arkansas wore cardinal"
+        },
+        {
+          "espnId": "401921877",
+          "date": "2026-12-02",
+          "worn": "white",
+          "time": "6:30 PM",
+          "opponent": "Minnesota",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI",
+          "final": {
+            "us": 81,
+            "them": 67
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Minnesota wore maroon"
+        },
+        {
+          "espnId": "401925758",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "2:30 PM",
+          "opponent": "Drake",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "FS1",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921886",
+          "date": "2026-12-09",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Maryland",
+          "site": "away",
+          "venue": "XFINITY Center",
+          "tv": "BTN",
+          "city": "College Park, MD"
+        },
+        {
+          "espnId": "401924813",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Merrimack",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921675",
+          "date": "2026-12-19",
+          "worn": null,
+          "time": "5:00 PM",
+          "opponent": "Gonzaga",
+          "site": "neutral",
+          "venue": "Acrisure Arena",
+          "tv": null,
+          "designated": "home",
+          "city": "Palm Springs, CA"
+        },
+        {
+          "espnId": "401925759",
+          "date": "2026-12-22",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Oakland",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921190",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Pennsylvania",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "FS1",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921896",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "3:45 PM",
+          "opponent": "Nebraska",
+          "site": "away",
+          "venue": "Pinnacle Bank Arena",
+          "tv": "CBS",
+          "city": "Lincoln, NE"
+        },
+        {
+          "espnId": "401921902",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Washington",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "FS1",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921911",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "UCLA",
+          "site": "away",
+          "venue": "Pauley Pavilion",
+          "tv": "Fox",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921917",
+          "date": "2027-01-12",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "USC",
+          "site": "away",
+          "venue": "Galen Center",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921921",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Oregon",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "FS1",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921934",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Ohio State",
+          "site": "away",
+          "venue": "Schottenstein Center",
+          "tv": "CBS",
+          "city": "Columbus, OH"
+        },
+        {
+          "espnId": "401921939",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Penn State",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921948",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "Purdue",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "Fox",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921953",
+          "date": "2027-02-02",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Maryland",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "Peacock",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921956",
+          "date": "2027-02-05",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Illinois",
+          "site": "neutral",
+          "venue": "State Farm Center",
+          "tv": "Fox",
+          "designated": "home",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921966",
+          "date": "2027-02-10",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Rutgers",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "BTN",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921970",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Michigan",
+          "site": "away",
+          "venue": "Crisler Center",
+          "tv": "CBS",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921976",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Iowa",
+          "site": "away",
+          "venue": "Carver-Hawkeye Arena",
+          "tv": "Peacock",
+          "city": "Iowa City, IA"
+        },
+        {
+          "espnId": "401921983",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Nebraska",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "Fox",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921797",
+          "date": "2027-02-23",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Indiana",
+          "site": "away",
+          "venue": "Simon Skjodt Assembly Hall",
+          "tv": "Peacock",
+          "city": "Bloomington, IN"
+        },
+        {
+          "espnId": "401921997",
+          "date": "2027-02-26",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Michigan",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "Fox",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401922005",
+          "date": "2027-03-02",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Northwestern",
+          "site": "away",
+          "venue": "Welsh-Ryan Arena",
+          "tv": "FS1",
+          "city": "Evanston, IL"
+        },
+        {
+          "espnId": "401921872",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "3:45 PM",
+          "opponent": "Wisconsin",
+          "site": "home",
+          "venue": "Breslin Center",
+          "tv": "CBS",
+          "city": "East Lansing, MI"
+        }
+      ],
+      "key": "michiganstate",
+      "slugSchool": "michigan-state",
+      "espnId": 127,
+      "school": "Michigan State",
+      "nickname": "Spartans",
+      "short": "Spartans",
+      "tag": "michigan-state-spartans",
+      "conf": "big-ten",
+      "confName": "Big Ten",
+      "logo": "/logos/teams/ncaa-michigan-state-spartans.png",
+      "brand": "Nike",
+      "primary": "#18453B",
+      "secondary": "#000000",
+      "arena": "Breslin Center",
+      "footballSlug": "michigan-state-uniform-schedule-2026",
+      "home": "white",
+      "road": "green",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#18453B",
+          "text": "#18453B",
+          "desc": "White jersey with STATE across the chest in green, green numbers and names, green collar and arm holes and a Greek key pattern side panel on the jersey and shorts. The MSUFCU patch sits on the chest.",
+          "short": "White"
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "jersey": "#18453B",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Green jersey with SPARTANS across the chest in white, white numbers and names, white collar and arm holes and the Greek key side panel on the jersey and shorts, with the MSUFCU patch.",
+          "short": "Green"
+        },
+        {
+          "id": "whitescript",
+          "name": "White Script",
+          "jersey": "#ffffff",
+          "trim": "#1f2a26",
+          "text": "#18453B",
+          "desc": "A second white jersey with a script wordmark, dark numbers and a solid dark stripe down the side of the jersey and shorts, with no Greek key. Worn once, against Arkansas in Detroit.",
+          "short": "White script",
+          "special": true
+        }
+      ],
+      "newThisSeason": "Michigan State has not posted a new uniform for 2026-27. The change on the court is the MSUFCU jersey patch, announced by the school in June. Michigan State has also worn a second white jersey with a script wordmark and a solid side stripe, once, against Arkansas on November 26."
+    },
+    "ucla": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401909738",
+          "date": "2026-11-02",
+          "worn": "blue",
+          "time": "10:00 PM",
+          "opponent": "Arizona",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "TNT",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 84,
+            "them": 75
+          },
+          "source": "uclabruins.com and arizonawildcats.com game photos",
+          "opponentWore": "Arizona wore white"
+        },
+        {
+          "espnId": "401922219",
+          "date": "2026-11-06",
+          "worn": "white",
+          "time": "10:30 PM",
+          "opponent": "North Florida",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 114,
+            "them": 63
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "North Florida wore navy"
+        },
+        {
+          "espnId": "401930177",
+          "date": "2026-11-11",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Arkansas-Pine Bluff",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 106,
+            "them": 37
+          }
+        },
+        {
+          "espnId": "401924265",
+          "date": "2026-11-16",
+          "worn": "white",
+          "time": "10:00 PM",
+          "opponent": "Long Beach State",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 105,
+            "them": 66
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Long Beach State wore black"
+        },
+        {
+          "espnId": "401920158",
+          "date": "2026-11-18",
+          "worn": "white",
+          "time": "10:30 PM",
+          "opponent": "Cal State Fullerton",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 75,
+            "them": 71
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Cal State Fullerton wore navy"
+        },
+        {
+          "espnId": "401920905",
+          "date": "2026-11-22",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Delaware",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "B1G+",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 85,
+            "them": 48
+          },
+          "source": "ESPN game highlights"
+        },
+        {
+          "espnId": "401917547",
+          "date": "2026-11-26",
+          "worn": "blue",
+          "time": "5:00 PM",
+          "opponent": "Saint Mary's",
+          "site": "neutral",
+          "venue": "Jenny Craig Pavilion",
+          "tv": "FS1",
+          "designated": "away",
+          "city": "San Diego, CA",
+          "final": {
+            "us": 70,
+            "them": 85
+          },
+          "source": "uclabruins.com game photo"
+        },
+        {
+          "espnId": "401921717",
+          "date": "2026-11-27",
+          "worn": "white",
+          "time": "2:30 PM",
+          "opponent": "Georgetown",
+          "site": "neutral",
+          "venue": "Jenny Craig Pavilion",
+          "tv": "Fox",
+          "designated": "home",
+          "city": "San Diego, CA",
+          "final": {
+            "us": 75,
+            "them": 63
+          },
+          "source": "uclabruins.com game photo"
+        },
+        {
+          "espnId": "401921875",
+          "date": "2026-12-01",
+          "worn": "white",
+          "time": "10:00 PM",
+          "opponent": "Oregon",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "FS1",
+          "city": "Los Angeles, CA",
+          "final": {
+            "us": 88,
+            "them": 73
+          },
+          "source": "uclabruins.com game photo"
+        },
+        {
+          "espnId": "401926138",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "11:30 PM",
+          "opponent": "Gonzaga",
+          "site": "neutral",
+          "venue": "Honda Center",
+          "tv": "Fox",
+          "designated": "home",
+          "city": "Anaheim, CA"
+        },
+        {
+          "espnId": "401921890",
+          "date": "2026-12-13",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Washington",
+          "site": "away",
+          "venue": "Alaska Airlines Arena",
+          "tv": "BTN",
+          "city": "Seattle, WA"
+        },
+        {
+          "espnId": "401924862",
+          "date": "2026-12-19",
+          "worn": null,
+          "time": "4:30 PM",
+          "opponent": "Quinnipiac",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401926139",
+          "date": "2026-12-22",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "UC Riverside",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "B1G+",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401926140",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "San Diego State",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "FS1",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921894",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Maryland",
+          "site": "away",
+          "venue": "XFINITY Center",
+          "tv": "FS1",
+          "city": "College Park, MD"
+        },
+        {
+          "espnId": "401921904",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Rutgers",
+          "site": "away",
+          "venue": "Jersey Mike’s Arena",
+          "tv": "BTN",
+          "city": "Piscataway, NJ"
+        },
+        {
+          "espnId": "401921911",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Michigan State",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Fox",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921924",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "3:00 PM",
+          "opponent": "Washington",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921861",
+          "date": "2027-01-19",
+          "worn": null,
+          "time": "10:30 PM",
+          "opponent": "Wisconsin",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "FS1",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921932",
+          "date": "2027-01-22",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Nebraska",
+          "site": "away",
+          "venue": "Pinnacle Bank Arena",
+          "tv": "FS1",
+          "city": "Lincoln, NE"
+        },
+        {
+          "espnId": "401921943",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "Michigan",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921790",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Indiana",
+          "site": "away",
+          "venue": "Simon Skjodt Assembly Hall",
+          "tv": "CBS",
+          "city": "Bloomington, IN"
+        },
+        {
+          "espnId": "401921952",
+          "date": "2027-02-02",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Illinois",
+          "site": "away",
+          "venue": "State Farm Center",
+          "tv": "Peacock",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921959",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": null,
+          "opponent": "Iowa",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Fox",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921964",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "Minnesota",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921973",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "5:30 PM",
+          "opponent": "USC",
+          "site": "away",
+          "venue": "Galen Center",
+          "tv": "Fox",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921981",
+          "date": "2027-02-17",
+          "worn": null,
+          "time": "11:00 PM",
+          "opponent": "Ohio State",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921989",
+          "date": "2027-02-21",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Purdue",
+          "site": "away",
+          "venue": "Mackey Arena",
+          "tv": "CBS",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921994",
+          "date": "2027-02-24",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Northwestern",
+          "site": "away",
+          "venue": "Welsh-Ryan Arena",
+          "tv": "BTN",
+          "city": "Evanston, IL"
+        },
+        {
+          "espnId": "401922000",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "10:30 PM",
+          "opponent": "Penn State",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "BTN",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401922007",
+          "date": "2027-03-03",
+          "worn": null,
+          "time": "10:30 PM",
+          "opponent": "Oregon",
+          "site": "away",
+          "venue": "Matthew Knight Arena",
+          "tv": "BTN",
+          "city": "Eugene, OR"
+        },
+        {
+          "espnId": "401922012",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "5:30 PM",
+          "opponent": "USC",
+          "site": "home",
+          "venue": "Pauley Pavilion",
+          "tv": "Fox",
+          "city": "Los Angeles, CA"
+        }
+      ],
+      "key": "ucla",
+      "espnId": 26,
+      "school": "UCLA",
+      "nickname": "Bruins",
+      "short": "Bruins",
+      "tag": "ucla-bruins",
+      "conf": "big-ten",
+      "confName": "Big Ten",
+      "logo": "/logos/teams/ncaa-ucla-bruins.png",
+      "brand": "Jordan Brand",
+      "primary": "#2D68C4",
+      "secondary": "#F2A900",
+      "arena": "Pauley Pavilion",
+      "footballSlug": "ucla-uniform-schedule-2026",
+      "home": "white",
+      "road": "blue",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#2D68C4",
+          "text": "#2D68C4",
+          "desc": "White jersey with UCLA in blue block letters, blue numbers and blue and gold trim at the collar and arm holes. The blue waistband has a gold stripe, and the shorts have blue and gold stripes at the hem.",
+          "short": "White"
+        },
+        {
+          "id": "blue",
+          "name": "True Blue",
+          "jersey": "#2D68C4",
+          "trim": "#F2A900",
+          "text": "#F2A900",
+          "desc": "UCLA's light true blue jersey (not navy) with UCLA and the numbers in gold, the numbers outlined in white, and gold and white trim at the collar, arm holes and waistband.",
+          "short": "Blue"
+        }
+      ],
+      "newThisSeason": "UCLA has not posted a new basketball uniform for 2026-27. Every game we have confirmed so far has been in the white home jersey or the true blue jersey with gold lettering."
+    },
+    "michigan": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401925733",
+          "date": "2026-11-02",
+          "worn": "white",
+          "time": "6:00 PM",
+          "opponent": "Oakland",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "BTN",
+          "city": "Ann Arbor, MI",
+          "final": {
+            "us": 84,
+            "them": 68
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Oakland wore black"
+        },
+        {
+          "espnId": "401920685",
+          "date": "2026-11-06",
+          "worn": "navy",
+          "time": "8:00 PM",
+          "opponent": "UConn",
+          "site": "neutral",
+          "venue": "TD Garden",
+          "tv": "TNT",
+          "designated": "home",
+          "city": "Boston, MA",
+          "final": {
+            "us": 77,
+            "them": 85
+          },
+          "source": "mgoblue.com game photo",
+          "opponentWore": "UConn wore white"
+        },
+        {
+          "espnId": "401909524",
+          "date": "2026-11-11",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Marquette",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "FS1",
+          "city": "Ann Arbor, MI",
+          "final": {
+            "us": 84,
+            "them": 70
+          },
+          "source": "mgoblue.com game photo",
+          "opponentWore": "Marquette wore navy"
+        },
+        {
+          "espnId": "401918453",
+          "date": "2026-11-15",
+          "worn": "white",
+          "time": "2:00 PM",
+          "opponent": "William & Mary",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "B1G+",
+          "city": "Ann Arbor, MI",
+          "final": {
+            "us": 123,
+            "them": 79
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "William & Mary wore green"
+        },
+        {
+          "espnId": "401921776",
+          "date": "2026-11-21",
+          "worn": "black",
+          "time": "7:00 PM",
+          "opponent": "Villanova",
+          "site": "away",
+          "venue": "Xfinity Mobile Arena",
+          "tv": "Fox",
+          "city": "Philadelphia, PA",
+          "final": {
+            "us": 73,
+            "them": 79
+          },
+          "source": "ESPN game highlights and mgoblue.com game photo",
+          "opponentWore": "Villanova wore white"
+        },
+        {
+          "espnId": "401909495",
+          "date": "2026-11-24",
+          "worn": "white",
+          "time": "5:55 PM",
+          "opponent": "Creighton",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 73,
+            "them": 99
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Creighton wore royal blue"
+        },
+        {
+          "espnId": "401920537",
+          "date": "2026-11-26",
+          "worn": "maize",
+          "time": "3:30 PM",
+          "opponent": "Miami",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPN2",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 70,
+            "them": 97
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Miami wore black"
+        },
+        {
+          "espnId": "401920541",
+          "date": "2026-11-27",
+          "worn": "black",
+          "time": "5:41 PM",
+          "opponent": "Kansas State",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPNU",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 98,
+            "them": 69
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Kansas State wore white"
+        },
+        {
+          "espnId": "401925734",
+          "date": "2026-12-01",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Mississippi Valley State",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "BTN",
+          "city": "Ann Arbor, MI",
+          "final": {
+            "us": 90,
+            "them": 67
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Mississippi Valley State wore green"
+        },
+        {
+          "espnId": "401918951",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Louisville",
+          "site": "neutral",
+          "venue": "Little Caesars Arena",
+          "tv": "Peacock",
+          "designated": "home",
+          "city": "Detroit, MI"
+        },
+        {
+          "espnId": "401921887",
+          "date": "2026-12-09",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Rutgers",
+          "site": "away",
+          "venue": "Jersey Mike’s Arena",
+          "tv": "BTN",
+          "city": "Piscataway, NJ"
+        },
+        {
+          "espnId": "401921889",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "4:30 PM",
+          "opponent": "Northwestern",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Fox",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401925735",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "4:00 PM",
+          "opponent": "Detroit Mercy",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "BTN",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401925736",
+          "date": "2026-12-30",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Toledo",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "BTN",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921895",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Washington",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Fox",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921903",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Nebraska",
+          "site": "away",
+          "venue": "Pinnacle Bank Arena",
+          "tv": "Peacock",
+          "city": "Lincoln, NE"
+        },
+        {
+          "espnId": "401921907",
+          "date": "2027-01-08",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Purdue",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Fox",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921914",
+          "date": "2027-01-12",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Minnesota",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "BTN",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921786",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Indiana",
+          "site": "away",
+          "venue": "Simon Skjodt Assembly Hall",
+          "tv": "CBS",
+          "city": "Bloomington, IN"
+        },
+        {
+          "espnId": "401921929",
+          "date": "2027-01-19",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Oregon",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Peacock",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921938",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "3:00 PM",
+          "opponent": "USC",
+          "site": "away",
+          "venue": "Galen Center",
+          "tv": "NBC",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921943",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "UCLA",
+          "site": "away",
+          "venue": "Pauley Pavilion",
+          "tv": "Peacock",
+          "city": "Los Angeles, CA"
+        },
+        {
+          "espnId": "401921947",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "Ohio State",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Fox",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921866",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": null,
+          "opponent": "Wisconsin",
+          "site": "away",
+          "venue": "Kohl Center",
+          "tv": "Fox",
+          "city": "Madison, WI"
+        },
+        {
+          "espnId": "401921963",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Illinois",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "Peacock",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921970",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Michigan State",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "CBS",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921977",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Minnesota",
+          "site": "away",
+          "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+          "tv": "FS1",
+          "city": "Minneapolis, MN"
+        },
+        {
+          "espnId": "401921982",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "Iowa",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "CBS",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921991",
+          "date": "2027-02-23",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Penn State",
+          "site": "away",
+          "venue": "Bryce Jordan Center",
+          "tv": "FS1",
+          "city": "University Park, PA"
+        },
+        {
+          "espnId": "401921997",
+          "date": "2027-02-26",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Michigan State",
+          "site": "away",
+          "venue": "Breslin Center",
+          "tv": "Fox",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401922009",
+          "date": "2027-03-04",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Maryland",
+          "site": "home",
+          "venue": "Crisler Center",
+          "tv": "FS1",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401922016",
+          "date": "2027-03-07",
+          "worn": null,
+          "time": "2:15 PM",
+          "opponent": "Ohio State",
+          "site": "away",
+          "venue": "Schottenstein Center",
+          "tv": "CBS",
+          "city": "Columbus, OH"
+        }
+      ],
+      "key": "michigan",
+      "espnId": 130,
+      "school": "Michigan",
+      "nickname": "Wolverines",
+      "short": "Wolverines",
+      "tag": "michigan-wolverines",
+      "conf": "big-ten",
+      "confName": "Big Ten",
+      "logo": "/logos/teams/ncaa-michigan-wolverines.png",
+      "brand": "Jordan Brand",
+      "primary": "#00274C",
+      "secondary": "#FFCB05",
+      "arena": "Crisler Center",
+      "footballSlug": "michigan-uniform-schedule-2026",
+      "home": "white",
+      "road": "navy",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#00274C",
+          "text": "#00274C",
+          "desc": "White jersey with MICHIGAN arched in navy, navy numbers and thin navy and maize trim at the collar and arm holes, with white shorts carrying the block M.",
+          "short": "White"
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "jersey": "#00274C",
+          "trim": "#FFCB05",
+          "text": "#FFCB05",
+          "desc": "Navy jersey with MICHIGAN arched in maize outlined in white, maize numbers and maize, white and maize trim at the collar and arm holes. Navy shorts with the block M and a maize Jumpman.",
+          "short": "Navy"
+        },
+        {
+          "id": "black",
+          "name": "Black Alternate",
+          "jersey": "#111111",
+          "trim": "#FFCB05",
+          "text": "#FFCB05",
+          "desc": "Black jersey with MICHIGAN arched in maize, maize numbers, maize, white and maize trim at the collar and arm holes and a maize Jumpman. Black shorts with a maize block M.",
+          "short": "Black",
+          "special": true
+        },
+        {
+          "id": "maize",
+          "name": "Maize",
+          "jersey": "#FFCB05",
+          "trim": "#00274C",
+          "text": "#00274C",
+          "desc": "Maize jersey with navy numbers and navy trim, with maize shorts carrying a navy block M. Worn against Miami in Las Vegas.",
+          "short": "Maize",
+          "special": true
+        }
+      ],
+      "newThisSeason": "Michigan has not posted a new uniform for 2026-27, but it has already used four: white, navy, a black alternate (worn twice, against Villanova and Kansas State) and maize (once, against Miami)."
+    },
+    "purdue": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401921704",
+          "date": "2026-11-02",
+          "worn": "black",
+          "time": "7:30 PM",
+          "opponent": "Gonzaga",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "TNT",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 72,
+            "them": 78
+          },
+          "source": "purduesports.com game photo",
+          "opponentWore": "Gonzaga wore white"
+        },
+        {
+          "espnId": "401926131",
+          "date": "2026-11-06",
+          "worn": "white",
+          "time": "6:30 PM",
+          "opponent": "Valparaiso",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 80,
+            "them": 83
+          },
+          "source": "ESPN game highlights and purduesports.com game photo"
+        },
+        {
+          "espnId": "401926132",
+          "date": "2026-11-09",
+          "worn": "white",
+          "time": "8:30 PM",
+          "opponent": "Illinois State",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "FS1",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 76,
+            "them": 59
+          },
+          "source": "purduesports.com game photo"
+        },
+        {
+          "espnId": "401926133",
+          "date": "2026-11-13",
+          "worn": "gold",
+          "time": "7:00 PM",
+          "opponent": "Ohio",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "B1G+",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 80,
+            "them": 62
+          },
+          "source": "ESPN game highlights and purduesports.com game photo",
+          "opponentWore": "Ohio wore green"
+        },
+        {
+          "espnId": "401920706",
+          "date": "2026-11-17",
+          "worn": "white",
+          "time": "6:30 PM",
+          "opponent": "Lipscomb",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 95,
+            "them": 78
+          },
+          "source": "ESPN game highlights and purduesports.com game photo"
+        },
+        {
+          "espnId": "401926134",
+          "date": "2026-11-20",
+          "worn": "white",
+          "time": "7:00 PM",
+          "opponent": "Oakland",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 95,
+            "them": 49
+          },
+          "source": "ESPN game highlights and purduesports.com game photo",
+          "opponentWore": "Oakland wore black"
+        },
+        {
+          "espnId": "401909505",
+          "date": "2026-11-24",
+          "worn": "whitescript",
+          "time": "6:00 PM",
+          "opponent": "DePaul",
+          "site": "neutral",
+          "venue": "Suncoast Credit Union Arena",
+          "tv": "FS1",
+          "designated": "home",
+          "city": "Fort Myers, FL",
+          "final": {
+            "us": 56,
+            "them": 65
+          },
+          "source": "purduesports.com game photo",
+          "opponentWore": "DePaul wore royal blue"
+        },
+        {
+          "espnId": "401906807",
+          "date": "2026-11-26",
+          "worn": "black",
+          "time": "12:00 PM",
+          "opponent": "Oklahoma",
+          "site": "neutral",
+          "venue": "Suncoast Credit Union Arena",
+          "tv": "Fox",
+          "designated": "home",
+          "city": "Fort Myers, FL",
+          "final": {
+            "us": 63,
+            "them": 70
+          },
+          "source": "purduesports.com game photo",
+          "opponentWore": "Oklahoma wore white"
+        },
+        {
+          "espnId": "401921874",
+          "date": "2026-12-01",
+          "worn": "whitescript",
+          "time": "7:00 PM",
+          "opponent": "Iowa",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Peacock",
+          "city": "West Lafayette, IN",
+          "final": {
+            "us": 66,
+            "them": 67
+          },
+          "source": "purduesports.com game photo",
+          "opponentWore": "Iowa wore black"
+        },
+        {
+          "espnId": "401909777",
+          "date": "2026-12-05",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Iowa State",
+          "site": "away",
+          "venue": "Hilton Coliseum",
+          "tv": "ESPN",
+          "city": "Ames, IA"
+        },
+        {
+          "espnId": "401921885",
+          "date": "2026-12-08",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Wisconsin",
+          "site": "away",
+          "venue": "Kohl Center",
+          "tv": "Peacock",
+          "city": "Madison, WI"
+        },
+        {
+          "espnId": "401906856",
+          "date": "2026-12-11",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Tennessee",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Fox",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401909768",
+          "date": "2026-12-19",
+          "worn": null,
+          "time": "5:30 PM",
+          "opponent": "Colorado",
+          "site": "neutral",
+          "venue": "Gainbridge Fieldhouse",
+          "tv": "FS1",
+          "designated": "home",
+          "city": "Indianapolis, IN"
+        },
+        {
+          "espnId": "401920347",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "California Baptist",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921892",
+          "date": "2026-12-30",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "USC",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921898",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Rutgers",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "BTN",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921900",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Illinois",
+          "site": "away",
+          "venue": "State Farm Center",
+          "tv": "Peacock",
+          "city": "Champaign, IL"
+        },
+        {
+          "espnId": "401921907",
+          "date": "2027-01-08",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Michigan",
+          "site": "away",
+          "venue": "Crisler Center",
+          "tv": "Fox",
+          "city": "Ann Arbor, MI"
+        },
+        {
+          "espnId": "401921915",
+          "date": "2027-01-12",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Ohio State",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Peacock",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921925",
+          "date": "2027-01-17",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Minnesota",
+          "site": "away",
+          "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+          "tv": "BTN",
+          "city": "Minneapolis, MN"
+        },
+        {
+          "espnId": "401921930",
+          "date": "2027-01-20",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Penn State",
+          "site": "away",
+          "venue": "Bryce Jordan Center",
+          "tv": "BTN",
+          "city": "University Park, PA"
+        },
+        {
+          "espnId": "401921936",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Maryland",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "FS1",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921942",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Nebraska",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Peacock",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921948",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "Michigan State",
+          "site": "away",
+          "venue": "Breslin Center",
+          "tv": "Fox",
+          "city": "East Lansing, MI"
+        },
+        {
+          "espnId": "401921954",
+          "date": "2027-02-03",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Rutgers",
+          "site": "away",
+          "venue": "Jersey Mike’s Arena",
+          "tv": "BTN",
+          "city": "Piscataway, NJ"
+        },
+        {
+          "espnId": "401921958",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": "12:00 PM",
+          "opponent": "Northwestern",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "FS1",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921969",
+          "date": "2027-02-12",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Illinois",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Fox",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921795",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Indiana",
+          "site": "away",
+          "venue": "Simon Skjodt Assembly Hall",
+          "tv": "Peacock",
+          "city": "Bloomington, IN"
+        },
+        {
+          "espnId": "401921989",
+          "date": "2027-02-21",
+          "worn": null,
+          "time": "1:00 PM",
+          "opponent": "UCLA",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "CBS",
+          "city": "West Lafayette, IN"
+        },
+        {
+          "espnId": "401921995",
+          "date": "2027-02-24",
+          "worn": null,
+          "time": "10:30 PM",
+          "opponent": "Oregon",
+          "site": "away",
+          "venue": "Matthew Knight Arena",
+          "tv": "BTN",
+          "city": "Eugene, OR"
+        },
+        {
+          "espnId": "401922002",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Washington",
+          "site": "away",
+          "venue": "Alaska Airlines Arena",
+          "tv": "BTN",
+          "city": "Seattle, WA"
+        },
+        {
+          "espnId": "401921799",
+          "date": "2027-03-05",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Indiana",
+          "site": "home",
+          "venue": "Mackey Arena",
+          "tv": "Fox",
+          "city": "West Lafayette, IN"
+        }
+      ],
+      "key": "purdue",
+      "espnId": 2509,
+      "school": "Purdue",
+      "nickname": "Boilermakers",
+      "short": "Boilermakers",
+      "tag": "purdue-boilermakers",
+      "conf": "big-ten",
+      "confName": "Big Ten",
+      "logo": "/logos/teams/ncaa-purdue-boilermakers.png",
+      "brand": "Nike",
+      "primary": "#CEB888",
+      "secondary": "#000000",
+      "arena": "Mackey Arena",
+      "footballSlug": "purdue-uniform-schedule-2026",
+      "home": "white",
+      "road": "black",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#000000",
+          "text": "#000000",
+          "desc": "White jersey with PURDUE arched in black block letters outlined in gold, black numbers outlined in gold and black and gold trim, with white shorts carrying a black P.",
+          "short": "White"
+        },
+        {
+          "id": "whitescript",
+          "name": "White Script",
+          "jersey": "#ffffff",
+          "trim": "#CEB888",
+          "text": "#000000",
+          "desc": "White jersey with Purdue in black script outlined in gold with a swash under it, black numbers outlined in gold and black, gold and black trim at the collar and arm holes.",
+          "short": "White script",
+          "special": true
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "jersey": "#111111",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Black jersey with PURDUE arched in white, white numbers and black shorts with a P.",
+          "short": "Black"
+        },
+        {
+          "id": "gold",
+          "name": "Old Gold",
+          "jersey": "#CEB888",
+          "trim": "#000000",
+          "text": "#000000",
+          "desc": "Old gold jersey with PURDUE arched in black, black numbers and black side stripes, with gold shorts. Worn at home against Ohio.",
+          "short": "Old gold",
+          "special": true
+        }
+      ],
+      "newThisSeason": "Purdue has not posted a new uniform for 2026-27. It has already worn four looks: the block PURDUE white, a white jersey with the Purdue script, black and old gold."
+    },
+    "alabama": {
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "closetSeenOnly": true,
+      "specials": [],
+      "related": [],
+      "games": [
+        {
+          "espnId": "401906757",
+          "date": "2026-11-03",
+          "worn": "white",
+          "time": "7:30 PM",
+          "opponent": "Sam Houston",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SECN+",
+          "city": "Tuscaloosa, AL",
+          "final": {
+            "us": 96,
+            "them": 74
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Sam Houston wore orange"
+        },
+        {
+          "espnId": "401906758",
+          "date": "2026-11-06",
+          "worn": "crimson",
+          "time": "7:30 PM",
+          "opponent": "Arkansas State",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SECN+",
+          "city": "Tuscaloosa, AL",
+          "final": {
+            "us": 101,
+            "them": 86
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Arkansas State wore white"
+        },
+        {
+          "espnId": "401906759",
+          "date": "2026-11-09",
+          "worn": "white",
+          "time": "7:30 PM",
+          "opponent": "Oakland",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SECN+",
+          "city": "Tuscaloosa, AL",
+          "final": {
+            "us": 109,
+            "them": 68
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Oakland wore black"
+        },
+        {
+          "espnId": "401906760",
+          "date": "2026-11-13",
+          "worn": "white",
+          "time": "9:00 PM",
+          "opponent": "Seton Hall",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL",
+          "final": {
+            "us": 82,
+            "them": 76
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Seton Hall wore royal blue"
+        },
+        {
+          "espnId": "401906761",
+          "date": "2026-11-17",
+          "worn": "white",
+          "time": "7:30 PM",
+          "opponent": "Kennesaw State",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SECN+",
+          "city": "Tuscaloosa, AL",
+          "final": {
+            "us": 109,
+            "them": 91
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Kennesaw State wore black"
+        },
+        {
+          "espnId": "401906762",
+          "date": "2026-11-24",
+          "worn": "white",
+          "time": "10:05 PM",
+          "opponent": "Baylor",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPN2",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 63,
+            "them": 68
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Baylor wore green"
+        },
+        {
+          "espnId": "401920539",
+          "date": "2026-11-26",
+          "worn": "crimson",
+          "time": "9:00 PM",
+          "opponent": "Kansas State",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPNU",
+          "designated": "away",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 104,
+            "them": 91
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Kansas State wore white"
+        },
+        {
+          "espnId": "401920543",
+          "date": "2026-11-27",
+          "worn": "white",
+          "time": "8:30 PM",
+          "opponent": "Miami",
+          "site": "neutral",
+          "venue": "T-Mobile Arena",
+          "tv": "ESPNU",
+          "designated": "home",
+          "city": "Las Vegas, NV",
+          "final": {
+            "us": 81,
+            "them": 87
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Miami wore black"
+        },
+        {
+          "espnId": "401906763",
+          "date": "2026-12-02",
+          "worn": "crimson",
+          "time": "9:15 PM",
+          "opponent": "Miami",
+          "site": "away",
+          "venue": "Watsco Center",
+          "tv": "ESPN",
+          "city": "Coral Gables, FL",
+          "final": {
+            "us": 68,
+            "them": 101
+          },
+          "source": "ESPN game highlights",
+          "opponentWore": "Miami wore white"
+        },
+        {
+          "espnId": "401906764",
+          "date": "2026-12-08",
+          "worn": null,
+          "time": "6:30 PM",
+          "opponent": "Houston",
+          "site": "neutral",
+          "venue": "Madison Square Garden",
+          "tv": "ESPN",
+          "designated": "away",
+          "city": "New York, NY"
+        },
+        {
+          "espnId": "401906765",
+          "date": "2026-12-12",
+          "worn": null,
+          "time": "3:30 PM",
+          "opponent": "St. John's",
+          "site": "neutral",
+          "venue": "Legacy Arena at BJCC",
+          "tv": "ESPN",
+          "designated": "home",
+          "city": "Birmingham, AL"
+        },
+        {
+          "espnId": "401906766",
+          "date": "2026-12-16",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "South Florida",
+          "site": "away",
+          "venue": "Yuengling Center",
+          "tv": "ESPN2",
+          "city": "Tampa, FL"
+        },
+        {
+          "espnId": "401906767",
+          "date": "2026-12-21",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Iowa",
+          "site": "neutral",
+          "venue": "Casey's Center",
+          "tv": "Peacock",
+          "designated": "away",
+          "city": "Des Moines, IA"
+        },
+        {
+          "espnId": "401906768",
+          "date": "2026-12-29",
+          "worn": null,
+          "time": "10:00 PM",
+          "opponent": "Samford",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902305",
+          "date": "2027-01-02",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Mississippi State",
+          "site": "away",
+          "venue": "Humphrey Coliseum",
+          "tv": "SEC Network",
+          "city": "Starkville, MS"
+        },
+        {
+          "espnId": "401902311",
+          "date": "2027-01-05",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "LSU",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902319",
+          "date": "2027-01-09",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Arkansas",
+          "site": "away",
+          "venue": "Bud Walton Arena",
+          "tv": "ESPN2",
+          "city": "Fayetteville, AR"
+        },
+        {
+          "espnId": "401902331",
+          "date": "2027-01-13",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Ole Miss",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902335",
+          "date": "2027-01-16",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Florida",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": null,
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902349",
+          "date": "2027-01-20",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "South Carolina",
+          "site": "away",
+          "venue": "Colonial Life Arena",
+          "tv": "SEC Network",
+          "city": "Columbia, SC"
+        },
+        {
+          "espnId": "401902350",
+          "date": "2027-01-23",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Oklahoma",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902358",
+          "date": "2027-01-26",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Missouri",
+          "site": "away",
+          "venue": "Mizzou Arena",
+          "tv": "ESPN",
+          "city": "Columbia, MO"
+        },
+        {
+          "espnId": "401902364",
+          "date": "2027-01-30",
+          "worn": null,
+          "time": null,
+          "opponent": "Auburn",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": null,
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902383",
+          "date": "2027-02-06",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Kentucky",
+          "site": "away",
+          "venue": "Rupp Arena",
+          "tv": null,
+          "city": "Lexington, KY"
+        },
+        {
+          "espnId": "401902391",
+          "date": "2027-02-09",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Texas",
+          "site": "away",
+          "venue": "Moody Center",
+          "tv": "ESPN",
+          "city": "Austin, TX"
+        },
+        {
+          "espnId": "401902392",
+          "date": "2027-02-13",
+          "worn": null,
+          "time": "8:00 PM",
+          "opponent": "Arkansas",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "ESPN2",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902402",
+          "date": "2027-02-16",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Mississippi State",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": "SEC Network",
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902414",
+          "date": "2027-02-20",
+          "worn": null,
+          "time": "2:00 PM",
+          "opponent": "Tennessee",
+          "site": "away",
+          "venue": "Food City Center",
+          "tv": null,
+          "city": "Knoxville, TN"
+        },
+        {
+          "espnId": "401902420",
+          "date": "2027-02-23",
+          "worn": null,
+          "time": "9:00 PM",
+          "opponent": "Texas A&M",
+          "site": "away",
+          "venue": "Reed Arena",
+          "tv": "SEC Network",
+          "city": "College Station, TX"
+        },
+        {
+          "espnId": "401902423",
+          "date": "2027-02-27",
+          "worn": null,
+          "time": "8:30 PM",
+          "opponent": "Vanderbilt",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": null,
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902436",
+          "date": "2027-03-03",
+          "worn": null,
+          "time": "7:00 PM",
+          "opponent": "Georgia",
+          "site": "home",
+          "venue": "Coleman Coliseum",
+          "tv": null,
+          "city": "Tuscaloosa, AL"
+        },
+        {
+          "espnId": "401902440",
+          "date": "2027-03-06",
+          "worn": null,
+          "time": "6:00 PM",
+          "opponent": "Auburn",
+          "site": "away",
+          "venue": "Neville Arena",
+          "tv": "SEC Network",
+          "city": "Auburn, AL"
+        }
+      ],
+      "key": "alabama",
+      "espnId": 333,
+      "school": "Alabama",
+      "nickname": "Crimson Tide",
+      "short": "Crimson Tide",
+      "tag": "alabama-crimson-tide",
+      "conf": "sec",
+      "confName": "SEC",
+      "logo": "/logos/teams/ncaa-alabama-crimson-tide.png",
+      "brand": "Nike",
+      "primary": "#9E1B32",
+      "secondary": "#828A8F",
+      "arena": "Coleman Coliseum",
+      "footballSlug": "alabama-uniform-schedule-2026",
+      "home": "white",
+      "road": "crimson",
+      "closet": [
+        {
+          "id": "white",
+          "name": "White Home",
+          "jersey": "#ffffff",
+          "trim": "#9E1B32",
+          "text": "#9E1B32",
+          "desc": "White jersey with ALABAMA in crimson, crimson numbers and names, crimson collar and arm holes and a crimson stripe down the side of the jersey and shorts.",
+          "short": "White"
+        },
+        {
+          "id": "crimson",
+          "name": "Crimson",
+          "jersey": "#9E1B32",
+          "trim": "#ffffff",
+          "text": "#ffffff",
+          "desc": "Crimson jersey with ALABAMA in white, white numbers and names and a white stripe down the side, with crimson shorts carrying the script A. Alabama has worn it at home as well as on the road.",
+          "short": "Crimson"
+        }
+      ],
+      "newThisSeason": "Alabama has not posted a new basketball uniform for 2026-27. Every game so far has been in white or crimson."
     }
   }
 }

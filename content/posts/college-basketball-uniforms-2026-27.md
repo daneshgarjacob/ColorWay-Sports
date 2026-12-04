@@ -2,7 +2,7 @@
 title: "College Basketball Uniforms 2026-27 Ranked: Every New Jersey And Throwback, Home And Away"
 category: "College"
 date: "2026-11-13"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-04"
 author: "jake-daneshgar"
 excerpt: "Every new jersey, alternate and throwback the top college basketball programs have officially revealed for 2026-27, ranked and graded. Maryland's 2002 title throwback edges Tennessee's new cream adidas set for No. 1, Ohio State's scarlet throwback lands last, and the blue bloods have changed almost nothing."
 gradient: "linear-gradient(135deg, #1a1208 0%, #3a1f0b 55%, #E0701F 135%)"
@@ -148,17 +148,27 @@ Arizona signed Carvana. The patch is the news here, not the jersey, which is the
 
 ## Game-By-Game Uniform Schedules
 
-What ten of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
+What twenty of the biggest programs wore in every game so far, what they are expected to wear next and every special date, updated after each game:
 
+- [Alabama Basketball Uniform Schedule 2026-27](/stories/alabama-basketball-uniform-schedule-2026-27)
+- [Arizona Basketball Uniform Schedule 2026-27](/stories/arizona-basketball-uniform-schedule-2026-27)
 - [Arkansas Basketball Uniform Schedule 2026-27](/stories/arkansas-basketball-uniform-schedule-2026-27)
 - [Duke Basketball Uniform Schedule 2026-27](/stories/duke-basketball-uniform-schedule-2026-27)
+- [Florida Basketball Uniform Schedule 2026-27](/stories/florida-basketball-uniform-schedule-2026-27)
+- [Houston Basketball Uniform Schedule 2026-27](/stories/houston-basketball-uniform-schedule-2026-27)
+- [Illinois Basketball Uniform Schedule 2026-27](/stories/illinois-basketball-uniform-schedule-2026-27)
 - [Indiana Basketball Uniform Schedule 2026-27](/stories/indiana-basketball-uniform-schedule-2026-27)
 - [Kansas Basketball Uniform Schedule 2026-27](/stories/kansas-basketball-uniform-schedule-2026-27)
 - [Kentucky Basketball Uniform Schedule 2026-27](/stories/kentucky-basketball-uniform-schedule-2026-27)
 - [Louisville Basketball Uniform Schedule 2026-27](/stories/louisville-basketball-uniform-schedule-2026-27)
 - [Maryland Basketball Uniform Schedule 2026-27](/stories/maryland-basketball-uniform-schedule-2026-27)
+- [Michigan Basketball Uniform Schedule 2026-27](/stories/michigan-basketball-uniform-schedule-2026-27)
+- [Michigan State Basketball Uniform Schedule 2026-27](/stories/michigan-state-basketball-uniform-schedule-2026-27)
 - [North Carolina Basketball Uniform Schedule 2026-27](/stories/north-carolina-basketball-uniform-schedule-2026-27)
+- [Purdue Basketball Uniform Schedule 2026-27](/stories/purdue-basketball-uniform-schedule-2026-27)
 - [Tennessee Basketball Uniform Schedule 2026-27](/stories/tennessee-basketball-uniform-schedule-2026-27)
+- [Texas Basketball Uniform Schedule 2026-27](/stories/texas-basketball-uniform-schedule-2026-27)
+- [UCLA Basketball Uniform Schedule 2026-27](/stories/ucla-basketball-uniform-schedule-2026-27)
 - [UConn Basketball Uniform Schedule 2026-27](/stories/uconn-basketball-uniform-schedule-2026-27)
 
 ## Dates To Watch

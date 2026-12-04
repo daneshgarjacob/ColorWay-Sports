@@ -1,12 +1,20 @@
 #!/usr/bin/env node
-// Writes the ten men's college basketball uniform schedule posts (2026-27 pilot)
+// Writes the men's college basketball uniform schedule posts (2026-27)
 // from scripts/data/cbb-uniform-schedule-2026-27.json. Never hand-edit the
 // posts: every word on them comes from the data file and this script, and the
 // next run overwrites the whole file.
 //
-//   node scripts/gen-cbb-uniform-schedules.mjs           # write the 10 posts
+//   node scripts/gen-cbb-uniform-schedules.mjs           # write every post
 //   node scripts/gen-cbb-uniform-schedules.mjs --fetch   # first pull finals, tip times
 //                                                        # and TV from ESPN into the data
+//   node scripts/gen-cbb-uniform-schedules.mjs --fetch --only=houston,ucla
+//                                                        # fetch just those team keys
+//
+// Per-team optional fields: `published` (first publish date, default 2026-11-29),
+// `updated` (overrides the top-level `updated` for that page), `footballSlug`
+// (omit for schools with no football schedule post), `closetSeenOnly: true`
+// (the school has not posted its full set, so the closet lists only what has
+// been seen in games), `embeds` ([{ tweet, credit }], verified tweet URLs only).
 //
 // ─── NIGHTLY RUNBOOK (about 4-6 games a night, 20-30 minutes) ────────────────
 // 1. `node scripts/gen-cbb-uniform-schedules.mjs --fetch`
@@ -57,7 +65,10 @@ const data = JSON.parse(fs.readFileSync(DATA, "utf8"));
 /* ------------------------------------------------------------- --fetch -- */
 
 async function fetchSchedules() {
+  const onlyArg = process.argv.find((a) => a.startsWith("--only="));
+  const only = onlyArg ? onlyArg.slice(7).split(",") : null;
   for (const t of Object.values(data.teams)) {
+    if (only && !only.includes(t.key)) continue;
     const url = `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/${t.espnId}/schedule`;
     const res = await fetch(url);
     if (!res.ok) { console.error(`✗ ${t.key}: ESPN ${res.status}`); process.exitCode = 1; continue; }
@@ -86,6 +97,8 @@ async function fetchSchedules() {
         tv: tv ?? g.tv ?? null,
       });
       if (c.neutralSite) g.designated = me.homeAway; else delete g.designated;
+      const addr = c.venue?.address;
+      if (!g.city && addr?.city) g.city = addr.state ? `${addr.city}, ${addr.state}` : addr.city;
       if (c.status?.type?.completed) {
         const score = (x) => Number(x.score?.displayValue ?? x.score?.value ?? x.score);
         g.final = { us: score(me), them: score(op) };
@@ -159,8 +172,11 @@ function closetGrid(t) {
 function countTiles(t) {
   const played = t.games.filter((g) => g.final);
   const tiles = t.closet.map((c) => {
-    const n = played.filter((g) => g.worn === c.id).length;
-    return `<div style="background: ${c.jersey}; color: ${c.text}; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 1.6em; font-weight: 800; line-height: 1;">${n}</div><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-top: 6px;">${esc(c.short)}</div></div>`;
+    const gs = played.filter((g) => g.worn === c.id);
+    const n = gs.length;
+    const w = gs.filter((g) => g.final.us > g.final.them).length;
+    const rec = n ? `<div style="font-size: 0.75em; font-weight: 700; margin-top: 4px; opacity: 0.85;">${w}-${n - w}</div>` : "";
+    return `<div style="background: ${c.jersey}; color: ${c.text}; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 1.6em; font-weight: 800; line-height: 1;">${n}</div><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-top: 6px;">${esc(c.short)}</div>${rec}</div>`;
   });
   const unconfirmed = played.filter((g) => !g.worn).length;
   if (unconfirmed) tiles.push(`<div style="background: #f7f8fa; color: #8892a0; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 1.6em; font-weight: 800; line-height: 1;">${unconfirmed}</div><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-top: 6px;">Not confirmed</div></div>`);
@@ -207,7 +223,7 @@ function crossLinks(t) {
 /* ---------------------------------------------------------------- post -- */
 
 function buildPost(t) {
-  const today = data.updated;
+  const today = t.updated ?? data.updated;
   const played = t.games.filter((g) => g.final);
   const last = played.at(-1);
   const next = t.games.find((g) => !g.final && g.date >= today);
@@ -267,7 +283,7 @@ function buildPost(t) {
   }
   const tweets = [];
   const seenTweet = new Set();
-  for (const s of t.specials) if (s.tweet && !seenTweet.has(s.tweet)) { seenTweet.add(s.tweet); tweets.push(tweetEmbed(s.tweet, s.credit)); }
+  for (const s of [...t.specials, ...(t.embeds ?? [])]) if (s.tweet && !seenTweet.has(s.tweet)) { seenTweet.add(s.tweet); tweets.push(tweetEmbed(s.tweet, s.credit)); }
 
   // FAQ.
   const faq = [];
@@ -278,13 +294,17 @@ function buildPost(t) {
   if (last) q(`What did ${S} wear in its last game?`, last.worn
     ? `The ${lowerFirst(lookWords(t, last.worn))} uniform${last.wornDetail ? ` (${last.wornDetail})` : ""}, ${longDate(last.date)} ${vsAt(last)} ${last.opponent}, a ${scoreWords(last)} ${last.final.us > last.final.them ? "win" : "loss"}. ${last.opponentWore ? `${last.opponentWore}. ` : ""}Source: ${last.source}.`
     : `It is not confirmed yet. We mark a game worn only after seeing it in game photos or the team's own posts.`);
-  q(`What are ${S}'s basketball uniforms for 2026-27?`, `${S} has ${NUM[t.closet.length]} uniforms this season: ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}. ${t.brand} makes them. Each one is described by color in the closet section above.`);
+  q(`What are ${S}'s basketball uniforms for 2026-27?`, t.closetSeenOnly
+    ? `${S} has worn ${NUM[t.closet.length]} different uniforms in games so far this season: ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}. ${t.brand} makes them. ${S} has not posted its full 2026-27 set, so the closet above lists only what we have seen on the court, described by color, and grows as new looks appear.`
+    : `${S} has ${NUM[t.closet.length]} uniforms this season: ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}. ${t.brand} makes them. Each one is described by color in the closet section above.`);
   const black = t.closet.find((c) => c.id === "black");
   q(`Does ${S} have a black uniform?`, black
     ? `Yes. ${black.desc} ${blackWorn.length ? `${S} has worn it ${times(blackWorn.length)} this season: ${listJoin(blackWorn.map((g) => `${monthDay(g.date)} ${vsAt(g)} ${g.opponent}`))}.` : "It has not been worn yet this season."} ${S} has not announced future black dates.`
     : t.key === "tennessee"
       ? `Tennessee has not shown one. A black adidas alternate has been reported, but Tennessee's own accounts have not posted it, and Tennessee has not worn black through ${monthDay(last.date)}. Tennessee's old Nike set had an all-black "Dark Mode" alternate, first worn in December 2024.`
-      : `Not this season so far. ${S} has not worn or announced a black uniform for 2026-27; the closet is ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}.`);
+      : t.closetSeenOnly
+        ? `Not so far. ${S} has not worn a black uniform in a game this season; it has worn ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}. If a black jersey appears, it goes in the closet above.`
+        : `Not this season so far. ${S} has not worn or announced a black uniform for 2026-27; the closet is ${listJoin(t.closet.map((c) => lowerFirst(c.short)))}.`);
   for (const c of t.closet.filter((x) => x.special)) {
     const ds = t.specials.filter((s) => s.uniform === c.id && s.date);
     const worn = played.filter((g) => g.worn === c.id);
@@ -304,13 +324,15 @@ function buildPost(t) {
   q(`Does ${S} have a new uniform this season?`, t.newThisSeason);
   q(`Who makes ${S}'s basketball uniforms?`, `${t.brand}.${t.key === "tennessee" ? " Tennessee switched from Nike to adidas on July 1, 2026." : ""}`);
   q(`How many times has ${S} worn each uniform this season?`, counts.length ? `Through ${monthDay(last.date)}: ${listJoin(counts.map((x) => `${lowerFirst(x.c.short)} ${x.n}`))}.` : "No games played yet.");
+  const recOf = (id) => { const gs = played.filter((g) => g.worn === id); const w = gs.filter((g) => g.final.us > g.final.them).length; return `${w}-${gs.length - w}`; };
+  if (counts.length) q(`What is ${S}'s record in each uniform?`, `Through ${monthDay(last.date)}: ${listJoin(counts.map((x) => `${recOf(x.c.id)} in ${lowerFirst(x.c.short)}`))}${unconfirmedN ? `, plus ${unconfirmedN} game${unconfirmedN === 1 ? "" : "s"} where the uniform is not confirmed` : ""}. Records count only games where we confirmed the uniform from photos.`);
   if (next) q(`What time is the next ${S} game, and what channel is it on?`, `${longDate(next.date)} ${vsAt(next)} ${next.opponent}${next.venue ? ` at ${next.venue}` : ""}, ${next.time ? `${tipTime(next.time)} Eastern` : "time to be announced"}${next.tv ? ` on ${next.tv}` : ""}. Every tip time and channel is in the table above.`);
 
   // Related links.
   const more = [
     ...t.related.map(([slug, label]) => `- [${label}](/stories/${slug})`),
     `- [${HUB.label}](/stories/${HUB.slug})`,
-    `- [${S} Football 2026 Uniform Schedule](/stories/${t.footballSlug})`,
+    ...(t.footballSlug ? [`- [${S} Football 2026 Uniform Schedule](/stories/${t.footballSlug})`] : []),
   ];
 
   const bottom = `${S} has worn ${counts.length} different uniform${counts.length === 1 ? "" : "s"} in ${played.length} games.${counts[0] ? ` The ${lowerFirst(counts[0].c.short)} leads with ${counts[0].n}.` : ""} ${dated.some((s) => s.date >= today && !s.expectedOnly) ? `The next confirmed special is ${(() => { const s = dated.find((x) => x.date >= today && !x.expectedOnly); const g = t.games.find((x) => x.date === s.date); return `the ${lowerFirst(lookWords(t, s.uniform))} on ${longDate(s.date)}${g ? ` ${vsAt(g)} ${g.opponent}` : ""}`; })()}.` : `${S} has no confirmed special dates left on the schedule yet.`} The table is updated the morning after every game, from game photos.`;
@@ -324,7 +346,7 @@ function buildPost(t) {
 title: "${title}"
 author: "colorway-sports-staff"
 category: "College"
-date: "2026-11-29"
+date: "${t.published ?? "2026-11-29"}"
 updatedDate: "${today}"
 excerpt: "${excerpt.replace(/"/g, '\\"')}"
 gradient: "${gradient}"
@@ -341,13 +363,13 @@ resurfaceOnUpdate: true
 
 **Updated ${longDate(today)}.** ${lastLine} ${nextLine}
 
-This is the ${S} men's basketball uniform schedule for 2026-27: every game, the uniform worn, the call for every game still to come and the full closet. Played games are confirmed from game photos and the team's own posts. Future games read Expected until ${S} posts the look.
+This is the ${S} men's basketball uniform schedule for 2026-27: every game, the uniform worn, the call for every game still to come and ${t.closetSeenOnly ? "every uniform seen so far" : "the full closet"}. Played games are confirmed from game photos and the team's own posts. Future games read Expected until ${S} posts the look.
 
 ${countSentence}
 
 ## ${S} Special Uniform Dates for 2026-27
 
-${specialLines.length ? specialLines.join("\n") : `${S} has not announced a special uniform date for 2026-27. Every game so far has been in ${[...new Set(played.filter((g) => g.worn).map((g) => lowerFirst(lookWords(t, g.worn))))].join(" or ")}. We add special nights here as soon as the school posts them.`}
+${specialLines.length ? specialLines.join("\n") : `${S} has not announced a special uniform date for 2026-27. Every ${unconfirmedN ? "confirmed " : ""}game so far has been in ${[...new Set(played.filter((g) => g.worn).map((g) => lowerFirst(lookWords(t, g.worn))))].join(" or ")}. We add special nights here as soon as the school posts them.`}
 
 ${tweets.join("\n\n")}
 
@@ -355,7 +377,7 @@ ${tweets.join("\n\n")}
 
 ${closetGrid(t)}
 
-The swatches show the jersey color, the trim and the lettering. ${t.brand} makes ${S}'s uniforms.
+The swatches show the jersey color, the trim and the lettering. ${t.brand} makes ${S}'s uniforms.${t.closetSeenOnly ? ` ${S} has not posted its full 2026-27 uniform set, so this closet holds only the uniforms we have seen in games this season.` : ""}
 
 ## How Many Times ${S} Has Worn Each Uniform
 
