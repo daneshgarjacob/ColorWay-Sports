@@ -3,7 +3,7 @@ title: "Utah Uniform Schedule 2026: Every Jersey and When the Utes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-04"
 excerpt: "Utah Utes uniform schedule 2026: every jersey, helmet and uniform combo week by week, from the all-red opener to Ute Proud, Red Out and the Holy War."
 gradient: "linear-gradient(135deg, #CC0000 0%, #a10000 55%, #000000 130%)"
 cardStyle: words
@@ -82,7 +82,7 @@ Utah treats the helmet as the variable. The jersey is almost always red at home 
 
 **November 27 vs. West Virginia.** Red expected. Senior Day on Black Friday, 7 p.m. Mountain on FOX. ESPN shows November 28 because of UTC. Utah has not said which home game gets the 2026 hand-painted helmet, and a home finale is where it landed in 2024. **Worn: black helmet, black jersey, black pants**, all black, not the red we expected, confirmed from ESPN's game highlights and photos. West Virginia wore a navy helmet, white jersey and navy pants. **Final: Utah 52, West Virginia 28**, to finish the regular season 12-0.
 
-**December 4 vs. Texas Tech, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Utah is the designated home team in ESPN's listing. Red expected, the all-red set Utah wore for the Arkansas and BYU Red Outs, though Utah closed the regular season in all black. Texas Tech is expected in white. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 4 vs. Texas Tech, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Utah is the designated home team in ESPN's listing. Red expected, the all-red set Utah wore for the Arkansas and BYU Red Outs, though Utah closed the regular season in all black. Texas Tech has posted a black helmet, white jersey and black pants. Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 

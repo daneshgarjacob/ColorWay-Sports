@@ -3,7 +3,7 @@ title: "San Diego State Uniform Schedule 2026: Every Jersey and When the Aztecs 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-04"
 excerpt: "What San Diego State wears every game in 2026: the black home set, the white road set, the new Age of the Jaguar red alternate, and every date."
 gradient: "linear-gradient(135deg, #000000 0%, #2b2b2b 50%, #A6192E 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 San Diego State opened its first Pac-12 season in black on black, followed it with white on white, and then announced a red jersey with red pants for the first time in program history. This is the full San Diego State 2026 uniform schedule: the black home set, the white road set, the new Age of the Jaguar alternate that debuted against James Madison on September 19, and a week-by-week outlook for all twelve games plus the Pac-12 flex date. We update this page as each combination is confirmed.
+
+**Update, December 4:** San Diego State plays **Boise State** for the **Pac-12 Championship** tonight, Friday, December 4, at Albertsons Stadium in Boise, 8 p.m. Eastern (5 p.m. Pacific) on CBS, two weeks after beating the Broncos 22-20 on the same blue turf. Boise State has posted all blue. San Diego State had not posted its uniform as of Friday afternoon; white is expected on the blue field, the jersey it won in last time, when it paired the white jersey with red pants. The Aztecs lost the Pac-12 flex game at Washington State 20-14 on November 28 and are 6-6. Our [Boise State vs. San Diego State uniform preview](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026) has both teams' records by uniform, and every title game is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 **Update, November 21:** San Diego State wore the **red and black Glyphs helmet, the white jersey and red pants** at Boise State, confirmed from San Diego State's game photos, and won **22-20** to clinch a spot in the Pac-12 Championship Game. Boise State wore all blue.
 
@@ -63,7 +65,7 @@ The look is a black helmet with the red and black Ocelotl glyph on one side, out
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
   <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Utah State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #A6192E; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Boise State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Glyphs / White / Red</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Flex Opponent (TBD)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Washington State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
 **September 5 vs. Portland State.** ★ Confirmed from the team's own photography and game graphics: **the red and black Glyphs helmet, black jersey, black pants**, the full blackout at Snapdragon Stadium for the first game of the Pac-12 era. San Diego State won 53-20. ESPN files this one under September 6 because its schedule feed runs on UTC and a 6:30 p.m. Pacific kickoff lands after midnight in London. The correct local date is Saturday, September 5.
@@ -98,7 +100,9 @@ The look is a black helmet with the red and black Ocelotl glyph on one side, out
 
 **November 21 at Boise State.** White expected. Boise State wears blue at home on the blue field, so white is the only sane answer. **Worn: red and black Glyphs helmet, white jersey, red pants**, confirmed from San Diego State's game photos on the blue turf, dated to the day of the game. Boise State wore a blue helmet, blue jersey and blue pants. **Final: San Diego State 22, Boise State 20.**
 
-**November 28, flex game.** White expected. The Pac-12 built its first schedule around a Week 13 flex date that does not count in the conference standings and is not locked in until six days before kickoff at the latest. San Diego State is on the road for it. The Pac-12 Championship follows on December 4.
+**November 28, flex game.** White expected. The Pac-12 built its first schedule around a Week 13 flex date that does not count in the conference standings and is not locked in until six days before kickoff at the latest. San Diego State is on the road for it. **Update:** the flex game was **at Washington State**, a rematch of the Halloween game in San Diego. We have not confirmed what San Diego State wore. **Final: Washington State 20, San Diego State 14.**
+
+**December 4 at Boise State, Pac-12 Championship Game**, Albertsons Stadium, 8 p.m. Eastern on CBS. White expected; Boise State is confirmed in all blue. In the 22-20 win at Boise on November 21, San Diego State wore the red and black Glyphs helmet, the white jersey and red pants. Preview: [Boise State vs. San Diego State uniforms](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026).
 
 ## The Bottom Line
 

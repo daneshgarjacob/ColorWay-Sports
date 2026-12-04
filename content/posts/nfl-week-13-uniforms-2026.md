@@ -3,7 +3,7 @@ title: "NFL Week 13 Uniforms 2026: What Every Team Is Wearing, Including Both Lo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-01"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-04"
 excerpt: "NFL Week 13 uniforms (Dec. 3-7): the Rams wear the gold Classic Sol throwback against the Chiefs on Thursday night, the Chargers wear gold Charger Power at Tampa Bay against the Bucs' white creamsicle throwback, the Patriots wear their Nor'easter Rivalries uniform against the Bills, plus the Steelers' confirmed 1933 throwback and gold helmet on Sunday night, the Bears' white throwback, the Falcons' 1966 throwback, the Giants in Legacy Blue, the Seahawks' royal blue throwback on Monday night and every other game, with grades."
 gradient: "linear-gradient(135deg, #FFD100 0%, #0C1526 55%, #FF7900 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -199,7 +199,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-white-road.jpg" alt="Miami Dolphins white road jersey, expected at Denver in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Dolphins &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-orange-home.jpg" alt="Denver Broncos Sunset Orange home jersey, scheduled against the Dolphins in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Scheduled</figcaption></figure></div>
 
-**Sunday, 4:05 p.m. ET, FOX.** Denver published its jersey for all 17 games, and this is the fourth and last **Sunset Orange** date, **scheduled**; the Broncos have worn it with the navy helmet and white pants. Miami is **expected** in **white** on the road. Our matchup grade: **B+**. See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) and the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
+**Sunday, 4:05 p.m. ET, FOX.** Denver published its jersey for all 17 games, and this is the fourth and last **Sunset Orange** date, **scheduled**; the Broncos have worn it with the navy helmet and white pants. Miami is **expected** in **white** on the road. Denver will also wear a **jersey patch for Jamar Cain**, its defensive line coach, who died on November 30; Sean Payton said on Wednesday the team will wear the patch, put a "JC" on the field and hold a moment of silence. The Broncos had not shown the patch as of Friday afternoon ([more on the tribute](/news/2026-12-03-broncos-jamar-cain-patch-dolphins)). Our matchup grade: **B+**. See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) and the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
 
 ### Philadelphia Eagles At Arizona Cardinals
 
@@ -244,7 +244,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 - **Green Bay Packers at New Orleans Saints**, 1:00 p.m. ET, FOX. Packers: gold helmet, white jersey, gold pants (confirmed). Saints: gold helmet, black jersey, black pants (confirmed). Matchup grade: B.
 - **San Francisco 49ers at New York Giants**, 1:00 p.m. ET, FOX. 49ers: white jersey (scheduled). Giants: Legacy Blue, navy wordmark helmet, royal blue jersey, striped white pants (confirmed). Matchup grade: B+.
 - **Los Angeles Chargers at Tampa Bay Buccaneers**, 1:00 p.m. ET, CBS. Chargers: white helmet, gold Charger Power jersey, white pants (confirmed). Buccaneers: creamsicle throwback, white helmet, white jersey, white pants (confirmed). Matchup grade: A-.
-- **Miami Dolphins at Denver Broncos**, 4:05 p.m. ET, FOX. Dolphins: white jersey (expected). Broncos: Sunset Orange jersey (scheduled). Matchup grade: B+.
+- **Miami Dolphins at Denver Broncos**, 4:05 p.m. ET, FOX. Dolphins: white jersey (expected). Broncos: Sunset Orange jersey (scheduled), with a Jamar Cain patch. Matchup grade: B+.
 - **Philadelphia Eagles at Arizona Cardinals**, 4:05 p.m. ET, FOX. Eagles: midnight green helmet, white jersey (expected). Cardinals: Cardinal Red jersey (scheduled). Matchup grade: B.
 - **Carolina Panthers at Minnesota Vikings**, 4:25 p.m. ET, CBS. Panthers: white jersey (scheduled). Vikings: purple jersey, white pants (scheduled). Matchup grade: B.
 - **Buffalo Bills at New England Patriots**, 4:25 p.m. ET, CBS. Bills: white jersey (expected). Patriots: Nor'easter, white helmet, Storm Blue jersey, white pants (confirmed). Matchup grade: B+.

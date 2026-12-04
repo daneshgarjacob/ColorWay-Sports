@@ -3,7 +3,7 @@ title: "Buffalo Uniform Schedule 2026: Every Jersey and When the Bulls Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-04"
 excerpt: "What Buffalo wears every game in 2026: the blue home jersey, the white road set, the black alternate, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #005BBB 0%, #1a7ad8 55%, #101820 130%)"
 cardStyle: words
@@ -14,6 +14,12 @@ resurfaceOnUpdate: true
 ---
 
 Buffalo has three helmets, four jersey colors and no fear of mixing them, which makes the Bulls one of the harder MAC programs to predict week to week. This is the full Buffalo 2026 uniform schedule: the blue home jersey, the white road set, the black alternate, the graphite jersey sitting in the back of the closet, and a week-by-week outlook for all twelve games, including three weeknight kickoffs in November. We update this page as each combination is confirmed.
+
+**Update, December 4:** Buffalo posted its MAC Championship Game uniform on Thursday evening, December 3, captioned "Built for the Motor City": a **white helmet with the blue bull, blue jersey and white pants**, **confirmed**, with the MAC Championship patch on the jersey. Kickoff against Toledo is Saturday at noon Eastern on ESPN at Ford Field.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UBuffaloFB/status/2128645927988867332"></a></blockquote>
+</div>
 
 **Update, November 28:** Buffalo beat Akron **17-9** on Black Friday to clinch its first MAC Championship Game trip since 2020. Next is **Toledo** on Saturday, December 5, at Ford Field, noon Eastern on ESPN, with Buffalo as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -53,6 +59,7 @@ Buffalo announces the combination each week with a post the program calls Thread
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 11 (WED)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ball State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #005BBB; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 18 (WED)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Central Michigan</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Akron</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #005BBB; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Toledo (MAC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White / Blue / White</div></div>
 </div>
 
 **September 3 vs. UAlbany.** ★ Confirmed from team photography: **black helmet, blue jersey, black pants**, a genuinely sharp opener look for 716 Night at Broadview Stadium. The game was delayed more than two and a half hours by lightning and did not kick off until 9:43 p.m., and Buffalo held on 21-17 after a goal line stand in the final minutes.
@@ -81,7 +88,7 @@ Buffalo announces the combination each week with a post the program calls Thread
 
 **November 27 at Akron.** White expected. Noon on Black Friday in Akron to close the regular season. **Final: Buffalo 17, Akron 9**, clinching Buffalo's first MAC Championship Game trip since 2020, per the MAC. We have not checked the game photos for the uniforms yet.
 
-**December 5 vs. Toledo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so UB blue is expected. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Toledo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing. **Confirmed December 3: white helmet, blue jersey, white pants**, from the team's "Built for the Motor City" photo set, with the MAC Championship patch. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 Buffalo put the whole thing out in March, and the six weeknight and Friday dates were baked in from the start.
 
@@ -101,7 +108,7 @@ In the games we have logged, Buffalo has used at least three helmets, three jers
 
 **What jersey is Buffalo wearing this week?**
 
-Buffalo beat Akron 17-9 on Friday, November 27, to clinch a spot in the MAC Championship Game, its first since 2020. Next is Toledo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN. Buffalo is the designated home team, so blue is expected. The last look we have confirmed is all black against Bowling Green on October 24.
+Buffalo beat Akron 17-9 on Friday, November 27, to clinch a spot in the MAC Championship Game, its first since 2020. Next is Toledo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN. Buffalo wears a white helmet, blue jersey and white pants, confirmed from the photos the team posted on December 3. The last look we have confirmed worn is all black against Bowling Green on October 24.
 
 **What are Buffalo's football uniforms for 2026?**
 

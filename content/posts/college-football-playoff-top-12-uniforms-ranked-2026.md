@@ -51,7 +51,7 @@ Every school's championship week uniform is in our [conference championship unif
 
 **Our take.** Texas Tech is our least favorite in this group. They're not terrible jerseys, but we just don't like them as much as the others.
 
-**This weekend.** Black helmet and white jersey against Utah in Arlington, from the video Texas Tech posted on December 2. The video does not show the pants.
+**This weekend.** Black helmet, white jersey and black pants against Utah in Arlington, from the "Big 12 Championship Threads" photos Texas Tech posted on December 2.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-black.jpg" alt="Texas Tech black jersey with TEXAS TECH across the chest and white numbers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Black</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white road jersey, expected for the 2026 Big 12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure></div>
 
@@ -393,7 +393,7 @@ Georgia is expected in the red helmet, red jersey and silver pants as the design
 
 **What will Utah wear in the Big 12 Championship Game?**
 
-All red is expected: red helmet, red jersey, red pants. Utah closed the regular season in all black, so black is the other real option. Texas Tech posted a black helmet and white jersey on December 2.
+All red is expected: red helmet, red jersey, red pants. Utah closed the regular season in all black, so black is the other real option. Texas Tech posted a black helmet, white jersey and black pants on December 2.
 
 **What will Miami and Wake Forest wear in the ACC Championship Game?**
 
