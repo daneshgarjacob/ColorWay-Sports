@@ -3,7 +3,7 @@ title: "NHL Teams Are 36-31-7 At Home In Hometown Remix Jerseys After A 15-21-2 
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-11-17"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "NHL teams are 36-31-7 at home in their Hometown Remix jerseys through December 3, a .534 points percentage, after a 15-21-2 start. In their regular home sweaters they are 172-129-32 (.565). The Hurricanes and Capitals are 3-0-0, the Blues 3-1-0, and the Bruins are 0-3-0 in brown. Every team's record, from our game-by-game log."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1b2733 55%, #5ec8f0 130%)"
 cardStyle: words
@@ -195,7 +195,7 @@ The Canadiens are still the strangest case. In their white Remix they are 0-2-1 
 
 ## Who Is Next To Wear The Remix?
 
-The Canucks wear theirs Friday, Dec. 4 against Buffalo. On Saturday, Dec. 5 the Predators, Bruins, Hurricanes and Flames all wear theirs at home, and the Penguins and Ducks follow on Sunday. Times, opponents and each sweater's record for all seven are in [NHL Hometown Remix jerseys this weekend](/stories/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026). The Red Wings and Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
+The Canucks wore theirs Friday, Dec. 4 and lost 6-4 to Buffalo; that game is not yet in the totals above, which run through December 3. On Saturday, Dec. 5 the Predators, Bruins, Hurricanes and Flames all wear theirs at home, and the Penguins and Ducks follow on Sunday. Times, opponents and each sweater's record for all seven are in [NHL Hometown Remix jerseys this weekend](/stories/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026). The Red Wings and Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
 
 ## Our Take
 

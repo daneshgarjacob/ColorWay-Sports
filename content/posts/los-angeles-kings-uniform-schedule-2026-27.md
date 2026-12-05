@@ -2,7 +2,7 @@
 title: "Los Angeles Kings Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "What the Kings wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #111111 0%, #A2AAAD 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["los-angeles-kings"]
 ---
 
 <!-- nhl-top:start -->
-The Los Angeles Kings wore the black home sweater in their last game, a 5-3 loss to the Minnesota Wild at Crypto.com Arena on Thursday, December 3. Next up is Saturday, December 5, at home against the Utah Mammoth at Crypto.com Arena, and the Kings are expected in the black home sweater.
+The Los Angeles Kings wore the black home sweater in their last game, a 5-3 loss to the Minnesota Wild at Crypto.com Arena on Thursday, December 3. Next up is tonight, Saturday, December 5, at home against the Utah Mammoth at Crypto.com Arena, and the Kings are expected in the black home sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Kings Sweater Check, Updated Thursday, December 3, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the black home sweater <strong>14</strong>, the white road sweater <strong>11</strong>, the purple Hometown Remix sweater <strong>1</strong> <span style="color: #8892a0;">(26 of 26 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Wednesday, December 9 vs. the San Jose Sharks: the purple Hometown Remix sweater, its 2nd night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Kings Sweater Check, Updated Saturday, December 5, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the black home sweater <strong>14</strong>, the white road sweater <strong>11</strong>, the purple Hometown Remix sweater <strong>1</strong> <span style="color: #8892a0;">(26 of 26 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Wednesday, December 9 vs. the San Jose Sharks: the purple Hometown Remix sweater, its 2nd night this season.</span></div></div>
 
 This is the full Los Angeles Kings uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -74,7 +74,7 @@ The home dark, the road white, and the Crown Alternate third. There is also a on
 
 **What are the Los Angeles Kings wearing tonight?**
 
-Next game, Saturday, December 5, at home against the Utah Mammoth: expected to wear the black home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Kings have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Utah Mammoth: expected to wear the black home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Kings have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Los Angeles Kings Hometown Remix jersey look like?**
 

@@ -3,7 +3,7 @@ title: "Miami Hurricanes Uniform Schedule 2026: Every Jersey and When the Hurric
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "Miami Hurricanes uniform schedule 2026: digital camo Military Appreciation uniforms with black pants vs. Virginia Tech, orange home jerseys, the all-white road set, the 2001 Tribute throwbacks and every game's jersey week by week."
 gradient: "linear-gradient(135deg, #005030 0%, #0b6b43 55%, #F47321 130%)"
 cardStyle: words
@@ -108,7 +108,7 @@ Miami's base wardrobe barely changes. One white helmet covers the orange and whi
 
 **November 28 vs. Boston College.** Orange expected, since it is a home game. This is the regular season finale and the last home game. **Worn: white helmet, orange jersey, white pants**, the base orange home set, confirmed from ESPN's game highlights. Boston College wore a gold helmet, white jersey and gold pants. **Final: Miami 45, Boston College 11.**
 
-**December 5 vs. Wake Forest, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. ★ Confirmed: **white helmet, white jersey, white pants**, from the ["Uniform Combo" Miami posted on December 3](https://x.com/CanesFootball/status/2128630207792009352). Miami is the designated home team in ESPN's listing and chose the all-white look anyway. Wake Forest has not posted; black is expected. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Wake Forest, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. ★ Confirmed: **white helmet, white jersey, white pants**, from the ["Uniform Combo" Miami posted on December 3](https://x.com/CanesFootball/status/2128630207792009352). Miami is the designated home team in ESPN's listing and chose the all-white look anyway. Wake Forest posted all black on December 4: a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 

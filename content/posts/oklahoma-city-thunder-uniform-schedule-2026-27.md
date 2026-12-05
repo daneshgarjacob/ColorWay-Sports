@@ -2,8 +2,8 @@
 title: "Oklahoma City Thunder Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-04"
-excerpt: "The Thunder uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-05"
+excerpt: "The Thunder uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #007AC1 0%, #EF3B24 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["oklahoma-city-thunder"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 4.** The Thunder wore the orange Statement Edition jersey in their last game, a 119-111 loss to the Nets on Wednesday, December 2. Next is Sunday, December 6 at home against the Lakers, in the orange Statement Edition jersey, with the Lakers in the white Association Edition jersey. This page has every jersey in the Thunder closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 5.** The Thunder wore the orange Statement Edition jersey in their last game, a 119-111 loss to the Nets on Wednesday, December 2. Next is Sunday, December 6 at home against the Lakers, in the orange Statement Edition jersey, with the Lakers in the white Association Edition jersey. This page has every jersey in the Thunder closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

@@ -1,7 +1,7 @@
 {
  "note": "NHL final scores and a standings snapshot from ESPN's public API, cached by scripts/build-uniform-records.mjs. The site build reads the records file built from this and never calls ESPN.",
  "season": "2026-27",
- "fetched": "2026-12-04T06:08:46.127Z",
+ "fetched": "2026-12-05T15:39:59.042Z",
  "standings": {
   "CAR": {
    "w": 21,
@@ -41,9 +41,9 @@
   },
   "NYI": {
    "w": 14,
-   "l": 9,
+   "l": 10,
    "otl": 5,
-   "gp": 28
+   "gp": 29
   },
   "MTL": {
    "w": 14,
@@ -58,10 +58,10 @@
    "gp": 28
   },
   "BUF": {
-   "w": 12,
+   "w": 13,
    "l": 11,
    "otl": 5,
-   "gp": 28
+   "gp": 29
   },
   "WSH": {
    "w": 13,
@@ -141,35 +141,35 @@
    "otl": 3,
    "gp": 31
   },
+  "STL": {
+   "w": 15,
+   "l": 11,
+   "otl": 3,
+   "gp": 29
+  },
   "WPG": {
    "w": 14,
    "l": 11,
    "otl": 5,
    "gp": 30
   },
-  "STL": {
-   "w": 14,
-   "l": 11,
-   "otl": 3,
-   "gp": 28
-  },
   "SEA": {
    "w": 13,
-   "l": 11,
+   "l": 12,
    "otl": 2,
-   "gp": 26
+   "gp": 27
   },
   "ANA": {
-   "w": 12,
+   "w": 13,
    "l": 15,
    "otl": 2,
-   "gp": 29
+   "gp": 30
   },
-  "CHI": {
-   "w": 12,
-   "l": 15,
+  "SJS": {
+   "w": 13,
+   "l": 17,
    "otl": 2,
-   "gp": 29
+   "gp": 32
   },
   "CGY": {
    "w": 12,
@@ -177,11 +177,11 @@
    "otl": 2,
    "gp": 30
   },
-  "SJS": {
+  "CHI": {
    "w": 12,
-   "l": 17,
+   "l": 16,
    "otl": 2,
-   "gp": 31
+   "gp": 30
   },
   "LAK": {
    "w": 11,
@@ -191,9 +191,9 @@
   },
   "VAN": {
    "w": 6,
-   "l": 22,
+   "l": 23,
    "otl": 2,
-   "gp": 30
+   "gp": 31
   }
  },
  "dates": {
@@ -6555,9 +6555,9 @@
     "seasonType": 2,
     "away": "SJS",
     "home": "NYI",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 3,
+    "homeScore": 2,
+    "final": true,
     "extra": null
    },
    {
@@ -6568,8 +6568,8 @@
     "away": "CHI",
     "home": "STL",
     "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "homeScore": 3,
+    "final": true,
     "extra": null
    },
    {
@@ -6579,9 +6579,9 @@
     "seasonType": 2,
     "away": "BUF",
     "home": "VAN",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 6,
+    "homeScore": 4,
+    "final": true,
     "extra": null
    },
    {
@@ -6591,6 +6591,152 @@
     "seasonType": 2,
     "away": "SEA",
     "home": "ANA",
+    "awayScore": 4,
+    "homeScore": 7,
+    "final": true,
+    "extra": null
+   }
+  ],
+  "2026-12-05": [
+   {
+    "id": "401892859",
+    "date": "2026-12-05",
+    "start": "2026-12-05T18:00Z",
+    "seasonType": 2,
+    "away": "DET",
+    "home": "BOS",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892860",
+    "date": "2026-12-05",
+    "start": "2026-12-05T18:00Z",
+    "seasonType": 2,
+    "away": "FLA",
+    "home": "MTL",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892861",
+    "date": "2026-12-05",
+    "start": "2026-12-05T19:00Z",
+    "seasonType": 2,
+    "away": "CBJ",
+    "home": "NSH",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892862",
+    "date": "2026-12-05",
+    "start": "2026-12-05T20:00Z",
+    "seasonType": 2,
+    "away": "NJD",
+    "home": "PIT",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892863",
+    "date": "2026-12-05",
+    "start": "2026-12-05T20:30Z",
+    "seasonType": 2,
+    "away": "WSH",
+    "home": "CGY",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892864",
+    "date": "2026-12-05",
+    "start": "2026-12-06T00:00Z",
+    "seasonType": 2,
+    "away": "TBL",
+    "home": "OTT",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892865",
+    "date": "2026-12-05",
+    "start": "2026-12-06T00:00Z",
+    "seasonType": 2,
+    "away": "COL",
+    "home": "NYR",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892866",
+    "date": "2026-12-05",
+    "start": "2026-12-06T00:00Z",
+    "seasonType": 2,
+    "away": "TOR",
+    "home": "CAR",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892867",
+    "date": "2026-12-05",
+    "start": "2026-12-06T00:00Z",
+    "seasonType": 2,
+    "away": "WPG",
+    "home": "VGK",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892868",
+    "date": "2026-12-05",
+    "start": "2026-12-06T01:00Z",
+    "seasonType": 2,
+    "away": "PHI",
+    "home": "MIN",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892869",
+    "date": "2026-12-05",
+    "start": "2026-12-06T03:00Z",
+    "seasonType": 2,
+    "away": "UTA",
+    "home": "LAK",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892870",
+    "date": "2026-12-05",
+    "start": "2026-12-06T03:00Z",
+    "seasonType": 2,
+    "away": "DAL",
+    "home": "VAN",
     "awayScore": 0,
     "homeScore": 0,
     "final": false,

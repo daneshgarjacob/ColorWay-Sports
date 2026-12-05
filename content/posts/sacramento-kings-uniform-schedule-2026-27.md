@@ -2,8 +2,8 @@
 title: "Sacramento Kings Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-04"
-excerpt: "The Kings uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-05"
+excerpt: "The Kings uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #5A2D81 0%, #63727A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["sacramento-kings"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 4.** The Kings wore the black fading to purple Statement Edition jersey in their last game, a 116-101 loss at the Suns on Wednesday, December 2. Next is Sunday, December 6 at the Nuggets, in the white Association Edition jersey, with the Nuggets in the navy Icon Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 5.** The Kings wore the black fading to purple Statement Edition jersey in their last game, a 116-101 loss at the Suns on Wednesday, December 2. Next is Sunday, December 6 at the Nuggets, in the white Association Edition jersey, with the Nuggets in the navy Icon Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

@@ -2,7 +2,7 @@
 title: "Bruins Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "What the Bruins wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #FFB81C 0%, #000000 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["boston-bruins"]
 ---
 
 <!-- nhl-top:start -->
-The Boston Bruins wore the black home sweater in their last game, a 6-3 loss to the Colorado Avalanche at TD Garden on Tuesday, December 1. Next up is Saturday, December 5, at home against the Detroit Red Wings at TD Garden, and the Bruins are scheduled to wear the brown Hometown Remix Varsity Sweater.
+The Boston Bruins wore the black home sweater in their last game, a 6-3 loss to the Colorado Avalanche at TD Garden on Tuesday, December 1. Next up is tonight, Saturday, December 5, at home against the Detroit Red Wings at TD Garden, and the Bruins are scheduled to wear the brown Hometown Remix Varsity Sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Bruins Sweater Check, Updated Thursday, December 3, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the black home sweater <strong>15</strong>, the white road sweater <strong>9</strong>, the brown Hometown Remix Varsity Sweater <strong>3</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, December 5 vs. the Detroit Red Wings: the brown Hometown Remix Varsity Sweater, its 4th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Bruins Sweater Check, Updated Saturday, December 5, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the black home sweater <strong>15</strong>, the white road sweater <strong>9</strong>, the brown Hometown Remix Varsity Sweater <strong>3</strong> <span style="color: #8892a0;">(27 of 27 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, December 5 vs. the Detroit Red Wings: the brown Hometown Remix Varsity Sweater, its 4th night this season.</span></div></div>
 
 This is the full Boston Bruins uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -77,7 +77,7 @@ The home dark and the road white are the whole closet right now. There is also a
 
 **What are the Boston Bruins wearing tonight?**
 
-Next game, Saturday, December 5, at home against the Detroit Red Wings: scheduled to wear the brown Hometown Remix Varsity Sweater. Expected calls follow the league default (dark at home, white on the road) unless the Bruins have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Detroit Red Wings: scheduled to wear the brown Hometown Remix Varsity Sweater. Expected calls follow the league default (dark at home, white on the road) unless the Bruins have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Boston Bruins Hometown Remix jersey look like?**
 

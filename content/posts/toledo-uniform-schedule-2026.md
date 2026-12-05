@@ -3,7 +3,7 @@ title: "Toledo Uniform Schedule 2026: Every Jersey and When the Rockets Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-05"
 excerpt: "What Toledo wears every game in 2026: the midnight blue home set, the white road jersey, the gold and anthracite alternates, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #0b2240 0%, #1b3a63 55%, #ffcd00 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Toledo changed helmets before this season even started, and the rest of the closet is deeper than most people outside the MAC realize. This is the full Toledo 2026 uniform schedule: the midnight blue home jersey, the white road set, the gold and anthracite alternates, the new glossy shell, and a week-by-week outlook for all twelve games, including three weeknight kickoffs and a trip to Sacramento. We update this page as each combination is confirmed.
+
+**Update, December 5:** Toledo posted its title game look this morning, ★ confirmed: **midnight blue helmet with a gold facemask, white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, gold pants**. Buffalo posted a white helmet, blue jersey and white pants on December 3.
 
 **Update, November 28:** Toledo beat Ohio **34-31** on Black Friday on a field goal as time expired, clinching a spot in the **MAC Championship Game against Buffalo** on Saturday, December 5, at Ford Field, noon Eastern on ESPN. White is expected. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -59,7 +61,7 @@ There is one more thing hanging over the season. In August the athletic departme
   <div style="background: #0b2240; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 11 (WED)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs UMass</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
   <div style="background: #0b2240; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 20 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bowling Green</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ohio</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Buffalo (MAC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Buffalo (MAC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / White / Gold</div></div>
 </div>
 
 **September 4 at Michigan State.** ★ Confirmed from game photography: **midnight blue helmet, white jersey, midnight blue pants**, the standard road look under Friday night lights at Spartan Stadium. Michigan State wore green over white and won 30-20 in Pat Fitzgerald's first game as the Spartans head coach. You can see the other side of that game on our [Michigan State 2026 uniform schedule](/stories/michigan-state-uniform-schedule-2026). One calendar note: ESPN files this game under September 5 because its feed runs on UTC and an 8 p.m. Eastern kickoff lands after midnight there. The correct local date is Friday, September 4.
@@ -88,7 +90,7 @@ There is one more thing hanging over the season. In August the athletic departme
 
 **November 27 at Ohio.** White expected. A noon kickoff in Athens on Black Friday to close the regular season. **Final: Toledo 34, Ohio 31**, on a 22-yard field goal as time expired, per the MAC, clinching a spot in the MAC Championship Game. We have not checked the game photos for the uniforms yet.
 
-**December 5 vs. Buffalo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so white is expected for Toledo. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Buffalo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so white was expected for Toledo. ★ Confirmed by Toledo in its [locker photo post](https://x.com/ToledoFB/status/2129228561697431835) on Saturday, December 5: **midnight blue helmet with a gold facemask, white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, gold pants**. Buffalo posted a white helmet, blue jersey and white pants on December 3. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 Here is the schedule poster the program put out in August, which is where most of these dates first showed up on a wall in Toledo.
 
@@ -114,7 +116,7 @@ Six games in, Toledo has used two jerseys and two pant colors, with the midnight
 
 **What jersey is Toledo wearing this week?**
 
-Toledo beat Ohio 34-31 on Friday, November 27, on a field goal as time expired, and clinched a spot in the MAC Championship Game. Next is Buffalo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN; Buffalo is the designated home team, so white is expected for Toledo. The last look we have confirmed is the midnight blue helmet, gold jersey and midnight blue pants against Western Michigan on October 24.
+Toledo beat Ohio 34-31 on Friday, November 27, on a field goal as time expired, and clinched a spot in the MAC Championship Game. Next is Buffalo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN; Buffalo is the designated home team, and Toledo confirmed on December 5 that it will wear a midnight blue helmet with a gold facemask, a white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, and gold pants. Buffalo posted a white helmet, blue jersey and white pants. The last look we have confirmed is the midnight blue helmet, gold jersey and midnight blue pants against Western Michigan on October 24.
 
 **What are Toledo's football uniforms for 2026?**
 

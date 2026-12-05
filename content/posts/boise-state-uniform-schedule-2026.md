@@ -3,7 +3,7 @@ title: "Boise State Uniform Schedule 2026: Every Jersey and When the Broncos Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "Every Boise State jersey and uniform in 2026: blue on The Blue, white on the road, the 40th anniversary helmet, and the full Broncos schedule week by week."
 gradient: "linear-gradient(135deg, #0033A0 0%, #10275C 55%, #D64309 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Boise State wears blue at home and white on the road, and the blue at home is the whole point: a blue jersey over blue pants on a blue field is the most recognizable look in college football. This is the full Boise State 2026 uniform schedule, with every combination confirmed so far. **The Broncos wore a blue helmet, white jersey and blue pants at Oregon on September 5**, then **debuted the hand-painted 40th anniversary helmet with blue jerseys and blue pants against Memphis on September 12**. Below is every date of the first Pac-12 season, including the bye and the flex game that closes the regular season. We update this page as each combination is confirmed.
+
+**Update, December 5:** Boise State won the **Pac-12 Championship Game**, beating **San Diego State 28-17** on the blue turf on Friday, December 4. The Broncos wore **all blue**, a blue helmet, blue jersey and blue pants, as posted, confirmed from ESPN's game highlights. San Diego State wore **all red**, a red helmet, a red jersey with black numbers and red pants, also confirmed from ESPN's game highlights.
 
 **Update, December 1:** Boise State beat **Colorado State 49-28** in Fort Collins on November 28 in the Pac-12 flex game, and hosts **San Diego State in the Pac-12 Championship Game** on Friday, December 4. The Broncos are not in the committee's top 25 this week, but the playoff's last automatic bid goes to the highest-ranked team from the American, Conference USA, the MAC, the Mountain West, the Pac-12 and the Sun Belt, and Boise State is No. 23 in the AP poll. **Confirmed December 3:** Boise State wears **all blue**, the blue helmet, blue jersey and blue pants, from its ["Pac-12 Championship uniform"](https://x.com/BroncoSportsFB/status/2128550745553215808) post. Both teams' records by uniform are in [Boise State vs. San Diego State uniforms for the Pac-12 Championship](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026). Every title game is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -100,6 +102,8 @@ The base sets come from Nike and date to the refresh Boise State previewed in th
 
 **November 28 at Colorado State, flex game.** White expected. The regular season ends on the road against a Pac-12 opponent, Colorado State, Fresno State, Utah State or Washington State, set by the conference no later than six days before kickoff. The game counts as nonconference. Utah State's own home schedule graphic already lists Boise State for the date, a rematch of the October 3 game in Boise played in Logan, but the conference has not announced any flex pairings yet. The Pac-12 Championship follows on December 4. **Update:** the flex game was **at Colorado State**, a second trip to Canvas Stadium three weeks after the color rush game there. **Final: Boise State 49, Colorado State 28.** **Worn: white helmet, white jersey, white pants**, all white, confirmed from Boise State's own game photography, dated to the day of the game. Colorado State wore a green helmet, green jersey and green pants.
 
+**December 4 vs. San Diego State, Pac-12 Championship Game**, Albertsons Stadium. A rematch of the November 21 loss, this time with the title on the line. Boise State posted all blue on December 3. **Worn: blue helmet, blue jersey, blue pants**, as posted, confirmed from ESPN's game highlights. San Diego State wore a red helmet, a red jersey with black numbers and red pants, also confirmed from ESPN's game highlights. **Final: Boise State 28, San Diego State 17.**
+
 ## The Bottom Line
 
 Through the games we have logged, Boise State has mostly done what its closet predicts, white on the road and blue at home, with two big exceptions: the 40th anniversary helmet, which turned an ordinary blue-over-blue home opener into the most detailed helmet the program has worn, and color rush at Colorado State on November 7, when the orange helmet and orange pants came back with the blue jersey on the road. The home dates are blue by default, and the last one, against San Diego State on November 21, was all blue in a 22-20 loss. The flex game on November 28 is a white road date. The grid above has every date, and we add a star as each uniform is confirmed.
@@ -108,7 +112,7 @@ Through the games we have logged, Boise State has mostly done what its closet pr
 
 **What jersey is Boise State wearing this week?**
 
-Boise State went all blue, a blue helmet, blue jersey and blue pants, against San Diego State at Albertsons Stadium on Saturday, November 21, confirmed from San Diego State's game photos, and lost 22-20. It was the same all blue look the Broncos wore against Oregon State on November 14 in a 46-41 win. The week before that was color rush at Colorado State on November 7: an orange helmet with the blue Broncos script, a blue jersey with silver numbers and orange pants, confirmed by the team's game-week post, in a 64-38 win. The flex game on November 28 was at Colorado State, a 49-28 win; we have since confirmed from Boise State's own game photography that the Broncos wore all white there, white helmet, white jersey and white pants. Next is San Diego State again, at home in the Pac-12 Championship Game on Friday, December 4. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Boise State went all blue, a blue helmet, blue jersey and blue pants, against San Diego State at Albertsons Stadium on Saturday, November 21, confirmed from San Diego State's game photos, and lost 22-20. It was the same all blue look the Broncos wore against Oregon State on November 14 in a 46-41 win. The week before that was color rush at Colorado State on November 7: an orange helmet with the blue Broncos script, a blue jersey with silver numbers and orange pants, confirmed by the team's game-week post, in a 64-38 win. The flex game on November 28 was at Colorado State, a 49-28 win; we have since confirmed from Boise State's own game photography that the Broncos wore all white there, white helmet, white jersey and white pants. Then came San Diego State again, at home in the Pac-12 Championship Game on Friday, December 4: Boise State wore all blue, confirmed from ESPN's game highlights, and won 28-17. San Diego State wore all red. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Boise State's football uniforms for 2026?**
 

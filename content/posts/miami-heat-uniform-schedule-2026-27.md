@@ -2,8 +2,8 @@
 title: "Miami Heat Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-04"
-excerpt: "The Heat uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-05"
+excerpt: "The Heat uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #98002E 0%, #F9A01B 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["miami-heat"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 4.** The Heat wore the white Association Edition jersey in their last game, a 125-121 win over the Wizards on Thursday, December 3. Next is Monday, December 7 at the Pacers, in the black Icon Edition jersey, with the Pacers in the gold pinstriped Statement Edition jersey. This page has every jersey in the Heat closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 5.** The Heat wore the white Association Edition jersey in their last game, a 125-121 win over the Wizards on Thursday, December 3. Next is Monday, December 7 at the Pacers, in the black Icon Edition jersey, with the Pacers in the gold pinstriped Statement Edition jersey. This page has every jersey in the Heat closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

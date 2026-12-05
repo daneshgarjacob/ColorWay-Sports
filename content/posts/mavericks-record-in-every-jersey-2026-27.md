@@ -3,7 +3,7 @@ title: "The Mavericks Are 6-1 In Navy And 6-8 In Everything Else: Dallas' Record
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-02"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-05"
 excerpt: "The Mavericks are 6-1 in their navy MAVS Statement jerseys through December 2, winning by 9.7 points a game, and 6-8 in everything else: 4-3 in white and 2-5 in royal blue. All four Dallas home losses came in royal blue, the latest 104-96 to Orlando on December 2. Every Mavs game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
 gradient: "linear-gradient(135deg, #002B5E 0%, #00538C 60%, #B8C4CA 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nba-dallas-mavericks.png"
 league: "nba"
 teams: ["dallas-mavericks"]
 ---
+
+**Update, Saturday, December 5:** the Mavericks lost **129-122 to the Spurs** in navy in the NBA Cup quarterfinal on Friday night, confirmed from the game highlights, so navy is now **6-2** (4-1 at home) and Dallas is 12-10. Both navy losses are to San Antonio. Everything below runs through December 2.
 
 **The Dallas Mavericks are 6-1 in their navy jerseys this season, and 6-8 in everything else.** Through Wednesday, December 2, they are **6-1 in the navy Statement jersey** with MAVS across the chest, **4-3 in the white Association jersey** and **2-5 in the royal blue Icon jersey**. Dallas is 12-9 overall. The white City Edition jersey has not been worn yet.
 
@@ -26,7 +28,7 @@ These records come from our own log. ColorWay Sports records the jersey the Mave
 - **Best margin:** navy, plus 9.7 points a game. **Worst:** royal blue, minus 6.0.
 - **The home split:** Dallas is 7-4 at home, and all four home losses came in royal blue.
 - **The strange part:** the Mavericks are 12-9 and have been outscored by 10 points all season. Navy is plus 68. Everything else is minus 78.
-- **Next in each jersey:** navy Friday, December 4 vs. the Spurs; royal blue Monday, December 14 vs. the Bucks; white Thursday, December 17 at the 76ers; the white City Edition Saturday, January 23 vs. the Cavaliers.
+- **Next in each jersey:** navy was worn Friday, December 4 vs. the Spurs (a 129-122 loss); royal blue Monday, December 14 vs. the Bucks; white Thursday, December 17 at the 76ers; the white City Edition Saturday, January 23 vs. the Cavaliers.
 
 ## The Mavericks' Record In Every Jersey
 
@@ -45,7 +47,7 @@ The game-by-game list and every team's records are on our [Mavericks uniform rec
 
 The navy MAVS jersey is **6-1**, and Dallas has outscored teams by **68 points** in it, allowing just 104.4 a game. It opened 2-0 on the road, 121-105 at Indiana and 113-109 at Miami, and it is 4-0 at home, including a 116-111 win over Houston, whose red jersey is 12-1.
 
-The one navy loss was **112-111 at San Antonio** on November 4. Navy gets a rematch with the Spurs on Friday, at home.
+The one navy loss was **112-111 at San Antonio** on November 4. Navy got its rematch with the Spurs on Friday, December 4, at home, and lost 129-122.
 
 | Date | Opponent | Where | Final | Result |
 |---|---|---|---|---|

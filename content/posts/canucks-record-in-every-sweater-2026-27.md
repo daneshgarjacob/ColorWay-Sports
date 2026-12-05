@@ -3,7 +3,7 @@ title: "The Canucks Are 0-6-0 In Their Blue Home Sweater, The Only Winless Home 
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-03"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "The Vancouver Canucks have not won in their blue home sweater this season: 0-6-0 through December 1, all six losses in regulation, outscored 33-20. Every other NHL team has at least three wins in its home sweater. Vancouver is 4-12-2 in white, 1-3-0 in the black Skate alternate and 1-1-0 in the navy Hometown Remix, 6-22-2 overall. Every Canucks game by sweater from our own log, and when blue is back."
 gradient: "linear-gradient(135deg, #00205B 0%, #00205B 55%, #00843D 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nhl-vancouver-canucks.png"
 league: "nhl"
 teams: ["vancouver-canucks"]
 ---
+
+**Update, Saturday, December 5:** the Canucks lost **6-4 to the Sabres** on Friday night in the navy Hometown Remix, confirmed from the game highlights, so the Remix is now **1-2-0** and Vancouver is 6-23-2. The blue home sweater is still 0-6-0. Vancouver hosts Dallas tonight. Everything below runs through the games listed.
 
 **The Vancouver Canucks are 0-6-0 in their blue home sweater this season.** All six losses came in regulation, so the sweater has not earned a single point, and opponents have outscored Vancouver **33-20** in it. Of the 32 home sweaters in the NHL, it is the only one without a win. Every other team has won at least three times in its own.
 
@@ -28,7 +30,7 @@ These records come from our own log. ColorWay Sports records the sweater the Can
 - **Canucks record in the navy Hometown Remix:** **1-1-0**, including the shootout win over Minnesota on November 21.
 - **Worst sweater:** blue, with 3.33 goals for and 5.50 against a game. That 5.50 is the most goals allowed per game in any NHL team's home sweater in our log.
 - **At home:** Vancouver is **2-10-0** at Rogers Arena, the worst home record in our NHL log. Both home wins came in alternates.
-- **Next in each sweater:** navy Remix Friday, December 4 vs. the Sabres. The next regular home night is Saturday, December 5 vs. the Stars, in blue or the black Skate. White is next Saturday, December 12 at the Kings.
+- **Next in each sweater:** the navy Remix was worn Friday, December 4 vs. the Sabres (a 6-4 loss). The next regular home night is Saturday, December 5 vs. the Stars, in blue or the black Skate. White is next Saturday, December 12 at the Kings.
 
 ## The Canucks' Record In Every Sweater
 

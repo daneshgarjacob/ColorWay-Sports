@@ -1509,13 +1509,13 @@
    "worn": {
     "date": "2026-12-04",
     "matchup": "vs. San Antonio Spurs, 9:30 p.m. ET on Prime Video (NBA Cup West quarterfinal)",
-    "status": "Announced",
-    "note": "On the NBA's official game-by-game uniform schedule: the Mavericks' navy Statement at home, with the Spurs in their white Association jersey. Flip to Confirmed after the game from ESPN's photos."
+    "status": "Confirmed",
+    "note": "Worn as scheduled, confirmed from ESPN's game highlights: the navy Statement with MAVS across the chest on the blue NBA Cup court. San Antonio wore its white Association jersey. Final: Spurs 129, Mavericks 122."
    },
-   "why": "The one jersey this Mavericks team keeps winning in: 6-1 in navy, 6-8 in everything else, and Friday it gets a knockout game.",
+   "why": "The one jersey this Mavericks team keeps winning in: 6-1 in navy and 6-8 in everything else going into a knockout game.",
    "whyPlaceholder": true,
    "colorwayGrade": "B-",
-   "story": "The Mavericks wear their navy Statement jersey, MAVS across the chest, at home against the Spurs in the NBA Cup West quarterfinal at American Airlines Center. Dallas is 6-1 in navy this season and 6-8 in everything else, and it has outscored teams by 68 points in it. The one navy loss was 112-111 at San Antonio on November 4, so Friday is a rematch in the same jersey. San Antonio wears its white Association jersey.",
+   "story": "The Mavericks wore their navy Statement jersey, MAVS across the chest, at home against the Spurs in the NBA Cup West quarterfinal at American Airlines Center, on the blue Cup court. Dallas came in 6-1 in navy and 6-8 in everything else. San Antonio wore its white Association jersey and won 129-122, so the Spurs go to the semifinals and the navy is now 6-2. Both navy losses are to San Antonio: 112-111 on November 4 and Friday night.",
    "scheduleSlug": "mavericks-uniform-schedule-2026-27",
    "scheduleLabel": "Mavericks 2026-27 uniform schedule",
    "related": [
@@ -1529,7 +1529,50 @@
     }
    ],
    "shopQuery": "Dallas Mavericks Statement Edition jersey",
-   "_editorNote": "Pick APPROVED by Jake Thu 12/3 night. Worn that day: Mavericks navy Statement vs. Spurs, NBA Cup quarterfinal, per the NBA's official uniform schedule (scripts/data/nba-announced-uniforms-2026-27.json, DAL 2026-12-04). 'why' is a placeholder in our voice; Jake to replace. No colorwayGrade: we have no Jake grade for this jersey, so it is left out per the readme. Image is the store product tile already on the site (credit 'Product image', same as earlier NBA picks); no team tweet added (none verified). Alternates offered to Jake: Boise State all blue on the blue turf vs. San Diego State (Pac-12 title, team-confirmed 12/3) and New Mexico turquoise with the white Lobos script helmet vs. North Dakota State (Mountain West title, team-confirmed 12/2). Rejected: Canucks Hometown Remix vs. Buffalo (30th of 32 in our Remix ranking)."
+   "_editorNote": "Pick APPROVED by Jake Thu 12/3 night. Worn that day: Mavericks navy Statement vs. Spurs, NBA Cup quarterfinal, per the NBA's official uniform schedule (scripts/data/nba-announced-uniforms-2026-27.json, DAL 2026-12-04). 'why' is a placeholder in our voice; Jake to replace. No colorwayGrade: we have no Jake grade for this jersey, so it is left out per the readme. Image is the store product tile already on the site (credit 'Product image', same as earlier NBA picks); no team tweet added (none verified). Alternates offered to Jake: Boise State all blue on the blue turf vs. San Diego State (Pac-12 title, team-confirmed 12/3) and New Mexico turquoise with the white Lobos script helmet vs. North Dakota State (Mountain West title, team-confirmed 12/2). Rejected: Canucks Hometown Remix vs. Buffalo (30th of 32 in our Remix ranking). Flipped to Confirmed Sat 12/5 morning run from ESPN highlight frames (game 401909451). Grade B- is Jake's (12/3 night). 'why' still a placeholder, only changed to past tense."
+  },
+  "2026-12-05": {
+   "team": "Nashville Predators",
+   "teamShort": "Predators",
+   "league": "NHL",
+   "season": "2026-27",
+   "edition": "Hometown Remix (home)",
+   "jerseyName": "Hometown Remix (Navy With Gold Trim And The Gold Sabre-Tooth Crest)",
+   "image": "/images/posts/predators-hometown-remix-dolly-parton-2026/cover.jpg",
+   "imageAlt": "The Nashville Predators in their navy Hometown Remix jerseys with gold trim, from the team's photos of the debut night",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Nashville Predators",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/PredsNHL/status/2119134401246474250",
+    "label": "The Predators' Hometown Remix debut night"
+   },
+   "worn": {
+    "date": "2026-12-05",
+    "matchup": "vs. Columbus Blue Jackets, 2:00 p.m. ET at Bridgestone Arena",
+    "status": "Scheduled",
+    "note": "On the Predators' own Hometown Remix schedule for Saturday. Columbus is expected in its white road sweater. Flip to Confirmed after the game from ESPN's photos."
+   },
+   "why": "Nashville has not lost in it yet: 3-0-0 in navy and gold, and it is the one Remix sweater we gave an A.",
+   "whyPlaceholder": true,
+   "colorwayGrade": "A",
+   "story": "The Predators wear their Hometown Remix sweater at home against the Blue Jackets on Saturday afternoon: navy with gold trim and the gold sabre-tooth crest, the look the club debuted on Dolly Parton night. Nashville is 3-0-0 in it, beating the Blues 3-1 in the debut on November 7, the Penguins 4-3 on November 21 and the Stars 3-1 in Dallas on November 25. In its regular gold sweater at home it is 6-4-3. We graded the Remix an A in our debut story, and it is No. 10 of 32 in Jake's Hometown Remix ranking.",
+   "scheduleSlug": "predators-uniform-schedule-2026-27",
+   "scheduleLabel": "Predators 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "predators-hometown-remix-dolly-parton-2026",
+     "label": "Predators Hometown Remix debut: DOLLY on every jersey"
+    },
+    {
+     "slug": "nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026",
+     "label": "Every Hometown Remix jersey this weekend"
+    }
+   ],
+   "shopQuery": "Nashville Predators Hometown Remix jersey",
+   "_editorNote": "Added by the Sat 12/5 scheduled morning run; NOT yet seen by Jake. Worn that day: Predators Remix vs. CBJ per the team's Remix schedule (scripts/data/nhl-game-log-2026-27.json, 2026-12-05 CBJ@NSH). colorwayGrade A is the existing 'Our Grade: A' in predators-hometown-remix-dolly-parton-2026 (not a new grade). 'why' is a placeholder in our voice. Image is that story's cover (the Predators' own photo, tweet 2119134401246474250, already on the site). Alternates for Jake: Wake Forest all black vs. Miami in the ACC title game (team-confirmed 12/4, x.com/WakeFB/status/2128982905364136315, but we have no grade for that look); Hurricanes storm gray Remix vs. Toronto, 7 p.m. ET (3-0-0, no letter grade on file); Flames red and gold Remix vs. Washington (A-, already Jersey of the Day on 11/11)."
   }
  }
 }

@@ -3,7 +3,7 @@ title: "Texas Tech Uniform Schedule 2026: Mahomes Let's Ride Date"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "Texas Tech uniform schedule 2026: what the Red Raiders wear every game, week by week, including the date the Patrick Mahomes Let's Ride jersey hits the field."
 gradient: "linear-gradient(135deg, #CC0000 0%, #1a0505 55%, #000000 130%)"
 coverImage: "/images/posts/texas-tech-uniform-schedule-2026/cover.jpg"
@@ -15,9 +15,11 @@ teams: ["texas-tech-red-raiders", "big-12"]
 resurfaceOnUpdate: true
 ---
 
-Wondering what jersey Texas Tech is wearing this week? This is the full Texas Tech 2026 uniform schedule, game by game, and it now includes the date every Red Raiders fan was asking about: **the new Patrick Mahomes "Let's Ride" uniform debuted Friday night, September 18, against No. 23 Houston in Lubbock**, in prime time on FOX, and Texas Tech won 28-26. Most recently the Red Raiders wore a red helmet, a white jersey and black pants in a 20-10 win at Baylor on November 21, confirmed from the game broadcast. Next is TCU in Lubbock on Thanksgiving night, November 26.
+Wondering what jersey Texas Tech is wearing this week? This is the full Texas Tech 2026 uniform schedule, game by game, and it now includes the date every Red Raiders fan was asking about: **the new Patrick Mahomes "Let's Ride" uniform debuted Friday night, September 18, against No. 23 Houston in Lubbock**, in prime time on FOX, and Texas Tech won 28-26. Most recently the Red Raiders wore a black helmet, a white jersey and black pants in the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost 34-33.
 
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Cover photo via Texas Tech Athletics.</p>
+
+**Update, December 5:** Texas Tech wore the **black helmet, white jersey and black pants** it posted for the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost **34-33** at AT&T Stadium. Utah wore all red, a red helmet, red jersey and red pants.
 
 **Update, November 28:** Texas Tech wore **all black**, helmet, jersey and pants, against TCU on Thanksgiving night, confirmed from ESPN's game highlights, and won **48-27** to clinch a spot in the Big 12 Championship Game. Next is **Utah** on Friday, December 4, at AT&T Stadium, 8 p.m. Eastern on ABC, in a **black helmet, white jersey and black pants**, from the team's ["The mission is black and white"](https://x.com/TexasTechFB/status/2128297312984150025) video and its ["Big 12 Championship Threads"](https://x.com/TexasTechFB/status/2128301109219340739) photo set, both posted December 2, with the Big 12 Championship patch on the jersey. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -116,7 +118,7 @@ Twelve games, seven in Lubbock, one bye, and one Mahomes night.
 
 **November 26 vs. TCU**, Lubbock. Thanksgiving night on ESPN to close the regular season. **Worn: black helmet, black jersey, black pants**, all black, confirmed from ESPN's game highlights. TCU wore all white. **Final: Texas Tech 48, TCU 27.**
 
-**December 4 vs. Utah, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Texas Tech clinched its spot on November 26. Utah is the designated home team in ESPN's listing. **Confirmed December 2: black helmet, white jersey, black pants**, from the team's "The mission is black and white" video and its "Big 12 Championship Threads" photo set, with the Big 12 Championship patch on the jersey. Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
+**December 4 vs. Utah, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Texas Tech clinched its spot on November 26. Utah is the designated home team in ESPN's listing. **Confirmed December 2: black helmet, white jersey, black pants**, from the team's "The mission is black and white" video and its "Big 12 Championship Threads" photo set, with the Big 12 Championship patch on the jersey. **Worn: black helmet, white jersey, black pants**, as posted, confirmed from ESPN's game highlights. Utah wore all red, a red helmet, red jersey and red pants. **Final: Utah 34, Texas Tech 33.** Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128301109219340739"></a></blockquote>

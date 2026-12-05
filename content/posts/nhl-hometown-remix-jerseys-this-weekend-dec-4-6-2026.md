@@ -2,10 +2,18 @@
 title: "NHL Hometown Remix Jerseys This Weekend (Dec. 4-6): 7 Teams, Every Sweater's Record, And The Bruins Are 0-3 In Brown"
 category: "NHL"
 date: "2026-12-04"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "Seven NHL teams wear their Hometown Remix jerseys this weekend, Dec. 4-6: the Canucks Friday; the Bruins, Predators, Flames and Hurricanes Saturday; the Penguins and Ducks Sunday. The Hurricanes are 3-0-0 in storm gray, the Predators unbeaten in navy, and the Bruins 0-3-0 in brown. Every jersey by color, times, opponents and each sweater's record so far."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1E4FA0 55%, #6B4226 130%)"
 cardStyle: words
+coverImage: "/images/posts/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026/cover.jpg"
+coverImagePosition: "center 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Calgary Flames"
+  url: "https://x.com/NHLFlames/status/2128654659871195199"
+  license: "via the team"
+homepageHero: "2026-12-05"
 kicker: "This Weekend"
 author: "colorway-sports-staff"
 logoSrc: "/logos/leagues/nhl.png"
@@ -14,6 +22,8 @@ teams: ["vancouver-canucks", "boston-bruins", "nashville-predators", "calgary-fl
 ---
 
 **Seven NHL teams wear their Hometown Remix jerseys this weekend, Friday, December 4 through Sunday, December 6, and they could not be on more different runs in them.** The **Carolina Hurricanes** have never lost in their storm gray Remix (3-0-0). The **Nashville Predators** have not lost in navy either. The **Boston Bruins** have never won in their brown Varsity Sweater (0-3-0). Every one of the seven is a home game, so every visitor is expected in its white road sweater.
+
+**Update, Saturday, December 5:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games are today: the Bruins at 1 p.m. Eastern, the Predators at 2, the Flames at 3:30 and the Hurricanes at 7. The Penguins and Ducks follow on Sunday.
 
 These are the special sweater nights on the teams' own published Remix schedules, the same dates in our [NHL uniform schedule](/stories/nhl-uniform-schedule-2026-27). We found no third jersey, throwback or other special sweater on the schedule for these three days. Each record comes from our own game-by-game log, checked against game photos, through Thursday, December 3.
 
@@ -30,7 +40,7 @@ These are the special sweater nights on the teams' own published Remix schedules
 
 ## Quick Answers
 
-- **Friday, Dec. 4:** Canucks in **navy** vs. the Sabres, 9 p.m. Eastern (6 p.m. Pacific), Rogers Arena.
+- **Friday, Dec. 4:** Canucks in **navy** vs. the Sabres at Rogers Arena. **Final: Sabres 6, Canucks 4.**
 - **Saturday, Dec. 5:** Bruins in **brown** vs. the Red Wings, 1 p.m. ET. Predators in **navy and gold** vs. the Blue Jackets, 2 p.m. ET. Flames in **red and gold** vs. the Capitals, 3:30 p.m. ET. Hurricanes in **storm gray** vs. the Maple Leafs, 7 p.m. ET.
 - **Sunday, Dec. 6:** Penguins in **deep blue** vs. the Sharks, 3 p.m. ET. Ducks in **green** vs. the Jets, 8 p.m. ET (5 p.m. Pacific).
 - **Best record in the Remix:** Hurricanes **3-0-0**. Predators 3-0-0 counting one road game.
@@ -41,7 +51,7 @@ These are the special sweater nights on the teams' own published Remix schedules
 
 | Day | Game | Remix Jersey | Record In It | Rank Of 32 |
 |---|---|---|---|---|
-| Fri | Sabres at **Canucks** | Navy, tonal orca | 1-1-0 | 30 |
+| Fri | Sabres at **Canucks** (lost 6-4) | Navy, tonal orca | 1-2-0 | 30 |
 | Sat | Red Wings at **Bruins** | Brown Varsity Sweater | 0-3-0 | 27 |
 | Sat | Blue Jackets at **Predators** | Navy and gold | 2-0-0 home, 3-0-0 overall | 10 |
 | Sat | Capitals at **Flames** | Red with gold Flaming C | 1-3-0 | 3 |
@@ -49,11 +59,11 @@ These are the special sweater nights on the teams' own published Remix schedules
 | Sun | Sharks at **Penguins** | Deep blue pop-art | 1-1-0 | 1 |
 | Sun | Jets at **Ducks** | Green and purple | 1-2-0 | 16 |
 
-Records are wins, regulation losses and overtime or shootout losses, through December 3. Every Remix record in the league is in [NHL teams' record in Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-record-2026-27).
+Records are wins, regulation losses and overtime or shootout losses, through December 3 for the Saturday and Sunday teams and through Friday night for the Canucks. Every Remix record in the league is in [NHL teams' record in Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-record-2026-27).
 
 ## Friday: Canucks In Navy Vs. Sabres
 
-**9 p.m. ET (6 p.m. PT), Rogers Arena, Vancouver. Sportsnet.** The Canucks' third Remix night of six.
+**Played Friday night at Rogers Arena, Vancouver.** It was the Canucks' third Remix night of six.
 
 The jersey is **all navy**, with a dark tonal orca crest you can barely see from the stands and bright blue sleeve bands. Vancouver calls it the city after dark. We had it No. 30 of 32 and gave it a D+ in our [Canucks Remix debut story](/stories/canucks-hometown-remix-debut-vs-rangers-2026), because it is another blue look that does almost nothing with the color.
 
@@ -62,7 +72,9 @@ The jersey is **all navy**, with a dark tonal orca crest you can barely see from
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Canucks' Hometown Remix, via <a href="https://x.com/Canucks" target="_blank" rel="noopener">@Canucks</a></p>
 
-**Record in it:** **1-1-0**. They lost 5-1 to the Rangers in the debut and beat Minnesota in a shootout. That shootout win matters more than it sounds: the Canucks are **0-6-0 at home in their regular blue sweater** and 6-22-2 overall, last in the league. The **Sabres** (12-11-5) are expected in **white**. They beat Calgary 4-0 on Thursday night while the Flames were in their Remix.
+**Final: Sabres 6, Canucks 4.** Vancouver wore the navy Remix and Buffalo wore white, both confirmed from the game highlights.
+
+**Record in it:** now **1-2-0**. They lost 5-1 to the Rangers in the debut, beat Minnesota in a shootout and lost to Buffalo on Friday. That shootout win is still their only home win in a blue sweater: the Canucks are **0-6-0 at home in their regular blue sweater** and 6-23-2 overall. The Sabres had beaten Calgary 4-0 on Thursday night while the Flames were in their Remix, so Buffalo won twice in two nights against a team in a Remix sweater.
 
 Every Canucks game: [Canucks uniform schedule](/stories/canucks-uniform-schedule-2026-27), [Canucks record in every sweater](/stories/canucks-record-in-every-sweater-2026-27) and the [Canucks sweater calendar](/nhl-tracker/canucks). For Buffalo: [Sabres uniform schedule](/stories/sabres-uniform-schedule-2026-27).
 

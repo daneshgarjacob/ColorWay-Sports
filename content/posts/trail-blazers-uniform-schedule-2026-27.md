@@ -2,8 +2,8 @@
 title: "Trail Blazers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-04"
-excerpt: "The Trail Blazers uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-05"
+excerpt: "The Trail Blazers uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["portland-trail-blazers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 4.** The Trail Blazers wore the white Association Edition jersey in their last game, a 118-109 win over the Jazz on Thursday, December 3. Next is Saturday, December 5 at home against the Grizzlies in the NBA Cup quarterfinal, in the red Statement Edition jersey, with the Grizzlies in the white Association Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 5.** The Trail Blazers wore the white Association Edition jersey in their last game, a 118-109 win over the Jazz on Thursday, December 3. Next is Saturday, December 5 at home against the Grizzlies in the NBA Cup quarterfinal, in the red Statement Edition jersey, with the Grizzlies in the white Association Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

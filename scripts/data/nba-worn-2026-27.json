@@ -4577,6 +4577,34 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Wizards navy District Statement; Heat white Association; https://www.espn.com/nba/game/_/gameId/401910086)"
+    },
+    "2026-12-04 PHI@ATL": {
+      "score": {
+        "away": 98,
+        "home": 107
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Hawks black Statement; 76ers white Association; https://www.espn.com/nba/game/_/gameId/401909450)"
+    },
+    "2026-12-04 SAS@DAL": {
+      "score": {
+        "away": 129,
+        "home": 122
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Mavericks navy Statement; Spurs white Association; https://www.espn.com/nba/game/_/gameId/401909451)"
     }
   }
 }

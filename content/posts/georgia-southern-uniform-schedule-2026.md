@@ -3,7 +3,7 @@ title: "Georgia Southern Uniform Schedule 2026: Every Jersey and When the Eagles
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-30"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "What Georgia Southern wears every game in 2026: the navy numbered helmet, navy and white jerseys, the Erk 100 White Out and the full Eagles uniform schedule."
 gradient: "linear-gradient(135deg, #011E41 0%, #0a1a33 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Georgia Southern wears one of the plainest uniforms in college football on purpose, and this year the most interesting date on its calendar is a tribute to the coach who made plain a point of pride. This is the full Georgia Southern 2026 uniform schedule: the navy helmet with the player's number on the side, the navy and white jerseys, every game we have logged and the expected look for the rest of the season, plus the Erk 100 White Out against App State on October 31. We update this page as each combination is confirmed.
+
+**Update, December 5:** Georgia Southern wore the **navy helmet, navy jersey and white pants** in the Sun Belt Championship Game rematch with Louisiana Tech on Friday, December 4, confirmed from ESPN's game highlights, and won **41-17** at Paulson Stadium for the Sun Belt title. Louisiana Tech wore a white helmet, white jersey and red pants.
 
 **Update, November 28:** Georgia Southern wore the **navy helmet, navy jersey and white pants** against Louisiana Tech, confirmed from ESPN's game highlights, and won **41-3** to clinch its first Sun Belt Championship Game appearance and the right to host it. Next is the **Sun Belt Championship Game, a rematch with Louisiana Tech**, on Friday, December 4, at Paulson Stadium, 7 p.m. Eastern on ESPN. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -48,7 +50,7 @@ This season carries extra weight. Russell would have turned 100 on July 23, 2026
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Georgia State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
   <div style="background: #ffffff; color: #011E41; border: 2px solid #011E41; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Troy</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / White / White</div></div>
   <div style="background: #011E41; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Louisiana Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy</div></div>
-  <div style="background: #011E41; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Louisiana Tech (Sun Belt title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Navy</div></div>
+  <div style="background: #011E41; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Louisiana Tech (Sun Belt title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy</div></div>
 </div>
 
 **September 5 vs. Charleston Southern.** ★ Confirmed from the broadcast and Georgia Southern's game photography: **navy helmet, navy jersey, white pants** for the opener at Allen E. Paulson Stadium, Little Eagles Day and Teacher Appreciation. The Eagles led 21-0 after one quarter and won 31-0.
@@ -77,7 +79,7 @@ This season carries extra weight. Russell would have turned 100 on July 23, 2026
 
 **November 28 vs. Louisiana Tech.** Navy expected. Senior Day, First Responders Appreciation and a Blue Out, with fans asked to wear blue for the regular season home finale. **Worn: navy helmet, navy jersey, white pants**, confirmed from ESPN's game highlights. Louisiana Tech wore a red helmet, white jersey and blue pants. **Final: Georgia Southern 41, Louisiana Tech 3**, clinching the Sun Belt East and hosting rights for the title game.
 
-**December 4 vs. Louisiana Tech, Sun Belt Championship Game**, Paulson Stadium, 7 p.m. Eastern on ESPN. A rematch six days later, with Georgia Southern hosting. Navy expected. Louisiana Tech posted its look on December 2: a white jersey with red pants. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 4 vs. Louisiana Tech, Sun Belt Championship Game**, Paulson Stadium, 7 p.m. Eastern on ESPN. A rematch six days later, with Georgia Southern hosting. Navy expected. Louisiana Tech posted its look on December 2: a white jersey with red pants. **Worn: navy helmet, navy jersey, white pants**, confirmed from ESPN's game highlights. Louisiana Tech wore a white helmet, white jersey and red pants, also confirmed from ESPN's game highlights. **Final: Georgia Southern 41, Louisiana Tech 17.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## Will Georgia Southern Wear White Helmets for Erk 100?
 
@@ -85,13 +87,13 @@ It was the best uniform question on the Sun Belt calendar. Georgia Southern wore
 
 ## The Bottom Line
 
-Georgia Southern has used the navy helmet in every logged game but one, with two jerseys and two pant colors, and that restraint is the brand. The navy shell with the number on the side does not need a logo to be recognized. The variety this season is in the pants. The exception was the Erk 100 White Out against App State on October 31, when the Eagles went all white, white helmet included, and won 19-3. Georgia Southern wore the navy helmet, white jersey and white pants at Troy on November 21 and won 45-7, and the last date is Louisiana Tech at home on November 28, navy expected. The grid above has every date, and we add a star as each uniform is confirmed.
+Georgia Southern has used the navy helmet in every logged game but one, with two jerseys and two pant colors, and that restraint is the brand. The navy shell with the number on the side does not need a logo to be recognized. The variety this season is in the pants. The exception was the Erk 100 White Out against App State on October 31, when the Eagles went all white, white helmet included, and won 19-3. Georgia Southern wore the navy helmet, white jersey and white pants at Troy on November 21 and won 45-7, and it closed with the navy helmet, navy jersey and white pants twice against Louisiana Tech at home, 41-3 on November 28 and 41-17 in the Sun Belt Championship Game on December 4. The grid above has every date, and we add a star as each uniform is confirmed.
 
 ## Frequently Asked Questions
 
 **What jersey is Georgia Southern wearing this week?**
 
-Georgia Southern wore the navy helmet, navy jersey and white pants against Louisiana Tech on Saturday, November 28, confirmed from ESPN's game highlights, and won 41-3 to clinch the Sun Belt East. Next is a rematch with Louisiana Tech in the Sun Belt Championship Game on Friday, December 4, at Paulson Stadium, 7 p.m. Eastern on ESPN, where navy is expected.
+Georgia Southern wore the navy helmet, navy jersey and white pants against Louisiana Tech on Saturday, November 28, confirmed from ESPN's game highlights, and won 41-3 to clinch the Sun Belt East. Six days later, in the Sun Belt Championship Game rematch on Friday, December 4, at Paulson Stadium, it wore the same navy helmet, navy jersey and white pants, confirmed from ESPN's game highlights, and beat Louisiana Tech 41-17. Louisiana Tech wore a white helmet, white jersey and red pants.
 
 **Why does Georgia Southern have numbers on its helmet instead of a logo?**
 

@@ -2,7 +2,7 @@
 title: "NBA Jerseys This Weekend (Dec. 4-6): What All 22 Teams Wear, Their Record In It, And The Rockets Are 12-1 In Red"
 category: "NBA"
 date: "2026-12-04"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "What every NBA team wears this weekend, December 4-6, from the NBA's official uniform schedule: four NBA Cup quarterfinals Friday and Saturday, then seven games Sunday, including Lakers at Thunder and Suns at Rockets. Every jersey by color with each team's record in it this season: the Rockets are 12-1 in red, the Timberwolves 4-1 in black, and the Jazz 0-4 in black against the Bucks, 2-8 in cream."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #CE1141 55%, #007AC1 130%)"
 cardStyle: words
@@ -13,13 +13,15 @@ league: "nba"
 teams: ["houston-rockets", "phoenix-suns", "oklahoma-city-thunder", "los-angeles-lakers", "minnesota-timberwolves", "la-clippers", "utah-jazz", "milwaukee-bucks", "cleveland-cavaliers", "orlando-magic", "new-york-knicks", "washington-wizards", "denver-nuggets", "sacramento-kings", "atlanta-hawks", "philadelphia-76ers", "dallas-mavericks", "san-antonio-spurs", "detroit-pistons", "boston-celtics", "portland-trail-blazers", "memphis-grizzlies"]
 ---
 
+**Update, Saturday, December 5:** Friday's two NBA Cup quarterfinals are final, and all four teams wore what the schedule said, confirmed from the game highlights. The Hawks beat the 76ers 107-98 in black, and the Spurs beat the Mavericks 129-122 in white, with Dallas in navy. Records in the tables below are through December 3; after Friday the Hawks are 5-2 in black, the 76ers 6-5 in white, the Spurs 8-3 in white and the Mavericks 6-2 in navy.
+
 **Here is what every NBA team wears this weekend, Friday, December 4 through Sunday, December 6, and how each team has done in that jersey this season.** Friday and Saturday are the four NBA Cup quarterfinals, the only NBA games on either night. Sunday has seven games, from Suns at Rockets in the afternoon to Kings at Nuggets at night. Every jersey call comes from the NBA's official game-by-game uniform schedule, and every record comes from our own log of the jersey each team wore in every game, checked against game photos, through December 3.
 
 There is no City Edition, Classic or Specter jersey on the schedule this weekend. That makes the records the story: the **Rockets are 12-1 in red**, the **Suns 1-6 in black**, and Sunday's **Bucks at Jazz** puts a 2-8 jersey against an 0-4 one.
 
 ## Quick Answers
 
-- **Friday, Dec. 4 (NBA Cup):** 76ers (white) at Hawks (black), 7 p.m. ET. Spurs (white) at Mavericks (navy), 9:30 p.m. ET. Both on Prime Video.
+- **Friday, Dec. 4 (NBA Cup), both final:** Hawks (black) 107, 76ers (white) 98. Spurs (white) 129, Mavericks (navy) 122.
 - **Saturday, Dec. 5 (NBA Cup):** Celtics (white) at Pistons (black), 7:30 p.m. ET. Grizzlies (white) at Trail Blazers (red), 10 p.m. ET. Both on Prime Video.
 - **Sunday, Dec. 6:** Suns (black) at Rockets (red), Bucks (cream) at Jazz (black), Magic (white pinstripes) at Cavaliers (wine), Wizards (red) at Knicks (white), Clippers (red) at Timberwolves (black), Lakers (white) at Thunder (orange), Kings (white) at Nuggets (navy).
 - **Best record in this weekend's jersey:** Rockets, **12-1** in red. Trail Blazers **7-0** in red on Saturday.
@@ -65,8 +67,8 @@ All four quarterfinals are on the home team's painted NBA Cup court, and the NBA
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The two best home records of the quarterfinals</p>
 
-- **76ers at Hawks, Friday, 7 p.m. ET:** Hawks in **black** with gold HAWKS lettering (4-2), 76ers in **white** (6-4, their worst record in any jersey).
-- **Spurs at Mavericks, Friday, 9:30 p.m. ET:** Mavericks in **navy** with MAVS in white (6-1), Spurs in **white** (7-3).
+- **76ers at Hawks, Friday (final: Hawks 107, 76ers 98):** Hawks in **black** with gold HAWKS lettering (4-2), 76ers in **white** (6-4, their worst record in any jersey).
+- **Spurs at Mavericks, Friday (final: Spurs 129, Mavericks 122):** Mavericks in **navy** with MAVS in white (6-1), Spurs in **white** (7-3).
 - **Celtics at Pistons, Saturday, 7:30 p.m. ET:** Pistons in **black** with the blue and red chest stripe, worn only twice (1-1), Celtics in **white** (7-5).
 - **Grizzlies at Trail Blazers, Saturday, 10 p.m. ET:** Trail Blazers in **red** with the black pinwheel (7-0), Grizzlies in **white** (6-3).
 

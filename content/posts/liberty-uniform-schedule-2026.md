@@ -3,7 +3,7 @@ title: "Liberty Uniform Schedule 2026: Every Jersey and When the Flames Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "What Liberty wears every game in 2026: the red home jersey, the white road set, the navy and black alternates, and the full Flames uniform schedule."
 gradient: "linear-gradient(135deg, #0a254e 0%, #14386e 55%, #B72025 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Liberty owns one of the deepest closets in Conference USA and is not shy about opening it. Four jersey colors, four helmet shells, and a habit of building a new look for a specific Saturday. This is the full Liberty 2026 uniform schedule: the red home set, the white road set, the navy and black alternates, the custom helmets, and a week by week outlook for all twelve games in Jamey Chadwell's fourth season. We update this page as each combination is confirmed.
 
-**Update, December 4:** Liberty hosts **Jacksonville State** in the **Conference USA Championship Game** tonight at Williams Stadium, 6 p.m. Eastern on CBS Sports Network, and it posted the look on Wednesday, December 2: a **navy helmet, red jersey and navy pants**, **confirmed** from the team's photos (captioned with blue, red and blue circles). It is the first time this season we have seen the red jersey over navy pants. Jacksonville State has posted all white. Liberty closed the regular season with a **52-29** win at Missouri State on November 28. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**Update, December 5:** Liberty lost the **Conference USA Championship Game** to **Jacksonville State**, **20-17**, at Williams Stadium on Friday, December 4. Liberty wore the **navy helmet, red jersey and navy pants** it posted on December 2, confirmed from ESPN's game highlights. It was the first time this season we have seen the red jersey over navy pants. Jacksonville State wore a white helmet, white jersey and white pants, also confirmed from ESPN's game highlights. Liberty had closed the regular season with a **52-29** win at Missouri State on November 28. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LibertyFootball/status/2128293201056235992"></a></blockquote>
@@ -70,7 +70,7 @@ The default helmet is still the red shell with the white Flames script on the si
   <div style="background: #B72025; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Middle Tennessee</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Red / White</div></div>
   <div style="background: #B72025; color: #ffffff; border: 2px solid #0a254e; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Western Kentucky</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / Red / Red</div></div>
   <div style="background: #6CACE4; color: #0a254e; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Missouri State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Light Blue / Navy</div></div>
-  <div style="background: #B72025; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jacksonville State (C-USA title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Navy / Red / Navy</div></div>
+  <div style="background: #B72025; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jacksonville State (C-USA title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / Red / Navy</div></div>
 </div>
 
 **September 5 at James Madison.** ★ Confirmed from the broadcast: **red helmet, white jersey, navy pants**, the standard road look for the second Battle of the Blue Ridge, the rivalry series the two Virginia programs formally created in 2025 with ten games scheduled through 2040. Liberty lost 20-13 at Bridgeforth Stadium. James Madison was in the gold helmet, purple jersey and white pants.
@@ -115,7 +115,7 @@ Kickoff was 3:30 p.m. Eastern. If there was going to be one new piece of equipme
 
 **November 28 at Missouri State.** White expected. Regular season finale in Springfield at 2 p.m. Eastern. Liberty's own schedule page still carries a December 4 placeholder for the Conference USA Championship Game, which tells you what the program is playing for. **Worn: navy helmet, light blue jersey, navy pants**, confirmed from ESPN's game highlights. We had white down; it was light blue for the second road game in a row. **Final: Liberty 52, Missouri State 29.**
 
-**December 4 vs. Jacksonville State, Conference USA Championship Game**, Williams Stadium, Lynchburg, 6 p.m. Eastern on CBS Sports Network. **Confirmed December 2: navy helmet, red jersey, navy pants**, from the team's photo post. Jacksonville State posted its "Championship Threads" the same day: white helmet with the red gamecock, white jersey. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 4 vs. Jacksonville State, Conference USA Championship Game**, Williams Stadium, Lynchburg, 6 p.m. Eastern on CBS Sports Network. **Confirmed December 2: navy helmet, red jersey, navy pants**, from the team's photo post. Jacksonville State posted its "Championship Threads" the same day: white helmet with the red gamecock, white jersey. **Worn: navy helmet, red jersey, navy pants**, as posted, confirmed from ESPN's game highlights. Jacksonville State wore a white helmet, white jersey and white pants. **Final: Jacksonville State 20, Liberty 17.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -129,7 +129,7 @@ Liberty has the jerseys to do almost anything and the willingness to use them, w
 
 **What jersey is Liberty wearing this week?**
 
-Tonight, Friday, December 4, Liberty wears a navy helmet, red jersey and navy pants against Jacksonville State in the Conference USA Championship Game, confirmed from the photos the team posted on December 2. Liberty closed the regular season with a 52-29 win at Missouri State on November 28, in a navy helmet, light blue jersey and navy pants. The grid above lists every game with the expected set, and we update it as combinations are confirmed.
+On Friday, December 4, Liberty wore a navy helmet, red jersey and navy pants against Jacksonville State in the Conference USA Championship Game, confirmed from ESPN's game highlights, and lost 20-17. Jacksonville State wore all white. Liberty closed the regular season with a 52-29 win at Missouri State on November 28, in a navy helmet, light blue jersey and navy pants. The grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Liberty's football uniforms for 2026?**
 

@@ -2,8 +2,8 @@
 title: "Utah Jazz Uniform Schedule 2026-27: Every Jersey and When They Wear It"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-04"
-excerpt: "The Jazz uniform schedule for 2026-27, updated December 4: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+updatedDate: "2026-12-05"
+excerpt: "The Jazz uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
 gradient: "linear-gradient(135deg, #002B5C 0%, #F9A01B 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["utah-jazz"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 4.** The Jazz wore the black Statement Edition jersey in their last game, a 118-109 loss at the Trail Blazers on Thursday, December 3. Next is Sunday, December 6 at home against the Bucks, in the black Statement Edition jersey, with the Bucks in the white Association Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 5.** The Jazz wore the black Statement Edition jersey in their last game, a 118-109 loss at the Trail Blazers on Thursday, December 3. Next is Sunday, December 6 at home against the Bucks, in the black Statement Edition jersey, with the Bucks in the white Association Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

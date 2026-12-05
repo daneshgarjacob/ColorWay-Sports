@@ -2,7 +2,7 @@
 title: "NBA Cup Quarterfinals 2026 Uniforms: What Every Team Wears, Its Record In That Jersey And All Four Courts"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "NBA Cup quarterfinal uniforms for December 4 and 5: 76ers at Hawks, Spurs at Mavericks, Celtics at Pistons and Grizzlies at Trail Blazers, all on Prime Video. Every home team wears its Statement jersey on its painted Cup court and every visitor wears white. The Trail Blazers are 7-0 in red and the Mavericks 6-1 in navy; the Pistons have worn black only twice. Every jersey by color, each team's record in it, tip times, TV and the Hinkle Fieldhouse final court."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #1d3f7a 55%, #C8A24A 130%)"
 cardStyle: words
@@ -13,16 +13,18 @@ league: "nba"
 teams: ["atlanta-hawks", "philadelphia-76ers", "dallas-mavericks", "san-antonio-spurs", "detroit-pistons", "boston-celtics", "portland-trail-blazers", "memphis-grizzlies"]
 ---
 
+**Update, Saturday, December 5:** Friday's two quarterfinals are final and both went the way the jersey schedule said, confirmed from the game highlights. The **Hawks beat the 76ers 107-98** in their black Statement jersey on the red court, and the **Spurs beat the Mavericks 129-122** in white, with Dallas in navy on the blue court. Atlanta and San Antonio go to the semifinals. The Hawks are now 5-2 in black, the 76ers 6-5 in white, the Spurs 8-3 in white and the Mavericks 6-2 in navy. Tonight: Celtics at Pistons at 7:30 p.m. ET and Grizzlies at Trail Blazers at 10 p.m. ET.
+
 **The NBA Cup quarterfinals are Friday, December 4 and Saturday, December 5, and the jersey rule is simple: all four home teams wear their Statement Edition jersey, and all four road teams wear their white Association Edition.** That comes from the NBA's own game-by-game uniform schedule, which lists the call for both teams in every game. All four games are on Prime Video and are played on the home team's painted Cup court.
 
 ## Quick Answers
 
-- **Friday, December 4, 7 p.m. ET:** 76ers at Hawks. Hawks in **black**, 76ers in **white**. Red Cup court with a yellow apron at State Farm Arena.
-- **Friday, December 4, 9:30 p.m. ET:** Spurs at Mavericks. Mavericks in **navy**, Spurs in **white**. Royal blue Cup court with a black apron at American Airlines Center.
+- **Friday, December 4:** 76ers at Hawks. **Final: Hawks 107, 76ers 98.** Hawks in **black**, 76ers in **white**. Red Cup court with a yellow apron at State Farm Arena.
+- **Friday, December 4:** Spurs at Mavericks. **Final: Spurs 129, Mavericks 122.** Mavericks in **navy**, Spurs in **white**. Royal blue Cup court with a black apron at American Airlines Center.
 - **Saturday, December 5, 7:30 p.m. ET:** Celtics at Pistons. Pistons in **black**, Celtics in **white**. Royal blue Cup court with a red apron at Little Caesars Arena.
 - **Saturday, December 5, 10 p.m. ET:** Grizzlies at Trail Blazers. Trail Blazers in **red**, Grizzlies in **white**. Gray Cup court with a black apron at Moda Center.
 - **TV:** Prime Video for all four, per NBA.com.
-- **Best record in tonight's jersey:** the Trail Blazers, **7-0** in red. The Mavericks are **6-1** in navy. The Pistons have worn their black Statement only twice (1-1).
+- **Best record in tonight's jersey:** the Trail Blazers, **7-0** in red. The Pistons have worn their black Statement only twice (1-1). On Friday the Mavericks lost in navy and are now **6-2** in it.
 - **What comes next:** the semifinals are December 8 or 9 at the higher seed's arena, and the championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -38,7 +40,7 @@ The quarterfinals follow it exactly. The NBA's schedule lists all four hosts in 
 
 ## 76ers At Hawks: Friday, December 4
 
-**7 p.m. ET, State Farm Arena, Atlanta. Prime Video, and NBC Sports Philadelphia for 76ers fans.** East quarterfinal.
+**Final: Hawks 107, 76ers 98.** Played Friday at State Farm Arena, Atlanta, the East quarterfinal. The Hawks wore black and the 76ers white, confirmed from the game highlights.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #111111; color: #ffffff; border: 2px solid #C8102E; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">Hawks (Home): Statement Edition</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">Black jersey with HAWKS in gold letters outlined in red, gold numbers outlined in red, red piping at the collar and arm holes, and red and gold stripes down the sides.</div></div>
@@ -65,7 +67,7 @@ Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-sched
 
 ## Spurs At Mavericks: Friday, December 4
 
-**9:30 p.m. ET, American Airlines Center, Dallas. Prime Video.** West quarterfinal.
+**Final: Spurs 129, Mavericks 122.** Played Friday at American Airlines Center, Dallas, the West quarterfinal. The Mavericks wore navy and the Spurs white, confirmed from the game highlights.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #0a2240; color: #ffffff; border: 2px solid #0064B1; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">Mavericks (Home): Statement Edition</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">Navy jersey with MAVS in tall white letters, a white number set off to the right side, and royal blue and white piping at the collar and arm holes.</div></div>
@@ -86,7 +88,7 @@ Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-sched
 
 **How it will look:** navy on a bright blue floor is the one home matchup where the jersey and the court are close in color, so the Spurs' white will do most of the work on TV. Dallas is the only quarterfinalist that went 4-0 in group play; the other seven went 3-1. The Spurs come in at 18-5, tied with the 76ers for the best record of the eight; Dallas is 12-9.
 
-**Record in these jerseys this season:** the Mavericks are **6-1 in navy** and 6-8 in everything else (4-3 in white, 2-5 in royal blue), so the navy jersey is the one Dallas wants tonight. The Spurs are **7-3 in white**, and 11-2 in their other jerseys. Through December 3.
+**Record in these jerseys this season:** the Mavericks are **6-1 in navy** and 6-8 in everything else (4-3 in white, 2-5 in royal blue), so the navy jersey was the one Dallas wanted. The Spurs were **7-3 in white**, and 11-2 in their other jerseys. Those records are through December 3. **Final: Spurs 129, Mavericks 122**, so Dallas is now 6-2 in navy and San Antonio 8-3 in white.
 
 Every game: [Mavericks uniform schedule](/stories/mavericks-uniform-schedule-2026-27), [Mavericks record in every jersey](/stories/mavericks-record-in-every-jersey-2026-27), [Spurs uniform schedule](/stories/spurs-uniform-schedule-2026-27) and the [Spurs jersey tracker](/nba-tracker/spurs).
 
@@ -158,11 +160,11 @@ Every game: [Trail Blazers uniform schedule](/stories/trail-blazers-uniform-sche
 | Team | Game | Jersey | Record In It | Overall |
 |---|---|---|---|---|
 | Trail Blazers | vs. Grizzlies, Sat | Red Statement | **7-0** | 15-7 |
-| Mavericks | vs. Spurs, Fri | Navy Statement | **6-1** | 12-9 |
-| Spurs | at Mavericks, Fri | White Association | 7-3 | 18-5 |
+| Mavericks | vs. Spurs, Fri (lost 129-122) | Navy Statement | **6-2** | 12-10 |
+| Spurs | at Mavericks, Fri (won 129-122) | White Association | 8-3 | 19-5 |
 | Grizzlies | at Trail Blazers, Sat | White Association | 6-3 | 15-8 |
-| Hawks | vs. 76ers, Fri | Black Statement | 4-2 | 13-8 |
-| 76ers | at Hawks, Fri | White Association | 6-4 | 18-5 |
+| Hawks | vs. 76ers, Fri (won 107-98) | Black Statement | 5-2 | 14-8 |
+| 76ers | at Hawks, Fri (lost 107-98) | White Association | 6-5 | 18-6 |
 | Celtics | at Pistons, Sat | White Association | 7-5 | 14-8 |
 | Pistons | vs. Celtics, Sat | Black Statement | 1-1 | 14-7 |
 
@@ -170,7 +172,7 @@ Records come from ColorWay's own log of the jersey every NBA team wears in every
 
 ## The Final Is On A Brand New Court At Hinkle Fieldhouse
 
-The quarterfinals are the last NBA Cup games on the teams' own painted courts. The championship on Friday, December 11 is at Hinkle Fieldhouse in Indianapolis, Butler's 98-year-old brick gym, on a court the NBA revealed this morning: tan hardwood with a brick pattern across the middle, a gold Cup trophy at center court and a black surround. It is the first NBA Cup final played outside Las Vegas. Our take is that the bricks are the best part and there is way too much black. The full look, with the NBA's photo, is in [the NBA Cup championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
+The quarterfinals are the last NBA Cup games on the teams' own painted courts. The championship on Friday, December 11 is at Hinkle Fieldhouse in Indianapolis, Butler's 98-year-old brick gym, on a court the NBA revealed on Friday, December 4: tan hardwood with a brick pattern across the middle, a gold Cup trophy at center court and a black surround. It is the first NBA Cup final played outside Las Vegas. Our take is that the bricks are the best part and there is way too much black. The full look, with the NBA's photo, is in [the NBA Cup championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
 
 ## What Happens After The Quarterfinals
 
