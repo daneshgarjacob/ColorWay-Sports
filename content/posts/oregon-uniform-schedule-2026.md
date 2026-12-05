@@ -90,7 +90,7 @@ The season opened with three combinations. **Yellow helmet, green jersey, yellow
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Illinois uniform reveal, via @GoDucks</p>
 
-**October 31 vs. Northwestern.** ★ Confirmed by Oregon ("Bold by design"): **matte black helmet with white wings and a black facemask, black jersey with silver numbers outlined in green and diamond-plate shoulders, white pants.** 3:30 p.m. Eastern on Peacock against No. 20 Northwestern, which has posted an **all-white** look it calls "Stormtroopers for Halloween": white helmet, white jersey, white pants. Black against white at Autzen. The [Northwestern 2026 uniform schedule](/stories/northwestern-uniform-schedule-2026) has the Wildcats' side.
+**October 31 vs. Northwestern.** ★ Confirmed by Oregon ("Bold by design"): **matte black helmet with white wings and a black facemask, black jersey with silver numbers outlined in green and diamond-plate shoulders, white pants.** 3:30 p.m. Eastern on Peacock against No. 20 Northwestern, which has posted an **all-white** look it calls "Stormtroopers for Halloween": white helmet, white jersey, white pants. Black against white at Autzen. The [Northwestern 2026 uniform schedule](/stories/northwestern-uniform-schedule-2026) has the Wildcats' side. Worn as posted, confirmed from Oregon's game photos. **Final: Oregon 34, Northwestern 26.** Every combination and its result is in our story on [Oregon's 2026 record in every uniform](/stories/oregon-uniforms-2026-every-combination-record).
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GoDucks/status/2115594518598676950"></a></blockquote>
 

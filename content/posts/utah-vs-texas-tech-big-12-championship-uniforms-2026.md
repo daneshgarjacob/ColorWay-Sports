@@ -56,13 +56,13 @@ All red is the look Utah saves for its biggest nights. It wore red head to toe f
 
 ## Utah's Record In Every Uniform In 2026
 
-Utah went 12-0 in the regular season, so every look it wore was unbeaten. These are the games we have logged from game photos, the broadcast or the team's own post, from our [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026). The tables in this story run through the regular season and do not include the title game:
+Utah went 12-0 in the regular season, so every look it wore was unbeaten. These are the games we have logged from game photos, the broadcast or the team's own post, from our [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026). The tables now include the title game:
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #CC0000; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All red (red helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Idaho 66-14, Arkansas 43-10, at Iowa State 31-17, BYU 28-20</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All red (red helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Idaho 66-14, Arkansas 43-10, at Iowa State 31-17, BYU 28-20, Texas Tech 34-33 (Big 12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Ute Proud (white tribal helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Utah State 33-0</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All black</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Houston 21-13, West Virginia 52-28</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Kansas 41-24</td></tr>
@@ -71,11 +71,11 @@ Utah went 12-0 in the regular season, so every look it wore was unbeaten. These 
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at TCU 38-17</td></tr>
 </tbody></table></div>
 
-The one game not in the table is the 49-25 win at Cincinnati on Halloween, which we have not checked against game photos. Counting by jersey, **Utah is 5-0 in red**, and the red jersey has come with a red helmet four of the five times.
+The one game not in the table is the 49-25 win at Cincinnati on Halloween, which we have not checked against game photos. Counting by jersey, **Utah is 6-0 in red**, and the red jersey has come with a red helmet five of the six times.
 
 ## Texas Tech's Record In Every Uniform In 2026
 
-Texas Tech went 11-1 in the regular season. The one loss came at Cincinnati, 37-24, on October 24, in the **white helmet and white jersey**. From our [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026):
+Texas Tech went 11-1 in the regular season, then lost the title game 34-33. The one regular season loss came at Cincinnati, 37-24, on October 24, in the **white helmet and white jersey**. From our [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026):
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
@@ -90,10 +90,11 @@ Texas Tech went 11-1 in the regular season. The one loss came at Cincinnati, 37-
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Red helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">West Virginia 53-48</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, red jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Sam Houston 49-14</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, white jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Oklahoma State 52-27</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">vs. Utah, lost 34-33 (Big 12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, white jersey</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Cincinnati, lost 37-24</td></tr>
 </tbody></table></div>
 
-Ten different combinations in eleven logged games, which is the Texas Tech way. The October 31 win over Arizona, 34-26, is the one game we have not checked against game photos. By piece: Texas Tech is **5-0 in the black helmet**, **6-0 in black pants** and **4-1 in the white jersey**. The title game combination put the two unbeaten pieces around the jersey it lost in, and Texas Tech lost again, 34-33.
+Eleven different combinations in twelve logged games, which is the Texas Tech way. The October 31 win over Arizona, 34-26, is the one game we have not checked against game photos. Through the regular season, by piece, Texas Tech was **5-0 in the black helmet**, **6-0 in black pants** and **4-1 in the white jersey**. The title game combination put the two unbeaten pieces around the jersey it had lost in, and Texas Tech lost again, 34-33: it is now 5-1 in the black helmet, 6-1 in black pants and 4-2 in the white jersey.
 
 ## What Texas Tech Wore In Last Year's Title Game
 
@@ -115,7 +116,7 @@ All red: a red helmet, red jersey and red pants, confirmed from ESPN's game high
 
 **What is Utah's record in red jerseys in 2026?**
 
-5-0: all red against Idaho, Arkansas, Iowa State and BYU, and the Ute Proud uniform, a white tribal helmet with a red jersey and red pants, against Utah State.
+6-0: all red against Idaho, Arkansas, Iowa State, BYU and Texas Tech in the Big 12 Championship Game, and the Ute Proud uniform, a white tribal helmet with a red jersey and red pants, against Utah State.
 
 **What uniform did Texas Tech lose in this season?**
 

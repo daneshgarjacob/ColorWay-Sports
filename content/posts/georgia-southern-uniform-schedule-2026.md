@@ -32,7 +32,7 @@ Georgia Southern wears one of the plainest uniforms in college football on purpo
 
 Georgia Southern's look comes straight from Erk Russell, the coach who restarted the program in 1982 and won three Division I-AA national titles in Statesboro. The plain helmet with a number on the side is the look fans associate with the program, and in 2026 the Eagles have worn it in every game. The uniforms are Adidas, the jerseys now carry names on the back, and the variety comes from the pants: white below the navy jersey at home, and both navy and white below the white jersey on the road.
 
-This season carries extra weight. Russell would have turned 100 on July 23, 2026, and the athletic department built an Erk 100 campaign around it, with the centerpiece set for the App State game on October 31 as a stadium-wide White Out. The last time Georgia Southern staged a White Out, against Marshall in October 2024, the team completed it with white helmets carrying ERK on the front and One More Time, one of Russell's favorite phrases, on the back bumper. The Eagles have rarely worn white helmets in program history. That is the precedent; we have not logged what Georgia Southern wore for the 2026 White Out yet.
+This season carries extra weight. Russell would have turned 100 on July 23, 2026, and the athletic department built an Erk 100 campaign around it, with the centerpiece set for the App State game on October 31 as a stadium-wide White Out. At its first White Out, against Marshall in October 2024, the team completed it with white helmets carrying ERK on the front and One More Time, one of Russell's favorite phrases, on the back bumper. The Eagles have rarely worn white helmets in program history. That is the precedent; we have not logged what Georgia Southern wore for the 2026 White Out yet.
 
 ## The Full Georgia Southern 2026 Uniform Schedule, Week by Week
 
@@ -69,7 +69,7 @@ This season carries extra weight. Russell would have turned 100 on July 23, 2026
 
 **October 24.** Bye.
 
-**October 31 vs. App State.** To be announced, and the date that matters most. This is the Erk 100 game and a stadium-wide White Out against Georgia Southern's biggest rival. The last White Out, in 2024, brought out white helmets with ERK on the front and One More Time on the bumper, so a white look is the obvious candidate. We will not put it in the grid until Georgia Southern announces it. Our [App State 2026 uniform schedule](/stories/appalachian-state-uniform-schedule-2026) has the Mountaineers. **Worn: white helmet, white jersey, white pants**, all white for the White Out, confirmed from ESPN's game highlights. App State wore a black helmet, black jersey and black pants. **Final: Georgia Southern 19, App State 3.**
+**October 31 vs. App State.** To be announced, and the date that matters most. This is the Erk 100 game and a stadium-wide White Out against Georgia Southern's biggest rival. The first White Out, in 2024, brought out white helmets with ERK on the front and One More Time on the bumper, so a white look is the obvious candidate. We will not put it in the grid until Georgia Southern announces it. Our [App State 2026 uniform schedule](/stories/appalachian-state-uniform-schedule-2026) has the Mountaineers. **Worn: white helmet, white jersey, white pants**, all white for the White Out, confirmed from ESPN's game highlights. App State wore a black helmet, black jersey and black pants. **Final: Georgia Southern 19, App State 3.**
 
 **November 7 vs. Marshall.** Navy expected. Homecoming and Salute to Service, another home date where a special helmet decal or patch is common. See our [Marshall 2026 uniform schedule](/stories/marshall-uniform-schedule-2026). **Worn: navy helmet, navy jersey, white pants**, confirmed from the game broadcast. **Final: Georgia Southern 49, Marshall 13.**
 
@@ -83,7 +83,7 @@ This season carries extra weight. Russell would have turned 100 on July 23, 2026
 
 ## Will Georgia Southern Wear White Helmets for Erk 100?
 
-It was the best uniform question on the Sun Belt calendar. Georgia Southern wore the navy numbered helmet in every other game we have logged a helmet for, and the program almost never changes it. The exception, in 2024, was the White Out, when the team announced white helmets two days before kickoff with Russell's name and his One More Time line on them. The Erk 100 White Out on October 31 was built around the same man. It answered with a white helmet carrying the player's number, a white jersey and white pants, all white for the White Out, confirmed from ESPN's game highlights, and beat App State 19-3.
+It was the best uniform question on the Sun Belt calendar. Georgia Southern wore the navy numbered helmet in every other game we have logged a helmet for, and the program almost never changes it. The exception, in 2024, was the first White Out, when the team announced white helmets two days before kickoff with Russell's name and his One More Time line on them. The Erk 100 White Out on October 31 was built around the same man. It answered with a white helmet carrying the player's number, a white jersey and white pants, all white for the White Out, confirmed from ESPN's game highlights, and beat App State 19-3. Every detail is in our story on [the Erk 100 white helmet](/stories/georgia-southern-erk-100-white-helmet-app-state-2026).
 
 ## The Bottom Line
 

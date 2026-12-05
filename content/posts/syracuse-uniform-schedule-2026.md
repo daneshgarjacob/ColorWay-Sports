@@ -30,7 +30,7 @@ Syracuse used to be one of the most unpredictable dressers in the ACC. Under Fra
   <div style="background: #0d1f45; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">The Helmet</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">Orange shell with a navy block S on both sides, a navy and white center stripe, and ORANGE across the back bumper.</div></div>
 </div>
 
-The current Nike set arrived in June 2019 and leaned into tradition: the block S, classic stripes, and a clean navy and orange palette. For a few years after that, Syracuse mixed it up constantly, with orange jerseys, white helmets, all-orange and all-navy looks. Then Fran Brown took over in 2024 and shut it down. When the athletic department wanted the all-orange set for a Friday night game against Stanford that year, Brown said no, and he has been clear that alternates have to be earned. His line: "We have to learn to win in these uniforms." We have not seen a 2026 alternate announced, and the first two games stuck to the standard home set. ACC home teams wear color and visitors wear white, and Syracuse follows that rule to the letter.
+The current Nike set arrived in June 2019 and leaned into tradition: the block S, classic stripes, and a clean navy and orange palette. For a few years after that, Syracuse mixed it up constantly, with orange jerseys, white helmets, all-orange and all-navy looks. Then Fran Brown took over in 2024 and shut it down. When the athletic department wanted the all-orange set for a Friday night game against Stanford that year, Brown said no, and he has favored the traditional look since. Syracuse did wear all orange once under him, against North Carolina on October 31, 2025, and lost 27-10; our story on [why Syracuse doesn't wear all orange](/stories/why-doesnt-syracuse-wear-all-orange) has the full history. We have not seen a 2026 alternate announced, and the first two games stuck to the standard home set. ACC home teams wear color and visitors wear white, and Syracuse follows that rule to the letter.
 
 ## The Full Syracuse 2026 Uniform Schedule, Week by Week
 
@@ -80,7 +80,7 @@ The current Nike set arrived in June 2019 and leaned into tradition: the block S
 
 **November 21 at Boston College.** White expected. Alumni Stadium in Chestnut Hill, the last road game of the year, with BC in maroon. **Worn: orange helmet, white jersey, orange pants**, confirmed from the game broadcast. Boston College wore a gold helmet, maroon jersey and maroon pants. **Final: Boston College 27, Syracuse 15.**
 
-**November 28 vs. Notre Dame.** Navy expected. The regular season finale in the Dome against the Irish, who wear white on the road. Notre Dame navy against Syracuse navy would not work, which is why the visitor rule matters here. Our [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-2026) tracks the Irish side. If Brown ever lets the all-orange set out, a home finale against Notre Dame is the kind of night that would earn it. **Worn: orange helmet, navy jersey, orange pants**, confirmed from the game broadcast. Notre Dame wore its gold helmet, white jersey and white pants. **Final: Notre Dame 52, Syracuse 17.**
+**November 28 vs. Notre Dame.** Navy expected. The regular season finale in the Dome against the Irish, who wear white on the road. Notre Dame navy against Syracuse navy would not work, which is why the visitor rule matters here. Our [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-2026) tracks the Irish side. **Worn: orange helmet, navy jersey, orange pants**, confirmed from the game broadcast. Notre Dame wore its gold helmet, white jersey and white pants. **Final: Notre Dame 52, Syracuse 17.**
 
 ## The Bottom Line
 
@@ -94,15 +94,15 @@ Syracuse closed the regular season against Notre Dame at home on Saturday, Novem
 
 **What are Syracuse's football uniforms for 2026?**
 
-A navy home jersey, a white road jersey, and orange pants, all from Nike, with an orange helmet that carries the navy block S and a navy and white center stripe. The closet also holds an orange jersey, an all-orange set and an all-navy set, but Fran Brown has kept Syracuse in the standard home and road looks since 2024.
+A navy home jersey, a white road jersey, and orange pants, all from Nike, with an orange helmet that carries the navy block S and a navy and white center stripe. The closet also holds an orange jersey, an all-orange set and an all-navy set, but Fran Brown has mostly kept Syracuse in the standard home and road looks since 2024. The exceptions: all orange against North Carolina in 2025, and an orange jersey under the Otto helmet against SMU in 2026.
 
 **Does Syracuse have a new alternate uniform in 2026?**
 
-A new helmet, yes. Syracuse announced a white helmet featuring Otto the Orange for SMU on October 31, the first time it has ever put Otto on its helmets. No alternate jersey was announced, but Syracuse wore an orange jersey and orange pants under the Otto helmet against SMU, the only time this season it skipped navy at home, confirmed from the game broadcast. Fran Brown has said alternates like the all-orange set have to be earned, and the Orange beat No. 19 SMU 30-27 in it. The home finale against Notre Dame on November 28 went back to the navy jersey.
+A new helmet, yes. Syracuse announced a white helmet featuring Otto the Orange for SMU on October 31, the first time it has ever put Otto on its helmets. No alternate jersey was announced, but Syracuse wore an orange jersey and orange pants under the Otto helmet against SMU, the only time this season it skipped navy at home, confirmed from the game broadcast. Fran Brown has favored the traditional look, and the Orange beat No. 19 SMU 30-27 in it. The home finale against Notre Dame on November 28 went back to the navy jersey.
 
 **Why doesn't Syracuse wear orange jerseys anymore?**
 
-Head coach Fran Brown prefers a traditional approach, with one uniform at home and one on the road, and he turned down an all-orange request from the athletic department in 2024. The orange jersey's last notable outing came in 2023, with white helmets and white pants against Western Michigan.
+Head coach Fran Brown prefers a traditional approach, with one uniform at home and one on the road, and he turned down an all-orange request from the athletic department in 2024. Under Brown, Syracuse has worn all orange once, against North Carolina on October 31, 2025, a 27-10 loss, and an orange jersey with the white Otto helmet against SMU in 2026, a 30-27 win.
 
 **Why is Otto on Syracuse's helmet?**
 

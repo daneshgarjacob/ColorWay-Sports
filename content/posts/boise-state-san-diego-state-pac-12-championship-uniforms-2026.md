@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-04"
 updatedDate: "2026-12-05"
-excerpt: "Boise State wears all blue on the blue turf for the 2026 Pac-12 Championship Game against San Diego State, the same look it lost 22-20 in two weeks ago. What both teams wear, each team's record in every uniform this season, and why San Diego State is 1-4 in white."
+excerpt: "Boise State wore all blue on the blue turf for the 2026 Pac-12 Championship Game, the same look it lost 22-20 in two weeks earlier, and beat San Diego State 28-17. San Diego State went all red instead of white. What both teams wore and each team's record in every uniform this season."
 gradient: "linear-gradient(135deg, #0033A0 0%, #0033A0 55%, #A6192E 100%)"
 cardStyle: words
 kicker: "Pac-12 Championship"
@@ -14,7 +14,7 @@ teams: ["boise-state-broncos", "san-diego-state-aztecs", "pac-12"]
 
 **Update, December 5:** **Final: Boise State 28, San Diego State 17.** Boise State wore **all blue**, a blue helmet, blue jersey and blue pants, as posted, confirmed from ESPN's game highlights. We had San Diego State in white. It wore **all red** instead: a **red helmet, a red jersey with black numbers and red pants**, also confirmed from ESPN's game highlights. ESPN's pregame uniform list, which we flagged below and did not follow, had it right.
 
-**Boise State hosted San Diego State for the Pac-12 Championship on Friday, December 4, at Albertsons Stadium, 8 p.m. Eastern (6 p.m. Mountain) on CBS.** Boise State posted its uniform before the game, and it was **all blue**: blue helmet, blue jersey, blue pants, on the blue turf. It was the same look the Broncos wore on this field on November 21, when San Diego State won 22-20 to clinch its spot in this game. Below is what both teams wore, each team's record in every uniform during the regular season, and the white jersey stat we leaned on before kickoff.
+**Boise State hosted San Diego State for the Pac-12 Championship on Friday, December 4, at Albertsons Stadium, 8 p.m. Eastern (6 p.m. Mountain) on CBS.** Boise State posted its uniform before the game, and it was **all blue**: blue helmet, blue jersey, blue pants, on the blue turf. It was the same look the Broncos wore on this field on November 21, when San Diego State won 22-20 to clinch its spot in this game. Below is what both teams wore, each team's record in every uniform this season, title game included, and the white jersey stat we leaned on before kickoff.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/san-diego-state-aztecs-white.jpg" alt="San Diego State white jersey, which we had projected for the 2026 Pac-12 Championship Game at Boise State; the Aztecs wore all red" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">San Diego State · Projected, Wore Red</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue jersey, worn with the blue helmet and blue pants in the 2026 Pac-12 Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Boise State · Worn</figcaption></figure></div>
 
@@ -42,13 +42,13 @@ One note of caution: ESPN's championship weekend uniform list has San Diego Stat
 
 ## Boise State's Record In Every Uniform In 2026
 
-Boise State went 10-2 in the regular season. From our [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026). The tables in this story run through the regular season and do not include the title game:
+Boise State went 10-2 in the regular season, then won the title game 28-17. From our [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026). The tables now include the title game:
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0033A0; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All blue (blue helmet, blue jersey, blue pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Utah State 37-18 (as posted by Boise State), Oregon State 46-41, lost to San Diego State 22-20</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All blue (blue helmet, blue jersey, blue pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Utah State 37-18 (as posted by Boise State), Oregon State 46-41, lost to San Diego State 22-20, San Diego State 28-17 (Pac-12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">40th anniversary helmet, blue jersey, blue pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Memphis 38-20</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, blue jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">South Dakota 38-24</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Color rush (orange helmet, blue jersey, orange pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Colorado State 64-38, as posted by Boise State</td></tr>
@@ -59,11 +59,11 @@ Boise State went 10-2 in the regular season. From our [Boise State 2026 uniform 
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Blue helmet, white jersey, blue pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Oregon, lost 34-27</td></tr>
 </tbody></table></div>
 
-The one game not in the table is the 49-28 flex game win at Colorado State on November 28, which we have not confirmed. By jersey, **Boise State is 5-1 in blue**, and the one loss in blue is the last time these two teams met. On the blue turf it is 5-1, and San Diego State is the only team to win there this season.
+The one game not in the table is the 49-28 flex game win at Colorado State on November 28, which we have not confirmed. By jersey, **Boise State is 6-1 in blue**, and the one loss in blue came against San Diego State on November 21. On the blue turf it is 6-1, and San Diego State is the only team to win there this season.
 
 ## San Diego State's Record In Every Uniform In 2026
 
-San Diego State went 6-6 in the regular season. From our [San Diego State 2026 uniform schedule](/stories/san-diego-state-uniform-schedule-2026):
+San Diego State went 6-6 in the regular season, then lost the title game 28-17. From our [San Diego State 2026 uniform schedule](/stories/san-diego-state-uniform-schedule-2026):
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
@@ -75,10 +75,11 @@ San Diego State went 6-6 in the regular season. From our [San Diego State 2026 u
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Glyphs helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at UCLA, lost 28-10</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Red helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Toledo, lost 41-16; at Colorado State, lost 56-49</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Scarlet helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Oregon State, lost 66-14</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All red (red helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Boise State, lost 28-17 (Pac-12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Age of the Jaguar (black Ocelotl helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">James Madison, lost 26-13</td></tr>
 </tbody></table></div>
 
-Four games are not in the table because we have not confirmed the uniform: wins over Fresno State (26-23), Washington State (26-20) and Utah State (30-13) at home, and the 20-14 loss at Washington State in the flex game. Of the logged games, **San Diego State is 1-4 in the white jersey**, and the one win is the only time it paired white with red pants. At home in black it is 2-0.
+Four games are not in the table because we have not confirmed the uniform: wins over Fresno State (26-23), Washington State (26-20) and Utah State (30-13) at home, and the 20-14 loss at Washington State in the flex game. Of the logged games, **San Diego State is 1-4 in the white jersey** and 0-1 in all red, and the one win is the only time it paired white with red pants. At home in black it is 2-0.
 
 ## The Rematch, In Uniforms
 
@@ -96,7 +97,7 @@ All red: a red helmet, a red jersey with black numbers and red pants, confirmed 
 
 **What is Boise State's record in all blue this season?**
 
-2-1 in the regular season: wins over Utah State and Oregon State, and the loss to San Diego State. It then won the Pac-12 Championship Game in all blue.
+3-1: 2-1 in the regular season, with wins over Utah State and Oregon State and the loss to San Diego State, then the 28-17 win over San Diego State in the Pac-12 Championship Game, also in all blue.
 
 **What is San Diego State's record in white jerseys in 2026?**
 

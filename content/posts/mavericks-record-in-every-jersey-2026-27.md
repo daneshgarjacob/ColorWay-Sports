@@ -1,10 +1,10 @@
 ---
-title: "The Mavericks Are 6-1 In Navy And 6-8 In Everything Else: Dallas' Record In Every Jersey 2026-27"
+title: "The Mavericks Are 6-2 In Navy And 6-8 In Everything Else: Dallas' Record In Every Jersey 2026-27"
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-02"
 updatedDate: "2026-12-05"
-excerpt: "The Mavericks are 6-1 in their navy MAVS Statement jerseys through December 2, winning by 9.7 points a game, and 6-8 in everything else: 4-3 in white and 2-5 in royal blue. All four Dallas home losses came in royal blue, the latest 104-96 to Orlando on December 2. Every Mavs game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
+excerpt: "The Mavericks are 6-2 in their navy MAVS Statement jerseys through December 4, after a 129-122 NBA Cup quarterfinal loss to the Spurs, and 6-8 in everything else: 4-3 in white and 2-5 in royal blue. Both navy losses are to San Antonio. Every Mavs game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
 gradient: "linear-gradient(135deg, #002B5E 0%, #00538C 60%, #B8C4CA 130%)"
 cardStyle: words
 kicker: "Uniform Data"

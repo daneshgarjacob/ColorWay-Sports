@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Toledo changed helmets before this season even started, and the rest of the closet is deeper than most people outside the MAC realize. This is the full Toledo 2026 uniform schedule: the midnight blue home jersey, the white road set, the gold and anthracite alternates, the new glossy shell, and a week-by-week outlook for all twelve games, including three weeknight kickoffs and a trip to Sacramento. We update this page as each combination is confirmed.
 
+**Update, December 5, afternoon:** Toledo won the **MAC Championship Game**, **17-16** over Buffalo at Ford Field, in the **midnight blue helmet, white jersey and gold pants** it posted that morning, confirmed from ESPN's game highlights. Buffalo wore a white helmet, blue jersey and white pants.
+
 **Update, December 5:** Toledo posted its title game look this morning, ★ confirmed: **midnight blue helmet with a gold facemask, white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, gold pants**. Buffalo posted a white helmet, blue jersey and white pants on December 3.
 
 **Update, November 28:** Toledo beat Ohio **34-31** on Black Friday on a field goal as time expired, clinching a spot in the **MAC Championship Game against Buffalo** on Saturday, December 5, at Ford Field, noon Eastern on ESPN. White is expected. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
@@ -90,7 +92,7 @@ There is one more thing hanging over the season. In August the athletic departme
 
 **November 27 at Ohio.** White expected. A noon kickoff in Athens on Black Friday to close the regular season. **Final: Toledo 34, Ohio 31**, on a 22-yard field goal as time expired, per the MAC, clinching a spot in the MAC Championship Game. We have not checked the game photos for the uniforms yet.
 
-**December 5 vs. Buffalo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so white was expected for Toledo. ★ Confirmed by Toledo in its [locker photo post](https://x.com/ToledoFB/status/2129228561697431835) on Saturday, December 5: **midnight blue helmet with a gold facemask, white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, gold pants**. Buffalo posted a white helmet, blue jersey and white pants on December 3. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Buffalo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing, so white was expected for Toledo. ★ Confirmed by Toledo in its [locker photo post](https://x.com/ToledoFB/status/2129228561697431835) on Saturday, December 5: **midnight blue helmet with a gold facemask, white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, gold pants**. Buffalo posted a white helmet, blue jersey and white pants on December 3. **Worn: midnight blue helmet, white jersey, gold pants**, as posted, confirmed from ESPN's game highlights. Buffalo wore a white helmet, blue jersey and white pants. **Final: Toledo 17, Buffalo 16.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 Here is the schedule poster the program put out in August, which is where most of these dates first showed up on a wall in Toledo.
 
@@ -116,7 +118,7 @@ Six games in, Toledo has used two jerseys and two pant colors, with the midnight
 
 **What jersey is Toledo wearing this week?**
 
-Toledo beat Ohio 34-31 on Friday, November 27, on a field goal as time expired, and clinched a spot in the MAC Championship Game. Next is Buffalo at Ford Field in Detroit on Saturday, December 5, noon Eastern on ESPN; Buffalo is the designated home team, and Toledo confirmed on December 5 that it will wear a midnight blue helmet with a gold facemask, a white jersey with midnight blue numbers trimmed in gold and the MAC Championship patch, and gold pants. Buffalo posted a white helmet, blue jersey and white pants. The last look we have confirmed is the midnight blue helmet, gold jersey and midnight blue pants against Western Michigan on October 24.
+Toledo wore a midnight blue helmet with a gold facemask, a white jersey with midnight blue numbers trimmed in gold, and gold pants against Buffalo in the MAC Championship Game on Saturday, December 5, at Ford Field, confirmed from ESPN's game highlights, and won 17-16. Buffalo wore a white helmet, blue jersey and white pants. Toledo had beaten Ohio 34-31 on November 27 on a field goal as time expired to reach the title game.
 
 **What are Toledo's football uniforms for 2026?**
 

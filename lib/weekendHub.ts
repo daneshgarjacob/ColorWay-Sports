@@ -367,7 +367,10 @@ function cfbFromGuides(days: string[], year: number) {
       const tm = info.match(/^((?:\d{1,2}(?::\d{2})? [ap]\.m\.)|noon) ET(?: on ([^,]+))?,?\s*(.*)$/i);
       const time = tm ? `${tm[1].replace(/\./g, "").replace(/^noon$/i, "Noon").toUpperCase().replace("NOON", "Noon")} ET` : undefined;
       // Bold team lines: "**Georgia: red helmet, red jersey, silver pants (Expected).**"
-      const sideLines = [...part.matchAll(/^\*\*([^*:]+?): ([^*]+?) \((Expected|Confirmed|Scheduled|Reported|Worn)\)\.\*\*/gm)];
+      // After the game the label reads "(Confirmed, worn)", which counts as Worn.
+      const sideLines = [...part.matchAll(/^\*\*([^*:]+?): ([^*]+?) \((Expected|Confirmed|Scheduled|Reported|Worn)(, worn)?\)\.\*\*/gm)].map(
+        (s) => (s[4] ? Object.assign([...s], { 3: "Worn" }) : s) as RegExpMatchArray
+      );
       const a = m[2].trim();
       const b = m[4].trim();
       // "A At B": B hosts. "A Vs. B" at a neutral site: the guide lists the

@@ -24,7 +24,7 @@ The best uniform of the group belongs to USC, the team that would be left out if
 - **What are all 13 grades?** USC A, Notre Dame A-, Utah A-, Boise State B+, Miami B+, Iowa B+, Texas B, Tennessee B, BYU B, Georgia B, Indiana B, Wake Forest B-, Texas Tech C+.
 - **Why is Boise State on the list?** It is not in the committee's top 25, but it could take the last playoff spot. It ranks fourth, with a B+.
 - **Would all 12 make the playoff today?** No. Only 11 would. The Power Four champions get automatic bids, and so does the highest-ranked team from the other six conferences, so if Indiana wins the Big Ten and the ranking holds, No. 12 USC would be the first team out.
-- **Who could take that last spot?** Boise State, which hosts San Diego State in the Pac-12 Championship Game on Friday, or Liberty, which hosts Jacksonville State for the Conference USA title the same night.
+- **Who could take that last spot?** Boise State, which beat San Diego State 28-17 for the Pac-12 title on Friday, December 4. Liberty, the other candidate, lost the Conference USA title game to Jacksonville State 20-17 the same night.
 
 ## How The Playoff Math Works This Year
 
@@ -74,7 +74,7 @@ Every game: [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-sched
 
 **Our take.** We actually kind of like the gold helmets, but we just don't like Wake Forest's uniforms as much as the others on this list. We typically don't like black and gold as a combo. We like there to be some other spice.
 
-**This weekend.** All black against Miami in Charlotte, confirmed: a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants, from the ["Fit for a championship"](https://x.com/WakeFB/status/2128982905364136315) post Wake Forest made on December 4. Miami is in all white.
+**This weekend.** Wore all black against Miami in Charlotte on Saturday, December 5: a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants, as posted in ["Fit for a championship"](https://x.com/WakeFB/status/2128982905364136315) on December 4, confirmed from ESPN's game photos. Wake Forest won 34-31 for its first ACC title since 2006. Miami wore all white.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-black.jpg" alt="Wake Forest black home jersey with old gold numbers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home · Black</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-white.jpg" alt="Wake Forest white road jersey with black numbers, expected for the 2026 ACC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road · White</figcaption></figure></div>
 
@@ -240,7 +240,7 @@ Every game: [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Our take.** Miami's standard home and away jerseys are very nice, with nice colors. That puts Miami right above Iowa.
 
-**This weekend.** All white against Wake Forest in Charlotte: white helmet, white jersey, white pants, from the "Uniform Combo" Miami posted on December 3, even though Miami is the designated home team.
+**This weekend.** Wore all white against Wake Forest in Charlotte on Saturday, December 5: white helmet, white jersey, white pants, the "Uniform Combo" Miami posted on December 3, even though Miami was the designated home team, confirmed from ESPN's game photos. Miami lost 34-31.
 
 Every game: [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
 
@@ -393,11 +393,11 @@ Georgia is expected in the red helmet, red jersey and silver pants as the design
 
 **What will Utah wear in the Big 12 Championship Game?**
 
-All red is expected: red helmet, red jersey, red pants. Utah closed the regular season in all black, so black is the other real option. Texas Tech posted a black helmet, white jersey and black pants on December 2.
+Utah wore all red, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and beat Texas Tech 34-33 on Friday, December 4. Texas Tech wore the black helmet, white jersey and black pants it posted on December 2.
 
 **What will Miami and Wake Forest wear in the ACC Championship Game?**
 
-Miami posted its uniform on December 3: the white helmet, white jersey and white pants, even as the designated home team. Wake Forest has not posted; with Miami in white, black is expected.
+Miami wore the white helmet, white jersey and white pants it posted on December 3, even as the designated home team. Wake Forest wore a gloss black helmet, black jersey and black pants, posted December 4. Both are confirmed from ESPN's game photos. Wake Forest won 34-31.
 
 **What will Indiana wear in the Big Ten Championship Game?**
 

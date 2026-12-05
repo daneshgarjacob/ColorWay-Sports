@@ -1521,7 +1521,7 @@
    "related": [
     {
      "slug": "mavericks-record-in-every-jersey-2026-27",
-     "label": "The Mavericks are 6-1 in navy: record in every jersey"
+     "label": "The Mavericks are 6-2 in navy: record in every jersey"
     },
     {
      "slug": "nba-record-by-jersey-2026-27",
@@ -1552,8 +1552,8 @@
    "worn": {
     "date": "2026-12-05",
     "matchup": "vs. Columbus Blue Jackets, 2:00 p.m. ET at Bridgestone Arena",
-    "status": "Scheduled",
-    "note": "On the Predators' own Hometown Remix schedule for Saturday. Columbus is expected in its white road sweater. Flip to Confirmed after the game from ESPN's photos."
+    "status": "Confirmed",
+    "note": "Worn as scheduled, confirmed from ESPN's in-game highlight frames: the navy Hometown Remix with gold trim at Bridgestone Arena. Columbus wore its white road sweater."
    },
    "why": "Nashville has not lost in it yet: 3-0-0 in navy and gold, and it is the one Remix sweater we gave an A.",
    "whyPlaceholder": true,
@@ -1572,7 +1572,7 @@
     }
    ],
    "shopQuery": "Nashville Predators Hometown Remix jersey",
-   "_editorNote": "Added by the Sat 12/5 scheduled morning run; NOT yet seen by Jake. Worn that day: Predators Remix vs. CBJ per the team's Remix schedule (scripts/data/nhl-game-log-2026-27.json, 2026-12-05 CBJ@NSH). colorwayGrade A is the existing 'Our Grade: A' in predators-hometown-remix-dolly-parton-2026 (not a new grade). 'why' is a placeholder in our voice. Image is that story's cover (the Predators' own photo, tweet 2119134401246474250, already on the site). Alternates for Jake: Wake Forest all black vs. Miami in the ACC title game (team-confirmed 12/4, x.com/WakeFB/status/2128982905364136315, but we have no grade for that look); Hurricanes storm gray Remix vs. Toronto, 7 p.m. ET (3-0-0, no letter grade on file); Flames red and gold Remix vs. Washington (A-, already Jersey of the Day on 11/11)."
+   "_editorNote": "Added by the Sat 12/5 scheduled morning run; NOT yet seen by Jake. Worn that day: Predators Remix vs. CBJ per the team's Remix schedule (scripts/data/nhl-game-log-2026-27.json, 2026-12-05 CBJ@NSH). colorwayGrade A is the existing 'Our Grade: A' in predators-hometown-remix-dolly-parton-2026 (not a new grade). 'why' is a placeholder in our voice. Image is that story's cover (the Predators' own photo, tweet 2119134401246474250, already on the site). Alternates for Jake: Wake Forest all black vs. Miami in the ACC title game (team-confirmed 12/4, x.com/WakeFB/status/2128982905364136315, but we have no grade for that look); Hurricanes storm gray Remix vs. Toronto, 7 p.m. ET (3-0-0, no letter grade on file); Flames red and gold Remix vs. Washington (A-, already Jersey of the Day on 11/11). Sat 12/5 afternoon pass: Predators Remix confirmed worn from ESPN in-game frames (status flipped; add the final when the game ends; the why line's 3-0-0 will be stale if Nashville loses). Further option for Jake: Utah all red, worn Fri 12/4 in the Big 12 title win (34-33), with Utah's own all-red photo already on the site (/images/posts/utah-byu-red-vs-blue-uniforms-2026/utah-all-red.jpg, x.com/Utah_Football/status/2119143322040271103) and a store shot (/images/cfb-jerseys/utah-utes-red.jpg); Jake said 12/3 he would likely grade it B+, not yet given as a grade."
   }
  }
 }

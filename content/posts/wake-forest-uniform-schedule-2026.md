@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Wake Forest owns one of the tidiest wardrobes in the ACC. Two jersey colors, four helmet looks so far, three pants, and a program identity built entirely around the color black. This is the full Wake Forest 2026 uniform schedule: the black home set, the white road set, the old gold that ties them together, the all black Dark Mode set the Demon Deacons wore against Miami, and a week by week outlook for all twelve games in Jake Dickert's second season. We update this page as each combination is confirmed.
 
+**Update, December 5:** Wake Forest won the **ACC Championship Game**, **34-31** over Miami in Charlotte, its first ACC title since 2006. It wore the all black it posted, a **gloss black helmet, black jersey and black pants**, confirmed from ESPN's game photos. Miami wore all white.
+
 **Update, November 28:** Wake Forest wore the **chrome gold helmet, a black jersey with camouflage sleeves and waist trim, and black pants** against Duke on Senior Day, confirmed from ESPN's game highlights, and won **31-7**. Duke wore a blue helmet, white jersey and white pants. Next is the **ACC Championship Game against Miami** on Saturday, December 5, in Charlotte, noon Eastern on ABC. **Update, December 4:** Miami posted an all-white uniform for the game, so Wake Forest is now expected in black; it has not posted its own look. **Update, December 5:** Wake Forest posted its look on December 4, ★ confirmed: **gloss black helmet with the gold Deacs script, black jersey with old gold numbers and the ACC Championship patch, black pants**, all black against Miami's all white. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Wake Forest 2026 Uniform Sets
@@ -101,7 +103,7 @@ Wake Forest also asked the stands to match the uniform. A blackout is a fan them
 
 **November 28 vs. Duke.** Black expected. The regular season finale and Senior Day in Winston-Salem. Duke is expected in white, per our [Duke 2026 uniform schedule](/stories/duke-uniform-schedule-2026). **Worn: chrome gold helmet, black jersey with camouflage sleeves and waist trim, black pants**, confirmed from ESPN's game highlights. Duke wore a blue helmet, white jersey and white pants. **Final: Wake Forest 31, Duke 7.**
 
-**December 5 vs. Miami, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. Miami posted an all-white uniform on December 3 (white helmet, white jersey, white pants), so Wake Forest cannot wear white. ★ Confirmed by Wake Forest in its ["Fit for a championship" post](https://x.com/WakeFB/status/2128982905364136315) on Friday, December 4: **gloss black helmet with the gold Deacs script, black jersey with old gold numbers and the ACC Championship patch, black pants**. It is all black against all white, the same contrast as the September meeting in Winston-Salem. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Miami, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. Miami posted an all-white uniform on December 3 (white helmet, white jersey, white pants), so Wake Forest cannot wear white. ★ Confirmed by Wake Forest in its ["Fit for a championship" post](https://x.com/WakeFB/status/2128982905364136315) on Friday, December 4: **gloss black helmet with the gold Deacs script, black jersey with old gold numbers and the ACC Championship patch, black pants**. It is all black against all white, the same contrast as the September meeting in Winston-Salem. **Worn: gloss black helmet, black jersey, black pants**, as posted, confirmed from ESPN's game photos. Miami wore a white helmet, white jersey and white pants. **Final: Wake Forest 34, Miami 31.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -111,7 +113,7 @@ Wake Forest wore the matte black helmet in its first three games, then went to a
 
 **What jersey is Wake Forest wearing this week?**
 
-Wake Forest wore the chrome gold helmet, a black jersey with camouflage sleeves and waist trim, and black pants against Duke on Saturday, November 28, confirmed from ESPN's game highlights, and won 31-7. Next is the ACC Championship Game against Miami on Saturday, December 5, at Bank of America Stadium in Charlotte, noon Eastern on ABC. Miami posted an all-white uniform on December 3, and Wake Forest confirmed on December 4 that it will wear all black: a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants.
+Wake Forest wore all black, a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants, against Miami in the ACC Championship Game on Saturday, December 5, confirmed from ESPN's game photos, and won 34-31 for its first ACC title since 2006. Miami wore all white. The week before, Wake Forest wore the chrome gold helmet, a black jersey with camouflage trim and black pants and beat Duke 31-7.
 
 **What are Wake Forest's football uniforms for 2026?**
 

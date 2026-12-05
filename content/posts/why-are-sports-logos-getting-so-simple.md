@@ -3,7 +3,7 @@ title: "Why Are Sports Logos Getting So Simple? Texas Tech's Flat Double T, Utah
 author: "colorway-sports-staff"
 category: "Sports Design"
 date: "2026-12-04"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-05"
 excerpt: "Why are sports logos so flat and minimal now? Texas Tech dropped the bevel from its Double T for 2026-27, and Utah's interlocking U has been its main athletics logo since 2015. Here are 12 real examples from Juventus to the Rams to Nevada, the reasons teams keep simplifying (phones, app icons, merchandise, TV), the fan backlash, and the teams going back to detailed retro marks."
 gradient: "linear-gradient(135deg, #CC0000 0%, #CC0000 48%, #111111 52%, #111111 100%)"
 cardStyle: words
@@ -16,7 +16,7 @@ teams: ["texas-tech-red-raiders", "utah-utes", "big-12"]
 
 **Sports logos are getting simpler because they now have to work at the size of a phone app icon, a social media avatar and a TV score bug, not just on a helmet or a jersey. Gradients, bevels, drop shadows and fine detail blur at small sizes, so teams strip them out. Texas Tech is the latest: for 2026-27 its athletics department replaced the beveled, three-dimensional Double T with a flat version.**
 
-Texas Tech and Utah play for the Big 12 title tonight, Friday, December 4, at AT&T Stadium, and their logos have been all over social media this week. On December 3 the sports prediction app Novig posted an "old vs. new" graphic of both schools' marks with the line ["The minimalist-ification of great sports logos should be banned"](https://x.com/Novig/status/2128580571269845372). It got hundreds of likes and dozens of replies. The complaint is real. The graphic is only half right, and we explain why below. Then we go through 12 teams and leagues that went flat, why they did it, and the teams heading the other way. Our uniform preview for tonight's game is in [Utah vs. Texas Tech: Big 12 Championship uniforms](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
+Texas Tech and Utah played for the Big 12 title on Friday, December 4, at AT&T Stadium (Utah won 34-33), and their logos were all over social media that week. On December 3 the sports prediction app Novig posted an "old vs. new" graphic of both schools' marks with the line ["The minimalist-ification of great sports logos should be banned"](https://x.com/Novig/status/2128580571269845372). It got hundreds of likes and dozens of replies. The complaint is real. The graphic is only half right, and we explain why below. Then we go through 12 teams and leagues that went flat, why they did it, and the teams heading the other way. Our uniform story for that game is in [Utah vs. Texas Tech: Big 12 Championship uniforms](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
 
 ## Quick Answers
 
@@ -43,14 +43,14 @@ Athletic director Kirby Hocutt called the Double T "one of the most recognizable
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128301109219340739"></a></blockquote>
 </div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Big 12 Championship Threads," the uniform Texas Tech wears tonight, December 2, 2026, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Big 12 Championship Threads," the uniform Texas Tech wore in the title game, December 2, 2026, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
 
 **Utah: the "new" logo is 11 years old.** The graphic going around this week shows Utah's circle and feather as "old" and the interlocking U as "new." That is not a 2026 change.
 
 - Utah's athletics department made the interlocking U its primary logo in **2015**, per The Salt Lake Tribune.
 - The circle and feather, which dates to the 1970s, is still Utah's secondary athletics logo. In 2024 the football team wore each logo on its helmet six times, per the Tribune.
 - On **July 10, 2025**, the University of Utah announced a new institutional logo: two red interlocking U's with "The University of Utah" below, replacing the block U the school used for everything else. A Ute athletics spokesperson said "the logo change will have no effect on athletics logos," and senior associate athletics director Paul Kirk told the Deseret News the circle and feather "will continue to be used in Ute athletics."
-- Utah is reported to wear its red helmet with the circle and feather logo tonight. The "old" logo in the graphic is the one on the field.
+- Utah wore its red helmet with the circle and feather logo in the title game, confirmed from ESPN's game highlights. The "old" logo in the graphic is the one that was on the field.
 
 So one of the two changes in that graphic is real and one is a decade old. The trend it complains about is real either way.
 
@@ -153,7 +153,7 @@ No. Utah's interlocking U has been the athletics department's primary logo since
 
 **Does Utah still use the circle and feather logo?**
 
-Yes. It is Utah's secondary athletics logo, it still goes on the football helmet, and Utah is reported to wear it in the Big 12 Championship Game tonight.
+Yes. It is Utah's secondary athletics logo, it still goes on the football helmet, and Utah wore it on the red helmet in the Big 12 Championship Game on December 4.
 
 **Which sports logo change got the most backlash?**
 

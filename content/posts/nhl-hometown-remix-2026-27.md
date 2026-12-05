@@ -99,7 +99,7 @@ Want the dates first? Here is [when every team debuts its Remix jersey](/stories
 
 ### Columbus Blue Jackets
 
-**Gray, navy and blue.** Columbus's first gray sweater puts the lone cannon from its Stadium Series jersey on the chest, outlined in white. The sleeves arch for the Arch City nickname, the old kepi shoulder patch returns, and "5th Line" is printed inside the hem for the fans.
+**Gray, navy and blue.** Columbus's first gray sweater puts the lone cannon from its Stadium Series jersey on the chest, outlined in white. The sleeves arch for the Arch City nickname, and "5th Line" is printed inside the hem for the fans.
 
 *Debuts Tuesday, Nov. 3 vs. Colorado. Worn 13 times, the most of any team.*
 
