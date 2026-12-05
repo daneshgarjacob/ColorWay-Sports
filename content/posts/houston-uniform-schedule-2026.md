@@ -45,7 +45,7 @@ The base sets come from Nike's 2025 redesign, Houston's first real overhaul sinc
   <div style="background: #C8102E; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cincinnati</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colorado</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #C8102E; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at West Virginia</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / White / Red</div></div>
-  <div style="background: #C8102E; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Baylor</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
+  <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Baylor</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Black / Black</div></div>
 </div>
 
 **September 5 vs. Oregon State.** ★ Confirmed from the broadcast: **red helmet, red jersey, white pants**, the cleanest version of the new home set, for the 11 a.m. H-Town Kickoff at TDECU Stadium. The white center stripe on the red shell is the detail to look for. Houston won 33-20.
@@ -90,7 +90,7 @@ That was the white shell with the red interlocking UH and a red facemask, the wh
 
 **November 21 at West Virginia.** White expected, in Morgantown. More: [West Virginia schedule](/stories/west-virginia-uniform-schedule-2026). **Worn: red helmet, white jersey, red pants**, confirmed from both schools' game photos. West Virginia wore a navy helmet, navy jersey and gold pants. **Final: Houston 34, West Virginia 31.**
 
-**November 28 vs. Baylor.** Red expected. Senior Day, the last home game of the year, and the one cell on this grid with a real question mark. Houston is promoting it as a Wear Black game for the crowd, and the program has worn black jerseys as recently as 2024. Nothing has been announced on the uniform side, so we are listing red and watching. More: [Baylor schedule](/stories/baylor-uniform-schedule-2026).
+**November 28 vs. Baylor.** Red expected. Senior Day, the last home game of the year, and the one cell on this grid with a real question mark. Houston is promoting it as a Wear Black game for the crowd, and the program has worn black jerseys as recently as 2024. Nothing has been announced on the uniform side, so we are listing red and watching. More: [Baylor schedule](/stories/baylor-uniform-schedule-2026). **Worn: white helmet, black jersey, black pants**, not red, confirmed from ESPN's game highlights. Houston matched the Wear Black crowd theme. Baylor wore a white helmet, white jersey and white pants. **Final: Houston 30, Baylor 27.**
 
 ## The Bottom Line
 
@@ -100,7 +100,7 @@ Ten games in, Houston has worn red at home, shown both pants, taken the Icy Whit
 
 **What jersey is Houston wearing this week?**
 
-Houston wore a red helmet, white jersey and red pants at West Virginia on Saturday, November 21, confirmed from both schools' game photos, and won 34-31. The week before, the Cougars wore a white helmet, white jersey with light blue numbers and white pants in a 42-32 loss at Colorado. Next is Baylor at home on November 28, Senior Day, where red is expected and Houston has asked the crowd to wear black.
+Houston wore a white helmet, black jersey and black pants against Baylor at home on Saturday, November 28, Senior Day and a Wear Black game for the crowd, confirmed from ESPN's game highlights, and won 30-27. Red had been expected. The week before, the Cougars wore a red helmet, white jersey and red pants at West Virginia and won 34-31.
 
 **What are Houston's football uniforms for 2026?**
 

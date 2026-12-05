@@ -37,11 +37,11 @@ The no-names rule is the part people ask about. Penn State leaves the back of th
   <div style="background: #041E42; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs USC</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Navy / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #041E42; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Michigan</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 24</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
-  <div style="background: #041E42; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Purdue</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Navy</div></div>
+  <div style="background: #041E42; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Purdue</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #041E42; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Washington</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #041E42; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Minnesota</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Navy / White</div></div>
   <div style="background: #041E42; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Rutgers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Navy / White</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Maryland</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Maryland</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All White</div></div>
 </div>
 
 **September 5 vs. Marshall.** ★ Confirmed: **white helmet, navy jersey, white pants**, the plain home set Penn State almost never deviates from. Marshall came in a green helmet, white jersey and green pants. Penn State won 45-0.
@@ -60,7 +60,7 @@ The no-names rule is the part people ask about. Penn State leaves the back of th
 
 **October 24.** Bye.
 
-**October 31 vs. Purdue.** Navy expected.
+**October 31 vs. Purdue.** Navy expected. **Worn: white helmet, navy jersey, white pants**, confirmed from the game broadcast. **Final: Penn State 31, Purdue 17.**
 
 **November 7 at Washington.** White expected. ★ Confirmed from Penn State's own game photography: **all white, white helmet, white jersey, white pants.** Washington wore a gold helmet, purple jersey and purple pants. FOX fed ESPN no broadcast frames. **Final: Penn State 28, Washington 25.**
 
@@ -68,7 +68,7 @@ The no-names rule is the part people ask about. Penn State leaves the back of th
 
 **November 21 vs. Rutgers.** Navy expected. **Worn: white helmet, navy jersey, white pants**, confirmed from the team's game photos, in the final home game of the season. Rutgers wore a black helmet, white jersey and black pants. **Final: Rutgers 25, Penn State 24.**
 
-**November 28 at Maryland.** White expected.
+**November 28 at Maryland.** White expected. **Worn: white helmet, white jersey, white pants**, confirmed from Maryland's game photography. **Final: Penn State 27, Maryland 26.**
 
 ## The Bottom Line
 
@@ -78,7 +78,7 @@ Nothing here will surprise you, and Penn State would take that as a compliment. 
 
 **What jersey is Penn State wearing this week?**
 
-Penn State wore the white helmet, navy jersey and white pants against Rutgers on Saturday, November 21, the final home game, confirmed from the team's game photos, and lost 25-24. The week before, it wore the same set against Minnesota and won 42-14. Penn State wears navy at home and white on the road in 2026. Next is the regular season finale at Maryland on November 28, where white is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Penn State wore the white helmet, navy jersey and white pants against Rutgers on Saturday, November 21, the final home game, confirmed from the team's game photos, and lost 25-24. The week before, it wore the same set against Minnesota and won 42-14. Penn State wears navy at home and white on the road in 2026. It closed the regular season at Maryland on November 28 in all white, confirmed from Maryland's game photography, and won 27-26. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Penn State's uniforms for 2026?**
 

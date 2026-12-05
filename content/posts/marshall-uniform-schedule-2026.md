@@ -51,11 +51,11 @@ The real story is the helmets. From 2010 through 2021 Marshall wore white and no
   <div style="background: #00B140; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Coastal Carolina</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Green / White</div></div>
   <div style="background: #00B140; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 20 (TUE)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs South Alabama</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 24</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Open</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Old Dominion</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Old Dominion</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Georgia Southern</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
   <div style="background: #ffffff; color: #00B140; border: 2px solid #00B140; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs App State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; 1970 Replica</div></div>
   <div style="background: #00B140; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Green / White</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at ULM</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at ULM</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
 </div>
 
 **September 5 at Penn State.** ★ Confirmed from Marshall's own game photography: **green helmet, white jersey, green pants**, the loudest road look in the closet against a white out crowd in Beaver Stadium. Penn State won 45-0. The Nittany Lions wore their standard white helmet, navy jersey and white pants, which you can also find on the [Penn State 2026 uniform schedule](/stories/penn-state-uniform-schedule-2026).
@@ -78,7 +78,7 @@ The real story is the helmets. From 2010 through 2021 Marshall wore white and no
 
 **October 24.** Open. Marshall plays on a Tuesday night in October and then does not play again until Halloween, which leaves two empty Saturdays in the middle of the schedule.
 
-**October 31 at Old Dominion.** White expected. Halloween in Norfolk.
+**October 31 at Old Dominion.** White expected. Halloween in Norfolk. **Worn: white helmet, white jersey, white pants**, confirmed from ESPN's game highlights. **Final: Marshall 36, Old Dominion 23.**
 
 **November 7 at Georgia Southern.** White expected. A November trip to Statesboro. **Worn: white**, confirmed from the game broadcast. **Final: Georgia Southern 49, Marshall 13.**
 
@@ -101,7 +101,7 @@ The 75 uniform is usually the most carefully designed thing Marshall does all ye
 
 **November 21 vs. Georgia State.** Green expected. Salute to Service and Senior Day in the same afternoon, with fans asked to wear white, which sets up the nice inversion of a green home jersey in front of a white crowd. **Worn: white helmet, green jersey and white pants**, confirmed from the game broadcast. Georgia State wore white jerseys and white pants. **Final: Marshall 28, Georgia State 27.**
 
-**November 28 at ULM.** White expected. Regular season finale in Monroe.
+**November 28 at ULM.** White expected. Regular season finale in Monroe. **Worn: black helmet, white jersey, black pants**, confirmed from ESPN's game highlights. **Final: Marshall 27, ULM 17.**
 
 ## The Bottom Line
 
@@ -111,7 +111,7 @@ Marshall's uniform year is built around one date. Everything from September to e
 
 **What is Marshall wearing this week?**
 
-Marshall wore a white helmet, green jersey and white pants against Georgia State on Saturday, November 21, Senior Day, confirmed from the game broadcast, and won 28-27. Next is the regular season finale at ULM on November 28, where white is expected.
+Marshall wore a white helmet, green jersey and white pants against Georgia State on Saturday, November 21, Senior Day, confirmed from the game broadcast, and won 28-27. It closed the regular season at ULM on November 28 in a black helmet, white jersey and black pants, confirmed from ESPN's game highlights, and won 27-17.
 
 **What are Marshall's football uniforms for 2026?**
 

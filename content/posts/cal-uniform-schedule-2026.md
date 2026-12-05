@@ -96,11 +96,11 @@ On Thursday, October 15, Cal posted the rest of the set, and its own caption sum
   <div style="background: #003262; color: #ffffff; border: 2px solid #FDB515; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 10</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Virginia Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Gold / Blue / Gold</div></div>
   <div style="background: #003262; color: #ffffff; border: 2px solid #FDB515; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Wake Forest</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Grateful Dead / Blue / Gold</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #003262; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 24</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at SMU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / White / Navy</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at NC State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">OCT 31</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at NC State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / White / Gold</div></div>
   <div style="background: #f7f8fa; color: #9aa0ac; border: 1px dashed #cfd5de; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Virginia</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Virginia</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / White</div></div>
   <div style="background: #003262; color: #ffffff; border: 2px solid #FDB515; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Stanford</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / Navy / Navy</div></div>
-  <div style="background: #003262; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Pitt</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
+  <div style="background: #003262; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Pitt</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / Navy / Gold</div></div>
 </div>
 
 Cal published its home themes in July, and they double as a decent map of where a special uniform could land. Gold Out for Clemson on a Friday night, Homecoming for Virginia Tech, a first-ever Grateful Dead theme game against Wake Forest, and the 129th Big Game against Stanford.
@@ -137,15 +137,15 @@ Cal published its home themes in July, and they double as a decent map of where 
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The SMU uniform post, via @CalFootball</p>
 
-**October 31 at NC State.** White expected. Halloween in Raleigh.
+**October 31 at NC State.** White expected. Halloween in Raleigh. **Worn: navy helmet, white jersey, gold pants**, confirmed from ESPN's game highlights. NC State wore a white helmet and red jersey. **Final: NC State 31, California 10.**
 
 **November 7.** Bye.
 
-**November 14 at Virginia.** White expected. The last road game of the season, in Charlottesville. **Final: Virginia 36, Cal 7.**
+**November 14 at Virginia.** White expected. The last road game of the season, in Charlottesville. **Worn: navy helmet, white jersey**, confirmed from ESPN's game highlights. The pants were not shown clearly. Virginia wore a white helmet, navy jersey and white pants. **Final: Virginia 36, Cal 7.**
 
 **November 21 vs. Stanford.** Blue expected. The 129th Big Game and the battle for the Axe, the oldest rivalry on the West Coast, back in Berkeley. **Worn: navy helmet, navy jersey, navy pants**, confirmed from the game broadcast. Stanford wore a white helmet, white jersey and white pants. **Final: Stanford 44, California 28.**
 
-**November 28 vs. Pitt.** Blue expected. Hometown Heroes and the final home game of the year.
+**November 28 vs. Pitt.** Blue expected. Hometown Heroes and the final home game of the year. **Worn: navy helmet, navy jersey, gold pants**, confirmed from ESPN's game highlights. Pitt wore a gold helmet, white jersey and gold pants. **Final: California 41, Pitt 17.**
 
 ## The Bottom Line
 
@@ -155,7 +155,7 @@ Six games in, Cal is 3-3 and has worn the best throwback of the 2026 season, its
 
 **What jersey is Cal wearing this week?**
 
-Cal wore a navy helmet, navy jersey and navy pants against Stanford in the 129th Big Game on Saturday, November 21, confirmed from the game broadcast, and lost 44-28. The week before, Cal lost 36-7 at Virginia; we have not logged that uniform. Next is Pitt at California Memorial Stadium on November 28, Hometown Heroes and the final home game, where blue is expected. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+Cal wore a navy helmet, navy jersey and navy pants against Stanford in the 129th Big Game on Saturday, November 21, confirmed from the game broadcast, and lost 44-28. The week before, Cal wore a navy helmet and white jersey at Virginia, confirmed from ESPN's game highlights, and lost 36-7. In the November 28 finale against Pitt, Hometown Heroes day, Cal wore a navy helmet, navy jersey and gold pants, confirmed from ESPN's game highlights, and won 41-17. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
 
 **What are Cal's football uniforms for 2026?**
 

@@ -45,7 +45,7 @@ Three combinations are on the board. **The opener at Tulsa on September 5 was al
   <div style="background: #f1f3f8; color: #333; border: 2px solid #FF7300; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Kansas State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Black</div></div>
   <div style="background: #FF7300; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #FF7300; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Arizona State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
-  <div style="background: #FF7300; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Kansas</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Orange</div></div>
+  <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Kansas</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Orange / Black / Black</div></div>
 </div>
 
 **September 5 at Tulsa.** ★ Confirmed from the announced combination: **white helmet with the orange brand, white jersey, white pants**, the all-white look the program posted on game day for the Turnpike Classic and Eric Morris's first game in charge. It did not bring luck. Tulsa won 24-10, and the Cowboys left Chapman Stadium 0-1 in a uniform that could not have been cleaner. More: [Tulsa uniform schedule](/stories/tulsa-uniform-schedule-2026).
@@ -78,7 +78,7 @@ Three combinations are on the board. **The opener at Tulsa on September 5 was al
 
 **November 21 at Arizona State.** White expected. Tempe, the fifth trip to Arizona in six seasons. **Worn: white helmet, white jersey, white pants**, confirmed from the game broadcast. Arizona State wore its Roses &amp; Devils throwback: gold helmet with the full-body Sparky, maroon jersey, gold pants. **Final: Oklahoma State 30, Arizona State 27 (OT).**
 
-**November 28 vs. Kansas.** Orange expected. Senior Day and the regular-season finale. Bedlam is not on the schedule, so this is the last home look of the year.
+**November 28 vs. Kansas.** Orange expected. Senior Day and the regular-season finale. Bedlam is not on the schedule, so this is the last home look of the year. **Worn: orange helmet, black jersey, black pants**, confirmed from ESPN's game highlights. We had orange down; it was black. **Final: Oklahoma State 49, Kansas 47, in two overtimes.**
 
 ## The Bottom Line
 
@@ -88,7 +88,7 @@ Everywhere else in this series the question is which of two jerseys comes out. A
 
 **What jersey is Oklahoma State wearing this week?**
 
-Oklahoma State wore all white, a white helmet, white jersey and white pants, at Arizona State on Saturday, November 21, confirmed from the game broadcast, and won 30-27 in overtime. The week before it wore a black helmet, black jersey and black pants for Salute to Service against Texas Tech, a 52-27 loss. Next is Kansas at home on November 28, Senior Day, where orange is expected. The Cowboys announce each week's combination in game week, usually on the program's social accounts a day or two before kickoff, and the grid above is updated as each one is confirmed.
+Oklahoma State wore all white, a white helmet, white jersey and white pants, at Arizona State on Saturday, November 21, confirmed from the game broadcast, and won 30-27 in overtime. The week before it wore a black helmet, black jersey and black pants for Salute to Service against Texas Tech, a 52-27 loss. Then came Kansas at home on November 28, Senior Day, where orange was expected and the Cowboys wore an orange helmet, black jersey and black pants, confirmed from ESPN's game highlights, in a 49-47 double-overtime win. The Cowboys announce each week's combination in game week, usually on the program's social accounts a day or two before kickoff, and the grid above is updated as each one is confirmed.
 
 **What are Oklahoma State's uniforms for 2026?**
 

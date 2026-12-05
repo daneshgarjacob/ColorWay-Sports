@@ -43,7 +43,7 @@ The big change for 2026 is on the side of the helmet. In 2025 Mississippi State 
   <div style="background: #660000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 7</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Vanderbilt</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Maroon</div></div>
   <div style="background: #660000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Auburn</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Maroon / Maroon / Gray</div></div>
   <div style="background: #660000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Tennessee Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Maroon / White</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ole Miss</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ole Miss</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
 </div>
 
 **September 5 vs. UL Monroe.** ★ Confirmed from the broadcast: **maroon helmet with the white interlocking MSU, maroon jersey, white pants** with the maroon side stripe. It was the first look at the interlocking mark as the everyday home helmet, and the night went about as well as a home opener can. Mississippi State won 62-13 and piled up 762 yards of offense, a program record.
@@ -76,7 +76,7 @@ The big change for 2026 is on the side of the helmet. In 2025 Mississippi State 
 
 **November 21 vs. Tennessee Tech.** Maroon expected. The final home game and a 1 p.m. Eastern kickoff against an FCS opponent. **Worn: white helmet with the interlocking MSU, maroon jersey, white pants**, confirmed from the game broadcast. Tennessee Tech wore white. **Final: Mississippi State 34, Tennessee Tech 16.** It is the first time this season the white helmet has gone with the maroon jersey. [The full story and every Bulldogs uniform of 2026](/stories/mississippi-state-white-helmet-maroon-jersey-tennessee-tech-2026).
 
-**November 27 at Ole Miss.** White expected. The Egg Bowl is in Oxford on the Friday after Thanksgiving, a noon Eastern kickoff on ABC. Ole Miss wears its home color, per our [Ole Miss 2026 uniform schedule](/stories/ole-miss-uniform-schedule-2026), so the Bulldogs are in white.
+**November 27 at Ole Miss.** White expected. The Egg Bowl is in Oxford on the Friday after Thanksgiving, a noon Eastern kickoff on ABC. Ole Miss wears its home color, per our [Ole Miss 2026 uniform schedule](/stories/ole-miss-uniform-schedule-2026), so the Bulldogs are in white. **Worn: white jersey and white pants**, confirmed from ESPN's game highlights. Ole Miss wore a powder blue helmet, red jersey and gray pants. **Final: Ole Miss 41, Mississippi State 17.**
 
 ## The Bottom Line
 
@@ -86,7 +86,7 @@ The interlocking MSU won. What started as a fan campaign became a 2025 throwback
 
 **What jersey is Mississippi State wearing this week?**
 
-Mississippi State wore a white helmet with the interlocking MSU, a maroon jersey and white pants against Tennessee Tech on Saturday, November 21, the final home game, confirmed from the game broadcast, and won 34-16. Next is the Egg Bowl at Ole Miss on Friday, November 27, where white is expected. The week-by-week grid above lists every game, and we update it when each combination is confirmed.
+Mississippi State wore a white helmet with the interlocking MSU, a maroon jersey and white pants against Tennessee Tech on Saturday, November 21, the final home game, confirmed from the game broadcast, and won 34-16. It closed the regular season in the Egg Bowl at Ole Miss on Friday, November 27, in a white jersey and white pants, confirmed from ESPN's game highlights, and lost 41-17. The week-by-week grid above lists every game, and we update it when each combination is confirmed.
 
 **What are Mississippi State's football uniforms for 2026?**
 
