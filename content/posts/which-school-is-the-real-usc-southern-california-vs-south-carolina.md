@@ -27,7 +27,7 @@ So the honest answer to "which one is the real USC" is that it depends on what y
 - **What are the colors?** Southern California wears cardinal and gold. South Carolina wears garnet and black.
 - **Have they played each other in football?** Twice. Southern California won 23-13 in Los Angeles in 1980. South Carolina won 38-14 in Columbia in 1983.
 
-<!-- JAKE'S TAKE: -->
+**Our take:** The real USC is the University of Southern California. Full disclosure: our founder graduated from there, so there is some bias.
 
 ## Southern California Vs. South Carolina At A Glance
 
