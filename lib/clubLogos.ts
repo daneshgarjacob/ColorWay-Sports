@@ -30,6 +30,12 @@ export const LEAGUE_MARKS: Record<string, string> = {
   whl: "/logos/leagues/whl.png",
   pwhl: "/logos/leagues/pwhl.png",
   gleague: "/logos/leagues/gleague.svg",
+  // Big-league marks (12/5): a roundup or duplicate-photo item with no single
+  // team logo shows the league's own mark, never the bare "The Wire" tile.
+  nfl: "/logos/leagues/nfl.png",
+  nba: "/logos/leagues/nba.png",
+  nhl: "/logos/leagues/nhl.png",
+  mlb: "/logos/leagues/mlb.png",
 };
 
 /** The first club whose full name appears in any of `texts`. */

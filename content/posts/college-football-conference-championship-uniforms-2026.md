@@ -22,6 +22,21 @@ teams: ["georgia-bulldogs", "texas-longhorns", "indiana-hoosiers", "ucla-bruins"
 
 College football's conference championship week is Friday, December 4 and Saturday, December 5, 2026: ten title games, from Conference USA in Lynchburg on Friday night to the Big Ten in Indianapolis on Saturday night. Below is every matchup, who is the designated home team, and what each team is expected to wear, with each program's full uniform schedule one tap away.
 
+**Update, Saturday, 2 p.m. Pacific: the SEC title game is on, and every title game now has its own story.** Georgia is in its **red helmet, red jersey and silver pants** and Texas in the **icy whites**, confirmed from ESPN's in-game highlights, the same split as their 2024 title game. Friday's Mountain West game is filled in too: New Mexico wore its turquoise jersey with **white pants** and the white Lobos script helmet, from the Albuquerque Journal's game photos. Indiana still has not posted a title game uniform we could verify.
+
+**Every title game, its own story:**
+
+- **SEC:** [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026)
+- **Big Ten:** [Indiana vs. UCLA uniforms for the Big Ten Championship](/stories/indiana-vs-ucla-big-ten-championship-uniforms-2026)
+- **ACC:** [Wake Forest vs. Miami: all black beats all white, 34-31](/stories/wake-forest-vs-miami-acc-championship-uniforms-2026)
+- **Big 12:** [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026)
+- **American:** [North Texas vs. UTSA uniforms for the American Championship](/stories/north-texas-vs-utsa-american-championship-uniforms-2026)
+- **MAC:** [Toledo vs. Buffalo: white and gold beat blue, 17-16](/stories/toledo-vs-buffalo-mac-championship-uniforms-2026)
+- **Pac-12:** [Boise State vs. San Diego State uniforms for the Pac-12 Championship](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026)
+- **Mountain West:** [New Mexico vs. North Dakota State: turquoise wins](/stories/new-mexico-vs-north-dakota-state-mountain-west-championship-uniforms-2026)
+- **Sun Belt:** [Georgia Southern vs. Louisiana Tech: navy over white wins again](/stories/georgia-southern-vs-louisiana-tech-sun-belt-championship-uniforms-2026)
+- **Conference USA:** [Jacksonville State vs. Liberty: all white wins on a last-play field goal](/stories/jacksonville-state-vs-liberty-conference-usa-championship-uniforms-2026)
+
 **Update, Saturday afternoon, December 5: the two noon games are final.** **Wake Forest 34, Miami 31** for the ACC title, Wake Forest's first since 2006, in its all black against Miami's all white. **Toledo 17, Buffalo 16** in the MAC, Toledo's white jersey and gold pants against Buffalo's blue over white. Both games matched what the schools posted, checked against ESPN's game photos. Friday's Conference USA game did too: Jacksonville State won 20-17 on a last-play field goal in white helmets, white jerseys and white pants, and Liberty wore the navy helmet, red jersey and navy pants it posted. The SEC, Big Ten and American games are still ahead; Georgia, Texas and Indiana have not posted a uniform we could verify.
 
 **Saturday morning, December 5: Friday's five results, and three more schools have posted.** Friday's finals: **Utah 34, Texas Tech 33** in the Big 12; **Jacksonville State 20, Liberty 17** in Conference USA; **Georgia Southern 41, Louisiana Tech 17** in the Sun Belt; **Boise State 28, San Diego State 17** in the Pac-12; and **New Mexico 30, North Dakota State 27** in the Mountain West. From ESPN's game highlights, Utah did wear **all red**, Georgia Southern wore navy over white pants, and **San Diego State wore all red** on the blue turf, not the white we projected, so the Pac-12 title game was red against blue. For Saturday, **Wake Forest** posted "Fit for a championship" on Friday evening: a **gloss black helmet, black jersey and black pants**. **UTSA** posted its "Championship Blues": **navy helmet, navy jersey, navy pants**. **Toledo** posted its locker at Ford Field on Saturday morning: the **midnight blue helmet, white jersey and gold pants**. Georgia, Texas and Indiana have not posted a uniform we could verify, so those three stay Expected.
@@ -55,7 +70,7 @@ At a neutral site, the conference names a designated home team, and that team ge
 <tr><td colspan="3" style="padding: 10px 12px; border-top: 1px solid #e3e7ec; background: #eef2fb; font-weight: 800; color: #0025CC;">Saturday, December 5</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">ACC: Wake Forest vs. Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">All black (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">MAC: Toledo vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White, gold pants (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Blue, white helmet and pants (confirmed)</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">SEC: Texas vs. Georgia</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">All white (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Red, silver pants (confirmed)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">American: North Texas at UTSA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Green (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">All navy (confirmed)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;">Big Ten: UCLA vs. Indiana</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">White (confirmed)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Crimson</td></tr>
 </tbody></table></div>
@@ -68,13 +83,13 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 
 **Both teams clinched.** Georgia had clinched before Rivalry Week, and the SEC announced on November 27 that Texas had clinched after beating Texas A&M 16-6 on Black Friday. It is the 35th SEC Championship Game, and the SEC has called it the final one. ESPN's listing has Georgia as the designated home team.
 
-**Georgia: red helmet, red jersey, silver pants (Expected).** Georgia has worn red at home all season, most recently the red helmet, red jersey and silver pants in a 63-0 win over Georgia Tech on November 28. [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
+**Georgia: red helmet, red jersey, silver pants (Confirmed, worn).** Confirmed from ESPN's in-game highlights, including the 56-yard punt return touchdown that opened the scoring. Georgia has worn red at home all season, most recently the red helmet, red jersey and silver pants in a 63-0 win over Georgia Tech on November 28. [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
 
-**Texas: white helmet, white jersey, white pants (Expected).** The icy whites are Texas's road look, and Texas wore them in the 16-6 win at Texas A&M on Black Friday. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
+**Texas: white helmet, white jersey, white pants (Confirmed, worn).** Confirmed from ESPN's in-game highlights. The icy whites are Texas's road look, and Texas wore them in the 16-6 win at Texas A&M on Black Friday. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
 
-**The last time these two met for the title.** In the 2024 SEC Championship Game in Atlanta, Texas was the designated home team and wore all white anyway: white helmet, white jersey, white pants. Georgia wore the red helmet, red jersey and silver pants, and won 22-19 in overtime. Both looks are visible in ESPN's game highlights. Expect the same split this year, with Georgia holding the home designation.
+**The last time these two met for the title.** In the 2024 SEC Championship Game in Atlanta, Texas was the designated home team and wore all white anyway: white helmet, white jersey, white pants. Georgia wore the red helmet, red jersey and silver pants, and won 22-19 in overtime. Both looks are visible in ESPN's game highlights. This year Georgia holds the home designation, and the split is the same. Each team's record in every look is in [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026).
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-white.jpg" alt="Texas white jersey, expected for the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/georgia-bulldogs-red.jpg" alt="Georgia red jersey, expected for the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Georgia · Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-white.jpg" alt="Texas white jersey, worn in the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/georgia-bulldogs-red.jpg" alt="Georgia red jersey, worn in the 2026 SEC Championship Game" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Georgia · Worn</figcaption></figure></div>
 
 ## Big Ten Championship Game: Indiana Vs. UCLA
 
@@ -205,7 +220,7 @@ Dates, kickoff times, TV networks and sites are from ESPN's championship week sc
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"One last ride in turquoise," December 2, via <a href="https://x.com/UNMLoboFB" target="_blank" rel="noopener">@UNMLoboFB</a></p>
 
-**New Mexico: turquoise, with the white Lobos script helmet (Confirmed).** We had cherry red; New Mexico posted "One last ride in turquoise" on Wednesday, December 2, with a video that ends on the **white helmet with the red Lobos script**. The pants are not shown.
+**New Mexico: turquoise, with the white Lobos script helmet (Confirmed).** We had cherry red; New Mexico posted "One last ride in turquoise" on Wednesday, December 2, with a video that ends on the **white helmet with the red Lobos script**. The pants are not shown in the post; in the game New Mexico wore **white pants**, from the Albuquerque Journal's game photos. New Mexico won 30-27. [New Mexico vs. North Dakota State uniforms](/stories/new-mexico-vs-north-dakota-state-mountain-west-championship-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NDSUfootball/status/2128247334974660740"></a></blockquote>
@@ -258,11 +273,11 @@ Friday, December 4 and Saturday, December 5. Conference USA, the Sun Belt, the B
 
 **What is Georgia wearing in the 2026 SEC Championship Game?**
 
-Red is expected: the red helmet, red jersey and silver pants. ESPN's listing has Georgia as the designated home team in Atlanta. In the 2024 title game against Texas, Georgia wore the same red helmet, red jersey and silver pants and won 22-19 in overtime.
+Red: the red helmet, red jersey and silver pants, confirmed from ESPN's in-game highlights. ESPN's listing has Georgia as the designated home team in Atlanta. In the 2024 title game against Texas, Georgia wore the same red helmet, red jersey and silver pants and won 22-19 in overtime.
 
 **What is Texas wearing in the SEC Championship Game?**
 
-The icy whites are expected: white helmet, white jersey, white pants. Texas wore all white in the 2024 SEC Championship Game against Georgia even though it was the designated home team that year.
+The icy whites: white helmet, white jersey, white pants, confirmed from ESPN's in-game highlights. Texas wore all white in the 2024 SEC Championship Game against Georgia even though it was the designated home team that year.
 
 **What is Utah wearing in the Big 12 Championship Game?**
 
@@ -294,7 +309,11 @@ North Texas at UTSA on Saturday, December 5, 8 p.m. Eastern on ABC at the Alamod
 
 ## More For Championship Week
 
+- **SEC title game:** [Georgia vs. Texas uniforms, and each team's record in every look](/stories/georgia-vs-texas-sec-championship-uniforms-2026).
+- **Big Ten title game:** [Indiana vs. UCLA uniforms, and each team's record in every look](/stories/indiana-vs-ucla-big-ten-championship-uniforms-2026).
+- **ACC title game:** [Wake Forest vs. Miami, all black beats all white](/stories/wake-forest-vs-miami-acc-championship-uniforms-2026).
 - **Big 12 title game:** [Utah vs. Texas Tech uniforms, and each team's record in every look](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
+- **What comes next:** [College Football Playoff uniforms 2026-27](/stories/college-football-playoff-uniforms-2026-27) and [bowl game uniforms 2026-27](/stories/bowl-game-uniforms-2026-27).
 - **Pac-12 title game:** [Boise State vs. San Diego State uniforms, all blue on the blue turf again](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026).
 - **Rivalry Week:** [College Football Rivalry Week Uniforms 2026](/stories/college-football-rivalry-week-uniforms-2026), with every final and what was worn.
 - **The playoff contenders, ranked by uniform:** [The College Football Playoff Top 12, Ranked By Uniform (Plus Boise State)](/stories/college-football-playoff-top-12-uniforms-ranked-2026).

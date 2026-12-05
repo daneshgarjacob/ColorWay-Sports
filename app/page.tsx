@@ -53,10 +53,15 @@ const FRESH_DAYS = 2;
 // this list, one per day. Only HD professional team/league photos belong here
 // (10/5 rule), so check the cover before adding a slug, and drop stories once
 // they go stale.
+// 12/5: refreshed (Week 10 and CFB Week 11 were past). Every slug here has a
+// team-photo cover. Sunday 12/6 is pinned to the NFL Week 13 guide by its
+// homepageHero; on unpinned days the lead rotates through these.
 const HERO_ROTATION = [
+  "nfl-week-13-uniforms-2026",
   "nhl-hometown-remix-jerseys-ranked",
-  "nfl-week-10-uniforms-2026",
-  "college-football-week-11-uniforms-2026",
+  "knicks-specter-edition-jersey-2026-27",
+  "college-football-conference-championship-uniforms-2026",
+  "florida-basketball-throwback-uniforms-2026",
 ];
 
 export default async function Home() {

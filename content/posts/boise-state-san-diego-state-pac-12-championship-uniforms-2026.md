@@ -75,11 +75,13 @@ San Diego State went 6-6 in the regular season, then lost the title game 28-17. 
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Glyphs helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at UCLA, lost 28-10</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Red helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Toledo, lost 41-16; at Colorado State, lost 56-49</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Scarlet helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Oregon State, lost 66-14</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black jersey, black pants (helmet not logged)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Fresno State 26-23, Washington State 26-20</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Red helmet, white jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Washington State, lost 20-14 (flex game)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All red (red helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Boise State, lost 28-17 (Pac-12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Age of the Jaguar (black Ocelotl helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">James Madison, lost 26-13</td></tr>
 </tbody></table></div>
 
-Four games are not in the table because we have not confirmed the uniform: wins over Fresno State (26-23), Washington State (26-20) and Utah State (30-13) at home, and the 20-14 loss at Washington State in the flex game. Of the logged games, **San Diego State is 1-4 in the white jersey** and 0-1 in all red, and the one win is the only time it paired white with red pants. At home in black it is 2-0.
+The one game not in the table is the 30-13 home win over Utah State, which we have not confirmed. Fresno State, the Halloween game against Washington State and the flex game at Washington State are now logged from the broadcast. Of the logged games, **San Diego State is 1-5 in the white jersey** and 0-1 in all red, and the one win is the only time it paired white with red pants. At home in a black jersey it is 4-0. Why it went red for the title game: [San Diego State's all red on the blue turf](/stories/why-did-san-diego-state-wear-red-at-boise-state-2026).
 
 ## The Rematch, In Uniforms
 
@@ -101,7 +103,7 @@ All red: a red helmet, a red jersey with black numbers and red pants, confirmed 
 
 **What is San Diego State's record in white jerseys in 2026?**
 
-1-4 in the games we have logged. The only win was at Boise State on November 21, the only time San Diego State wore the white jersey with red pants.
+1-5 in the games we have logged. The only win was at Boise State on November 21, the only time San Diego State wore the white jersey with red pants.
 
 **When was the 2026 Pac-12 Championship Game?**
 
