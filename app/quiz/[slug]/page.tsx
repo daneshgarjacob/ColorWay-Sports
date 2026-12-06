@@ -4,9 +4,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MvSlot from "@/components/MvSlot";
-import QuizQuestion from "@/components/quiz/QuizQuestion";
-import QuizScore from "@/components/quiz/QuizScore";
-import styles from "@/components/quiz/quiz.module.css";
+import QuizBody from "@/components/quiz/QuizBody";
 import { getAllQuizzes, getQuiz, nextQuiz, QUIZ_TYPE_COPY } from "@/lib/quiz";
 
 const SITE = "https://www.colorwaysports.com";
@@ -40,15 +38,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-// Ad slots go after these questions (between sections, server markup only).
-const AD_AFTER = new Set([2, 4, 6]);
-
 export default async function QuizPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const quiz = getQuiz(slug);
   if (!quiz) notFound();
   const next = nextQuiz(slug);
-  const total = quiz.items.length;
   const url = `${SITE}/quiz/${slug}`;
   const copy = QUIZ_TYPE_COPY[quiz.type];
   const noun = copy.noun.toLowerCase();
@@ -67,7 +61,7 @@ export default async function QuizPage({ params }: { params: Promise<{ slug: str
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Header />
       <main className="bg-white pb-20">
-        <div className="max-w-[720px] mx-auto px-5" data-quiz={quiz.slug}>
+        <div className="max-w-[720px] mx-auto px-5">
           <nav className="pt-8">
             <Link
               prefetch={false}
@@ -80,7 +74,7 @@ export default async function QuizPage({ params }: { params: Promise<{ slug: str
 
           <header className="pt-5 pb-8">
             <p className="m-0 font-display text-[14px] font-extrabold tracking-[0.16em] uppercase text-orange">
-              {quiz.leagueName} {copy.noun} Quiz · Hard Mode
+              {quiz.leagueName} {copy.noun} Quiz{quiz.type === "oldlogo" ? " · Retired Logos" : " · Hard Mode"}
             </p>
             <h1 className="mt-3 mb-0 font-display font-black text-[34px] sm:text-[46px] leading-[1.04] tracking-[-0.03em] text-blue-dark">
               {quiz.headline}
@@ -92,51 +86,7 @@ export default async function QuizPage({ params }: { params: Promise<{ slug: str
             ))}
           </header>
 
-          {quiz.items.map((item, i) => (
-            <div key={item.n}>
-              <QuizQuestion
-                slug={quiz.slug}
-                index={i}
-                total={total}
-                leagueName={quiz.leagueName}
-                pieceSrc={item.pieceSrc}
-                hint={item.hint}
-                question={copy.question}
-                noun={noun}
-              >
-                <div className={styles.pair}>
-                  <div className={styles.mini}>
-                    {/* eslint-disable-next-line @next/next/no-img-element -- public/ is served raw by design */}
-                    <img src={item.pieceSrc} alt="" width={92} height={92} loading="lazy" />
-                  </div>
-                  <span className={styles.arrow} aria-hidden>
-                    →
-                  </span>
-                  <div className={styles.full}>
-                    {/* eslint-disable-next-line @next/next/no-img-element -- public/ is served raw by design */}
-                    <img src={item.logoSrc} alt={`${item.team} ${noun}`} width={220} height={220} loading="lazy" />
-                  </div>
-                </div>
-                <p className={styles.team}>{item.team}</p>
-                <p className={styles.piece}>
-                  <strong>The piece:</strong> {item.piece}
-                </p>
-                <p className={styles.fact}>{item.fact}</p>
-                <ul className={styles.links}>
-                  {item.links.map((l) => (
-                    <li key={l.href}>
-                      <Link prefetch={false} href={l.href}>
-                        {l.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </QuizQuestion>
-              {AD_AFTER.has(item.n) && item.n < total && <MvSlot className="my-6" />}
-            </div>
-          ))}
-
-          <QuizScore slug={quiz.slug} total={total} leagueName={quiz.leagueName} url={url} noun={noun} />
+          <QuizBody quiz={quiz} url={url} />
 
           <section className="mt-12">
             <p className="m-0 font-display text-[14px] font-extrabold tracking-[0.16em] uppercase text-orange">Next Quiz</p>
@@ -151,7 +101,7 @@ export default async function QuizPage({ params }: { params: Promise<{ slug: str
               )}
               <span>
                 <span className="block font-display font-black text-[24px] leading-tight text-blue-dark">{next.title}</span>
-                <span className="block mt-1 text-[16px] text-[#555]">8 more pieces. Same rules.</span>
+                <span className="block mt-1 text-[16px] text-[#555]">{next.items.length} more pieces. Same rules.</span>
               </span>
             </Link>
           </section>
@@ -191,6 +141,12 @@ export default async function QuizPage({ params }: { params: Promise<{ slug: str
                   jersey. We stay away from numbers, wordmarks, logo patches and the maker&apos;s mark, so what is left is
                   a real trim detail: a sleeve stripe, a collar or a shoulder panel in that team&apos;s colors. The answer
                   shows the whole jersey.
+                </>
+              ) : quiz.type === "oldlogo" ? (
+                <>
+                  Each piece is cut from a retired primary logo of a team that still plays today, sometimes from its
+                  years in another city or under another name. Tap a team for each piece; the answer shows the whole
+                  old logo and the years the team used it.
                 </>
               ) : (
                 <>

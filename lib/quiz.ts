@@ -31,8 +31,12 @@ import nhlJersey2 from "@/content/data/quizzes/nhl-jersey-quiz-hard-2.json";
 // nhl, mlb back to RAW below to publish them (pages, hub cards, next-quiz
 // chain and sitemap all follow RAW).
 import nhl from "@/content/data/quizzes/nhl-logo-quiz-hard.json"; // re-enabled 11/17 after the TikTok post
+// TikTok landing (12/5): the 11/15 NFL old-logo TikTok and the 11/21 college
+// football hard TikTok as site quizzes (pieces cut from those social folders).
+import nflOld from "@/content/data/quizzes/nfl-old-logo-quiz.json";
+import cfb from "@/content/data/quizzes/college-football-logo-quiz-hard.json";
 // import mlb from "@/content/data/quizzes/mlb-logo-quiz-hard.json";
-import { teamSlug, LEAGUE_LOGOS } from "@/lib/teamLogos";
+import { teamSlug, LEAGUE_LOGOS, TEAM_LOGOS } from "@/lib/teamLogos";
 import { buildTeamQuickLinks } from "@/lib/teamQuickLinks";
 
 // Logo quizzes (site plan 11/16, item #3): the TikTok logo-piece quizzes as
@@ -92,6 +96,9 @@ export interface QuizItem extends QuizItemData {
   logoSrc: string;
   /** Uniform schedule post, all team stories, plus the item's own story if set. */
   links: QuizLink[];
+  /** Four team names to tap, the right one among them (fixed per question, so
+   *  the server and client markup always match). */
+  choices: string[];
 }
 
 export interface Quiz extends Omit<QuizData, "items" | "type"> {
@@ -131,10 +138,11 @@ const RAW: QuizData[] = [
   nba, nba2, nba3, nba4,
   nhl, nhl2, nhl3, nhl4,
   mlb2, mlb3, mlb4,
-  sec, bigTen,
+  cfb, sec, bigTen,
   nflJersey, nflJersey2, nflJersey3,
   nbaJersey, nbaJersey2,
   nhlJersey, nhlJersey2,
+  nflOld,
 ] as QuizData[];
 
 /** Hub sections by type, in order. Inside "logo", quizzes are grouped by league (QUIZ_GROUPS). */
@@ -146,7 +154,7 @@ export const QUIZ_GROUPS: { title: string; leagueNames: string[] }[] = [
   { title: "NBA", leagueNames: ["NBA"] },
   { title: "NHL", leagueNames: ["NHL"] },
   { title: "MLB", leagueNames: ["MLB"] },
-  { title: "College Football", leagueNames: ["SEC", "Big Ten", "ACC", "Big 12"] },
+  { title: "College Football", leagueNames: ["College Football", "SEC", "Big Ten", "ACC", "Big 12"] },
 ];
 
 export const QUIZ_SIZE = 8;
@@ -166,7 +174,47 @@ function teamLinks(item: QuizItemData): QuizLink[] {
   return links;
 }
 
+// Small seeded shuffle: the wrong answers are random-looking but fixed for each
+// question, so every render (server, client, rebuild) shows the same four.
+function seeded(seed: string) {
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619);
+  return () => {
+    h = Math.imul(h ^ (h >>> 15), 2246822507);
+    h = Math.imul(h ^ (h >>> 13), 3266489909);
+    h ^= h >>> 16;
+    return (h >>> 0) / 4294967296;
+  };
+}
+
+function shuffle<T>(list: T[], rand: () => number): T[] {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Wrong-answer pool: every club in the league (pro leagues), or every school
+ *  in any college quiz (well-known names, so the choices stay fair). */
+function choicePool(q: QuizData): string[] {
+  if (["nfl", "nba", "nhl", "mlb"].includes(q.league)) {
+    return Object.entries(TEAM_LOGOS)
+      .filter(([, src]) => src.startsWith(`/logos/teams/${q.league}-`))
+      .map(([name]) => name);
+  }
+  return [...new Set(RAW.filter((r) => r.league === q.league).flatMap((r) => r.items.map((i) => i.team)))];
+}
+
+function choicesFor(q: QuizData, item: QuizItemData, n: number, pool: string[]): string[] {
+  const rand = seeded(`${q.slug}:${n}`);
+  const wrong = shuffle(pool.filter((t) => t !== item.team), rand).slice(0, 3);
+  return shuffle([item.team, ...wrong], rand);
+}
+
 function hydrate(q: QuizData): Quiz {
+  const pool = choicePool(q);
   return {
     ...q,
     type: q.type ?? "logo",
@@ -177,6 +225,7 @@ function hydrate(q: QuizData): Quiz {
       pieceSrc: `/quiz/${q.slug}/q${i + 1}.webp`,
       logoSrc: `/quiz/${q.slug}/a${i + 1}.webp`,
       links: teamLinks(item),
+      choices: choicesFor(q, item, i + 1, pool),
     })),
   };
 }
@@ -195,8 +244,82 @@ export function getQuiz(slug: string): Quiz | undefined {
   return raw ? hydrate(raw) : undefined;
 }
 
+// TikTok landing (12/5). Captions send people to /quiz, so the page opens on
+// a playable quiz that matches what they just watched. Change LANDING_QUIZ to
+// the slug of the latest TikTok quiz that is also live on the site.
+export const LANDING_QUIZ = "nfl-logo-quiz-hard";
+
+/** The quizzes that match our best TikToks, played in this order ("Play the
+ *  next one" runs through them first, then on through the rest of RAW). */
+export const FEATURED_QUIZZES = [
+  { slug: "nfl-logo-quiz-hard", short: "NFL Hard" },
+  { slug: "nfl-old-logo-quiz", short: "NFL Old Logos" },
+  { slug: "nhl-logo-quiz-hard", short: "NHL Hard" },
+  { slug: "college-football-logo-quiz-hard", short: "College Football" },
+];
+
 /** The quiz after this one, wrapping around, so every page ends on another quiz. */
 export function nextQuiz(slug: string): Quiz {
+  const f = FEATURED_QUIZZES.findIndex((x) => x.slug === slug);
+  if (f >= 0 && f < FEATURED_QUIZZES.length - 1) return getQuiz(FEATURED_QUIZZES[f + 1].slug)!;
+  // After the last featured quiz, pick up the regular chain where it left off.
   const i = RAW.findIndex((q) => q.slug === slug);
-  return hydrate(RAW[(i + 1) % RAW.length]);
+  let next = RAW[(i + 1) % RAW.length];
+  if (f >= 0 || FEATURED_QUIZZES.some((x) => x.slug === next.slug)) {
+    // Skip featured quizzes in the regular chain so a reader never loops
+    // straight back into one they just played.
+    for (let k = 1; k <= RAW.length; k++) {
+      const cand = RAW[(i + k) % RAW.length];
+      if (!FEATURED_QUIZZES.some((x) => x.slug === cand.slug)) {
+        next = cand;
+        break;
+      }
+    }
+  }
+  return hydrate(next);
 }
+
+/** The best "keep reading" hub for each league, for the end-of-quiz screen.
+ *  Dated on purpose: update the NFL line each week with the new week guide. */
+const LEAGUE_HUB: Record<string, QuizLink> = {
+  nfl: { label: "NFL Week 13 Uniforms: What Every Team Is Wearing", href: "/stories/nfl-week-13-uniforms-2026" },
+  nhl: { label: "NHL Hometown Remix Jerseys: All 32, With Debut Dates", href: "/stories/nhl-hometown-remix-2026-27" },
+  nba: { label: "NBA Uniform Tracker: What Every Team Wore", href: "/nba-tracker" },
+  mlb: { label: "MLB Uniform Tracker: What Every Team Wore", href: "/mlb-tracker" },
+  college: { label: "College Football Playoff Uniforms 2026-27", href: "/stories/college-football-playoff-uniforms-2026-27" },
+};
+
+export interface QuizEndLinks {
+  story: QuizLink;
+  hub: QuizLink;
+}
+
+/** The two site links on the end screen (the third is the next quiz): a team
+ *  story from the quiz (its own "why" story, else a uniform schedule page),
+ *  and the league hub. */
+export function endLinks(quiz: Quiz): QuizEndLinks {
+  const withStory = quiz.items.find((i) => i.story);
+  let story: QuizLink | undefined = withStory ? { label: withStory.links[0].label, href: withStory.story! } : undefined;
+  if (!story) {
+    for (const item of quiz.items) {
+      const s = item.links.find((l) => l.href.startsWith("/stories/") && /schedule/i.test(l.label));
+      if (s) {
+        story = s;
+        break;
+      }
+    }
+  }
+  story ??= quiz.readMore[0];
+  const hub = LEAGUE_HUB[quiz.league] ?? quiz.readMore[1] ?? quiz.readMore[0];
+  return { story, hub };
+}
+
+/** The site stories behind our most-watched "why" TikToks (12/5). */
+export const TIKTOK_STORY_SLUGS = [
+  "eagles-kelly-green-games-2026",
+  "why-do-the-lions-wear-1934-throwbacks-on-thanksgiving",
+  "what-is-the-nfl-rivalries-uniform-program",
+  "why-notre-dame-helmets-are-real-gold",
+  "why-bears-wear-gsh-on-sleeves",
+  "why-yankees-have-no-names-on-jerseys",
+];

@@ -1,8 +1,20 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import styles from "./quiz.module.css";
-import { setMark, useHydrated, useMarks } from "./quizStore";
+import { setPick, useHydrated, useMarks } from "./quizStore";
+
+export interface ScoreLink {
+  label: string;
+  href: string;
+}
+
+export interface ScoreNext {
+  href: string;
+  title: string;
+  pieceSrc: string;
+}
 
 // The tally at the bottom of a quiz page, plus the share line. Server render
 // (and JavaScript off) shows the instructions only; the score fills in as the
@@ -12,7 +24,7 @@ function verdict(got: number, total: number): string {
   if (got === total) return "Perfect score.";
   if (got >= total - 2) return "Strong score for hard mode.";
   if (got >= total / 2) return "Respectable for hard mode.";
-  return "Hard mode is hard. Try the next quiz below.";
+  return "Hard mode is hard. The next one might suit you better.";
 }
 
 export default function QuizScore({
@@ -21,6 +33,9 @@ export default function QuizScore({
   leagueName,
   url,
   noun = "logo",
+  next,
+  story,
+  hub,
 }: {
   slug: string;
   total: number;
@@ -28,6 +43,12 @@ export default function QuizScore({
   url: string;
   /** Lower-case quiz subject: "logo", "jersey", "old logo". */
   noun?: string;
+  /** The quiz after this one: the big "Play The Next One" button. */
+  next?: ScoreNext;
+  /** A team story from this quiz ("why" story or uniform schedule). */
+  story?: ScoreLink;
+  /** The league hub (this week's guide). */
+  hub?: ScoreLink;
 }) {
   const hydrated = useHydrated();
   const marks = useMarks(slug);
@@ -36,7 +57,7 @@ export default function QuizScore({
   const answered = marks.filter(Boolean).length;
   const got = marks.filter((m) => m === "got").length;
   const done = answered === total;
-  const line = `I got ${got}/${total} on the ColorWay hard ${leagueName} ${noun} quiz. Can you beat it?`;
+  const line = `I got ${got}/${total} on the ColorWay ${noun === "old logo" ? "" : "hard "}${leagueName} ${noun} quiz. Can you beat it?`;
 
   async function share() {
     const text = `${line} ${url}`;
@@ -55,13 +76,21 @@ export default function QuizScore({
   }
 
   function reset() {
-    for (let i = 0; i < total; i++) setMark(slug, i, undefined);
+    for (let i = 0; i < total; i++) setPick(slug, i, undefined);
     document.querySelectorAll<HTMLDetailsElement>(`[data-quiz="${slug}"] details`).forEach((d) => (d.open = false));
     setShared("");
     document.getElementById("q1")?.scrollIntoView({ behavior: "smooth" });
   }
 
+  const endCards = [
+    // The next quiz is the big button on the card itself; these are the two
+    // ways into the rest of the site.
+    story && { kicker: "Read Next", ...story },
+    hub && { kicker: "This Week", ...hub },
+  ].filter(Boolean) as { kicker: string; label: string; href: string }[];
+
   return (
+    <>
     <div id="score" className={styles.score}>
       <p className={styles.scoreKicker}>Your Score</p>
       {hydrated ? (
@@ -83,6 +112,19 @@ export default function QuizScore({
           {done ? (
             <>
               <p className={styles.scoreLine}>{verdict(got, total)}</p>
+              {next && (
+                <Link prefetch={false} href={next.href} className={styles.playNext}>
+                  {/* eslint-disable-next-line @next/next/no-img-element -- public/ is served raw by design */}
+                  <img src={next.pieceSrc} alt="" width={56} height={56} />
+                  <span>
+                    <span className={styles.playNextKicker}>Play The Next One</span>
+                    <span className={styles.playNextTitle}>{next.title}</span>
+                  </span>
+                  <span className={styles.playNextArrow} aria-hidden>
+                    →
+                  </span>
+                </Link>
+              )}
               <p className={styles.share}>{line}</p>
               <div className={styles.scoreBtns}>
                 <button type="button" className={styles.scoreBtn} onClick={share}>
@@ -101,8 +143,8 @@ export default function QuizScore({
           ) : (
             <p className={styles.scoreLine}>
               {answered === 0
-                ? `Reveal each answer and tap Got It or Missed It. Your score and share line show up here after all ${total}.`
-                : `${answered} of ${total} marked. Keep going.`}
+                ? `Tap a team on each question. Your score and share line show up here after all ${total}.`
+                : `${answered} of ${total} answered. Keep going.`}
             </p>
           )}
         </>
@@ -112,5 +154,19 @@ export default function QuizScore({
         </p>
       )}
     </div>
+    {hydrated && done && endCards.length > 0 && (
+      <nav className={styles.endCards} aria-label="Keep going">
+        {endCards.map((c) => (
+          <Link key={c.href} prefetch={false} href={c.href} className={styles.endCard}>
+            <span className={styles.endKicker}>{c.kicker}</span>
+            <span className={styles.endLabel}>{c.label}</span>
+            <span className={styles.endGo} aria-hidden>
+              →
+            </span>
+          </Link>
+        ))}
+      </nav>
+    )}
+    </>
   );
 }

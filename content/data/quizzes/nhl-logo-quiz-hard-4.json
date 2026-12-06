@@ -7,7 +7,7 @@
   "description": "A hard NHL logo quiz: eight tiny pieces of NHL team logos, about 2% of each logo. Guess the team, tap to reveal the answer, keep score and share your result.",
   "intro": [
     "Every piece below is a small square cut from a current NHL team logo, about one fiftieth of the whole mark. No full letters, no team names, no giveaways. Each piece still holds one real detail, a color pair, a curve or an edge that belongs to only one team.",
-    "Make your guess, then tap Show The Answer. Be honest and mark whether you got it, and your score adds up at the bottom."
+    "Tap the team you think it is. You find out right away, the answer shows up with the full picture, and your score adds up at the bottom."
   ],
   "source": "quiz-logos/nhl",
   "published": "2026-11-16",

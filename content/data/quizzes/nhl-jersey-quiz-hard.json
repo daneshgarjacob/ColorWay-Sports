@@ -8,7 +8,7 @@
   "description": "A hard NHL jersey quiz: eight tiny squares cut from current NHL home sweaters, no numbers, no crests, no shoulder patches. Just a sleeve stripe or a hem. Guess the team, reveal the answer, keep score.",
   "intro": [
     "Every piece below is a small square cut from a current NHL home sweater, about one fiftieth of the whole picture. No numbers, no crests, no shoulder patches. What is left is the stuff fans stop noticing: the stripes on a sleeve, the bands at the hem.",
-    "Make your guess, then tap Show The Answer. Be honest and mark whether you got it, and your score adds up at the bottom."
+    "Tap the team you think it is. You find out right away, the answer shows up with the full picture, and your score adds up at the bottom."
   ],
   "source": "public/images/posts/nhl-daily-tracker",
   "published": "2026-11-16",

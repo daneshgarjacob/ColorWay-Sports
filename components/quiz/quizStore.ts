@@ -9,6 +9,8 @@ import { useSyncExternalStore } from "react";
 export type Mark = "got" | "missed";
 
 const marks = new Map<string, (Mark | undefined)[]>();
+// The team the reader tapped on each question (tap-to-answer, 12/5).
+const picks = new Map<string, (string | undefined)[]>();
 const listeners = new Set<() => void>();
 const EMPTY: (Mark | undefined)[] = [];
 
@@ -26,6 +28,24 @@ export function setMark(slug: string, index: number, mark: Mark | undefined) {
   next[index] = mark;
   marks.set(slug, next);
   emit();
+}
+
+/** Record a tapped answer and score it in one go. */
+export function setPick(slug: string, index: number, pick: string | undefined, correct?: boolean) {
+  const next = [...(picks.get(slug) ?? [])];
+  next[index] = pick;
+  picks.set(slug, next);
+  setMark(slug, index, pick === undefined ? undefined : correct ? "got" : "missed");
+}
+
+const EMPTY_PICKS: (string | undefined)[] = [];
+
+export function usePicks(slug: string): (string | undefined)[] {
+  return useSyncExternalStore(
+    subscribe,
+    () => picks.get(slug) ?? EMPTY_PICKS,
+    () => EMPTY_PICKS,
+  );
 }
 
 export function useMarks(slug: string): (Mark | undefined)[] {

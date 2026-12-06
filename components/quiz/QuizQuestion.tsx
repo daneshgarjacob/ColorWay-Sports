@@ -2,12 +2,23 @@
 
 import type { ReactNode } from "react";
 import styles from "./quiz.module.css";
-import { setMark, useHydrated, useMarks } from "./quizStore";
+import { setPick, useHydrated, useMarks, usePicks } from "./quizStore";
 
-// One quiz question. The whole thing is server-rendered: the piece, the hint
-// and a native <details> holding the answer (passed in as children from the
-// server page), so the quiz works with JavaScript off. JavaScript only adds the
-// "Did you get it?" buttons that feed the score at the bottom.
+// One quiz question. Tap-to-answer (12/5, the TikTok landing): four team
+// buttons, instant right or wrong, then the answer (the full logo, what the
+// piece was, a fact and team links, passed in as server-rendered children).
+//
+// Server render and JavaScript off: no buttons, just the piece and a native
+// <details> holding the answer, so the quiz still works and search engines
+// still see every answer. The questions are separate client islands (ad slots
+// sit between them in the server markup); they share quizStore for the score.
+
+function scrollToId(id: string) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  el.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+}
 
 export default function QuizQuestion({
   slug,
@@ -18,6 +29,8 @@ export default function QuizQuestion({
   hint,
   question = "Whose Logo Is This?",
   noun = "logo",
+  answer,
+  choices,
   children,
 }: {
   slug: string;
@@ -30,12 +43,20 @@ export default function QuizQuestion({
   question?: string;
   /** Lower-case thing the piece is cut from, for the alt text. */
   noun?: string;
+  /** The right team. */
+  answer: string;
+  /** Four teams to tap, the right one among them. */
+  choices: string[];
   children: ReactNode;
 }) {
   const hydrated = useHydrated();
   const mark = useMarks(slug)[index];
+  const pick = usePicks(slug)[index];
   const n = index + 1;
   const last = n === total;
+  const picked = pick !== undefined;
+
+  const lensState = !picked ? "" : mark === "got" ? styles.lensGot : styles.lensMissed;
 
   return (
     <section id={`q${n}`} className={styles.question} aria-labelledby={`q${n}-title`}>
@@ -45,7 +66,7 @@ export default function QuizQuestion({
         </p>
         {mark && (
           <span key={mark} className={`${styles.qBadge} ${mark === "got" ? styles.qBadgeGot : styles.qBadgeMissed}`}>
-            {mark === "got" ? "Got It" : "Missed"}
+            {mark === "got" ? "Correct" : "Missed"}
           </span>
         )}
       </div>
@@ -53,7 +74,7 @@ export default function QuizQuestion({
         {question}
       </h2>
 
-      <div className={styles.lens}>
+      <div className={`${styles.lens} ${lensState}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- public/ is served raw by design (AGENTS.md) */}
         <img
           src={pieceSrc}
@@ -66,38 +87,64 @@ export default function QuizQuestion({
       </div>
       {hint && <p className={styles.hint}>{hint}</p>}
 
-      <details className={styles.details}>
-        <summary className={styles.summary}>Show The Answer</summary>
-        <div className={styles.answer}>{children}</div>
+      {hydrated ? (
+        <>
+          <div className={styles.choices} role="group" aria-label={`Answers for question ${n}`}>
+            {choices.map((c) => {
+              const isAnswer = c === answer;
+              const state = !picked
+                ? ""
+                : isAnswer
+                  ? styles.choiceRight
+                  : c === pick
+                    ? styles.choiceWrong
+                    : styles.choiceDim;
+              return (
+                <button
+                  key={c}
+                  type="button"
+                  className={`${styles.choice} ${state}`}
+                  disabled={picked}
+                  aria-pressed={c === pick}
+                  onClick={() => setPick(slug, index, c, isAnswer)}
+                >
+                  <span>{c}</span>
+                  {picked && (isAnswer || c === pick) && (
+                    <span className={styles.choiceIcon} aria-hidden>
+                      {isAnswer ? "✓" : "✕"}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+          <p className={styles.verdictLine} aria-live="polite">
+            {!picked ? "" : mark === "got" ? "Correct. Nice eye." : `Not quite. It's the ${answer}.`}
+          </p>
 
-        {hydrated && (
-          <div className={styles.mark}>
-            <p className={styles.markQ}>Did You Get It?</p>
-            <div className={styles.markRow}>
+          {picked && (
+            <div className={styles.answer}>
+              {children}
               <button
                 type="button"
-                className={`${styles.btn} ${mark === "got" ? styles.btnOn : ""}`}
-                aria-pressed={mark === "got"}
-                onClick={() => setMark(slug, index, "got")}
+                className={styles.nextBtn}
+                onClick={() => scrollToId(last ? "score" : `q${n + 1}`)}
               >
-                Got It
-              </button>
-              <button
-                type="button"
-                className={`${styles.btn} ${mark === "missed" ? styles.btnOn : ""}`}
-                aria-pressed={mark === "missed"}
-                onClick={() => setMark(slug, index, "missed")}
-              >
-                Missed It
+                {last ? "See Your Score" : `Next: Question ${n + 1}`}
+                <span aria-hidden> ↓</span>
               </button>
             </div>
-          </div>
-        )}
-
-        <a className={styles.next} href={last ? "#score" : `#q${n + 1}`}>
-          {last ? "See Your Score ↓" : `Next: Question ${n + 1} ↓`}
-        </a>
-      </details>
+          )}
+        </>
+      ) : (
+        <details className={styles.details}>
+          <summary className={styles.summary}>Show The Answer</summary>
+          <div className={styles.answer}>{children}</div>
+          <a className={styles.next} href={last ? "#score" : `#q${n + 1}`}>
+            {last ? "See Your Score ↓" : `Next: Question ${n + 1} ↓`}
+          </a>
+        </details>
+      )}
     </section>
   );
 }

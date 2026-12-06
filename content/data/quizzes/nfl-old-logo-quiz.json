@@ -1,0 +1,83 @@
+{
+  "slug": "nfl-old-logo-quiz",
+  "type": "oldlogo",
+  "league": "nfl",
+  "leagueName": "NFL",
+  "title": "NFL Old Logo Quiz",
+  "headline": "Can You Name The NFL Team From A Piece Of Its Old Logo?",
+  "description": "An NFL old logo quiz: eight pieces of retired NFL logos, from Pat Patriot to the Dallas Texans. Tap the team, see the full old logo, keep score and share your result.",
+  "intro": [
+    "Every piece below comes from a logo a current NFL team no longer uses: Pat Patriot, the oil derrick, the 1975 Giants and more. Some of these teams have changed cities or names since.",
+    "Tap the team you think it is. You find out right away, and the full old logo shows up with the answer."
+  ],
+  "source": "2026-11-15-nfl-old-logo-quiz",
+  "published": "2026-12-05",
+  "readMore": [
+    { "label": "The NFL Logos That Have Gone Longest Without Changing", "href": "/stories/nfl-logo-longest-without-changing" },
+    { "label": "The Worst NFL Logos Ever, Ranked", "href": "/stories/worst-nfl-logos-ever-ranked" },
+    { "label": "How Every NFL Team Got Its Colors", "href": "/stories/how-every-nfl-team-got-its-colors" },
+    { "label": "Hidden Details In Sports Logos", "href": "/stories/hidden-details-sports-logos" }
+  ],
+  "items": [
+    {
+      "abbr": "patriots",
+      "team": "New England Patriots",
+      "box": [0.56, 0.48, 0.96, 0.86],
+      "hint": "Retired logos only.",
+      "piece": "Pat Patriot's face and his red sleeve, from the old hiking minuteman.",
+      "fact": "Pat Patriot was the team's logo from 1961 to 1992."
+    },
+    {
+      "abbr": "oilers",
+      "team": "Tennessee Titans",
+      "box": [0.22, 0.30, 0.78, 0.62],
+      "piece": "The middle of the light blue oil derrick.",
+      "fact": "The derrick was the franchise's logo from 1960 to 1998, through the Houston Oilers years and two seasons as the Tennessee Oilers."
+    },
+    {
+      "abbr": "seahawks",
+      "team": "Seattle Seahawks",
+      "box": [0.10, 0.28, 0.46, 1.00],
+      "piece": "The green and blue head of the original Seahawks bird.",
+      "fact": "This was Seattle's first logo, used from the team's first season in 1976 through 2001.",
+      "story": "/stories/seattle-seahawks-logo-and-jersey-history"
+    },
+    {
+      "abbr": "jets",
+      "team": "New York Jets",
+      "box": [0.36, 0.38, 0.60, 1.00],
+      "hint": "Halfway. Keep count.",
+      "piece": "The E and part of the T in the slanted green wordmark.",
+      "fact": "The Jets used this slanted wordmark logo from 1978 to 1997."
+    },
+    {
+      "abbr": "bills",
+      "team": "Buffalo Bills",
+      "box": [0.00, 0.34, 0.34, 0.76],
+      "piece": "The back half of the red standing buffalo.",
+      "fact": "The standing buffalo was the Bills' logo from 1962 to 1973, before the charging buffalo arrived."
+    },
+    {
+      "abbr": "cardinals",
+      "team": "Arizona Cardinals",
+      "box": [0.00, 0.00, 0.40, 0.48],
+      "piece": "The crest feathers on top of the cardinal's head.",
+      "fact": "The old cardinal head was the franchise's logo from 1960 to 2004, in St. Louis and then Arizona."
+    },
+    {
+      "abbr": "giants",
+      "team": "New York Giants",
+      "box": [0.58, 0.48, 1.00, 1.00],
+      "piece": "The bottom corner of the blocky, slanted NY.",
+      "fact": "The Giants used this NY for a single season, 1975."
+    },
+    {
+      "abbr": "texans",
+      "team": "Kansas City Chiefs",
+      "box": [0.00, 0.56, 0.42, 0.98],
+      "hint": "Last one. Think before Kansas City.",
+      "piece": "The cowboy and the red Texas map from the Dallas Texans logo.",
+      "fact": "The Chiefs began as the Dallas Texans and used this logo from 1960 to 1962, then moved to Kansas City in 1963."
+    }
+  ]
+}

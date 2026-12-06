@@ -1,0 +1,84 @@
+{
+  "slug": "college-football-logo-quiz-hard",
+  "league": "college",
+  "leagueName": "College Football",
+  "title": "College Football Logo Quiz: Hard Mode",
+  "headline": "Can You Name The College Football Team From A Tiny Piece Of Its Logo?",
+  "description": "A hard college football logo quiz: eight tiny pieces of the logos of Oklahoma, Georgia, Texas, Michigan and more. Tap the team, see the full logo, keep score and share your result.",
+  "intro": [
+    "Every piece below is a small square cut from a big-name college football logo, about one fiftieth of the whole mark. Each one keeps a real color pair or edge you can only find on that school's logo.",
+    "Tap the team you think it is. You find out right away, and the full logo shows up with the answer."
+  ],
+  "source": "2026-11-21-college-football-logo-quiz-hard",
+  "published": "2026-12-05",
+  "readMore": [
+    { "label": "College Football Playoff Uniforms 2026-27", "href": "/stories/college-football-playoff-uniforms-2026-27" },
+    { "label": "Why Notre Dame Helmets Are Painted With Real Gold", "href": "/stories/why-notre-dame-helmets-are-real-gold" },
+    { "label": "Why Does Michigan's Helmet Have Wings?", "href": "/stories/why-does-michigans-helmet-have-wings" },
+    { "label": "College Football Rivalry Week Uniforms", "href": "/stories/college-football-rivalry-week-uniforms-2026" }
+  ],
+  "items": [
+    {
+      "abbr": "oklahoma",
+      "team": "Oklahoma Sooners",
+      "box": [0.378, 0.713, 0.544, 0.842],
+      "hint": "Hard mode. No freebies.",
+      "piece": "The crimson foot of a letter, with white cut into it.",
+      "fact": "Oklahoma's colors are crimson and cream."
+    },
+    {
+      "abbr": "georgia",
+      "team": "Georgia Bulldogs",
+      "box": [0.797, 0.703, 0.926, 0.902],
+      "piece": "A black and red curve along the edge of the logo.",
+      "fact": "Georgia's colors are red and black."
+    },
+    {
+      "abbr": "usc",
+      "team": "USC Trojans",
+      "box": [0.459, 0.582, 0.651, 0.71],
+      "piece": "Gold trim around the cardinal of the interlocking SC.",
+      "fact": "USC's colors are cardinal and gold."
+    },
+    {
+      "abbr": "texas",
+      "team": "Texas Longhorns",
+      "box": [0.28, 0.223, 0.409, 0.477],
+      "hint": "Halfway. Keep count.",
+      "piece": "The burnt orange underside of the longhorn's head.",
+      "fact": "Texas calls its shade burnt orange."
+    },
+    {
+      "abbr": "lsu",
+      "team": "LSU Tigers",
+      "box": [0.415, 0.184, 0.545, 0.575],
+      "piece": "Gold trim on the purple of one letter.",
+      "fact": "LSU is one of the few college football teams that wears white jerseys at home.",
+      "story": "/stories/why-does-lsu-wear-white-at-home"
+    },
+    {
+      "abbr": "michigan",
+      "team": "Michigan Wolverines",
+      "box": [0.581, 0.655, 0.71, 0.834],
+      "hint": "This one is tough.",
+      "piece": "Maize inside a navy outline, at a corner of the block letter.",
+      "fact": "Michigan's colors are maize and blue, the same two colors on its winged helmet.",
+      "story": "/stories/why-does-michigans-helmet-have-wings"
+    },
+    {
+      "abbr": "alabama",
+      "team": "Alabama Crimson Tide",
+      "box": [0.193, 0.823, 0.322, 0.952],
+      "piece": "Crimson, gray, white and black rings at the edge of the round badge.",
+      "fact": "Alabama's colors are crimson and white."
+    },
+    {
+      "abbr": "tennessee",
+      "team": "Tennessee Volunteers",
+      "box": [0.826, 0.229, 0.954, 0.358],
+      "hint": "Last one. Hardest one.",
+      "piece": "The curved orange corner at the top of the T.",
+      "fact": "Tennessee's orange T is known as the Power T."
+    }
+  ]
+}
