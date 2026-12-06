@@ -3,7 +3,7 @@ title: "Notre Dame Uniform Schedule 2026: Every Jersey and the Date the Irish We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "What Notre Dame wears every game in 2026: the confirmed green jersey date, the Lambeau Field Shamrock Series uniform, and the navy and white sets week by week."
 gradient: "linear-gradient(135deg, #0C2340 0%, #00843D 55%, #C99700 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering when Notre Dame wears green this year, or what they are putting on at Lambeau Field? This is the full Notre Dame 2026 uniform schedule: two confirmed alternate dates, the navy home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 6:** Notre Dame is the **No. 3 seed** in the College Football Playoff, with a bye, and plays the **Iowa-Tennessee winner** in the **Cotton Bowl** on Friday, January 1, at noon Eastern on TNT. The navy home set is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 Notre Dame is a better team than most to build this page around, because unlike almost every program in the country the Irish have **two alternate dates locked in before the season starts**, and one of them is the opener.
 
@@ -55,6 +57,7 @@ Twelve games, seven at home, two neutral sites, and an October 24 bye.
   <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Boston College</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Gold / Navy / Gold</div></div>
   <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs SMU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Gold / Navy / Gold</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Syracuse</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Gold / White / White</div></div>
+  <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 1</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Cotton Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Gold / Navy / Gold</div></div>
 </div>
 
 **Sunday, September 6 vs. Wisconsin**, Lambeau Field, 7:30 p.m. ET on NBC. ✅ **Worn: the Shamrock Series set**, the deep blue Acme Packers tribute with the gold helmet. Notre Dame is the designated home team even though the game is in Green Bay. Wisconsin answered with a special edition of its own, **all red from helmet to pants with silver numbers, logos and lettering**, the silver a nod to the Packers' four Lombardi Trophies and the first time the Badgers have gone red from top to bottom. Two one-off uniforms, both in their own color, blue against red under the Lambeau lights, and Notre Dame won it 41-13. **We grade the matchup an A-.**
@@ -82,6 +85,8 @@ Twelve games, seven at home, two neutral sites, and an October 24 bye.
 **November 21 vs. SMU**, Notre Dame Stadium. Navy expected. First meeting since 1989. ★ **Worn: gold helmet, navy jersey, gold pants**, the standard home set, confirmed from Notre Dame's own game photography. SMU wore all white. **Final: Notre Dame 24, SMU 3.**
 
 **November 28 at Syracuse**, JMA Wireless Dome. White expected. ★ **Worn: gold helmet, white jersey, white pants**, confirmed from ESPN's game highlights, the same all-white body as against Navy, where North Carolina and BYU got the white jersey with gold pants. **Final: Notre Dame 52, Syracuse 17.** Notre Dame finished the regular season 11-1 and is No. 4 in the committee's December 1 ranking; as an independent it has no conference title game.
+
+**January 1, Cotton Bowl, College Football Playoff quarterfinal**, AT&T Stadium, Arlington, Texas, noon Eastern on TNT, against the Iowa-Tennessee winner. Notre Dame is the No. 3 seed with a first-round bye, and the designated home team. Navy expected: **gold helmet, navy jersey, gold pants**, the standard home set, 5-0 this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Lambeau Uniform Is the Best Story of the Opener
 

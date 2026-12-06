@@ -3,7 +3,7 @@ title: "Texas Tech Uniform Schedule 2026: Mahomes Let's Ride Date"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "Texas Tech uniform schedule 2026: what the Red Raiders wear every game, week by week, including the date the Patrick Mahomes Let's Ride jersey hits the field."
 gradient: "linear-gradient(135deg, #CC0000 0%, #1a0505 55%, #000000 130%)"
 coverImage: "/images/posts/texas-tech-uniform-schedule-2026/cover.jpg"
@@ -18,6 +18,8 @@ resurfaceOnUpdate: true
 Wondering what jersey Texas Tech is wearing this week? This is the full Texas Tech 2026 uniform schedule, game by game, and it now includes the date every Red Raiders fan was asking about: **the new Patrick Mahomes "Let's Ride" uniform debuted Friday night, September 18, against No. 23 Houston in Lubbock**, in prime time on FOX, and Texas Tech won 28-26. Most recently the Red Raiders wore a black helmet, a white jersey and black pants in the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost 34-33.
 
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Cover photo via Texas Tech Athletics.</p>
+
+**Update, December 6:** Texas Tech is the **No. 10 seed** in the College Football Playoff and plays at **No. 7 Miami** in the first round on Saturday, December 19, at 7:30 p.m. Eastern on TNT. The white jersey is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 5:** Texas Tech wore the **black helmet, white jersey and black pants** it posted for the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost **34-33** at AT&T Stadium. Utah wore all red, a red helmet, red jersey and red pants.
 
@@ -90,6 +92,7 @@ Twelve games, seven in Lubbock, one bye, and one Mahomes night.
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Baylor</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / White / Black</div></div>
   <div style="background: #000000; color: #ffffff; border: 2px solid #CC0000; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 26</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs TCU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All Black</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Utah (Big 12 title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Black</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Miami (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White Jersey</div></div>
 </div>
 
 **September 5 vs. Abilene Christian**, Lubbock. Season opener at home. ★ Confirmed: **black helmet, red jersey, black pants.** Tech split the difference on the red-or-black question and wore both, the red shirt bracketed by black above and below, which is the sharpest version of this uniform. Abilene Christian went white helmet, white jersey, white pants. Texas Tech won 33-10.
@@ -119,6 +122,8 @@ Twelve games, seven in Lubbock, one bye, and one Mahomes night.
 **November 26 vs. TCU**, Lubbock. Thanksgiving night on ESPN to close the regular season. **Worn: black helmet, black jersey, black pants**, all black, confirmed from ESPN's game highlights. TCU wore all white. **Final: Texas Tech 48, TCU 27.**
 
 **December 4 vs. Utah, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Texas Tech clinched its spot on November 26. Utah is the designated home team in ESPN's listing. **Confirmed December 2: black helmet, white jersey, black pants**, from the team's "The mission is black and white" video and its "Big 12 Championship Threads" photo set, with the Big 12 Championship patch on the jersey. **Worn: black helmet, white jersey, black pants**, as posted, confirmed from ESPN's game highlights. Utah wore all red, a red helmet, red jersey and red pants. **Final: Utah 34, Texas Tech 33.** Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
+
+**December 19 at Miami, College Football Playoff first round**, Hard Rock Stadium, Miami Gardens, 7:30 p.m. Eastern on TNT. Texas Tech is the No. 10 seed. White expected, since Miami wears orange at home: Texas Tech is 4-1 in the white jersey in its road games this season, with red, white and black helmets all used. The winner plays No. 2 Utah in the Fiesta Bowl on December 30. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128301109219340739"></a></blockquote>

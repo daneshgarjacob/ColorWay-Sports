@@ -3,7 +3,7 @@ title: "Iowa Uniform Schedule 2026: Every Jersey and When the Hawkeyes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-06"
 excerpt: "Iowa uniform schedule 2026: every Hawkeyes jersey by game, the black home uniform, white road jersey, the all-black Cy-Hawk alternate, and what Iowa wears this week."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #FFCD00 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jersey with gold pants on the road, under the same black Tigerhawk helmet every week. That is the Iowa football uniform in one sentence, and it covers almost every Saturday. The exceptions in the 2026 games we have logged were the all-black nights: the Cy-Hawk game, where the Hawkeyes beat Iowa State 16-13, and the October 3 loss to Ohio State. This is the full Iowa 2026 uniform schedule: every jersey, every game week by week, and what the Hawkeyes are expected to wear next. We update this page as each combination is confirmed.
+
+**Update, December 6:** Iowa is the **No. 11 seed** in the College Football Playoff and plays at **No. 6 Tennessee** in the first round on Saturday, December 19, at noon Eastern on ABC and ESPN. Iowa closed the regular season with a **31-7** win over Nebraska. The black helmet, white jersey and gold pants are expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, November 21:** Iowa wore the **black helmet, white jersey and gold pants** at Illinois, confirmed from the game broadcast, and won **34-17**. Illinois wore an orange helmet, navy jersey and orange pants.
 
@@ -48,6 +50,7 @@ Iowa runs one of the most stable wardrobes in the Big Ten. The helmet does not c
   <div style="background: #000000; color: #ffffff; border: 2px solid #FFCD00; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Purdue</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Illinois</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Gold</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Nebraska</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Tennessee (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black / White / Gold</div></div>
 </div>
 
 **September 5 vs. Northern Illinois.** ★ Confirmed from the Big Ten Network broadcast: **black helmet, black jersey, gold pants**, the standard Kinnick home look for the opener. Northern Illinois came in wearing white jerseys with black pants. Iowa won 40-0, with 33 of those points in the first half.
@@ -75,6 +78,8 @@ Iowa runs one of the most stable wardrobes in the Big Ten. The helmet does not c
 **November 21 at Illinois.** White expected, at Gies Memorial Stadium in Champaign. **Worn: black helmet, white jersey, gold pants**, confirmed from the game broadcast. Illinois wore an orange helmet, navy jersey and orange pants. **Final: Iowa 34, Illinois 17.**
 
 **November 27 vs. Nebraska (Friday).** Black expected. The Heroes Game on Black Friday, an 11 a.m. Central kickoff on CBS, with Nebraska in white as the visitor.
+
+**December 19 at Tennessee, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Iowa is the No. 11 seed. Road white expected: **black helmet, white jersey, gold pants**, the look Iowa has worn in all five road games this season, going 4-1. Tennessee is expected in orange. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 

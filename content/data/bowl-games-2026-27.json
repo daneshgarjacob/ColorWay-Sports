@@ -10,12 +10,13 @@
     "A game page is noindex and left out of the sitemap until BOTH teams are set (lib/bowlGames.ts isIndexable)."
   ],
   "season": "2026-27",
-  "checked": "2026-12-02",
+  "checked": "2026-12-06",
   "teamsSetDate": "2026-12-06",
   "sources": [
     "https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games",
     "https://collegefootballplayoff.com",
-    "ESPN postseason scoreboard feed (site.api.espn.com, seasontype=3), read 2026-12-02: added the San Juan Bowl and the Arizona Bowl's January 2 date"
+    "ESPN postseason scoreboard feed (site.api.espn.com, seasontype=3), read 2026-12-02: added the San Juan Bowl and the Arizona Bowl's January 2 date",
+    "Selection Day, 2026-12-06: seeds from ESPN's CFP seedings feed (site.api.espn.com rankings), first-round pairings, days, times and TV from CBS Sports and Yahoo Sports, quarterfinal hosts and times from ESPN's postseason scoreboard feed; first-round looks and the bye teams' looks are our projections (status Expected) from each team's schedule page"
   ],
   "games": [
     {
@@ -29,8 +30,14 @@
       "stadium": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "note": "The HBCU national championship game, MEAC champion against SWAC champion.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "prairie-view-am-panthers",
+        "name": "Prairie View A&M"
+      },
+      "home": {
+        "id": "south-carolina-state-bulldogs",
+        "name": "South Carolina State"
+      }
     },
     {
       "slug": "salute-to-veterans-bowl-2026",
@@ -102,10 +109,22 @@
       "date": "2026-12-18",
       "kickoff": "2026-12-18T20:00:00-05:00",
       "tv": "ESPN",
-      "stadium": "Higher seed's stadium",
-      "city": "On campus",
-      "away": null,
-      "home": null
+      "stadium": "LaVell Edwards Stadium",
+      "city": "Provo, Utah",
+      "away": {
+        "id": "indiana-hoosiers",
+        "name": "Indiana",
+        "seed": 9,
+        "look": "Crimson helmet, white jersey, white pants",
+        "status": "Expected"
+      },
+      "home": {
+        "id": "byu-cougars",
+        "name": "BYU",
+        "seed": 8,
+        "look": "Royal jersey",
+        "status": "Expected"
+      }
     },
     {
       "slug": "cfp-first-round-game-2-2026",
@@ -114,10 +133,22 @@
       "date": "2026-12-19",
       "kickoff": "2026-12-19T12:00:00-05:00",
       "tv": "ABC/ESPN",
-      "stadium": "Higher seed's stadium",
-      "city": "On campus",
-      "away": null,
-      "home": null
+      "stadium": "Neyland Stadium",
+      "city": "Knoxville, Tenn.",
+      "away": {
+        "id": "iowa-hawkeyes",
+        "name": "Iowa",
+        "seed": 11,
+        "look": "Black helmet, white jersey, gold pants",
+        "status": "Expected"
+      },
+      "home": {
+        "id": "tennessee-volunteers",
+        "name": "Tennessee",
+        "seed": 6,
+        "look": "White helmet, orange jersey, white pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "cfp-first-round-game-3-2026",
@@ -126,10 +157,22 @@
       "date": "2026-12-19",
       "kickoff": "2026-12-19T15:30:00-05:00",
       "tv": "TNT",
-      "stadium": "Higher seed's stadium",
-      "city": "On campus",
-      "away": null,
-      "home": null
+      "stadium": "Darrell K Royal-Texas Memorial Stadium",
+      "city": "Austin, Texas",
+      "away": {
+        "id": "boise-state-broncos",
+        "name": "Boise State",
+        "seed": 12,
+        "look": "White jersey",
+        "status": "Expected"
+      },
+      "home": {
+        "id": "texas-longhorns",
+        "name": "Texas",
+        "seed": 5,
+        "look": "White helmet, burnt orange jersey, white pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "cfp-first-round-game-4-2026",
@@ -138,10 +181,22 @@
       "date": "2026-12-19",
       "kickoff": "2026-12-19T19:30:00-05:00",
       "tv": "TNT",
-      "stadium": "Higher seed's stadium",
-      "city": "On campus",
-      "away": null,
-      "home": null
+      "stadium": "Hard Rock Stadium",
+      "city": "Miami Gardens, Fla.",
+      "away": {
+        "id": "texas-tech-red-raiders",
+        "name": "Texas Tech",
+        "seed": 10,
+        "look": "White jersey",
+        "status": "Expected"
+      },
+      "home": {
+        "id": "miami-hurricanes",
+        "name": "Miami",
+        "seed": 7,
+        "look": "White helmet, orange jersey, white pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "myrtle-beach-bowl-2026",
@@ -176,8 +231,14 @@
       "tv": "ESPN",
       "stadium": "Juan Ramón Loubriel Stadium",
       "city": "Bayamón, P.R.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "delaware-blue-hens",
+        "name": "Delaware"
+      },
+      "home": {
+        "id": "miami-oh-redhawks",
+        "name": "Miami (OH)"
+      }
     },
     {
       "slug": "cure-bowl-2026",
@@ -279,7 +340,10 @@
       "stadium": "Clarence T.C. Ching Athletics Complex",
       "city": "Honolulu",
       "away": null,
-      "home": null
+      "home": {
+        "id": "unlv-rebels",
+        "name": "UNLV"
+      }
     },
     {
       "slug": "pinstripe-bowl-2026",
@@ -291,7 +355,10 @@
       "tv": "ABC",
       "stadium": "Yankee Stadium",
       "city": "Bronx, N.Y.",
-      "away": null,
+      "away": {
+        "id": "virginia-cavaliers",
+        "name": "Virginia"
+      },
       "home": null
     },
     {
@@ -317,7 +384,10 @@
       "stadium": "Bank of America Stadium",
       "city": "Charlotte, N.C.",
       "away": null,
-      "home": null
+      "home": {
+        "id": "north-carolina-tar-heels",
+        "name": "North Carolina"
+      }
     },
     {
       "slug": "68-ventures-bowl-2026",
@@ -353,8 +423,14 @@
       "tv": "ESPN",
       "stadium": "Navy-Marine Corps Memorial Stadium",
       "city": "Annapolis, Md.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "army-black-knights",
+        "name": "Army"
+      },
+      "home": {
+        "id": "virginia-tech-hokies",
+        "name": "Virginia Tech"
+      }
     },
     {
       "slug": "holiday-bowl-2026",
@@ -391,8 +467,14 @@
       "tv": "ESPN",
       "stadium": "Camping World Stadium",
       "city": "Orlando, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "oklahoma-state-cowboys",
+        "name": "Oklahoma State"
+      },
+      "home": {
+        "id": "clemson-tigers",
+        "name": "Clemson"
+      }
     },
     {
       "slug": "alamo-bowl-2026",
@@ -404,8 +486,14 @@
       "tv": "ESPN",
       "stadium": "Alamodome",
       "city": "San Antonio",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "houston-cougars",
+        "name": "Houston"
+      },
+      "home": {
+        "id": "oregon-ducks",
+        "name": "Oregon"
+      }
     },
     {
       "slug": "gator-bowl-2026",
@@ -417,7 +505,10 @@
       "tv": "ESPN",
       "stadium": "EverBank Stadium",
       "city": "Jacksonville, Fla.",
-      "away": null,
+      "away": {
+        "id": "louisville-cardinals",
+        "name": "Louisville"
+      },
       "home": null
     },
     {
@@ -444,7 +535,13 @@
       "stadium": "State Farm Stadium",
       "city": "Glendale, Ariz.",
       "away": null,
-      "home": null
+      "home": {
+        "id": "utah-utes",
+        "name": "Utah",
+        "seed": 2,
+        "look": "Red helmet, red jersey, red pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "reliaquest-bowl-2026",
@@ -502,13 +599,18 @@
       "fullName": "Chick-fil-A Peach Bowl",
       "round": "cfp-quarterfinal",
       "date": "2027-01-01",
-      "kickoff": null,
-      "timeNote": "Noon, 4 PM or 8 PM ET, set December 6",
-      "tv": null,
+      "kickoff": "2027-01-01T16:00:00-05:00",
+      "tv": "ABC/ESPN",
       "stadium": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "away": null,
-      "home": null
+      "home": {
+        "id": "georgia-bulldogs",
+        "name": "Georgia",
+        "seed": 1,
+        "look": "Red helmet, red jersey, silver pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "rose-bowl-2027",
@@ -516,13 +618,18 @@
       "fullName": "Rose Bowl Game",
       "round": "cfp-quarterfinal",
       "date": "2027-01-01",
-      "kickoff": null,
-      "timeNote": "Noon, 4 PM or 8 PM ET, set December 6",
-      "tv": null,
+      "kickoff": "2027-01-01T20:00:00-05:00",
+      "tv": "ESPN",
       "stadium": "Rose Bowl",
       "city": "Pasadena, Calif.",
       "away": null,
-      "home": null
+      "home": {
+        "id": "wake-forest-demon-deacons",
+        "name": "Wake Forest",
+        "seed": 4,
+        "look": "Black helmet, black jersey, black pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "cotton-bowl-2027",
@@ -530,13 +637,18 @@
       "fullName": "Goodyear Cotton Bowl Classic",
       "round": "cfp-quarterfinal",
       "date": "2027-01-01",
-      "kickoff": null,
-      "timeNote": "Noon, 4 PM or 8 PM ET, set December 6",
-      "tv": null,
+      "kickoff": "2027-01-01T12:00:00-05:00",
+      "tv": "TNT/TBS/truTV",
       "stadium": "AT&T Stadium",
       "city": "Arlington, Texas",
       "away": null,
-      "home": null
+      "home": {
+        "id": "notre-dame-fighting-irish",
+        "name": "Notre Dame",
+        "seed": 3,
+        "look": "Gold helmet, navy jersey, gold pants",
+        "status": "Expected"
+      }
     },
     {
       "slug": "citrus-bowl-2027",
@@ -547,8 +659,14 @@
       "tv": "ABC",
       "stadium": "Camping World Stadium",
       "city": "Orlando, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "oklahoma-sooners",
+        "name": "Oklahoma"
+      },
+      "home": {
+        "id": "wisconsin-badgers",
+        "name": "Wisconsin"
+      }
     },
     {
       "slug": "first-responder-bowl-2027",

@@ -3,7 +3,7 @@ title: "BYU Uniform Schedule 2026: Every Jersey and When the Cougars Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "What BYU wears every game in 2026: royal home jerseys, white road uniforms, navy looks, helmet swaps, and the full Cougars uniform schedule week by week."
 gradient: "linear-gradient(135deg, #002E5D 0%, #0062B8 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 BYU wears royal blue at home and white on the road, but the Cougars almost never wear the same full combination twice in a season. They pick a new pairing of helmet, jersey and pants every week and reveal it on the Monday of game week. This is the full BYU 2026 uniform schedule: the royal home set, the white road set, the navy accents, both helmets, and all twelve games week by week. BYU is 6-1, and the Arizona State look is already announced. We update this page every Monday when BYU reveals the next one.
+
+**Update, December 6:** BYU is the **No. 8 seed** in the College Football Playoff and hosts **No. 9 Indiana** in the first round on Friday, December 18, at 8 p.m. Eastern on ESPN. The royal jersey is expected at home. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, November 21:** BYU wore its announced **white helmet with a royal blue facemask, white jersey and white pants** at Kansas, confirmed from the game broadcast, and won **31-29 in triple overtime**. Kansas wore all black with its oversized Jayhawk beak helmet.
 
@@ -50,6 +52,7 @@ BYU has not announced a 2026 alternate or throwback yet. Its past specials inclu
   <div style="background: #0062B8; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Baylor</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Royal / Royal</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Kansas</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #0062B8; color: #ffffff; border: 2px solid #002E5D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cincinnati</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Royal / White</div></div>
+  <div style="background: #0062B8; color: #ffffff; border: 2px solid #002E5D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Indiana (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Royal</div></div>
 </div>
 
 Starred cells are confirmed and list helmet / jersey / pants. Unstarred cells show the announced or expected color.
@@ -96,6 +99,8 @@ See the [TCU 2026 uniform schedule](/stories/tcu-uniform-schedule-2026) for the 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Game 11 uniform reveal, via @BYUfootball</p>
 
 **November 28 vs. Cincinnati.** Royal expected. The regular season finale and the last home game in Provo. Announced: **white helmet, royal jersey, white pants**. BYU revealed it on Monday of game week as "Classic," with a Gameday Threads, Game 12, vs Cincinnati graphic: the white shell with royal stripes and the royal oval Y, the royal home jersey with white numbers, and white pants with a royal, white and royal stripe. It is the same helmet, jersey and pants BYU announced for Notre Dame on October 17. Cincinnati is expected in white; see the [Cincinnati 2026 uniform schedule](/stories/cincinnati-uniform-schedule-2026). We will star it once we see it on the broadcast. **Final: BYU 42, Cincinnati 10.** **Worn: as announced, white helmet, royal jersey, white pants**, confirmed from ESPN's game highlights. Cincinnati wore a red helmet, white jersey and black pants. **Final: BYU 42, Cincinnati 10.**
+
+**December 18 vs. Indiana, College Football Playoff first round (Friday)**, LaVell Edwards Stadium, Provo, 8 p.m. Eastern on ESPN. BYU is the No. 8 seed and hosts No. 9 Indiana. Royal expected: BYU is 7-0 at home this season and 5-0 at home in the royal jersey, with both the white and royal helmets, so the helmet is the open question. Indiana is expected in white. The winner plays No. 1 Georgia in the Peach Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2124912192780939474"></a></blockquote></div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Game 12 uniform reveal, via @BYUfootball</p>

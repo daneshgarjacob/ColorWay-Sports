@@ -3,7 +3,7 @@ title: "Utah Uniform Schedule 2026: Every Jersey and When the Utes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "Utah Utes uniform schedule 2026: every jersey, helmet and uniform combo week by week, from the all-red opener to Ute Proud, Red Out and the Holy War."
 gradient: "linear-gradient(135deg, #CC0000 0%, #a10000 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 6:** Utah is the **No. 2 seed** in the College Football Playoff, with a bye, and plays the **Texas Tech-Miami winner** in the **Fiesta Bowl** on Wednesday, December 30, at 7:30 p.m. Eastern on TNT. All red is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 5:** Utah wore **all red**, a red helmet, red jersey and red pants, against Texas Tech in the Big 12 Championship Game on Friday, December 4, confirmed from ESPN's game highlights, and won **34-33** at AT&T Stadium. Texas Tech wore a black helmet, white jersey and black pants.
 
@@ -52,6 +54,7 @@ Utah treats the helmet as the variable. The jersey is almost always red at home 
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at TCU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Black</div></div>
   <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs West Virginia</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
   <div style="background: #CC0000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas Tech (Big 12 title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All Red</div></div>
+  <div style="background: #CC0000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 30</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Fiesta Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">All Red</div></div>
 </div>
 
 **September 3 vs. Idaho.** ★ Confirmed from the broadcast and Utah's own reveal: **red helmet, red jersey, red pants**, the all-red combination for a Thursday night opener at Rice-Eccles Stadium, with the new University of Utah Health jersey patch and ALKEME helmet bumper making their debut. Idaho wore black helmets, white jerseys and black pants. Utah won 66-14. ESPN files this game under September 4 because its feed runs on UTC; the 7 p.m. Mountain kickoff was Thursday, September 3.
@@ -85,6 +88,8 @@ Utah treats the helmet as the variable. The jersey is almost always red at home 
 **November 27 vs. West Virginia.** Red expected. Senior Day on Black Friday, 7 p.m. Mountain on FOX. ESPN shows November 28 because of UTC. Utah has not said which home game gets the 2026 hand-painted helmet, and a home finale is where it landed in 2024. **Worn: black helmet, black jersey, black pants**, all black, not the red we expected, confirmed from ESPN's game highlights and photos. West Virginia wore a navy helmet, white jersey and navy pants. **Final: Utah 52, West Virginia 28**, to finish the regular season 12-0.
 
 **December 4 vs. Texas Tech, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Utah is the designated home team in ESPN's listing. Red expected, the all-red set Utah wore for the Arkansas and BYU Red Outs, though Utah closed the regular season in all black. Texas Tech had posted a black helmet, white jersey and black pants. **Worn: red helmet, red jersey, red pants**, all red, confirmed from ESPN's game highlights. Texas Tech wore the black helmet, white jersey and black pants it posted, also confirmed from ESPN's game highlights. **Final: Utah 34, Texas Tech 33.** Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
+**December 30, Fiesta Bowl, College Football Playoff quarterfinal**, State Farm Stadium, Glendale, Ariz., 7:30 p.m. Eastern on TNT, against the Texas Tech-Miami winner. Utah is the No. 2 seed with a first-round bye, and the designated home team. All red expected: **red helmet, red jersey, red pants**, the look it wore to win the Big 12 title, and Utah is 5-0 in all red this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 

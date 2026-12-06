@@ -3,7 +3,7 @@ title: "Tennessee Uniform Schedule 2026: Every Jersey and When the Vols Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-20"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-06"
 excerpt: "What Tennessee wears every game in 2026, including the new Smokey Grey Neyland tribute against Auburn and orange against Alabama."
 gradient: "linear-gradient(135deg, #FF8200 0%, #3a2408 55%, #58595B 130%)"
 coverImage: "/images/posts/tennessee-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Tennessee is wearing this week? This is the full Tennessee 2026 uniform schedule, game by game. Orange at Neyland, white on the road, and two dates that break the pattern: the new Smokey Grey, worn against Auburn on October 3 in a 24-14 win, and orange against Alabama on the Third Saturday in October.
+
+**Update, December 6:** Tennessee is the **No. 6 seed** in the College Football Playoff and hosts **No. 11 Iowa** in the first round on Saturday, December 19, at noon Eastern on ABC and ESPN. The white helmet, orange jersey and white pants are expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, November 28:** Tennessee wore **all white**, white helmet, white jersey and white pants, at Vanderbilt, confirmed from ESPN's game highlights, and won **26-12**. Vanderbilt wore a black helmet, black jersey and gold pants. The regular season is complete at 10-2; Tennessee's bowl or playoff destination is still to be set.
 
@@ -94,6 +96,7 @@ Twelve games, seven at Neyland, two alternates on the calendar.
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Texas A&amp;M</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #FF8200; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs LSU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Orange / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Vanderbilt</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
+  <div style="background: #FF8200; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Iowa (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White / Orange / White</div></div>
 </div>
 
 **September 5 vs. Furman**, Knoxville. Home opener. ★ Confirmed: **white helmet, orange jersey, white pants**, the standard Tennessee home look against the checkerboard end zones. Furman answered in white helmet, white jersey, white pants. Tennessee won 56-9.
@@ -132,6 +135,8 @@ Twelve games, seven at Neyland, two alternates on the calendar.
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Tennessee's home threads for LSU, via @Vol_Football</p>
 
 **November 28 at Vanderbilt**, Nashville. Road. White. **Worn: white helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Vanderbilt wore the black helmet, black jersey and gold pants. **Final: Tennessee 26, Vanderbilt 12.**
+
+**December 19 vs. Iowa, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Tennessee is the No. 6 seed and hosts No. 11 Iowa. Orange expected: **white helmet, orange jersey, white pants**, the standard Neyland set, 4-1 at home this season. Iowa is expected in its road white. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Two Dates That Matter
 

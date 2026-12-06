@@ -3,7 +3,7 @@ title: "Indiana Uniform Schedule 2026: Every Jersey and When the Hoosiers Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "What Indiana wears every game in 2026: the crimson home jersey, the white Hoosiers road set, and the full Hoosiers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #990000 0%, #b71c1c 55%, #EDEBEB 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Indiana is the defending national champion and it is defending the title in the plainest uniform in the Big Ten. Two jerseys, one pair of pants for each, no alternate jerseys, and until October 3 a single helmet. This is the full Indiana 2026 uniform schedule: the crimson home set, the white road set that says HOOSIERS instead of INDIANA, the crimson helmet that goes with both, the white helmet that showed up at Rutgers, and a week-by-week outlook for all twelve games. In the eight games we have logged, Indiana has worn the crimson home set five times, all white, white helmet included, at Rutgers, and the crimson helmet with the white road set at Nebraska and Michigan. We update this page as each jersey is confirmed.
+
+**Update, December 6:** Indiana, the Big Ten champion, is the **No. 9 seed** in the College Football Playoff and plays at **No. 8 BYU** in the first round on Friday, December 18, at 8 p.m. Eastern on ESPN. The crimson helmet, white jersey and white pants are expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 5:** Indiana won the **Big Ten Championship Game**, **31-21** over UCLA at Lucas Oil Stadium, its second straight Big Ten title, in the **crimson helmet, crimson jersey and white pants**, confirmed from ESPN's game photos. UCLA wore the gold helmet, white jersey and gold pants it posted.
 
@@ -68,6 +70,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Washington</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / White / White</div></div>
   <div style="background: #990000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Purdue</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson</div></div>
   <div style="background: #990000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs UCLA (Big Ten title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at BYU (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Crimson / White / White</div></div>
 </div>
 
 **September 5 vs. North Texas.** ★ Confirmed from game photos: **crimson helmet, crimson jersey, white pants**, the default home look for a Big Noon Kickoff opener on FOX at Merchants Bank Field at Memorial Stadium. Indiana won 52-16 with FOX's pregame show on site, and the Hoosiers wore the new adidas template with the trident on the collar for the first time in a game. More: [North Texas uniform schedule](/stories/north-texas-uniform-schedule-2026).
@@ -111,6 +114,8 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 **November 28 vs. Purdue.** Crimson expected. The Old Oaken Bucket game, at home, to close the regular season. Indiana has beaten Purdue by a combined 122-3 over the last two meetings, and the Bucket is the other date worth watching for a throwback. The [Purdue 2026 uniform schedule](/stories/purdue-uniform-schedule-2026) tracks the Boilermakers. **Worn: crimson helmet, crimson jersey, white pants**, no throwback, confirmed from Indiana's in-game photos. Purdue wore its posted black helmet, white jersey and black pants. **Final: Indiana 41, Purdue 14**, which sent Indiana to the Big Ten Championship Game.
 
 **December 5 vs. UCLA, Big Ten Championship Game**, Lucas Oil Stadium, Indianapolis, 8 p.m. Eastern on FOX. Indiana is the No. 1 seed, per UCLA's release of November 28, and the designated home team in ESPN's listing as of December 1, so crimson is expected: the crimson helmet, crimson jersey and white pants, the same home set Indiana wore against Purdue. UCLA is expected in its white road set. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from ESPN's game photos. UCLA wore a gold helmet, white jersey and gold pants. **Final: Indiana 31, UCLA 21.** The full game: [Indiana vs. UCLA uniforms for the Big Ten Championship](/stories/indiana-vs-ucla-big-ten-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
+**December 18 at BYU, College Football Playoff first round (Friday)**, LaVell Edwards Stadium, Provo, 8 p.m. Eastern on ESPN. Indiana is the No. 9 seed after winning the Big Ten. Road white expected: **crimson helmet, white jersey, white pants**, worn at Nebraska, Michigan and Washington. Indiana is 3-1 in white on the road, counting the all-white game at Rutgers. BYU is expected in royal. The winner plays No. 1 Georgia in the Peach Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 

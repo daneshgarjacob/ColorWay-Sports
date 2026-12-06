@@ -3,7 +3,7 @@ title: "Miami Hurricanes Uniform Schedule 2026: Every Jersey and When the Hurric
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "Miami Hurricanes uniform schedule 2026: digital camo Military Appreciation uniforms with black pants vs. Virginia Tech, orange home jerseys, the all-white road set, the 2001 Tribute throwbacks and every game's jersey week by week."
 gradient: "linear-gradient(135deg, #005030 0%, #0b6b43 55%, #F47321 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Miami wears orange jerseys with white pants under the white U helmet at home, and all white on the road. This page is the full Miami Hurricanes 2026 uniform schedule: the orange home set, the white road set, the green alternate, the black Miami Nights set, and a week-by-week outlook for all twelve games. We add each combination here once it is confirmed. Five games in, Miami is 5-0 and has worn the all-white road set three times, at Stanford, Wake Forest and Clemson, orange over white against Florida A&M, and the green alternate against Central Michigan.
+
+**Update, December 6:** Miami is the **No. 7 seed** in the College Football Playoff and hosts **No. 10 Texas Tech** in the first round on Saturday, December 19, at 7:30 p.m. Eastern on TNT at Hard Rock Stadium. Orange is expected at home. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 5:** Miami lost the **ACC Championship Game** to **Wake Forest**, **34-31**, in Charlotte. Miami wore the all white it posted, a **white helmet, white jersey and white pants**, confirmed from ESPN's game photos, even as the designated home team. Wake Forest wore all black.
 
@@ -56,6 +58,7 @@ Miami's base wardrobe barely changes. One white helmet covers the orange and whi
   <div style="background: #4b5320; color: #ffffff; border: 2px solid #111111; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Virginia Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Camo: Black / Camo / Black</div></div>
   <div style="background: #F47321; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Boston College</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Orange</div></div>
   <div style="background: #f1f3f8; color: #333; border: 2px solid #005030; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Wake Forest (ACC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All White</div></div>
+  <div style="background: #F47321; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas Tech (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Orange</div></div>
 </div>
 
 **September 4 at Stanford.** ★ Confirmed from the broadcast: **white helmet, white jersey, white pants**, the all-white road set, against Stanford in cardinal jerseys. Miami won 45-6 on a Friday night in Palo Alto. ESPN lists this game under September 5 because its feed uses UTC, and a 6 p.m. Pacific kickoff falls after midnight UTC. It was played Friday, September 4.
@@ -111,6 +114,8 @@ Miami's base wardrobe barely changes. One white helmet covers the orange and whi
 **November 28 vs. Boston College.** Orange expected, since it is a home game. This is the regular season finale and the last home game. **Worn: white helmet, orange jersey, white pants**, the base orange home set, confirmed from ESPN's game highlights. Boston College wore a gold helmet, white jersey and gold pants. **Final: Miami 45, Boston College 11.**
 
 **December 5 vs. Wake Forest, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. ★ Confirmed: **white helmet, white jersey, white pants**, from the ["Uniform Combo" Miami posted on December 3](https://x.com/CanesFootball/status/2128630207792009352). Miami is the designated home team in ESPN's listing and chose the all-white look anyway. Wake Forest posted all black on December 4: a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants. **Worn: white helmet, white jersey, white pants**, as posted, confirmed from ESPN's game photos. Wake Forest wore a gloss black helmet, black jersey and black pants. **Final: Wake Forest 34, Miami 31.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
+**December 19 vs. Texas Tech, College Football Playoff first round**, Hard Rock Stadium, Miami Gardens, 7:30 p.m. Eastern on TNT. Miami is the No. 7 seed and hosts No. 10 Texas Tech. Orange expected: **white helmet, orange jersey, white pants**. Miami went 7-0 at Hard Rock Stadium in the regular season, 5-0 in an orange jersey there counting the two 2001 Tribute games. Texas Tech is expected in white. The winner plays No. 2 Utah in the Fiesta Bowl on December 30. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 
