@@ -25,7 +25,7 @@ teams: ["vancouver-canucks", "boston-bruins", "nashville-predators", "calgary-fl
 
 **Update, Saturday night, December 5:** all four Saturday Remix games are final, confirmed from game highlights, and there was a surprise in Raleigh: the **Maple Leafs wore their cream Remix on the road** against the Hurricanes' storm gray, so both teams were in Remix sweaters. Carolina won **4-3 in overtime** and is now **4-0-0** in gray; Toronto is 1-1-2 in cream. The **Bruins won for the first time in brown, 6-3 over Detroit**, so they are 1-3-0. The **Predators lost 2-1 to Columbus**, their first Remix loss (now 3-1-0), and the **Flames lost 10-3 to Washington** in red and gold (now 1-4-0). The Penguins and Ducks wear theirs Sunday.
 
-**Friday:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games are today: the Bruins at 1 p.m. Eastern, the Predators at 2, the Flames at 3:30 and the Hurricanes at 7. The Penguins and Ducks follow on Sunday.
+**Friday:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games followed on Saturday (results above). **Sunday, December 6:** the last two are today, the Penguins at 3 p.m. Eastern and the Ducks at 8. The Penguins confirmed theirs on Sunday morning: ["It's a great day to sport the remix."](https://x.com/penguins/status/2129576604523192796)
 
 These are the special sweater nights on the teams' own published Remix schedules, the same dates in our [NHL uniform schedule](/stories/nhl-uniform-schedule-2026-27). We found no third jersey, throwback or other special sweater on the schedule for these three days. Each record comes from our own game-by-game log, checked against game photos, through Thursday, December 3.
 
@@ -142,7 +142,7 @@ Every Hurricanes game: [Hurricanes uniform schedule](/stories/hurricanes-uniform
 
 ## Sunday: Penguins In Pop-Art Blue Vs. Sharks
 
-**3 p.m. ET, PPG Paints Arena, Pittsburgh. NHL Network.** The Penguins' third Remix night of 10.
+**3 p.m. ET, PPG Paints Arena, Pittsburgh. NHL Network.** The Penguins' third Remix night of 10. **Confirmed** by the team on Sunday morning: ["It's a great day to sport the remix."](https://x.com/penguins/status/2129576604523192796)
 
 The Remix is **deep blue** with a pop-art penguin crest for Pittsburgh's Andy Warhol, halftone dots and light blue trim. Jake ranked it **No. 1 of all 32**, and it reminds us of the Penguins' 2008 Winter Classic jersey. The full case is in [the Penguins Hometown Remix jersey is the best in the NHL](/stories/penguins-hometown-remix-jersey-best).
 

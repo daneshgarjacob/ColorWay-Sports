@@ -6,7 +6,7 @@ excerpt: "The Broncos uniform this week and every 2026 game: nine games in Summi
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
 coverImage: "/images/posts/broncos-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-06"
 coverImageFit: "cover"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-denver-broncos.png"
@@ -16,7 +16,7 @@ teams: ["denver-broncos"]
 
 The Broncos did the thing more teams should do: they published the whole uniform schedule at once, all 17 games, jersey by jersey, before the season starts. No week-of guessing, no waiting for a Wednesday practice photo. Here is the complete Denver Broncos 2026 uniform schedule, and one honest complaint about how they spent their alternates.
 
-**Week 13:** the Broncos host the Dolphins on Sunday, December 6, in the Sunset Orange jersey on their published schedule. They will also wear a jersey patch for defensive line coach Jamar Cain, who died on November 30, and put a "JC" on the field, per Sean Payton; the patch had not been shown as of Friday ([more on the tribute](/news/2026-12-03-broncos-jamar-cain-patch-dolphins)). Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13:** the Broncos host the Dolphins on Sunday, December 6, in the Sunset Orange jersey, confirmed by the team's [patch video](https://x.com/Broncos/status/2129245828157977042) on Saturday. They will also wear a jersey patch for defensive line coach Jamar Cain, who died on November 30, and put a "JC" on the field, per Sean Payton; the patch is a white circle with a navy "JC" and a navy border, shown being sewn onto an orange jersey ([more on the tribute](/news/2026-12-03-broncos-jamar-cain-patch-dolphins)). Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Denver Broncos jersey ranked](/stories/broncos-jerseys-2026-ranked), worst to best.
 

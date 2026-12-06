@@ -80,7 +80,7 @@ Every detail, and what the Chiefs wear, is in [Chiefs vs. Rams on Thursday Night
 - **What it copies:** the look of **1966**, the Falcons' first season. It is the only time Atlanta wears a red helmet, and these are the only two games all season where the Falcons wear black.
 - **How often:** two dates on the schedule Atlanta published September 10, Week 7 and Week 13. This is the second.
 - **Record in it this season:** **1-0**, a 29-20 win over San Francisco in Week 7.
-- **The other side:** Detroit is **expected** in white. The Lions say a Martha Firestone Ford jersey patch debuts at this game.
+- **The other side:** Detroit is **confirmed** in white: the Lions posted their [Gameday Threads graphic](https://x.com/Lions/status/2129387606240579604) on Saturday night, the silver helmet and white jersey. The Lions say a Martha Firestone Ford jersey patch debuts at this game.
 - **Our grade:** the matchup gets an **A-**.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-black-throwback.jpg" alt="Atlanta Falcons black 1966 throwback jersey, worn with the red helmet and white pants against the Lions in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; 1966 Throwback &middot; Confirmed</figcaption></figure></div>

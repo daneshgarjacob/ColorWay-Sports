@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -19,7 +19,7 @@ Honolulu blue and silver is one of the best color combos in sports, and the Lion
 
 **Update, November 26 (Thanksgiving): Bears 39, Lions 35.** Detroit wore **Honolulu blue with silver pants and the silver helmet**, not the 1934 throwback, as the team posted that morning in its ["Thanksgiving Threads" post](https://x.com/Lions/status/2125953219213824130) and as ESPN's game photos confirm. Chicago wore the navy helmet, white jersey and navy pants and won on a touchdown with 3 seconds left. The Lions added a black **"MFF" decal** on the back of the helmet for owner Martha Firestone Ford, who died this week, [per the team](https://x.com/Lions/status/2125992981895495707), and say a jersey patch for her debuts at Atlanta on December 6. Every detail: [what the Lions wore on Thanksgiving](/stories/lions-bears-thanksgiving-uniforms-2026).
 
-**Week 13:** the Lions play at the Falcons on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 5:** the Lions play at the Falcons on Sunday, December 6, in the **silver helmet and white jersey**, as the team's ["Gameday Threads" graphic](https://x.com/Lions/status/2129387606240579604) shows ("Dressed in white"). Atlanta wears its 1966 throwback: red helmet, black jersey and white pants. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** the pants are in: the Lions' own photos from the Tampa Bay game show **black pants**, so Week 11 was the full black set, the **Honolulu blue helmet, black jersey and black pants**, as in Week 7 against Green Bay. The Buccaneers wore all white. **Final: Lions 31, Buccaneers 21.**
 
@@ -165,11 +165,11 @@ How does every one of these jerseys stack up? See our [Lions jerseys 2026 rankin
 
 **What jersey are the Lions wearing today?**
 
-Week 12 against Chicago on Thanksgiving, Thursday, November 26, worn: silver helmet, Honolulu blue jersey and silver pants, not the 1934 throwback, as the team posted that morning and as ESPN's game photos show, with a black "MFF" helmet decal for Martha Firestone Ford. The Bears wore the navy helmet, white jersey and navy pants, and Chicago won 39-35. We grade the matchup a B+. Next up is Week 13 at Atlanta on Sunday, December 6, where we have the white road set; the Lions say a Martha Firestone Ford jersey patch debuts that day. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 12 against Chicago on Thanksgiving, Thursday, November 26, worn: silver helmet, Honolulu blue jersey and silver pants, not the 1934 throwback, as the team posted that morning and as ESPN's game photos show, with a black "MFF" helmet decal for Martha Firestone Ford. The Bears wore the navy helmet, white jersey and navy pants, and Chicago won 39-35. We grade the matchup a B+. Next up is Week 13 at Atlanta on Sunday, December 6, in the silver helmet and white jersey, which the team posted on Saturday night ("Dressed in white"); the Lions say a Martha Firestone Ford jersey patch debuts that day. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What jerseys are the Lions wearing this week?**
 
-Week 12 against Chicago on Thanksgiving, Thursday, November 26, worn: silver helmet, Honolulu blue jersey and silver pants, not the 1934 throwback, as the team posted that morning and as ESPN's game photos show, with a black "MFF" helmet decal for Martha Firestone Ford. The Bears wore the navy helmet, white jersey and navy pants, and Chicago won 39-35. We grade the matchup a B+. Next up is Week 13 at Atlanta on Sunday, December 6, where we have the white road set; the Lions say a Martha Firestone Ford jersey patch debuts that day. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 12 against Chicago on Thanksgiving, Thursday, November 26, worn: silver helmet, Honolulu blue jersey and silver pants, not the 1934 throwback, as the team posted that morning and as ESPN's game photos show, with a black "MFF" helmet decal for Martha Firestone Ford. The Bears wore the navy helmet, white jersey and navy pants, and Chicago won 39-35. We grade the matchup a B+. Next up is Week 13 at Atlanta on Sunday, December 6, in the silver helmet and white jersey, which the team posted on Saturday night ("Dressed in white"); the Lions say a Martha Firestone Ford jersey patch debuts that day. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What uniform did the Lions wear last week?**
 
@@ -177,7 +177,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Lions wearing next week?**
 
-White at Atlanta in Week 13 on Sunday, December 6, our projection until the Lions post it, with the new Martha Firestone Ford jersey patch debuting that day, then Honolulu blue at home against Tennessee in Week 14. After that, the black alternate returns against the Giants in Week 16.
+White at Atlanta in Week 13 on Sunday, December 6, confirmed by the team's Gameday Threads graphic on Saturday night, with the new Martha Firestone Ford jersey patch debuting that day, then Honolulu blue at home against Tennessee in Week 14. After that, the black alternate returns against the Giants in Week 16.
 
 **What jerseys do the Lions have in 2026?**
 

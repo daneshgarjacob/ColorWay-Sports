@@ -2,7 +2,7 @@
 title: "Falcons Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "The Falcons uniform this week and every 2026 game: the 1966 throwback (red helmet, black jersey) in Week 7 vs. the 49ers and Week 13 vs. the Lions."
 gradient: "linear-gradient(135deg, #A71930 0%, #6b0f1e 55%, #000000 130%)"
 coverImage: "/images/posts/falcons-uniform-schedule-2026/cover.jpg"
@@ -20,7 +20,7 @@ teams: ["atlanta-falcons"]
 
 **Update, November 30: what the Falcons wore in Week 12.** Atlanta lost at the **Minnesota Vikings on Sunday, November 29**, **Vikings 28, Falcons 14**, in the **black helmet, white jersey and white pants** from the team's ["Suited for the road" photo](https://x.com/AtlantaFalcons/status/2125696030914040240) on November 25. The Vikings wore the purple helmet, purple jersey and purple pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Week 13, confirmed December 3:** the Falcons host the Lions on Sunday, December 6, in the **1966 throwback**: the **red helmet, black jersey and white pants with tri-color socks**, the second and last date on the schedule Atlanta published September 10. The team's ["Battle in the 404" game-week graphic](https://x.com/AtlantaFalcons/status/2128512081649336617) on December 3 shows it. Detroit is expected in white. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 3:** the Falcons host the Lions on Sunday, December 6, in the **1966 throwback**: the **red helmet, black jersey and white pants with tri-color socks**, the second and last date on the schedule Atlanta published September 10. The team's ["Battle in the 404" game-week graphic](https://x.com/AtlantaFalcons/status/2128512081649336617) on December 3 shows it. Detroit is confirmed in the silver helmet and white jersey, from the Lions' [Gameday Threads graphic](https://x.com/Lions/status/2129387606240579604) on December 5. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Atlanta Falcons jersey ranked](/stories/falcons-jerseys-2026-ranked), worst to best.
 
