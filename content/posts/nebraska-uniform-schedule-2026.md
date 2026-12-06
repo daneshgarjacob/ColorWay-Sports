@@ -70,7 +70,7 @@ The black alternate is where 2026 gets interesting. Nebraska Athletics unveiled 
 
 **November 21 vs. Ohio State.** Scarlet expected. The final home game of the season, with Ohio State expected in white; the Buckeyes' outlook is on the [Ohio State 2026 uniform schedule](/stories/ohio-state-uniform-schedule-2026). **Worn: white helmet, scarlet jersey, white pants**, confirmed from the team's game photos. Ohio State wore the silver helmet, white jersey and gray pants. **Final: Nebraska 31, Ohio State 28.**
 
-**November 27 at Iowa.** White expected. The Black Friday rivalry game at Kinnick Stadium, 11 a.m. Central on CBS, closes the regular season.
+**November 27 at Iowa.** White expected. The Black Friday rivalry game at Kinnick Stadium, 11 a.m. Central on CBS, closes the regular season. **Worn: white helmet, white jersey**, confirmed from ESPN's game highlights of the CBS broadcast; the pants were not shown clearly. Iowa wore a black helmet, black jersey and gold pants. **Final: Iowa 31, Nebraska 7.**
 
 ## The Bottom Line
 

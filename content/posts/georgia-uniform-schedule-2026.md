@@ -64,7 +64,7 @@ Twelve games, the first white helmet in program history, and an October 24 bye.
 
 SEC home teams wear color and visitors wear white, which makes the road dates predictable and the home dates the ones worth watching.
 
-**September 5 vs. Tennessee State**, Athens. Home opener. ★ Confirmed: **red helmet with the oval G, red jersey, silver britches**, the standard Georgia home set. The white helmet does not appear until the September 12 all-white game against Western Kentucky.
+**September 5 vs. Tennessee State**, Athens. Home opener. ★ Confirmed: **red helmet with the oval G, red jersey, silver britches**, the standard Georgia home set. The white helmet does not appear until the September 12 all-white game against Western Kentucky. **Final: Georgia 63, Tennessee State 3.**
 
 **September 12 vs. Western Kentucky**, Athens. ★ **Worn: the all-white set with the first white helmet in Georgia history**, white helmet with the red oval G, white jersey, white pants, confirmed from the broadcast at Sanford Stadium. Georgia won 70-20. Our full grade of the uniform is in the [Georgia all-white review](/stories/georgia-all-white-uniforms-2026).
 

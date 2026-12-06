@@ -78,7 +78,7 @@ Miami is **7-0 in its regular-season home games at Hard Rock Stadium**, and **5-
 
 ## Quarterfinals: December 30 And January 1
 
-The top three seeds picked their bowls this year, and the bye team is the designated home team in each game in ESPN's listing. Times and networks are from ESPN and [CBS Sports](https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/).
+The top three seeds picked their bowls this year, and the bye team, as the higher seed, is expected to be the home team in each game. The playoff has not posted a jersey rule for these games. Times and networks are from ESPN and [CBS Sports](https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/).
 
 | Bowl | Date, time, TV | Stadium | Matchup | Bye team's expected look |
 |---|---|---|---|---|
@@ -153,7 +153,7 @@ Expected: the white helmet, burnt orange jersey and white pants. Texas has no al
 
 **What will Georgia wear in the Peach Bowl?**
 
-Expected: the red helmet, red jersey and silver pants. Georgia is the designated home team and wore that look in the same stadium to win the SEC title on December 5. It is 7-1 in the red jersey this season.
+Expected: the red helmet, red jersey and silver pants. Georgia is the higher seed, is expected to be the home team, and wore that look in the same stadium to win the SEC title on December 5. It is 7-1 in the red jersey this season.
 
 **Which bowls host the 2026-27 CFP quarterfinals?**
 
@@ -181,6 +181,11 @@ No. The CFP has announced a [24-team format](https://collegefootballplayoff.com/
 
 ## More College Football Uniforms
 
+- **The first round, game by game:** [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026), what all eight teams are expected to wear on December 18 and 19.
+- **Every playoff team's record in every look:** [College Football Playoff Teams Record By Uniform](/stories/college-football-playoff-teams-record-by-uniform-2026).
+- **The quarterfinal home jerseys:** [What Will Georgia Wear In The Peach Bowl?](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026), plus Utah, Notre Dame and Wake Forest.
+- **Wake Forest's first playoff:** [Wake Forest Football Uniforms 2026](/stories/wake-forest-football-uniforms-2026-first-playoff).
+- **Boise State at Texas:** [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
 - **Championship week:** [College Football Conference Championship Uniforms 2026](/stories/college-football-conference-championship-uniforms-2026), every title game and what was worn.
 - **The contenders, ranked by uniform:** [The College Football Playoff Top 12, Ranked By Uniform (Plus Boise State)](/stories/college-football-playoff-top-12-uniforms-ranked-2026).
 - **Big 12 title game:** [Utah vs. Texas Tech uniforms](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).

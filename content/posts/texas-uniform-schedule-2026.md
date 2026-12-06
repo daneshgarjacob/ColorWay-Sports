@@ -56,7 +56,7 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
   <div style="background: #BF5700; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Boise State (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Burnt Orange</div></div>
 </div>
 
-**September 5 vs. Texas State**, Austin. Home opener. ★ Confirmed: **burnt orange jersey, white pants, white helmet with the Longhorn**, which is the only home look Texas has. Texas State answered in white.
+**September 5 vs. Texas State**, Austin. Home opener. ★ Confirmed: **burnt orange jersey, white pants, white helmet with the Longhorn**, which is the only home look Texas has. Texas State answered in white. **Final: Texas 59, Texas State 7.**
 
 **September 12 vs. Ohio State**, Austin. The biggest non-conference game on anyone's schedule this year, at home, in prime time. ★ Confirmed from the broadcast: **burnt orange jersey, white pants, white helmet**, the only home look Texas owns, against Ohio State in white over gray under the silver helmet. Exactly the game the no-alternates policy is for. Texas won 24-23, coming from 23-3 down in the second half.
 

@@ -103,7 +103,7 @@ Two things make the grid below easy to read. Big Ten home teams wear color and v
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">First quarter in Ann Arbor, via @IndianaFootball</p>
 
-**October 31 vs. Minnesota.** Crimson expected. Homecoming, which is historically the date Indiana has used for something different. The candy stripe alternate came out on Homecoming in 2016. If a 2026 alternate exists at all, this is the most likely Saturday for it, and we will update the cell the moment anything is announced. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) has the visitors. **Final: Indiana 23, Minnesota 16.** **Worn: crimson helmet, crimson jersey, white pants**, the standard home set, confirmed from ESPN's game highlights. Minnesota wore a maroon helmet and white jersey. **Final: Indiana 23, Minnesota 16 (OT).**
+**October 31 vs. Minnesota.** Crimson expected. Homecoming, which is historically the date Indiana has used for something different. The candy stripe alternate came out on Homecoming in 2016. If a 2026 alternate exists at all, this is the most likely Saturday for it, and we will update the cell the moment anything is announced. The [Minnesota Gophers 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026) has the visitors. **Worn: crimson helmet, crimson jersey, white pants**, the standard home set, confirmed from ESPN's game highlights. Minnesota wore a maroon helmet and white jersey. **Final: Indiana 23, Minnesota 16 (OT).**
 
 **November 7.** Bye.
 

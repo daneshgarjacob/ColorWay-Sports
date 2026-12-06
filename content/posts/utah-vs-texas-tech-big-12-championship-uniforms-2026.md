@@ -65,13 +65,13 @@ Utah went 12-0 in the regular season, so every look it wore was unbeaten. These 
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All red (red helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Idaho 66-14, Arkansas 43-10, at Iowa State 31-17, BYU 28-20, Texas Tech 34-33 (Big 12 title)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Ute Proud (white tribal helmet, red jersey, red pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Utah State 33-0</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All black</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Houston 21-13, West Virginia 52-28</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Kansas 41-24</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Kansas 41-24, at Cincinnati 49-25</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Icy white (frosted mountain helmet)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Colorado 27-24, as posted by Utah</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Arizona 40-39</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at TCU 38-17</td></tr>
 </tbody></table></div>
 
-The one game not in the table is the 49-25 win at Cincinnati on Halloween, which we have not checked against game photos. Counting by jersey, **Utah is 6-0 in red**, and the red jersey has come with a red helmet five of the six times.
+The 49-25 win at Cincinnati on Halloween was in a white helmet, white jersey and white pants, confirmed from the game broadcast on our [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026). Counting by jersey, **Utah is 6-0 in red**, and the red jersey has come with a red helmet five of the six times.
 
 ## Texas Tech's Record In Every Uniform In 2026
 

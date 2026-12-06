@@ -107,7 +107,7 @@ Twelve games, seven in Lubbock, one bye, and one Mahomes night.
 
 **October 10.** Bye week.
 
-**October 17 vs. Arizona State**, Lubbock, 3:30 p.m. ET on FOX. ★ Confirmed by the team: **black helmet, red jersey, white pants**, the standard home look, for Homecoming. Texas Tech is honoring the 1976 Red Raiders on their 50th anniversary. Arizona State is confirmed in a white helmet with Sparky, white jersey and maroon pants. Every look this week is in [our Week 7 uniform guide](/stories/college-football-week-7-uniforms-2026).
+**October 17 vs. Arizona State**, Lubbock, 3:30 p.m. ET on FOX. ★ Confirmed by the team: **black helmet, red jersey, white pants**, the standard home look, for Homecoming. Texas Tech is honoring the 1976 Red Raiders on their 50th anniversary. Arizona State is confirmed in a white helmet with Sparky, white jersey and maroon pants. Every look this week is in [our Week 7 uniform guide](/stories/college-football-week-7-uniforms-2026). **Final: Texas Tech 53, Arizona State 25.**
 
 **October 24 at Cincinnati.** White. **Worn: white helmet with the red Double T and white jersey**, confirmed from the team's game photos. Cincinnati wore all red. **Final: Cincinnati 37, Texas Tech 24.**
 

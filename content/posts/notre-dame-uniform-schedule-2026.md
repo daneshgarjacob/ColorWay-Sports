@@ -118,7 +118,7 @@ That gold helmet has real 23.9-karat gold in its paint, and we explain where it 
 
 **When does Notre Dame wear green in 2026?**
 
-Notre Dame wore green on Saturday, October 10, against Stanford at Notre Dame Stadium in the annual Irish Wear Green game. Confirmed from the game photos: gold helmet, Kelly green jersey and green pants, with the Leprechaun logo replacing the ND monogram on the shoulders. Notre Dame won 58-7 to move to 6-0. Most recently, Notre Dame wore the gold helmet, navy jersey and gold pants against SMU on November 21, confirmed from Notre Dame's game photos, and won 24-3, the third straight week in the standard home set after wins over Miami and Boston College. Next up is the regular season finale at Syracuse on November 28, where white is expected.
+Notre Dame wore green on Saturday, October 10, against Stanford at Notre Dame Stadium in the annual Irish Wear Green game. Confirmed from the game photos: gold helmet, Kelly green jersey and green pants, with the Leprechaun logo replacing the ND monogram on the shoulders. Notre Dame won 58-7 to move to 6-0. Most recently, Notre Dame wore the gold helmet, navy jersey and gold pants against SMU on November 21, confirmed from Notre Dame's game photos, and won 24-3, the third straight week in the standard home set after wins over Miami and Boston College. Notre Dame then wore the gold helmet, white jersey and white pants at Syracuse on November 28 and won 52-17. Its next game is the Cotton Bowl, a College Football Playoff quarterfinal, on January 1.
 
 **What uniform is Notre Dame wearing against Wisconsin at Lambeau Field?**
 
@@ -158,7 +158,7 @@ Yes. Notre Dame is the designated home team for the Shamrock Series game against
 
 **What does Notre Dame wear against Navy in 2026?**
 
-We have not yet confirmed it. The October 31 game was at Gillette Stadium in Foxborough, a neutral site, and Navy was listed as the designated home team, which would put Notre Dame in white. We add the look to the grid once we have checked it against game photos.
+White. The October 31 game was at Gillette Stadium in Foxborough, a neutral site, with Navy as the designated home team, and Notre Dame wore the gold helmet, white jersey and white pants, confirmed from ESPN's game highlights. Navy wore its 1926 centennial uniform. Notre Dame won 35-13.
 
 ## More Notre Dame Coverage
 
