@@ -28,7 +28,7 @@ teams: ["new-york-knicks"]
   <div style="padding: 1.4em; background: #ffffff;">
     <p style="margin: 0 0 0.9em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>Confirmed September 10, 2026: this is the Nike Specter Edition.</strong> Nike and the NBA named the line for eight of the league's oldest franchises, the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, as a fifth uniform alongside Icon, Association, Statement and City Edition, debuting later this fall. It was never a Christmas jersey and it is not a City Edition. The review below stands because the design does; the label is corrected. Our full explainer and ranking: <a href="/stories/nba-specter-edition-jerseys-2026-27" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys 2026-27</a>.</p>
     <p style="margin: 0 0 0.8em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>This club is on the confirmed December 25 slate</strong>, so a Christmas jersey is still possible. But three of the eight designs in this leak belong to teams that are off that day, which puts the whole set in doubt.</p>
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-christmas-jerseys-2026-leaked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
   </div>
 </div>
 
@@ -69,4 +69,4 @@ The Knicks got one of the better hands in a weak deal. The stripes and wordmark 
   <div style="font-size: 0.8em; opacity: 0.85;">B+ from the photos, B- after seeing it on court.</div>
 </div>
 
-For the full breakdown of all eight leaked designs, check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).
+For the full breakdown of all eight leaked designs, check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-specter-edition-jerseys-ranked).

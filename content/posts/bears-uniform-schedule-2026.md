@@ -1,10 +1,10 @@
 ---
 topViewsRank: 1
-title: "Chicago Bears Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Bears Uniform Schedule 2026: What The Bears Wear This Week"
 category: NFL
 date: "2026-08-12"
 updatedDate: "2026-12-03"
-excerpt: "The Bears' new Rivalries uniform is out: navy and burnt orange, the 1983 GSH patch, orange pants. They wear it once, on Christmas Day against the Packers."
+excerpt: "The Bears uniform this week and every 2026 game: the 1936 Classic throwback and the navy and orange Rivalries uniform on Christmas Day vs. Green Bay."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

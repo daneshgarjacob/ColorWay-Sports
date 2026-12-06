@@ -1,10 +1,10 @@
 ---
 topViewsRank: 10
-title: "New York Jets Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Jets Uniform Schedule 2026: What The Jets Wear This Week"
 category: NFL
 date: "2026-08-10"
 updatedDate: "2026-11-29"
-excerpt: "The Jets' 2026 uniform schedule: confirmed dates for the new all-white White Out, the Classic throwback, and the Gotham City Rivalries jersey, plus a week-by-week outlook."
+excerpt: "The Jets uniform this week and every 2026 game: the all-white White Out, the Classic throwback and the Gotham City Rivalries jersey."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 60%, #1f7a55 130%)"
 coverImage: "/images/posts/jets-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

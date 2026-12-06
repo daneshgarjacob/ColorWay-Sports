@@ -1,9 +1,9 @@
 ---
-title: "Pacers Uniform Schedule 2026-27: Every Jersey, Every Game, and How Many Times They Wear Each"
+title: "Pacers Jersey Schedule 2026-27: What The Pacers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Pacers uniform schedule for 2026-27: what they wore last game, what they wear next, and the jersey for every game, with 31 gold Statement nights, 15 ABA Classic Edition nights and 11 City Edition nights."
+excerpt: "What are the Pacers wearing tonight? Every 2026-27 game's jersey, last game and next: 31 gold Statement, 15 ABA Classic and 11 City nights."
 gradient: "linear-gradient(135deg, #002D62 0%, #FDBB30 100%)"
 cardStyle: words
 kicker: Uniform Schedule

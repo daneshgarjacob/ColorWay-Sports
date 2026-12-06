@@ -1,8 +1,8 @@
 ---
-title: "Las Vegas Raiders Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Raiders Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-excerpt: "The Raiders named no uniforms in their 2026 home themes. Here is the full jersey schedule: black at home, white on the road, classic white throwback at New England."
+excerpt: "The Raiders uniform this week and every 2026 game: black at home, white on the road and the classic white throwback at New England."
 updatedDate: "2026-11-30"
 gradient: "linear-gradient(135deg, #101820 0%, #3a3a3a 55%, #A5ACAF 130%)"
 coverImage: "/images/posts/raiders-uniform-schedule-2026/cover.jpg"

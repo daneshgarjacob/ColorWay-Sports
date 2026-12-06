@@ -1,9 +1,9 @@
 ---
-title: "NBA Christmas Day Jerseys 2026: What Every Team Is Wearing On December 25"
+title: "NBA Christmas Jerseys 2026: Every Team's Christmas Day Uniform For All Five December 25 Games"
 category: "NBA"
 date: "2026-11-04"
-updatedDate: "2026-11-27"
-excerpt: "What all 10 NBA teams wear on Christmas Day 2026, game by game: Knicks white vs Spurs black, Celtics green vs Heat black, Lakers white vs 76ers royal blue, Timberwolves black vs Thunder blue, Warriors white vs Nuggets royal blue. Are there Christmas jerseys this year? No. Here is why, what the Specter Edition has to do with it, and every Christmas jersey from 2012 to 2016."
+updatedDate: "2026-12-05"
+excerpt: "NBA Christmas jerseys 2026: what all 10 teams wear on Christmas Day, game by game: Knicks white vs Spurs black, Celtics green vs Heat black, Lakers white vs 76ers royal blue, Timberwolves black vs Thunder blue, Warriors white vs Nuggets royal blue. Are there Christmas jerseys this year? No. Here is why, how the April leak of eight 'Christmas jerseys' turned out to be the Specter Edition, and every Christmas jersey from 2012 to 2016."
 gradient: "linear-gradient(135deg, #0b3d2e 0%, #0b0b12 55%, #b3202a 130%)"
 author: "jake-daneshgar"
 logoSrc: "/logos/leagues/nba.png"
@@ -13,9 +13,9 @@ league: "nba"
 teams: ["new-york-knicks", "san-antonio-spurs", "boston-celtics", "miami-heat", "los-angeles-lakers", "philadelphia-76ers", "minnesota-timberwolves", "oklahoma-city-thunder", "golden-state-warriors", "denver-nuggets"]
 ---
 
-**There are no special NBA Christmas jerseys in 2026.** All 10 teams playing on December 25 are scheduled to wear their regular Icon, Association or Statement jerseys, per the NBA's official game-by-game uniform schedule as of November 27. No Christmas edition, no Specter Edition and no City Edition on the holiday.
+**There are no special NBA Christmas jerseys in 2026.** All 10 teams playing on December 25 are scheduled to wear their regular Icon, Association or Statement jerseys, per the NBA's official game-by-game uniform schedule as of November 30, the last time the league changed it. No Christmas edition, no Specter Edition and no City Edition on the holiday.
 
-Below: all five Christmas Day games with tip times, the jersey each team wears with a picture of it, why the Specter Edition keeps getting called a Christmas jersey, and a look back at the adidas Christmas uniforms from 2012 to 2016.
+Below: the NBA Christmas Day uniforms for 2026, all five games with tip times and the jersey each team wears with a picture of it; the April leak that was sold as the 2026 Christmas jerseys and what it really was; and a look back at the adidas Christmas uniforms from 2012 to 2016.
 
 ## Quick Answers
 
@@ -24,7 +24,7 @@ Below: all five Christmas Day games with tip times, the jersey each team wears w
 - **Will anyone wear Specter on Christmas?** Not on the schedule. Five of the eight Specter teams play on December 25, and all five wear Specter on other nights in November and December.
 - **When was the last NBA Christmas jersey?** 2016, the last season adidas made the league's uniforms. Nike took over in 2017 and has not made a Christmas set.
 
-## What Every Team Wears on Christmas Day 2026
+## NBA Christmas Day Uniforms 2026: What Every Team Wears
 
 Five games, 10 teams. Every jersey below is from the NBA's official uniform schedule, which we log for all 30 teams. Tip times are Eastern. If a team changes its Christmas jersey, we will update this page the same day.
 
@@ -82,15 +82,41 @@ So the "Christmas jerseys" in those reports are the Specter Edition, and the Spe
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2124935522992988453"></a></blockquote>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">The Knicks' official Specter Edition photos, November 23. Via the New York Knicks</p>
 
-The Specter got called a Christmas jersey twice. When the designs leaked in April, the leak was labeled as the 2026 Christmas set, and [we covered it that way](/stories/nba-christmas-jerseys-2026-leaked). In September, Nike revealed them as the [Specter Edition](/stories/nba-specter-edition-jerseys-2026-27), and we explained [why only eight teams got one](/stories/why-only-8-nba-teams-got-specter-edition-jerseys). The holiday timing is close: the Hawks, Kings, Knicks and Lakers all wear Specter on **December 23**, two days before Christmas.
+The Specter got called a Christmas jersey twice. When the designs leaked in April, the leak was labeled as the 2026 Christmas set, and [we covered it that way](/stories/nba-specter-edition-jerseys-ranked). In September, Nike revealed them as the [Specter Edition](/stories/nba-specter-edition-jerseys-2026-27), and we explained [why only eight teams got one](/stories/why-only-8-nba-teams-got-specter-edition-jerseys). The holiday timing is close: the Hawks, Kings, Knicks and Lakers all wear Specter on **December 23**, two days before Christmas.
 
 What about City Edition? No team wears its 2026-27 City Edition on Christmas either. Most clubs debut theirs from [January 14, 2027](/stories/nba-city-edition-jerseys-2026-27). Miami is the exception among the Christmas teams: its Vice City jersey has been on the floor since November 18, but the Heat are in black Icon at Boston.
 
-## NBA Christmas Jerseys History: 2012 to 2016
+## The April 2026 "Christmas Jersey" Leak, Explained
+
+Most searches for NBA Christmas jerseys in 2026 trace back to one leak. On April 8, photos of eight dark Nike designs spread on X labeled as the league's 2026 Christmas set, and we [reviewed them that way at the time](/stories/nba-specter-edition-jerseys-ranked).
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ZachCohenFB/status/2041927237742542948"></a></blockquote>
+</div>
+
+Every design in the leak shared one template: a black base, a team-colored graphic in the fabric and a small, centered wordmark. The eight teams, and the idea behind each graphic:
+
+- **Atlanta Hawks:** hawk-feather brushstrokes. [Hawks Specter review](/stories/hawks-christmas-jersey-2026)
+- **Boston Celtics:** neon green shapes on black. [Celtics Specter review](/stories/celtics-christmas-jersey-2026)
+- **Detroit Pistons:** hot-rod flames rising from the waist. [Pistons Specter review](/stories/pistons-christmas-jersey-2026)
+- **Golden State Warriors:** a Bay Bridge-inspired pattern. [Warriors Specter Edition jersey](/stories/warriors-specter-edition-jersey-2026-27)
+- **Los Angeles Lakers:** black and deep purple with gold trim. [Lakers Specter Edition jersey](/stories/lakers-specter-edition-jersey-2026-27)
+- **New York Knicks:** black with blue and orange. [Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27)
+- **Philadelphia 76ers:** glowing stars wrapping the sides. [76ers Specter review](/stories/sixers-christmas-jersey-2026)
+- **Sacramento Kings:** a purple glow rising from the hem, a nod to Light the Beam. [Kings Specter review](/stories/kings-christmas-jersey-2026)
+
+The schedule broke the Christmas label first. When the NBA released its 2026-27 schedule, three of the eight teams, the Hawks, Kings and Pistons, had no game on December 25, and five teams that do play on Christmas (the Spurs, Heat, Timberwolves, Thunder and Nuggets) were not in the leak at all. Nike and the NBA then confirmed the designs on September 10 as the Specter Edition. Every one of the 24 Specter games is on another date; the closest are the Hawks, Kings, Knicks and Lakers on December 23. The full collection and every Specter date: [NBA Specter Edition jerseys 2026-27](/stories/nba-specter-edition-jerseys-2026-27).
+
+## NBA Christmas Jerseys History: 2012 To 2016
 
 The NBA wore dedicated Christmas uniforms for five straight years under adidas. Each year had its own idea:
 
 - **2012, "Big Color":** one-color uniforms, the jersey and shorts in the same team color. Miami's all-red set for its Christmas game against the Thunder is the one most fans remember.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BleacherReport/status/1474477750702555140"></a></blockquote>
+</div>
+
 - **2013, "Big Logo":** the sleeved Christmas jerseys. A large logo sat in the middle of the chest, but the short sleeves got all the attention. Adidas said they were lighter than a normal jersey, and some players complained the sleeves affected their shooting.
 - **2014, "First-Name Basis":** the players' first names on the back of the jersey, on a panel below the numbers.
 - **2015, "Christmas Cards":** cursive script lettering inspired by holiday greeting cards. ABC7 calls it the most beloved set of the five.
@@ -114,7 +140,7 @@ No. Nike and the NBA have not announced Christmas uniforms for 2026, and every t
 
 **What jerseys are NBA teams wearing on Christmas Day 2026?**
 
-Spurs black at Knicks white; Heat black at Celtics green; 76ers royal blue at Lakers white; Thunder blue at Timberwolves black; Nuggets royal blue at Warriors white. All from the NBA's official uniform schedule as of November 27.
+Spurs black at Knicks white; Heat black at Celtics green; 76ers royal blue at Lakers white; Thunder blue at Timberwolves black; Nuggets royal blue at Warriors white. All from the NBA's official uniform schedule as of November 30.
 
 **What NBA games are on Christmas Day 2026, and what time?**
 
@@ -127,6 +153,10 @@ Their white Association jersey at Madison Square Garden against the Spurs, who w
 **What are the Lakers wearing on Christmas?**
 
 White, at home against the 76ers in royal blue. The Lakers wear their Specter Edition on December 14, 21 and 23.
+
+**Were the leaked 2026 NBA Christmas jerseys real?**
+
+The designs were real, the label was not. The eight dark Nike jerseys that leaked in April as the 2026 Christmas set were confirmed on September 10 as the Specter Edition, and none of them is scheduled for December 25.
 
 **Are the Specter Edition jerseys the NBA Christmas jerseys?**
 

@@ -1,9 +1,9 @@
 ---
-title: "Falcons Uniform & Jersey Schedule 2026: 1966 Throwback Dates"
+title: "Falcons Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-03"
-excerpt: "Falcons uniform schedule 2026: the 1966 throwback (red helmet, black jersey) is Week 7 vs. the 49ers and Week 13 vs. the Lions. Every jersey, week by week."
+excerpt: "The Falcons uniform this week and every 2026 game: the 1966 throwback (red helmet, black jersey) in Week 7 vs. the 49ers and Week 13 vs. the Lions."
 gradient: "linear-gradient(135deg, #A71930 0%, #6b0f1e 55%, #000000 130%)"
 coverImage: "/images/posts/falcons-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

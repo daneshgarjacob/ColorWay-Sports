@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { buildWinterIndex } from "@/lib/winterTrackerIndex";
+import { slotAfterGroup } from "@/components/MvSlot";
 
 // The /nba-tracker hub: all 30 teams by division with how many games each has
 // confirmed, the basketball counterpart to /nhl-tracker. Counts come from
@@ -107,8 +108,9 @@ export default function NbaTrackerHub() {
         </section>
 
         <section className="max-w-[980px] mx-auto px-5 pt-10">
-          {DIVISIONS.map((div) => (
-            <div key={div.name} className="mb-9">
+          {DIVISIONS.map((div, di) => (
+            <div key={div.name}>
+            <div className="mb-9">
               <h2 className="text-[12px] font-extrabold uppercase tracking-[0.18em] text-black/40 m-0 mb-3">
                 {div.name} Division &middot; {div.conference}
               </h2>
@@ -142,6 +144,8 @@ export default function NbaTrackerHub() {
                     );
                   })}
               </div>
+            </div>
+            {slotAfterGroup(di, DIVISIONS.length)}
             </div>
           ))}
         </section>

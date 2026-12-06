@@ -32,3 +32,21 @@ export function slotAfterCard(i: number, total: number) {
   if (n % 6 === 3 && n < total) return <MvSlot key={`mv-${n}`} device="mobile" />;
   return null;
 }
+
+// Spots between grouped blocks, for the tracker hubs (/nfl-tracker,
+// /nba-tracker, /nhl-tracker, /mlb-tracker), which are division groups of
+// team tiles with no article.prose, so Mediavine's content unit
+// (content_selector "article.prose, #news-feed") had nowhere to go and the
+// pages served the adhesion unit only (12/5). Same targets as the listing
+// pages: a mobile-only spot after every `every` groups, where a phone stacks
+// the tiles one per row, and an all-devices spot after every 2 x `every`
+// groups, never after the last group. Pass every=1 for the NHL's four big
+// divisions. The spacing works out to about one spot per screen and a bit on
+// a phone, no denser than Mediavine's own 28% content spacing on a story.
+export function slotAfterGroup(i: number, total: number, every = 2, className = "mb-9") {
+  const n = i + 1;
+  if (n >= total) return null;
+  if (n % (every * 2) === 0) return <MvSlot className={className} />;
+  if (n % every === 0) return <MvSlot device="mobile" className={className} />;
+  return null;
+}

@@ -1,10 +1,10 @@
 ---
 topViewsRank: 4
-title: "Tampa Bay Buccaneers Jerseys & Uniforms 2026: Full Schedule"
+title: "Buccaneers Uniform Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-08-13"
 updatedDate: "2026-12-03"
-excerpt: "On Monday Night Football, November 30, the Buccaneers wore the pewter helmet, red jersey and pewter pants and lost 38-20 to Carolina. Next: the white 1976 creamsicle throwback on December 6 and the all-pewter jersey on December 20. Every confirmed game so far."
+excerpt: "The Buccaneers uniform this week and every 2026 game: the 1976 creamsicle throwback, the all-pewter look and the result of every game."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-tampa-bay-buccaneers.png"

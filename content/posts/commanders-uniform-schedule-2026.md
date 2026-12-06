@@ -1,9 +1,9 @@
 ---
-title: "Commanders Uniform & Jersey Schedule 2026: Hail Raiser Dates"
+title: "Commanders Uniform & Jersey Schedule 2026: This Week's Jersey"
 category: NFL
 date: "2026-07-16"
 updatedDate: "2026-12-01"
-excerpt: "Commanders uniform schedule 2026: white is the new primary, burgundy nine times, the black Hail Raiser alternate twice. Every Washington jersey, week by week."
+excerpt: "The Commanders uniform this week and every 2026 game: white is the new primary, burgundy nine times and the black Hail Raiser alternate twice."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
 coverImagePosition: "center center"

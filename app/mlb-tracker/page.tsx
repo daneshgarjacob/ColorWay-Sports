@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getPostBySlug } from "@/lib/posts";
 import { buildMlbTeamIndex, firstLoggedDay } from "@/lib/mlbTrackerTeamIndex";
+import { slotAfterGroup } from "@/components/MvSlot";
 
 const TRACKER_SLUG = "mlb-uniform-tracker-2026";
 const DIVISIONS = ["AL East", "AL Central", "AL West", "NL East", "NL Central", "NL West"];
@@ -57,8 +58,9 @@ export default async function MlbTrackerHub() {
         </section>
 
         <section className="max-w-[980px] mx-auto px-5 pt-11">
-          {DIVISIONS.map((div) => (
-            <div key={div} className="mb-9">
+          {DIVISIONS.map((div, di) => (
+            <div key={div}>
+            <div className="mb-9">
               <h2 className="text-[12px] font-extrabold uppercase tracking-[0.18em] text-black/40 m-0 mb-3">
                 {div}
               </h2>
@@ -101,6 +103,8 @@ export default async function MlbTrackerHub() {
                     </Link>
                   ))}
               </div>
+            </div>
+            {slotAfterGroup(di, DIVISIONS.length)}
             </div>
           ))}
         </section>

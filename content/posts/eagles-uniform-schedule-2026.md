@@ -1,9 +1,9 @@
 ---
-title: "Eagles Uniform Schedule 2026: Kelly Green Games and Every Jersey"
+title: "Eagles Uniform Schedule 2026: What The Eagles Wear This Week"
 category: NFL
 date: "2026-08-05"
 updatedDate: "2026-12-01"
-excerpt: "Eagles uniform schedule 2026: Kelly Green is Week 9 vs. the Giants and Week 16 vs. the Texans, all-black is Week 15 vs. Seattle. Every jersey, week by week."
+excerpt: "The Eagles uniform this week and every 2026 game: Kelly Green in Week 9 vs. the Giants and Week 16 vs. the Texans, all-black in Week 15 vs. Seattle."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
 cardStyle: words
 coverImage: "/images/posts/eagles-uniform-schedule-2026/cover.jpg"

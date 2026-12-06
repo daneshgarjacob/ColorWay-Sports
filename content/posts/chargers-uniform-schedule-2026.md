@@ -1,9 +1,9 @@
 ---
-title: "Chargers Uniform & Jersey Schedule 2026: Every Week's Look"
+title: "Chargers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-01"
-excerpt: "Chargers uniform schedule 2026: every jersey and pants combo for all 17 games, from powder blue at home to the Super Chargers navy nights. Week by week."
+excerpt: "The Chargers uniform this week and every 2026 game: powder blue at home, the navy Super Chargers nights and every jersey and pants combo."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

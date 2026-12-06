@@ -338,7 +338,7 @@ The big number is how many games each jersey is scheduled for this season; the l
     }
 
     // --- excerpt
-    s = s.replace(/^excerpt: .*$/m, `excerpt: "The ${short} uniform schedule for 2026-27, updated ${fmt(today)}: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."`);
+    s = s.replace(/^excerpt: .*$/m, `excerpt: "What are the ${short} wearing tonight? Their 2026-27 jersey schedule, updated ${fmt(today)}: every game's uniform, last game and next, with counts."`);
   }
 
   if (s === orig) continue;

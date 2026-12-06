@@ -1,9 +1,9 @@
 ---
-title: "Knicks Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "Knicks Jersey Schedule 2026-27: What The Knicks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Knicks uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #F58426 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -69,7 +69,6 @@ The big number is how many games each jersey is scheduled for this season; the l
 ## More Knicks Coverage
 
 - [Knicks Specter Edition Jersey: What The Blue And Black Uniform Looks Like And Every Game They Wear It](/stories/knicks-specter-edition-jersey-2026-27)
-- [Knicks Wear Specter Edition Jerseys For The First Time Vs. Hawks: How They Looked, The Final Score And When They Wear Them Next](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the Knicks are one of the eight oldest franchises, founded in 1946 as an original BAA team
 - [The Knicks Won the 2026 Title in Almost the Exact Same Uniform as 1973 — Spot the Difference](/stories/knicks-1973-vs-2026-championship-uniforms-compared)
 - [New York Knicks 2026 NBA Champions Hat and T-Shirt: Locker Room Gear Graded](/stories/knicks-2026-nba-champions-hat-shirt-graded)

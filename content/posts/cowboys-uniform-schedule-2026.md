@@ -1,9 +1,9 @@
 ---
-title: "Dallas Cowboys Uniform Schedule 2026: What Jersey They Are Wearing This Week"
+title: "Cowboys Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
 updatedDate: "2026-12-01"
-excerpt: "Dallas Cowboys jersey schedule 2026: white ten times, navy three, the all-white Color Rush three, plus the Thanksgiving Classic vs. Philadelphia. Week by week."
+excerpt: "The Cowboys uniform this week and every 2026 game: white ten times, navy three, the all-white Color Rush three and the Thanksgiving Classic."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
 cardStyle: words
 coverImage: "/images/posts/cowboys-uniform-schedule-2026/cover.jpg"

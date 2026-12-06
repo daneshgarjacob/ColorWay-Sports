@@ -28,14 +28,14 @@ teams: ["boston-celtics"]
   <div style="padding: 1.4em; background: #ffffff;">
     <p style="margin: 0 0 0.9em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>Confirmed September 10, 2026: this is the Nike Specter Edition.</strong> Nike and the NBA named the line for eight of the league's oldest franchises, the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, as a fifth uniform alongside Icon, Association, Statement and City Edition, debuting later this fall. It was never a Christmas jersey and it is not a City Edition. The review below stands because the design does; the label is corrected. Our full explainer and ranking: <a href="/stories/nba-specter-edition-jerseys-2026-27" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys 2026-27</a>.</p>
     <p style="margin: 0 0 0.8em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>This club is on the confirmed December 25 slate</strong>, so a Christmas jersey is still possible. But three of the eight designs in this leak belong to teams that are off that day, which puts the whole set in doubt.</p>
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-christmas-jerseys-2026-leaked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
   </div>
 </div>
 
 <img src="/images/posts/nba-xmas-2026-celtics/celtics-specter-nba.jpg" alt="Boston Celtics Specter Edition jersey at the Nike and NBA reveal" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Image via NBA</p>
 
-We already covered the [full 2026 NBA Christmas jersey collection](/stories/nba-christmas-jerseys-2026-leaked) and gave the overall set a pretty rough grade. Most of those designs missed the mark. But when you pull the Celtics jersey out on its own and really look at it, this one actually holds up better than the rest of the group.
+We already covered the [full 2026 NBA Christmas jersey collection](/stories/nba-specter-edition-jerseys-ranked) and gave the overall set a pretty rough grade. Most of those designs missed the mark. But when you pull the Celtics jersey out on its own and really look at it, this one actually holds up better than the rest of the group.
 
 The neon green on a black base just works for Boston. The Celtics have always owned that shade of green, and when you light it up against a dark background, it pops in a way that feels natural for the brand. It does not feel forced the way some of the other teams' Christmas jerseys do. The green aurora-style graphics woven into the fabric have an energy to them that actually fits the Celtics aesthetic.
 
@@ -73,6 +73,6 @@ And then there is the Nike swoosh sitting dead center on the chest. We have said
   </div>
 </div>
 
-This is one of the better jerseys in Nike's 2026 Christmas collection. The color works, the design is not overly busy, and it feels like something that actually belongs on the Celtics. The number placement and the centered Nike logo keep it from reaching that next tier, but compared to the rest of the leaked Christmas designs, Boston came out ahead. Check out our [full 2026 NBA Christmas jersey rankings](/stories/nba-christmas-jerseys-2026-leaked) to see how every team stacked up.
+This is one of the better jerseys in Nike's 2026 Christmas collection. The color works, the design is not overly busy, and it feels like something that actually belongs on the Celtics. The number placement and the centered Nike logo keep it from reaching that next tier, but compared to the rest of the leaked Christmas designs, Boston came out ahead. Check out our [full 2026 NBA Christmas jersey rankings](/stories/nba-specter-edition-jerseys-ranked) to see how every team stacked up.
 
 *Image via NBA*

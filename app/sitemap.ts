@@ -11,6 +11,7 @@ import { allRecordTeamSlugs } from "@/lib/uniformRecords";
 import { browsePaths } from "@/lib/browse";
 import teamPageIds from "@/content/data/team-page-ids.json";
 import { getBowlGames } from "@/lib/bowlGames";
+import { storyModifiedIso } from "@/lib/articleMeta";
 
 // Built once per deploy and served from the CDN. Without this the sitemap was
 // rendered on demand for every crawler hit, re-parsing all posts each time.
@@ -57,7 +58,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const postUrls = posts.map((post) => ({
     url: `https://www.colorwaysports.com/stories/${post.slug}`,
-    lastModified: new Date(post.updatedDate || post.date),
+    // updatedDate (else date) from frontmatter, same instant as the page's dateModified.
+    lastModified: new Date(storyModifiedIso(post)),
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));

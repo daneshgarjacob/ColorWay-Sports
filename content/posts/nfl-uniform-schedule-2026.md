@@ -3,7 +3,7 @@ topViewsRank: 5
 title: "NFL Uniform Schedule 2026: Every Team's Jersey This Week"
 category: "NFL"
 date: "2026-08-18"
-updatedDate: "2026-09-30"
+updatedDate: "2026-12-05"
 excerpt: "The 2026 NFL uniform and jersey schedule: what all 32 teams wear this week, every confirmed alternate and Rivalries date, and the Bears and Rams on Christmas Day."
 gradient: "linear-gradient(135deg, #13294B 0%, #0B1A2F 52%, #2f6bed 100%)"
 cardStyle: words
@@ -13,9 +13,34 @@ league: "nfl"
 teams: []
 ---
 
+## This Week: NFL Week 13 Uniforms (December 3-7)
+
+Week 13 has 14 games, with the Ravens, Colts, Jets and Raiders on bye. Here is every matchup and what both teams wear, from the teams' own game-week posts and published uniform schedules. **Confirmed** means the team posted the look for this game, **scheduled** means it is on the team's published season schedule, and **expected** follows that team's home-and-road pattern until it posts. Pictures, pants and the story behind every alternate are in the full [NFL Week 13 uniforms guide](/stories/nfl-week-13-uniforms-2026).
+
+| Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
+|---|---|---|---|
+| Thu 12/3, 8:15 p.m. | Chiefs at Rams (Final: Chiefs 17, Rams 10) | Red helmet, white jersey, red pants (worn) | Classic Sol: gold jersey, white pants (worn) |
+| Sun 12/6, 1:00 p.m. | Lions at Falcons | White jersey (expected) | 1966 throwback: red helmet, black jersey, white pants (confirmed) |
+| Sun 12/6, 1:00 p.m. | Jaguars at Bears | Black helmet, teal jersey, teal pants (confirmed) | 1936 Classic throwback: white jersey, navy pants (confirmed) |
+| Sun 12/6, 1:00 p.m. | Bengals at Browns | White jersey, black pants (confirmed) | Orange helmet, brown jersey, orange pants (confirmed) |
+| Sun 12/6, 1:00 p.m. | Commanders at Titans | White jersey (scheduled) | Titans Blue jersey (expected) |
+| Sun 12/6, 1:00 p.m. | Packers at Saints | Gold helmet, white jersey, gold pants (confirmed) | Gold helmet, black jersey, black pants (confirmed) |
+| Sun 12/6, 1:00 p.m. | 49ers at Giants | White jersey (scheduled) | Legacy Blue: royal blue jersey, striped white pants (confirmed) |
+| Sun 12/6, 1:00 p.m. | Chargers at Buccaneers | Gold Charger Power jersey, white pants (confirmed) | Creamsicle throwback: all white (confirmed) |
+| Sun 12/6, 4:05 p.m. | Dolphins at Broncos | White jersey (expected) | Sunset Orange jersey (scheduled) |
+| Sun 12/6, 4:05 p.m. | Eagles at Cardinals | White jersey (expected) | Cardinal Red jersey (scheduled) |
+| Sun 12/6, 4:25 p.m. | Panthers at Vikings | White jersey (scheduled) | Purple jersey, white pants (scheduled) |
+| Sun 12/6, 4:25 p.m. | Bills at Patriots | White jersey (expected) | Nor'easter: Storm Blue jersey, white pants (confirmed) |
+| Sun 12/6, 8:20 p.m. | Texans at Steelers | Navy helmet, all white (confirmed) | 1933 throwback, gold helmet (confirmed) |
+| Mon 12/7, 8:15 p.m. | Cowboys at Seahawks | Silver helmet, white jersey (scheduled) | Royal blue throwback, silver pants (confirmed) |
+
+**The Week 13 alternates:** both Los Angeles teams in gold (the Rams' Classic Sol on Thursday, the Chargers' Charger Power at Tampa Bay), the Buccaneers' creamsicle throwback, the Patriots' Nor'easter Rivalries uniform, the Falcons' 1966 throwback, the Bears' 1936 Classic throwback, the Giants' Legacy Blue, the Steelers' 1933 throwback with the gold helmet on Sunday night and the Seahawks' royal blue throwback on Monday night.
+
+**Coming up:** the Bears, Packers, Bills, Broncos, Rams and Seahawks play on Christmas Day, with every look in [NFL Christmas Day uniforms 2026](/stories/nfl-christmas-day-uniforms-2026). After Week 18: [NFL playoff uniforms 2026-27](/stories/nfl-playoff-uniforms-2026-27), with the rules and what every team in playoff position wears, and [Super Bowl LXI uniforms](/stories/super-bowl-lxi-uniforms-2027) at SoFi Stadium. Every past week's results are logged in the [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+
 Every NFL team now carries a closet instead of a uniform. A home jersey, a road white, a color rush or throwback, and in 2026 a brand-new Rivalries jersey that most clubs wear exactly once. The hard part is finding out **when** each one actually comes out, because the league does not publish a single calendar and most teams announce their alternate dates one press release at a time.
 
-So we built the whole thing. Below is the 2026 uniform and jersey schedule for all 32 teams, division by division, with a link to the full week-by-week breakdown for every club. For this week's games, including the Broncos' orange throwback against the Seahawks' royal blue on Thursday night, see our [NFL Week 6 uniforms guide](/stories/nfl-week-6-uniforms-2026), and for last week, with every Week 5 look and grade, our [NFL Week 5 uniforms guide](/stories/nfl-week-5-uniforms-2026).
+So we built the whole thing. Below is the 2026 uniform and jersey schedule for all 32 teams, division by division, with a link to the full week-by-week breakdown for every club. This week's games are in the table above, and last week's, with every Week 12 and Thanksgiving look, are in our [NFL Week 12 uniforms guide](/stories/nfl-week-12-uniforms-2026).
 
 Here is what surprised us most: **25 of the 32 teams have now confirmed specific dates for their alternates, and three never published an alternate schedule at all.** The Steelers are bringing back the 1933 throwback and the gold helmet without ever putting out a calendar for it, and it lands Week 12 against Denver. The Raiders published their home game themes and did not mention a uniform once, and their one departure is a classic white throwback at New England in Week 5.
 

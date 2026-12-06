@@ -1,9 +1,9 @@
 ---
-title: "Nets Uniform Schedule 2026-27: Every Jersey for All 82 Games, Including 17 Classic Nights"
+title: "Nets Jersey Schedule 2026-27: What The Nets Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Nets uniform schedule for 2026-27: what they wore last game, what they wear next, and the jersey for every game: 22 Association, 18 Statement, 17 Classic, 14 Icon, 11 City."
+excerpt: "What are the Nets wearing tonight? Every 2026-27 game's jersey: 22 Association, 18 Statement, 17 Classic, 14 Icon and 11 City nights."
 gradient: "linear-gradient(135deg, #000000 0%, #FFFFFF 100%)"
 cardStyle: words
 kicker: Uniform Schedule

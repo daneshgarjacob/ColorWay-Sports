@@ -19,7 +19,7 @@ teams: ["los-angeles-lakers"]
   <div style="padding: 1.4em; background: #ffffff;">
     <p style="margin: 0 0 0.9em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>Confirmed September 10, 2026: this is the Nike Specter Edition.</strong> Nike and the NBA named the line for eight of the league's oldest franchises, the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, as a fifth uniform alongside Icon, Association, Statement and City Edition, debuting later this fall. It was never a Christmas jersey and it is not a City Edition. The review below stands because the design does; the label is corrected. Our full explainer and ranking: <a href="/stories/nba-specter-edition-jerseys-2026-27" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys 2026-27</a>. <strong>Update, November 23:</strong> the Lakers posted their official photos and confirmed the December 14 debut: <a href="/stories/lakers-specter-edition-jersey-2026-27" style="color: #2f6bed; font-weight: 700;">Lakers Specter Edition Jersey: every game and the official photos</a>.</p>
     <p style="margin: 0 0 0.8em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>This club is on the confirmed December 25 slate</strong>, so a Christmas jersey is still possible. But three of the eight designs in this leak belong to teams that are off that day, which puts the whole set in doubt.</p>
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-christmas-jerseys-2026-leaked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
   </div>
 </div>
 
@@ -28,7 +28,7 @@ teams: ["los-angeles-lakers"]
 
 We are Lakers fans here at ColorWay Sports, and that makes this grade sting even more. The Los Angeles Lakers' 2026 Christmas Day jersey is a letdown. It features a dark purple satin texture layered over a black base, and the result is a jersey that feels way too muted for a franchise built on showtime energy and one of the most recognizable color palettes in all of sports.
 
-We graded the entire [2026 NBA Christmas jersey collection](/stories/nba-christmas-jerseys-2026-leaked) and the Lakers' entry was one of the more disappointing designs in the set. The purple is there, but it is buried under so much darkness that you almost have to squint to see it. The gold barely shows up at all. For a team whose identity is literally purple and gold, this jersey does not do nearly enough with either color.
+We graded the entire [2026 NBA Christmas jersey collection](/stories/nba-specter-edition-jerseys-ranked) and the Lakers' entry was one of the more disappointing designs in the set. The purple is there, but it is buried under so much darkness that you almost have to squint to see it. The gold barely shows up at all. For a team whose identity is literally purple and gold, this jersey does not do nearly enough with either color.
 
 ## Not Enough Purple, Not Enough Pop
 
@@ -40,7 +40,7 @@ The Lakers have a long history of looking great on Christmas Day. Think about th
 
 Compared to teams like the [Hawks, who got bold brushstrokes and actual color](/stories/hawks-christmas-jersey-2026) in their Christmas design, the Lakers jersey feels drab. It is not the worst jersey in the collection, but for a franchise with this much brand equity and visual history, landing in the middle of the pack is not good enough. The Lakers should never have a forgettable Christmas jersey, and this one is dangerously close to that.
 
-Check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked) to see where every team landed.
+Check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-specter-edition-jerseys-ranked) to see where every team landed.
 
 ## The Grade
 

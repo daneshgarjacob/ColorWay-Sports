@@ -104,7 +104,7 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Update, December 3, 2026:** after seeing it on court, Jake lowered the Knicks' grade from a B+ to a B-.
 
-**Our grade: B-** on court (B+ from the official photos). The most team color of the eight, and the stripes are a smart nod to Knicks pinstripes, but the spray texture gets muddy from a distance. No. 4 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked), down from No. 1, and ahead of the 76ers, also a B-. The full game story is in [Knicks wear Specter Edition jerseys for the first time vs. Hawks](/stories/knicks-specter-jersey-debut-hawks-2026), and the jersey breakdown is in [the Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27).
+**Our grade: B-** on court (B+ from the official photos). The most team color of the eight, and the stripes are a smart nod to Knicks pinstripes, but the spray texture gets muddy from a distance. No. 4 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked), down from No. 1, and ahead of the 76ers, also a B-. The full game story and the jersey breakdown are in [the Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27).
 
 **Next Knicks Specter nights:** December 23 vs the Jazz and December 27 vs the Nets, both at Madison Square Garden. Every Knicks game is in our [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27).
 
@@ -286,7 +286,6 @@ Yes. The Kings put theirs on sale November 28, the Warriors started selling thei
 - [NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded](/stories/nba-specter-edition-jerseys-2026-27)
 - [NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best](/stories/nba-specter-edition-jerseys-ranked)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
-- [Knicks Wear Specter Edition Jerseys For The First Time Vs. Hawks](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [Knicks Specter Edition Jersey](/stories/knicks-specter-edition-jersey-2026-27)
 - [Warriors Specter Edition Jersey](/stories/warriors-specter-edition-jersey-2026-27)
 - [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27)

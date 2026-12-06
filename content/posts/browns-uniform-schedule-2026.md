@@ -1,8 +1,8 @@
 ---
-title: "Cleveland Browns Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Browns Uniform Schedule 2026: What The Browns Wear This Week"
 category: NFL
 date: "2026-08-16"
-excerpt: "The Browns have worn the all-brown Alpha Dawg three times in 2026 and are 2-1 in it. Next is Cincinnati at home on December 6, confirmed: orange helmet, brown jersey, orange pants. Here is the full 2026 jersey schedule, week by week."
+excerpt: "The Browns uniform this week and every 2026 game: the all-brown Alpha Dawg, the orange and white sets and the record in each look."
 updatedDate: "2026-12-03"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"

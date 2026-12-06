@@ -13,7 +13,7 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 3 of the 2026 NFL season was the loudest uniform week to that point. Two brand-new sets were scheduled to make their first appearance, the Buffalo Bills' gray **Nickel City** uniform against the Chargers and the Indianapolis Colts' **Anvil Strike** Rivalries uniform against the Texans. Denver was set to bring out **Midnight Navy** on Sunday Night Football, Jacksonville announced the teal **Prowler throwback**, and Baltimore was set to wear purple against Dallas at the Maracanã in Rio de Janeiro.
+Week 3 of the 2026 NFL season was the loudest uniform week to that point. Two brand-new sets were scheduled to make their first appearance, the Buffalo Bills' gray **Nickel City** uniform against the Chargers and the Indianapolis Colts' **Anvil Strike** Rivalries uniform against the Texans. Denver was set to bring out **Midnight Navy** on Sunday Night Football, Jacksonville announced the teal **Prowler throwback**, and Baltimore was set to wear purple against Dallas at the Maracanã in Rio de Janeiro. Every team's jersey for every week of the season, plus this week's full slate, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
 Below is every Week 3 look we knew before kickoff, starting with the special ones and then all 16 games in order. **Confirmed** means the team had announced the combination before the game. **Projected** was our read from that team's uniform schedule; what was actually worn is in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 

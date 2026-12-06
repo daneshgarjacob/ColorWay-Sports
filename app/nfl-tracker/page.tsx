@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { getPostBySlug } from "@/lib/posts";
 import { buildNflTeamIndex } from "@/lib/nflTrackerTeamIndex";
 import { getNflLatestFromTracker } from "@/lib/nflTeamLatest";
+import { slotAfterGroup } from "@/components/MvSlot";
 
 // The /nfl-tracker hub: all 32 clubs by division, each linking to its week-by-week
 // uniform calendar, the football counterpart to /mlb-tracker and /nhl-tracker.
@@ -73,13 +74,14 @@ export default async function NflTrackerHub() {
         </section>
 
         <section className="max-w-[980px] mx-auto px-5 pt-11">
-          {Object.entries(DIVISIONS).map(([div, nicknames]) => {
+          {Object.entries(DIVISIONS).map(([div, nicknames], di, divs) => {
             const teams = nicknames
               .map((n) => all.find((t) => t.nickname === n))
               .filter((t): t is NonNullable<typeof t> => Boolean(t));
             if (!teams.length) return null;
             return (
-              <div key={div} className="mb-9">
+              <div key={div}>
+              <div className="mb-9">
                 <h2 className="text-[12px] font-extrabold uppercase tracking-[0.18em] text-black/40 m-0 mb-3">
                   {div}
                 </h2>
@@ -107,6 +109,8 @@ export default async function NflTrackerHub() {
                     );
                   })}
                 </div>
+              </div>
+              {slotAfterGroup(di, divs.length)}
               </div>
             );
           })}

@@ -1,9 +1,9 @@
 ---
-title: "Bucks Uniform Schedule 2026-27: Every Jersey for All 80 Games, Counted"
+title: "Bucks Jersey Schedule 2026-27: What The Bucks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Bucks uniform schedule for 2026-27: what they wore last game, what they wear next, and the jersey for every game: 29 Association, 21 Icon, 19 Statement, 11 City."
+excerpt: "What are the Bucks wearing tonight? Every 2026-27 game's jersey, last game and next: 29 Association, 21 Icon, 19 Statement and 11 City nights."
 gradient: "linear-gradient(135deg, #00471B 0%, #EEE1C6 100%)"
 cardStyle: words
 kicker: Uniform Schedule

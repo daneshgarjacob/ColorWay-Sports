@@ -1,9 +1,9 @@
 ---
-title: "Indianapolis Colts Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
 updatedDate: "2026-11-29"
-excerpt: "The Colts' 2026 alternate schedule: the new Anvil Strike Rivalries jersey debuts Week 3 vs the Texans, the White Out returns Week 9, and Indiana Nights closes Week 16."
+excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-indianapolis-colts.png"

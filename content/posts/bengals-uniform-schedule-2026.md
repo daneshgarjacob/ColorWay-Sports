@@ -1,10 +1,10 @@
 ---
 topViewsRank: 2
-title: "Bengals Jerseys & Uniforms 2026: Schedule and This Week's Look"
+title: "Bengals Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-02"
-excerpt: "Bengals uniform schedule 2026, week by week: what Cincinnati wore in every game, the result, and its 8-3 record by uniform. Last game: striped orange helmet, black jersey and orange pants in a 19-9 win over the Saints, in all white, on Sunday, Nov. 29. Next: confirmed white jersey, black pants and white socks at Cleveland in Week 13 on Sunday, Dec. 6, then orange vs. the Chiefs and White Bengal Stripe night on New Year's Eve."
+excerpt: "The Bengals uniform this week and every 2026 game: what Cincinnati wore, each result, its record by uniform, White Bengal Stripe night on New Year's Eve."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg"
 coverImagePosition: "center center"

@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { Fragment } from "react";
+import MvSlot from "@/components/MvSlot";
 import fs from "fs";
 import path from "path";
 
@@ -81,10 +83,14 @@ export default function TrackersPage() {
           What every team actually wore, every game, logged the morning after. Pick a league, or open the calendars to see one team&apos;s whole season.
         </p>
         <div className="grid gap-4 mt-7">
-          {TRACKERS.map((t) => {
+          {TRACKERS.map((t, ti) => {
             const st = trackerStats(t.slug);
             return (
-            <div key={t.league} className="rounded-2xl border border-border bg-white overflow-hidden">
+            <Fragment key={t.league}>
+            {/* One Mediavine spot halfway down (components/MvSlot.tsx): this
+                page has no article.prose, so without it only the adhesion unit ran. */}
+            {ti === 2 && <MvSlot />}
+            <div className="rounded-2xl border border-border bg-white overflow-hidden">
               <div className="h-1.5" style={{ background: t.color }} />
               <div className="p-5 relative">
                 {/* eslint-disable-next-line @next/next/no-img-element -- public/ images are served raw site-wide */}
@@ -131,6 +137,7 @@ export default function TrackersPage() {
                 </div>
               </div>
             </div>
+            </Fragment>
             );
           })}
         </div>

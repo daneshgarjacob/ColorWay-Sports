@@ -1,9 +1,9 @@
 ---
-title: "Warriors Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "Warriors Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Warriors uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the Warriors wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D428A 0%, #FFC72C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -72,7 +72,6 @@ The big number is how many games each jersey is scheduled for this season; the l
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the Warriors are one of the eight oldest franchises, founded in 1946 as the Philadelphia Warriors
 - [NBA Play-In 2026 Night 2 Uniform Review: Magic vs Sixers and Warriors vs Clippers Jerseys Graded](/stories/nba-play-in-2026-night-2-jersey-review)
 - [NBC Sports NBA Score Bug 2026: Clean Template Shared by Four Teams](/stories/nbc-nba-scorebug-2026)
-- [Golden State Warriors 2026 NBA Christmas Jersey Leaked: Bay Bridge Design Falls Flat](/stories/warriors-christmas-jersey-2026)
 
 ## Frequently Asked Questions
 

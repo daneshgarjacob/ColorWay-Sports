@@ -68,10 +68,15 @@ function dims(file) {
 }
 
 const SRC = /(?:src=["']|\]\()(\/[^"')\s?#]+\.(?:jpe?g|png|gif|webp))/gi;
+// Frontmatter covers (stories' coverImage, Wire items' image). Their sizes go
+// into the Article structured data and the RSS feed (lib/articleMeta.ts), which
+// must state an image's real width.
+const FRONTMATTER = /^(?:coverImage|image):\s*["']?(\/[^"'\s?#]+\.(?:jpe?g|png|gif|webp))/gim;
 const wanted = new Set();
 for (const md of walk(join(root, "content"))) {
   const text = readFileSync(md, "utf8");
   for (const m of text.matchAll(SRC)) wanted.add(m[1]);
+  for (const m of text.matchAll(FRONTMATTER)) wanted.add(m[1]);
 }
 
 const out = {};

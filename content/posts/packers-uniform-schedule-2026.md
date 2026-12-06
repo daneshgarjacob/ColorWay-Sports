@@ -1,9 +1,9 @@
 ---
-title: "Packers Uniform & Jersey Schedule 2026: 1923 Throwback Dates"
+title: "Packers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
 updatedDate: "2026-12-03"
-excerpt: "Packers uniform schedule 2026: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set. Every Green Bay jersey, week by week, and this week's look."
+excerpt: "The Packers uniform this week and every 2026 game: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/packers-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

@@ -1,9 +1,9 @@
 ---
-title: "New England Patriots Jerseys & Uniforms 2026: Full Schedule"
+title: "Patriots Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-01"
-excerpt: "The Patriots have dated both alternates: the red Pat Patriot throwback in Weeks 5 and 14, and the Nor'easter Rivalries uniform in Week 13. The full 2026 jersey schedule, week by week."
+excerpt: "The Patriots uniform this week and every 2026 game: the red Pat Patriot throwback in Weeks 5 and 14 and the Nor'easter Rivalries uniform in Week 13."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

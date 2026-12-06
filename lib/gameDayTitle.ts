@@ -122,7 +122,9 @@ function compose(g: Game, today: number, maxTtl: number, now: Date, maxOffset = 
   const offset = g.day - today; // 0 = game day, 1 = the day before
   if (offset < 0 || offset > maxOffset) return null;
   const early = offset > 1;
-  const whenWord = offset === 0 ? "Today" : early ? "This Week" : DOW_LONG[g.dow];
+  // More than six days out (an NFL bye week): "next game", never "this week".
+  const far = offset > 6;
+  const whenWord = offset === 0 ? "Today" : far ? "Next Game" : early ? "This Week" : DOW_LONG[g.dow];
   const question = `What Are the ${g.team} Wearing ${whenWord}?`;
   const status = g.confirmed ? "Confirmed" : "Expected";
   const vs = `${g.home ? "vs" : "at"} ${g.opponent}`;
@@ -142,7 +144,9 @@ function compose(g: Game, today: number, maxTtl: number, now: Date, maxOffset = 
   const head = heads.find((h) => h.length <= TITLE_MAX) ?? question;
 
   const lead =
-    offset === 0 ? (g.evening ? "tonight" : "today") : early ? "this week" : DOW_LONG[g.dow];
+    offset === 0
+      ? g.evening ? "tonight" : "today"
+      : far ? "next game" : early ? "this week" : DOW_LONG[g.dow];
   const date = `${DOWS[g.dow]}, ${MON[g.m - 1]} ${g.d}`;
   const verdict = g.confirmed
     ? g.confirmedNote ?? "Confirmed."
@@ -229,7 +233,12 @@ export function nflGameDay(entry: NflTeamEntry, now: Date): GameDayResult {
   // Titles change only on game day and the day before; from 6 days out the
   // meta description already answers "what are they wearing this week"
   // (audience report 11/13: those searches showed us 25.6K times at 7% CTR).
-  const inWindow = next.day - today <= 6 && next.k.timeSet;
+  // Bye weeks (12/5 title pass): up to 13 days out the description still names
+  // the next game ("Chiefs uniform next game: ..."), instead of falling back to
+  // the hand-written excerpt. Only the description; the box heading and title
+  // stay as they are (no `week` below), and the page refreshes daily, not hourly.
+  const daysOut = next.day - today;
+  const inWindow = daysOut <= 13 && next.k.timeSet;
   if (!inWindow) return { gameDay: null, revalidate: ttlUntilWindow(next.day, today, now) };
 
   // In the window but nothing we can stand behind: look again at midnight.
@@ -289,12 +298,12 @@ export function nflGameDay(entry: NflTeamEntry, now: Date): GameDayResult {
       suffix: " | 2026 Uniform Schedule",
     },
     today,
-    HOUR,
+    daysOut > 6 ? 86400 : HOUR,
     now,
-    6,
+    13,
   );
   if (!gd) return outside;
-  gd.week = k.week;
+  if (daysOut <= 6) gd.week = k.week;
   return { gameDay: gd, revalidate: gd.revalidate };
 }
 
@@ -404,7 +413,9 @@ export function seasonTableGameDay(slug: string, contentHtml: string, now: Date)
 
   const next = rows.find((r) => r.day >= today);
   if (!next) return { gameDay: null };
-  if (next.day - today > 1) return { gameDay: null, revalidate: ttlUntilWindow(next.day, today, now) };
+  // Up to six days out the description names the next game ("this week"), so
+  // it answers the question between games too (12/5 title pass; was 1 day).
+  if (next.day - today > 6) return { gameDay: null, revalidate: ttlUntilWindow(next.day, today, now) };
 
   const outside = { gameDay: null, revalidate: clampTtl(secsToEtMidnight(now, 1), 86400) };
   const status = next.status.toLowerCase();
@@ -432,6 +443,7 @@ export function seasonTableGameDay(slug: string, contentHtml: string, now: Date)
     today,
     86400,
     now,
+    6,
   );
   // NBA and NHL clubs play 3-4 times a week, so a game-day title sat on these
   // posts nearly every day and "Uniform Schedule" left the snippet. Clicks fell

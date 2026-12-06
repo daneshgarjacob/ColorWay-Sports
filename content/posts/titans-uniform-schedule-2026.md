@@ -1,9 +1,9 @@
 ---
-title: "Tennessee Titans Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Titans Uniform Schedule 2026: What The Titans Wear This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-01"
-excerpt: "The Titans' 2026 uniform schedule: the first season in the new jerseys, week by week, plus the new Music City Rivalries uniform and its confirmed Week 10 debut."
+excerpt: "The Titans uniform this week and every 2026 game: the first season in the new jerseys and the Music City Rivalries uniform."
 gradient: "linear-gradient(135deg, #4B92DB 0%, #2b6ea8 55%, #0C2340 130%)"
 coverImage: "/images/posts/titans-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

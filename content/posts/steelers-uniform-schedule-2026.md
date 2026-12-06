@@ -1,10 +1,10 @@
 ---
 topViewsRank: 11
-title: "Pittsburgh Steelers Jerseys & Uniforms 2026: Full Schedule"
+title: "Steelers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-02"
-excerpt: "Confirmed: the Steelers wear the 1933 throwback and gold helmet against Houston on Sunday Night Football, December 6, after the all-black Color Rush beat Denver 27-5 on Black Friday. Here is the full 2026 jersey schedule, week by week."
+excerpt: "The Steelers uniform this week and every 2026 game: the 1933 throwback with the gold helmet, the all-black Color Rush and every Pittsburgh combo."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 coverImage: "/images/posts/steelers-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

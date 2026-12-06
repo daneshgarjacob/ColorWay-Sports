@@ -1,10 +1,10 @@
 ---
 topViewsRank: 3
-title: "Detroit Lions Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-01"
-excerpt: "Detroit debuts its Rivalries uniform on November 1 against the Vikings. Here is the full 2026 Lions jersey schedule, week by week, with Munich and Thanksgiving explained."
+excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

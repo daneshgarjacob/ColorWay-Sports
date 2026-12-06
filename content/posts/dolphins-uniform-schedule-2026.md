@@ -1,9 +1,9 @@
 ---
-title: "Miami Dolphins Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Dolphins Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-01"
-excerpt: "The Dolphins' 2026 uniform schedule: confirmed dates for the white throwback jersey and the Dark Water Rivalries uniform, plus a week-by-week look at the aqua and white sets."
+excerpt: "The Dolphins uniform this week and every 2026 game: the white throwback, the Dark Water Rivalries uniform and every aqua and white game."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 coverImage: "/images/posts/dolphins-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

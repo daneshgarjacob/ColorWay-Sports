@@ -303,7 +303,7 @@ Five teams are wearing a tribute on the jersey all season.
 
 **Knicks ring night.** The gold-trimmed Association white on Oct 20, graded A+, covered above.
 
-**Christmas.** The "Christmas jerseys" that leaked in the spring turned out to be the Specter Edition, and no Specter game is on Christmas Day. Here is how that leak played out: [NBA Christmas jerseys 2026 leak](/stories/nba-christmas-jerseys-2026-leaked).
+**Christmas.** The "Christmas jerseys" that leaked in the spring turned out to be the Specter Edition, and no Specter game is on Christmas Day. Here is how that leak played out: [NBA Christmas jerseys 2026](/stories/nba-christmas-day-jerseys-2026).
 
 ## Coming in 2027-28
 

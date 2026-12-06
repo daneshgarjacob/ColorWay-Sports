@@ -1,9 +1,9 @@
 ---
-title: "49ers Uniform & Jersey Schedule 2026: 1994 Throwback Dates"
+title: "49ers Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-01"
-excerpt: "49ers uniform schedule 2026: the 1994 throwbacks come out three times, and the all-black Rivalries uniform returns Week 14 vs. the Rams. Every jersey, week by week."
+updatedDate: "2026-12-05"
+excerpt: "The 49ers uniform this week and every 2026 game: the 1994 throwbacks three times and the all-black Rivalries uniform in Week 14 vs. the Rams."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 cardStyle: words
 logoSrc: "/logos/leagues/nfl.png"
@@ -15,6 +15,17 @@ teams: ["san-francisco-49ers"]
 The 49ers released their 2026 uniform schedule, and it is a tale of two alternates: the look everybody loves and the look nobody asked for. San Francisco will break out its gorgeous 1994 throwbacks three separate times, and it will also bring back the all-black Rivalries uniform that has divided the fan base since the day it dropped. Here is every special look on the calendar and what we make of each.
 
 **Week 13:** the 49ers play at the Giants on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+
+**49ers jersey schedule for the rest of 2026**, from the team's announced specials and its scarlet-at-home, white-on-the-road pattern (full grid and every past week below):
+
+- **Week 13, Sunday, December 6, at Giants:** white
+- **Week 14, Sunday, December 13, vs. Rams:** black Rivalries (team-announced)
+- **Week 15, Thursday, December 17, at Chargers:** white 1994 throwback (team-announced)
+- **Week 16, Sunday, December 27, at Chiefs:** white
+- **Week 17, Sunday, January 3, vs. Eagles:** red 1994 throwback (team-announced)
+- **Week 18, at Cardinals (date set by the NFL after Week 17):** white
+
+Every team's look, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
 Want them graded instead? Here is [every San Francisco 49ers jersey ranked](/stories/49ers-jerseys-2026-ranked), worst to best.
 

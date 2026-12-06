@@ -1,9 +1,9 @@
 ---
-title: "Arizona Cardinals Uniform Schedule 2026: Every Jersey by Week"
+title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-01"
-excerpt: "Arizona Cardinals uniform schedule 2026: the desert Rivalries jersey once, black twice, red seven times including two road games, white seven times. Week by week."
+excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

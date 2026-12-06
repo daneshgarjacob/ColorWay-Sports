@@ -14,6 +14,9 @@ export default function robots(): MetadataRoute.Robots {
         "/*?dpl=",
       ],
     },
-    sitemap: "https://www.colorwaysports.com/sitemap.xml",
+    sitemap: [
+      "https://www.colorwaysports.com/sitemap.xml",
+      "https://www.colorwaysports.com/news-sitemap.xml",
+    ],
   };
 }

@@ -1,10 +1,10 @@
 ---
 topViewsRank: 8
-title: "Texans Uniform & Jersey Schedule 2026: Battle Red Dates"
+title: "Texans Uniform Schedule 2026: What The Texans Wear This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-03"
-excerpt: "Texans uniform schedule 2026, week by week: next is Week 13 at Pittsburgh on Sunday night, Dec. 6, confirmed all white: navy helmet, white jersey, white pants. Last game, the navy helmet, Deep Steel Blue jersey and navy pants beat the Ravens 26-23 in overtime on Nov. 29. Every game with what Houston wore and the result, the 5-6 record by uniform, Battle Red, the white-helmet HOUSTON/US Rivalries uniform and Week 13 at Pittsburgh on Sunday night."
+excerpt: "The Texans uniform this week and every 2026 game: Battle Red, the white-helmet Rivalries uniform and Houston's record in each look."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

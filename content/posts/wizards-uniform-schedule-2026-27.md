@@ -1,9 +1,9 @@
 ---
-title: "Wizards Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "Wizards Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Wizards uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the Wizards wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #002B5C 0%, #E31837 100%)"
 cardStyle: words
 kicker: Uniform Schedule

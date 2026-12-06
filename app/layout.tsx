@@ -84,6 +84,10 @@ export default function RootLayout({
         <meta httpEquiv="Content-Security-Policy" content="block-all-mixed-content" />
         <meta name="apple-mobile-web-app-title" content="ColorWay Sports" />
         <meta name="impact-site-verification" content="d7f27018-e02f-435c-8b26-94ff434d2e4c" />
+        {/* RSS feed of the newest stories and Wire items (app/feed.xml). A plain
+            tag, not metadata.alternates.types: pages that set their own
+            alternates (canonicals) would drop it. */}
+        <link rel="alternate" type="application/rss+xml" title="ColorWay Sports" href="https://www.colorwaysports.com/feed.xml" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

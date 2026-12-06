@@ -3,7 +3,7 @@ title: "Army-Navy Uniforms 2026: Army's Green Ivy Soldier Vs. Navy's Navy SEALs 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-11"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-05"
 excerpt: "Both Army-Navy uniforms for 2026 are out. Army wears the Nike Ivy Soldier, an ivy-green camo set for the 4th Infantry Division with a IV helmet and a 9/11 decal. Navy wears an Under Armour Naval Special Warfare tribute to the SEALs: white jersey, tonal blue camo, a Bone Frog on the helmet. Every detail, our grades, and the 127th game on December 12 at MetLife Stadium on CBS."
 gradient: "linear-gradient(135deg, #1f2a14 0%, #4a5d23 55%, #9acd32 130%)"
 kicker: "Uniform Grade"
@@ -23,6 +23,32 @@ teams: ["army-black-knights", "navy-midshipmen"]
 | **Our grade** | B | A- |
 
 This page is the full breakdown of Army's set. Navy's is in [Navy's 2026 Army-Navy uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
+
+## Game Day Guide: The 127th Army-Navy Game
+
+- **When:** Saturday, December 12, 2026, 3 p.m. Eastern.
+- **Where:** MetLife Stadium, East Rutherford, New Jersey, the game's first trip there since 2021.
+- **TV:** CBS, streaming on Paramount+.
+- **The color matchup:** Army in olive green camouflage from helmet to pants, Navy in a white jersey with deep navy pants and a dark navy helmet. ESPN lists Army as the designated home team, but neither team wears its regular uniform in this game.
+- **The series:** Navy leads 64-55-7 after winning the 126th game 17-16 in Baltimore on December 13, 2025, per [Army West Point Athletics](https://goarmywestpoint.com/news/2025/12/13/football-army-edged-by-navy-17-16-in-126th-army-navy-game).
+- **The trophy:** The Commander-in-Chief's Trophy is already decided. Air Force beat Navy 14-9 on October 3 and Army 24-21 on November 7, which won it outright for the first time since 2022, per [the AP report of the Army game](https://www.yourvalley.net/stories/hodges-and-medders-score-air-force-clinches-commander-in-chiefs-trophy-in-24-21-win-over-army,738878). Army and Navy play for second place in the three-way series, and for the rivalry itself.
+- **Next year:** The 128th game is Saturday, December 4, 2027, at Lincoln Financial Field in Philadelphia.
+
+Every regular-season look both teams wore this fall, game by game, is in the [Army 2026 uniform schedule](/stories/army-uniform-schedule-2026) and the [Navy 2026 uniform schedule](/stories/navy-uniform-schedule-2026). We will add what both teams actually wear, from the CBS broadcast and the teams' own photos, after kickoff on December 12.
+
+### Every Army-Navy Uniform Matchup Since 2020
+
+| Year | Army | Navy |
+|---|---|---|
+| 2020 | 25th Infantry Division | Naval Academy at 175, marbled ocean pattern |
+| 2021 | Special Forces Command | Naval aviation, F/A-18 Super Hornet on the helmet |
+| 2022 | 1st Armored Division, Operation Torch at 80 | NASA and the Naval Academy's astronauts |
+| 2023 | 3rd Infantry Division, Operation Iraqi Freedom | The Silent Service, the submarine force |
+| 2024 | 101st Airborne Division, Normandy card suit markings | The Jolly Rogers fighter squadron |
+| 2025 | Army at 250, all white with an Arlington marble print | Navy at 250 and USS Constitution, copper helmet |
+| 2026 | 4th Infantry Division, the Ivy Soldier | Naval Special Warfare, the SEALs and SWCC |
+
+The full histories, back to 2008, are in our [Army football uniform and logo history](/stories/army-football-uniform-logo-history) and [Navy football uniform and logo history](/stories/navy-football-uniform-logo-history).
 
 **Army is going green for Navy.** The Black Knights' uniform for the 127th Army-Navy Game is the **Ivy Soldier**, a Nike build that honors the **4th Infantry Division**, the "Ivy Division," and its motto, **Steadfast and Loyal**. Army wears it on **Saturday, December 12 at 3 p.m. Eastern on CBS at MetLife Stadium**.
 
@@ -163,6 +189,14 @@ Saturday, December 12, 2026, at 3 p.m. Eastern on CBS, at MetLife Stadium in Eas
 **Has Navy revealed its Army-Navy uniform for 2026?**
 
 Yes. On November 12 Navy revealed a Naval Special Warfare uniform honoring the SEALs, SWCC and the WWII Frogmen. [Our grade and breakdown](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
+
+**Who leads the Army-Navy series?**
+
+Navy, 64-55-7, after its 17-16 win in the 126th game on December 13, 2025.
+
+**Is the Commander-in-Chief's Trophy on the line in the 2026 Army-Navy Game?**
+
+No. Air Force beat both Navy and Army this season and won the trophy outright on November 7. Army and Navy play for second place in the series.
 
 **Who makes Army's Army-Navy uniform?**
 

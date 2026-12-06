@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { buildWinterIndex } from "@/lib/winterTrackerIndex";
+import { slotAfterGroup } from "@/components/MvSlot";
 
 // The /nhl-tracker hub: all 32 clubs by division with how many games each has
 // confirmed, the hockey counterpart to /mlb-tracker. Counts come from
@@ -75,8 +76,9 @@ export default function NhlTrackerHub() {
         </section>
 
         <section className="max-w-[980px] mx-auto px-5 pt-10">
-          {DIVISIONS.map((div) => (
-            <div key={div} className="mb-9">
+          {DIVISIONS.map((div, di) => (
+            <div key={div}>
+            <div className="mb-9">
               <h2 className="text-[12px] font-extrabold uppercase tracking-[0.18em] text-black/40 m-0 mb-3">
                 {div} Division
               </h2>
@@ -108,6 +110,8 @@ export default function NhlTrackerHub() {
                     );
                   })}
               </div>
+            </div>
+            {slotAfterGroup(di, DIVISIONS.length, 1)}
             </div>
           ))}
         </section>

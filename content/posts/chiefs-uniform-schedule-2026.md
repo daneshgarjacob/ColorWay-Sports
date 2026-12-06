@@ -1,9 +1,9 @@
 ---
-title: "Kansas City Chiefs Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Chiefs Uniform Schedule 2026: What The Chiefs Wear This Week"
 category: NFL
 date: "2026-08-05"
 updatedDate: "2026-12-03"
-excerpt: "The Chiefs 2026 uniform schedule: red at home, white on the road except red at Miami, no new alternate, and the one combination that passes for variety."
+excerpt: "The Chiefs uniform this week and every 2026 game: red at home, white on the road except red at Miami, and no new alternate."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 cardStyle: words
 logoSrc: "/logos/leagues/nfl.png"

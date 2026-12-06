@@ -1,10 +1,10 @@
 ---
-title: "Vikings Uniform & Jersey Schedule 2026: Throwback Dates"
+title: "Vikings Uniform Schedule 2026: What They're Wearing This Week"
 category: "NFL"
 homepageFeature: true
 date: "2026-07-29"
 updatedDate: "2026-12-01"
-excerpt: "Vikings uniform schedule 2026: Classic throwbacks vs. Green Bay, the new Rivalries jersey vs. Detroit and the Winter Warrior whiteout. Every jersey, week by week."
+excerpt: "The Vikings uniform this week and every 2026 game: Classic throwbacks vs. Green Bay, the Rivalries jersey vs. Detroit and the Winter Warrior whiteout."
 gradient: "linear-gradient(135deg, #4F2683 0%, #1a0d2e 55%, #FFC62F 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-minnesota-vikings.png"

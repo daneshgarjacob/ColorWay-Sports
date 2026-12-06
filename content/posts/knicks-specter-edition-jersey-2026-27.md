@@ -2,8 +2,8 @@
 title: "Knicks Specter Edition Jersey: What The Blue And Black Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-24"
-updatedDate: "2026-12-03"
-excerpt: "The Knicks posted official photos of their Nike Specter Edition jersey on November 23: grainy royal blue and black vertical stripes, black numbers outlined in orange, an orange NEW YORK wordmark and orange piping. They wear it three times at Madison Square Garden: November 29 vs the Hawks, December 23 vs the Jazz and December 27 vs the Nets. On sale November 30. Our grade: B- after seeing it on court (B+ from the photos)."
+updatedDate: "2026-12-05"
+excerpt: "The Knicks posted official photos of their Nike Specter Edition jersey on November 23: grainy royal blue and black vertical stripes, black numbers outlined in orange, an orange NEW YORK wordmark and orange piping. They wear it three times at Madison Square Garden: November 29 vs the Hawks (the debut, a 132-108 loss), December 23 vs the Jazz and December 27 vs the Nets. On sale November 30. Our grade: B- after seeing it on court (B+ from the photos)."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0d2a6b 55%, #F58426 100%)"
 author: "colorway-sports-staff"
 coverImage: "/images/posts/knicks-specter-edition-jersey-2026-27/cover.jpg"
@@ -31,8 +31,8 @@ teams: ["new-york-knicks"]
 
 - **What does the Knicks Specter jersey look like?** Grainy royal blue and black vertical stripes, black numbers outlined in orange, an orange NEW YORK wordmark in a small black box, orange piping and an orange BRUNSON across the back in the team's photos.
 - **When do the Knicks wear it?** November 29 vs the Hawks, December 23 vs the Jazz and December 27 vs the Nets. All three are home games.
-- **When was the first game?** Sunday, November 29, against Atlanta. The Knicks wore it as scheduled and lost 132-108 ([how it looked on the floor](/stories/knicks-specter-jersey-debut-hawks-2026)).
-- **When does it go on sale?** November 30, the date the Specter jerseys go on sale (per the Hawks' official page). The Knicks have not posted their own sale details, and the jersey was not yet listed on the MSG team shop on November 24.
+- **When was the first game?** Sunday, November 29, against Atlanta. The Knicks wore it as scheduled and lost 132-108 (how it looked on the floor is below).
+- **When did it go on sale?** November 30, the date the Specter jerseys went on sale (per the Hawks' official page). The Knicks have not posted their own sale details, and the jersey was not yet listed on the MSG team shop on November 24.
 - **Why do the Knicks have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Knicks were founded in 1946 as an original BAA team and have never left New York. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
 - **Our grade:** B- on court (B+ from the photos). No. 4 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
@@ -49,6 +49,26 @@ Here is every piece, from the Knicks' own six photos:
 - **The back.** The number sits high, with **BRUNSON** in orange block letters below it, the same name-under-the-number layout every Specter team has. The NBA logo at the back of the neck is orange.
 - **The patch.** The gray "experience abu dhabi" sponsor patch on the left chest.
 - **The shorts.** The same royal blue and black spray stripes, with orange piping down the sides and around the hem, an orange Nike logo, an orange NBA logo and the orange Knicks ball logo on the black waistband. They match the retail preview of the shorts that surfaced in September ([details in our Specter guide](/stories/nba-specter-edition-jerseys-2026-27)).
+
+## The Debut: Hawks 132, Knicks 108 On November 29
+
+**The Knicks wore the Specter Edition for the first time on Sunday, November 29, at Madison Square Garden, and the Hawks won 132-108.** Atlanta, in its white Association Edition, led 37-22 after the first quarter and 71-52 at the half. Jalen Johnson had 26 points, 12 rebounds and 7 assists for the Hawks; Karl-Anthony Towns led New York with 27 points and 11 rebounds. The game tipped at 6:00 p.m. ET on MSG Networks and DAZN. The team posted a new set of photos that morning, captioned "our 2026 specter edition jerseys, worn with obsession."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2127070239812616485"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Knicks' Specter Edition photos, posted the morning of the debut, via <a href="https://x.com/nyknicks" target="_blank" rel="noopener">@nyknicks</a></p>
+
+**How it looked on the floor**, confirmed from ESPN's game highlights of the MSG Networks broadcast: the blue and black stripes read as one dark blue jersey, a shade darker than the regular royal blue Icon, and the spray texture mostly disappears at broadcast distance. The orange is what carries it: the orange outline on the numbers, the orange piping down the sides and the orange shorts trim all show up clearly, even on wide shots.
+
+**What the Hawks wore.** Atlanta is also one of the eight Specter teams, but it wore its **white Association Edition** at the Garden, as the NBA's game-by-game uniform schedule had it, so the debut was blue and black against white all night. The Hawks' own Specter debut came on Wednesday, December 2, at home. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
+
+The team followed the morning photo set an hour later with three more pictures of the jersey hanging around Manhattan: outside the Garden, on a subway platform and under the West 33rd Street sign.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2127085139997999116"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"don't sleep," the Knicks' Specter photos around Manhattan, via <a href="https://x.com/nyknicks" target="_blank" rel="noopener">@nyknicks</a></p>
 
 ## Every Game The Knicks Wear It
 
@@ -82,9 +102,9 @@ The Knicks have five jerseys this season. Here is the count for each, from the N
 
 So the Specter is the third Knicks jersey this season built on black, after the Statement and the City Edition. What sets it apart is the blue. The Statement and the City Edition are black jerseys with orange on them. The Specter is the only one where royal blue covers half the jersey.
 
-## When It Goes On Sale
+## When It Went On Sale
 
-The Specter jerseys go on sale **November 30**. The Hawks' official Specter page gives that date for online sales, with in-arena sales starting December 3, and the Celtics say theirs are "dropping soon on-court, online and in-store." The Knicks have not posted their own sale details, and the jersey was not on the MSG team shop's jersey page when we checked on November 24. Nike has not announced a price, so we are not guessing at one.
+The Specter jerseys went on sale **November 30**. The Hawks' official Specter page gives that date for online sales, with in-arena sales starting December 3, and the Celtics say theirs are "dropping soon on-court, online and in-store." The Knicks have not posted their own sale details, and the jersey was not on the MSG team shop's jersey page when we checked on November 24. Nike has not announced a price, so we are not guessing at one.
 
 ## Why The Knicks Got One
 
@@ -120,7 +140,15 @@ Sunday, November 29, 2026, at home against the Atlanta Hawks, as the Knicks' Nov
 
 **When can I buy the Knicks Specter jersey?**
 
-The Specter jerseys go on sale November 30, per the Hawks' official page. The Knicks have not posted their own sale details yet, and it was not on the MSG shop as of November 24.
+The Specter jerseys went on sale November 30, per the Hawks' official page. The Knicks had not posted their own sale details, and it was not on the MSG shop as of November 24.
+
+**Who won Knicks vs. Hawks on November 29?**
+
+The Hawks, 132-108, at Madison Square Garden, in the Knicks' first Specter game. Jalen Johnson had 26 points for Atlanta and Karl-Anthony Towns 27 for New York.
+
+**What jersey did the Hawks wear against the Knicks?**
+
+The white Association Edition, as scheduled. The Hawks have a Specter jersey too, but their first Specter night was December 2 at home.
 
 **How much is the Knicks Specter jersey?**
 
@@ -152,7 +180,6 @@ We grade it a B- after seeing it on court (a B+ from the photos), No. 4 of the e
 
 ## More Knicks And Specter Coverage
 
-- [Knicks Wear Specter Edition Jerseys For The First Time Vs. Hawks: How They Looked, The Final Score And When They Wear Them Next](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [Knicks Uniform Schedule 2026-27: Every Jersey and When They Wear It](/stories/knicks-uniform-schedule-2026-27)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
 - [NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded](/stories/nba-specter-edition-jerseys-2026-27)
@@ -160,4 +187,4 @@ We grade it a B- after seeing it on court (a B+ from the photos), No. 4 of the e
 - [Lakers Specter Edition Jersey: What The Black And Gold Uniform Looks Like And Every Game They Wear It](/stories/lakers-specter-edition-jersey-2026-27)
 - [The Knicks Won the 2026 Title in Almost the Exact Same Uniform as 1973](/stories/knicks-1973-vs-2026-championship-uniforms-compared)
 
-*Sources: the New York Knicks' Specter Edition post (November 23, 2026), the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the New York Knicks, Nike or the NBA.*
+*Sources: the New York Knicks' Specter Edition posts (November 23 and November 29, 2026), ESPN's game highlights and box score for Hawks at Knicks on November 29, the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the New York Knicks, Nike or the NBA.*

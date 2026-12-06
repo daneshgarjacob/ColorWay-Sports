@@ -1,9 +1,9 @@
 ---
-title: "Buffalo Bills Uniform Schedule 2026: What Jersey They Are Wearing This Week"
+title: "Bills Uniform Schedule 2026: What The Bills Wear This Week"
 category: NFL
 date: "2026-08-05"
 updatedDate: "2026-12-01"
-excerpt: "Bills uniform schedule 2026, week by week: next is white at the Patriots on Sunday, Dec. 6 against New England's Nor'easter Rivalries uniform, after blue over blue beat the Chiefs on Thanksgiving. Two Nickel City games, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
+excerpt: "The Bills uniform this week and every 2026 game: two Nickel City games, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 coverImage: "/images/posts/bills-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

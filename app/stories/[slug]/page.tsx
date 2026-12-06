@@ -66,7 +66,8 @@ import {
 } from "@/lib/scheduleExtras";
 import { mlbEtToday } from "@/lib/mlbConfirmed";
 import { nflUniformLog, winterUniformLog } from "@/lib/uniformLog";
-import { getAuthor, authorSchema } from "@/lib/authors";
+import { getAuthor } from "@/lib/authors";
+import { articleAuthorSchema, imageObjects, PUBLISHER_SCHEMA, storyImages, storyModifiedIso, storyPublishedIso } from "@/lib/articleMeta";
 import CyberWeekLine from "@/components/CyberWeekLine";
 import { AFFILIATE_DISCLOSURE, addBreakingtLine, addHomageLine, addScheduleShopLinks, addShopListLinks, teamFromTitle } from "@/lib/affiliates";
 import type { Metadata } from "next";
@@ -127,9 +128,8 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     notFound();
   }
 
-  const publishedIso = new Date(post.date.includes("T") ? post.date : post.date + "T12:00:00Z").toISOString();
-  const modifiedDateStr = post.updatedDate || post.date;
-  const modifiedIso = new Date(modifiedDateStr.includes("T") ? modifiedDateStr : modifiedDateStr + "T12:00:00Z").toISOString();
+  const publishedIso = storyPublishedIso(post);
+  const modifiedIso = storyModifiedIso(post);
 
   const author = getAuthor(post.author);
 
@@ -143,22 +143,15 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     description: post.excerpt,
     datePublished: publishedIso,
     dateModified: modifiedIso,
-    author: authorSchema(author),
-    publisher: {
-      "@type": "Organization",
-      name: "ColorWay Sports",
-      url: "https://www.colorwaysports.com",
-      sameAs: ["https://x.com/ColorWaySports"],
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.colorwaysports.com/brand/colorway-logo.jpg",
-      },
-    },
+    author: articleAuthorSchema(author),
+    publisher: PUBLISHER_SCHEMA,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://www.colorwaysports.com/stories/${slug}`,
     },
-    ...(post.coverImage ? { image: `https://www.colorwaysports.com${post.coverImage}` } : {}),
+    // Every story carries a large image (Discover): the photo cover, else the
+    // share card its og:image already uses. See lib/articleMeta.ts.
+    image: imageObjects(storyImages(post)),
   };
 
   // MLB team schedule posts get a live "what did they wear last night" block
@@ -408,7 +401,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   // (utm_campaign) so a team segment can be built in beehiiv later.
   const scheduleTeam =
     /-uniform-schedule-/.test(slug) && storyTeams.length >= 1
-      ? post.title.match(/^(.+?) (?:Uniform Schedule|Uniform & Jersey|Jersey & Uniform|Jerseys)/)?.[1] ?? null
+      ? post.title.match(/^(.+?) (?:Uniform Schedule|Uniform & Jersey|Jersey & Uniform|Jersey Schedule|Jerseys)/)?.[1] ?? null
       : null;
   const teamSignup = scheduleTeam && (
     <InlineNewsletter

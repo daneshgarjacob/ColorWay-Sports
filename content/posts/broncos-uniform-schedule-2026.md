@@ -1,8 +1,8 @@
 ---
-title: "Broncos Jerseys & Uniforms 2026: What They're Wearing This Week"
+title: "Broncos Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-12"
-excerpt: "Denver published all 17 games. Nine in Summit White, four in Sunset Orange, two in Midnight Navy, and the best thing they own gets only two."
+excerpt: "The Broncos uniform this week and every 2026 game: nine games in Summit White, four in Sunset Orange, two in Midnight Navy and the rest."
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
 coverImage: "/images/posts/broncos-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

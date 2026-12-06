@@ -3,7 +3,7 @@ title: "Navy Uniform Schedule 2026: Every Jersey and When the Midshipmen Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-05"
 excerpt: "What Navy wears every game in 2026: the navy home jersey, the white road set, the 1926 centennial throwback against Notre Dame, and the December tribute."
 gradient: "linear-gradient(135deg, #00205B 0%, #0b3072 55%, #C5B783 130%)"
 cardStyle: words
@@ -114,7 +114,7 @@ Navy's version of this tradition leans hard on the fleet. The Midshipmen went NA
 
 There is a second layer to Navy's Army-Navy uniform that does not get enough attention. Navy and Marine Corps players wear individual unit patches on the jersey, chosen for units they have a personal connection to, and more than 100 units are represented in a given year. In 2025 that included a patch for the 160th Special Operations Aviation Regiment worn in memory of four special operations aviators killed in a September helicopter crash, a USS Truxton patch worn by a player whose cousin was deployed on the ship, and a Mercury-Atlas 6 patch worn by a great-nephew of John Glenn. That is the part of this uniform you cannot buy in a store.
 
-Navy also comes into December holding the Commander-in-Chief's Trophy after winning the 126th Army-Navy Game.
+Navy won the 126th Army-Navy Game 17-16 last December and leads the series 64-55-7, but the 2026 Commander-in-Chief's Trophy already belongs to Air Force, which beat Navy 14-9 on October 3 and Army 24-21 on November 7. Both teams' 2026 uniforms side by side, the series and every matchup since 2020 are in our [Army-Navy uniforms 2026 game guide](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/American_Conf/status/1999987220158324909"></a></blockquote>

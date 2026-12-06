@@ -1,9 +1,9 @@
 ---
-title: "Jacksonville Jaguars Jerseys & Uniforms 2026: Full Schedule"
+title: "Jaguars Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-03"
-excerpt: "The Jaguars' 2026 uniform schedule: the new Bold City Rivalries jersey and its date against the Colts, two London home games, and the teal and white sets week by week."
+excerpt: "The Jaguars uniform this week and every 2026 game: the Bold City Rivalries jersey vs. the Colts, two London home games and every teal and white game."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

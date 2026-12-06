@@ -1,9 +1,9 @@
 ---
-title: "Pelicans Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "Pelicans Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Pelicans uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the Pelicans wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0C2340 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule

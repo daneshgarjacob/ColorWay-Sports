@@ -1,9 +1,9 @@
 ---
-title: "76ers Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "76ers Jersey Schedule 2026-27: What The 76ers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The 76ers uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 cardStyle: words
 kicker: Uniform Schedule

@@ -1,9 +1,9 @@
 ---
-title: "NY Giants Uniform & Jersey Schedule 2026: Legacy Throwback Dates"
+title: "NY Giants Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-03"
-excerpt: "NY Giants uniform schedule 2026: Legacy throwbacks twice, Vintage White twice, and blue on the road at Washington and Dallas. Every jersey, week by week."
+excerpt: "The Giants uniform this week and every 2026 game: Legacy throwbacks twice, Vintage White twice and blue on the road at Washington and Dallas."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
 coverImage: "/images/posts/new-york-giants-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

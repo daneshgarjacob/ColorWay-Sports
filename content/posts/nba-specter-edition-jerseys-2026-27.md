@@ -139,7 +139,7 @@ We reviewed all eight when they leaked in April, when the world thought they wer
 <p style="margin: 8px 0;"><strong>4. New York Knicks, B-.</strong> The lightest design in the set, which is exactly why it stands out from it. A B+ from the photos, lowered to a B- after seeing it on court (December 3). <a href="/stories/knicks-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>5. Philadelphia 76ers, B-.</strong> The glowing stars are a nice touch that needed more color around them. A B from the photos, lowered to a B- after seeing it on court on December 1. <a href="/stories/sixers-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>6. Sacramento Kings, C+.</strong> A Light the Beam gradient on black, simple and inoffensive, and nothing more. A B- from the photos, lowered to a C+ after seeing it on court (December 3). <a href="/stories/kings-christmas-jersey-2026">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>7. Golden State Warriors, C.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. A B from the photos, lowered to a C after seeing it on court (December 3). <a href="/stories/warriors-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>7. Golden State Warriors, C.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. A B from the photos, lowered to a C after seeing it on court (December 3). <a href="/stories/warriors-specter-edition-jersey-2026-27">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>8. Los Angeles Lakers, C.</strong> Far too dark for the purple and gold, and the Minneapolis stripe cannot rescue it. <a href="/stories/lakers-christmas-jersey-2026">Full review</a>.</p>
 </div>
 </div>
@@ -222,7 +222,6 @@ It is a template choice shared across the collection, part of the streetwear-fir
 - [Lakers Specter Edition Jersey: What It Looks Like And Every Game They Wear It](/stories/lakers-specter-edition-jersey-2026-27)
 - [Warriors Specter Edition Jersey: What It Looks Like And Every Game They Wear It](/stories/warriors-specter-edition-jersey-2026-27)
 - [Knicks Specter Edition Jersey: What It Looks Like And Every Game They Wear It](/stories/knicks-specter-edition-jersey-2026-27)
-- [Knicks Wear Specter Edition Jerseys For The First Time Vs. Hawks: How They Looked, The Final Score And When They Wear Them Next](/stories/knicks-specter-jersey-debut-hawks-2026)
 - [NBA City Edition Jerseys 2026-27: Every Team and the September 15 Reveal](/stories/nba-city-edition-jerseys-2026-27) — the program Specter is not
 - [NBA Uniforms 2026-27: Every New Jersey, Court and Rebrand, Graded](/stories/nba-uniforms-2026-27) — the season hub
 - [The September 15 NBA Reveal, Explained](/stories/nba-september-15-2026-uniform-reveal) — what is actually being announced that day

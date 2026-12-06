@@ -28,7 +28,7 @@ teams: ["detroit-pistons"]
   <div style="padding: 1.4em; background: #ffffff;">
     <p style="margin: 0 0 0.9em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>Confirmed September 10, 2026: this is the Nike Specter Edition.</strong> Nike and the NBA named the line for eight of the league's oldest franchises, the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, as a fifth uniform alongside Icon, Association, Statement and City Edition, debuting later this fall. It was never a Christmas jersey and it is not a City Edition. The review below stands because the design does; the label is corrected. Our full explainer and ranking: <a href="/stories/nba-specter-edition-jerseys-2026-27" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys 2026-27</a>.</p>
     <p style="margin: 0 0 0.8em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>This is almost certainly not a Christmas jersey.</strong> The NBA's 2026-27 schedule is out and this club is not playing on December 25, so it cannot wear a Christmas uniform at all.</p>
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-christmas-jerseys-2026-leaked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
   </div>
 </div>
 
@@ -74,6 +74,6 @@ If Nike is going to force every team into an all-black template for Christmas Da
   </div>
 </div>
 
-In April this was the best of all eight by a wide margin. After its first game we lowered it to a B, and on December 3 it moved back to No. 1 of 8 in [our current Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The April list is in our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked).
+In April this was the best of all eight by a wide margin. After its first game we lowered it to a B, and on December 3 it moved back to No. 1 of 8 in [our current Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The April list is in our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-specter-edition-jerseys-ranked).
 
 *Image via NBA*

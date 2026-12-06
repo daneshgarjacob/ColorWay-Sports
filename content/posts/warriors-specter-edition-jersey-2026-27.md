@@ -2,7 +2,7 @@
 title: "Warriors Specter Edition Jersey: What The Black And Blue Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-24"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "The Warriors posted official photos of their Nike Specter Edition jersey on November 23: black, with royal blue light streaks running down one side, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. They wear it three times at home, November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. On sale November 30. Our grade: C after seeing it on court (B from the photos)."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0f2350 55%, #1D428A 100%)"
 author: "colorway-sports-staff"
@@ -104,6 +104,15 @@ The Specter jerseys go on sale **November 30**. The Hawks' official Specter page
 
 The Specter Edition is only for the league's eight oldest franchises, and the Warriors are one of them. The team started in 1946 as the **Philadelphia Warriors**, one of the original BAA teams, and won the league's first championship in 1947. They moved to San Francisco after the 1961-62 season and became the Golden State Warriors in 1971. The team's posts lean on that history: "80 seasons," and "Dub Nation's rise to one of basketball's winningest franchises." The other seven are the Kings, Pistons, Celtics, Knicks, Hawks, 76ers and Lakers. The full reasoning, with every team's founding year: [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
 
+## The April Leak: When It Was Called A Christmas Jersey
+
+The design first surfaced in April, in a batch of eight dark Nike jerseys that were labeled online as the NBA's 2026 Christmas set. Our first review then read it as a Bay Bridge idea: the blue graphic running down only the left side, over a black base, with gold details and the wordmark centered in gold. The concept was strong on paper, and the one-sided layout is what held it back then, the same thing that holds it back now.
+
+<img src="/images/posts/nba-xmas-2026-warriors/warriors-specter-nba.jpg" alt="Golden State Warriors Specter Edition jersey from the Nike and NBA reveal, black with royal blue streaks down one side and gold trim" style="width: 100%; border-radius: 10px;" loading="lazy" decoding="async" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Image via NBA</p>
+
+It was never a Christmas jersey. Nike and the NBA confirmed the set as the Specter Edition on September 10, and on December 25 the Warriors are scheduled in their white Association Edition against the Nuggets, per the NBA's game-by-game uniform schedule. Every Christmas Day game and jersey: [NBA Christmas jerseys 2026](/stories/nba-christmas-day-jerseys-2026).
+
 ## Our Grade: C
 
 **Update, December 3, 2026:** after seeing it on court, Jake lowered the Warriors' grade from a B to a C. The Warriors drop from No. 5 to No. 7 of 8 in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked), ahead of the Lakers, also a C. The review below is from the official photos.
@@ -112,7 +121,7 @@ The official photos look better than the leak image did. The blue streaks are br
 
 The problem is the same one we had in April. All of the blue is on one side. The left half of the jersey has a big royal blue graphic and the right half is plain black, so it still looks half finished. The Warriors have one of the best color sets in the league, royal and gold, and this is their third black jersey of the season. The gold WARRIORS is so small you will not be able to read it on TV.
 
-We gave it a **B** when it leaked in April ([our first review](/stories/warriors-christmas-jersey-2026)), and the official photos kept it there. On December 3, after seeing it on court, we lowered it to a **C**, and it is No. 7 in [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked).
+We gave it a **B** when it leaked in April (more on that first look below), and the official photos kept it there. On December 3, after seeing it on court, we lowered it to a **C**, and it is No. 7 in [our ranking of all eight](/stories/nba-specter-edition-jerseys-ranked).
 
 ## Frequently Asked Questions
 

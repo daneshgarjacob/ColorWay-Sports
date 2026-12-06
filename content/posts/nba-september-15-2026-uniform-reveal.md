@@ -229,7 +229,7 @@ The dark bases fit as well. Every one of the eight sits on black or near-black, 
 
 **So the honest position: we published eight of these designs five months before the reveal date, filed under the wrong program.** We are not claiming a scoop on the label. We are saying the images were real, the teams were real, and the Christmas framing was wrong, and the NBA's own schedule is what proves it.
 
-Update, September 10: the league has since named them. They are the Specter Edition, not City Editions, and they are graded on our [Specter Edition page](/stories/nba-specter-edition-jerseys-2026-27). Our full breakdown of all eight, with grades, is in the [leaked collection post](/stories/nba-christmas-jerseys-2026-leaked).
+Update, September 10: the league has since named them. They are the Specter Edition, not City Editions, and they are graded on our [Specter Edition page](/stories/nba-specter-edition-jerseys-2026-27). Our full breakdown of all eight, with grades, is in the [Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
 
 ## The Bottom Line
 

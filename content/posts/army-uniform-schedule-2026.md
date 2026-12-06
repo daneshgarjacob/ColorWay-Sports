@@ -3,7 +3,7 @@ title: "Army Uniform Schedule 2026: Every Jersey and When the Black Knights Wear
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "What Army wears every game in 2026: the black home jersey, the white road set, the gold helmet, and the green Ivy Soldier tribute uniform for Navy on December 12."
 gradient: "linear-gradient(135deg, #111111 0%, #2b2b2b 55%, #D3BC8D 130%)"
 cardStyle: words
@@ -98,7 +98,7 @@ Everything else about this season comes down to pants. Black jersey with gold pa
 
 **December 5.** The American Conference Championship Game, if Army gets there. Army is 3-2 after five games.
 
-**December 12 vs. Navy, MetLife Stadium.** This is the whole season. The 127th Army-Navy Game kicks at 3 p.m. Eastern on CBS, presented by USAA, and it is the first time America's Game has been played at MetLife Stadium since 2021. ESPN lists Army as the designated home team, but that convention means almost nothing here, because Army has not worn its regular black jersey in this game in years. Nike builds a bespoke uniform for the Black Knights every December that honors a unit or a chapter of Army history, and it has become the single most anticipated uniform reveal in college football.
+**December 12 vs. Navy, MetLife Stadium.** This is the whole season. The 127th Army-Navy Game kicks at 3 p.m. Eastern on CBS, presented by USAA, and it is the first time America's Game has been played at MetLife Stadium since 2021. ESPN lists Army as the designated home team, but that convention means almost nothing here, because Army has not worn its regular black jersey in this game in years. Nike builds a bespoke uniform for the Black Knights every December that honors a unit or a chapter of Army history, and it has become the single most anticipated uniform reveal in college football. Navy leads the series 64-55-7 after winning 17-16 last December, and Air Force already clinched the 2026 Commander-in-Chief's Trophy by beating both academies, so this one is for second place and the rivalry. Both uniforms, the TV details and every matchup since 2020: [Army-Navy uniforms 2026 game guide](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
 
 ## What Army Wears Against Navy, and What We Know About 2026
 

@@ -1,10 +1,10 @@
 ---
 topViewsRank: 6
-title: "Baltimore Ravens Jerseys & Uniforms 2026: Week-by-Week Schedule"
+title: "Ravens Uniform Schedule 2026: What The Ravens Wear This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-11-29"
-excerpt: "The Ravens have named all three 2026 theme games: White Noise Week 2, Purple Rising on Thursday night Week 9, and the all-black Darkness Falls on Monday night Week 10."
+excerpt: "The Ravens uniform this week and every 2026 game: White Noise in Week 2, Purple Rising in Week 9 and the all-black Darkness Falls in Week 10."
 gradient: "linear-gradient(135deg, #241773 0%, #1a1040 55%, #9E7C0C 130%)"
 coverImage: "/images/posts/ravens-uniforms-2026-reveal/full-ravens-image.jpg"
 coverImagePosition: "center 40%"

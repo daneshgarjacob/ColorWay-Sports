@@ -1,0 +1,143 @@
+---
+title: "NFL Christmas Day Uniforms 2026: What The Bears, Packers, Bills, Broncos, Rams And Seahawks Wear On December 25"
+author: "colorway-sports-staff"
+category: NFL
+date: "2026-12-05"
+excerpt: "Every NFL Christmas uniform for 2026: the Bears debut their navy and burnt orange Rivalries set against the Packers, the Bills wear the red helmet with white at Denver against Midnight Navy, and the Rams' all-black Midnight Mode meets Seattle's Rivalries uniform at night. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
+gradient: "linear-gradient(135deg, #0B162A 0%, #1b1b1b 55%, #C83803 130%)"
+logoSrc: "/logos/leagues/nfl.png"
+cardStyle: words
+kicker: "Holiday Guide"
+league: nfl
+teams: ["chicago-bears", "green-bay-packers", "buffalo-bills", "denver-broncos", "los-angeles-rams", "seattle-seahawks", "philadelphia-eagles", "houston-texans"]
+---
+
+The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debut theirs against the Packers at noon Central, the Bills bring back the red helmet at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, the Eagles host the Texans in Kelly Green on Christmas Eve.
+
+Every look below comes from the team's own announcement where one exists, and each section says plainly whether a uniform is **confirmed** by the club or **expected** from the standard home-and-road rotation. Game times and networks are from [Sports Illustrated's Christmas schedule](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) and [Netflix](https://www.netflix.com/tudum/articles/nfl-games-on-netflix). The full season, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+
+## Quick Answers
+
+- **What NFL games are on Christmas Day 2026?** Packers at Bears (1 p.m. ET, Netflix), Bills at Broncos (4:30 p.m. ET, Netflix) and Rams at Seahawks (8:15 p.m. ET, Fox).
+- **Are the Bears wearing a special uniform on Christmas?** Yes. Chicago debuts its Nike Rivalries uniform, navy with burnt orange numbers, the GSH patch and orange pants, and wears it only that day.
+- **What helmet are the Bills wearing on Christmas?** The red helmet, with the white jersey and white pants, confirmed by Buffalo on August 25.
+- **What are the Broncos wearing on Christmas?** The Midnight Navy alternate.
+- **Rams vs. Seahawks uniforms on Christmas?** Both teams wear their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet.
+- **Is there a Christmas Eve game?** Yes. Texans at Eagles, Thursday, December 24, 8:15 p.m. ET on Prime Video. Philadelphia wears Kelly Green.
+
+## Every Christmas Uniform At A Glance
+
+| Date And Time (ET) | Game | Road Team | Home Team | TV |
+|---|---|---|---|---|
+| Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White (expected) | Kelly Green (confirmed) | Prime Video |
+| Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White (expected) | Rivalries (confirmed) | Netflix |
+| Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | White with red helmet (confirmed) | Midnight Navy (confirmed) | Netflix |
+| Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
+
+Records are through Thursday, December 3, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago is 9-2 and holds the NFC's No. 2 seed, Buffalo is 10-1 and holds the AFC's No. 1 seed, and Denver is 8-3. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
+
+## Packers At Bears, 1:00 p.m. ET (Netflix)
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, expected at the Bears on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with burnt orange numbers, confirmed for Christmas Day 2026 against the Packers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure></div>
+
+**Bears, confirmed:** the Nike Rivalries uniform Chicago revealed on August 25 and wears one time in 2026, on Christmas Day at Soldier Field. It is a navy jersey with burnt orange numbers trimmed in white from the 1948 era, three-stripe sleeve trim from the 1930s, and the football-shaped GSH patch for George Halas, a replica of the memorial patch from 1983. The pants are orange and the orange helmet carries a revamped BEARS wordmark on the bumper.
+
+**Packers, expected:** white. Green Bay has not published a game-by-game uniform schedule, so our [Packers uniform schedule](/stories/packers-uniform-schedule-2026) projects the standard road white opposite Chicago's dark Rivalries jersey. Green Bay posts its combination the week of the game, and we will add it here.
+
+Bears and Packers each get a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026).
+
+## Bills At Broncos, 4:30 p.m. ET (Netflix)
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bills-white-road.jpg" alt="Buffalo Bills white road jersey, confirmed with the red helmet at Denver on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bills &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-navy-alternate.jpg" alt="Denver Broncos Midnight Navy alternate jersey, confirmed against the Bills on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Confirmed</figcaption></figure></div>
+
+**Bills, confirmed:** the **red helmet** with the white jersey and white pants. Buffalo announced it on August 25, and it is the only red-helmet game on the Bills' 2026 calendar. The red alternate jersey is a separate piece, saved for the Week 18 home finale against the Jets.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2092243238748852239"></a></blockquote>
+</div>
+
+**Broncos, confirmed:** **Midnight Navy**, one of two Midnight Navy dates on Denver's published 17-game schedule (the other was the Rams in Week 3). Denver posts the helmet, pants and socks for each game during game week; it has paired this jersey with the navy helmet (Week 3 this season) and with the Summit White helmet (2024 against the Browns), per our [Broncos uniform schedule](/stories/broncos-uniform-schedule-2026). We add the helmet as soon as the team posts it.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2087554888943219077"></a></blockquote>
+</div>
+
+Buffalo's full year is in the [Bills uniform schedule](/stories/bills-uniform-schedule-2026).
+
+## Rams At Seahawks, 8:15 p.m. ET (Fox)
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg" alt="Los Angeles Rams black Midnight Mode Rivalries jersey, confirmed at Seattle on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks grey Rivalries jersey, confirmed against the Rams on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure></div>
+
+**Both confirmed:** the Rams and Seahawks announced together on August 14 that both teams wear their Rivalries uniforms for this game. Los Angeles is in **Midnight Mode**, its all-black Rivalries set, worn once this season. Seattle wears its **grey Rivalries jersey with the green chrome helmet**, the uniform's second season after the NFC West joined the program in 2025.
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
+
+The rest of each season: [Rams uniform schedule](/stories/rams-uniform-schedule-2026) and [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026). New to the program? Our [Rivalries uniform explainer](/stories/what-is-the-nfl-rivalries-uniform-program) covers how it works.
+
+## Christmas Eve: Texans At Eagles, 8:15 p.m. ET (Prime Video)
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White jersey, expected at the Eagles on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, confirmed against the Texans on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
+
+Week 16 opens on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on Prime Video ([NBC Philadelphia](https://www.nbcphiladelphia.com/news/sports/nfl/nfl-christmas-schedule-games-2026-rams-seahawks/4401922/)).
+
+**Eagles, confirmed:** **Kelly Green**, the second of Philadelphia's two Kelly Green dates in 2026, announced by the club on September 4 with the Week 9 Giants game. Every Kelly Green game since the 2023 return is in [Eagles Kelly Green games](/stories/eagles-kelly-green-games-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
+</div>
+
+**Texans, expected:** white. Houston's road games project to its white set, and our [Texans uniform schedule](/stories/texans-uniform-schedule-2026) lists Philadelphia on Christmas Eve among them. Houston announces each game's uniform during game week, and we update this section when it does. Philadelphia's season is in the [Eagles uniform schedule](/stories/eagles-uniform-schedule-2026).
+
+## What Else To Know
+
+- **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wear Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
+- **Two streaming games, one broadcast game.** Netflix carries the two afternoon games; Fox has the night game.
+- **The rest of Week 16** is played the weekend after Christmas and ends with the Giants at the Lions on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
+
+## Frequently Asked Questions
+
+**What NFL teams play on Christmas Day 2026?**
+
+Six: the Packers at the Bears, the Bills at the Broncos, and the Rams at the Seahawks, all on Friday, December 25.
+
+**What time are the NFL Christmas games in 2026?**
+
+1 p.m. ET (Packers at Bears, Netflix), 4:30 p.m. ET (Bills at Broncos, Netflix) and 8:15 p.m. ET (Rams at Seahawks, Fox).
+
+**What are the Bears wearing on Christmas Day?**
+
+Their new Rivalries uniform: navy jersey with burnt orange numbers, the GSH patch, orange pants and the orange helmet with the BEARS wordmark. It is the only game Chicago wears it in 2026.
+
+**Are the Bills wearing the red helmet on Christmas?**
+
+Yes. Buffalo confirmed the red helmet with the white jersey and white pants for the Christmas game at Denver.
+
+**What jersey are the Broncos wearing against the Bills?**
+
+Midnight Navy, from Denver's published uniform schedule. The helmet is posted by the team during game week.
+
+**What are the Rams wearing on Christmas?**
+
+Midnight Mode, their all-black Rivalries uniform, at Seattle.
+
+**What are the Seahawks wearing on Christmas?**
+
+Their Rivalries uniform: the grey jersey with the green chrome helmet, at home against the Rams.
+
+**What are the Packers wearing at Chicago on Christmas?**
+
+White is expected, since Chicago is in a dark Rivalries jersey and Green Bay wears white on the road. The Packers post their combination during game week.
+
+**Is there an NFL game on Christmas Eve 2026?**
+
+Yes. The Texans play at the Eagles on Thursday, December 24 at 8:15 p.m. ET on Prime Video, with Philadelphia in Kelly Green.
+
+**Where can I see every NFL team's uniforms for the rest of the season?**
+
+In our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026), with links to all 32 team pages.
+
+We update this page as each team posts its Christmas uniform, and again with what was worn after each game.
+
+<!-- JAKE'S TAKE: -->

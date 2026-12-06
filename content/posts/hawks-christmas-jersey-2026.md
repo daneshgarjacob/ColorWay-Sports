@@ -28,14 +28,14 @@ teams: ["atlanta-hawks"]
   <div style="padding: 1.4em; background: #ffffff;">
     <p style="margin: 0 0 0.9em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>Confirmed September 10, 2026: this is the Nike Specter Edition.</strong> Nike and the NBA named the line for eight of the league's oldest franchises, the Lakers, Celtics, Warriors, Knicks, 76ers, Pistons, Hawks and Kings, as a fifth uniform alongside Icon, Association, Statement and City Edition, debuting later this fall. It was never a Christmas jersey and it is not a City Edition. The review below stands because the design does; the label is corrected. Our full explainer and ranking: <a href="/stories/nba-specter-edition-jerseys-2026-27" style="color: #2f6bed; font-weight: 700;">NBA Specter Edition Jerseys 2026-27</a>.</p>
     <p style="margin: 0 0 0.8em; font-size: 1em; color: #1c1c1c; line-height: 1.6;"><strong>This is almost certainly not a Christmas jersey.</strong> The NBA's 2026-27 schedule is out and this club is not playing on December 25, so it cannot wear a Christmas uniform at all.</p>
-    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-christmas-jerseys-2026-leaked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
+    <p style="margin: 0; font-size: 1em; color: #1c1c1c; line-height: 1.6;">The design motifs across this leak are civic rather than festive, and every NBA club teased a league-wide Nike reveal for September 15. Our read is that this was a City Edition leak wearing the wrong label. Full reasoning in <a href="/stories/nba-september-15-2026-uniform-reveal" style="color: #2f6bed; font-weight: 700;">what the NBA is revealing on 09.15.26</a> and in the <a href="/stories/nba-specter-edition-jerseys-ranked" style="color: #2f6bed; font-weight: 700;">full eight-jersey breakdown</a>.</p>
   </div>
 </div>
 
 <img src="/images/posts/nba-xmas-2026-hawks/hawks-specter-nba.jpg" alt="Atlanta Hawks Specter Edition jersey at the Nike and NBA reveal" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Image via NBA</p>
 
-We graded the entire [2026 NBA Christmas jersey collection](/stories/nba-christmas-jerseys-2026-leaked) and were pretty disappointed with the set overall. Most of the designs leaned too far into dark, moody aesthetics that had nothing to do with Christmas. But the Atlanta Hawks jersey is a different story. This one actually works.
+We graded the entire [2026 NBA Christmas jersey collection](/stories/nba-specter-edition-jerseys-ranked) and were pretty disappointed with the set overall. Most of the designs leaned too far into dark, moody aesthetics that had nothing to do with Christmas. But the Atlanta Hawks jersey is a different story. This one actually works.
 
 The Hawks' Christmas Day jersey stands out because it is the most colorful design in the bunch. While every other team got stuck with a dark black base and muted accents, Atlanta's jersey uses a blue and green brushstroke pattern that stretches across the entire front and back of the jersey. The strokes are bold, they are layered, and they give the whole design a sense of energy that none of the other Christmas jerseys come close to matching.
 
@@ -51,7 +51,7 @@ We were not kind to the 2026 Christmas jersey set as a whole. Most of the design
 
 This is easily one of our favorites from the entire collection. If Nike had brought this level of color and creativity to every team in the set, the whole Christmas jersey program would have landed a lot better. The Hawks got the best version of what Nike was going for, and it is not particularly close.
 
-Check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-christmas-jerseys-2026-leaked) to see where the Hawks landed compared to the rest of the league.
+Check out our [Full 2026 NBA Christmas Jersey Rankings](/stories/nba-specter-edition-jerseys-ranked) to see where the Hawks landed compared to the rest of the league.
 
 ## The Grade
 

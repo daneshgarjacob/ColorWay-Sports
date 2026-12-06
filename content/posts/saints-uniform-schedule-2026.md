@@ -1,9 +1,9 @@
 ---
-title: "Saints Uniform & Jersey Schedule 2026: Every Week's Look"
+title: "Saints Uniform Schedule 2026: What The Saints Wear This Week"
 category: NFL
 date: "2026-08-16"
 updatedDate: "2026-12-01"
-excerpt: "Saints uniform schedule 2026: the gold jersey once under the black helmet, white at home twice, the white helmet three times. Every jersey, week by week."
+excerpt: "The Saints uniform this week and every 2026 game: the gold jersey once under the black helmet, white at home twice and the white helmet three times."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

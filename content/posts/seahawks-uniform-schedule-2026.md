@@ -1,10 +1,10 @@
 ---
 topViewsRank: 9
-title: "Seahawks Jerseys & Uniforms 2026: Schedule and This Week's Look"
+title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
 updatedDate: "2026-12-02"
-excerpt: "The Seahawks' 2026 uniform schedule: the royal blue throwback is confirmed for Monday Night Football against Dallas on December 7, its third and last game of 2026, plus the throwback games and the Christmas Day Rivalries jersey, plus the college navy and white sets."
+excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Christmas Day Rivalries jersey and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"

@@ -242,6 +242,29 @@ const nextConfig: NextConfig = {
         destination: "/stories/netflix-mlb-scorebug-2026-review",
         permanent: true,
       },
+      // 2026-12-05: three pairs of posts split one search each (GSC 11/7-12/4).
+      // The weaker page's best content was merged into the survivor, which
+      // keeps its URL; the retired file lives on in git history.
+      // "nba christmas jerseys 2026": the April leak review (really the Specter
+      // Edition) folds into the Christmas Day game-by-game page.
+      {
+        source: "/stories/nba-christmas-jerseys-2026-leaked",
+        destination: "/stories/nba-christmas-day-jerseys-2026",
+        permanent: true,
+      },
+      // "knicks specter jersey": the Nov 29 debut story folds into the explainer.
+      {
+        source: "/stories/knicks-specter-jersey-debut-hawks-2026",
+        destination: "/stories/knicks-specter-edition-jersey-2026-27",
+        permanent: true,
+      },
+      // "warriors specter jersey": the April leak review (slug says Christmas,
+      // but the Warriors wear white on Christmas) folds into the explainer.
+      {
+        source: "/stories/warriors-christmas-jersey-2026",
+        destination: "/stories/warriors-specter-edition-jersey-2026-27",
+        permanent: true,
+      },
       // Old WordPress URLs -- redirect to homepage
       {
         source: "/wp-content/:path*",

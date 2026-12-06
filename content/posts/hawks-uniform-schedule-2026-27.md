@@ -1,9 +1,9 @@
 ---
-title: "Hawks Uniform Schedule 2026-27: Every Jersey and When They Wear It"
+title: "Hawks Jersey Schedule 2026-27: What The Hawks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-05"
-excerpt: "The Hawks uniform schedule for 2026-27, updated December 5: what they wore last game, what they wear next, the jersey for every game and how many times they have worn each one."
+excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #C1D32F 100%)"
 cardStyle: words
 kicker: Uniform Schedule

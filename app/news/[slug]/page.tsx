@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { getAllNewsMeta, getNewsBySlug, getAllNews, dayLabel } from "@/lib/news";
 import WireItem from "@/components/WireItem";
 import TwitterEmbed from "@/components/TwitterEmbed";
+import { getAllPosts } from "@/lib/posts";
+import { SITE, PUBLISHER_SCHEMA, articleAuthorSchema, imageObjects, newsImages, toIso } from "@/lib/articleMeta";
 
 // Every wire item gets its own URL so it can be shared, linked and indexed. The
 // feed is the front door; this is the permanent address.
@@ -45,9 +47,26 @@ export default async function WirePage({ params }: { params: Promise<{ slug: str
   const all = await getAllNews();
   const more = all.filter((n) => n.slug !== slug).slice(0, 4);
 
+  // NewsArticle structured data (Discover / Top Stories). The image list comes
+  // from lib/articleMeta.ts: the item's own image, else its linked story's.
+  const published = toIso(item.at);
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: item.title,
+    description: item.plain.slice(0, 180),
+    datePublished: published,
+    dateModified: published,
+    author: articleAuthorSchema(),
+    publisher: PUBLISHER_SCHEMA,
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE}/news/${slug}` },
+    image: imageObjects(newsImages(item, getAllPosts())),
+  };
+
   return (
     <>
       <Header />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <main className="pb-20">
         {/* widgets.js is loaded globally; this re-runs it so wire embeds render */}
         <TwitterEmbed />
