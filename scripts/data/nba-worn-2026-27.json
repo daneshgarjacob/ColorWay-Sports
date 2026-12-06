@@ -4605,6 +4605,34 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Mavericks navy Statement; Spurs white Association; https://www.espn.com/nba/game/_/gameId/401909451)"
+    },
+    "2026-12-05 BOS@DET": {
+      "score": {
+        "away": 117,
+        "home": 103
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pistons black Statement with DET and the blue and red chest band; Celtics white Association; https://www.espn.com/nba/game/_/gameId/401909452)"
+    },
+    "2026-12-05 MEM@POR": {
+      "score": {
+        "away": 102,
+        "home": 88
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Trail Blazers red Statement with the pinwheel; Grizzlies white Association; https://www.espn.com/nba/game/_/gameId/401909453)"
     }
   }
 }

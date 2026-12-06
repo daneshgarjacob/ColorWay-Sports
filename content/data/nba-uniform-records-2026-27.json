@@ -1,12 +1,12 @@
 {
  "league": "nba",
  "season": "2026-27",
- "through": "2026-12-04",
- "built": "2026-12-05",
+ "through": "2026-12-05",
+ "built": "2026-12-06",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 654,
+  "teamGamesCounted": 658,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -327,9 +327,9 @@
    "key": "celtics",
    "name": "Boston Celtics",
    "nickname": "Celtics",
-   "gamesPlayed": 22,
-   "gamesCounted": 22,
-   "w": 14,
+   "gamesPlayed": 23,
+   "gamesCounted": 23,
+   "w": 15,
    "l": 8,
    "t": 0,
    "missing": [],
@@ -348,7 +348,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/celtics-association.jpg",
-     "w": 7,
+     "w": 8,
      "l": 5,
      "t": 0,
      "games": [
@@ -468,6 +468,16 @@
        "home": false,
        "teamScore": 125,
        "oppScore": 101,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-05",
+       "opponent": "Detroit Pistons",
+       "home": false,
+       "teamScore": 117,
+       "oppScore": 103,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -2358,10 +2368,10 @@
    "key": "pistons",
    "name": "Detroit Pistons",
    "nickname": "Pistons",
-   "gamesPlayed": 21,
-   "gamesCounted": 21,
+   "gamesPlayed": 22,
+   "gamesCounted": 22,
    "w": 14,
-   "l": 7,
+   "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
@@ -2600,7 +2610,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/pistons-statement.jpg",
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -2620,6 +2630,16 @@
        "teamScore": 113,
        "oppScore": 98,
        "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-05",
+       "opponent": "Boston Celtics",
+       "home": true,
+       "teamScore": 103,
+       "oppScore": 117,
+       "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -4146,13 +4166,133 @@
    "key": "grizzlies",
    "name": "Memphis Grizzlies",
    "nickname": "Grizzlies",
-   "gamesPlayed": 23,
-   "gamesCounted": 23,
-   "w": 15,
+   "gamesPlayed": 24,
+   "gamesCounted": 24,
+   "w": 16,
    "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
+    {
+     "id": "white",
+     "jerseyName": "White",
+     "edition": "Association Edition",
+     "jerseyKey": "grizzlies-association",
+     "helmet": "",
+     "jersey": "White",
+     "pants": "",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nba-daily-tracker/grizzlies-association.jpg",
+     "w": 7,
+     "l": 3,
+     "t": 0,
+     "games": [
+      {
+       "date": "2026-10-26",
+       "opponent": "Utah Jazz",
+       "home": false,
+       "teamScore": 110,
+       "oppScore": 105,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-31",
+       "opponent": "Sacramento Kings",
+       "home": true,
+       "teamScore": 136,
+       "oppScore": 105,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-04",
+       "opponent": "Indiana Pacers",
+       "home": true,
+       "teamScore": 103,
+       "oppScore": 107,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-13",
+       "opponent": "New Orleans Pelicans",
+       "home": false,
+       "teamScore": 142,
+       "oppScore": 111,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-14",
+       "opponent": "Brooklyn Nets",
+       "home": true,
+       "teamScore": 129,
+       "oppScore": 110,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "Golden State Warriors",
+       "home": true,
+       "teamScore": 126,
+       "oppScore": 98,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Minnesota Timberwolves",
+       "home": false,
+       "teamScore": 114,
+       "oppScore": 109,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-01",
+       "opponent": "Philadelphia 76ers",
+       "home": false,
+       "teamScore": 97,
+       "oppScore": 103,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-02",
+       "opponent": "Detroit Pistons",
+       "home": false,
+       "teamScore": 89,
+       "oppScore": 97,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-05",
+       "opponent": "Portland Trail Blazers",
+       "home": false,
+       "teamScore": 102,
+       "oppScore": 88,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      }
+     ]
+    },
     {
      "id": "light-blue",
      "jerseyName": "Light Blue",
@@ -4257,116 +4397,6 @@
        "home": true,
        "teamScore": 95,
        "oppScore": 103,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "white",
-     "jerseyName": "White",
-     "edition": "Association Edition",
-     "jerseyKey": "grizzlies-association",
-     "helmet": "",
-     "jersey": "White",
-     "pants": "",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nba-daily-tracker/grizzlies-association.jpg",
-     "w": 6,
-     "l": 3,
-     "t": 0,
-     "games": [
-      {
-       "date": "2026-10-26",
-       "opponent": "Utah Jazz",
-       "home": false,
-       "teamScore": 110,
-       "oppScore": 105,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-31",
-       "opponent": "Sacramento Kings",
-       "home": true,
-       "teamScore": 136,
-       "oppScore": 105,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-04",
-       "opponent": "Indiana Pacers",
-       "home": true,
-       "teamScore": 103,
-       "oppScore": 107,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-13",
-       "opponent": "New Orleans Pelicans",
-       "home": false,
-       "teamScore": 142,
-       "oppScore": 111,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-14",
-       "opponent": "Brooklyn Nets",
-       "home": true,
-       "teamScore": 129,
-       "oppScore": 110,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-19",
-       "opponent": "Golden State Warriors",
-       "home": true,
-       "teamScore": 126,
-       "oppScore": 98,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-27",
-       "opponent": "Minnesota Timberwolves",
-       "home": false,
-       "teamScore": 114,
-       "oppScore": 109,
-       "result": "W",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-01",
-       "opponent": "Philadelphia 76ers",
-       "home": false,
-       "teamScore": 97,
-       "oppScore": 103,
-       "result": "L",
-       "ot": false,
-       "link": "/stories/nba-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-02",
-       "opponent": "Detroit Pistons",
-       "home": false,
-       "teamScore": 89,
-       "oppScore": 97,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -7156,10 +7186,10 @@
    "key": "blazers",
    "name": "Portland Trail Blazers",
    "nickname": "Trail Blazers",
-   "gamesPlayed": 22,
-   "gamesCounted": 22,
+   "gamesPlayed": 23,
+   "gamesCounted": 23,
    "w": 15,
-   "l": 7,
+   "l": 8,
    "t": 0,
    "missing": [],
    "combos": [
@@ -7308,7 +7338,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/trail-blazers-statement.jpg",
      "w": 7,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "games": [
       {
@@ -7378,6 +7408,16 @@
        "teamScore": 116,
        "oppScore": 94,
        "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-05",
+       "opponent": "Memphis Grizzlies",
+       "home": true,
+       "teamScore": 88,
+       "oppScore": 102,
+       "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }

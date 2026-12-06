@@ -84,11 +84,11 @@ There is one more thing hanging over the season. In August the athletic departme
 
 **October 31.** Bye. Toledo's only open date of the year, and it lands on Halloween.
 
-**November 4 at Sacramento State.** White expected. This is the strangest date on any MAC schedule in 2026. Sacramento State joined the conference as a football-only affiliate on July 1 after moving up from the FCS, and Toledo drew the cross-country Wednesday night trip to Hornet Stadium in the national MACtion television window.
+**November 4 at Sacramento State.** White expected. This is the strangest date on any MAC schedule in 2026. Sacramento State joined the conference as a football-only affiliate on July 1 after moving up from the FCS, and Toledo drew the cross-country Wednesday night trip to Hornet Stadium in the national MACtion television window. **Final: Toledo 20, Sacramento State 17**, per ESPN. We have not checked the game photos for the uniforms yet.
 
 **November 11 vs. UMass.** Blue expected. A Wednesday night Salute to Service game in the Glass Bowl, and military appreciation nights are another place a special uniform or helmet decal can appear. **Final: Toledo 24, UMass 0.**
 
-**November 20 vs. Bowling Green.** Blue expected. The Battle of I-75 on a Friday night at home, the biggest date on the Toledo calendar and the last home game of the season.
+**November 20 vs. Bowling Green.** Blue expected. The Battle of I-75 on a Friday night at home, the biggest date on the Toledo calendar and the last home game of the season. **Final: Toledo 19, Bowling Green 0**, per ESPN. We have not checked the game photos for the uniforms yet.
 
 **November 27 at Ohio.** White expected. A noon kickoff in Athens on Black Friday to close the regular season. **Final: Toledo 34, Ohio 31**, on a 22-yard field goal as time expired, per the MAC, clinching a spot in the MAC Championship Game. We have not checked the game photos for the uniforms yet.
 
@@ -132,9 +132,9 @@ Not a full redesign. Toledo switched from a matte midnight blue helmet to a glos
 
 An alternate program the athletic department unveiled on August 20, 2026. It introduces Glass City Blue, a light blue drawn from the Toledo city flag and skyline, paired with a Glass City Script outlined in Midnight Blue. Toledo said the look will appear at select home events during the season. No football game date has been announced, so we have not added it to the schedule grid.
 
-**When does Toledo play Bowling Green in 2026?**
+**When did Toledo play Bowling Green in 2026?**
 
-Friday, November 20 at 7:30 p.m. Eastern in the Glass Bowl. The Battle of I-75 is Toledo's last home game of the season, and the Rockets are expected in midnight blue with Bowling Green in white.
+Friday, November 20 at 7:30 p.m. Eastern in the Glass Bowl, Toledo's last home game of the season. Toledo won the Battle of I-75 19-0, per ESPN. Midnight blue was expected for Toledo; we have not checked the game photos for the uniforms yet.
 
 **Why does Toledo play on Wednesday nights?**
 

@@ -2,6 +2,7 @@
 title: "Maple Leafs Record In Every Sweater 2026-27: Six Straight Losses In Blue, And The Cream Remix Finally Wins"
 author: "colorway-sports-staff"
 category: "NHL"
+updatedDate: "2026-12-06"
 date: "2026-12-01"
 excerpt: "The Maple Leafs are 11-14-4 through November 30: 4-9-1 in the blue home sweater, 6-4-2 in the white road sweater and 1-1-1 in the cream Hometown Remix, which got its first win Monday, 3-2 over the Flyers. Toronto has lost six straight in blue and is better in white on the road than in blue at home. Every Leafs game by sweater from our own log, goals for and against, and the next date for every sweater."
 gradient: "linear-gradient(135deg, #00205B 0%, #0b1e45 55%, #F4F1EA 130%)"
@@ -12,6 +13,8 @@ logoSrc2: "/logos/teams/nhl-toronto-maple-leafs.png"
 league: "nhl"
 teams: ["toronto-maple-leafs"]
 ---
+
+**Update, Saturday night, December 5:** the Maple Leafs wore their **cream Hometown Remix on the road for the first time**, at Carolina against the Hurricanes' storm gray Remix, and lost **4-3 in overtime**, confirmed from the game highlights. Cream is now **1-1-2**. On Thursday, December 3 they lost 2-1 at home to Florida in blue, their seventh straight loss in the blue sweater, which is now **4-10-1**. Toronto is **11-15-5**. Everything below runs through November 30.
 
 **The Toronto Maple Leafs have lost six straight games in their blue home sweater.** Through Monday, November 30, they are **4-9-1 in blue**, **6-4-2 in the white road sweater** and **1-1-1 in the cream Hometown Remix**. That is 11-14-4 overall, and it means the Leafs have been better on the road in white than at home in blue.
 

@@ -1,9 +1,9 @@
 ---
-title: "NHL Hometown Remix Jerseys This Weekend (Dec. 4-6): 7 Teams, Every Sweater's Record, And The Bruins Are 0-3 In Brown"
+title: "NHL Hometown Remix Jerseys This Weekend (Dec. 4-6): 7 Teams, Every Sweater's Record, And The Bruins' First Win In Brown"
 category: "NHL"
 date: "2026-12-04"
-updatedDate: "2026-12-05"
-excerpt: "Seven NHL teams wear their Hometown Remix jerseys this weekend, Dec. 4-6: the Canucks Friday; the Bruins, Predators, Flames and Hurricanes Saturday; the Penguins and Ducks Sunday. The Hurricanes are 3-0-0 in storm gray, the Predators unbeaten in navy, and the Bruins 0-3-0 in brown. Every jersey by color, times, opponents and each sweater's record so far."
+updatedDate: "2026-12-06"
+excerpt: "Seven NHL teams wear their Hometown Remix jerseys this weekend, Dec. 4-6: the Canucks Friday; the Bruins, Predators, Flames and Hurricanes Saturday; the Penguins and Ducks Sunday. Saturday's finals: the Hurricanes beat the Maple Leafs 4-3 in overtime, with Toronto in its own cream Remix on the road, to go 4-0-0 in storm gray; the Bruins won their first game in brown; the Predators lost their first in navy. Every jersey by color, times, opponents and each sweater's record so far."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1E4FA0 55%, #6B4226 130%)"
 cardStyle: words
 coverImage: "/images/posts/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026/cover.jpg"
@@ -23,7 +23,9 @@ teams: ["vancouver-canucks", "boston-bruins", "nashville-predators", "calgary-fl
 
 **Seven NHL teams wear their Hometown Remix jerseys this weekend, Friday, December 4 through Sunday, December 6, and they could not be on more different runs in them.** The **Carolina Hurricanes** have never lost in their storm gray Remix (3-0-0). The **Nashville Predators** have not lost in navy either. The **Boston Bruins** have never won in their brown Varsity Sweater (0-3-0). Every one of the seven is a home game, so every visitor is expected in its white road sweater.
 
-**Update, Saturday, December 5:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games are today: the Bruins at 1 p.m. Eastern, the Predators at 2, the Flames at 3:30 and the Hurricanes at 7. The Penguins and Ducks follow on Sunday.
+**Update, Saturday night, December 5:** all four Saturday Remix games are final, confirmed from game highlights, and there was a surprise in Raleigh: the **Maple Leafs wore their cream Remix on the road** against the Hurricanes' storm gray, so both teams were in Remix sweaters. Carolina won **4-3 in overtime** and is now **4-0-0** in gray; Toronto is 1-1-2 in cream. The **Bruins won for the first time in brown, 6-3 over Detroit**, so they are 1-3-0. The **Predators lost 2-1 to Columbus**, their first Remix loss (now 3-1-0), and the **Flames lost 10-3 to Washington** in red and gold (now 1-4-0). The Penguins and Ducks wear theirs Sunday.
+
+**Friday:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games are today: the Bruins at 1 p.m. Eastern, the Predators at 2, the Flames at 3:30 and the Hurricanes at 7. The Penguins and Ducks follow on Sunday.
 
 These are the special sweater nights on the teams' own published Remix schedules, the same dates in our [NHL uniform schedule](/stories/nhl-uniform-schedule-2026-27). We found no third jersey, throwback or other special sweater on the schedule for these three days. Each record comes from our own game-by-game log, checked against game photos, through Thursday, December 3.
 
@@ -43,8 +45,8 @@ These are the special sweater nights on the teams' own published Remix schedules
 - **Friday, Dec. 4:** Canucks in **navy** vs. the Sabres at Rogers Arena. **Final: Sabres 6, Canucks 4.**
 - **Saturday, Dec. 5:** Bruins in **brown** vs. the Red Wings, 1 p.m. ET. Predators in **navy and gold** vs. the Blue Jackets, 2 p.m. ET. Flames in **red and gold** vs. the Capitals, 3:30 p.m. ET. Hurricanes in **storm gray** vs. the Maple Leafs, 7 p.m. ET.
 - **Sunday, Dec. 6:** Penguins in **deep blue** vs. the Sharks, 3 p.m. ET. Ducks in **green** vs. the Jets, 8 p.m. ET (5 p.m. Pacific).
-- **Best record in the Remix:** Hurricanes **3-0-0**. Predators 3-0-0 counting one road game.
-- **Worst record in the Remix:** Bruins **0-3-0**. Flames 1-3-0.
+- **Best record in the Remix:** Hurricanes **4-0-0** after Saturday's overtime win. The Predators lost for the first time Saturday and are 3-1-0.
+- **Worst record in the Remix:** Flames **1-4-0** after a 10-3 loss Saturday. The Bruins won their first Saturday and are 1-3-0.
 - **Best-looking of the seven:** the Penguins, No. 1 of all 32 in [Jake's Hometown Remix ranking](/stories/nhl-hometown-remix-jerseys-ranked). The Canucks are No. 30.
 
 ## Every Remix Game This Weekend At A Glance
@@ -80,7 +82,7 @@ Every Canucks game: [Canucks uniform schedule](/stories/canucks-uniform-schedule
 
 ## Saturday: Bruins In Brown Vs. Red Wings
 
-**1 p.m. ET, TD Garden, Boston. Sportsnet 1 in Canada.** The fourth of the Bruins' 12 Varsity Sweater nights.
+**Final: Bruins 6, Red Wings 3.** Played Saturday afternoon at TD Garden, the fourth of the Bruins' 12 Varsity Sweater nights and the first win in it. Boston wore brown and Detroit white, confirmed from the game highlights.
 
 The Varsity Sweater is **brown and gold**, with BRUINS arched across the chest in collegiate letters and rugby-style stripes. It is the first all-brown Bruins uniform since the club's first season in 1924. Jake ranked it No. 27, and our grade was a C- in the [Bruins Varsity Sweater debut story](/stories/bruins-varsity-sweater-hometown-remix-debut-vs-canadiens-2026): the brown is a nice nod to the club's history, but a wordmark is a downgrade from the spoked B.
 
@@ -89,13 +91,13 @@ The Varsity Sweater is **brown and gold**, with BRUINS arched across the chest i
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Bruins' Varsity Sweater, via <a href="https://x.com/NHLBruins" target="_blank" rel="noopener">@NHLBruins</a></p>
 
-**Record in it:** **0-3-0**, the worst Remix record in the league. They lost 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto, scoring five goals in three games. In their regular black sweater at home, the Bruins are **10-4-0**. The **Red Wings** (10-15-3) are expected in **white**; Detroit has not posted a Remix date for its own sweater.
+**Record in it:** **0-3-0** going in, the worst Remix record in the league, and **1-3-0** after Saturday's win. They lost 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto, scoring five goals in three games. In their regular black sweater at home, the Bruins are **10-4-0**. The **Red Wings** (10-15-3) are expected in **white**; Detroit has not posted a Remix date for its own sweater.
 
 Every Bruins game: [Bruins uniform schedule](/stories/bruins-uniform-schedule-2026-27), [Bruins record in every sweater](/stories/bruins-record-in-every-sweater-2026-27) and the [Bruins sweater calendar](/nhl-tracker/bruins). For Detroit: [Red Wings uniform schedule](/stories/red-wings-uniform-schedule-2026-27) and [Red Wings record in every sweater](/stories/red-wings-record-in-every-sweater-2026-27).
 
 ## Saturday: Predators In Navy And Gold Vs. Blue Jackets
 
-**2 p.m. ET (1 p.m. CT), Bridgestone Arena, Nashville.** The Predators' fourth Remix night of 10.
+**Final: Blue Jackets 2, Predators 1.** Played Saturday afternoon at Bridgestone Arena, the Predators' fourth Remix night of 10 and their first loss in it. Nashville wore navy and gold and Columbus white, confirmed from the game highlights.
 
 The Remix is **navy with gold**: gold filigree flourishes like a country singer's stage suit, the gold sabre-tooth crest, gold yoke piping and gold stripes at the hem and socks. At the debut against St. Louis, every player wore DOLLY on his back in warmups. Jake ranked it No. 10, and the [Predators Remix debut story](/stories/predators-hometown-remix-dolly-parton-2026) has every detail.
 
@@ -104,13 +106,13 @@ The Remix is **navy with gold**: gold filigree flourishes like a country singer'
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Predators' Hometown Remix, via <a href="https://x.com/PredsNHL" target="_blank" rel="noopener">@PredsNHL</a></p>
 
-**Record in it:** **2-0-0 at home**, a 3-1 win over St. Louis and a 4-3 win over Pittsburgh, plus a 3-1 win at Dallas on Nov. 25, when the Predators wore it on the road against the Stars' white Remix. That is **3-0-0** in navy everywhere. The **Blue Jackets** (11-14-1) are expected in **white**.
+**Record in it:** **2-0-0 at home**, a 3-1 win over St. Louis and a 4-3 win over Pittsburgh, plus a 3-1 win at Dallas on Nov. 25, when the Predators wore it on the road against the Stars' white Remix. That was **3-0-0** in navy everywhere going in; after Saturday it is **3-1-0**. The **Blue Jackets** wore **white**.
 
 Every Predators game: [Predators uniform schedule](/stories/predators-uniform-schedule-2026-27) and the [Predators sweater calendar](/nhl-tracker/predators). For Columbus: [Blue Jackets uniform schedule](/stories/blue-jackets-uniform-schedule-2026-27).
 
 ## Saturday: Flames In Red And Gold Vs. Capitals
 
-**3:30 p.m. ET (1:30 p.m. MT), Scotiabank Saddledome, Calgary. Sportsnet.** The Flames' fifth Remix night of nine, and the second in three days.
+**Final: Capitals 10, Flames 3.** Played Saturday at Scotiabank Saddledome, the Flames' fifth Remix night of nine and the second in three days. Calgary wore red and gold and Washington white, confirmed from the game highlights.
 
 The Remix is **red with the Flaming C in gold**, gold dotted bands on the sleeves and a gold hem stripe shaped like the Saddledome roof. Jake ranked it **No. 3 of 32**: Calgary kept it simple, and the gold on red is exactly right.
 
@@ -119,13 +121,13 @@ The Remix is **red with the Flaming C in gold**, gold dotted bands on the sleeve
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Flames' Hometown Remix, via <a href="https://x.com/NHLFlames" target="_blank" rel="noopener">@NHLFlames</a></p>
 
-**Record in it:** **1-3-0**. The only win was 4-3 in overtime over the Flyers, and on Thursday night they were shut out 4-0 by Buffalo in it. The third-best jersey in the program has one of the worst records. The **Capitals** (13-13-0) are expected in **white**. Washington is 3-0-0 in its own blue Remix, worn at home.
+**Record in it:** **1-3-0**. The only win was 4-3 in overtime over the Flyers, and on Thursday night they were shut out 4-0 by Buffalo in it. The third-best jersey in the program has one of the worst records. The **Capitals** wore **white** and scored 10. Washington is 3-0-0 in its own blue Remix, worn at home. After Saturday the Flames are **1-4-0** in red and gold.
 
 Every Flames game: [Flames uniform schedule](/stories/flames-uniform-schedule-2026-27) and the [Flames sweater calendar](/nhl-tracker/flames). For Washington: [Capitals uniform schedule](/stories/capitals-uniform-schedule-2026-27).
 
 ## Saturday: Hurricanes In Storm Gray Vs. Maple Leafs
 
-**7 p.m. ET, Lenovo Center, Raleigh. Sportsnet.** The Hurricanes' fourth Remix night of 11, all on Saturday home dates.
+**Final: Hurricanes 4, Maple Leafs 3, in overtime.** Played Saturday night at Lenovo Center, the Hurricanes' fourth Remix night of 11, all on Saturday home dates. Carolina wore storm gray, and Toronto did not wear white: the Maple Leafs wore their own cream Hometown Remix on the road, the first time we have logged it away from Toronto, so both teams were in Remix sweaters. Confirmed from the game highlights.
 
 The Remix is **storm gray** with red and black sleeve and hem bands and Stormy, the team's pig mascot, strutting on the chest. Gray is usually a knock for us, but the logo carries it. Jake ranked it No. 13.
 
@@ -134,7 +136,7 @@ The Remix is **storm gray** with red and black sleeve and hem bands and Stormy, 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hurricanes' Hometown Remix, via <a href="https://x.com/Canes" target="_blank" rel="noopener">@Canes</a></p>
 
-**Record in it:** **3-0-0**, the best home Remix record in the league, tied with Washington. They beat Chicago 9-2 in the debut, the biggest Remix win so far, then Edmonton and Ottawa. At home in their regular black, the Hurricanes are 3-2-2. Carolina is 21-4-3, the best points percentage in the NHL. The **Maple Leafs** (11-15-4) are expected in **white**.
+**Record in it:** **3-0-0**, the best home Remix record in the league, tied with Washington. They beat Chicago 9-2 in the debut, the biggest Remix win so far, then Edmonton and Ottawa. At home in their regular black, the Hurricanes are 3-2-2. Carolina is 21-4-3, the best points percentage in the NHL. The **Maple Leafs** were expected in white and wore cream instead. After Saturday Carolina is **4-0-0** in gray and Toronto **1-1-2** in cream.
 
 Every Hurricanes game: [Hurricanes uniform schedule](/stories/hurricanes-uniform-schedule-2026-27), [Hurricanes record in every sweater](/stories/hurricanes-record-in-every-sweater-2026-27) and the [Hurricanes sweater calendar](/nhl-tracker/hurricanes). For Toronto: [Maple Leafs uniform schedule](/stories/maple-leafs-uniform-schedule-2026-27) and [Maple Leafs record in every sweater](/stories/maple-leafs-record-in-every-sweater-2026-27).
 
@@ -176,43 +178,43 @@ Four more Remix nights follow early next week: the Flames again and the Sharks a
 
 **Which NHL teams wear Hometown Remix jerseys this weekend?**
 
-Seven, all at home: the Canucks on Friday, December 4; the Bruins, Predators, Flames and Hurricanes on Saturday, December 5; and the Penguins and Ducks on Sunday, December 6.
+Eight. Seven at home: the Canucks on Friday, December 4; the Bruins, Predators, Flames and Hurricanes on Saturday, December 5; and the Penguins and Ducks on Sunday, December 6. The eighth was a surprise: the Maple Leafs wore their cream Remix on the road at Carolina on Saturday.
 
-**What are the Bruins wearing against the Red Wings?**
+**What did the Bruins wear against the Red Wings?**
 
-The brown Hometown Remix Varsity Sweater, with BRUINS arched across the chest in gold. Boston is 0-3-0 in it this season.
+The brown Hometown Remix Varsity Sweater, with BRUINS arched across the chest in gold. Boston won 6-3, its first win in it, and is now 1-3-0.
 
 **What is the Bruins' record in the brown jersey?**
 
-0-3-0 through December 3: 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto. In their regular black sweater at home they are 10-4-0.
+1-3-0 through December 5: losses of 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto, then a 6-3 win over Detroit on December 5. In their regular black sweater at home they were 10-4-0 through December 3.
 
-**What are the Hurricanes wearing against the Maple Leafs?**
+**What did the Hurricanes and Maple Leafs wear?**
 
-The storm gray Hometown Remix with red and black stripes and Stormy the pig on the chest. Carolina is 3-0-0 in it.
+The Hurricanes wore the storm gray Hometown Remix with red and black stripes and Stormy the pig on the chest, and the Maple Leafs wore their own cream Remix on the road. Carolina won 4-3 in overtime and is 4-0-0 in gray.
 
 **Which team has the best record in its Hometown Remix jersey?**
 
-At home, the Hurricanes and Capitals, both 3-0-0. The Predators and Avalanche are also 3-0-0 counting one road game each.
+The Hurricanes, 4-0-0 after Saturday, all at home. The Capitals are 3-0-0 at home and the Avalanche 3-0-0 counting one road game. The Predators lost for the first time on December 5 and are 3-1-0.
 
 **What does the Penguins' Hometown Remix jersey look like?**
 
 Deep blue with a pop-art penguin crest made for Andy Warhol, halftone dots and light blue trim. It is No. 1 of 32 in Jake's ranking. The Penguins wear it Sunday, December 6 against the Sharks.
 
-**What are the Canucks wearing against the Sabres?**
+**What did the Canucks wear against the Sabres?**
 
-The navy Hometown Remix with a tonal orca crest and bright blue sleeve bands. Vancouver is 1-1-0 in it and 0-6-0 at home in its regular blue sweater.
+The navy Hometown Remix with a tonal orca crest and bright blue sleeve bands. Vancouver lost 6-4 and is 1-2-0 in it.
 
 **What color is the Flames' Hometown Remix jersey?**
 
-Red, with the Flaming C in gold and gold bands on the sleeves and hem. The Flames wear it Saturday against Washington, two days after a 4-0 loss to Buffalo in it, and are 1-3-0 in it.
+Red, with the Flaming C in gold and gold bands on the sleeves and hem. The Flames wore it Saturday against Washington, two days after a 4-0 loss to Buffalo in it, and lost 10-3, so they are 1-4-0 in it.
 
 **Do the visiting teams wear white against Hometown Remix jerseys?**
 
-Yes, in every game this weekend all seven Remix jerseys are dark or bright, so the visitors are expected in their regular white road sweaters. When a Remix is white, like the Islanders' or the Stars', the visitor wears a dark sweater instead.
+Almost always. All seven home Remix jerseys this weekend are dark or bright, so the visitors wear their regular white road sweaters. The exception was Saturday in Raleigh, where the Maple Leafs wore their cream Remix against the Hurricanes' storm gray. When a Remix is white, like the Islanders' or the Stars', the visitor wears a dark sweater instead.
 
 **Are any NHL teams wearing third jerseys this weekend?**
 
-Not on any published schedule. The only special sweaters scheduled for December 4 to 6 are these seven Hometown Remix nights. If a team surprises us, it goes into the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
+None were on a published schedule, but two clubs wore thirds at home on Saturday: the Senators their red third against Tampa Bay and the Rangers their navy shield third against Colorado, both confirmed from game highlights. Every sweater is in the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
 
 **How many times do NHL teams wear the Hometown Remix jersey?**
 

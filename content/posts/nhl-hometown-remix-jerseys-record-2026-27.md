@@ -3,7 +3,7 @@ title: "NHL Teams Are 36-31-7 At Home In Hometown Remix Jerseys After A 15-21-2 
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-11-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "NHL teams are 36-31-7 at home in their Hometown Remix jerseys through December 3, a .534 points percentage, after a 15-21-2 start. In their regular home sweaters they are 172-129-32 (.565). The Hurricanes and Capitals are 3-0-0, the Blues 3-1-0, and the Bruins are 0-3-0 in brown. Every team's record, from our game-by-game log."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1b2733 55%, #5ec8f0 130%)"
 cardStyle: words
@@ -195,7 +195,7 @@ The Canadiens are still the strangest case. In their white Remix they are 0-2-1 
 
 ## Who Is Next To Wear The Remix?
 
-The Canucks wore theirs Friday, Dec. 4 and lost 6-4 to Buffalo; that game is not yet in the totals above, which run through December 3. On Saturday, Dec. 5 the Predators, Bruins, Hurricanes and Flames all wear theirs at home, and the Penguins and Ducks follow on Sunday. Times, opponents and each sweater's record for all seven are in [NHL Hometown Remix jerseys this weekend](/stories/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026). The Red Wings and Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
+The Canucks wore theirs Friday, Dec. 4 and lost 6-4 to Buffalo. On Saturday, Dec. 5, confirmed from game highlights: the Bruins beat Detroit 6-3 for their first win in brown (now 1-3-0), the Predators lost 2-1 to Columbus, their first Remix loss (3-1-0), the Flames lost 10-3 to Washington (1-4-0 in theirs), and the Hurricanes beat the Maple Leafs 4-3 in overtime (4-0-0), with Toronto wearing its own cream Remix on the road. Those games are not yet in the totals above, which run through December 3. The Penguins and Ducks follow on Sunday. Times, opponents and each sweater's record for all seven are in [NHL Hometown Remix jerseys this weekend](/stories/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026). The Rangers had not posted their Remix dates when we built our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
 
 ## Our Take
 
@@ -219,11 +219,11 @@ Not anymore, by the numbers. They started 15-21-2 at home through Nov. 17, but h
 
 **Which NHL team has the best Hometown Remix record?**
 
-The Carolina Hurricanes and Washington Capitals are both 3-0-0 at home in their Remix. The Colorado Avalanche and Nashville Predators are 3-0-0 counting one road win each, and the St. Louis Blues are 3-1-0 at home.
+The Carolina Hurricanes and Washington Capitals are both 3-0-0 at home in their Remix. The Colorado Avalanche and Nashville Predators are 3-0-0 counting one road win each, and the St. Louis Blues are 3-1-0 at home, all through December 3. On December 5 the Hurricanes won again to go 4-0-0 and the Predators lost for the first time, 2-1 to Columbus.
 
 **Which NHL team has the worst Hometown Remix record?**
 
-The Boston Bruins are 0-3-0 in their brown Varsity Sweater, losing 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto. The Blackhawks, Stars, Lightning and Golden Knights are 0-1-0 at home in theirs.
+The Boston Bruins were 0-3-0 in their brown Varsity Sweater through December 3, losing 5-2 to Montreal, 6-2 to Minnesota and 3-1 to Toronto, then beat Detroit 6-3 in it on December 5 to go 1-3-0. The Flames are now 1-4-0 at home in theirs after a 10-3 loss to Washington on December 5. The Blackhawks, Stars, Lightning and Golden Knights are 0-1-0 at home in theirs.
 
 **How do NHL teams do in their regular home sweaters?**
 

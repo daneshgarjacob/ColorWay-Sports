@@ -1,9 +1,9 @@
 ---
-title: "Bruins Record In Every Sweater 2026-27: 11-4 In Black, 0-3 In The Brown Varsity Sweater"
+title: "Bruins Record In Every Sweater 2026-27: 11-4 In Black, 1-3 In The Brown Varsity Sweater"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-01"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "The Bruins are 16-10-1 through December 1: 11-4-0 in the black home sweater, 5-3-1 in the white road sweater and 0-3-0 in the brown Hometown Remix Varsity Sweater, outscored 14-5 in it. At TD Garden they are 10-4 in black and 0-3 in brown. They lost 6-3 to the Avalanche in black on Patrice Bergeron's number retirement night, and the brown is back Saturday. Every Bruins game by sweater from our own log, goals for and against, and the next date for every sweater."
 gradient: "linear-gradient(135deg, #111111 0%, #2a2a2a 55%, #FFB81C 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nhl-boston-bruins.png"
 league: "nhl"
 teams: ["boston-bruins"]
 ---
+
+**Update, Saturday, December 5:** the Bruins got their **first win in the brown Varsity Sweater, 6-3 over the Red Wings** at TD Garden, confirmed from the game highlights, so brown is now **1-3-0** and Boston is **17-10-1**. Detroit wore white. Everything below runs through December 1.
 
 **The Boston Bruins are 11-4-0 in their black home sweater and 0-3-0 in their brown Hometown Remix.** At TD Garden, that is 10-4 in black and 0-3 in brown. Through Tuesday, December 1, they are **16-10-1** overall, with a **5-3-1** record in the white road sweater.
 

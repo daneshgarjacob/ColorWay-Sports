@@ -2,8 +2,8 @@
 title: "Clippers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-05"
-excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 5: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-06"
+excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 6: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D428A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["la-clippers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Saturday, December 5.** The Clippers wore the royal blue Icon Edition jersey in their last game, a 124-122 loss to the Timberwolves on Wednesday, December 2. Next is Sunday, December 6 at the Timberwolves, in the red Statement Edition jersey with Los Angeles script, with the Timberwolves in the black Statement Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Sunday, December 6.** The Clippers wore the royal blue Icon Edition jersey in their last game, a 124-122 loss to the Timberwolves on Wednesday, December 2. Next is Sunday, December 6 at the Timberwolves, in the red Statement Edition jersey with Los Angeles script, with the Timberwolves in the black Statement Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

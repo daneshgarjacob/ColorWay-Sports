@@ -3,7 +3,7 @@ title: "NBA Teams Win More In Their Icon Jerseys Than In White: Every Team's Rec
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "NBA teams are 106-85 in their Icon jerseys and 127-140 in white through December 3. The Timberwolves are 8-0 in blue, the Trail Blazers 7-0 in red, the Rockets 12-1 in red and 1-4 in white, the Bucks 0-5 in black and the Kings 1-7 in white. Every jersey type's record from our own game-by-game log, the home and road split, and why the jersey is only part of the story."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1d428a 55%, #c8102e 130%)"
 cardStyle: words
@@ -13,7 +13,9 @@ league: "nba"
 teams: ["minnesota-timberwolves", "portland-trail-blazers", "houston-rockets", "philadelphia-76ers", "new-york-knicks", "san-antonio-spurs", "milwaukee-bucks", "charlotte-hornets", "sacramento-kings", "utah-jazz", "los-angeles-lakers"]
 ---
 
-**Update, Saturday, December 5:** Friday's two NBA Cup quarterfinals added one win and one loss in white and one win and one loss in the Statement, all confirmed from game highlights: the Hawks beat the 76ers 107-98 in their black Statement against Philadelphia's white, and the Spurs beat the Mavericks 129-122 in white against Dallas' navy Statement. That makes **white 128-141** and **Statement 84-87** through December 4, with the Icon unchanged at **106-85**. Everything below runs through December 3.
+**Update, Saturday night, December 5:** Saturday's two NBA Cup quarterfinals went to the visitors in white, both confirmed from game highlights: the Celtics beat the Pistons 117-103 against Detroit's black Statement, and the Grizzlies beat the Trail Blazers 102-88 against Portland's red Statement, the first loss in a jersey that was 7-0. That makes **white 130-141** and **Statement 84-89** through December 5, with the Icon unchanged at **106-85**, and the Trail Blazers' red is now **7-1**.
+
+**Friday, December 4:** Friday's two NBA Cup quarterfinals added one win and one loss in white and one win and one loss in the Statement, all confirmed from game highlights: the Hawks beat the 76ers 107-98 in their black Statement against Philadelphia's white, and the Spurs beat the Mavericks 129-122 in white against Dallas' navy Statement. That makes **white 128-141** and **Statement 84-87** through December 4, with the Icon unchanged at **106-85**. Everything below runs through December 3.
 
 **NBA teams are 106-85 in their Icon jerseys this season and 127-140 in their white Association jerseys.** The Icon is the team's main color jersey: the Lakers' gold, the Celtics' green, the Rockets' red. Through Thursday, December 3, it is the only one of the three everyday NBA jerseys with a clearly winning record.
 

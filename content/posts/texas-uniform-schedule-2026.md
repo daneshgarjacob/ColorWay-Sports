@@ -3,7 +3,7 @@ title: "Texas Uniform Schedule 2026: What the Longhorns Wear Every Game"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-05"
 excerpt: "Texas Longhorns uniform schedule 2026: burnt orange at home, the white road set, and why Texas is one of the few programs that refuses alternates. Every game."
 gradient: "linear-gradient(135deg, #BF5700 0%, #2a1607 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Texas is wearing this week? The answer is easier here than anywhere else in college football, and that is the whole story. This is the full Texas 2026 uniform schedule, game by game, plus why the Longhorns are the one major program you can predict twelve months out.
+
+**Update, December 5:** Texas lost the **SEC Championship Game** to Georgia, **34-17**, at Mercedes-Benz Stadium in Atlanta. It wore the **icy whites**, white helmet, white jersey and white pants, confirmed from ESPN's game photos and highlights. Georgia wore the red helmet, red jersey and silver pants.
 
 **Update, November 28:** Texas wore the **icy whites**, white helmet, white jersey and white pants, at Texas A&M on Black Friday and won **16-6**, clinching a spot in the SEC Championship Game. Next is **Georgia** on Saturday, December 5, in Atlanta, 4 p.m. Eastern on ABC, where the icy whites are expected. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -48,7 +50,7 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
   <div style="background: #BF5700; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at LSU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Orange / White</div></div>
   <div style="background: #BF5700; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Arkansas</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Burnt Orange / White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Texas A&M</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Icy Whites</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia (SEC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Icy Whites</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia (SEC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Icy Whites</div></div>
 </div>
 
 **September 5 vs. Texas State**, Austin. Home opener. ★ Confirmed: **burnt orange jersey, white pants, white helmet with the Longhorn**, which is the only home look Texas has. Texas State answered in white.
@@ -77,7 +79,7 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
 
 **November 27 at Texas A&M**, College Station. Black Friday, on the road, in a rivalry game that A&M is expected to wear maroon for. Icy whites. **Worn: white helmet, white jersey, white pants**, the icy whites, confirmed from ESPN's game photos and highlights. Texas A&M wore a maroon helmet, maroon jersey and white pants. **Final: Texas 16, Texas A&M 6.**
 
-**December 5 vs. Georgia, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Texas clinched with the win at Texas A&M. Georgia is the designated home team in ESPN's listing, and the icy whites are expected. Texas wore all white in the 2024 SEC Championship Game against Georgia even as the designated home team. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Georgia, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Texas clinched with the win at Texas A&M. Georgia is the designated home team in ESPN's listing, and the icy whites are expected. Texas wore all white in the 2024 SEC Championship Game against Georgia even as the designated home team. **Worn: white helmet, white jersey, white pants**, the icy whites, confirmed from ESPN's game photos and highlights. Georgia wore the red helmet, red jersey and silver pants. **Final: Georgia 34, Texas 17.** The full game: [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Two Games Worth Watching
 
@@ -93,7 +95,7 @@ For more, see our [Texas A&M 2026 uniform schedule](/stories/texas-am-uniform-sc
 
 **What jersey is Texas wearing this week?**
 
-Texas wore the icy whites, a white helmet, white jersey and white pants, at Texas A&M on Friday, November 27, confirmed from ESPN's game photos and highlights, and won 16-6 to clinch a spot in the SEC Championship Game. Next is Georgia on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, 4 p.m. Eastern on ABC, where the icy whites are expected; Georgia is the designated home team. Texas wore burnt orange at home and the icy whites on the road in 2026.
+Texas wore the icy whites, a white helmet, white jersey and white pants, against Georgia in the SEC Championship Game on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, confirmed from ESPN's game photos and highlights, and lost 34-17. Georgia was the designated home team and wore red. Texas had worn the same icy whites to beat Texas A&M 16-6 on November 27. Texas wore burnt orange at home and the icy whites on the road in 2026.
 
 **Does Texas have alternate uniforms in 2026?**
 

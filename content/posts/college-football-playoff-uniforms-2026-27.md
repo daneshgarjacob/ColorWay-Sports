@@ -3,6 +3,7 @@ title: "College Football Playoff Uniforms 2026-27: What Every Team Will Wear, Da
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
+updatedDate: "2026-12-05"
 excerpt: "Every College Football Playoff game for 2026-27 in one place: first-round dates on campus December 18 and 19, the Fiesta, Cotton, Peach and Rose Bowl quarterfinals, the Orange and Sugar Bowl semifinals, and the national championship in Las Vegas on January 25. The 12-team bracket is revealed Sunday, December 6, and we add every team's uniform as each school posts it."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #2a2318 55%, #C5A44E 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -29,12 +30,14 @@ The 2026-27 College Football Playoff is 12 teams, starts with four games on camp
 
 The selection committee releases its final ranking and the 12-team field on Sunday, December 6. That sets three things at once: the four first-round matchups and their campus sites, the order of the top three seeds' bowl picks, and the kickoff windows for the three New Year's Day quarterfinals, per [the CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path).
 
-**Two teams have clinched automatic bids as of Saturday afternoon:**
+**Four conference champions have clinched automatic bids as of Saturday night:**
 
 - **Utah**, the Big 12 champion, beat Texas Tech 34-33 in Arlington on Friday, December 4 ([ESPN](https://www.espn.com/college-football/game/_/gameId/401869533)). Every Utah game and look: [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
 - **Wake Forest**, the ACC champion, beat Miami 34-31 in Charlotte on Saturday, December 5 ([ESPN](https://www.espn.com/college-football/game/_/gameId/401858318)). Every Wake Forest game and look: [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+- **Georgia**, the SEC champion, beat Texas 34-17 in Atlanta on Saturday, December 5, its third straight SEC title ([ESPN](https://www.espn.com/college-football/game/_/gameId/401869545)), in the red helmet, red jersey and silver pants. Every Georgia game and look: [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
+- **Indiana**, the Big Ten champion, beat UCLA 31-21 in Indianapolis on Saturday, December 5 ([ESPN](https://www.espn.com/college-football/recap?gameId=401869534)), in the crimson helmet, crimson jersey and white pants. Every Indiana game and look: [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
-The SEC (Georgia vs. Texas) and Big Ten (Indiana vs. UCLA) champions are decided Saturday night, and both get automatic bids. The fifth automatic bid goes to the highest-ranked team from the American, Conference USA, the MAC, the Mountain West, the Pac-12 and the Sun Belt, so it is settled by Sunday's ranking, not by a single game. **Notre Dame** is in if it is ranked in the top 12 on Selection Day; it was No. 4 in the committee's [December 1 ranking](https://collegefootballplayoff.com/news/2026/12/1/rankings). Indiana is the defending national champion, per [the CFP](https://collegefootballplayoff.com/news/2026/12/3/wk-14-storylines).
+The fifth automatic bid goes to the highest-ranked team from the American, Conference USA, the MAC, the Mountain West, the Pac-12 and the Sun Belt, so it is settled by Sunday's ranking, not by a single game. **Notre Dame** is in if it is ranked in the top 12 on Selection Day; it was No. 4 in the committee's [December 1 ranking](https://collegefootballplayoff.com/news/2026/12/1/rankings). Indiana is the defending national champion, per [the CFP](https://collegefootballplayoff.com/news/2026/12/3/wk-14-storylines).
 
 Every championship week look and result is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -170,7 +173,7 @@ The ACC, Big Ten, Big 12 and SEC champions, and the highest-ranked team from the
 
 **Who has clinched a College Football Playoff spot?**
 
-As of Saturday afternoon, December 5: Utah, by winning the Big 12, and Wake Forest, by winning the ACC. The SEC and Big Ten champions are decided Saturday night, and the full field is revealed Sunday.
+As of Saturday night, December 5, the four automatic bids for power conference champions: Utah (Big 12), Wake Forest (ACC), Georgia (SEC) and Indiana (Big Ten). The fifth automatic bid and the at-large teams are set by Sunday's final ranking, when the full field is revealed.
 
 **Do the top seeds get to pick their bowl?**
 

@@ -3,7 +3,7 @@ title: "North Texas Uniform Schedule 2026: Every Jersey and When the Mean Green 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-05"
 excerpt: "North Texas 2026 uniform schedule: the green home set, white road set, Icy Whites at Texas State, both helmets, and what the Mean Green wear every game."
 gradient: "linear-gradient(135deg, #00853E 0%, #0aa152 55%, #0b3d24 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 North Texas has played six games under Neal Brown and worn five different combinations, including the all-white Icy Whites at Texas State and all green against Charlotte. This is the full North Texas 2026 uniform schedule: the green home set, the white road set, the green and white helmets, the Icy Whites, and a week-by-week outlook for all twelve games, including two Thursday night games in October. We update this page as each combination is confirmed.
+
+**Update, December 5:** North Texas lost the **American Championship Game** at UTSA, **39-38 in overtime**, in the **all green** it posted: green helmet, green jersey, green pants, confirmed from ESPN's game highlights. North Texas scored first in overtime, and UTSA answered with a touchdown and a two-point conversion, per ESPN's play-by-play. UTSA wore all navy.
 
 **Update, November 28:** North Texas wore **all black**, a black helmet, black jersey with green numbers and black pants, against UAB, confirmed from ESPN's game highlights, and won **23-8** to reach the **American Championship Game at UTSA** on Saturday, December 5, 8 p.m. Eastern on ABC, where it wears **all green**, as it posted on December 3. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -95,7 +97,7 @@ North Texas posted the Week 3 uniform on Thursday, September 17 with two words: 
 
 **October 24 at Navy.** White expected. Navy's Homecoming in Annapolis at 2:30 p.m. Central on CBS Sports Network, with the Midshipmen in navy. See our [Navy 2026 uniform schedule](/stories/navy-uniform-schedule-2026). **Worn: green helmet, white jersey and white pants**, confirmed from the team's game photos. Navy wore a gold helmet, navy jersey and navy pants. **Final: North Texas 49, Navy 39.**
 
-**October 29 vs. Florida Atlantic.** Green expected, and this is the home date we are watching. A Thursday night kickoff at 6:30 p.m. Central on ESPN or ESPN2, and North Texas calls it the Halloween TX Game. A national TV window two days before Halloween is exactly where a program pulls out something dark.
+**October 29 vs. Florida Atlantic.** Green expected, and this is the home date we are watching. A Thursday night kickoff at 6:30 p.m. Central on ESPN or ESPN2, and North Texas calls it the Halloween TX Game. A national TV window two days before Halloween is exactly where a program pulls out something dark. **Final: North Texas 48, Florida Atlantic 41**, per ESPN. We have not checked the game photos for the uniforms yet.
 
 **November 7 vs. Rice.** Green expected. Homecoming at DATCU Stadium, the other classic date for an alternate. **Worn: black helmet, green jersey, white pants**, confirmed from the game broadcast. **Final: North Texas 52, Rice 23.**
 
@@ -105,7 +107,7 @@ North Texas posted the Week 3 uniform on Thursday, September 17 with two words: 
 
 **November 28 vs. UAB.** Green expected. The regular season finale at home, which North Texas has marked as its Salute to Service game. **Worn: black helmet, black jersey with green numbers, black pants**, all black rather than the green we expected, confirmed from ESPN's game highlights. UAB wore a gold helmet, white jersey and white pants. **Final: North Texas 23, UAB 8**, which, with East Carolina's loss, sent North Texas to the American Championship Game.
 
-**December 5 at UTSA, American Championship Game**, the Alamodome, San Antonio, 8 p.m. Eastern on ABC. **Confirmed December 3: all green**, not the white we expected: the green helmet with white wing stripes, a green jersey with the American Football Championship patch and green pants, from the team's ["Weekend fit"](https://x.com/MeanGreenFB/status/2128559426856444316) post. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 at UTSA, American Championship Game**, the Alamodome, San Antonio, 8 p.m. Eastern on ABC. **Confirmed December 3: all green**, not the white we expected: the green helmet with white wing stripes, a green jersey with the American Football Championship patch and green pants, from the team's ["Weekend fit"](https://x.com/MeanGreenFB/status/2128559426856444316) post. **Worn: green helmet, green jersey, green pants**, as posted, confirmed from ESPN's game highlights. UTSA wore a navy helmet, navy jersey and navy pants. **Final: UTSA 39, North Texas 38, in overtime.** The full game: [North Texas vs. UTSA uniforms for the American Championship](/stories/north-texas-vs-utsa-american-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Bottom Line
 
@@ -115,7 +117,7 @@ North Texas has used both jerseys, both pant colors and three helmets already, t
 
 **What is North Texas wearing this week?**
 
-North Texas wore all black against UAB on Saturday, November 28, a black helmet, black jersey with green numbers and black pants, confirmed from ESPN's game highlights, and won 23-8. Next is the American Championship Game at UTSA on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, in all green (green helmet with white wing stripes, green jersey, green pants), as the team posted on December 3.
+North Texas wore all green, a green helmet with white wing stripes, green jersey and green pants, at UTSA in the American Championship Game on Saturday, December 5, as posted on December 3 and confirmed from ESPN's game highlights, and lost 39-38 in overtime. UTSA wore all navy. The week before, North Texas wore all black against UAB and won 23-8.
 
 **What are North Texas's football uniforms for 2026?**
 

@@ -166,7 +166,7 @@ Detroit has not announced its Centennial dates for 2026-27. All three wears this
 
 **When do the Red Wings wear the Hometown Remix jersey?**
 
-The Red Wings have not posted their Remix dates. It is red and white with HOCKEYTOWN arched over the Winged Wheel.
+The Red Wings wear it seven times, starting Sunday, December 20 against Tampa Bay. It is red and white with HOCKEYTOWN arched over the Winged Wheel.
 
 **Where does this data come from?**
 

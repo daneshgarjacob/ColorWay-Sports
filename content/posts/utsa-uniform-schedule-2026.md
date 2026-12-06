@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 UTSA put up 59 points in a helmet covered in Fiesta confetti in the fourth game of the season, then took the navy helmet on the road to win the American Conference opener at Rice. This is the full UTSA 2026 uniform schedule: the navy home set, the white road set, the white helmet the Roadrunners took on their first two road trips, the Hispanic Heritage helmet, every game played so far and the expected look for the rest of the year. We update this page as each combination is confirmed.
 
+**Update, December 5, night:** UTSA won the **American Championship Game**, **39-38 in overtime** over North Texas at the Alamodome, on a touchdown and two-point conversion after North Texas scored first in overtime, per ESPN's play-by-play. It wore the **all navy** it posted, navy helmet, navy jersey and navy pants, confirmed from ESPN's game highlights. North Texas wore all green.
+
 **Update, December 5:** UTSA posted its title game look on December 3, ★ confirmed: **navy helmet with an orange and white center stripe, navy jersey with UTSA in white across the chest and the American Championship patch, navy pants**, all navy at the Alamodome tonight. North Texas posted all green the same day: a green helmet with white wing stripes, green jersey and green pants.
 
 **Update, November 28:** UTSA beat Tulsa **28-22** at the Alamodome on Friday, November 27, to clinch its first American championship game appearance and the right to host it. Next is the **American Championship Game** on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC, against North Texas, which clinched the other spot on November 28. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
@@ -77,7 +79,7 @@ The piece that got national attention this season is the helmet UTSA wore for it
 
 **October 31.** Bye.
 
-**November 5 at Florida Atlantic.** White expected. A Thursday night in Boca Raton, 8 p.m. Eastern.
+**November 5 at Florida Atlantic.** White expected. A Thursday night in Boca Raton, 8 p.m. Eastern. **Final: Florida Atlantic 60, UTSA 29**, per ESPN. We have not checked the game photos for the uniforms yet.
 
 **November 14 vs. North Texas.** Navy expected. Homecoming at the Alamodome. North Texas should be in white; our [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026) has the Mean Green. **Worn: white helmet, black jersey, black pants**, the black RUNNERS jersey, confirmed from the game broadcast and UTSA's own game photos. Black, not the navy we expected. North Texas wore white. **Final: UTSA 35, North Texas 16.**
 
@@ -85,7 +87,7 @@ The piece that got national attention this season is the helmet UTSA wore for it
 
 **November 27 or 28 vs. Tulsa.** Navy expected. Senior Day, with the exact date still to be set by the conference. More on our [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026). Played Friday, November 27. **Final: UTSA 28, Tulsa 22**, clinching UTSA's first American championship game appearance and the right to host it. **Worn: white helmet with the 210 logo, black jersey, black pants**, the black RUNNERS jersey again, confirmed from the game broadcast and UTSA's Senior Day team photo. Black, not the navy we expected. Tulsa wore a gold helmet, white jersey and gold pants.
 
-**December 5 vs. North Texas, American Championship Game**, the Alamodome, 8 p.m. Eastern on ABC. North Texas took the other spot by beating UAB 23-8 on November 28 after East Carolina lost. UTSA hosts. ★ Confirmed by UTSA in its ["Championship Blues" post](https://x.com/UTSAFTBL/status/2128610556978618479) on Thursday, December 3: **navy helmet with an orange and white center stripe, navy jersey with UTSA in white across the chest and the American Championship patch, navy pants**. North Texas posted all green on December 3: a green helmet with white wing stripes, green jersey and green pants. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. North Texas, American Championship Game**, the Alamodome, 8 p.m. Eastern on ABC. North Texas took the other spot by beating UAB 23-8 on November 28 after East Carolina lost. UTSA hosts. ★ Confirmed by UTSA in its ["Championship Blues" post](https://x.com/UTSAFTBL/status/2128610556978618479) on Thursday, December 3: **navy helmet with an orange and white center stripe, navy jersey with UTSA in white across the chest and the American Championship patch, navy pants**. North Texas posted all green on December 3: a green helmet with white wing stripes, green jersey and green pants. **Worn: navy helmet, navy jersey, navy pants**, as posted, confirmed from ESPN's game highlights. North Texas wore a green helmet, green jersey and green pants. **Final: UTSA 39, North Texas 38, in overtime.** The full game: [North Texas vs. UTSA uniforms for the American Championship](/stories/north-texas-vs-utsa-american-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## Will the Fiesta Helmet Come Back?
 
@@ -99,7 +101,7 @@ UTSA wore five different combinations in its first five games, plus one genuinel
 
 **What jersey is UTSA wearing this week?**
 
-UTSA beat Tulsa 28-22 at the Alamodome on Friday, November 27, to clinch a spot in the American Championship Game and the right to host it. Next is that title game on Saturday, December 5, at the Alamodome, 8 p.m. Eastern on ABC. UTSA confirmed on December 3 that it will wear all navy: a navy helmet with an orange and white center stripe, a navy jersey with UTSA in white across the chest and the American Championship patch, and navy pants. The opponent is North Texas, which clinched on November 28 and posted all green: a green helmet with white wing stripes, green jersey and green pants. The last look we have confirmed is the white helmet, black jersey and black pants against Tulsa on Senior Day, the same black RUNNERS jersey UTSA wore against North Texas on November 14, confirmed from the game broadcast and UTSA's own photos.
+UTSA wore all navy, a navy helmet with an orange and white center stripe, a navy jersey with UTSA in white across the chest and the American Championship patch, and navy pants, against North Texas in the American Championship Game on Saturday, December 5, at the Alamodome, as posted on December 3 and confirmed from ESPN's game highlights. UTSA won 39-38 in overtime. North Texas wore all green. The week before, UTSA wore the white helmet, black RUNNERS jersey and black pants and beat Tulsa 28-22 to clinch the right to host.
 
 **What helmet did UTSA wear for the Hispanic Heritage game?**
 

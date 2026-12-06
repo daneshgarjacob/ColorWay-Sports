@@ -2,7 +2,7 @@
 title: "NBA Jerseys This Weekend (Dec. 4-6): What All 22 Teams Wear, Their Record In It, And The Rockets Are 12-1 In Red"
 category: "NBA"
 date: "2026-12-04"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-06"
 excerpt: "What every NBA team wears this weekend, December 4-6, from the NBA's official uniform schedule: four NBA Cup quarterfinals Friday and Saturday, then seven games Sunday, including Lakers at Thunder and Suns at Rockets. Every jersey by color with each team's record in it this season: the Rockets are 12-1 in red, the Timberwolves 4-1 in black, and the Jazz 0-4 in black against the Bucks, 2-8 in cream."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #CE1141 55%, #007AC1 130%)"
 cardStyle: words
@@ -13,7 +13,9 @@ league: "nba"
 teams: ["houston-rockets", "phoenix-suns", "oklahoma-city-thunder", "los-angeles-lakers", "minnesota-timberwolves", "la-clippers", "utah-jazz", "milwaukee-bucks", "cleveland-cavaliers", "orlando-magic", "new-york-knicks", "washington-wizards", "denver-nuggets", "sacramento-kings", "atlanta-hawks", "philadelphia-76ers", "dallas-mavericks", "san-antonio-spurs", "detroit-pistons", "boston-celtics", "portland-trail-blazers", "memphis-grizzlies"]
 ---
 
-**Update, Saturday, December 5:** Friday's two NBA Cup quarterfinals are final, and all four teams wore what the schedule said, confirmed from the game highlights. The Hawks beat the 76ers 107-98 in black, and the Spurs beat the Mavericks 129-122 in white, with Dallas in navy. Records in the tables below are through December 3; after Friday the Hawks are 5-2 in black, the 76ers 6-5 in white, the Spurs 8-3 in white and the Mavericks 6-2 in navy.
+**Update, Saturday night, December 5:** all four NBA Cup quarterfinals are final, and every team wore what the schedule said, confirmed from the game highlights. On Saturday the Celtics beat the Pistons 117-103 in white, with Detroit in black, and the Grizzlies beat the Trail Blazers 102-88 in white, Portland's first loss in its red Statement. After Saturday the Celtics are 8-5 in white, the Pistons 1-2 in black, the Grizzlies 7-3 in white and the Trail Blazers 7-1 in red. Sunday's seven games are below.
+
+**Friday:** Friday's two NBA Cup quarterfinals are final, and all four teams wore what the schedule said, confirmed from the game highlights. The Hawks beat the 76ers 107-98 in black, and the Spurs beat the Mavericks 129-122 in white, with Dallas in navy. Records in the tables below are through December 3; after Friday the Hawks are 5-2 in black, the 76ers 6-5 in white, the Spurs 8-3 in white and the Mavericks 6-2 in navy.
 
 **Here is what every NBA team wears this weekend, Friday, December 4 through Sunday, December 6, and how each team has done in that jersey this season.** Friday and Saturday are the four NBA Cup quarterfinals, the only NBA games on either night. Sunday has seven games, from Suns at Rockets in the afternoon to Kings at Nuggets at night. Every jersey call comes from the NBA's official game-by-game uniform schedule, and every record comes from our own log of the jersey each team wore in every game, checked against game photos, through December 3.
 
@@ -22,9 +24,9 @@ There is no City Edition, Classic or Specter jersey on the schedule this weekend
 ## Quick Answers
 
 - **Friday, Dec. 4 (NBA Cup), both final:** Hawks (black) 107, 76ers (white) 98. Spurs (white) 129, Mavericks (navy) 122.
-- **Saturday, Dec. 5 (NBA Cup):** Celtics (white) at Pistons (black), 7:30 p.m. ET. Grizzlies (white) at Trail Blazers (red), 10 p.m. ET. Both on Prime Video.
+- **Saturday, Dec. 5 (NBA Cup):** Celtics (white) at Pistons (black), final: Celtics 117, Pistons 103. Grizzlies (white) at Trail Blazers (red), final: Grizzlies 102, Trail Blazers 88.
 - **Sunday, Dec. 6:** Suns (black) at Rockets (red), Bucks (cream) at Jazz (black), Magic (white pinstripes) at Cavaliers (wine), Wizards (red) at Knicks (white), Clippers (red) at Timberwolves (black), Lakers (white) at Thunder (orange), Kings (white) at Nuggets (navy).
-- **Best record in this weekend's jersey:** Rockets, **12-1** in red. Trail Blazers **7-0** in red on Saturday.
+- **Best record in this weekend's jersey:** Rockets, **12-1** in red. The Trail Blazers came in **7-0** in red on Saturday and lost.
 - **Worst:** Jazz **0-4** in black, Suns **1-6** in black, Kings **1-7** in white.
 - **Special jerseys:** none. Every team is in its white, its main color or its Statement jersey.
 
@@ -69,8 +71,8 @@ All four quarterfinals are on the home team's painted NBA Cup court, and the NBA
 
 - **76ers at Hawks, Friday (final: Hawks 107, 76ers 98):** Hawks in **black** with gold HAWKS lettering (4-2), 76ers in **white** (6-4, their worst record in any jersey).
 - **Spurs at Mavericks, Friday (final: Spurs 129, Mavericks 122):** Mavericks in **navy** with MAVS in white (6-1), Spurs in **white** (7-3).
-- **Celtics at Pistons, Saturday, 7:30 p.m. ET:** Pistons in **black** with the blue and red chest stripe, worn only twice (1-1), Celtics in **white** (7-5).
-- **Grizzlies at Trail Blazers, Saturday, 10 p.m. ET:** Trail Blazers in **red** with the black pinwheel (7-0), Grizzlies in **white** (6-3).
+- **Celtics at Pistons, Saturday (final: Celtics 117, Pistons 103):** Pistons in **black** with the blue and red chest stripe, worn only twice (1-1), Celtics in **white** (7-5).
+- **Grizzlies at Trail Blazers, Saturday (final: Grizzlies 102, Trail Blazers 88):** Trail Blazers in **red** with the black pinwheel (7-0), Grizzlies in **white** (6-3).
 
 Every jersey, all four courts and our court grades are in [what every team wears in the NBA Cup quarterfinals](/stories/nba-cup-quarterfinals-2026-jerseys-courts). The final on December 11 is at Hinkle Fieldhouse on a brand new brick-pattern court: [our take on the championship court](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
 
@@ -207,7 +209,7 @@ The black Statement Edition with PHOENIX across the chest. Phoenix is 1-6 in it 
 
 **Which NBA jersey has the best record this season?**
 
-Among jerseys worn eight or more times, the Timberwolves' blue Icon is 8-0 and the Rockets' red Icon is 12-1. The Trail Blazers' red Statement is 7-0.
+Among jerseys worn eight or more times, the Timberwolves' blue Icon is 8-0 and the Rockets' red Icon is 12-1. The Trail Blazers' red Statement was 7-0 until Saturday's quarterfinal loss to Memphis and is now 7-1.
 
 **What are the Timberwolves wearing against the Clippers?**
 

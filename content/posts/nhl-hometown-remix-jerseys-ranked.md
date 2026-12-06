@@ -184,7 +184,7 @@ White with black stripes and neon green trim. The color pops and it will stand o
 
 Red and white with "HOCKEYTOWN" arched over the Winged Wheel. A classic team in a classic uniform. It is the safest sweater of all 32, which keeps it out of the top half.
 
-**The Red Wings have not posted their Remix dates yet.** [Red Wings uniform schedule](/stories/red-wings-uniform-schedule-2026-27)
+**The Red Wings wear it seven times, starting Sunday, December 20 against Tampa Bay.** [Red Wings uniform schedule](/stories/red-wings-uniform-schedule-2026-27)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitRedWings/status/2117270542998802704"></a></blockquote>

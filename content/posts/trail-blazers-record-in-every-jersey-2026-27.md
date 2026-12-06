@@ -1,10 +1,10 @@
 ---
-title: "The Trail Blazers Are 7-0 In Red And 7-7 In Everything Else: Portland's Record In Every Jersey 2026-27"
+title: "The Trail Blazers Are 7-1 In Red And 8-7 In Everything Else: Portland's Record In Every Jersey 2026-27"
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-02"
-updatedDate: "2026-12-02"
-excerpt: "The Trail Blazers are 7-0 in their red Statement jerseys through December 1, with four of the wins on the road. In everything else they are 7-7: 5-5 in white and 2-2 in the black Icon. Every Blazers game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey. Red is back Saturday against Memphis."
+updatedDate: "2026-12-06"
+excerpt: "The Trail Blazers are 7-1 in their red Statement jerseys after a 102-88 NBA Cup quarterfinal loss to Memphis on December 5, the first loss in red, with four of the wins on the road. In everything else they are 8-7: 6-5 in white and 2-2 in the black Icon. Every Blazers game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey. Red is next Saturday, December 12 against Atlanta."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #000000 70%, #ffffff 130%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -14,7 +14,9 @@ league: "nba"
 teams: ["portland-trail-blazers"]
 ---
 
-**The Portland Trail Blazers are 7-0 in their red jerseys this season.** Through Tuesday, December 1, red is one of only two NBA jerseys worn seven or more times without a loss, with Minnesota's blue (8-0). In everything else, Portland is **7-7**: **5-5 in white** and **2-2 in black**. The Blazers are 14-7 overall. The cream City Edition jersey has not been worn yet.
+**Update, Saturday night, December 5:** the Trail Blazers lost **102-88 to the Grizzlies** in red in the NBA Cup quarterfinal, confirmed from the game highlights, the first loss in the red Statement. Red is now **7-1** (3-1 at home). On Thursday, December 3 they beat the Jazz 118-109 in white, so white is **6-5** and everything but red is **8-7**. Portland is 15-8. Everything below runs through December 1.
+
+**The Portland Trail Blazers were 7-0 in their red jerseys this season through December 1.** Through Tuesday, December 1, red is one of only two NBA jerseys worn seven or more times without a loss, with Minnesota's blue (8-0). In everything else, Portland is **7-7**: **5-5 in white** and **2-2 in black**. The Blazers are 14-7 overall. The cream City Edition jersey has not been worn yet.
 
 These records come from our own log. ColorWay Sports records the jersey the Blazers wear in every game, checks it against game photos, and pairs it with the final score. Every number below runs through the 113-104 loss to Minnesota on Tuesday, December 1, Portland's last game. The Blazers play Thursday, December 3 at home against the Jazz, in white.
 
@@ -26,7 +28,7 @@ These records come from our own log. ColorWay Sports records the jersey the Blaz
 - **Best margin:** red, plus 12.6 points a game. **Most games:** white, 10 of 21.
 - **Everything but red:** 7-7, with a margin of plus 3.1 a game.
 - **Road red:** four wins in four tries, at Sacramento, Utah, Denver and Phoenix.
-- **Next in each jersey:** white Thursday, December 3 vs. the Jazz; red Saturday, December 5 vs. the Grizzlies; black Tuesday, December 15 vs. the Nuggets; the cream City Edition Friday, January 15 vs. the Kings.
+- **Next in each jersey:** white was worn Thursday, December 3 vs. the Jazz (a 118-109 win); red was worn Saturday, December 5 vs. the Grizzlies (a 102-88 loss) and is next Saturday, December 12 vs. the Hawks; black Tuesday, December 15 vs. the Nuggets; the cream City Edition Friday, January 15 vs. the Kings.
 
 ## The Trail Blazers' Record In Every Jersey
 
@@ -106,8 +108,8 @@ Red is also the best-looking jersey Portland has, and it is scheduled 16 more ti
 
 | Jersey | Next game | Then | Games left |
 |---|---|---|---|
-| White (Association) | Thu., Dec. 3 vs. Jazz | Dec. 17 at Pacers, Dec. 19 at Hornets | 19 |
-| Red (Statement) | Sat., Dec. 5 vs. Grizzlies | Dec. 12 vs. Hawks, Jan. 6 at Pelicans | 16 |
+| White (Association) | Thu., Dec. 17 at Pacers | Dec. 19 at Hornets | 18 |
+| Red (Statement) | Sat., Dec. 12 vs. Hawks | Jan. 6 at Pelicans | 15 |
 | Black (Icon) | Tue., Dec. 15 vs. Nuggets | Dec. 21 at Nets, Dec. 23 at Celtics | 16 |
 | Cream City Edition | Fri., Jan. 15 vs. Kings | Jan. 26 vs. Wizards, Feb. 26 vs. Mavericks | 9 |
 
@@ -127,15 +129,15 @@ Every game is logged in our [NBA uniform tracker](/stories/nba-uniform-tracker-2
 
 **What is the Trail Blazers' record in their red jerseys?**
 
-7-0 in the red Statement jersey through December 1, 2026: 3-0 at home and 4-0 on the road, winning by 12.6 points a game.
+7-1 in the red Statement jersey through December 5, 2026: 3-1 at home and 4-0 on the road. The one loss was 102-88 to Memphis in the NBA Cup quarterfinal. Through December 1, when it was 7-0, Portland was winning by 12.6 points a game in red.
 
 **Are the Trail Blazers undefeated in red?**
 
-Yes. Portland is 7-0 in red. Only Minnesota's blue, at 8-0, has more wins without a loss among NBA jerseys this season.
+Not anymore. Portland was 7-0 in red until the 102-88 loss to Memphis in the NBA Cup quarterfinal on December 5, so it is now 7-1.
 
 **What is the Trail Blazers' record in their white jerseys?**
 
-5-5 in the white Association jersey: 2-2 at home and 3-3 on the road.
+6-5 in the white Association jersey through December 5, after a 118-109 home win over the Jazz on December 3. Through December 1 it was 5-5: 2-2 at home and 3-3 on the road.
 
 **What is the Trail Blazers' record in their black jerseys?**
 
@@ -147,15 +149,15 @@ Black. The red jersey is Portland's Statement Edition, and the white is the Asso
 
 **What is the Trail Blazers' record this season?**
 
-14-7 through December 1: 6-3 at home and 8-4 on the road.
+15-8 through December 5. Through December 1 it was 14-7: 6-3 at home and 8-4 on the road.
 
 **What jersey are the Trail Blazers wearing next?**
 
-White, on Thursday, December 3 at home against the Jazz. Red is next on Saturday, December 5 against the Grizzlies.
+Red, on Saturday, December 12 at home against the Hawks.
 
 **When do the Trail Blazers wear red next?**
 
-Saturday, December 5 against Memphis and Saturday, December 12 against Atlanta, both at home. Red is scheduled 16 more times.
+Saturday, December 12 against Atlanta at home, then January 6 at New Orleans. Red is scheduled 15 more times.
 
 **When do the Trail Blazers wear their City Edition jersey?**
 
@@ -163,7 +165,7 @@ Nine times, starting January 15 against the Kings. It is cream with red ripcity.
 
 **Which Trail Blazers jersey has the best record?**
 
-Red, at 7-0, with the best point margin, plus 12.6 a game.
+Red, at 7-1, after the first loss in it on December 5.
 
 **Where does this data come from?**
 

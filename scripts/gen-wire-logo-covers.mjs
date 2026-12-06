@@ -42,6 +42,52 @@ const CONFIGS = {
     lines: [['STATEMENT', 104, '#fff'], ['AT HOME.', 104, '#fff'], ['WHITE AWAY.', 104, 'accent']],
     sub: 'All four games, December 4 and 5',
   },
+  // 12/3: Giants Legacy Blue and the GIANTS wordmark helmet vs. the 49ers.
+  'giants-legacy-blue-49ers': {
+    base: '#0b2265', deep: '#04102f', accent: '#d9a3ab',
+    logo: 'assets/logos-hires/teams/nfl-new-york-giants.png',
+    disc: true, logoHeight: 260,
+    eyebrow: 'NEW YORK GIANTS',
+    lines: [['LEGACY', 120, '#fff'], ['BLUE.', 120, 'accent']],
+    sub: 'Sunday vs. the 49ers, wordmark helmet',
+  },
+  // 12/3: Broncos patch and JC field insignia for Jamar Cain.
+  'broncos-jamar-cain-patch': {
+    base: '#0a2343', deep: '#03101f', accent: '#fb4f14',
+    logo: 'assets/logos-hires/teams/nfl-denver-broncos.png',
+    disc: true, logoHeight: 240,
+    eyebrow: 'DENVER BRONCOS',
+    lines: [['A PATCH', 104, '#fff'], ['FOR', 104, '#fff'], ['JAMAR CAIN.', 92, 'accent']],
+    sub: 'Sunday vs. Miami, with JC on the field',
+  },
+  // 12/2: Steelers 1933 throwback on Sunday Night Football.
+  'steelers-1933-throwback': {
+    base: '#2a2a2a', deep: '#0b0b0b', accent: '#ffb612',
+    logo: 'assets/logos-hires/teams/nfl-pittsburgh-steelers.png',
+    disc: true, logoHeight: 300,
+    eyebrow: 'PITTSBURGH STEELERS',
+    lines: [['1933', 132, '#fff'], ['THROWBACK.', 92, 'accent']],
+    sub: 'Sunday night vs. Houston',
+  },
+  // 12/2: Seahawks royal blue throwback on Monday Night Football.
+  'seahawks-royal-throwback': {
+    base: '#1a4d9e', deep: '#08214d', accent: '#69be28',
+    logo: 'assets/logos-hires/teams/nfl-seattle-seahawks.png',
+    disc: true, logoHeight: 220,
+    eyebrow: 'SEATTLE SEAHAWKS',
+    lines: [['ROYAL', 112, '#fff'], ['BLUE IS', 112, '#fff'], ['BACK.', 112, 'accent']],
+    sub: 'Monday night vs. Dallas',
+  },
+  // 12/3: Montréal Victoire add gold for the Walter Cup title defense. No
+  // Victoire logo in the repo, so the PWHL league mark (wide) sits on the disc.
+  'victoire-gold-jersey': {
+    base: '#6b1d3a', deep: '#2b0a18', accent: '#d8b45a',
+    logo: 'public/logos/leagues/pwhl.png',
+    disc: true, logoWidth: 340,
+    eyebrow: 'MONTRÉAL VICTOIRE',
+    lines: [['GOLD FOR', 104, '#fff'], ['THE', 104, '#fff'], ['CHAMPS.', 104, 'accent']],
+    sub: 'Every December and January game',
+  },
 };
 
 // Release PNGs that are dark art on an opaque white field: alpha from darkness, filled white.
@@ -56,7 +102,7 @@ async function white(file, width) {
 async function build(key, c) {
   const logo = c.tintWhite
     ? await white(c.logo, c.logoWidth)
-    : await sharp(c.logo).trim().resize({ height: c.logoHeight, fit: 'inside' }).png().toBuffer();
+    : await sharp(c.logo).trim().resize(c.logoWidth ? { width: c.logoWidth } : { height: c.logoHeight, fit: 'inside' }).png().toBuffer();
   const lm = await sharp(logo).metadata();
   const lockup = await sharp(LOCKUP).resize({ width: 330 }).png().toBuffer();
   const LX = 400, LY = H / 2;

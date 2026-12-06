@@ -3,7 +3,7 @@ title: "Georgia Uniform Schedule 2026: Every Jersey and When the Bulldogs Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-05"
 excerpt: "What Georgia wears every game in 2026, including the confirmed date for the first white helmet in Bulldogs history and the red-and-silver-britches home set."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #111111 55%, #C4CED4 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Georgia is wearing this week? This is the full Georgia 2026 uniform schedule: the one confirmed alternate date, the red home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 5:** Georgia won the **SEC Championship Game**, **34-17** over Texas at Mercedes-Benz Stadium, its third straight SEC title, in the **red helmet, red jersey and silver pants**, confirmed from ESPN's game photos and highlights. Texas wore the icy whites: white helmet, white jersey, white pants.
 
 **Update, November 28:** Georgia wore the **red helmet, red jersey and silver pants** against Georgia Tech, confirmed from ESPN's game highlights, and won **63-0**. Georgia Tech wore a gold helmet, white jersey and gold pants. Next is the **SEC Championship Game against Texas** on Saturday, December 5, in Atlanta, 4 p.m. Eastern on ABC, with Georgia as the designated home team. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -54,7 +56,7 @@ Twelve games, the first white helmet in program history, and an October 24 bye.
   <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Missouri</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / Red / Silver</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at South Carolina</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / White / Silver</div></div>
   <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red</div></div>
-  <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas (SEC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
+  <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas (SEC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red</div></div>
 </div>
 
 SEC home teams wear color and visitors wear white, which makes the road dates predictable and the home dates the ones worth watching.
@@ -91,7 +93,7 @@ Game week made it official on Tuesday: the program's own graphic for Western Ken
 
 **November 28 vs. Georgia Tech**, Athens. Clean, Old-Fashioned Hate at home. Red expected, and the most likely spot for anything Georgia is holding back. **Worn: red helmet, red jersey, silver pants**, the standard home look, confirmed from ESPN's game highlights. Georgia Tech wore a gold helmet, white jersey and gold pants. **Final: Georgia 63, Georgia Tech 0.**
 
-**December 5 vs. Texas, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team in ESPN's listing, and red is expected: the red helmet, red jersey and silver pants it wore in the 2024 title game against Texas, a 22-19 overtime win. Texas is expected in the icy whites. Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+**December 5 vs. Texas, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team in ESPN's listing, and red is expected: the red helmet, red jersey and silver pants it wore in the 2024 title game against Texas, a 22-19 overtime win. Texas is expected in the icy whites. **Worn: red helmet, red jersey, silver pants**, confirmed from ESPN's game photos and highlights. Texas wore a white helmet, white jersey and white pants. **Final: Georgia 34, Texas 17.** The full game: [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
 ## The Florida Game Is Already Answered
 
@@ -113,7 +115,7 @@ It already has: Saturday, September 12, 2026, against Western Kentucky at Sanfor
 
 **What jersey is Georgia wearing this week?**
 
-Georgia wore the red helmet, red jersey and silver pants against Georgia Tech on Saturday, November 28, confirmed from ESPN's game highlights, and won 63-0. Next is the SEC Championship Game against Texas on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team, and the red helmet, red jersey and silver pants are expected, the same look it wore to beat Texas in the 2024 title game. Texas is expected in all white.
+Georgia wore the red helmet, red jersey and silver pants against Texas in the SEC Championship Game on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, confirmed from ESPN's game photos and highlights, and won 34-17 for its third straight SEC title. Texas wore all white. It is the same look Georgia wore to beat Texas in the 2024 title game and to beat Georgia Tech 63-0 on November 28.
 
 **Does Georgia wear silver britches in 2026?**
 

@@ -389,7 +389,7 @@ Twelve, the same as the last two seasons. The four Power Four champions and one 
 
 **What will Georgia and Texas wear in the SEC Championship Game?**
 
-Georgia is expected in the red helmet, red jersey and silver pants as the designated home team. Texas is expected in the icy whites: white helmet, white jersey, white pants.
+Georgia wore the red helmet, red jersey and silver pants as the designated home team, and Texas wore the icy whites: white helmet, white jersey, white pants, both confirmed from ESPN's game photos and highlights. Georgia won 34-17 on Saturday, December 5.
 
 **What will Utah wear in the Big 12 Championship Game?**
 

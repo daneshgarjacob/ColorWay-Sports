@@ -7,6 +7,9 @@ source: "@steelers"
 sourceUrl: "https://x.com/steelers/status/2127916112885191071"
 link: "/stories/steelers-1933-throwback-texans-sunday-night-football-2026"
 linkLabel: "Every detail, and the uniform's 0-1 record"
+image: "/images/posts/news/steelers-1933-throwback-cover.jpg"
+imageAlt: "The Pittsburgh Steelers logo next to the headline: 1933 throwback"
+imageStyle: "full"
 ---
 The **Pittsburgh Steelers** wear their **1933 throwback** against the **Houston Texans** on **Sunday Night Football, December 6**, the team announced on Tuesday: the **matte gold helmet** with a gray facemask and black center stripe, a **gold jersey with black stripes** and the City of Pittsburgh crest on the shoulder, and **beige pants**. It is the uniform's first game of 2026 and only its second ever; Pittsburgh lost the first, 35-25 to Green Bay on October 26, 2025. Houston is expected in white.
 

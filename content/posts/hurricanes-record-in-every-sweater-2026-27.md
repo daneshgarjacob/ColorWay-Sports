@@ -1,9 +1,9 @@
 ---
-title: "Hurricanes Record In Every Sweater 2026-27: 7-0 In Red And Gray, 3-2-2 In Black"
+title: "Hurricanes Record In Every Sweater 2026-27: 8-0 In Red And Gray, 3-2-2 In Black"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-03"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "The Hurricanes are 21-4-3 through December 3, the best points percentage in the NHL in our log, and they have not lost in a color alternate: 4-0-0 in the red sweater and 3-0-0 in the storm gray Hometown Remix, scoring six goals a game in both. The white road sweater is 11-2-1. The black home sweater is the weak spot at 3-2-2, with two goals a game. Every Hurricanes game by sweater from our own log, and the next date for each one."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #CC0000 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nhl-carolina-hurricanes.png"
 league: "nhl"
 teams: ["carolina-hurricanes"]
 ---
+
+**Update, Saturday night, December 5:** the Hurricanes beat the Maple Leafs **4-3 in overtime** in the storm gray Hometown Remix, confirmed from the game highlights, so they are now **4-0-0 in gray**, **8-0-0 in color alternates** and **22-4-3** overall. Toronto wore its own cream Remix on the road, so both teams were in Remix sweaters. Everything below runs through December 3.
 
 **The Carolina Hurricanes have not lost in a color alternate this season: 4-0-0 in the red sweater and 3-0-0 in the storm gray Hometown Remix.** In those seven games they have outscored opponents 43-14. Through Thursday, December 3, the defending Stanley Cup champions are **21-4-3**, a .804 points percentage, the best in our NHL log.
 
