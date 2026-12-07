@@ -8,6 +8,7 @@ import { indexableLeagues, indexableTeams } from "@/lib/storyFilters";
 import { AUTHORS } from "@/lib/authors";
 import { getAllQuizzes } from "@/lib/quiz";
 import { allRecordTeamSlugs } from "@/lib/uniformRecords";
+import { ARCHIVE_BASE, archiveTeams } from "@/lib/uniformArchive";
 import { browsePaths } from "@/lib/browse";
 import teamPageIds from "@/content/data/team-page-ids.json";
 import { getBowlGames } from "@/lib/bowlGames";
@@ -233,6 +234,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
+    // Game-by-game NBA / NHL uniform archive (12/7): the two league pages and one per club.
+    ...(["nba", "nhl"] as const).flatMap((league) => [
+      { url: `https://www.colorwaysports.com${ARCHIVE_BASE[league]}`, lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.8 },
+      ...archiveTeams(league).map((t) => ({
+        url: `https://www.colorwaysports.com${ARCHIVE_BASE[league]}/${t.slug}`,
+        lastModified: new Date(),
+        changeFrequency: "daily" as const,
+        priority: 0.6,
+      })),
+    ]),
     {
       url: "https://www.colorwaysports.com/explained",
       lastModified: new Date(),
