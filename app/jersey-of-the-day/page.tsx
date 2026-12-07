@@ -161,6 +161,15 @@ export default async function JerseyOfTheDayPage() {
                     ))}
                   </ol>
                 </div>
+                <p className="mt-4 mb-0">
+                  <Link
+                    prefetch={false}
+                    href="/on-this-day"
+                    className="text-[12px] font-bold uppercase tracking-[0.15em] text-orange no-underline hover:text-blue-dark"
+                  >
+                    On This Day In Uniform History →
+                  </Link>
+                </p>
               </section>
 
               <section className="pt-10 max-w-[720px]">

@@ -80,6 +80,13 @@ export default function AboutPage() {
               </Link>
               , updated game by game through the season.
             </p>
+            <p>
+              How we source, verify and correct our reporting is laid out in our{" "}
+              <Link prefetch={false} href="/editorial-standards" className="text-orange font-semibold hover:underline">
+                Editorial Standards
+              </Link>
+              .
+            </p>
           </div>
         </div>
 

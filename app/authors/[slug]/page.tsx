@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
+import Link from "next/link";
 import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
 import { AUTHORS, DEFAULT_AUTHOR_SLUG, authorSchema, authorUrl, getAuthor } from "@/lib/authors";
@@ -114,6 +115,14 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
             .
           </p>
         )}
+
+        <p className="mt-4 text-sm text-gray-medium">
+          Every story follows our{" "}
+          <Link prefetch={false} href="/editorial-standards" className="text-orange hover:underline">
+            Editorial Standards
+          </Link>
+          .
+        </p>
 
         <section className="mt-14">
           <h2 className="text-xl font-extrabold text-black mb-2 tracking-[-0.01em]">

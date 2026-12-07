@@ -13,6 +13,7 @@ import { browsePaths } from "@/lib/browse";
 import teamPageIds from "@/content/data/team-page-ids.json";
 import { getBowlGames } from "@/lib/bowlGames";
 import { storyModifiedIso } from "@/lib/articleMeta";
+import { otdDates, otdSlug } from "@/lib/onThisDay";
 
 // Built once per deploy and served from the CDN. Without this the sitemap was
 // rendered on demand for every crawler hit, re-parsing all posts each time.
@@ -280,6 +281,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.5,
     },
+    // On This Day In Uniforms (12/7): today's page plus one page per stocked date.
+    { url: "https://www.colorwaysports.com/on-this-day", lastModified: new Date(), changeFrequency: "daily" as const, priority: 0.6 },
+    ...otdDates().map((mmdd) => ({
+      url: `https://www.colorwaysports.com/on-this-day/${otdSlug(mmdd)}`,
+      lastModified: new Date(),
+      changeFrequency: "yearly" as const,
+      priority: 0.4,
+    })),
+    { url: "https://www.colorwaysports.com/editorial-standards", lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.4 },
     ...newsUrls,
     ...authorUrls,
     ...filterUrls,

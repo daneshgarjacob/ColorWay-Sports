@@ -1,0 +1,88 @@
+import Link from "next/link";
+import {
+  OTD_PATH,
+  otdEntries,
+  otdLabel,
+  otdSlug,
+  otdToday,
+  type OnThisDayEntry,
+} from "@/lib/onThisDay";
+
+// On This Day In Uniforms (draft, 12/7). Two pieces:
+//  - OnThisDayEntryBlock: one full entry, used by /on-this-day and
+//    /on-this-day/[date].
+//  - OnThisDayCard: today's lead entry in one small card. On the homepage
+//    (12/7, owner approved), right under the Jersey of the Day card.
+
+// The day pages wrap these blocks in article.prose (Mediavine's in-content
+// selector), and the global .prose h2 / .prose p rules are unlayered, so they
+// beat plain Tailwind utilities: .prose h2 added a 2.75em top margin (about
+// 90px of dead space between the year label and the headline) and swapped in
+// the serif font. The trailing-! utilities below win over those rules, and the
+// label is a div so .prose p never touches it.
+export function OnThisDayEntryBlock({ entry }: { entry: OnThisDayEntry }) {
+  return (
+    <section className="py-6 border-b border-border last:border-b-0">
+      <div className="font-display text-[12px] font-extrabold tracking-[0.2em] uppercase text-orange leading-normal mb-2">
+        {entry.year} · {entry.league}
+      </div>
+      <h2 className="font-display! text-[24px]! sm:text-[28px]! font-black! tracking-[-0.02em]! leading-[1.15]! text-black! mt-0! mb-3!">
+        {entry.headline}
+      </h2>
+      <p className="text-[18px]! leading-[1.65]! text-foreground! mt-0! mb-3!">{entry.text}</p>
+      <p className="text-[15px]! leading-normal! text-gray-medium! m-0!">
+        Source:{" "}
+        <a
+          href={entry.sourceUrl}
+          rel="nofollow noopener"
+          target="_blank"
+          className="text-orange underline underline-offset-2 hover:text-blue-dark"
+        >
+          {entry.sourceName}
+        </a>
+        {entry.relatedSlug && (
+          <>
+            {" · "}
+            <Link
+              prefetch={false}
+              href={`/stories/${entry.relatedSlug}`}
+              className="text-orange font-semibold underline underline-offset-2 hover:text-blue-dark"
+            >
+              Read our story
+            </Link>
+          </>
+        )}
+      </p>
+    </section>
+  );
+}
+
+/**
+ * Today's first entry in one card (Eastern date). Renders nothing on a day with
+ * no entry, so it is safe to drop anywhere. Pass `mmdd` to show a set day
+ * (the newsletter builder can pass the send date).
+ */
+export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; className?: string }) {
+  const today = otdToday();
+  const day = mmdd ?? today;
+  const entries = otdEntries(day);
+  if (entries.length === 0) return null;
+  const lead = entries[entries.length - 1]; // most recent year first in the card
+  // Today's entries live at /on-this-day itself; other days at their dated page.
+  const href = day === today ? OTD_PATH : `${OTD_PATH}/${otdSlug(day)}`;
+  // Same frame and type scale as the homepage Jersey of the Day card above it.
+  return (
+    <div className={`rounded-xl border border-border bg-white p-4 ${className}`}>
+      <Link prefetch={false} href={href} className="group block no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
+        <p className="m-0 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
+          On This Day &middot; {lead.year}
+        </p>
+        <p className="mt-1 mb-0 font-display text-[17px] font-extrabold text-black leading-tight group-hover:text-orange transition-colors">
+          {lead.headline}
+        </p>
+        <p className="mt-1.5 mb-0 text-[14px] text-[#3a3f47] leading-snug line-clamp-3">{lead.text}</p>
+        <p className="mt-2 mb-0 font-display text-[12px] font-extrabold text-orange">More from this day &rarr;</p>
+      </Link>
+    </div>
+  );
+}

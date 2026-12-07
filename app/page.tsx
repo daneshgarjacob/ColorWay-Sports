@@ -20,6 +20,7 @@ import { srcSetFor } from "@/lib/imageVariants";
 import DailyLogoCard from "@/components/quiz/daily/DailyLogoCard";
 import { DAILY_EPOCH, dailyKeys } from "@/lib/dailyLogo";
 import { pickFor } from "@/lib/jerseyOfTheDay";
+import { OnThisDayCard } from "@/components/OnThisDay";
 import type { Metadata } from "next";
 import { getAllPosts, type PostMeta as Post } from "@/lib/posts";
 import { revalidatePageWithin } from "@/lib/gameDayTitle";
@@ -392,7 +393,7 @@ export default async function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-8">
               <LeadStory post={heroPost} />
               {/* Jake 11/4: the right column is "Latest", text only, every author. */}
-              <LatestRail jotd={jotd.entry} posts={byDateDesc.filter((p) => !heroSlugs.includes(p.slug) && !gridSlugs.has(p.slug)).slice(0, 4)} />
+              <LatestRail jotd={jotd.entry} afterJotd={<OnThisDayCard mmdd={todayEt.slice(5)} className="mb-6" />} posts={byDateDesc.filter((p) => !heroSlugs.includes(p.slug) && !gridSlugs.has(p.slug)).slice(0, 4)} />
             </div>
           </section>
         )}

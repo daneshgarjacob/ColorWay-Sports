@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { preload } from "react-dom";
+import type { ReactNode } from "react";
 import { srcSetFor } from "@/lib/imageVariants";
 import { imgFitClass, type JotdEntry } from "@/lib/jerseyOfTheDay";
 import type { PostMeta } from "@/lib/posts";
@@ -229,7 +230,7 @@ export function TonightStrip({ leagues }: { leagues: TonightLeague[] }) {
 
 /* ── Latest rail (Jake 11/4): JOTD on top, then the newest stories as text
    (every author, byline kept), in the spot Jake's Takes held. ─────────────── */
-export function LatestRail({ posts, jotd }: { posts: PostMeta[]; jotd?: JotdEntry | null }) {
+export function LatestRail({ posts, jotd, afterJotd }: { posts: PostMeta[]; jotd?: JotdEntry | null; afterJotd?: ReactNode }) {
   return (
     <aside className="lg:border-l lg:border-border lg:pl-7">
       {jotd && (
@@ -249,6 +250,9 @@ export function LatestRail({ posts, jotd }: { posts: PostMeta[]; jotd?: JotdEntr
               it lives on the Jersey of the Day page only. */}
         </div>
       )}
+      {/* 12/7: On This Day In Uniforms card, right under Jersey of the Day
+          (renders nothing on a day with no entry). */}
+      {afterJotd}
       <div className="flex items-center justify-between border-b-2 border-black pb-2">
         <span className={`${LABEL} text-black`}>Latest</span>
         <Link prefetch={false} href="/news" className="font-display text-[12px] font-extrabold text-orange">
