@@ -3,6 +3,7 @@ title: "Every NFL Throwback Uniform In Week 13 2026: Steelers 1933, Bears 1936, 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "Every NFL throwback and special uniform in Week 13 of 2026 (December 3-7), in one place and in game order: the Rams' gold Classic Sol, the Falcons' 1966 throwback, the Bears' 1936 Classic, the Giants' Legacy Blue, the Buccaneers' white 1976 throwback against the Chargers' gold Charger Power, the Patriots' Nor'easter, the Steelers' 1933 gold helmet on Sunday night and the Seahawks' royal blue throwback on Monday night. Nine looks, all confirmed by the teams, with kickoff, TV, records and grades."
 gradient: "linear-gradient(135deg, #FFB612 0%, #0B162A 50%, #FF7900 130%)"
 cardStyle: words
@@ -12,6 +13,8 @@ league: "nfl"
 teams: ["los-angeles-rams", "atlanta-falcons", "chicago-bears", "new-york-giants", "tampa-bay-buccaneers", "los-angeles-chargers", "new-england-patriots", "pittsburgh-steelers", "seattle-seahawks"]
 resurfaceOnUpdate: true
 ---
+
+**Sunday's finals, December 6:** every special uniform was worn as announced, checked against ESPN's game photos. Buccaneers 20, Chargers 12 (creamsicle against Charger Power gold); Lions 20, Falcons 12 (the 1966 throwback); 49ers 33, Giants 23 (Legacy Blue); Bears 27, Jaguars 9 (the 1936 Classic); Patriots 26, Bills 24 (Nor'easter); Steelers 13, Texans 10 (the 1933 throwback). The Rams lost 17-10 to the Chiefs in Classic Sol on Thursday, and the Seahawks' royal blue throwback is Monday night against Dallas.
 
 **Nine NFL teams wear a throwback or special uniform in Week 13 of 2026, and every one of them is confirmed by the team.** Seven are throwbacks: the Rams' gold **Classic Sol**, the Falcons' **1966** look, the Bears' **1936 Classic**, the Giants' **Legacy Blue**, the Buccaneers' **white 1976 throwback**, the Steelers' **1933** uniform with the gold helmet and the Seahawks' **royal blue** 1990s set. Two are alternates: the Chargers' gold **Charger Power** jersey and the Patriots' **Nor'easter** Rivalries uniform. The week runs from Thursday, December 3, to Monday, December 7. Here they are in game order, with what each one copies, when to watch and how each team has done in it. Every team's jersey for every week of the season, plus this week's full slate, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 

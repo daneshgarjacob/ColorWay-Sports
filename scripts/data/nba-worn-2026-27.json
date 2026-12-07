@@ -4633,6 +4633,104 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Trail Blazers red Statement with the pinwheel; Grizzlies white Association; https://www.espn.com/nba/game/_/gameId/401909453)"
+    },
+    "2026-12-06 LAC@MIN": {
+      "score": {
+        "away": 104,
+        "home": 105
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Timberwolves black Statement; Clippers red Statement with the Los Angeles script; https://www.espn.com/nba/game/_/gameId/401937100)"
+    },
+    "2026-12-06 LAL@OKC": {
+      "score": {
+        "away": 117,
+        "home": 113
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Thunder orange Statement; Lakers white Association; https://www.espn.com/nba/game/_/gameId/401937101)"
+    },
+    "2026-12-06 MIL@UTA": {
+      "score": {
+        "away": 109,
+        "home": 136
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Jazz black Statement; Bucks cream Association; https://www.espn.com/nba/game/_/gameId/401937097)"
+    },
+    "2026-12-06 ORL@CLE": {
+      "score": {
+        "away": 118,
+        "home": 105
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Cavaliers wine Icon; Magic white pinstripe Association; https://www.espn.com/nba/game/_/gameId/401937098)"
+    },
+    "2026-12-06 PHX@HOU": {
+      "score": {
+        "away": 110,
+        "home": 121
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Rockets red Icon; Suns black Statement with PHOENIX; https://www.espn.com/nba/game/_/gameId/401937096)"
+    },
+    "2026-12-06 SAC@DEN": {
+      "score": {
+        "away": 102,
+        "home": 115
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Nuggets navy Icon; Kings white Association; https://www.espn.com/nba/game/_/gameId/401937102)"
+    },
+    "2026-12-06 WAS@NYK": {
+      "score": {
+        "away": 115,
+        "home": 112
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Knicks white Association; Wizards red Icon; https://www.espn.com/nba/game/_/gameId/401937099)"
     }
   }
 }

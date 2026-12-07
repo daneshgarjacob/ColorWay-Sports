@@ -3,7 +3,7 @@ title: "Bills Vs. Patriots Uniforms: What Both Teams Are Wearing For The Week 13
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-06"
 excerpt: "Bills vs. Patriots uniforms for Week 13, December 6, 2026: New England is confirmed in its Storm Blue Nor'easter Rivalries uniform at Gillette Stadium, and Buffalo is expected in white. Kickoff, TV, each team's record in these looks and what both wore in October."
 gradient: "linear-gradient(135deg, #3B5B85 0%, #0a1a33 55%, #00338D 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ league: "nfl"
 teams: ["new-england-patriots", "buffalo-bills"]
 resurfaceOnUpdate: true
 ---
+
+**Final, December 6: Patriots 26, Bills 24.** New England wore the Nor'easter as announced, the white helmet with a navy stripe, Storm Blue jersey and white pants, and Buffalo wore the white helmet, white jersey and **royal blue pants**, both confirmed from ESPN's game photos. Tommy DeVito threw two touchdown passes and the Patriots stopped Josh Allen at the goal line to hold on. The Nor'easter is 1-0 this season.
 
 **The Patriots wear their Nor'easter Rivalries uniform against the Bills.** New England posted it on August 25, the day the NFL released its 2026 Rivalries schedule: "Week 13. Bills. Rivalries." The game is **Sunday, December 6, at 4:25 p.m. Eastern on CBS from Gillette Stadium.** Buffalo is expected in its white road uniform, so it should be Storm Blue against white.
 
@@ -26,7 +28,7 @@ resurfaceOnUpdate: true
 ## Quick Answers
 
 - **What are the Patriots wearing against the Bills?** Confirmed: the Nor'easter Rivalries uniform, a Storm Blue jersey with white numbers, white pants and a white helmet with a navy stripe.
-- **What are the Bills wearing at the Patriots?** Expected: white. Buffalo has worn white in every road game this season except Week 1 at Houston.
+- **What did the Bills wear at the Patriots?** The white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos. Buffalo has worn white in every road game this season except Week 1 at Houston.
 - **When is Bills vs. Patriots?** Sunday, December 6, 4:25 p.m. ET, CBS, Gillette Stadium in Foxborough, Massachusetts.
 
 ## What The Patriots Are Wearing: Nor'easter (Confirmed)

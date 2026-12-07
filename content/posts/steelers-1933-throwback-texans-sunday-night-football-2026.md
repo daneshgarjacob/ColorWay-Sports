@@ -3,7 +3,7 @@ title: "Steelers Wear The 1933 Throwback And Gold Helmet Vs. The Texans On Sunda
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-02"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "The Pittsburgh Steelers wear their 1933 throwback against the Houston Texans on Sunday Night Football on December 6, 2026: the matte gold helmet, gold jersey with black stripes, City of Pittsburgh crest and beige pants. It is the uniform's first game of 2026, Pittsburgh lost its only game in it, and here is every detail, what Houston wears and when to watch."
 gradient: "linear-gradient(135deg, #FFB612 0%, #101820 60%, #C8B58A 130%)"
 cardStyle: words
@@ -12,6 +12,8 @@ league: "nfl"
 teams: ["pittsburgh-steelers", "houston-texans"]
 resurfaceOnUpdate: true
 ---
+
+**Final, December 6: Steelers 13, Texans 10.** Pittsburgh wore the 1933 throwback as announced, the matte gold helmet, gold jersey with black stripes and beige pants, and Houston wore all white under the navy helmet, both confirmed from ESPN's game photos. Chris Boswell's field goal as time expired won it, and the throwback is now 1-1.
 
 **The Steelers wear the 1933 throwback on Sunday Night Football against the Houston Texans.** Pittsburgh announced it on Tuesday, December 1, under the headline "Throwback Week": the **gold jersey with black stripes**, the **matte gold helmet** and **beige pants**, at Acrisure Stadium on **Sunday, December 6, at 8:20 p.m. ET on NBC**. It is the first time the uniform has been worn in 2026, and only the second game in it ever.
 
@@ -25,7 +27,7 @@ resurfaceOnUpdate: true
 - **What are the Steelers wearing against the Texans?** The 1933 throwback: a matte gold helmet with a gray facemask and a black center stripe, a gold jersey with black stripes, white block letters trimmed in black and the City of Pittsburgh crest on the left shoulder, black block numbers on the back, and beige pants.
 - **When is the game?** Sunday, December 6, 2026, 8:20 p.m. ET, NBC, at Acrisure Stadium. Week 13.
 - **Is this the first time in 2026?** Yes, per the team.
-- **What is the Steelers' record in the 1933 throwback?** 0-1. They lost 35-25 to the Green Bay Packers in the uniform's debut on Sunday Night Football on October 26, 2025.
+- **What is the Steelers' record in the 1933 throwback?** 1-1 after the 13-10 win over Houston. Before that, 0-1. They lost 35-25 to the Green Bay Packers in the uniform's debut on Sunday Night Football on October 26, 2025.
 - **What will Houston wear?** All white, confirmed by the Texans on December 3: the navy helmet, white jersey and white pants.
 
 ## Every Detail Of The Uniform

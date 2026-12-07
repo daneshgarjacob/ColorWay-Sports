@@ -2,7 +2,7 @@
 title: "Patriots Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "The Patriots uniform this week and every 2026 game: the red Pat Patriot throwback in Weeks 5 and 14 and the Nor'easter Rivalries uniform in Week 13."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
@@ -16,9 +16,9 @@ teams: ["new-england-patriots"]
 
 New England owns two of the better alternate uniforms in the AFC, and as of the end of August both have dates. The red **Pat Patriot** throwback comes out twice: Week 5 against the Raiders on Sunday, October 11, the day the team honors the 25th anniversary of the 2001 Super Bowl champions, and Week 14 against the Vikings on Thursday night, December 10. The Storm Blue **Nor'easter** Rivalries uniform gets Week 13 against Buffalo. Here is the full New England Patriots 2026 uniform schedule, week by week, with the three alternate dates first.
 
-**Update, November 30: what the Patriots wore in Week 12.** New England won at the **Los Angeles Chargers on Sunday, November 29**, **Patriots 35, Chargers 10**, in the **silver helmet, white jersey and navy pants** from the team's [Week 12 uniform post](https://x.com/Patriots/status/2126331041480684020) on November 27, "White On Blue." The Chargers wore the all-navy Super Chargers set. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
+**Update, December 6: what the Patriots wore in Week 13.** New England beat the **Buffalo Bills 26-24** in **the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants**, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
-**Week 13:** the Patriots host the Bills on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Update, November 30: what the Patriots wore in Week 12.** New England won at the **Los Angeles Chargers on Sunday, November 29**, **Patriots 35, Chargers 10**, in the **silver helmet, white jersey and navy pants** from the team's [Week 12 uniform post](https://x.com/Patriots/status/2126331041480684020) on November 27, "White On Blue." The Chargers wore the all-navy Super Chargers set. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
 Want them graded instead? Here is [every New England Patriots jersey ranked](/stories/patriots-jerseys-2026-ranked), worst to best.
 
@@ -109,11 +109,11 @@ How does every one of these jerseys stack up? See our [Patriots jerseys 2026 ran
 
 **What jersey are the Patriots wearing today?**
 
-Week 12 at the Chargers, November 29, worn: the silver helmet, white jersey and navy pants, "White On Blue," as the team announced on November 27 and as ESPN's game photos show. The Chargers wore the navy helmet, navy jersey and navy pants. Final: Patriots 35, Chargers 10. We grade the matchup a B. Next up is Week 13 against Buffalo at home on Sunday, December 6, at 4:25 p.m. ET on CBS. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 13 against Buffalo, December 6, worn: the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 **What jerseys are the Patriots wearing this week?**
 
-Week 12 at the Chargers, November 29, worn: the silver helmet, white jersey and navy pants, "White On Blue," as the team announced on November 27 and as ESPN's game photos show. The Chargers wore the navy helmet, navy jersey and navy pants. Final: Patriots 35, Chargers 10. We grade the matchup a B. Next up is Week 13 against Buffalo at home on Sunday, December 6, at 4:25 p.m. ET on CBS. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 13 against Buffalo, December 6, worn: the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2115881855765623153"></a></blockquote></div>
 

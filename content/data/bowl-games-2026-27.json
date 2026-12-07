@@ -10,7 +10,7 @@
     "A game page is noindex and left out of the sitemap until BOTH teams are set (lib/bowlGames.ts isIndexable)."
   ],
   "season": "2026-27",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "teamsSetDate": "2026-12-06",
   "sources": [
     "https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games",
@@ -49,8 +49,14 @@
       "tv": "ESPN",
       "stadium": "Cramton Bowl",
       "city": "Montgomery, Ala.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "kennesaw-state-owls",
+        "name": "Kennesaw State"
+      },
+      "home": {
+        "id": "tulsa-golden-hurricane",
+        "name": "Tulsa"
+      }
     },
     {
       "slug": "frisco-football-classic-2026",
@@ -61,8 +67,14 @@
       "tv": "ESPN",
       "stadium": "Ford Center at The Star",
       "city": "Frisco, Texas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "north-texas-mean-green",
+        "name": "North Texas"
+      },
+      "home": {
+        "id": "buffalo-bulls",
+        "name": "Buffalo"
+      }
     },
     {
       "slug": "san-juan-bowl-2026",
@@ -74,8 +86,14 @@
       "tv": "CBS Sports Network",
       "stadium": "Hiram Bithorn Stadium",
       "city": "San Juan, P.R.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "south-alabama-jaguars",
+        "name": "South Alabama"
+      },
+      "home": {
+        "id": "fresno-state-bulldogs",
+        "name": "Fresno State"
+      }
     },
     {
       "slug": "boca-raton-bowl-2026",
@@ -86,8 +104,14 @@
       "tv": "ESPN",
       "stadium": "Flagler Credit Union Stadium",
       "city": "Boca Raton, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "uconn-huskies",
+        "name": "UConn"
+      },
+      "home": {
+        "id": "florida-atlantic-owls",
+        "name": "Florida Atlantic"
+      }
     },
     {
       "slug": "gasparilla-bowl-2026",
@@ -99,8 +123,14 @@
       "tv": "ESPN",
       "stadium": "Raymond James Stadium",
       "city": "Tampa, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "cincinnati-bearcats",
+        "name": "Cincinnati"
+      },
+      "home": {
+        "id": "alabama-crimson-tide",
+        "name": "Alabama"
+      }
     },
     {
       "slug": "cfp-first-round-game-1-2026",
@@ -207,8 +237,14 @@
       "tv": "ESPN",
       "stadium": "Brooks Stadium",
       "city": "Conway, S.C.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "app-state-mountaineers",
+        "name": "App State"
+      },
+      "home": {
+        "id": "middle-tennessee-blue-raiders",
+        "name": "Middle Tennessee"
+      }
     },
     {
       "slug": "famous-idaho-potato-bowl-2026",
@@ -219,8 +255,14 @@
       "tv": "ESPN",
       "stadium": "Albertsons Stadium",
       "city": "Boise, Idaho",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "western-michigan-broncos",
+        "name": "Western Michigan"
+      },
+      "home": {
+        "id": "texas-state-bobcats",
+        "name": "Texas State"
+      }
     },
     {
       "slug": "puerto-rico-bowl-2026",
@@ -250,8 +292,14 @@
       "tv": "ESPN",
       "stadium": "Acrisure Bounce House",
       "city": "Orlando, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "toledo-rockets",
+        "name": "Toledo"
+      },
+      "home": {
+        "id": "georgia-southern-eagles",
+        "name": "Georgia Southern"
+      }
     },
     {
       "slug": "independence-bowl-2026",
@@ -263,8 +311,14 @@
       "tv": "ESPN",
       "stadium": "Independence Stadium",
       "city": "Shreveport, La.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "arizona-state-sun-devils",
+        "name": "Arizona State"
+      },
+      "home": {
+        "id": "washington-huskies",
+        "name": "Washington"
+      }
     },
     {
       "slug": "new-orleans-bowl-2026",
@@ -275,8 +329,14 @@
       "tv": "ESPN",
       "stadium": "Caesars Superdome",
       "city": "New Orleans",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "louisiana-ragin-cajuns",
+        "name": "Louisiana"
+      },
+      "home": {
+        "id": "jacksonville-state-gamecocks",
+        "name": "Jacksonville State"
+      }
     },
     {
       "slug": "armed-forces-bowl-2026",
@@ -288,8 +348,14 @@
       "tv": "ESPN",
       "stadium": "Amon G. Carter Stadium",
       "city": "Fort Worth, Texas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "utsa-roadrunners",
+        "name": "UTSA"
+      },
+      "home": {
+        "id": "air-force-falcons",
+        "name": "Air Force"
+      }
     },
     {
       "slug": "poinsettia-bowl-2026",
@@ -301,8 +367,14 @@
       "tv": "The CW",
       "stadium": "Snapdragon Stadium",
       "city": "San Diego",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "stanford-cardinal",
+        "name": "Stanford"
+      },
+      "home": {
+        "id": "oregon-state-beavers",
+        "name": "Oregon State"
+      }
     },
     {
       "slug": "frisco-bowl-2026",
@@ -313,8 +385,14 @@
       "tv": "ESPN",
       "stadium": "Ford Center at The Star",
       "city": "Frisco, Texas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "liberty-flames",
+        "name": "Liberty"
+      },
+      "home": {
+        "id": "new-mexico-lobos",
+        "name": "New Mexico"
+      }
     },
     {
       "slug": "new-mexico-bowl-2026",
@@ -326,8 +404,14 @@
       "tv": "ESPN",
       "stadium": "University Stadium",
       "city": "Albuquerque, N.M.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "wyoming-cowboys",
+        "name": "Wyoming"
+      },
+      "home": {
+        "id": "tulane-green-wave",
+        "name": "Tulane"
+      }
     },
     {
       "slug": "hawaii-bowl-2026",
@@ -339,7 +423,10 @@
       "tv": "ESPN",
       "stadium": "Clarence T.C. Ching Athletics Complex",
       "city": "Honolulu",
-      "away": null,
+      "away": {
+        "id": "san-diego-state-aztecs",
+        "name": "San Diego State"
+      },
       "home": {
         "id": "unlv-rebels",
         "name": "UNLV"
@@ -359,7 +446,10 @@
         "id": "virginia-cavaliers",
         "name": "Virginia"
       },
-      "home": null
+      "home": {
+        "id": "northwestern-wildcats",
+        "name": "Northwestern"
+      }
     },
     {
       "slug": "fenway-bowl-2026",
@@ -371,8 +461,14 @@
       "tv": "ESPN",
       "stadium": "Fenway Park",
       "city": "Boston",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "james-madison-dukes",
+        "name": "James Madison"
+      },
+      "home": {
+        "id": "pittsburgh-panthers",
+        "name": "Pittsburgh"
+      }
     },
     {
       "slug": "dukes-mayo-bowl-2026",
@@ -383,7 +479,10 @@
       "tv": "ABC",
       "stadium": "Bank of America Stadium",
       "city": "Charlotte, N.C.",
-      "away": null,
+      "away": {
+        "id": "illinois-fighting-illini",
+        "name": "Illinois"
+      },
       "home": {
         "id": "north-carolina-tar-heels",
         "name": "North Carolina"
@@ -398,8 +497,14 @@
       "tv": "ESPN",
       "stadium": "Hancock Whitney Stadium",
       "city": "Mobile, Ala.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "marshall-thundering-herd",
+        "name": "Marshall"
+      },
+      "home": {
+        "id": "central-michigan-chippewas",
+        "name": "Central Michigan"
+      }
     },
     {
       "slug": "cactus-bowl-2026",
@@ -410,8 +515,14 @@
       "tv": "ABC",
       "stadium": "Mountain America Stadium",
       "city": "Tempe, Ariz.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "minnesota-golden-gophers",
+        "name": "Minnesota"
+      },
+      "home": {
+        "id": "ucf-knights",
+        "name": "UCF"
+      }
     },
     {
       "slug": "military-bowl-2026",
@@ -442,8 +553,14 @@
       "tv": "The CW",
       "stadium": "Snapdragon Stadium",
       "city": "San Diego",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "duke-blue-devils",
+        "name": "Duke"
+      },
+      "home": {
+        "id": "arizona-wildcats",
+        "name": "Arizona"
+      }
     },
     {
       "slug": "birmingham-bowl-2026",
@@ -455,8 +572,14 @@
       "tv": "ESPN",
       "stadium": "Protective Stadium",
       "city": "Birmingham, Ala.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "east-carolina-pirates",
+        "name": "East Carolina"
+      },
+      "home": {
+        "id": "south-carolina-gamecocks",
+        "name": "South Carolina"
+      }
     },
     {
       "slug": "pop-tarts-bowl-2026",
@@ -509,7 +632,10 @@
         "id": "louisville-cardinals",
         "name": "Louisville"
       },
-      "home": null
+      "home": {
+        "id": "auburn-tigers",
+        "name": "Auburn"
+      }
     },
     {
       "slug": "music-city-bowl-2026",
@@ -521,8 +647,14 @@
       "tv": "ESPN",
       "stadium": "Nissan Stadium",
       "city": "Nashville",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "penn-state-nittany-lions",
+        "name": "Penn State"
+      },
+      "home": {
+        "id": "kentucky-wildcats",
+        "name": "Kentucky"
+      }
     },
     {
       "slug": "fiesta-bowl-2026",
@@ -552,8 +684,14 @@
       "tv": "ESPN",
       "stadium": "Raymond James Stadium",
       "city": "Tampa, Fla.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "florida-gators",
+        "name": "Florida"
+      },
+      "home": {
+        "id": "nebraska-cornhuskers",
+        "name": "Nebraska"
+      }
     },
     {
       "slug": "sun-bowl-2026",
@@ -565,8 +703,14 @@
       "tv": "CBS",
       "stadium": "Sun Bowl Stadium",
       "city": "El Paso, Texas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "smu-mustangs",
+        "name": "SMU"
+      },
+      "home": {
+        "id": "ucla-bruins",
+        "name": "UCLA"
+      }
     },
     {
       "slug": "las-vegas-bowl-2026",
@@ -577,8 +721,14 @@
       "tv": "ESPN",
       "stadium": "Allegiant Stadium",
       "city": "Las Vegas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "usc-trojans",
+        "name": "USC"
+      },
+      "home": {
+        "id": "ole-miss-rebels",
+        "name": "Ole Miss"
+      }
     },
     {
       "slug": "texas-bowl-2026",
@@ -590,8 +740,14 @@
       "tv": "ESPN",
       "stadium": "NRG Stadium",
       "city": "Houston",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "baylor-bears",
+        "name": "Baylor"
+      },
+      "home": {
+        "id": "missouri-tigers",
+        "name": "Missouri"
+      }
     },
     {
       "slug": "peach-bowl-2027",
@@ -678,8 +834,14 @@
       "tv": "ABC",
       "stadium": "Gerald J. Ford Stadium",
       "city": "Dallas",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "memphis-tigers",
+        "name": "Memphis"
+      },
+      "home": {
+        "id": "louisiana-tech-bulldogs",
+        "name": "Louisiana Tech"
+      }
     },
     {
       "slug": "liberty-bowl-2027",
@@ -691,8 +853,14 @@
       "tv": "ABC",
       "stadium": "Simmons Bank Liberty Stadium",
       "city": "Memphis, Tenn.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "iowa-state-cyclones",
+        "name": "Iowa State"
+      },
+      "home": {
+        "id": "lsu-tigers",
+        "name": "LSU"
+      }
     },
     {
       "slug": "orange-bowl-2027",
@@ -742,8 +910,14 @@
       "tv": "The CW",
       "stadium": "Casino Del Sol Stadium",
       "city": "Tucson, Ariz.",
-      "away": null,
-      "home": null
+      "away": {
+        "id": "ohio-bobcats",
+        "name": "Ohio"
+      },
+      "home": {
+        "id": "north-dakota-state-bison",
+        "name": "North Dakota State"
+      }
     }
   ]
 }

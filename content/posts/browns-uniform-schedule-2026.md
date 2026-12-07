@@ -3,7 +3,7 @@ title: "Browns Uniform Schedule 2026: What The Browns Wear This Week"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Browns uniform this week and every 2026 game: the all-brown Alpha Dawg, the orange and white sets and the record in each look."
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -17,6 +17,8 @@ teams: ["cleveland-browns"]
 **The Browns have worn Alpha Dawg three times in 2026 and are 2-1 in it:** the all-brown look, with the brown helmet and its orange center stripes, the brown jersey with orange numbers, brown pants and brown socks. They beat Pittsburgh 27-24 on Thursday night in Week 4, beat Houston 27-24 in Week 10, and lost 16-13 to Las Vegas on Sunday Night Football in Week 12, a game the team never announced it for. The league caps alternate helmets at three games a season, so we expect the orange helmet and brown jersey for the rest of the home schedule, starting with Cincinnati in Week 13 on December 6. Cleveland has not published a 2026 uniform schedule, so the rest of this page is the week-by-week grid with our calls, plus the rest of the closet and where it fits.
 
 **Update, October 22: a new road combo for Week 7.** At Tennessee on Sunday, October 25 (1:00 p.m. ET, CBS), the Browns wear the **orange helmet, white jersey and brown pants**, which the team calls a new road combo. It is the first time Cleveland has worn white over brown in a regular-season game since January 7, 2024: [when the Browns last wore brown pants with white jerseys](/stories/browns-brown-pants-white-jerseys-week-7-2026). Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
+
+**Update, December 6: what the Browns wore in Week 13.** Cleveland beat the **Cincinnati Bengals 27-10** in **the orange helmet, brown jersey and orange pants**, as the team posted on December 3 and as ESPN's game photos show. The Bengals wore the striped orange helmet, white jersey and black pants. Next up is Week 14 against Atlanta at home on Sunday, December 13, at 1:00 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Week 13, confirmed December 3:** the Browns host the Bengals on Sunday, December 6, in the **orange helmet, brown jersey, orange pants and brown socks with orange and white stripes**, from the team's ["home field fit" Threads post](https://x.com/Browns/status/2128564938234876342) on December 3. The Bengals wear white over black pants. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -127,11 +129,11 @@ How does every one of these jerseys stack up? See our [Browns jerseys 2026 ranki
 
 **What jersey are the Browns wearing today?**
 
-Week 12 against Las Vegas on Sunday Night Football, November 29, worn: the brown helmet with the orange center stripe, brown jersey and brown pants, the all-brown Alpha Dawg, confirmed from ESPN's game photos (the team had not announced it). The Raiders wore the silver helmet, white jersey and silver pants. Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 13 against Cincinnati at home on Sunday, December 6, at 1:00 p.m. ET on CBS, in the orange helmet, brown jersey and orange pants, as the team posted on December 3. This answer updates every week. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect Week 14 against Atlanta to be the orange helmet and brown jersey.
+Week 13 against Cincinnati, December 6, worn: the orange helmet, brown jersey and orange pants, as the team posted on December 3 and as ESPN's game photos show. The Bengals wore the striped orange helmet, white jersey and black pants. Final: Browns 27, Bengals 10. We grade the matchup a B. Next up is Week 14 against Atlanta at home on Sunday, December 13, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect Week 14 against Atlanta to be the orange helmet and brown jersey.
 
 **What jerseys are the Browns wearing this week?**
 
-Week 12 against Las Vegas on Sunday Night Football, November 29, worn: the brown helmet with the orange center stripe, brown jersey and brown pants, the all-brown Alpha Dawg, confirmed from ESPN's game photos (the team had not announced it). The Raiders wore the silver helmet, white jersey and silver pants. Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 13 against Cincinnati at home on Sunday, December 6, at 1:00 p.m. ET on CBS, in the orange helmet, brown jersey and orange pants, as the team posted on December 3. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect Week 14 against Atlanta to be the orange helmet and brown jersey.
+Week 13 against Cincinnati, December 6, worn: the orange helmet, brown jersey and orange pants, as the team posted on December 3 and as ESPN's game photos show. The Bengals wore the striped orange helmet, white jersey and black pants. Final: Browns 27, Bengals 10. We grade the matchup a B. Next up is Week 14 against Atlanta at home on Sunday, December 13, at 1:00 p.m. ET on CBS. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect Week 14 against Atlanta to be the orange helmet and brown jersey.
 
 **What uniform did the Browns wear last week?**
 

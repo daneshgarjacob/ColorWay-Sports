@@ -3,7 +3,7 @@ topViewsRank: 11
 title: "Steelers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-06"
 excerpt: "The Steelers uniform this week and every 2026 game: the 1933 throwback with the gold helmet, the all-black Color Rush and every Pittsburgh combo."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 coverImage: "/images/posts/steelers-uniform-schedule-2026/cover.jpg"
@@ -15,11 +15,11 @@ league: nfl
 teams: ["pittsburgh-steelers"]
 ---
 
+**Update, December 6: what the Steelers wore in Week 13.** Pittsburgh beat the **Houston Texans 13-10** on Chris Boswell's field goal as time expired in **the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants**, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+
 **Update, December 1: the Steelers confirmed the 1933 throwback and gold helmet for Sunday night against Houston**, the game we had projected for it, the uniform's first wearing of 2026. Every detail and its 0-1 record: [the Steelers' 1933 throwback against the Texans](/stories/steelers-1933-throwback-texans-sunday-night-football-2026).
 
 **Update, November 27: the Steelers wore the all-black Color Rush on Black Friday and beat Denver 27-5**, in front of end zones painted black. Black helmet, black jersey with gold numbers, black pants, as the team announced on November 24, its first Color Rush game of 2026. What both teams wore and each team's record by uniform: [what the Steelers wore on Black Friday](/stories/steelers-broncos-black-friday-what-they-wore-2026). We had the 1933 throwback on that date; it is not. The team has also confirmed that the **1933 throwback and its gold helmet are coming back in 2026**, without a date, and we now have it nine days later on Sunday night against Houston in Week 13. In the meantime, here is the full Pittsburgh Steelers 2026 uniform schedule, week by week, with a clear line between what the team has actually said and what is still a projection.
-
-**Week 13:** the Steelers host the Texans on Sunday, December 6. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Pittsburgh Steelers jersey ranked](/stories/steelers-jerseys-2026-ranked), worst to best.
 
@@ -128,11 +128,11 @@ How does every one of these jerseys stack up? See our [Steelers jerseys 2026 ran
 
 **What jersey are the Steelers wearing today?**
 
-Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC, in the 1933 throwback with the gold helmet, as the team announced on December 1. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 13 against Houston on Sunday Night Football, December 6, worn: the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Final: Steelers 13, Texans 10. We grade the matchup a B+. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What jerseys are the Steelers wearing this week?**
 
-Week 12 against Denver on Black Friday, November 27, worn: the all-black Color Rush, black helmet, black jersey with gold numbers and black pants, as the team announced on November 24 and as the game footage the team posted shows, with the end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. We grade the matchup a B-. Next up is Week 13 against Houston on Sunday night, December 6, on NBC, in the 1933 throwback with the gold helmet, as the team announced on December 1. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 13 against Houston on Sunday Night Football, December 6, worn: the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Final: Steelers 13, Texans 10. We grade the matchup a B+. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What uniform did the Steelers wear last week?**
 
@@ -148,7 +148,7 @@ Four uniforms in the closet, and all four have games. The black home set, the bl
 
 **Are the Steelers wearing the 1933 throwback in 2026?**
 
-Yes. The team announced on December 1 that it wears the 1933 throwback and the gold helmet in Week 13, the Sunday night home game against Houston on December 6, its first wearing of 2026.
+Yes. The team announced on December 1 that it would wear the 1933 throwback and the gold helmet in Week 13, the Sunday night home game against Houston on December 6, and it did, its first wearing of 2026, in a 13-10 win.
 
 **When do the Steelers wear the gold helmet?**
 

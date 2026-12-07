@@ -3,7 +3,7 @@ title: "NHL Hometown Remix Jerseys This Weekend (Dec. 4-6): 7 Teams, Every Sweat
 category: "NHL"
 date: "2026-12-04"
 updatedDate: "2026-12-06"
-excerpt: "Seven NHL teams wear their Hometown Remix jerseys this weekend, Dec. 4-6: the Canucks Friday; the Bruins, Predators, Flames and Hurricanes Saturday; the Penguins and Ducks Sunday. Saturday's finals: the Hurricanes beat the Maple Leafs 4-3 in overtime, with Toronto in its own cream Remix on the road, to go 4-0-0 in storm gray; the Bruins won their first game in brown; the Predators lost their first in navy. Every jersey by color, times, opponents and each sweater's record so far."
+excerpt: "Seven NHL teams wear their Hometown Remix jerseys this weekend, Dec. 4-6: the Canucks Friday; the Bruins, Predators, Flames and Hurricanes Saturday; the Penguins and Ducks Sunday. Saturday's finals: the Hurricanes beat the Maple Leafs 4-3 in overtime, with Toronto in its own cream Remix on the road, to go 4-0-0 in storm gray; the Bruins won their first game in brown; the Predators lost their first in navy. On Sunday the Penguins and Ducks both won in theirs. Every jersey by color, times, opponents and each sweater's record so far."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1E4FA0 55%, #6B4226 130%)"
 cardStyle: words
 coverImage: "/images/posts/nhl-hometown-remix-jerseys-this-weekend-dec-4-6-2026/cover.jpg"
@@ -23,9 +23,11 @@ teams: ["vancouver-canucks", "boston-bruins", "nashville-predators", "calgary-fl
 
 **Seven NHL teams wear their Hometown Remix jerseys this weekend, Friday, December 4 through Sunday, December 6, and they could not be on more different runs in them.** The **Carolina Hurricanes** have never lost in their storm gray Remix (3-0-0). The **Nashville Predators** have not lost in navy either. The **Boston Bruins** have never won in their brown Varsity Sweater (0-3-0). Every one of the seven is a home game, so every visitor is expected in its white road sweater.
 
+**Update, Sunday night, December 6:** the last two Remix games of the weekend are final, both confirmed from game highlights. The **Penguins beat the Sharks 3-2 in overtime** in the deep blue pop-art Remix, so they are now **2-1-0** in it, and the **Ducks beat the Jets 4-3** in green and purple, now **2-2-0**. Both opponents wore white.
+
 **Update, Saturday night, December 5:** all four Saturday Remix games are final, confirmed from game highlights, and there was a surprise in Raleigh: the **Maple Leafs wore their cream Remix on the road** against the Hurricanes' storm gray, so both teams were in Remix sweaters. Carolina won **4-3 in overtime** and is now **4-0-0** in gray; Toronto is 1-1-2 in cream. The **Bruins won for the first time in brown, 6-3 over Detroit**, so they are 1-3-0. The **Predators lost 2-1 to Columbus**, their first Remix loss (now 3-1-0), and the **Flames lost 10-3 to Washington** in red and gold (now 1-4-0). The Penguins and Ducks wear theirs Sunday.
 
-**Friday:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games followed on Saturday (results above). **Sunday, December 6:** the last two are today, the Penguins at 3 p.m. Eastern and the Ducks at 8. The Penguins confirmed theirs on Sunday morning: ["It's a great day to sport the remix."](https://x.com/penguins/status/2129576604523192796)
+**Friday:** the Canucks lost **6-4 to the Sabres** in their navy Remix on Friday night, confirmed from the game highlights, so Vancouver is now 1-2-0 in it. Four Remix games followed on Saturday (results above). **Sunday, December 6:** the last two were the Penguins at 3 p.m. Eastern and the Ducks at 8 (results above). The Penguins confirmed theirs on Sunday morning: ["It's a great day to sport the remix."](https://x.com/penguins/status/2129576604523192796)
 
 These are the special sweater nights on the teams' own published Remix schedules, the same dates in our [NHL uniform schedule](/stories/nhl-uniform-schedule-2026-27). We found no third jersey, throwback or other special sweater on the schedule for these three days. Each record comes from our own game-by-game log, checked against game photos, through Thursday, December 3.
 

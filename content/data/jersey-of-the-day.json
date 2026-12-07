@@ -1595,12 +1595,12 @@
    "worn": {
     "date": "2026-12-06",
     "matchup": "vs. Houston Texans, 8:20 p.m. ET on NBC (Sunday Night Football, Week 13)",
-    "status": "Announced",
-    "note": "Announced by the Steelers on December 1: the matte gold helmet with a gray facemask and black center stripe, the gold jersey with black stripes and beige pants. Houston is confirmed in the navy helmet, white jersey and white pants. Flip to Confirmed after the game from the game photos."
+    "status": "Confirmed",
+    "note": "Worn as announced, confirmed from ESPN's game photos: the matte gold helmet, the gold jersey with black stripes and beige pants. Houston wore the navy helmet, white jersey and white pants. Final: Steelers 13, Texans 10."
    },
    "why": "The 1933 throwback's first game of 2026 and only its second ever: Pittsburgh lost the first, 35-25 to Green Bay on October 26, 2025.",
    "whyPlaceholder": true,
-   "story": "The Steelers wear their 1933 throwback against the Texans on Sunday Night Football at Acrisure Stadium: the matte gold helmet with a gray facemask and a black center stripe, a gold jersey with black stripes and the City of Pittsburgh crest on the shoulder, and beige pants. It recreates what the franchise wore in its first season, when it played as the Pittsburgh Pirates. It is the uniform's first game of 2026 and only its second ever; Pittsburgh is 0-1 in it after a 35-25 loss to Green Bay on October 26, 2025. Houston wears the navy helmet, white jersey and white pants.",
+   "story": "The Steelers wore their 1933 throwback against the Texans on Sunday Night Football at Acrisure Stadium: the matte gold helmet with a gray facemask and a black center stripe, a gold jersey with black stripes and the City of Pittsburgh crest on the shoulder, and beige pants. It recreates what the franchise wore in its first season, when it played as the Pittsburgh Pirates. It was the uniform's first game of 2026 and only its second ever; Pittsburgh had lost the first, 35-25 to Green Bay on October 26, 2025. Houston wore the navy helmet, white jersey and white pants, and Chris Boswell's field goal as time expired won it 13-10, so the throwback is now 1-1.",
    "scheduleSlug": "steelers-uniform-schedule-2026",
    "scheduleLabel": "Steelers 2026 uniform schedule",
    "related": [
@@ -1615,7 +1615,7 @@
    ],
    "shopQuery": "Pittsburgh Steelers 1933 throwback jersey",
    "imageFit": "contain",
-   "_editorNote": "Pick and grade from Jake Sat 12/5: colorwayGrade B- is Jake's jersey grade (no prior jersey grade for the 1933 throwback on the site; the B+ in nfl-week-13-uniforms-2026 and every-nfl-throwback-uniform-week-13-2026 is the MATCHUP grade, left unchanged). 'why' is a factual placeholder, not Jake's opinion; Jake to replace. Announced by the team: x.com/steelers/status/2127916112885191071 (Wire item content/news/2026-12-02-steelers-1933-throwback-texans-sunday-night.md). Image is the existing NFL tracker product image already used in the 1933 story."
+   "_editorNote": "Pick and grade from Jake Sat 12/5: colorwayGrade B- is Jake's jersey grade (no prior jersey grade for the 1933 throwback on the site; the B+ in nfl-week-13-uniforms-2026 and every-nfl-throwback-uniform-week-13-2026 is the MATCHUP grade, left unchanged). 'why' is a factual placeholder, not Jake's opinion; Jake to replace. Announced by the team: x.com/steelers/status/2127916112885191071 (Wire item content/news/2026-12-02-steelers-1933-throwback-texans-sunday-night.md). Image is the existing NFL tracker product image already used in the 1933 story. Sun 12/6 night pass: worn confirmed from ESPN's game photos (status flipped), final added (Steelers 13, Texans 10, ESPN game 401873107); story moved to past tense. colorwayGrade and the placeholder why left unchanged."
   }
  }
 }

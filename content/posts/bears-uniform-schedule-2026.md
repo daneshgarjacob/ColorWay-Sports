@@ -3,7 +3,7 @@ topViewsRank: 1
 title: "Bears Uniform Schedule 2026: What The Bears Wear This Week"
 category: NFL
 date: "2026-08-12"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "The Bears uniform this week and every 2026 game: the 1936 Classic throwback and the navy and orange Rivalries uniform on Christmas Day vs. Green Bay."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["chicago-bears"]
 ---
 
 The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it, so they barely touch it. The one date to circle is Christmas Day: the new navy and burnt orange Rivalries uniform against the Packers at Soldier Field. They wear it once. Every Bears game is below, with what they wore, updated after every game.
+
+**Update, December 6: what the Bears wore in Week 13.** Chicago beat the **Jacksonville Jaguars 27-9** at a rainy Soldier Field in **the white 1936 Classic throwback, the navy helmet with three orange stripes, white jersey and navy pants**, as the team posted on December 2 and as ESPN's game photos show. The Jaguars wore the black helmet, teal jersey and teal pants. Next up is Week 14 at Miami on Sunday, December 13, at 1:00 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** Week 11 against New Orleans was the standard home set, confirmed from the Bears' own photos from the game: **navy helmet, navy jersey and white pants**. The Saints wore the gold helmet, white jersey and white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
@@ -138,11 +140,11 @@ The three letters on the left sleeve of the navy and white jerseys, and on the c
 
 **What jersey are the Bears wearing today?**
 
-Week 12 at Detroit on Thanksgiving, Thursday, November 26, worn: navy helmet, white jersey and navy pants, confirmed from ESPN's game photos. The Lions wore the silver helmet, Honolulu blue jersey and silver pants, not a throwback, and Chicago won 39-35 on Caleb Williams' touchdown pass to Rome Odunze with 3 seconds left. We grade the matchup a B+. Next up is Week 13 against Jacksonville at Soldier Field on Sunday, December 6, in the 1936 Classic throwback in white, confirmed, with the Jaguars in the black helmet, teal jersey and teal pants. This answer updates every week. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
+Week 13 against Jacksonville, December 6, worn: the white 1936 Classic throwback, the navy helmet with three orange stripes, white jersey and navy pants, as the team posted on December 2 and as ESPN's game photos show. The Jaguars wore the black helmet, teal jersey and teal pants. Final: Bears 27, Jaguars 9. We grade the matchup a B-. Next up is Week 14 at Miami on Sunday, December 13, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
 
 **What jerseys are the Bears wearing this week?**
 
-Week 12 at Detroit on Thanksgiving, Thursday, November 26, worn: navy helmet, white jersey and navy pants, confirmed from ESPN's game photos. The Lions wore the silver helmet, Honolulu blue jersey and silver pants, not a throwback, and Chicago won 39-35 on Caleb Williams' touchdown pass to Rome Odunze with 3 seconds left. We grade the matchup a B+. Next up is Week 13 against Jacksonville at Soldier Field on Sunday, December 6, in the 1936 Classic throwback in white, confirmed, with the Jaguars in the black helmet, teal jersey and teal pants. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
+Week 13 against Jacksonville, December 6, worn: the white 1936 Classic throwback, the navy helmet with three orange stripes, white jersey and navy pants, as the team posted on December 2 and as ESPN's game photos show. The Jaguars wore the black helmet, teal jersey and teal pants. Final: Bears 27, Jaguars 9. We grade the matchup a B-. Next up is Week 14 at Miami on Sunday, December 13, at 1:00 p.m. ET on CBS. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
 
 **What uniform did the Bears wear last week?**
 

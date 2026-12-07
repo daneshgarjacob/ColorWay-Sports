@@ -92,6 +92,11 @@ const JERSEY_NAMES = {
   "bills-cold-front-white": "Cold Front", // Bills Rivalries uniform, worn Week 11 vs. Miami (tracker + Bills schedule post, team photos)
   "texans-white-rivalries": "HOUSTON/US Rivalries", // Texans Rivalries uniform, worn Week 11 vs. Indianapolis (tracker + Texans schedule post)
   "titans-light-blue-home": "Titans Blue", // the Titans' home jersey; schedule post and team call it Titans Blue (cards say "Light Blue" or "Titans Blue")
+  "bears-white-1936-classic": "1936 Classic Throwback", // worn Week 13 vs. Jacksonville (Bears "Bringing back the classics" post, Dec. 2)
+  "buccaneers-white-76": "Creamsicle Throwback", // white 1976 creamsicle set, worn Week 13 vs. the Chargers
+  "steelers-gold-1933-throwback": "1933 Throwback", // worn Week 13 vs. Houston (Steelers.com announcement, Dec. 1)
+  "patriots-blue-rivalries": "Nor'easter", // Patriots Rivalries uniform, worn Week 13 vs. Buffalo
+  "chargers-gold-charger-power": "Charger Power Gold", // worn Week 13 at Tampa Bay
 };
 // Photos that show the same jersey as another photo: count them as one jersey.
 const JERSEY_ALIASES = {

@@ -2,8 +2,8 @@
 title: "Spurs Jersey Schedule 2026-27: What The Spurs Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-06"
-excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 6: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-07"
+excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 7: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C4CED4 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["san-antonio-spurs"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 6.** The Spurs wore the white Association Edition jersey in their last game, a 129-122 win at the Mavericks on Friday, December 4. Next is Sunday, December 13 at home against the Clippers, in the silver Statement Edition jersey with SAN ANTONIO, with the Clippers in the royal blue Icon Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 7.** The Spurs wore the white Association Edition jersey in their last game, a 129-122 win at the Mavericks on Friday, December 4. Next is Sunday, December 13 at home against the Clippers, in the silver Statement Edition jersey with SAN ANTONIO, with the Clippers in the royal blue Icon Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

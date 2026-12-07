@@ -2,8 +2,8 @@
 title: "Pelicans Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-06"
-excerpt: "What are the Pelicans wearing tonight? Their 2026-27 jersey schedule, updated December 6: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-07"
+excerpt: "What are the Pelicans wearing tonight? Their 2026-27 jersey schedule, updated December 7: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0C2340 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["new-orleans-pelicans"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 6.** The Pelicans wore the red Crescent City Statement Edition jersey in their last game, a 129-123 loss to the Lakers on Wednesday, December 2. Next is Monday, December 7 at home against the Warriors, in the red Crescent City Statement Edition jersey, with the Warriors in the royal blue Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 7.** The Pelicans wore the red Crescent City Statement Edition jersey in their last game, a 129-123 loss to the Lakers on Wednesday, December 2. Next is Monday, December 7 at home against the Warriors, in the red Crescent City Statement Edition jersey, with the Warriors in the royal blue Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

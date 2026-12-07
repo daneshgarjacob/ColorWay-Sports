@@ -2,7 +2,7 @@
 title: "Chargers at Buccaneers, December 6: Charger Power Gold Finally Gets White Pants and the Creamsicles Are Back"
 category: NFL
 date: "2026-07-22"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-06"
 excerpt: "Both teams announced their December 6 uniforms on the same day. The Chargers fixed the one thing wrong with Charger Power, and Tampa Bay brings back the '76 creamsicles."
 gradient: "linear-gradient(135deg, #0080C6 0%, #FFC20E 50%, #FF7900 130%)"
 coverImage: "/images/posts/chargers-bucs-uniforms-december-2026/bucs-creamsicle-portrait.jpg"
@@ -14,6 +14,8 @@ teams:
   - los-angeles-chargers
   - tampa-bay-buccaneers
 ---
+
+**Final, December 6: Buccaneers 20, Chargers 12.** Both teams wore what they announced, checked against ESPN's game photos: Tampa Bay in the white creamsicle throwback, the white helmet with Bucco Bruce, white jersey and white pants, and Los Angeles in the white helmet, gold Charger Power jersey, white pants and gold socks. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Two teams announced their uniforms for the same December game on the same afternoon, and between them they produced one of the best-looking matchups of the 2026 NFL season. It is only July. The game is not for four and a half months. Both fan bases already know exactly what they are watching.
 

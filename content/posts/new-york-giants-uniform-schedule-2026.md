@@ -2,7 +2,7 @@
 title: "NY Giants Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "The Giants uniform this week and every 2026 game: Legacy throwbacks twice, Vintage White twice and blue on the road at Washington and Dallas."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
 coverImage: "/images/posts/new-york-giants-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["new-york-giants"]
 ---
 
 The Giants published their full 2026 uniform schedule on September 2, and the throwbacks got four games instead of one. New York wears the **Legacy Blue uniform twice**, on October 4 against Arizona for the fortieth anniversary of the Super Bowl XXI team and again on December 6 against San Francisco, and brings back the **Vintage White** Color Rush set for back-to-back games in Weeks 9 and 10. The rest is royal blue and white, with blue travelling to Washington and Dallas. Here is the complete New York Giants 2026 uniform schedule, week by week, every game now confirmed by the team.
+
+**Update, December 6: what the Giants wore in Week 13.** New York lost **33-23 to the San Francisco 49ers** in **Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants**, as the team scheduled and confirmed on December 2 and as ESPN's game photos show. The 49ers wore the gold helmet, white jersey and gold pants. Next up is Week 14 at Seattle on Sunday, December 13, at 4:25 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Week 13, confirmed December 2:** the Giants host the 49ers on Sunday, December 6, in **Legacy Blue**, the second Legacy Game of 2026: the team posted ["Legacy helmets this week"](https://x.com/Giants/status/2128251613164769775) on December 2, a photo of the navy helmet with the white GIANTS wordmark and white facemask. San Francisco is scheduled in white. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -143,11 +145,11 @@ How does every one of these jerseys stack up? See our [Giants jerseys 2026 ranki
 
 **What jersey are the Giants wearing today?**
 
-Week 12 at Indianapolis, November 29, worn: the blue helmet, white jersey and white pants, as the team's schedule had it and as its game photos show. The Colts wore the white helmet, royal blue jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 13 against San Francisco at home on Sunday, December 6, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 13 against San Francisco, December 6, worn: Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants, as the team scheduled and confirmed on December 2 and as ESPN's game photos show. The 49ers wore the gold helmet, white jersey and gold pants. Final: 49ers 33, Giants 23. We grade the matchup a B+. Next up is Week 14 at Seattle on Sunday, December 13, at 4:25 p.m. ET on FOX. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What jerseys are the Giants wearing this week?**
 
-Week 12 at Indianapolis, November 29, worn: the blue helmet, white jersey and white pants, as the team's schedule had it and as its game photos show. The Colts wore the white helmet, royal blue jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 13 against San Francisco at home on Sunday, December 6, at 1:00 p.m. ET on FOX. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 13 against San Francisco, December 6, worn: Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants, as the team scheduled and confirmed on December 2 and as ESPN's game photos show. The 49ers wore the gold helmet, white jersey and gold pants. Final: 49ers 33, Giants 23. We grade the matchup a B+. Next up is Week 14 at Seattle on Sunday, December 13, at 4:25 p.m. ET on FOX. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What uniform did the Giants wear last week?**
 

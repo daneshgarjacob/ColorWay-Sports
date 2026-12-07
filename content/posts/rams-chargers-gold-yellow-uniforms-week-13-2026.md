@@ -3,7 +3,7 @@ title: "Rams And Chargers Gold Uniforms: Both Los Angeles Teams Wear Yellow In W
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-30"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-06"
 excerpt: "Both Los Angeles NFL teams wear gold in Week 13 of 2026: the Rams in the Classic Sol throwback against the Chiefs on Thursday, December 3, and the Chargers in the Charger Power jersey at Tampa Bay on Sunday, December 6. Each uniform by color, each team's record in it and the history of both gold jerseys."
 gradient: "linear-gradient(135deg, #FFD100 0%, #FFC20E 45%, #003594 100%)"
 cardStyle: words
@@ -14,6 +14,8 @@ league: "nfl"
 teams: ["los-angeles-rams", "los-angeles-chargers"]
 ---
 
+**Final, December 6: Buccaneers 20, Chargers 12.** The Chargers wore the gold Charger Power jersey with the white helmet, white pants and gold socks at Tampa Bay, confirmed from ESPN's game photos, so both Los Angeles teams lost in gold this week; the Rams lost 17-10 to the Chiefs in Classic Sol on Thursday.
+
 **Both Los Angeles NFL teams wear gold in Week 13.** The Rams wear their gold Classic Sol throwback against the Kansas City Chiefs on **Thursday, December 3, at SoFi Stadium**, and the team confirmed it on Monday, November 30. The Chargers wear their gold Charger Power jersey with white pants at the Tampa Bay Buccaneers on **Sunday, December 6**, as listed on the team's published 2026 uniform schedule. Both are alternates, and both land in the same NFL week.
 
 ## Quick Answers
@@ -21,7 +23,7 @@ teams: ["los-angeles-rams", "los-angeles-chargers"]
 - **What are the Rams wearing in Week 13?** Confirmed: the Classic Sol throwback, a royal helmet with the yellow horns, a gold jersey and white pants with stripes, against the Chiefs.
 - **What are the Chargers wearing in Week 13?** Scheduled by the team: the white helmet, the gold Charger Power jersey, white pants and gold socks, at Tampa Bay.
 - **When are the games?** Chiefs at Rams, Thursday, December 3, 8:15 p.m. ET on Prime Video. Chargers at Buccaneers, Sunday, December 6, 1:00 p.m. ET on CBS.
-- **Records in gold this season:** Rams 1-0 in Classic Sol. Chargers 0-0, since December 6 is their first gold game of 2026.
+- **Records in gold this season:** Rams 1-1 in Classic Sol. Chargers 0-1 in Charger Power, after the 20-12 loss at Tampa Bay on December 6.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1.5em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg" alt="Los Angeles Rams gold Classic Sol throwback jersey, confirmed for the Chiefs game on December 3, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Thu Dec 3</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-gold-charger-power.jpg" alt="Los Angeles Chargers gold Charger Power alternate jersey, scheduled at Tampa Bay on December 6, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Sun Dec 6</figcaption></figure></div>
 

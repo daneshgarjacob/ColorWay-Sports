@@ -2,7 +2,7 @@
 title: "Saints Uniform Schedule 2026: What The Saints Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-06"
 excerpt: "The Saints uniform this week and every 2026 game: the gold jersey once under the black helmet, white at home twice and the white helmet three times."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["new-orleans-saints"]
 ---
 
 The Saints published their full 2026 uniform schedule on September 7, and the plan is built on helmets rather than jerseys. The **gold jersey comes out once**, against Cleveland under the black helmet, **white gets two home dates**, black travels to Baltimore, and all three helmets are on the calendar: the gold shell as the base, the white shell three times, the black shell twice. The one thing the team left open is pants, which the captains pick the week of each game. Here is the full New Orleans Saints 2026 uniform schedule, week by week, every game confirmed by the club.
+
+**Update, December 6: what the Saints wore in Week 13.** New Orleans lost **33-20 to the Green Bay Packers** in **the gold helmet, black jersey and black pants**, as the team posted on December 3 and as ESPN's game photos show. The Packers wore the gold helmet, white jersey and gold pants. Next up is Week 14 at Carolina on Sunday, December 13, at 1:00 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 30: what the Saints wore in Week 12.** New Orleans lost at the **Cincinnati Bengals on Sunday, November 29**, **Bengals 19, Saints 9**, in the all-white alternate from the team's [Week 12 uniform post](https://x.com/Saints/status/2126088666284245258) on November 26: **white helmet, white jersey with gold numbers and white pants**, the second of its three dates after Week 6 at the Giants. The Bengals wore the striped orange helmet, black jersey and orange pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
@@ -139,11 +141,11 @@ How does every one of these jerseys stack up? See our [Saints jerseys 2026 ranki
 
 **What jersey are the Saints wearing today?**
 
-Week 12 at Cincinnati, November 29, worn: the white helmet, white jersey with gold numbers and white pants, as the team announced on November 26 and as its game photos show. The Bengals wore the striped orange helmet, black jersey and orange pants. Final: Bengals 19, Saints 9. We grade the matchup a B+. Next up is Week 13 against Green Bay at home on Sunday, December 6, at 1:00 p.m. ET on FOX, in the gold helmet, black jersey and black pants, as the team posted on December 3. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 13 against Green Bay, December 6, worn: the gold helmet, black jersey and black pants, as the team posted on December 3 and as ESPN's game photos show. The Packers wore the gold helmet, white jersey and gold pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 at Carolina on Sunday, December 13, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What jerseys are the Saints wearing this week?**
 
-Week 12 at Cincinnati, November 29, worn: the white helmet, white jersey with gold numbers and white pants, as the team announced on November 26 and as its game photos show. The Bengals wore the striped orange helmet, black jersey and orange pants. Final: Bengals 19, Saints 9. We grade the matchup a B+. Next up is Week 13 against Green Bay at home on Sunday, December 6, at 1:00 p.m. ET on FOX, in the gold helmet, black jersey and black pants, as the team posted on December 3. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 13 against Green Bay, December 6, worn: the gold helmet, black jersey and black pants, as the team posted on December 3 and as ESPN's game photos show. The Packers wore the gold helmet, white jersey and gold pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 at Carolina on Sunday, December 13, at 1:00 p.m. ET on CBS. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What uniform did the Saints wear last week?**
 

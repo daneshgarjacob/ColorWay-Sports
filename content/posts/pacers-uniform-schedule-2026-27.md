@@ -2,7 +2,7 @@
 title: "Pacers Jersey Schedule 2026-27: What The Pacers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-07"
 excerpt: "What are the Pacers wearing tonight? Every 2026-27 game's jersey, last game and next: 31 gold Statement, 15 ABA Classic and 11 City nights."
 gradient: "linear-gradient(135deg, #002D62 0%, #FDBB30 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["indiana-pacers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 6.** The Pacers wore the gold pinstriped Statement Edition jersey in their last game, a 127-119 win at the Hawks on Wednesday, December 2. Next is Monday, December 7 at home against the Heat, in the gold pinstriped Statement Edition jersey, with the Heat in the black Icon Edition jersey.
+**Updated Monday, December 7.** The Pacers wore the gold pinstriped Statement Edition jersey in their last game, a 127-119 win at the Hawks on Wednesday, December 2. Next is Monday, December 7 at home against the Heat, in the gold pinstriped Statement Edition jersey, with the Heat in the black Icon Edition jersey.
 
 **Season so far:** 22 games played, 8-14. They have worn the Statement Edition ten times, the Classic Edition six times, the Association Edition four times and the Icon Edition twice, every game as scheduled. For the full season the Statement Edition is scheduled most, 32 games. The next special night is **Sunday, December 13 vs the Pistons**: the blue ABA road Classic Edition jersey, the first of nine Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->

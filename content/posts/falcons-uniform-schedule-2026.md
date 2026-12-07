@@ -14,7 +14,7 @@ league: nfl
 teams: ["atlanta-falcons"]
 ---
 
-**Final, November 29:** Week 12 at Minnesota, November 29, worn: the black helmet, white jersey and white pants, as the team announced on November 25 and as its game photos show. The Vikings wore the purple helmet, purple jersey and purple pants. Final: Vikings 28, Falcons 14. We grade the matchup a B. Next up is Week 13 against Detroit at home on Sunday, December 6, at 1:00 p.m. ET on CBS.
+**Final, December 6:** Week 13 against Detroit, December 6, worn: the 1966 throwback, the red helmet, black jersey and white pants, as the team's "Battle in the 404" graphic showed and as ESPN's game photos confirm. The Lions wore the silver helmet, white jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 at Cleveland on Sunday, December 13, at 1:00 p.m. ET on CBS.
 
 **Atlanta published its full 2026 jersey schedule on September 10, and every week below is the team's own assignment. Week 8 at Tampa Bay, which that graphic listed as white, is now confirmed in red by the team's game-week post.** Atlanta unveiled a new uniform set on April 2, 2026, and the headline change is that **red is the primary home jersey again**. That single decision reshapes what the Falcons look like this season, and the other alternate now has its dates: the **1966 throwback**, the red helmet with the black jersey and white pants, comes out twice, **Week 7 against the 49ers on Sunday, October 25** and **Week 13 against the Lions on Sunday, December 6**, both at Mercedes-Benz Stadium. Here is the full Atlanta Falcons 2026 uniform schedule, week by week.
 
@@ -142,11 +142,11 @@ How does every one of these jerseys stack up? See our [Falcons jerseys 2026 rank
 
 **What jersey are the Falcons wearing today?**
 
-Week 10 against Kansas City, November 15, worn: black helmet, red jersey and black pants. The Chiefs wore white over red pants and won 35-13. We grade the matchup a B. This answer updates every week. For the rest of the season: Red if Atlanta is at home, white if they are on the road, except red at New Orleans in Week 4 and at Tampa Bay in Week 8. Red became the primary home jersey with the 2026 redesign.
+Week 13 against Detroit, December 6, worn: the 1966 throwback, the red helmet, black jersey and white pants, as the team's "Battle in the 404" graphic showed and as ESPN's game photos confirm. The Lions wore the silver helmet, white jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 at Cleveland on Sunday, December 13, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Red if Atlanta is at home, white if they are on the road, except red at New Orleans in Week 4 and at Tampa Bay in Week 8. Red became the primary home jersey with the 2026 redesign.
 
 **What jerseys are the Falcons wearing this week?**
 
-Week 10 against Kansas City, November 15, worn: black helmet, red jersey and black pants. The Chiefs wore white over red pants and won 35-13. We grade the matchup a B. For the rest of the season: Red if Atlanta is at home, white if they are on the road, except red at New Orleans in Week 4 and at Tampa Bay in Week 8. Red became the primary home jersey with the 2026 redesign.
+Week 13 against Detroit, December 6, worn: the 1966 throwback, the red helmet, black jersey and white pants, as the team's "Battle in the 404" graphic showed and as ESPN's game photos confirm. The Lions wore the silver helmet, white jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 at Cleveland on Sunday, December 13, at 1:00 p.m. ET on CBS. For the rest of the season: Red if Atlanta is at home, white if they are on the road, except red at New Orleans in Week 4 and at Tampa Bay in Week 8. Red became the primary home jersey with the 2026 redesign.
 
 **What uniform did the Falcons wear last week?**
 
