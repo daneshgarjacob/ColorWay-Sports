@@ -23,7 +23,7 @@ import {
 // Optional entry photo (12/7): full width of the entry, credit small and
 // centered under it, same as story photo credits. Entries without `image`
 // render nothing here.
-function OtdImage({ entry, className = "" }: { entry: OnThisDayEntry; className?: string }) {
+function OtdImage({ entry, className = "", showCredit = true }: { entry: OnThisDayEntry; className?: string; showCredit?: boolean }) {
   if (!entry.image) return null;
   return (
     <figure className={`m-0! ${className}`}>
@@ -37,7 +37,7 @@ function OtdImage({ entry, className = "" }: { entry: OnThisDayEntry; className?
         decoding="async"
         className="block w-full h-auto rounded-lg m-0!"
       />
-      {entry.imageCredit && (
+      {showCredit && entry.imageCredit && (
         <figcaption className="mt-2 mb-0 text-center text-xs text-black/50 leading-snug px-2">
           {entry.imageCreditUrl ? (
             <a href={entry.imageCreditUrl} rel="nofollow noopener" target="_blank" className="underline hover:text-black">
@@ -106,8 +106,9 @@ export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; classNa
   // Same frame and type scale as the homepage Jersey of the Day card above it.
   return (
     <div className={`rounded-xl border border-border bg-white p-4 ${className}`}>
-      <OtdImage entry={lead} className="mb-3" />
       <Link prefetch={false} href={href} className="group block no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
+        {/* Jake 12/7: no credit line on the homepage card; the credit shows on the day page. */}
+        <OtdImage entry={lead} className="mb-3" showCredit={false} />
         <p className="m-0 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
           On This Day &middot; {lead.year}
         </p>

@@ -250,9 +250,6 @@ export function LatestRail({ posts, jotd, afterJotd }: { posts: PostMeta[]; jotd
               it lives on the Jersey of the Day page only. */}
         </div>
       )}
-      {/* 12/7: On This Day In Uniforms card, right under Jersey of the Day
-          (renders nothing on a day with no entry). */}
-      {afterJotd}
       <div className="flex items-center justify-between border-b-2 border-black pb-2">
         <span className={`${LABEL} text-black`}>Latest</span>
         <Link prefetch={false} href="/news" className="font-display text-[12px] font-extrabold text-orange">
@@ -273,6 +270,9 @@ export function LatestRail({ posts, jotd, afterJotd }: { posts: PostMeta[]; jotd
           </li>
         ))}
       </ol>
+      {/* On This Day In Uniforms card. Jake 12/7: lower in the rail, under the
+          Latest list (renders nothing on a day with no entry). */}
+      {afterJotd}
     </aside>
   );
 }
