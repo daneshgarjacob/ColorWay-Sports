@@ -629,6 +629,22 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
               ) : (
                 post.coverCredit.license
               )}
+              {post.coverCredit2 && (
+                <>
+                  {"; "}
+                  <a href={post.coverCredit2.url} rel="nofollow noopener" target="_blank" className="underline hover:text-black">
+                    {post.coverCredit2.author}
+                  </a>
+                  {" / "}
+                  {post.coverCredit2.licenseUrl ? (
+                    <a href={post.coverCredit2.licenseUrl} rel="nofollow noopener" target="_blank" className="underline hover:text-black">
+                      {post.coverCredit2.license}
+                    </a>
+                  ) : (
+                    post.coverCredit2.license
+                  )}
+                </>
+              )}
             </p>
           )}
         </div>

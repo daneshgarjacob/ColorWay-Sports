@@ -63,6 +63,8 @@ export interface PostMeta {
   coverImageFit?: string;
   /** Credit for a licensed cover photo, shown under the byline: author, its source page, license name and license URL. */
   coverCredit?: { author: string; url: string; license: string; licenseUrl?: string };
+  /** Second credit for a split cover built from two sources; shown after coverCredit. */
+  coverCredit2?: { author: string; url: string; license: string; licenseUrl?: string };
   cardStyle?: "words";
   kicker?: string;
   bodyPreview?: string;
@@ -356,6 +358,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     coverImagePosition: data.coverImagePosition,
     coverImageFit: data.coverImageFit,
     coverCredit: data.coverCredit,
+    coverCredit2: data.coverCredit2,
     kicker: data.kicker,
     league: data.league,
     teams: data.teams || [],

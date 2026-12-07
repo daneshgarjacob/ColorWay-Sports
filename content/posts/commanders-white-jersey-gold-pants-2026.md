@@ -23,7 +23,11 @@ The team posted the combination on Friday, December 4, with a uniform graphic of
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">"hellooooo gold pants," the Week 13 uniform combo, December 4, via <a href="https://x.com/Commanders" target="_blank" rel="noopener">@Commanders</a></p>
 
-<!-- EMBED JAKE'S X POST: -->
+When a fan account asked whether the white-on-gold look was a thumbs up or a thumbs down, we answered on X: it is the best combination Washington has.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/ColorWaySports/status/2130024560041009643"></a></blockquote>
+</div>
 
 ## Quick Answers
 
