@@ -2,7 +2,7 @@
 title: "NBA Cup Quarterfinals 2026 Uniforms: What Every Team Wears, Its Record In That Jersey And All Four Courts"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-07"
 excerpt: "NBA Cup quarterfinal uniforms for December 4 and 5: 76ers at Hawks, Spurs at Mavericks, Celtics at Pistons and Grizzlies at Trail Blazers, all on Prime Video. Every home team wears its Statement jersey on its painted Cup court and every visitor wears white. Final scores: Hawks 107-98, Spurs 129-122, Celtics 117-103 and Grizzlies 102-88, so the road team in white went 2-2 and the Trail Blazers lost in red for the first time. Every jersey by color, each team's record in it, tip times, TV and the Hinkle Fieldhouse final court."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #1d3f7a 55%, #C8A24A 130%)"
 cardStyle: words
@@ -27,7 +27,7 @@ teams: ["atlanta-hawks", "philadelphia-76ers", "dallas-mavericks", "san-antonio-
 - **Saturday, December 5:** Grizzlies at Trail Blazers. **Final: Grizzlies 102, Trail Blazers 88.** Trail Blazers in **red**, Grizzlies in **white**. Gray Cup court with a black apron at Moda Center.
 - **TV:** Prime Video for all four, per NBA.com.
 - **Records after the round:** the Trail Blazers came in **7-0** in red and lost, so they are now **7-1**. The Pistons are **1-2** in their rarely worn black Statement, and the Mavericks lost in navy and are **6-2** in it. All four home teams in Statement went 2-2.
-- **What comes next:** the semifinals are December 8 or 9 at the higher seed's arena, and the championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
+- **What comes next:** the semifinals are Tuesday, December 8: Celtics at Hawks at 7:00 p.m. ET, with Atlanta in black and Boston in white, and Spurs at Grizzlies at 9:30 p.m. ET, with Memphis in light blue and San Antonio in white ([semifinal uniforms](/stories/nba-cup-semifinals-2026-jerseys-courts)). The championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2110038191545663961"></a></blockquote>

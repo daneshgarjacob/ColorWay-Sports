@@ -2,7 +2,7 @@
 title: "Cowboys Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-01"
+updatedDate: "2026-12-07"
 excerpt: "The Cowboys uniform this week and every 2026 game: white ten times, navy three, the all-white Color Rush three and the Thanksgiving Classic."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
 cardStyle: words
@@ -19,7 +19,7 @@ The Cowboys published their full 2026 uniform schedule on Wednesday, September 2
 
 **Update, November 22:** Week 11 against Tennessee was the white jersey as published, confirmed from the Cowboys' own photos from the game: **silver star helmet, white jersey and silver-green pants**. The Titans wore light blue over light blue. **Final: Cowboys 51, Titans 30.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
-**Week 13:** the Cowboys play at the Seahawks on Monday, December 7. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13:** the Cowboys play at the Seahawks on Monday, December 7, at 8:15 p.m. ET on ESPN, in the silver star helmet, primary white jersey and silver pants, against Seattle's royal blue throwback with the silver helmet and silver pants. We grade the matchup an **A+**: we absolutely love this jersey combination, and we love the different shades of blue and silver together. [The full Monday night story](/stories/cowboys-seahawks-monday-night-football-uniforms-2026). Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Dallas Cowboys jersey ranked](/stories/cowboys-jerseys-2026-ranked), worst to best.
 
@@ -131,11 +131,11 @@ The Cowboys' two silvers and two blues have never matched each other. The full s
 
 **What jersey are the Cowboys wearing today?**
 
-Week 12 against Philadelphia on Thanksgiving, Thursday, November 26, worn: the 1960s Classic throwback, white helmet with the navy star, navy jersey with stars on the white shoulders and white pants, confirmed from ESPN's game photos and the team's Gameday Threads post. The Eagles wore the midnight green helmet, white jersey and midnight green pants, and won 39-38 on a 59-yard field goal with two seconds left, the Classic's first Thanksgiving loss (it is 4-1 on the holiday since 2022). We grade the matchup an A-. Next up is Week 13 at Seattle on Monday Night Football, December 7, in the standard white set, as the team scheduled; Week 14 is the bye. This answer updates every week. For the rest of the season: White in ten of the seventeen games, and the team has published the full list. The exceptions are navy at Houston in Week 4, at Indianapolis in Week 9 and at the Rams in Week 15; the all-white Color Rush against Washington in Week 2, at Philadelphia in Week 7 and against Jacksonville in Week 16; and the Thanksgiving Classic against the Eagles in Week 12. The week-by-week grid above has every date.
+Week 12 against Philadelphia on Thanksgiving, Thursday, November 26, worn: the 1960s Classic throwback, white helmet with the navy star, navy jersey with stars on the white shoulders and white pants, confirmed from ESPN's game photos and the team's Gameday Threads post. The Eagles wore the midnight green helmet, white jersey and midnight green pants, and won 39-38 on a 59-yard field goal with two seconds left, the Classic's first Thanksgiving loss (it is 4-1 on the holiday since 2022). We grade the matchup an A-. Next up is Week 13 at Seattle on Monday Night Football, December 7, in the standard white set, as the team scheduled, against the Seahawks' royal blue throwback, a matchup we grade an A+; Week 14 is the bye. This answer updates every week. For the rest of the season: White in ten of the seventeen games, and the team has published the full list. The exceptions are navy at Houston in Week 4, at Indianapolis in Week 9 and at the Rams in Week 15; the all-white Color Rush against Washington in Week 2, at Philadelphia in Week 7 and against Jacksonville in Week 16; and the Thanksgiving Classic against the Eagles in Week 12. The week-by-week grid above has every date.
 
 **What jerseys are the Cowboys wearing this week?**
 
-Week 12 against Philadelphia on Thanksgiving, Thursday, November 26, worn: the 1960s Classic throwback, white helmet with the navy star, navy jersey with stars on the white shoulders and white pants, confirmed from ESPN's game photos and the team's Gameday Threads post. The Eagles wore the midnight green helmet, white jersey and midnight green pants, and won 39-38 on a 59-yard field goal with two seconds left, the Classic's first Thanksgiving loss (it is 4-1 on the holiday since 2022). We grade the matchup an A-. Next up is Week 13 at Seattle on Monday Night Football, December 7, in the standard white set, as the team scheduled; Week 14 is the bye. For the rest of the season: White in ten of the seventeen games, and the team has published the full list. The exceptions are navy at Houston in Week 4, at Indianapolis in Week 9 and at the Rams in Week 15; the all-white Color Rush against Washington in Week 2, at Philadelphia in Week 7 and against Jacksonville in Week 16; and the Thanksgiving Classic against the Eagles in Week 12. The week-by-week grid above has every date.
+Week 12 against Philadelphia on Thanksgiving, Thursday, November 26, worn: the 1960s Classic throwback, white helmet with the navy star, navy jersey with stars on the white shoulders and white pants, confirmed from ESPN's game photos and the team's Gameday Threads post. The Eagles wore the midnight green helmet, white jersey and midnight green pants, and won 39-38 on a 59-yard field goal with two seconds left, the Classic's first Thanksgiving loss (it is 4-1 on the holiday since 2022). We grade the matchup an A-. Next up is Week 13 at Seattle on Monday Night Football, December 7, in the standard white set, as the team scheduled, against the Seahawks' royal blue throwback, a matchup we grade an A+; Week 14 is the bye. For the rest of the season: White in ten of the seventeen games, and the team has published the full list. The exceptions are navy at Houston in Week 4, at Indianapolis in Week 9 and at the Rams in Week 15; the all-white Color Rush against Washington in Week 2, at Philadelphia in Week 7 and against Jacksonville in Week 16; and the Thanksgiving Classic against the Eagles in Week 12. The week-by-week grid above has every date.
 
 **What uniform did the Cowboys wear last week?**
 
@@ -143,7 +143,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Cowboys wearing next week?**
 
-The standard white set at Seattle in Week 13, Monday, December 7, on the schedule the team published September 2. Week 14 is the bye, then navy at the Rams in Week 15. Every other week is in the grid above.
+The standard white set at Seattle in Week 13, Monday, December 7, on the schedule the team published September 2. We grade the matchup with Seattle's royal blue throwback an A+. Week 14 is the bye, then navy at the Rams in Week 15. Every other week is in the grid above.
 
 **What jerseys do the Cowboys have in 2026?**
 

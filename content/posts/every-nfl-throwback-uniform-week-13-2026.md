@@ -3,7 +3,7 @@ title: "Every NFL Throwback Uniform In Week 13 2026: Steelers 1933, Bears 1936, 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-03"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-07"
 excerpt: "Every NFL throwback and special uniform in Week 13 of 2026 (December 3-7), in one place and in game order: the Rams' gold Classic Sol, the Falcons' 1966 throwback, the Bears' 1936 Classic, the Giants' Legacy Blue, the Buccaneers' white 1976 throwback against the Chargers' gold Charger Power, the Patriots' Nor'easter, the Steelers' 1933 gold helmet on Sunday night and the Seahawks' royal blue throwback on Monday night. Nine looks, all confirmed by the teams, with kickoff, TV, records and grades."
 gradient: "linear-gradient(135deg, #FFB612 0%, #0B162A 50%, #FF7900 130%)"
 cardStyle: words
@@ -221,7 +221,7 @@ Every detail is in [the Steelers' 1933 throwback against the Texans](/stories/st
 - **How often:** three prime-time dates in 2026, and this is the third and last, per the team. It is the tenth game in the uniform since 2023.
 - **Record in it this season:** **1-1**, a 17-14 overtime loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. **Since 2023, per the team:** 5-4.
 - **The other side:** Dallas is **scheduled** in primary white, with the silver star helmet.
-- **Our grade:** the matchup gets an **A-**.
+- **Our grade:** the matchup gets an **A+**. We absolutely love this combination, and we love the different shades of blue and silver together.
 
 <div style="display:grid;grid-template-columns:1fr;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue 1990s throwback jersey, confirmed with the silver helmet and silver pants against the Cowboys on Monday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Royal Blue Throwback &middot; Confirmed</figcaption></figure></div>
 
