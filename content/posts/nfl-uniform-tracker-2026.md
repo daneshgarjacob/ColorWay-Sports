@@ -1,12 +1,12 @@
 ---
 topViewsRank: 15
-title: "2026 NFL Uniform Tracker: What Every Team Is Wearing, Game by Game, Graded"
+title: "2026 NFL Uniform Tracker: What Every Team Wore, Game By Game, Graded"
 author: "colorway-sports-staff"
 resurfaceOnUpdate: true
 category: NFL
 date: "2026-08-04"
 updatedDate: "2026-12-07"
-excerpt: "What NFL teams are wearing, game by game. Every helmet, jersey and pants combination logged and graded, all 32 teams, from Week 1 onward."
+excerpt: "What every NFL team wore, game by game. Every helmet, jersey and pants combination logged from game photos and graded, all 32 teams, from Week 1 onward."
 gradient: "linear-gradient(135deg, #013369 0%, #0C1526 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 coverImage: "/images/posts/nfl-uniform-tracker-2026/cover.jpg"
@@ -18,10 +18,10 @@ teams: []
 recentSections: 5
 recentOrder: newest-first
 archiveHref: "/stories/nfl-uniform-schedule-2026"
-archiveLabel: "Every team's 2026 uniform schedule"
+archiveLabel: "NFL Uniform Schedule 2026: Every Team, This Week And All Season"
 ---
 
-If you came here to find out what an NFL team is wearing tonight, that is exactly what this page is for.
+This is the record of what every NFL team actually wore, game by game. For what every team is wearing this week and for the rest of the season, start with the [NFL Uniform Schedule 2026](/stories/nfl-uniform-schedule-2026), which has all 32 teams in one table.
 
 Baseball has a jersey. Football has a combination. A team can wear the same jersey three weeks running and look like three different teams depending on the helmet and the pants underneath it, and nobody keeps a proper record of it. So we are keeping it: what all 32 teams actually wear, game by game, all season, with a grade on every matchup.
 

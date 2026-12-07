@@ -22,7 +22,9 @@ archiveLabel: "Every team's full 2026-27 uniform calendar"
 
 This is the ColorWay Sports NBA daily uniform tracker: what every team actually wore, every game, logged the morning after from game photos. The NBA publishes a uniform schedule before the season, but teams do not always follow it, so we check every game against it and flag the nights a club goes off script. Not just the City Editions and the throwbacks, the whole closet, Association whites, Icons and Statements included, because the patterns only show up when you keep the full record. Every matchup can also carry a ColorWay Sports letter grade for how the two jerseys look together.
 
-Wondering what jersey your team is wearing tonight? The [2026-27 NBA uniform schedule](/stories/nba-uniform-schedule-2026-27) has every team's call for all 1,200 dated games, and each team's [uniform calendar](/nba-tracker) files every game it has played. This page is the receipts: what they actually put on.
+Wondering what jersey your team is wearing tonight? The [NBA Uniform Schedule 2026-27](/stories/nba-uniform-schedule-2026-27) has every team's call for all 1,200 dated games, and each team's [uniform calendar](/nba-tracker) files every game it has played. This page is the receipts: what they actually put on.
+
+**[Full Season Archive: every game since opening night](/nba-uniform-archive/2026-27)**, newest first, with the jersey both teams wore and the final score. This page keeps the last five days of cards.
 
 ## Sunday, December 6
 

@@ -24,6 +24,7 @@ import {
   type RecordTeam,
   type LeagueCombo,
 } from "@/lib/uniformRecords";
+import { ARCHIVE_BASE } from "@/lib/uniformArchive";
 
 // /uniform-records (site plan 11/16, item 6): the league hub. Every list is
 // rendered on the server from content/data/uniform-records-2026.json, so Google
@@ -363,6 +364,13 @@ export default function UniformRecordsPage() {
             </Link>
             . We name each jersey by its color; the league&apos;s edition name sits underneath.
           </p>
+          <p className="mt-3 max-w-[760px] text-[18px] sm:text-[19px] leading-relaxed text-[#2b303b]">
+            Want every game, not just the totals? The{" "}
+            <Link prefetch={false} href={ARCHIVE_BASE.nba} className="text-[#0025CC] font-semibold hover:underline">
+              NBA Uniform Archive
+            </Link>{" "}
+            lists every game since opening night, with the jersey each team wore and the final score.
+          </p>
         </section>
 
         <Board
@@ -405,6 +413,13 @@ export default function UniformRecordsPage() {
             </Link>
             . We name each jersey by its color, with the official name underneath. Records read W-L-OTL: wins, regulation
             losses, then overtime and shootout losses.
+          </p>
+          <p className="mt-3 max-w-[760px] text-[18px] sm:text-[19px] leading-relaxed text-[#2b303b]">
+            Want every game, not just the totals? The{" "}
+            <Link prefetch={false} href={ARCHIVE_BASE.nhl} className="text-[#0025CC] font-semibold hover:underline">
+              NHL Jersey Archive
+            </Link>{" "}
+            lists every game since opening night, with the sweater each team wore and the final score.
           </p>
         </section>
 

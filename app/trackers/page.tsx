@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import MvSlot from "@/components/MvSlot";
+import { ARCHIVE_BASE } from "@/lib/uniformArchive";
 import fs from "fs";
 import path from "path";
 
@@ -58,10 +59,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/trackers" },
 };
 
-const TRACKERS = [
+const TRACKERS: { league: string; slug: string; logo: string; color: string; blurb: string; href: string; calendar: string; archive?: string; status: string }[] = [
   { league: "NFL", slug: "nfl-uniform-tracker-2026", logo: "/logos/leagues/nfl.png", color: "#013369", blurb: "Every game, helmet to pants, with a grade for every matchup.", href: "/stories/nfl-uniform-tracker-2026", calendar: "/nfl-tracker", status: "Live" },
-  { league: "NBA", slug: "nba-uniform-tracker-2026-27", logo: "/logos/leagues/nba.png", color: "#C8102E", blurb: "Every jersey every team wears, logged the morning after.", href: "/stories/nba-uniform-tracker-2026-27", calendar: "/nba-tracker", status: "Live" },
-  { league: "NHL", slug: "nhl-uniform-tracker-2026-27", logo: "/logos/leagues/nhl.png", color: "#111111", blurb: "Every sweater, including every Hometown Remix debut.", href: "/stories/nhl-uniform-tracker-2026-27", calendar: "/nhl-tracker", status: "Live" },
+  { league: "NBA", slug: "nba-uniform-tracker-2026-27", logo: "/logos/leagues/nba.png", color: "#C8102E", blurb: "Every jersey every team wears, logged the morning after.", href: "/stories/nba-uniform-tracker-2026-27", calendar: "/nba-tracker", archive: ARCHIVE_BASE.nba, status: "Live" },
+  { league: "NHL", slug: "nhl-uniform-tracker-2026-27", logo: "/logos/leagues/nhl.png", color: "#111111", blurb: "Every sweater, including every Hometown Remix debut.", href: "/stories/nhl-uniform-tracker-2026-27", calendar: "/nhl-tracker", archive: ARCHIVE_BASE.nhl, status: "Live" },
   { league: "MLB", slug: "mlb-uniform-tracker-2026", logo: "/logos/leagues/mlb.png", color: "#041E42", blurb: "The full 2026 season, through the Brewers' World Series.", href: "/stories/mlb-uniform-tracker-2026", calendar: "/mlb-tracker", status: "Final" },
 ];
 
@@ -130,9 +131,12 @@ export default function TrackersPage() {
                       ))}
                     </div>
                   )}
-                  <div className="flex gap-4 mt-2 text-[13px] font-bold">
+                  <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[13px] font-bold">
                     <Link prefetch={false} href={t.href} className="text-[#0025CC] hover:underline">Open the tracker →</Link>
                     <Link prefetch={false} href={t.calendar} className="text-[#0b0b0f]/70 hover:text-[#0025CC]">Team calendars</Link>
+                    {t.archive && (
+                      <Link prefetch={false} href={t.archive} className="text-[#0b0b0f]/70 hover:text-[#0025CC]">Full Season Archive</Link>
+                    )}
                   </div>
                 </div>
               </div>

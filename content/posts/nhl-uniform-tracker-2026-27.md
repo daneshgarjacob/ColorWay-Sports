@@ -22,7 +22,9 @@ archiveLabel: "Every team's full 2026-27 uniform calendar"
 
 This is the ColorWay Sports NHL daily uniform tracker: what every team actually wore, every game, logged the morning after from game photos. Not just the thirds and the specials, the whole closet, home darks and road whites included, because the patterns only show up when you keep the full record. Every matchup also gets a ColorWay Sports letter grade: the same two sweaters in the same home and road roles always get the same grade, and a strong alternate or a color-on-color night can beat the standard dark-versus-white look.
 
-Wondering what sweater your team is wearing tonight? Every club's [2026-27 uniform schedule](/stories/nhl-uniform-schedule-2026-27) lays out the closet and the dates for thirds, throwbacks and Hometown Remix nights as they are announced, and each team's [uniform calendar](/nhl-tracker) files every game it has played. This page is the receipts: what they actually put on.
+Wondering what sweater your team is wearing tonight? The [NHL Uniform Schedule 2026-27](/stories/nhl-uniform-schedule-2026-27) has both sweaters for every game tonight and every club's thirds, throwbacks and Hometown Remix nights as they are announced, and each team's [uniform calendar](/nhl-tracker) files every game it has played. This page is the receipts: what they actually put on.
+
+**[Full Season Archive: every game since opening night](/nhl-jersey-archive/2026-27)**, newest first, with the sweater both teams wore and the final score. This page keeps the last five days of cards.
 
 ## Sunday, December 6
 

@@ -8,6 +8,7 @@ import { buildWinterIndex } from "@/lib/winterTrackerIndex";
 import { nflUniformName, parseCollegeGrid } from "@/lib/teamWearAnswers";
 import { explainedForTeam } from "@/lib/explained";
 import { hasUniformRecords } from "@/lib/uniformRecords";
+import { ARCHIVE_BASE, archiveTeams } from "@/lib/uniformArchive";
 import rivalsFile from "@/content/data/rivals.json";
 import kickoffsFile from "@/content/data/nfl-kickoffs-2026.json";
 
@@ -22,7 +23,7 @@ import kickoffsFile from "@/content/data/nfl-kickoffs-2026.json";
 // tracker indexes), so a link here cannot 404. scripts/check-team-more-links.mjs
 // also fails the build if rivals.json names a team with no schedule post.
 
-export type MoreLinkKind = "next" | "rival" | "explained" | "hub" | "calendar" | "tracker" | "records";
+export type MoreLinkKind = "next" | "rival" | "explained" | "hub" | "calendar" | "tracker" | "records" | "archive";
 
 export interface TeamMoreLink {
   kind: MoreLinkKind;
@@ -63,6 +64,28 @@ const LEAGUE_TRACKER: Record<string, { slug: string; label: string }> = {
   nfl: { slug: "nfl-uniform-tracker-2026", label: "NFL Uniform Tracker: What Every Team Wore" },
   nba: { slug: "nba-uniform-tracker-2026-27", label: "NBA Uniform Tracker: Every Jersey, Every Night" },
   nhl: { slug: "nhl-uniform-tracker-2026-27", label: "NHL Uniform Tracker: Every Sweater, Every Night" },
+};
+
+// The league-wide uniform schedule hub, the page meant to rank for "nfl uniform
+// schedule" / "nba jersey schedule" / "nhl jersey schedule". Every team page
+// links it with the query words in the anchor, so one entry here covers all
+// 94 NFL, NBA and NHL team pages.
+const LEAGUE_SCHEDULE: Record<string, { slug: string; label: string; detail: string }> = {
+  nfl: {
+    slug: "nfl-uniform-schedule-2026",
+    label: "NFL Uniform Schedule 2026: All 32 Teams",
+    detail: "What every NFL team wears this week, and every alternate left this season.",
+  },
+  nba: {
+    slug: "nba-uniform-schedule-2026-27",
+    label: "NBA Uniform Schedule 2026-27: All 30 Teams",
+    detail: "Both jerseys for every game tonight, and every team's next game.",
+  },
+  nhl: {
+    slug: "nhl-uniform-schedule-2026-27",
+    label: "NHL Uniform Schedule 2026-27: All 32 Teams",
+    detail: "Both sweaters for every game tonight, and this week's special nights.",
+  },
 };
 
 const DAY = 86_400_000;
@@ -308,6 +331,18 @@ export function buildTeamMoreLinks(
     });
   }
 
+  // 3c. Game-by-game archive (12/7): every game this season, the jersey each
+  // side wore and the final. Only for teams that have an archive page.
+  if ((me.league === "nba" || me.league === "nhl") && archiveTeams(me.league).some((t) => t.slug === team)) {
+    push({
+      kind: "archive",
+      eyebrow: "Full Season Archive",
+      label: `Every ${me.short} Game, Jersey By Jersey`,
+      detail: `Every game since opening night: the ${me.league === "nhl" ? "sweater" : "jersey"} they wore and the final score.`,
+      href: `${ARCHIVE_BASE[me.league]}/${team}`,
+    });
+  }
+
   // 4. Holiday-week hub the team plays in.
   const todayIso = isoEt(now);
   for (const hub of SEASONAL_HUBS) {
@@ -337,6 +372,12 @@ export function buildTeamMoreLinks(
       .filter((p) => /^college-football-week-\d+-uniforms-2026$/.test(p.slug) && p.date <= todayIso)
       .sort((a, b) => b.date.localeCompare(a.date))[0];
     if (week) push({ kind: "tracker", eyebrow: "Every Game", label: week.title, href: STORY(week.slug) });
+  }
+
+  // 6b. The league-wide uniform schedule hub.
+  const leagueHub = LEAGUE_SCHEDULE[me.league];
+  if (leagueHub && bySlug.has(leagueHub.slug)) {
+    push({ kind: "hub", eyebrow: "Every Team", label: leagueHub.label, detail: leagueHub.detail, href: STORY(leagueHub.slug) });
   }
 
   // 7. Fallback so every team gets at least three: all of this team's stories

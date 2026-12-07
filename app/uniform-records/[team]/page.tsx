@@ -8,6 +8,7 @@ import TeamMoreBlock from "@/components/TeamMoreBlock";
 import { ComboChips, RecordBadge, toneOf } from "@/components/UniformRecordBits";
 import { buildTeamMoreLinks } from "@/lib/teamMoreLinks";
 import { teamSlug } from "@/lib/teamLogos";
+import { ARCHIVE_BASE } from "@/lib/uniformArchive";
 import {
   allRecordTeamSlugs,
   recordTeamBySlug,
@@ -269,6 +270,8 @@ export default async function TeamUniformRecordsPage({ params }: { params: Promi
 
   const nba = isNba(t);
   const tracker = trackerOf(t);
+  // Game-by-game archive page (NBA and NHL only; every record team has one).
+  const archiveHref = t.league === "nba" || t.league === "nhl" ? `${ARCHIVE_BASE[t.league]}/${t.slug}` : null;
   const bestPants = nba ? undefined : pants.filter((p) => p.games >= 2).sort((a, b) => winPct(b) - winPct(a))[0];
   const overall = { w: t.w, l: t.l, t: t.t, otl: t.otl };
   const leagueWord = t.league === "nhl" ? "NHL" : t.league === "nba" ? "NBA" : "NFL";
@@ -397,6 +400,15 @@ export default async function TeamUniformRecordsPage({ params }: { params: Promi
             >
               {tracker.label} &rarr;
             </Link>
+            {archiveHref && (
+              <Link
+                prefetch={false}
+                href={archiveHref}
+                className="flex-1 min-w-[240px] text-center border-2 border-[#0025CC] text-[#0025CC] text-[17px] font-bold px-5 py-3.5 rounded-xl hover:bg-[#0025CC]/5"
+              >
+                Every Game, Jersey By Jersey &rarr;
+              </Link>
+            )}
           </nav>
 
           <section className="mt-12">
@@ -411,7 +423,7 @@ export default async function TeamUniformRecordsPage({ params }: { params: Promi
             </div>
           </section>
 
-          <TeamMoreBlock data={buildTeamMoreLinks(t.slug, { exclude: [`/uniform-records/${t.slug}`] })} />
+          <TeamMoreBlock data={buildTeamMoreLinks(t.slug, { exclude: [`/uniform-records/${t.slug}`, ...(archiveHref ? [archiveHref] : [])] })} />
         </div>
       </main>
       <Footer />

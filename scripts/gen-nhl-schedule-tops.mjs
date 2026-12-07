@@ -5,6 +5,7 @@
 //
 //   node scripts/gen-nhl-schedule-tops.mjs            write all 32 + the hub
 //   node scripts/gen-nhl-schedule-tops.mjs --dry      print the Bruins block, write nothing
+//   node scripts/gen-nhl-schedule-tops.mjs --hub-only write the hub only, not the 32 team posts
 //
 // NIGHTLY: this runs automatically at the end of scripts/gen-nhl-schedule-tables.mjs,
 // so `npm run nhl:daily` (tables -> tops -> tracker day sections) covers it. Order:
@@ -44,6 +45,8 @@ import fs from "node:fs";
 const NHL_HEADERS = { "User-Agent": "curl/8.7.1", Accept: "application/json" };
 
 const dry = process.argv.includes("--dry");
+// --hub-only: rebuild the NHL hub and leave the 32 team posts alone.
+const hubOnly = process.argv.includes("--hub-only");
 const LOGFILE = JSON.parse(fs.readFileSync("scripts/data/nhl-game-log-2026-27.json", "utf8"));
 const LOG = LOGFILE.games;
 const WORDS = JSON.parse(fs.readFileSync("scripts/data/nhl-sweater-words-2026-27.json", "utf8"));
@@ -273,7 +276,32 @@ function hub(all) {
   const outdoor = WORDS.outdoorGames.filter((o) => o.date >= TODAY).map((o) =>
     `- **${longDateYear(o.date)}, ${o.event}:** ${link(o.away)} at ${link(o.home)}, ${o.venue}. ${o.sweatersRevealed ? `Both sweaters are revealed${o.story ? `: [every detail](${o.story})` : ""}.` : "The sweaters have not been unveiled yet."}`);
 
+  // Tonight (or the next game day): every game with both sweaters, from the
+  // club schedules joined with the game log.
+  const allRows = Object.entries(all).flatMap(([tri, o]) => (o.rows ?? []).filter((r) => r.home).map((r) => ({ tri, ...r })));
+  const night = allRows.filter((r) => !r.final && r.date >= TODAY).map((r) => r.date).sort()[0];
+  const nightGames = night ? allRows.filter((r) => r.date === night).sort((a, b) => TEAMS[a.tri].name.localeCompare(TEAMS[b.tri].name)) : [];
+  const isTonight = night === TODAY;
+  const sideTxt = (sw, isHome, announced) => `${wornPhrase(sw, isHome).replace(/^the /, "")}${announced ? " (announced)" : ""}`;
+  const nightRows = nightGames.map((r) => {
+    const away = all[r.oppTri]?.rows?.find((x) => x.date === r.date && !x.home);
+    return `| ${link(r.oppTri)} at ${link(r.tri)} | ${away ? sideTxt(away.sw, false, away.announced) : "white road sweater"} | ${sideTxt(r.sw, true, r.announced)} |`;
+  });
+  const nightSpecials = nightGames.flatMap((r) => {
+    const away = all[r.oppTri]?.rows?.find((x) => x.date === r.date && !x.home);
+    return [away?.special ? `the ${TEAMS[r.oppTri].short} in ${wornPhrase(away.sw, false)}` : null, r.special ? `the ${TEAMS[r.tri].short} in ${wornPhrase(r.sw, true)}` : null].filter(Boolean);
+  });
+  const lst = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
+  const tonightBlock = night
+    ? `### ${isTonight ? `What NHL Teams Are Wearing Tonight (${longDate(night)})` : `What NHL Teams Wear Next: ${longDate(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\n"Announced" means the club has announced a special sweater for that game. Every other call is the league default, dark at home and white on the road, and every game is confirmed from game photos the morning after on the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).`
+    : "The 2026-27 regular season is complete.";
+  const answer = `**The 2026-27 NHL uniform schedule, in short:** NHL teams wear their dark sweater at home and white on the road unless a club announces a special night, such as a third jersey, a Hometown Remix sweater or an outdoor game. ${night ? `${isTonight ? "Tonight" : `On ${longDate(night)}`} there ${nightGames.length === 1 ? "is one game" : `are ${nightGames.length} games`}${nightSpecials.length ? `, and the special sweaters are ${lst(nightSpecials)}` : ", every club in its usual dark or white"}. ` : ""}Every team's sweater for every game is on its page below, updated the morning after each game day.`;
+
   const top = `<!-- nhl-hub-top:start -->
+${answer}
+
+${tonightBlock}
+
 Every NHL club's 2026-27 uniform schedule, in one place, updated ${longDateYear(TODAY)}. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed ${totalConfirmed} games so far, each from game photos.
 
 **Last game day, ${longDate(lastDate)}:** ${lastGames} game${lastGames === 1 ? "" : "s"} logged. ${lastSpecials.length ? `The special looks: ${lastSpecials.join("; ")}. Everyone else wore the usual dark at home and white on the road.` : "Every club wore its usual dark at home and white on the road."}
@@ -289,17 +317,39 @@ ${outdoor.join("\n")}
 Every new sweater, throwback and alternate announced so far is rounded up in [New NHL Jerseys 2026-27](/stories/new-nhl-jerseys-2026-27), and the [Hometown Remix guide](/stories/nhl-hometown-remix-2026-27) has every club's Remix dates.
 <!-- nhl-hub-top:end -->`;
 
-  const teamRows = Object.keys(TEAMS).map((tri) => ({ tri, ...all[tri] })).sort((a, b) => TEAMS[a.tri].name.localeCompare(TEAMS[b.tri].name)).map(({ tri, last, next }) => {
-    const bits = [];
-    if (last) bits.push(`Last: ${wornPhrase(last.sw, last.home).replace(/^the /, "")}`);
-    if (next) bits.push(`Next: ${shortDate(next.date)} ${next.home ? "vs" : "at"} ${TEAMS[next.oppTri]?.short ?? next.oppTri}`);
-    return `<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap;"><a href="/stories/${TEAMS[tri].post}" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">${TEAMS[tri].name}</a><span style="font-size: 12px; color: #8a919e;">${esc(bits.join(" · "))}</span></div>`;
+  // All 32 clubs as one table: home sweater, special nights on the calendar
+  // (worn or announced in the game log), last sweater, next game and its sweater.
+  let specTotal = 0, specLeft = 0;
+  const specBy = {};
+  const teamRows = Object.keys(TEAMS).filter((tri) => all[tri]).sort((a, b) => TEAMS[a].name.localeCompare(TEAMS[b].name)).map((tri) => {
+    const { last, next, rows = [] } = all[tri];
+    const spec = rows.filter((r) => r.special && (r.final ? r.confirmed : r.announced));
+    const left = spec.filter((r) => !r.final);
+    specTotal += spec.length; specLeft += left.length;
+    specBy[tri] = spec.length;
+    const lastTxt = last ? wornPhrase(last.sw, last.home).replace(/^the /, "") : "-";
+    const nextTxt = next ? `${shortDate(next.date)} ${next.home ? "vs" : "at"} ${TEAMS[next.oppTri]?.short ?? next.oppTri}: ${wornPhrase(next.sw, next.home).replace(/^the /, "")}${next.announced ? " (announced)" : ""}` : "Season complete";
+    return `| [${TEAMS[tri].name}](/stories/${TEAMS[tri].post}) | ${WORDS.teams[tri].home} | ${spec.length}${spec.length ? (left.length ? ` (${left.length} announced ahead)` : " (all worn)") : ""} | ${lastTxt} | ${nextTxt} |`;
   });
   const list = `<!-- nhl-hub-teams:start -->
-<div style="margin: 1.5em 0 2.5em; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;"><div style="background: #0038A8; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">All 32 clubs, updated ${shortDate(TODAY)}</div>
+Updated ${longDateYear(TODAY)}. **Special nights** counts every third jersey, Hometown Remix, throwback and outdoor game a club has worn so far (confirmed from game photos) or announced for later.
+
+| Team (Uniform Schedule) | Home Sweater | Special Nights | Last Game | Next Game: Sweater |
+|---|---|---|---|---|
 ${teamRows.join("\n")}
-</div>
 <!-- nhl-hub-teams:end -->`;
+
+  const weekCount = week.length;
+  const faq = [
+    [`What jersey are NHL teams wearing tonight?`, night ? `${isTonight ? "Tonight" : `The next game day is ${longDate(night)}, and`} ${nightGames.length === 1 ? "one game is" : `${nightGames.length} games are`} on the schedule${nightSpecials.length ? `, with special sweaters for ${lst(nightSpecials.map((x) => x.replace(/ in .*$/, "")))}` : ", every club in its usual dark at home or white on the road"}. Both sweaters for every game are in the table at the top of this page.` : "The 2026-27 regular season is complete."],
+    [`What special NHL jerseys are being worn this week?`, weekCount ? `Special sweaters are announced on ${weekCount} of the next seven days, listed by date at the top of this page, from Hometown Remix nights to third jerseys.` : "No special sweaters are announced for the next seven days."],
+    [`How many NHL special jersey nights have been worn or announced in 2026-27?`, `${specTotal} so far across the 32 clubs, ${specLeft} of them still to come. Each club's count is in the 32-team table on this page.`],
+    (() => {
+      const top = Math.max(...Object.values(specBy));
+      const who = Object.keys(specBy).filter((t) => specBy[t] === top).map((t) => `the ${TEAMS[t].name}`);
+      return [`Which NHL team has the most special sweater nights in 2026-27?`, `${lst(who).replace(/^t/, "T")}, with ${top} worn so far or announced for later. Every club's count is in the 32-team table on this page.`];
+    })(),
+  ].map(([q, a]) => `**${q}**\n\n${a}`).join("\n\n");
 
   let s = fs.readFileSync(HUB, "utf8");
   const before = s;
@@ -316,7 +366,9 @@ ${teamRows.join("\n")}
     const re = /<div style="margin: 1\.5em 0 2\.5em; border: 1px solid #e3e6ec;[^\n]*All 32 clubs<\/div>\n(?:<div style="padding: 11px 18px;[^\n]*\n)+<\/div>/;
     if (re.test(s)) s = s.replace(re, () => list); else warnings.push("hub: team list not matched");
   }
-  s = s.replace(/^excerpt: .*$/m, () => `excerpt: ${JSON.stringify("Every NHL team's 2026-27 uniform schedule in one place: what all 32 clubs wore last game, what they wear next, this week's special sweater nights and the full game-by-game log for each team.")}`);
+  if (s.includes("<!-- nhl-hub-faq:start -->")) s = s.replace(/<!-- nhl-hub-faq:start -->[\s\S]*?<!-- nhl-hub-faq:end -->/, () => `<!-- nhl-hub-faq:start -->\n${faq}\n\n<!-- nhl-hub-faq:end -->`);
+  else warnings.push("hub: nhl-hub-faq markers not found");
+  s = s.replace(/^excerpt: .*$/m, () => `excerpt: ${JSON.stringify(`The NHL jersey schedule and uniform schedule for 2026-27, updated ${shortDate(TODAY)}: what every NHL team is wearing tonight, all 32 teams' sweaters for every game and this week's special nights.`)}`);
   if (s !== before) {
     s = s.replace(/^updatedDate:\s*['"]?\d{4}-\d{2}-\d{2}['"]?\s*$/m, `updatedDate: "${TODAY}"`);
     if (!dry) fs.writeFileSync(HUB, s);
@@ -333,12 +385,13 @@ for (const tri of Object.keys(TEAMS)) {
   await new Promise((r) => setTimeout(r, 300)); // the NHL API 429s on bursts
   const rows = season(tri, await clubSchedule(tri));
   const out = teamTop(tri, rows);
-  all[tri] = out;
+  all[tri] = { ...out, rows };
   if (dry) { if (tri === "BOS") console.log(out.block + "\n\nTONIGHT: " + out.tonight + "\n\nLAST: " + out.lastAns + "\n\nBOTTOM: " + out.bottom); continue; }
   const path = `content/posts/${TEAMS[tri].post}.md`;
   if (!fs.existsSync(path)) { warnings.push(`${tri}: no post at ${path}`); continue; }
+  if (hubOnly) continue;
   if (applyTeam(path, tri, out)) { changed++; console.log(`✓ ${TEAMS[tri].short}`); } else console.log(`· ${TEAMS[tri].short}: unchanged`);
 }
 if (hub(all)) console.log(dry ? "hub would change" : "✓ hub"); else console.log("· hub: unchanged");
-console.log(`${changed}/32 team tops updated (updatedDate ${TODAY})`);
+console.log(hubOnly ? "team posts skipped (--hub-only)" : `${changed}/32 team tops updated (updatedDate ${TODAY})`);
 if (warnings.length) { console.error("\n=== NEEDS ATTENTION ==="); for (const w of warnings) console.error("  " + w); }

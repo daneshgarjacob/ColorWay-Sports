@@ -24,7 +24,12 @@
 // "... Icon Edition jersey for 2026-27: kelly green"), falling back to
 // lib/nbaTileColors.ts.
 //
-//   node scripts/gen-nba-uniform-counts.mjs [--date YYYY-MM-DD]
+//   node scripts/gen-nba-uniform-counts.mjs [--date YYYY-MM-DD] [--hub-only]
+//
+// The hub blocks: nba-hub-now (direct answer, tonight's games with both
+// jerseys, special jerseys this week, NBA Cup), nba-hub-teams (all 30 clubs:
+// most-scheduled home jersey, City/Classic/Specter nights, next game and
+// jersey) and nba-hub-faq (the FAQ answers that carry dates and numbers).
 //
 // --date sets "today" (default: today's date in US Eastern). Run it in the
 // nightly pass right after gen-nba-schedule-tables.mjs (see nba-worn-log.mjs).
@@ -142,6 +147,18 @@ const result = (r) => `a ${Math.max(r.mine, r.theirs)}-${Math.min(r.mine, r.thei
 function nowParagraph(tri, short, rows) {
   const last = rows.filter((r) => r.played).at(-1);
   const next = rows.find((r) => !r.played && r.d >= today);
+  // tonight: the first date from today on with a game not yet played
+  const jshort = (tri, call) => (call ? jersey(tri, call).replace(/^the /, "").replace(/ jersey(?= with|$)/, "") : "jersey call not posted yet");
+  const night = games.filter((g) => g.d >= today && !WORN[`${g.d} ${g.a}@${g.h}`]?.score).map((g) => g.d).sort()[0];
+  const nightGames = night ? games.filter((g) => g.d === night).sort((x, y) => x.h.localeCompare(y.h)) : [];
+  const isTonight = night === today;
+  const nightRows = nightGames.map((g) => `| ${link(g.a)} at ${link(g.h)}${isQF(g) ? " (NBA Cup)" : ""} | ${jshort(g.a, ANN[g.a]?.games?.[g.d])} | ${jshort(g.h, ANN[g.h]?.games?.[g.d])} |`);
+  const nightBlock = night
+    ? `### ${isTonight ? `What NBA Teams Are Wearing Tonight (${dayFmt(night)})` : `What NBA Teams Wear Next: ${dayFmt(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\nEvery jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).`
+    : "The 2026-27 regular season is complete.";
+  const nightSpecial = nightGames.flatMap((g) => [[g.a, g.h, false], [g.h, g.a, true]]).filter(([tri]) => { const c = ANN[tri]?.games?.[night]; return c && !BASIC.has(c); });
+  const answer = `**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. ${night ? `${isTonight ? "Tonight" : `On ${dayFmt(night)}`} there ${nightGames.length === 1 ? "is one game" : `are ${num(nightGames.length)} games`}${nightSpecial.length ? `, and the special jerseys are ${list(nightSpecial.map(([tri, o, home]) => `the ${NAME[tri]} in ${jersey(tri, ANN[tri].games[night])} ${home ? "against" : "at"} the ${NAME[o]}`))}` : ", all in Association, Icon or Statement jerseys"}. ` : ""}Every team's jersey for every game is on its page below, updated the morning after each game.`;
+
   let p = `**Updated ${dayFmt(today)}.** `;
   if (last) {
     const when = `${result(last)} on ${dayFmt(last.d)}`;
@@ -163,8 +180,10 @@ function nowParagraph(tri, short, rows) {
   return p;
 }
 
+// --hub-only rewrites the NBA hub and leaves the 30 team posts alone.
+const hubOnly = process.argv.includes("--hub-only");
 let done = 0;
-for (const [slug, tri] of Object.entries(TEAMS)) {
+for (const [slug, tri] of Object.entries(hubOnly ? {} : TEAMS)) {
   const path = `content/posts/${slug}-uniform-schedule-2026-27.md`;
   const ann = ANN[tri];
   const rows = teamGames(tri);
@@ -364,6 +383,18 @@ The big number is how many games each jersey is scheduled for this season; the l
   const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
   const weekEnd = addDays(today, 7);
 
+  // tonight: the first date from today on with a game not yet played
+  const jshort = (tri, call) => (call ? jersey(tri, call).replace(/^the /, "").replace(/ jersey(?= with|$)/, "") : "jersey call not posted yet");
+  const night = games.filter((g) => g.d >= today && !WORN[`${g.d} ${g.a}@${g.h}`]?.score).map((g) => g.d).sort()[0];
+  const nightGames = night ? games.filter((g) => g.d === night).sort((x, y) => x.h.localeCompare(y.h)) : [];
+  const isTonight = night === today;
+  const nightRows = nightGames.map((g) => `| ${link(g.a)} at ${link(g.h)}${isQF(g) ? " (NBA Cup)" : ""} | ${jshort(g.a, ANN[g.a]?.games?.[g.d])} | ${jshort(g.h, ANN[g.h]?.games?.[g.d])} |`);
+  const nightBlock = night
+    ? `### ${isTonight ? `What NBA Teams Are Wearing Tonight (${dayFmt(night)})` : `What NBA Teams Wear Next: ${dayFmt(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\nEvery jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).`
+    : "The 2026-27 regular season is complete.";
+  const nightSpecial = nightGames.flatMap((g) => [[g.a, g.h, false], [g.h, g.a, true]]).filter(([tri]) => { const c = ANN[tri]?.games?.[night]; return c && !BASIC.has(c); });
+  const answer = `**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. ${night ? `${isTonight ? "Tonight" : `On ${dayFmt(night)}`} there ${nightGames.length === 1 ? "is one game" : `are ${num(nightGames.length)} games`}${nightSpecial.length ? `, and the special jerseys are ${list(nightSpecial.map(([tri, o, home]) => `the ${NAME[tri]} in ${jersey(tri, ANN[tri].games[night])} ${home ? "against" : "at"} the ${NAME[o]}`))}` : ", all in Association, Icon or Statement jerseys"}. ` : ""}Every team's jersey for every game is on its page below, updated the morning after each game.`;
+
   let p = `**Updated ${dayFmt(today)}.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after.`;
   if (lastNight) p += ` The latest night logged is ${dayFmt(lastNight)}: ${num(lastGames.length)} ${lastGames.length === 1 ? "game" : "games"}, ${lastConfirmed === lastGames.length ? "every jersey confirmed from the game photos" : `${num(lastConfirmed)} confirmed from the game photos so far`}, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).`;
 
@@ -386,7 +417,7 @@ The big number is how many games each jersey is scheduled for this season; the l
   };
   const cup = `**NBA Cup:** group play ended ${dayFmt(CUP.groupPlayEnded)}. The quarterfinals are at the higher seed's arena, with jerseys from the league's posted calls:\n\n${qf.map((g) => `- ${qfLine(g)}`).join("\n")}\n\nThe semifinals are ${CUP.semifinals}, and the championship is ${CUP.championship}; it does not count in the standings. The other 22 clubs got two more regular-season games each, on ${list(CUP.nonKnockoutGames.map(fmt))}; those jersey calls are on each club page as soon as they are posted.`;
 
-  const hubNow = `<!-- nba-hub-now:start -->\n${p}\n\n${week}\n\n${cup}\n<!-- nba-hub-now:end -->`;
+  const hubNow = `<!-- nba-hub-now:start -->\n${answer}\n\n${nightBlock}\n\n${p}\n\n${week}\n\n${cup}\n<!-- nba-hub-now:end -->`;
   if (s.includes("<!-- nba-hub-now:start -->")) {
     s = s.replace(/<!-- nba-hub-now:start -->[\s\S]*?<!-- nba-hub-now:end -->/, hubNow);
   } else {
@@ -411,9 +442,45 @@ The big number is how many games each jersey is scheduled for this season; the l
   });
   s = s.replace(/white-space: nowrap;">Next:/g, 'white-space: normal; text-align: right;">Next:');
 
+  // all 30 clubs: one table row each
+  const FULL = {
+    ATL: "Atlanta Hawks", BOS: "Boston Celtics", BKN: "Brooklyn Nets", CHA: "Charlotte Hornets", CHI: "Chicago Bulls",
+    CLE: "Cleveland Cavaliers", DAL: "Dallas Mavericks", DEN: "Denver Nuggets", DET: "Detroit Pistons", GSW: "Golden State Warriors",
+    HOU: "Houston Rockets", IND: "Indiana Pacers", LAC: "LA Clippers", LAL: "Los Angeles Lakers", MEM: "Memphis Grizzlies",
+    MIA: "Miami Heat", MIL: "Milwaukee Bucks", MIN: "Minnesota Timberwolves", NOP: "New Orleans Pelicans", NYK: "New York Knicks",
+    OKC: "Oklahoma City Thunder", ORL: "Orlando Magic", PHI: "Philadelphia 76ers", PHX: "Phoenix Suns", POR: "Portland Trail Blazers",
+    SAC: "Sacramento Kings", SAS: "San Antonio Spurs", TOR: "Toronto Raptors", UTA: "Utah Jazz", WAS: "Washington Wizards",
+  };
+  const SPECIAL = new Set(["City Edition", "Classic Edition", "Specter Edition", "Vice City Edition"]);
+  let specTotal = 0, specLeft = 0;
+  const rows30 = Object.entries(TEAMS).sort((x, y) => FULL[x[1]].localeCompare(FULL[y[1]])).map(([slug, tri]) => {
+    const tg = teamGames(tri);
+    const homeTally = {};
+    for (const r of tg.filter((r) => r.home && r.sched)) homeTally[r.sched] = (homeTally[r.sched] || 0) + 1;
+    const top = Object.entries(homeTally).sort((x, y) => y[1] - x[1] || ORDER.indexOf(x[0]) - ORDER.indexOf(y[0]))[0];
+    const spec = tg.filter((r) => r.sched && SPECIAL.has(r.sched));
+    const left = spec.filter((r) => !r.played && r.d >= today);
+    specTotal += spec.length; specLeft += left.length;
+    const nx = tg.find((r) => !r.played && r.d >= today);
+    const next = nx ? `${fmt(nx.d).replace(/^(\w{3})\w*/, "$1")} ${nx.home ? "vs" : "at"} ${nx.opp}: ${jshort(tri, nx.sched)}` : "Season complete";
+    return `| [${FULL[tri]}](${page(tri)}) | ${top ? `${jshort(tri, top[0])} (${top[1]} of ${tg.filter((r) => r.home).length})` : "-"} | ${spec.length}${spec.length ? (left.length ? ` (${left.length} left)` : " (all played)") : ""} | ${next} |`;
+  });
+  const teamsBlock = `<!-- nba-hub-teams:start -->\n| Team (Uniform Schedule) | Most-Scheduled Home Jersey | City, Classic & Specter Games | Next Game: Jersey |\n|---|---|---|---|\n${rows30.join("\n")}\n<!-- nba-hub-teams:end -->`;
+  if (s.includes("<!-- nba-hub-teams:start -->")) s = s.replace(/<!-- nba-hub-teams:start -->[\s\S]*?<!-- nba-hub-teams:end -->/, () => teamsBlock);
+  else { console.error("✗ hub: nba-hub-teams markers not found"); process.exitCode = 1; }
+
+  const weekSpecials = spec.length;
+  const faq = [
+    [`What jersey are NBA teams wearing tonight?`, night ? `${isTonight ? "Tonight" : `The next game day is ${dayFmt(night)}, and`} ${nightGames.length === 1 ? "one game is" : `${num(nightGames.length)} games are`} on the schedule${nightSpecial.length ? `, with special jerseys for ${list(nightSpecial.map(([tri]) => `the ${NAME[tri]}`))}` : ", every club in its Association, Icon or Statement Edition"}. Both jerseys for every game are in the table at the top of this page, from the NBA's official uniform schedule.` : "The 2026-27 regular season is complete."],
+    [`What special NBA jerseys are being worn this week?`, weekSpecials ? `${cap(num(weekSpecials))} special-jersey ${weekSpecials === 1 ? "night is" : "nights are"} scheduled from ${fmt(today)} to ${fmt(weekEnd)}, listed by date at the top of this page.` : `None from ${fmt(today)} to ${fmt(weekEnd)}: every game is an Association, Icon or Statement night.`],
+    [`How many City Edition, Classic and Specter games are left this NBA season?`, `${specLeft} of the ${specTotal} City, Classic and Specter Edition team-games on the 2026-27 schedule are still to be played. Each club's count is in the 30-team table on this page.`],
+  ].map(([q, a]) => `**${q}**\n\n${a}`).join("\n\n");
+  if (s.includes("<!-- nba-hub-faq:start -->")) s = s.replace(/<!-- nba-hub-faq:start -->[\s\S]*?<!-- nba-hub-faq:end -->/, () => `<!-- nba-hub-faq:start -->\n${faq}\n\n<!-- nba-hub-faq:end -->`);
+  else { console.error("✗ hub: nba-hub-faq markers not found"); process.exitCode = 1; }
+
   // stale preseason lines
   s = s.replace("Every club page carries the full closet and the scheduled jersey for all 80 dated games,", "Every club page carries the full closet and the scheduled jersey for every game,");
-  s = s.replace(/^excerpt: .*$/m, `excerpt: "The NBA jersey schedule for 2026-27, updated ${fmt(today)}: every team's uniform for every game, what each club wore last game and wears next, the special jerseys this week and the NBA Cup knockout games."`);
+  s = s.replace(/^excerpt: .*$/m, `excerpt: "The NBA uniform schedule and jersey schedule for 2026-27, updated ${fmt(today)}: what every NBA team is wearing tonight, all 30 teams' jerseys for every game, the special jerseys this week and the NBA Cup."`);
   s = s.replace("30 clubs, one format, updated all season. Start with your team above.", "30 clubs, one format, updated the morning after every game. Start with your team above.");
 
   if (s !== orig) {

@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { buildWinterIndex } from "@/lib/winterTrackerIndex";
+import { ARCHIVE_BASE } from "@/lib/uniformArchive";
 import { slotAfterGroup } from "@/components/MvSlot";
 
 // The /nba-tracker hub: all 30 teams by division with how many games each has
@@ -101,6 +102,21 @@ export default function NbaTrackerHub() {
               </span>
               <span className="block text-[17px] font-extrabold leading-tight mt-0.5">
                 What every NBA team wore last night
+              </span>
+            </span>
+            <span className="text-[20px] font-bold">&rarr;</span>
+          </Link>
+          <Link
+            prefetch={false}
+            href={ARCHIVE_BASE.nba}
+            className="mt-3 flex items-center justify-between gap-4 rounded-2xl border-2 border-[#0025CC] bg-white text-[#0025CC] px-5 py-4 hover:bg-[#0025CC]/5 transition-colors"
+          >
+            <span>
+              <span className="block text-[11px] font-extrabold uppercase tracking-[0.16em] text-[#0025CC]/70">
+                Full Season Archive
+              </span>
+              <span className="block text-[17px] font-extrabold leading-tight mt-0.5">
+                Every NBA game since opening night, with the jersey each team wore and the final
               </span>
             </span>
             <span className="text-[20px] font-bold">&rarr;</span>

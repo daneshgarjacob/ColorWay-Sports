@@ -1,9 +1,9 @@
 ---
-title: "NBA Jersey Schedule 2026-27: Every Team's Uniform, Every Game"
+title: "NBA Uniform Schedule 2026-27: Every Team's Jersey Tonight And All Season"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-07"
-excerpt: "The NBA jersey schedule for 2026-27, updated December 7: every team's uniform for every game, what each club wore last game and wears next, the special jerseys this week and the NBA Cup knockout games."
+excerpt: "The NBA uniform schedule and jersey schedule for 2026-27, updated December 7: what every NBA team is wearing tonight, all 30 teams' jerseys for every game, the special jerseys this week and the NBA Cup."
 gradient: "linear-gradient(135deg, #C8102E 0%, #14284b 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -12,9 +12,20 @@ league: "nba"
 teams: []
 ---
 
-Every NBA club's 2026-27 uniform schedule, in one place.
-
 <!-- nba-hub-now:start -->
+**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. Tonight there are four games, all in Association, Icon or Statement jerseys. Every team's jersey for every game is on its page below, updated the morning after each game.
+
+### What NBA Teams Are Wearing Tonight (Monday, December 7)
+
+| Game | Road Team Wears | Home Team Wears |
+|---|---|---|
+| [Nets](/stories/nets-uniform-schedule-2026-27) at [Bulls](/stories/bulls-uniform-schedule-2026-27) | black Statement Edition with NETS | white Association Edition |
+| [Heat](/stories/miami-heat-uniform-schedule-2026-27) at [Pacers](/stories/pacers-uniform-schedule-2026-27) | black Icon Edition | gold pinstriped Statement Edition |
+| [Warriors](/stories/warriors-uniform-schedule-2026-27) at [Pelicans](/stories/pelicans-uniform-schedule-2026-27) | royal blue Icon Edition | red Crescent City Statement Edition |
+| [Hornets](/stories/hornets-uniform-schedule-2026-27) at [Raptors](/stories/raptors-uniform-schedule-2026-27) | white Association Edition with teal pinstripes | red Icon Edition |
+
+Every jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).
+
 **Updated Monday, December 7.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after. The latest night logged is Sunday, December 6: seven games, every jersey confirmed from the game photos, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).
 
 **Special jerseys this week (December 7 to December 14):**
@@ -51,60 +62,91 @@ The full jersey schedule for all 30 clubs came out October 19, the day before op
 
 **Update, September 28, 2026:** the Brooklyn Nets went further and tagged all 80 games with a jersey on their own schedule page: 22 Association, 17 Statement, 16 Classic, 14 Icon and 11 City, with the Classic throwback on Opening Night. Every date is in the [Nets uniform schedule](/stories/nets-uniform-schedule-2026-27). The Milwaukee Bucks did the same in their schedule data: 29 Association, 21 Icon, 19 Statement and 11 City, all in the [Bucks uniform schedule](/stories/bucks-uniform-schedule-2026-27).
 
-## Every NBA Team's 2026-27 Uniform Schedule
+## The 2026-27 NBA Jersey Schedule For All 30 Teams
 
-<div style="margin: 1.5em 0 2.5em; border: 1px solid #e3e6ec; border-radius: 12px; overflow: hidden; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;"><div style="background: #C8102E; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">All 30 clubs</div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/hawks-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Atlanta Hawks</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 12 at Trail Blazers, black Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/celtics-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Boston Celtics</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 13 at Nets, kelly green Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/nets-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Brooklyn Nets</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 at Bulls, black Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/hornets-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Charlotte Hornets</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 at Raptors, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/bulls-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Chicago Bulls</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 vs Nets, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/cavaliers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Cleveland Cavaliers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Heat, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/mavericks-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Dallas Mavericks</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 14 vs Bucks, royal blue Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/nuggets-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Denver Nuggets</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Warriors, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/pistons-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Detroit Pistons</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 13 at Pacers, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/warriors-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Golden State Warriors</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 at Pelicans, royal blue Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/rockets-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Houston Rockets</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Clippers, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/pacers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Indiana Pacers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 vs Heat, gold pinstriped Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/clippers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">LA Clippers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Rockets, royal blue Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/lakers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Los Angeles Lakers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Jazz, purple Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/grizzlies-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Memphis Grizzlies</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 12 vs Bucks, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/miami-heat-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Miami Heat</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 at Pacers, black Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/bucks-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Milwaukee Bucks</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Raptors, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/timberwolves-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Minnesota Timberwolves</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Kings, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/pelicans-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">New Orleans Pelicans</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 vs Warriors, red Crescent City Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/knicks-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">New York Knicks</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Hornets, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/oklahoma-city-thunder-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Oklahoma City Thunder</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Suns, blue Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/orlando-magic-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Orlando Magic</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Bulls, black pinstriped Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/76ers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Philadelphia 76ers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 12 vs Magic, black Specter</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/suns-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Phoenix Suns</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Thunder, black Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/trail-blazers-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Portland Trail Blazers</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 12 vs Hawks, red Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/sacramento-kings-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Sacramento Kings</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Timberwolves, black Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/spurs-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">San Antonio Spurs</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 13 vs Clippers, silver Statement</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/raptors-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Toronto Raptors</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 7 vs Hornets, red Icon</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/utah-jazz-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Utah Jazz</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 at Lakers, white Association</span></div>
-<div style="padding: 11px 18px; border-top: 1px solid #eef0f4; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;"><a href="/stories/wizards-uniform-schedule-2026-27" style="font-weight: 700; font-size: 15px; color: #2f6bed; text-decoration: none;">Washington Wizards</a><span style="font-size: 12px; color: #2f6bed; font-weight: 700; white-space: normal; text-align: right;">Next: Dec 10 vs Pacers, red Icon</span></div>
-</div>
+Every club's page has its full closet, the jersey call for every game and what was actually worn in each game played. **Most-scheduled home jersey** is the call the NBA's schedule gives that team most often at home, the middle column counts its City, Classic and Specter Edition nights, and the last column is its next game.
+
+<!-- nba-hub-teams:start -->
+| Team (Uniform Schedule) | Most-Scheduled Home Jersey | City, Classic & Specter Games | Next Game: Jersey |
+|---|---|---|---|
+| [Atlanta Hawks](/stories/hawks-uniform-schedule-2026-27) | white Association Edition (12 of 41) | 11 (10 left) | Dec 12 at Trail Blazers: black Statement Edition |
+| [Boston Celtics](/stories/celtics-uniform-schedule-2026-27) | white Association Edition (15 of 40) | 14 (13 left) | Dec 13 at Nets: kelly green Icon Edition |
+| [Brooklyn Nets](/stories/nets-uniform-schedule-2026-27) | black Statement Edition with NETS (10 of 41) | 28 (22 left) | Dec 7 at Bulls: black Statement Edition with NETS |
+| [Charlotte Hornets](/stories/hornets-uniform-schedule-2026-27) | teal pinstriped Icon Edition (16 of 41) | 10 (10 left) | Dec 7 at Raptors: white Association Edition with teal pinstripes |
+| [Chicago Bulls](/stories/bulls-uniform-schedule-2026-27) | white Association Edition (23 of 41) | 6 (6 left) | Dec 7 vs Nets: white Association Edition |
+| [Cleveland Cavaliers](/stories/cavaliers-uniform-schedule-2026-27) | white Association Edition (14 of 41) | 7 (7 left) | Dec 10 at Heat: white Association Edition |
+| [Dallas Mavericks](/stories/mavericks-uniform-schedule-2026-27) | navy Statement Edition with MAVS (15 of 41) | 6 (6 left) | Dec 14 vs Bucks: royal blue Icon Edition |
+| [Denver Nuggets](/stories/nuggets-uniform-schedule-2026-27) | navy Icon Edition (12 of 41) | 19 (19 left) | Dec 10 at Warriors: white Association Edition |
+| [Detroit Pistons](/stories/pistons-uniform-schedule-2026-27) | royal blue Icon Edition (11 of 41) | 17 (16 left) | Dec 13 at Pacers: white Association Edition |
+| [Golden State Warriors](/stories/warriors-uniform-schedule-2026-27) | white Association Edition (12 of 41) | 14 (12 left) | Dec 7 at Pelicans: royal blue Icon Edition |
+| [Houston Rockets](/stories/rockets-uniform-schedule-2026-27) | red Icon Edition (21 of 41) | 3 (3 left) | Dec 10 at Clippers: white Association Edition |
+| [Indiana Pacers](/stories/pacers-uniform-schedule-2026-27) | gold pinstriped Statement Edition (18 of 41) | 26 (20 left) | Dec 7 vs Heat: gold pinstriped Statement Edition |
+| [LA Clippers](/stories/clippers-uniform-schedule-2026-27) | royal blue Icon Edition (16 of 41) | 5 (5 left) | Dec 10 vs Rockets: royal blue Icon Edition |
+| [Los Angeles Lakers](/stories/lakers-uniform-schedule-2026-27) | purple Statement Edition (14 of 41) | 15 (15 left) | Dec 10 vs Jazz: purple Statement Edition |
+| [Memphis Grizzlies](/stories/grizzlies-uniform-schedule-2026-27) | white Association Edition (11 of 40) | 14 (14 left) | Dec 12 vs Bucks: white Association Edition |
+| [Miami Heat](/stories/miami-heat-uniform-schedule-2026-27) | black Icon Edition (12 of 41) | 19 (18 left) | Dec 7 at Pacers: black Icon Edition |
+| [Milwaukee Bucks](/stories/bucks-uniform-schedule-2026-27) | white Association Edition (12 of 41) | 11 (11 left) | Dec 10 vs Raptors: white Association Edition |
+| [Minnesota Timberwolves](/stories/timberwolves-uniform-schedule-2026-27) | black Statement Edition (17 of 41) | 11 (11 left) | Dec 10 at Kings: white Association Edition |
+| [New Orleans Pelicans](/stories/pelicans-uniform-schedule-2026-27) | red Crescent City Statement Edition (12 of 41) | 9 (9 left) | Dec 7 vs Warriors: red Crescent City Statement Edition |
+| [New York Knicks](/stories/knicks-uniform-schedule-2026-27) | white Association Edition (17 of 41) | 14 (13 left) | Dec 10 at Hornets: white Association Edition |
+| [Oklahoma City Thunder](/stories/oklahoma-city-thunder-uniform-schedule-2026-27) | blue Icon Edition (16 of 41) | 5 (5 left) | Dec 10 at Suns: blue Icon Edition |
+| [Orlando Magic](/stories/orlando-magic-uniform-schedule-2026-27) | blue pinstriped Icon Edition (13 of 41) | 10 (10 left) | Dec 10 vs Bulls: black pinstriped Statement Edition |
+| [Philadelphia 76ers](/stories/76ers-uniform-schedule-2026-27) | royal blue Icon Edition (21 of 40) | 13 (12 left) | Dec 12 vs Magic: black Specter Edition with red stars |
+| [Phoenix Suns](/stories/suns-uniform-schedule-2026-27) | purple Icon Edition (15 of 41) | 11 (11 left) | Dec 10 vs Thunder: black Statement Edition with PHOENIX |
+| [Portland Trail Blazers](/stories/trail-blazers-uniform-schedule-2026-27) | white Association Edition (14 of 41) | 9 (9 left) | Dec 12 vs Hawks: red Statement Edition |
+| [Sacramento Kings](/stories/sacramento-kings-uniform-schedule-2026-27) | black Icon Edition (15 of 41) | 13 (11 left) | Dec 10 vs Timberwolves: black Icon Edition |
+| [San Antonio Spurs](/stories/spurs-uniform-schedule-2026-27) | black Icon Edition (12 of 40) | 20 (19 left) | Dec 13 vs Clippers: silver Statement Edition with SAN ANTONIO |
+| [Toronto Raptors](/stories/raptors-uniform-schedule-2026-27) | red Icon Edition (20 of 41) | 4 (4 left) | Dec 7 vs Hornets: red Icon Edition |
+| [Utah Jazz](/stories/utah-jazz-uniform-schedule-2026-27) | white Association Edition with purple mountains (13 of 41) | 5 (5 left) | Dec 10 at Lakers: white Association Edition with purple mountains |
+| [Washington Wizards](/stories/wizards-uniform-schedule-2026-27) | navy Statement Edition with the District (19 of 41) | 15 (15 left) | Dec 10 vs Pacers: red Icon Edition |
+<!-- nba-hub-teams:end -->
 
 ## How These Pages Work
 
 Every club page carries the full closet and the scheduled jersey for every game, from the NBA's official uniform schedule and the clubs' own announcements. Nothing on a club page is a guess, and once a game is played we flip the row to what was actually worn, the morning after. The [daily uniform tracker](/stories/nba-uniform-tracker-2026-27) collects every game from the night before in one place, and each team's [uniform calendar](/nba-tracker) shows its whole season at a glance.
 
-It is the same format we run for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026), which are the two most-read things on this site.
+It is the same format as our [NFL Uniform Schedule](/stories/nfl-uniform-schedule-2026), our [NHL Uniform Schedule](/stories/nhl-uniform-schedule-2026-27) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## Frequently Asked Questions
 
-**Where can I find an NBA team's uniform schedule for 2026-27?**
+<!-- nba-hub-faq:start -->
+**What jersey are NBA teams wearing tonight?**
 
-Every club has its own page, linked above. Each one lists the full closet for the season and the game-by-game record as it fills in.
+Tonight four games are on the schedule, every club in its Association, Icon or Statement Edition. Both jerseys for every game are in the table at the top of this page, from the NBA's official uniform schedule.
+
+**What special NBA jerseys are being worn this week?**
+
+Five special-jersey nights are scheduled from December 7 to December 14, listed by date at the top of this page.
+
+**How many City Edition, Classic and Specter games are left this NBA season?**
+
+341 of the 364 City, Classic and Specter Edition team-games on the 2026-27 schedule are still to be played. Each club's count is in the 30-team table on this page.
+
+<!-- nba-hub-faq:end -->
+
+**Where can I find the NBA uniform schedule for 2026-27?**
+
+Right here. Every club has its own page, linked in the table above, with the jersey call for every game from the NBA's official uniform schedule and what was actually worn in every game played.
+
+**Does the NBA publish a jersey schedule?**
+
+Yes. The league released the full 2026-27 uniform schedule for all 30 clubs on October 19, the day before opening night, with a jersey call for every game. Teams do not always follow it, so we check every game against the game photos.
 
 **How many uniforms does an NBA team have?**
 
-Four in a normal season: Association, Icon, Statement and City Edition, plus a Classic Edition in the years a club runs one.
+Four in a normal season: Association, Icon, Statement and City Edition, plus a Classic Edition in the years a club runs one. The eight oldest franchises also have the new Specter Edition in 2026-27.
+
+**What are the Association, Icon, Statement and City Editions?**
+
+The Association Edition is the white jersey, the Icon Edition is the team's main color, the Statement Edition is a second color alternate, and the City Edition is a one-season design built around the team's city. Every club's four are pictured on its page.
+
+**Do NBA home teams still wear white?**
+
+Not by rule anymore. The home team picks its jersey and the visitor wears one that contrasts, so a home team can wear its color and a road team can wear white. The Knicks wear white 40 times this season, 24 of them on the road.
 
 **When are the 2026-27 NBA uniforms announced?**
 
-The City Edition collection was revealed league-wide on September 15, 2026, and the full game-by-game uniform schedule for all 30 clubs was out by October 19, the day before opening night. Every date is on the club pages above.
+The City Edition collection was revealed league-wide on September 15, 2026, and the full game-by-game uniform schedule for all 30 clubs was out by October 19. Every date is on the club pages above.
 
 **Which NBA team wears white the most in 2026-27?**
 
@@ -113,6 +155,14 @@ The New York Knicks, 40 Association Edition games, 16 at home and 24 on the road
 **How many City Edition games are there in the 2026-27 NBA season?**
 
 293 team-games across all 30 clubs. The Heat wear theirs the most, 18 times, and 33 games are City Edition against City Edition.
+
+**What is the NBA Specter Edition?**
+
+Nike's new fifth uniform for 2026-27: dark, neon-streaked designs for the NBA's eight oldest franchises, worn three nights each, 24 team-games in all. Every design is in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27).
+
+**Where can I see what NBA teams wore last night?**
+
+On the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27), which logs both jerseys from every game the morning after, confirmed from game photos, with a grade for each matchup. Each team's [uniform calendar](/nba-tracker) shows its whole season.
 
 ## The Bottom Line
 

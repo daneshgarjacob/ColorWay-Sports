@@ -229,10 +229,10 @@ const navLinks = [
 // per-team calendar hub (/nfl-tracker, /mlb-tracker, /nhl-tracker, /nba-tracker); the NFL hub
 // links on to the uniform schedule post.
 const trackerLinks = [
-  { league: "NFL", logo: "/logos/leagues/nfl.png", href: "/stories/nfl-uniform-tracker-2026", calendar: { label: "Calendars", href: "/nfl-tracker" } },
-  { league: "MLB", logo: "/logos/leagues/mlb.png", href: "/stories/mlb-uniform-tracker-2026", calendar: { label: "Calendars", href: "/mlb-tracker" } },
-  { league: "NHL", logo: "/logos/leagues/nhl.png", href: "/stories/nhl-uniform-tracker-2026-27", calendar: { label: "Calendars", href: "/nhl-tracker" } },
-  { league: "NBA", logo: "/logos/leagues/nba.png", href: "/stories/nba-uniform-tracker-2026-27", calendar: { label: "Calendars", href: "/nba-tracker" } },
+  { league: "NFL", logo: "/logos/leagues/nfl.png", href: "/stories/nfl-uniform-tracker-2026", calendar: { label: "Calendars", href: "/nfl-tracker" }, schedule: "/stories/nfl-uniform-schedule-2026" },
+  { league: "MLB", logo: "/logos/leagues/mlb.png", href: "/stories/mlb-uniform-tracker-2026", calendar: { label: "Calendars", href: "/mlb-tracker" }, schedule: "/stories/mlb-uniform-schedule-2026" },
+  { league: "NHL", logo: "/logos/leagues/nhl.png", href: "/stories/nhl-uniform-tracker-2026-27", calendar: { label: "Calendars", href: "/nhl-tracker" }, schedule: "/stories/nhl-uniform-schedule-2026-27" },
+  { league: "NBA", logo: "/logos/leagues/nba.png", href: "/stories/nba-uniform-tracker-2026-27", calendar: { label: "Calendars", href: "/nba-tracker" }, schedule: "/stories/nba-uniform-schedule-2026-27" },
 ];
 
 type SearchIndex = {
@@ -648,6 +648,13 @@ export default function Header() {
                               <Link prefetch={false} href={t.calendar.href} className="pr-4 pl-1 py-2.5 text-[12px] font-semibold text-steel hover:text-[#0025CC] transition-colors" onClick={() => setOpenDropdown(null)}>{t.calendar.label}</Link>
                             </div>
                           ))}
+                          {/* League uniform schedule hub (12/7): every team's uniform this week and all season. */}
+                          {trackerLinks.filter((t) => t.league === league.label).map((t) => (
+                            <Link prefetch={false} key={t.schedule} href={t.schedule} className="flex items-center gap-2 px-4 py-2.5 text-[13px] font-bold text-[#0b0b0f] whitespace-nowrap border-b border-border hover:text-[#0025CC] hover:bg-[#0025CC]/[0.05] transition-colors" onClick={() => setOpenDropdown(null)}>
+                              <span className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
+                              {t.league} Uniform Schedule
+                            </Link>
+                          ))}
 
                           {/* Divisions / conferences (11/19): each opens its page; "All Teams" opens the league page. */}
                           {(() => {
@@ -870,6 +877,16 @@ export default function Header() {
                             {t.calendar.label}
                           </Link>
                         </div>
+                      ))}
+                      {trackerLinks.filter((t) => t.league === league.label).map((t) => (
+                        <Link prefetch={false}
+                          key={t.schedule}
+                          href={t.schedule}
+                          className="text-[15px] font-bold text-black hover:text-orange transition-colors py-1.5"
+                          onClick={() => { setMobileOpen(false); setMobileLeague(null); }}
+                        >
+                          {t.league} Uniform Schedule
+                        </Link>
                       ))}
                       <Link prefetch={false}
                         href={league.storiesLink.href}

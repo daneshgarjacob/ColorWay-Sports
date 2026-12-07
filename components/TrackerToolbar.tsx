@@ -62,7 +62,7 @@ const TRACKERS: Record<string, TrackerConfig> = {
         .sort(byName),
     hub: { href: "/nfl-tracker", label: "All 32 calendars" },
     // The schedule post is still the right place for the league-wide week grid.
-    also: { href: "/stories/nfl-uniform-schedule-2026", label: "2026 schedule guide" },
+    also: { href: "/stories/nfl-uniform-schedule-2026", label: "NFL Uniform Schedule" },
   },
   "mlb-uniform-tracker-2026": {
     league: "MLB",
@@ -84,6 +84,7 @@ const TRACKERS: Record<string, TrackerConfig> = {
         .map((t) => ({ href: `/nhl-tracker/${t.key}`, name: t.nickname, logo: t.logo }))
         .sort(byName),
     hub: { href: "/nhl-tracker", label: "All 32 calendars" },
+    also: { href: "/stories/nhl-uniform-schedule-2026-27", label: "NHL Uniform Schedule" },
   },
 };
 
