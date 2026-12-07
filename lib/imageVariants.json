@@ -332,6 +332,19 @@
    ]
   ]
  },
+ "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.jpg": {
+  "w": 1200,
+  "v": [
+   [
+    400,
+    "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.w400.webp"
+   ],
+   [
+    800,
+    "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.w800.webp"
+   ]
+  ]
+ },
  "/images/posts/cowboys-uniform-schedule-2026/cover.jpg": {
   "w": 1500,
   "v": [
@@ -720,6 +733,15 @@
    [
     800,
     "/images/posts/nfl-thanksgiving-uniforms-2026/cover.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/nfl-tracker-jerseys/steelers-gold-1933-throwback.jpg": {
+  "w": 800,
+  "v": [
+   [
+    400,
+    "/images/posts/nfl-tracker-jerseys/steelers-gold-1933-throwback.w400.webp"
    ]
   ]
  },

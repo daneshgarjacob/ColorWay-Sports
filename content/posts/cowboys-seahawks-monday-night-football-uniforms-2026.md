@@ -3,7 +3,7 @@ title: "Cowboys Vs. Seahawks Uniforms: What Both Teams Are Wearing On Monday Nig
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-07"
 excerpt: "Cowboys vs. Seahawks uniforms for Monday Night Football, December 7, 2026: Dallas is in its primary white on the schedule the team posted, and Seattle confirmed the royal blue throwback at Lumen Field on December 2. Kickoff, TV, each team's record in these looks and what to watch for."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0b1a33 55%, #869397 130%)"
 cardStyle: words
@@ -13,6 +13,14 @@ logoSrc2: "/logos/teams/nfl-dallas-cowboys.png"
 league: "nfl"
 teams: ["seattle-seahawks", "dallas-cowboys"]
 resurfaceOnUpdate: true
+coverImage: "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.jpg"
+coverImagePosition: "center 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Seattle Seahawks"
+  url: "https://x.com/Seahawks/status/2128188370237190321"
+  license: "via the team"
+homepageHero: "2026-12-07"
 ---
 
 **The Cowboys wear white at Seattle on Monday Night Football, and the Seahawks wear their royal blue throwback.** Dallas put "DAL @ SEA, Primary White" on the uniform schedule it posted on September 2, and Seattle confirmed the throwback on Wednesday, December 2, with an "Old school threads" post and a team story: royal blue jerseys and silver pants, the third and final throwback game of 2026. The game is **Monday, December 7, at 8:15 p.m. Eastern (5:15 p.m. Pacific) on ESPN from Lumen Field.** That makes it royal blue and silver against white and silver.
@@ -99,6 +107,6 @@ The 1960s Classic throwback against the Eagles, a 39-38 loss on a 59-yard field 
 - What every team wore, week by week: [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)
 - Also in Week 13: [Chiefs vs. Rams on Thursday Night Football](/stories/chiefs-rams-thursday-night-football-uniforms-2026) and [Bills vs. Patriots](/stories/bills-patriots-uniforms-week-13-2026)
 
-We update this page when Seattle posts its uniform, and again after kickoff.
+We update this page when Dallas posts its game-week look, and again after kickoff.
 
 *Sources: the Dallas Cowboys' September 2 uniform schedule post, the Seattle Seahawks' posts and team site, ESPN's NFL schedule (kickoff and TV), and our own logs of every 2026 Cowboys and Seahawks game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, the Dallas Cowboys or the Seattle Seahawks.*

@@ -1616,6 +1616,49 @@
    "shopQuery": "Pittsburgh Steelers 1933 throwback jersey",
    "imageFit": "contain",
    "_editorNote": "Pick and grade from Jake Sat 12/5: colorwayGrade B- is Jake's jersey grade (no prior jersey grade for the 1933 throwback on the site; the B+ in nfl-week-13-uniforms-2026 and every-nfl-throwback-uniform-week-13-2026 is the MATCHUP grade, left unchanged). 'why' is a factual placeholder, not Jake's opinion; Jake to replace. Announced by the team: x.com/steelers/status/2127916112885191071 (Wire item content/news/2026-12-02-steelers-1933-throwback-texans-sunday-night.md). Image is the existing NFL tracker product image already used in the 1933 story. Sun 12/6 night pass: worn confirmed from ESPN's game photos (status flipped), final added (Steelers 13, Texans 10, ESPN game 401873107); story moved to past tense. colorwayGrade and the placeholder why left unchanged."
+  },
+  "2026-12-07": {
+   "team": "Seattle Seahawks",
+   "teamShort": "Seahawks",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "Royal blue throwback (Monday Night Football, last game of 2026)",
+   "jerseyName": "Royal Blue Throwback (Silver Helmet, Royal Blue Jersey, Silver Pants)",
+   "colorwayGrade": "A-",
+   "image": "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.jpg",
+   "imageAlt": "The Seahawks' Monday Night Football graphic for the Cowboys game: Cooper Kupp, No. 10, in the silver helmet, royal blue throwback jersey and silver pants, with the word THROWBACK",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Seattle Seahawks",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/Seahawks/status/2128188370237190321",
+    "label": "\"Old school threads,\" from the Seahawks"
+   },
+   "worn": {
+    "date": "2026-12-07",
+    "matchup": "vs. Dallas Cowboys, 8:15 p.m. ET on ESPN (Monday Night Football, Week 13)",
+    "status": "Announced",
+    "note": "Announced by the team on December 2 (\"Old school threads\"): the silver helmet, royal blue jersey and silver pants at Lumen Field. Dallas is scheduled in its primary white."
+   },
+   "why": "The last royal blue night of 2026, and the Seahawks jersey we rank first.",
+   "whyPlaceholder": true,
+   "story": "The Seahawks wear their royal blue throwback against the Cowboys on Monday Night Football at Lumen Field: the silver helmet with the original hawk logo, a royal blue jersey with white block numbers and green trim, and silver pants. Per the team, it is the third and final throwback game of 2026 and the tenth since the uniform returned in 2023, and Seattle is 5-4 in it. This season it is 1-1: a 17-14 loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. We rank it first among Seattle's four uniforms and grade it an A-.",
+   "scheduleSlug": "seahawks-uniform-schedule-2026",
+   "scheduleLabel": "Seahawks 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "cowboys-seahawks-monday-night-football-uniforms-2026",
+     "label": "Cowboys vs. Seahawks: what both teams wear on Monday night"
+    },
+    {
+     "slug": "seahawks-jerseys-2026-ranked",
+     "label": "Every Seahawks jersey ranked"
+    }
+   ],
+   "shopQuery": "Seattle Seahawks royal throwback jersey",
+   "_editorNote": "Added by the Mon 12/7 scheduled morning run; NOT yet seen by Jake (it was first on the option list given to him Sunday night; he had not picked). Worn that day: team-announced 12/2, x.com/Seahawks/status/2128188370237190321 (verified via syndication: @Seahawks, Dec 2 2026, one photo). colorwayGrade A- is the existing grade in seahawks-jerseys-2026-ranked ('We rank the royal blue throwback first and grade it an A-'), not a new grade. 'why' is a placeholder in our voice. Image is the photo from that Seahawks post (Cooper Kupp in the throwback), also the cover of the Monday night story. This jersey was also Jersey of the Day on 10/25. Other options for Jake: Pacers Statement vs. Heat, Pelicans Statement vs. Warriors, Nets Statement at Bulls (no grades on file). After the game: flip status to Confirmed from ESPN game photos and add the final."
   }
  }
 }
