@@ -20,6 +20,38 @@ import {
 // 90px of dead space between the year label and the headline) and swapped in
 // the serif font. The trailing-! utilities below win over those rules, and the
 // label is a div so .prose p never touches it.
+// Optional entry photo (12/7): full width of the entry, credit small and
+// centered under it, same as story photo credits. Entries without `image`
+// render nothing here.
+function OtdImage({ entry, className = "" }: { entry: OnThisDayEntry; className?: string }) {
+  if (!entry.image) return null;
+  return (
+    <figure className={`m-0! ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={entry.image}
+        alt={entry.imageAlt ?? entry.headline}
+        width={entry.imageWidth}
+        height={entry.imageHeight}
+        loading="lazy"
+        decoding="async"
+        className="block w-full h-auto rounded-lg m-0!"
+      />
+      {entry.imageCredit && (
+        <figcaption className="mt-2 mb-0 text-center text-xs text-black/50 leading-snug px-2">
+          {entry.imageCreditUrl ? (
+            <a href={entry.imageCreditUrl} rel="nofollow noopener" target="_blank" className="underline hover:text-black">
+              {entry.imageCredit}
+            </a>
+          ) : (
+            entry.imageCredit
+          )}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export function OnThisDayEntryBlock({ entry }: { entry: OnThisDayEntry }) {
   return (
     <section className="py-6 border-b border-border last:border-b-0">
@@ -29,6 +61,7 @@ export function OnThisDayEntryBlock({ entry }: { entry: OnThisDayEntry }) {
       <h2 className="font-display! text-[24px]! sm:text-[28px]! font-black! tracking-[-0.02em]! leading-[1.15]! text-black! mt-0! mb-3!">
         {entry.headline}
       </h2>
+      <OtdImage entry={entry} className="mb-4!" />
       <p className="text-[18px]! leading-[1.65]! text-foreground! mt-0! mb-3!">{entry.text}</p>
       <p className="text-[15px]! leading-normal! text-gray-medium! m-0!">
         Source:{" "}
@@ -73,6 +106,7 @@ export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; classNa
   // Same frame and type scale as the homepage Jersey of the Day card above it.
   return (
     <div className={`rounded-xl border border-border bg-white p-4 ${className}`}>
+      <OtdImage entry={lead} className="mb-3" />
       <Link prefetch={false} href={href} className="group block no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
         <p className="m-0 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
           On This Day &middot; {lead.year}

@@ -18,6 +18,18 @@ export interface OnThisDayEntry {
   sourceUrl: string;
   sourceName: string;
   relatedSlug?: string;
+  /** Optional photo under the headline (a path under public/images/on-this-day). Run
+   *  the image diet (scripts/compress-images.mjs) after adding one. */
+  image?: string;
+  /** Alt text for `image`; falls back to the headline. */
+  imageAlt?: string;
+  /** Credit line shown centered under the image, e.g. "Image via AtlantaFalcons.com". */
+  imageCredit?: string;
+  /** Page the credit links to. */
+  imageCreditUrl?: string;
+  /** Pixel size of `image`, so the page reserves the space before it loads. */
+  imageWidth?: number;
+  imageHeight?: number;
 }
 
 export const OTD_PATH = "/on-this-day";
