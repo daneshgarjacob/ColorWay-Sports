@@ -22,6 +22,9 @@ teams: ["washington-commanders"]
 
 **The Washington Commanders wore the burgundy helmet, white jersey and gold pants on Sunday, December 6, at the Tennessee Titans, and we love this combination.** The burgundy helmet with the gold facemask on top, the white jersey in the middle and the gold pants underneath: burgundy, white and gold in three clean blocks. Washington lost the game 27-20. It is the second time this season the Commanders have worn the look, after Week 6 at San Francisco on Monday Night Football.
 
+<img src="/images/posts/commanders-white-jersey-gold-pants-2026/cover.jpg" alt="Commanders quarterback Jayden Daniels in the burgundy helmet, white jersey and gold pants against the Tennessee Titans on December 6, 2026" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" decoding="async" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Jayden Daniels in the white jersey and gold pants at Tennessee, December 6, 2026. Photo: <a href="https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_Tennessee_Titans_(55694216793).jpg" rel="nofollow noopener" target="_blank">All-Pro Reels</a> / <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow noopener" target="_blank">CC BY-SA 4.0</a>, resized.</p>
+
 The team posted the combination on Friday, December 4, with a uniform graphic of the white jersey, gold pants and white socks and four words.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
