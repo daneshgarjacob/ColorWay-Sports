@@ -67,6 +67,8 @@ The year before, adidas released its 2025 Melbourne collection on January 8, 202
 
 **2026:** Alcaraz won the title, beating Novak Djokovic in the final to complete his career Grand Slam, per the [ATP](https://www.nittoatpfinals.com/en/news/alcaraz-djokovic-australian-open-2026-final). He had two Nike looks. For day matches he wore a solid neon green sleeveless top. His night kit was a sleeveless top in curved blocks of neon green, black and white, with black-and-neon-green shorts, black socks and neon green shoes. Before the event, [Sports Illustrated](https://www.si.com/onsi/serve/style/alcaraz-sinner-australian-open-nike-kits-leak-online) reported the leaked green, black and white color-blocked kit. The tournament's awards noted the crowd's reaction to him changing his shirt courtside after matches.
 
+**Our grade:** the neon green sleeveless top gets an **A-**. We like the vibe.
+
 ## Novak Djokovic
 
 **2027:** Djokovic has worn Lacoste since 2017. His 2026 Melbourne kit surfaced on December 28 last year, which [Sports Illustrated](https://www.si.com/onsi/serve/style/novak-djokovic-future-with-lacoste-becomes-clear) read as a sign he is staying with the brand.
