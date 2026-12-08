@@ -24,7 +24,7 @@ coverCredit2:
   author: "Seattle Seahawks (Seahawks)"
   url: "https://x.com/Seahawks/status/2128188370237190321"
   license: "via the team"
-homepageHero: "2026-12-07"
+homepageHero: "2026-12-08"
 ---
 
 **Final, December 7: Seahawks 36, Cowboys 10.** Both teams wore what was announced, confirmed from ESPN's game photos: Seattle in the royal blue throwback with the silver helmet and silver pants, and Dallas in the silver star helmet, white jersey and silver-green pants. Zach Charbonnet ran for two touchdowns. The throwback is now 2-1 this season, and Dallas is 1-7 in primary white.
