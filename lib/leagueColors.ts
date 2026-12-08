@@ -14,6 +14,8 @@ export const leagueColors: Record<string, string> = {
   "Soccer/Fútbol": "#00A859",
   Cricket: "#0E7C4A",
   Rugby: "#1B3A2B",
+  Tennis: "#3A7D2C", // court green, yellower than Cricket
+  Golf: "#8B6B12", // deep gold; 5:1 on white, distinct from the Cricket/Rugby/Tennis greens
   F1: "#E10600",
   Racing: "#E10600",
   NASCAR: "#007AC2",

@@ -202,6 +202,8 @@ const leagues: NavLeague[] = [
       { label: "WNBA", href: "/stories?league=wnba" },
       { label: "Rugby", href: "/stories?league=rugby" },
       { label: "Cricket", href: "/stories?league=cricket" },
+      { label: "Tennis", href: "/stories?league=tennis" },
+      { label: "Golf", href: "/stories?league=golf" },
       { label: "UFL", href: "/stories?league=ufl" },
       // SUGGESTION (Jersey of the Day mock, not live): once Jake approves the
       // page, add it here, or as a top-level navLinks item next to News.

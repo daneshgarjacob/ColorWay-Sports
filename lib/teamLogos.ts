@@ -587,6 +587,8 @@ export const LEAGUE_NAMES: Record<string, string> = {
   f1: "F1",
   soccer: "Soccer/Fútbol",
   cricket: "Cricket",
+  tennis: "Tennis",
+  golf: "Golf",
   rugby: "Rugby",
   nascar: "NASCAR",
   college: "College Football",
