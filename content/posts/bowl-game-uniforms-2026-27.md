@@ -1,161 +1,655 @@
 ---
-title: "Bowl Game Uniforms 2026-27: Every Bowl Date, Site And TV Channel, And What Every Team Will Wear"
+title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37 Bowls And The College Football Playoff"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-06"
-excerpt: "The full 2026-27 college football bowl schedule with every date, stadium, kickoff time and TV channel, from the Celebration Bowl on December 12 to the national championship in Las Vegas on January 25. The playoff bracket is set and the bowl pairings are coming in: Oklahoma vs. Wisconsin in the Citrus Bowl, Houston vs. Oregon in the Alamo Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl and more, with what every team wears as each school posts its bowl uniform."
+updatedDate: "2026-12-07"
+excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
 cardStyle: words
-kicker: "Bowl Hub"
+kicker: "Bowl Tracker"
 league: "college"
-teams: []
+teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-state-cowboys", "usc-trojans", "ole-miss-rebels", "oklahoma-sooners", "wisconsin-badgers", "lsu-tigers", "penn-state-nittany-lions", "ucla-bruins", "florida-gators"]
 ---
 
-College football's 2026-27 bowl season runs from **Saturday, December 12 to Monday, January 25**: 36 bowl games plus 11 College Football Playoff games, per [ESPN's bowl and playoff schedule](https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games). This page has every bowl's date, stadium, kickoff time and TV channel, and as the matchups are set, what every team wears.
+This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
 
-**Selection Day was Sunday, December 6.** The playoff field is set, Georgia is the No. 1 seed, and the bowls are announcing their pairings through Sunday. Every matchup announced so far is in the tables below, from ESPN's postseason schedule and [CBS Sports' bowl schedule](https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/), and the rest of the bowls fill in as they are named Sunday. Then we add each team's look, marked **Confirmed** when the school posts it.
+**Update, Monday, December 7:** every matchup is set. Selection Day finished on Sunday, and ESPN's postseason schedule now has both teams in all 37 bowls. We have not found a bowl uniform post from any school yet. Most schools post in the last few days before kickoff, the way they did for [conference championship week](/stories/college-football-conference-championship-uniforms-2026). The first bowls to watch are the Celebration Bowl on Saturday and the Salute to Veterans Bowl and Frisco Football Classic on Tuesday, December 15.
+
+Every look carries one of three labels:
+
+- **Confirmed:** the school has posted its uniform for this game, and the post is embedded with the game.
+- **Expected:** our projection, from the home and visitor designation in ESPN's listing and what that team has worn this season, logged on our team uniform schedule pages. Not posted yet means exactly that.
+- **Worn:** what the team wore in the game, checked against game photos after kickoff.
+
+Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postseason schedule, checked on December 7. All times are Eastern. Every bowl also has its own page in our [bowl games hub](/bowl-games).
 
 ## Quick Answers
 
-- **When does bowl season start?** Saturday, December 12, with the Cricket Celebration Bowl at noon Eastern on ABC at Mercedes-Benz Stadium in Atlanta.
-- **How many bowl games are there?** 36 bowl games, plus 11 playoff games.
-- **What's new this year?** The Puerto Rico Bowl, on Tuesday, December 22 at Juan Ramón Loubriel Stadium in Bayamón, Puerto Rico.
-- **Which matchups are set?** The playoff bracket, plus these bowls as of Sunday afternoon: South Carolina State vs. Prairie View A&M (Celebration), Delaware vs. Miami (Ohio) (Puerto Rico), Texas State vs. Western Michigan (Famous Idaho Potato), Marshall vs. Central Michigan (68 Ventures), Army vs. Virginia Tech (Military), Duke vs. Arizona (Holiday), Oklahoma State vs. Clemson (Pop-Tarts), Houston vs. Oregon (Alamo) and Oklahoma vs. Wisconsin (Citrus).
-- **When is the last game?** The College Football Playoff national championship, Monday, January 25, 2027, at Allegiant Stadium in Las Vegas.
-- **Where are the playoff games?** Every playoff date, site and bracket slot is in our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+- **When does bowl season start?** Saturday, December 12, with the Cricket Celebration Bowl, Prairie View A&M vs. South Carolina State, at noon on ABC in Atlanta.
+- **How many bowl games are there in 2026-27?** 37 bowl games, plus 11 College Football Playoff games. The newest is the TransPerfect San Juan Bowl, Fresno State vs. South Alabama, on Wednesday, December 16.
+- **When is the College Football Playoff first round?** Friday, December 18 (Indiana at BYU, 8 p.m. on ESPN) and Saturday, December 19 (Iowa at Tennessee at noon on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
+- **Has any team announced its bowl uniform?** Not that we have found as of Monday night, December 7. We check every bowl team's posts each day and update this page.
+- **When is the last game?** The national championship, Monday, January 25, 2027, at 7:30 p.m. at Allegiant Stadium in Las Vegas.
 
-All dates, stadiums, times and networks below are from [ESPN's schedule](https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games), published December 3. All times are Eastern.
+## Every Bowl Game At A Glance
 
-## The Bracket Is Set
+<div style="overflow-x: auto; margin: 1.5em 0;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
+<thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Date</th><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Matchup</th><th style="padding: 10px 12px; text-align: left;">Time (ET), TV</th><th style="padding: 10px 12px; text-align: left;">Uniforms</th></tr></thead>
+<tbody>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/salute-to-veterans-bowl-2026">Salute to Veterans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Kennesaw State vs. Tulsa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-football-classic-2026">Frisco Football Classic</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 16</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/san-juan-bowl-2026">San Juan Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">South Alabama vs. Fresno State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., CBS Sports Network</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/boca-raton-bowl-2026">Boca Raton Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn vs. Florida Atlantic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/gasparilla-bowl-2026">Gasparilla Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cincinnati vs. Alabama</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-1-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 9 Indiana at No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-2-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-3-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-4-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 21</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/myrtle-beach-bowl-2026">Myrtle Beach Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">App State vs. Middle Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 21</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/famous-idaho-potato-bowl-2026">Famous Idaho Potato Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Western Michigan vs. Texas State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/puerto-rico-bowl-2026">Puerto Rico Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Delaware vs. Miami (Ohio)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">1:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cure-bowl-2026">Cure Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Toledo vs. Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/independence-bowl-2026">Independence Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Arizona State vs. Washington</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/new-orleans-bowl-2026">New Orleans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Louisiana vs. Jacksonville State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/armed-forces-bowl-2026">Armed Forces Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UTSA vs. Air Force</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/poinsettia-bowl-2026">Poinsettia Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Stanford vs. Oregon State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-bowl-2026">Frisco Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Liberty vs. New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 24</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/new-mexico-bowl-2026">New Mexico Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wyoming vs. Tulane</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 24</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/hawaii-bowl-2026">Hawai'i Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">San Diego State vs. UNLV</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/pinstripe-bowl-2026">Pinstripe Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Virginia vs. Northwestern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/fenway-bowl-2026">Fenway Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">James Madison vs. Pitt</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/dukes-mayo-bowl-2026">Duke's Mayo Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Illinois vs. North Carolina</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/68-ventures-bowl-2026">68 Ventures Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Marshall vs. Central Michigan</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cactus-bowl-2026">Cactus Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Minnesota vs. UCF</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 28</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/military-bowl-2026">Military Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Army vs. Virginia Tech</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 28</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/holiday-bowl-2026">Holiday Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Duke vs. Arizona</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 29</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/birmingham-bowl-2026">Birmingham Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">East Carolina vs. South Carolina</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 29</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/pop-tarts-bowl-2026">Pop-Tarts Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Oklahoma State vs. Clemson</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 29</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/alamo-bowl-2026">Alamo Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Houston vs. Oregon</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 30</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/gator-bowl-2026">Gator Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Louisville vs. Auburn</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11:30 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 30</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/music-city-bowl-2026">Music City Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Penn State vs. Kentucky</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 30</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/fiesta-bowl-2026">Fiesta Bowl (CFP quarterfinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 2 Utah vs. Texas Tech-Miami winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 31</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/reliaquest-bowl-2026">ReliaQuest Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Florida vs. Nebraska</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 31</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/sun-bowl-2026">Sun Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">SMU vs. UCLA</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., CBS</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 31</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/las-vegas-bowl-2026">Las Vegas Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">USC vs. Ole Miss</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:45 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 31</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/texas-bowl-2026">Texas Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Baylor vs. Missouri</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cotton-bowl-2027">Cotton Bowl (CFP quarterfinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 3 Notre Dame vs. Iowa-Tennessee winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/peach-bowl-2027">Peach Bowl (CFP quarterfinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 1 Georgia vs. Indiana-BYU winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">4 p.m., ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/rose-bowl-2027">Rose Bowl (CFP quarterfinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 4 Wake Forest vs. Boise State-Texas winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/citrus-bowl-2027">Citrus Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Oklahoma vs. Wisconsin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/first-responder-bowl-2027">First Responder Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Memphis vs. Louisiana Tech</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/arizona-bowl-2027">Arizona Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ohio vs. North Dakota State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">4:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/liberty-bowl-2027">Liberty Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Iowa State vs. LSU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Jan. 14</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/orange-bowl-2027">Orange Bowl (CFP semifinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Quarterfinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/sugar-bowl-2027">Sugar Bowl (CFP semifinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Quarterfinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Jan. 25</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-national-championship-2027">CFP National Championship</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Semifinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
+</tbody></table></div>
 
-The selection committee released the 12-team playoff field on Sunday, December 6: Georgia, Utah, Notre Dame and Wake Forest have byes, and the first round is Indiana at BYU, Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami. The bowls are filling in their matchups around it. We update every table on this page as the pairings come out, and then mark each team's uniform **Confirmed** when the school posts it. Schools usually post a uniform photo or video in the days before kickoff, the way they did for [conference championship week](/stories/college-football-conference-championship-uniforms-2026).
+In bowls, the game names a designated home team, which gets first choice of jersey color. Most home teams pick their color, which puts the other team in white, but not always: some home teams pick white, and then the visitor wears color.
 
 ## December 12 To December 19
 
-| Date | Bowl | Stadium | Time, TV | Matchup |
-|---|---|---|---|---|
-| Sat., Dec. 12 | Cricket Celebration Bowl | Mercedes-Benz Stadium, Atlanta | Noon, ABC | **Prairie View A&M vs. South Carolina State** |
-| Tue., Dec. 15 | IS4S Salute to Veterans Bowl | Cramton Bowl, Montgomery, Ala. | 5:30 p.m., ESPN | Pairing due Sunday, December 6 |
-| Tue., Dec. 15 | Frisco Football Classic | The Star, Frisco, Texas | 9 p.m., ESPN | Pairing due Sunday, December 6 |
-| Fri., Dec. 18 | Boca Raton Bowl | Flagler Credit Union Stadium, Boca Raton, Fla. | 11 a.m., ESPN | Pairing due Sunday, December 6 |
-| Fri., Dec. 18 | Union Home Mortgage Gasparilla Bowl | Raymond James Stadium, Tampa, Fla. | 2:30 p.m., ESPN | Pairing due Sunday, December 6 |
+Bowl season opens with the Celebration Bowl, then four bowls in the middle of the week, and the playoff first round on campus on Friday and Saturday. Every first-round game is broken down in [College Football Playoff first round uniforms](/stories/college-football-playoff-first-round-uniforms-2026), and the full bracket is in the [playoff hub](/stories/college-football-playoff-uniforms-2026-27).
 
-The Celebration Bowl is the FCS game on the schedule ([FBSchedules](https://fbschedules.com/college-football-bowl-schedule-for-2026-27-season-released/)). The playoff's four first-round games are on December 18 and 19 on campus; they are in the [playoff hub](/stories/college-football-playoff-uniforms-2026-27).
+### Celebration Bowl: Prairie View A&M Vs. South Carolina State Uniforms
+
+*Cricket Celebration Bowl. Saturday, December 12, noon ET on ABC, Mercedes-Benz Stadium, Atlanta.*
+
+The HBCU national championship game, the MEAC champion against the SWAC champion, and the first game of bowl season.
+
+**Prairie View A&M: white jersey (Expected).** Not posted yet. Prairie View A&M is the visiting team in ESPN's listing.
+
+**South Carolina State: not posted yet.** South Carolina State is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [Celebration Bowl](/bowl-games/celebration-bowl-2026).
+
+### Salute to Veterans Bowl: Kennesaw State Vs. Tulsa Uniforms
+
+*IS4S Salute to Veterans Bowl. Tuesday, December 15, 5:30 p.m. ET on ESPN, Cramton Bowl, Montgomery, Ala.*
+
+**Kennesaw State: white jersey (Expected).** Not posted yet. Kennesaw State is the visiting team in ESPN's listing.
+
+**Tulsa: royal blue jersey (Expected).** Not posted yet. Tulsa is the home team in ESPN's listing, and royal blue is its home jersey this season. [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026).
+
+Game page: [Salute to Veterans Bowl](/bowl-games/salute-to-veterans-bowl-2026).
+
+### Frisco Football Classic: North Texas Vs. Buffalo Uniforms
+
+*Frisco Football Classic. Tuesday, December 15, 9 p.m. ET on ESPN, Ford Center at The Star, Frisco, Texas.*
+
+**North Texas: white jersey (Expected).** Not posted yet. North Texas is the visiting team in ESPN's listing. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
+
+**Buffalo: blue jersey (Expected).** Not posted yet. Buffalo is the home team in ESPN's listing, and blue is its home jersey this season. [Buffalo 2026 uniform schedule](/stories/buffalo-uniform-schedule-2026).
+
+Game page: [Frisco Football Classic](/bowl-games/frisco-football-classic-2026).
+
+### San Juan Bowl: South Alabama Vs. Fresno State Uniforms
+
+*TransPerfect San Juan Bowl. Wednesday, December 16, 7:30 p.m. ET on CBS Sports Network, Hiram Bithorn Stadium, San Juan, P.R.*
+
+**South Alabama: white jersey (Expected).** Not posted yet. South Alabama is the visiting team in ESPN's listing.
+
+**Fresno State: red jersey (Expected).** Not posted yet. Fresno State is the home team in ESPN's listing, and red is its home jersey this season. [Fresno State 2026 uniform schedule](/stories/fresno-state-uniform-schedule-2026).
+
+Game page: [San Juan Bowl](/bowl-games/san-juan-bowl-2026).
+
+### Boca Raton Bowl: UConn Vs. Florida Atlantic Uniforms
+
+*CURE Auto Insurance Boca Raton Bowl. Friday, December 18, 11 a.m. ET on ESPN, Flagler Credit Union Stadium, Boca Raton, Fla.*
+
+**UConn: white jersey (Expected).** Not posted yet. UConn is the visiting team in ESPN's listing. [UConn 2026 uniform schedule](/stories/uconn-uniform-schedule-2026).
+
+**Florida Atlantic: not posted yet.** Florida Atlantic is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [Boca Raton Bowl](/bowl-games/boca-raton-bowl-2026).
+
+### Gasparilla Bowl: Cincinnati Vs. Alabama Uniforms
+
+*Union Home Mortgage Gasparilla Bowl. Friday, December 18, 2:30 p.m. ET on ESPN, Raymond James Stadium, Tampa, Fla.*
+
+**Cincinnati: white jersey (Expected).** Not posted yet. Cincinnati is the visiting team in ESPN's listing. [Cincinnati 2026 uniform schedule](/stories/cincinnati-uniform-schedule-2026).
+
+**Alabama: crimson jersey (Expected).** Not posted yet. Alabama is the home team in ESPN's listing, and crimson is its home jersey this season. [Alabama 2026 uniform schedule](/stories/alabama-uniform-schedule-2026).
+
+Game page: [Gasparilla Bowl](/bowl-games/gasparilla-bowl-2026).
+
+### CFP First Round: Indiana At BYU Uniforms
+
+*No. 9 Indiana at No. 8 BYU, on campus. Friday, December 18, 8 p.m. ET on ESPN, LaVell Edwards Stadium, Provo, Utah.*
+
+**Indiana: crimson helmet, white jersey, white pants (Expected).** Not posted yet. Indiana is the visiting team, so it is expected in white. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
+
+**BYU: royal jersey (Expected).** Not posted yet. As the higher seed, BYU is the home team and gets first choice of jersey color. [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026).
+
+Game page: [CFP First Round, Game 1](/bowl-games/cfp-first-round-game-1-2026).
+
+### CFP First Round: Iowa At Tennessee Uniforms
+
+*No. 11 Iowa at No. 6 Tennessee, on campus. Saturday, December 19, noon ET on ABC and ESPN, Neyland Stadium, Knoxville, Tenn.*
+
+**Iowa: black helmet, white jersey, gold pants (Expected).** Not posted yet. Iowa is the visiting team, so it is expected in white. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
+
+**Tennessee: white helmet, orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Tennessee is the home team and gets first choice of jersey color. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
+
+Game page: [CFP First Round, Game 2](/bowl-games/cfp-first-round-game-2-2026).
+
+### CFP First Round: Boise State At Texas Uniforms
+
+*No. 12 Boise State at No. 5 Texas, on campus. Saturday, December 19, 3:30 p.m. ET on TNT, Darrell K Royal-Texas Memorial Stadium, Austin, Texas.*
+
+**Boise State: white jersey (Expected).** Not posted yet. Boise State is the visiting team, so it is expected in white. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026).
+
+**Texas: white helmet, burnt orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Texas is the home team and gets first choice of jersey color. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
+
+Game page: [CFP First Round, Game 3](/bowl-games/cfp-first-round-game-3-2026).
+
+### CFP First Round: Texas Tech At Miami Uniforms
+
+*No. 10 Texas Tech at No. 7 Miami, on campus. Saturday, December 19, 7:30 p.m. ET on TNT, Hard Rock Stadium, Miami Gardens, Fla.*
+
+**Texas Tech: white jersey (Expected).** Not posted yet. Texas Tech is the visiting team, so it is expected in white. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026).
+
+**Miami: white helmet, orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Miami is the home team and gets first choice of jersey color. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
+
+Game page: [CFP First Round, Game 4](/bowl-games/cfp-first-round-game-4-2026).
+
+For the Boise State game, see [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026), with both teams' records in every look this season.
 
 ## December 21 To December 24
 
-| Date | Bowl | Stadium | Time, TV | Matchup |
-|---|---|---|---|---|
-| Mon., Dec. 21 | Myrtle Beach Bowl | Brooks Stadium, Conway, S.C. | 11 a.m., ESPN | Pairing due Sunday, December 6 |
-| Mon., Dec. 21 | Famous Idaho Potato Bowl | Albertsons Stadium, Boise, Idaho | 2:30 p.m., ESPN | **Texas State vs. Western Michigan** |
-| Tue., Dec. 22 | Sanders Grossman Law Puerto Rico Bowl | Juan Ramón Loubriel Stadium, Bayamón, Puerto Rico | 1:30 p.m., ESPN | **Delaware vs. Miami (Ohio)** |
-| Tue., Dec. 22 | StaffDNA Cure Bowl | Acrisure Bounce House, Orlando, Fla. | 5 p.m., ESPN | Pairing due Sunday, December 6 |
-| Tue., Dec. 22 | Radiance Technologies Independence Bowl | Independence Stadium, Shreveport, La. | 8:30 p.m., ESPN | Pairing due Sunday, December 6 |
-| Wed., Dec. 23 | New Orleans Bowl | Caesars Superdome, New Orleans | 2 p.m., ESPN | Pairing due Sunday, December 6 |
-| Wed., Dec. 23 | Lockheed Martin Armed Forces Bowl | Amon G. Carter Stadium, Fort Worth, Texas | 5:30 p.m., ESPN | Pairing due Sunday, December 6 |
-| Wed., Dec. 23 | SDCCU Poinsettia Bowl | Snapdragon Stadium, San Diego | 7:30 p.m., The CW | Pairing due Sunday, December 6 |
-| Wed., Dec. 23 | Frisco Bowl | The Star, Frisco, Texas | 9 p.m., ESPN | Pairing due Sunday, December 6 |
-| Thu., Dec. 24 | Isleta New Mexico Bowl | University Stadium, Albuquerque, N.M. | 2:30 p.m., ESPN | Pairing due Sunday, December 6 |
-| Thu., Dec. 24 | Sheraton Hawai'i Bowl | Clarence T.C. Ching Athletics Complex, Honolulu | 7 p.m., ESPN | **UNLV** vs. opponent due Sunday, December 6 |
+### Myrtle Beach Bowl: App State Vs. Middle Tennessee Uniforms
 
-The Puerto Rico Bowl is new this season, and Christmas Eve is a New Mexico Bowl and Hawai'i Bowl doubleheader ([ESPN](https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games)).
+*Myrtle Beach Bowl. Monday, December 21, 11 a.m. ET on ESPN, Brooks Stadium, Conway, S.C.*
 
-## December 26 To December 31
+**App State: white jersey (Expected).** Not posted yet. App State is the visiting team in ESPN's listing. [App State 2026 uniform schedule](/stories/appalachian-state-uniform-schedule-2026).
 
-| Date | Bowl | Stadium | Time, TV | Matchup |
-|---|---|---|---|---|
-| Sat., Dec. 26 | Bad Boy Mowers Pinstripe Bowl | Yankee Stadium, New York | Noon, ABC | **Virginia** vs. opponent due Sunday, December 6 |
-| Sat., Dec. 26 | Wasabi Fenway Bowl | Fenway Park, Boston | 2 p.m., ESPN | Pairing due Sunday, December 6 |
-| Sat., Dec. 26 | Duke's Mayo Bowl | Bank of America Stadium, Charlotte, N.C. | 3:30 p.m., ABC | **North Carolina** vs. opponent due Sunday, December 6 |
-| Sat., Dec. 26 | 68 Ventures Bowl | Hancock Whitney Stadium, Mobile, Ala. | 5:30 p.m., ESPN | **Marshall vs. Central Michigan** |
-| Sat., Dec. 26 | Cactus Bowl | Mountain America Stadium, Tempe, Ariz. | 7:30 p.m., ABC | Pairing due Sunday, December 6 |
-| Mon., Dec. 28 | Freedom Mortgage Military Bowl | Navy-Marine Corps Memorial Stadium, Annapolis, Md. | 2 p.m., ESPN | **Army vs. Virginia Tech** |
-| Mon., Dec. 28 | Trust & Will Holiday Bowl | Snapdragon Stadium, San Diego | 5 p.m., The CW | **Duke vs. Arizona** |
-| Tue., Dec. 29 | JLab Birmingham Bowl | Protective Stadium, Birmingham, Ala. | 2 p.m., ESPN | Pairing due Sunday, December 6 |
-| Tue., Dec. 29 | Pop-Tarts Bowl | Camping World Stadium, Orlando, Fla. | 5:30 p.m., ESPN | **Oklahoma State vs. Clemson** |
-| Tue., Dec. 29 | Valero Alamo Bowl | Alamodome, San Antonio | 9 p.m., ESPN | **Houston vs. Oregon** |
-| Wed., Dec. 30 | TaxSlayer Gator Bowl | EverBank Stadium, Jacksonville, Fla. | 11:30 a.m., ESPN | **Louisville** vs. opponent due Sunday, December 6 |
-| Wed., Dec. 30 | Liberty Mutual Music City Bowl | Nissan Stadium, Nashville | 3 p.m., ESPN | Pairing due Sunday, December 6 |
-| Wed., Dec. 30 | **Vrbo Fiesta Bowl (CFP quarterfinal)** | State Farm Stadium, Glendale, Ariz. | 7:30 p.m., TNT | **No. 2 Utah** vs. Texas Tech-Miami winner |
-| Thu., Dec. 31 | ReliaQuest Bowl | Raymond James Stadium, Tampa, Fla. | Noon, ESPN | Pairing due Sunday, December 6 |
-| Thu., Dec. 31 | Old El Paso Sun Bowl | Sun Bowl Stadium, El Paso, Texas | 2 p.m., CBS | Pairing due Sunday, December 6 |
-| Thu., Dec. 31 | Las Vegas Bowl | Allegiant Stadium, Las Vegas | 3:45 p.m., ESPN | Pairing due Sunday, December 6 |
-| Thu., Dec. 31 | Kinder's Texas Bowl | Houston | 7:30 p.m., ESPN | Pairing due Sunday, December 6 |
+**Middle Tennessee: not posted yet.** Middle Tennessee is the home team in ESPN's listing, so it gets first choice of jersey color.
 
-Two bowls are played in baseball parks: the Pinstripe Bowl at Yankee Stadium and the Fenway Bowl at Fenway Park, both on December 26.
+Game page: [Myrtle Beach Bowl](/bowl-games/myrtle-beach-bowl-2026).
 
-## January 1 To January 25
+### Famous Idaho Potato Bowl: Western Michigan Vs. Texas State Uniforms
 
-| Date | Bowl | Stadium | Time, TV | Matchup |
-|---|---|---|---|---|
-| Fri., Jan. 1 | **Goodyear Cotton Bowl Classic (CFP quarterfinal)** | AT&T Stadium, Arlington, Texas | Noon, TNT | **No. 3 Notre Dame** vs. Iowa-Tennessee winner |
-| Fri., Jan. 1 | **Chick-fil-A Peach Bowl (CFP quarterfinal)** | Mercedes-Benz Stadium, Atlanta | 4 p.m., ABC/ESPN | **No. 1 Georgia** vs. Indiana-BYU winner |
-| Fri., Jan. 1 | **Rose Bowl Game (CFP quarterfinal)** | Rose Bowl Stadium, Pasadena, Calif. | 8 p.m., ESPN | **No. 4 Wake Forest** vs. Boise State-Texas winner |
-| Sat., Jan. 2 | Citrus Bowl | Camping World Stadium, Orlando, Fla. | Noon, ABC | **Oklahoma vs. Wisconsin** |
-| Sat., Jan. 2 | SERVPRO First Responder Bowl | Gerald J. Ford Stadium, Dallas | 3:30 p.m., ABC | Pairing due Sunday, December 6 |
-| Sat., Jan. 2 | AutoZone Liberty Bowl | Simmons Bank Liberty Stadium, Memphis, Tenn. | 7:30 p.m., ABC | Pairing due Sunday, December 6 |
-| Thu., Jan. 14 | **Capital One Orange Bowl (CFP semifinal)** | Hard Rock Stadium, Miami Gardens, Fla. | 7:30 p.m., TNT | Peach-Rose winners or Fiesta-Cotton winners, by Georgia's pick |
-| Fri., Jan. 15 | **Allstate Sugar Bowl (CFP semifinal)** | Caesars Superdome, New Orleans | 7:30 p.m., ABC/ESPN | Peach-Rose winners or Fiesta-Cotton winners, by Georgia's pick |
-| Mon., Jan. 25 | **CFP National Championship** | Allegiant Stadium, Las Vegas | 7:30 p.m., ABC/ESPN | Semifinal winners |
+*Famous Idaho Potato Bowl. Monday, December 21, 2:30 p.m. ET on ESPN, Albertsons Stadium, Boise, Idaho.*
 
-The three January 1 quarterfinals are the Cotton Bowl at noon (TNT), the Peach Bowl at 4 p.m. (ABC/ESPN) and the Rose Bowl at 8 p.m. (ESPN), per ESPN's postseason schedule and [CBS Sports](https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/). The Snoop Dogg Arizona Bowl is at Arizona Stadium in Tucson on The CW, and we add its date and kickoff here once the bowl sets them.
+**Western Michigan: white jersey (Expected).** Not posted yet. Western Michigan is the visiting team in ESPN's listing.
 
-## The Six Playoff Bowls
+**Texas State: maroon jersey (Expected).** Not posted yet. Texas State is the home team in ESPN's listing, and maroon is its home jersey this season. [Texas State 2026 uniform schedule](/stories/texas-state-uniform-schedule-2026).
 
-Six bowls host the playoff's quarterfinals and semifinals, and they rotate every year, per the [CFP](https://collegefootballplayoff.com/news/2026/2/3/2627-2728-bowls.aspx). This season the Fiesta, Cotton, Peach and Rose Bowls are quarterfinals, and the Orange and Sugar Bowls are semifinals. New this year, the top three playoff seeds picked their own quarterfinal bowls in order, instead of being placed by old conference ties ([CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path)): Georgia is in the Peach, Utah the Fiesta, Notre Dame the Cotton and Wake Forest the Rose. The full bracket, seed by seed, is in the [playoff hub](/stories/college-football-playoff-uniforms-2026-27).
+Game page: [Famous Idaho Potato Bowl](/bowl-games/famous-idaho-potato-bowl-2026).
 
-## What Every Team Will Wear
+### Puerto Rico Bowl: Delaware Vs. Miami (Ohio) Uniforms
 
-As matchups are set, each bowl gets a short entry here with both teams' expected looks, linked to that team's full season on our uniform schedule pages, then switched to **Confirmed** when the school posts its bowl uniform. Before then, the best guide to how a team dresses for a big neutral-site game is what it wore in its title game: every one is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+*Sanders Grossman Law Puerto Rico Bowl. Tuesday, December 22, 1:30 p.m. ET on ESPN, Juan Ramón Loubriel Stadium, Bayamón, P.R.*
+
+**Delaware: white jersey (Expected).** Not posted yet. Delaware is the visiting team in ESPN's listing.
+
+**Miami (Ohio): not posted yet.** Miami (Ohio) is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [Puerto Rico Bowl](/bowl-games/puerto-rico-bowl-2026).
+
+### Cure Bowl: Toledo Vs. Georgia Southern Uniforms
+
+*StaffDNA Cure Bowl. Tuesday, December 22, 5 p.m. ET on ESPN, Acrisure Bounce House, Orlando, Fla.*
+
+**Toledo: white jersey (Expected).** Not posted yet. Toledo is the visiting team in ESPN's listing. [Toledo 2026 uniform schedule](/stories/toledo-uniform-schedule-2026).
+
+**Georgia Southern: navy jersey (Expected).** Not posted yet. Georgia Southern is the home team in ESPN's listing, and navy is its home jersey this season. [Georgia Southern 2026 uniform schedule](/stories/georgia-southern-uniform-schedule-2026).
+
+Game page: [Cure Bowl](/bowl-games/cure-bowl-2026).
+
+### Independence Bowl: Arizona State Vs. Washington Uniforms
+
+*Radiance Technologies Independence Bowl. Tuesday, December 22, 8:30 p.m. ET on ESPN, Independence Stadium, Shreveport, La.*
+
+**Arizona State: white jersey (Expected).** Not posted yet. Arizona State is the visiting team in ESPN's listing. [Arizona State 2026 uniform schedule](/stories/arizona-state-uniform-schedule-2026).
+
+**Washington: purple jersey (Expected).** Not posted yet. Washington is the home team in ESPN's listing, and purple is its home jersey this season. [Washington 2026 uniform schedule](/stories/washington-huskies-uniform-schedule-2026).
+
+Game page: [Independence Bowl](/bowl-games/independence-bowl-2026).
+
+### New Orleans Bowl: Louisiana Vs. Jacksonville State Uniforms
+
+*AWM New Orleans Bowl. Wednesday, December 23, 2 p.m. ET on ESPN, Caesars Superdome, New Orleans.*
+
+**Louisiana: white jersey (Expected).** Not posted yet. Louisiana is the visiting team in ESPN's listing. [Louisiana 2026 uniform schedule](/stories/louisiana-uniform-schedule-2026).
+
+**Jacksonville State: not posted yet.** Jacksonville State is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [New Orleans Bowl](/bowl-games/new-orleans-bowl-2026).
+
+### Armed Forces Bowl: UTSA Vs. Air Force Uniforms
+
+*Lockheed Martin Armed Forces Bowl. Wednesday, December 23, 5:30 p.m. ET on ESPN, Amon G. Carter Stadium, Fort Worth, Texas.*
+
+**UTSA: white jersey (Expected).** Not posted yet. UTSA is the visiting team in ESPN's listing. [UTSA 2026 uniform schedule](/stories/utsa-uniform-schedule-2026).
+
+**Air Force: blue jersey (Expected).** Not posted yet. Air Force is the home team in ESPN's listing, and blue is its home jersey this season. [Air Force 2026 uniform schedule](/stories/air-force-uniform-schedule-2026).
+
+Game page: [Armed Forces Bowl](/bowl-games/armed-forces-bowl-2026).
+
+### Poinsettia Bowl: Stanford Vs. Oregon State Uniforms
+
+*San Diego County Credit Union Poinsettia Bowl. Wednesday, December 23, 7:30 p.m. ET on The CW, Snapdragon Stadium, San Diego.*
+
+**Stanford: white jersey (Expected).** Not posted yet. Stanford is the visiting team in ESPN's listing. [Stanford 2026 uniform schedule](/stories/stanford-uniform-schedule-2026).
+
+**Oregon State: black jersey (Expected).** Not posted yet. Oregon State is the home team in ESPN's listing, and black is its home jersey this season. [Oregon State 2026 uniform schedule](/stories/oregon-state-uniform-schedule-2026).
+
+Game page: [Poinsettia Bowl](/bowl-games/poinsettia-bowl-2026).
+
+### Frisco Bowl: Liberty Vs. New Mexico Uniforms
+
+*Frisco Bowl. Wednesday, December 23, 9 p.m. ET on ESPN, Ford Center at The Star, Frisco, Texas.*
+
+**Liberty: white jersey (Expected).** Not posted yet. Liberty is the visiting team in ESPN's listing. [Liberty 2026 uniform schedule](/stories/liberty-uniform-schedule-2026).
+
+**New Mexico: not posted yet.** New Mexico is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [Frisco Bowl](/bowl-games/frisco-bowl-2026).
+
+### New Mexico Bowl: Wyoming Vs. Tulane Uniforms
+
+*Isleta New Mexico Bowl. Thursday, December 24, 2:30 p.m. ET on ESPN, University Stadium, Albuquerque, N.M.*
+
+**Wyoming: white jersey (Expected).** Not posted yet. Wyoming is the visiting team in ESPN's listing. [Wyoming 2026 uniform schedule](/stories/wyoming-uniform-schedule-2026).
+
+**Tulane: green jersey (Expected).** Not posted yet. Tulane is the home team in ESPN's listing, and green is its home jersey this season. [Tulane 2026 uniform schedule](/stories/tulane-uniform-schedule-2026).
+
+Game page: [New Mexico Bowl](/bowl-games/new-mexico-bowl-2026).
+
+### Hawai'i Bowl: San Diego State Vs. UNLV Uniforms
+
+*Sheraton Hawaiʻi Bowl. Thursday, December 24, 7 p.m. ET on ESPN, Clarence T.C. Ching Athletics Complex, Honolulu.*
+
+**San Diego State: white jersey (Expected).** Not posted yet. San Diego State is the visiting team in ESPN's listing. [San Diego State 2026 uniform schedule](/stories/san-diego-state-uniform-schedule-2026).
+
+**UNLV: red jersey (Expected).** Not posted yet. UNLV is the home team in ESPN's listing, and red is its home jersey this season. [UNLV 2026 uniform schedule](/stories/unlv-uniform-schedule-2026).
+
+Game page: [Hawai'i Bowl](/bowl-games/hawaii-bowl-2026).
+
+## December 26 To December 28
+
+### Pinstripe Bowl: Virginia Vs. Northwestern Uniforms
+
+*Bad Boy Mowers Pinstripe Bowl. Saturday, December 26, noon ET on ABC, Yankee Stadium, Bronx, N.Y.*
+
+**Virginia: white jersey (Expected).** Not posted yet. Virginia is the visiting team in ESPN's listing. [Virginia 2026 uniform schedule](/stories/virginia-uniform-schedule-2026).
+
+**Northwestern: purple jersey (Expected).** Not posted yet. Northwestern is the home team in ESPN's listing, and purple is its home jersey this season. [Northwestern 2026 uniform schedule](/stories/northwestern-uniform-schedule-2026).
+
+Game page: [Pinstripe Bowl](/bowl-games/pinstripe-bowl-2026).
+
+### Fenway Bowl: James Madison Vs. Pitt Uniforms
+
+*Wasabi Fenway Bowl. Saturday, December 26, 2 p.m. ET on ESPN, Fenway Park, Boston.*
+
+**James Madison: white jersey (Expected).** Not posted yet. James Madison is the visiting team in ESPN's listing. [James Madison 2026 uniform schedule](/stories/james-madison-uniform-schedule-2026).
+
+**Pitt: royal blue jersey (Expected).** Not posted yet. Pitt is the home team in ESPN's listing, and royal blue is its home jersey this season. [Pitt 2026 uniform schedule](/stories/pitt-uniform-schedule-2026).
+
+Game page: [Fenway Bowl](/bowl-games/fenway-bowl-2026).
+
+### Duke's Mayo Bowl: Illinois Vs. North Carolina Uniforms
+
+*Duke's Mayo Bowl. Saturday, December 26, 3:30 p.m. ET on ABC, Bank of America Stadium, Charlotte, N.C.*
+
+**Illinois: white jersey (Expected).** Not posted yet. Illinois is the visiting team in ESPN's listing. [Illinois 2026 uniform schedule](/stories/illinois-uniform-schedule-2026).
+
+**North Carolina: Carolina blue jersey (Expected).** Not posted yet. North Carolina is the home team in ESPN's listing, and Carolina blue is its home jersey this season. [North Carolina 2026 uniform schedule](/stories/north-carolina-uniform-schedule-2026).
+
+Game page: [Duke's Mayo Bowl](/bowl-games/dukes-mayo-bowl-2026).
+
+### 68 Ventures Bowl: Marshall Vs. Central Michigan Uniforms
+
+*68 Ventures Bowl. Saturday, December 26, 5:30 p.m. ET on ESPN, Hancock Whitney Stadium, Mobile, Ala.*
+
+**Marshall: white jersey (Expected).** Not posted yet. Marshall is the visiting team in ESPN's listing. [Marshall 2026 uniform schedule](/stories/marshall-uniform-schedule-2026).
+
+**Central Michigan: not posted yet.** Central Michigan is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [68 Ventures Bowl](/bowl-games/68-ventures-bowl-2026).
+
+### Cactus Bowl: Minnesota Vs. UCF Uniforms
+
+*Cactus Bowl. Saturday, December 26, 7:30 p.m. ET on ABC, Mountain America Stadium, Tempe, Ariz.*
+
+**Minnesota: white jersey (Expected).** Not posted yet. Minnesota is the visiting team in ESPN's listing. [Minnesota 2026 uniform schedule](/stories/minnesota-gophers-uniform-schedule-2026).
+
+**UCF: black jersey (Expected).** Not posted yet. UCF is the home team in ESPN's listing, and black is its home jersey this season. [UCF 2026 uniform schedule](/stories/ucf-uniform-schedule-2026).
+
+Game page: [Cactus Bowl](/bowl-games/cactus-bowl-2026).
+
+### Military Bowl: Army Vs. Virginia Tech Uniforms
+
+*Freedom Mortgage Military Bowl. Monday, December 28, 2 p.m. ET on ESPN, Navy-Marine Corps Memorial Stadium, Annapolis, Md.*
+
+**Army: white jersey (Expected).** Not posted yet. Army is the visiting team in ESPN's listing. [Army 2026 uniform schedule](/stories/army-uniform-schedule-2026).
+
+**Virginia Tech: maroon jersey (Expected).** Not posted yet. Virginia Tech is the home team in ESPN's listing, and maroon is its home jersey this season. [Virginia Tech 2026 uniform schedule](/stories/virginia-tech-uniform-schedule-2026).
+
+Game page: [Military Bowl](/bowl-games/military-bowl-2026).
+
+### Holiday Bowl: Duke Vs. Arizona Uniforms
+
+*The Onion Holiday Bowl. Monday, December 28, 5 p.m. ET on The CW, Snapdragon Stadium, San Diego.*
+
+**Duke: white jersey (Expected).** Not posted yet. Duke is the visiting team in ESPN's listing. [Duke 2026 uniform schedule](/stories/duke-uniform-schedule-2026).
+
+**Arizona: navy jersey (Expected).** Not posted yet. Arizona is the home team in ESPN's listing, and navy is its home jersey this season. [Arizona 2026 uniform schedule](/stories/arizona-uniform-schedule-2026).
+
+Game page: [Holiday Bowl](/bowl-games/holiday-bowl-2026).
+
+## December 29 To December 31
+
+### Birmingham Bowl: East Carolina Vs. South Carolina Uniforms
+
+*JLab Birmingham Bowl. Tuesday, December 29, 2 p.m. ET on ESPN, Protective Stadium, Birmingham, Ala.*
+
+**East Carolina: white jersey (Expected).** Not posted yet. East Carolina is the visiting team in ESPN's listing. [East Carolina 2026 uniform schedule](/stories/east-carolina-uniform-schedule-2026).
+
+**South Carolina: garnet jersey (Expected).** Not posted yet. South Carolina is the home team in ESPN's listing, and garnet is its home jersey this season. [South Carolina 2026 uniform schedule](/stories/south-carolina-uniform-schedule-2026).
+
+Game page: [Birmingham Bowl](/bowl-games/birmingham-bowl-2026).
+
+### Pop-Tarts Bowl: Oklahoma State Vs. Clemson Uniforms
+
+*Pop-Tarts Bowl. Tuesday, December 29, 5:30 p.m. ET on ESPN, Camping World Stadium, Orlando, Fla.*
+
+**Oklahoma State: white jersey (Expected).** Not posted yet. Oklahoma State is the visiting team in ESPN's listing. [Oklahoma State 2026 uniform schedule](/stories/oklahoma-state-uniform-schedule-2026).
+
+**Clemson: orange jersey (Expected).** Not posted yet. Clemson is the home team in ESPN's listing, and orange is its home jersey this season. [Clemson 2026 uniform schedule](/stories/clemson-uniform-schedule-2026).
+
+Game page: [Pop-Tarts Bowl](/bowl-games/pop-tarts-bowl-2026).
+
+### Alamo Bowl: Houston Vs. Oregon Uniforms
+
+*Valero Alamo Bowl. Tuesday, December 29, 9 p.m. ET on ESPN, Alamodome, San Antonio.*
+
+**Houston: not posted yet.** Houston is the visiting team in ESPN's listing. Oregon has worn green, yellow, white and black this season, so the split depends on Oregon's pick. [Houston 2026 uniform schedule](/stories/houston-uniform-schedule-2026).
+
+**Oregon: not posted yet.** Oregon is the home team in ESPN's listing, so it gets first choice of jersey color. [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
+
+Game page: [Alamo Bowl](/bowl-games/alamo-bowl-2026).
+
+### Gator Bowl: Louisville Vs. Auburn Uniforms
+
+*TaxSlayer Gator Bowl. Wednesday, December 30, 11:30 a.m. ET on ESPN, EverBank Stadium, Jacksonville, Fla.*
+
+**Louisville: white jersey (Expected).** Not posted yet. Louisville is the visiting team in ESPN's listing. [Louisville 2026 uniform schedule](/stories/louisville-uniform-schedule-2026).
+
+**Auburn: navy jersey (Expected).** Not posted yet. Auburn is the home team in ESPN's listing, and navy is its home jersey this season. [Auburn 2026 uniform schedule](/stories/auburn-uniform-schedule-2026).
+
+Game page: [Gator Bowl](/bowl-games/gator-bowl-2026).
+
+### Music City Bowl: Penn State Vs. Kentucky Uniforms
+
+*Liberty Mutual Music City Bowl. Wednesday, December 30, 3 p.m. ET on ESPN, Nissan Stadium, Nashville.*
+
+**Penn State: white jersey (Expected).** Not posted yet. Penn State is the visiting team in ESPN's listing. [Penn State 2026 uniform schedule](/stories/penn-state-uniform-schedule-2026).
+
+**Kentucky: blue jersey (Expected).** Not posted yet. Kentucky is the home team in ESPN's listing, and blue is its home jersey this season. [Kentucky 2026 uniform schedule](/stories/kentucky-uniform-schedule-2026).
+
+Game page: [Music City Bowl](/bowl-games/music-city-bowl-2026).
+
+### Fiesta Bowl (CFP Quarterfinal): Utah Vs. Texas Tech-Miami Winner Uniforms
+
+*Vrbo Fiesta Bowl, College Football Playoff quarterfinal, No. 2 Utah is the designated home team. Wednesday, December 30, 7:30 p.m. ET on TNT, State Farm Stadium, Glendale, Ariz.*
+
+**Utah: red helmet, red jersey, red pants (Expected).** Not posted yet. As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
+
+The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Utah picks a white jersey.
+
+Game page: [Fiesta Bowl](/bowl-games/fiesta-bowl-2026).
+
+### ReliaQuest Bowl: Florida Vs. Nebraska Uniforms
+
+*ReliaQuest Bowl. Thursday, December 31, noon ET on ESPN, Raymond James Stadium, Tampa, Fla.*
+
+**Florida: white jersey (Expected).** Not posted yet. Florida is the visiting team in ESPN's listing. [Florida 2026 uniform schedule](/stories/florida-uniform-schedule-2026).
+
+**Nebraska: scarlet jersey (Expected).** Not posted yet. Nebraska is the home team in ESPN's listing, and scarlet is its home jersey this season. [Nebraska 2026 uniform schedule](/stories/nebraska-uniform-schedule-2026).
+
+Game page: [ReliaQuest Bowl](/bowl-games/reliaquest-bowl-2026).
+
+### Sun Bowl: SMU Vs. UCLA Uniforms
+
+*Old El Paso Sun Bowl. Thursday, December 31, 2 p.m. ET on CBS, Sun Bowl Stadium, El Paso, Texas.*
+
+**SMU: white jersey (Expected).** Not posted yet. SMU is the visiting team in ESPN's listing. [SMU 2026 uniform schedule](/stories/smu-uniform-schedule-2026).
+
+**UCLA: powder blue jersey (Expected).** Not posted yet. UCLA is the home team in ESPN's listing, and powder blue is its home jersey this season. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
+
+Game page: [Sun Bowl](/bowl-games/sun-bowl-2026).
+
+### Las Vegas Bowl: USC Vs. Ole Miss Uniforms
+
+*Las Vegas Bowl. Thursday, December 31, 3:45 p.m. ET on ESPN, Allegiant Stadium, Las Vegas.*
+
+**USC: white jersey (Expected).** Not posted yet. USC is the visiting team in ESPN's listing. [USC 2026 uniform schedule](/stories/usc-uniform-schedule-2026).
+
+**Ole Miss: not posted yet.** Ole Miss is the home team in ESPN's listing, so it gets first choice of jersey color. [Ole Miss 2026 uniform schedule](/stories/ole-miss-uniform-schedule-2026).
+
+Game page: [Las Vegas Bowl](/bowl-games/las-vegas-bowl-2026).
+
+### Texas Bowl: Baylor Vs. Missouri Uniforms
+
+*Kinder's Texas Bowl. Thursday, December 31, 7:30 p.m. ET on ESPN, NRG Stadium, Houston.*
+
+**Baylor: white jersey (Expected).** Not posted yet. Baylor is the visiting team in ESPN's listing. [Baylor 2026 uniform schedule](/stories/baylor-uniform-schedule-2026).
+
+**Missouri: not posted yet.** Missouri is the home team in ESPN's listing, so it gets first choice of jersey color. [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026).
+
+Game page: [Texas Bowl](/bowl-games/texas-bowl-2026).
+
+## January 1 And January 2
+
+New Year's Day is three playoff quarterfinals. The Fiesta Bowl quarterfinal is on December 30, above. For Georgia's options, see [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026); for Wake Forest, [Wake Forest's uniforms in its first playoff](/stories/wake-forest-football-uniforms-2026-first-playoff).
+
+### Cotton Bowl (CFP Quarterfinal): Notre Dame Vs. Iowa-Tennessee Winner Uniforms
+
+*Goodyear Cotton Bowl Classic, College Football Playoff quarterfinal, No. 3 Notre Dame is the designated home team. Friday, January 1, noon ET on TNT, AT&T Stadium, Arlington, Texas.*
+
+**Notre Dame: gold helmet, navy jersey, gold pants (Expected).** Not posted yet. As the higher seed, Notre Dame is the home team and gets first choice of jersey color. [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-2026).
+
+The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Notre Dame picks a white jersey.
+
+Game page: [Cotton Bowl](/bowl-games/cotton-bowl-2027).
+
+### Peach Bowl (CFP Quarterfinal): Georgia Vs. Indiana-BYU Winner Uniforms
+
+*Chick-fil-A Peach Bowl, College Football Playoff quarterfinal, No. 1 Georgia is the designated home team. Friday, January 1, 4 p.m. ET on ABC and ESPN, Mercedes-Benz Stadium, Atlanta.*
+
+**Georgia: red helmet, red jersey, silver pants (Expected).** Not posted yet. As the higher seed, Georgia is the home team and gets first choice of jersey color. [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
+
+The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Georgia picks a white jersey.
+
+Game page: [Peach Bowl](/bowl-games/peach-bowl-2027).
+
+### Rose Bowl (CFP Quarterfinal): Wake Forest Vs. Boise State-Texas Winner Uniforms
+
+*Rose Bowl, College Football Playoff quarterfinal, No. 4 Wake Forest is the designated home team. Friday, January 1, 8 p.m. ET on ESPN, Rose Bowl, Pasadena, Calif.*
+
+**Wake Forest: black helmet, black jersey, black pants (Expected).** Not posted yet. As the higher seed, Wake Forest is the home team and gets first choice of jersey color. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+
+The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Wake Forest picks a white jersey.
+
+Game page: [Rose Bowl](/bowl-games/rose-bowl-2027).
+
+### Citrus Bowl: Oklahoma Vs. Wisconsin Uniforms
+
+*Ethos Citrus Bowl. Saturday, January 2, noon ET on ABC, Camping World Stadium, Orlando, Fla.*
+
+**Oklahoma: white jersey (Expected).** Not posted yet. Oklahoma is the visiting team in ESPN's listing. [Oklahoma 2026 uniform schedule](/stories/oklahoma-uniform-schedule-2026).
+
+**Wisconsin: red jersey (Expected).** Not posted yet. Wisconsin is the home team in ESPN's listing, and red is its home jersey this season. [Wisconsin 2026 uniform schedule](/stories/wisconsin-uniform-schedule-2026).
+
+Game page: [Citrus Bowl](/bowl-games/citrus-bowl-2027).
+
+### First Responder Bowl: Memphis Vs. Louisiana Tech Uniforms
+
+*SERVPRO First Responder Bowl. Saturday, January 2, 3:30 p.m. ET on ABC, Gerald J. Ford Stadium, Dallas.*
+
+**Memphis: white jersey (Expected).** Not posted yet. Memphis is the visiting team in ESPN's listing. [Memphis 2026 uniform schedule](/stories/memphis-uniform-schedule-2026).
+
+**Louisiana Tech: not posted yet.** Louisiana Tech is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [First Responder Bowl](/bowl-games/first-responder-bowl-2027).
+
+### Arizona Bowl: Ohio Vs. North Dakota State Uniforms
+
+*Snoop Dogg Arizona Bowl. Saturday, January 2, 4:30 p.m. ET on The CW, Casino Del Sol Stadium, Tucson, Ariz.*
+
+**Ohio: white jersey (Expected).** Not posted yet. Ohio is the visiting team in ESPN's listing.
+
+**North Dakota State: not posted yet.** North Dakota State is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+Game page: [Arizona Bowl](/bowl-games/arizona-bowl-2027).
+
+### Liberty Bowl: Iowa State Vs. LSU Uniforms
+
+*AutoZone Liberty Bowl. Saturday, January 2, 7:30 p.m. ET on ABC, Simmons Bank Liberty Stadium, Memphis, Tenn.*
+
+**Iowa State: cardinal jersey (Expected).** Not posted yet. Iowa State is the visiting team in ESPN's listing, but LSU wears white at home, which puts the visitor in color. [Iowa State 2026 uniform schedule](/stories/iowa-state-uniform-schedule-2026).
+
+**LSU: white jersey (Expected).** Not posted yet. LSU is the home team in ESPN's listing, and it wears white at home. [LSU 2026 uniform schedule](/stories/lsu-uniform-schedule-2026).
+
+Game page: [Liberty Bowl](/bowl-games/liberty-bowl-2027).
+
+## The Semifinals And The National Championship
+
+### Orange Bowl (CFP Semifinal) Uniforms
+
+*Capital One Orange Bowl, College Football Playoff semifinal. Thursday, January 14, 7:30 p.m. ET on TNT, Hard Rock Stadium, Miami Gardens, Fla.*
+
+The teams come from the quarterfinal winners. We add both looks as soon as the matchup is set and the schools post.
+
+Game page: [Orange Bowl](/bowl-games/orange-bowl-2027).
+
+### Sugar Bowl (CFP Semifinal) Uniforms
+
+*Allstate Sugar Bowl, College Football Playoff semifinal. Friday, January 15, 7:30 p.m. ET on ABC and ESPN, Caesars Superdome, New Orleans.*
+
+The teams come from the quarterfinal winners. We add both looks as soon as the matchup is set and the schools post.
+
+Game page: [Sugar Bowl](/bowl-games/sugar-bowl-2027).
+
+### CFP National Championship Uniforms
+
+*College Football Playoff National Championship. Monday, January 25, 7:30 p.m. ET on ABC, Allegiant Stadium, Las Vegas.*
+
+The teams come from the quarterfinal winners. We add both looks as soon as the matchup is set and the schools post.
+
+Game page: [CFP National Championship](/bowl-games/cfp-national-championship-2027).
 
 ## Frequently Asked Questions
 
-**When does the 2026-27 college football bowl season start?**
+**What uniforms are teams wearing in bowl games in 2026?**
 
-Saturday, December 12, 2026, with the Cricket Celebration Bowl at Mercedes-Benz Stadium in Atlanta at noon Eastern on ABC.
+We have not found a bowl uniform post from any school as of Monday, December 7. Most schools post a photo or video in the last few days before kickoff, and this page adds each one, with the post embedded, the day it goes up. Until then each team is listed with its expected jersey color.
+
+**When does the 2026-27 bowl season start?**
+
+Saturday, December 12, 2026, with the Cricket Celebration Bowl between Prairie View A&M and South Carolina State at noon Eastern on ABC at Mercedes-Benz Stadium in Atlanta. The first FBS bowls are on Tuesday, December 15: Kennesaw State vs. Tulsa in the Salute to Veterans Bowl and North Texas vs. Buffalo in the Frisco Football Classic, both on ESPN.
 
 **How many bowl games are there in 2026-27?**
 
-36 bowl games and 11 College Football Playoff games, per ESPN's schedule.
+37 bowl games, including the new TransPerfect San Juan Bowl, plus 11 College Football Playoff games: four first-round games, four quarterfinals, two semifinals and the national championship, per ESPN's postseason schedule.
 
-**When are the 2026 bowl matchups announced?**
+**Who decides which team wears white in a bowl game?**
 
-On Selection Day, Sunday, December 6, after the 12-team playoff field was revealed. The Celebration, Puerto Rico, Famous Idaho Potato, 68 Ventures, Military, Holiday, Pop-Tarts, Alamo and Citrus Bowl pairings were out by Sunday afternoon, and the rest are named through Sunday.
+Each bowl names a designated home team, and that team gets first choice of jersey color. ESPN's listing shows which team is home. The home team usually picks its color, but a team like LSU, which wears white at home, can put its opponent in color.
 
-**What is the new bowl game in 2026?**
+**What will Alabama wear in the Gasparilla Bowl?**
 
-The Puerto Rico Bowl, on Tuesday, December 22 at 1:30 p.m. Eastern on ESPN at Juan Ramón Loubriel Stadium in Bayamón, Puerto Rico.
+Alabama is the home team in ESPN's listing for the Gasparilla Bowl against Cincinnati on Friday, December 18, so it is expected in crimson, its home jersey all season. Alabama has not posted its bowl uniform yet.
+
+**What will Clemson and Oklahoma State wear in the Pop-Tarts Bowl?**
+
+Neither has posted yet. Clemson is the home team in ESPN's listing and is expected in orange; Oklahoma State is expected in white. The game is Tuesday, December 29 at 5:30 p.m. on ESPN at Camping World Stadium in Orlando.
+
+**What will Oregon wear in the Alamo Bowl?**
+
+Oregon has not posted its uniform for the Alamo Bowl against Houston on Tuesday, December 29. Oregon has worn green, yellow, white and black this season, so there is no single home look to project. Its full season is on our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
+
+**What will LSU wear in the Liberty Bowl?**
+
+LSU is the home team in ESPN's listing for the Liberty Bowl against Iowa State on Saturday, January 2, and LSU wears white at home, so LSU is expected in white and Iowa State in cardinal. Neither has posted yet.
+
+**What bowl games are on New Year's Eve 2026?**
+
+Four: the ReliaQuest Bowl (Florida vs. Nebraska) at noon on ESPN, the Sun Bowl (SMU vs. UCLA) at 2 p.m. on CBS, the Las Vegas Bowl (USC vs. Ole Miss) at 3:45 p.m. on ESPN and the Texas Bowl (Baylor vs. Missouri) at 7:30 p.m. on ESPN.
 
 **What bowl games are on New Year's Day 2027?**
 
-Three College Football Playoff quarterfinals: Notre Dame in the Goodyear Cotton Bowl Classic in Arlington at noon Eastern on TNT, Georgia in the Chick-fil-A Peach Bowl in Atlanta at 4 p.m. on ABC/ESPN, and Wake Forest in the Rose Bowl Game in Pasadena at 8 p.m. on ESPN.
+Three playoff quarterfinals: the Cotton Bowl with No. 3 Notre Dame at noon on TNT, the Peach Bowl with No. 1 Georgia at 4 p.m. on ABC and ESPN, and the Rose Bowl with No. 4 Wake Forest at 8 p.m. on ESPN.
 
 **What bowl games are on Christmas Eve?**
 
-The Isleta New Mexico Bowl in Albuquerque at 2:30 p.m. Eastern and the Sheraton Hawai'i Bowl in Honolulu at 7 p.m. Eastern, both on ESPN.
+The New Mexico Bowl, Wyoming vs. Tulane, at 2:30 p.m. Eastern, and the Hawai'i Bowl, San Diego State vs. UNLV, at 7 p.m. Eastern, both on ESPN.
 
-**When is the Citrus Bowl in 2027?**
+**Which bowl games are played in baseball stadiums?**
 
-Saturday, January 2, 2027, at noon Eastern on ABC at Camping World Stadium in Orlando, with Oklahoma against Wisconsin. ABC has a tripleheader that day with the First Responder Bowl and the Liberty Bowl.
+Three: the San Juan Bowl at Hiram Bithorn Stadium in San Juan on December 16, the Pinstripe Bowl at Yankee Stadium (Virginia vs. Northwestern) and the Fenway Bowl at Fenway Park (James Madison vs. Pitt), both on December 26.
 
-**Which bowls are College Football Playoff games this year?**
+**When is the College Football Playoff national championship?**
 
-The Fiesta, Cotton, Peach and Rose Bowls are quarterfinals, and the Orange and Sugar Bowls are semifinals. The national championship is January 25 in Las Vegas.
+Monday, January 25, 2027, at 7:30 p.m. Eastern at Allegiant Stadium in Las Vegas. The semifinals are the Orange Bowl on Thursday, January 14 and the Sugar Bowl on Friday, January 15.
 
-**Where is the Las Vegas Bowl in 2026?**
+**Do teams wear a patch in bowl games?**
 
-Allegiant Stadium in Las Vegas, on Thursday, December 31 at 3:45 p.m. Eastern on ESPN. The same stadium hosts the playoff national championship on January 25.
+Many bowl teams add a patch with the bowl's logo to the jersey, and the playoff has its own patch. We note each patch when a school's uniform post shows it.
 
 ## More College Football Uniforms
 
-- **The playoff:** [College Football Playoff Uniforms 2026-27](/stories/college-football-playoff-uniforms-2026-27), every date, site and seed.
-- **Championship week:** [College Football Conference Championship Uniforms 2026](/stories/college-football-conference-championship-uniforms-2026).
-- **The contenders, ranked by uniform:** [The College Football Playoff Top 12, Ranked By Uniform (Plus Boise State)](/stories/college-football-playoff-top-12-uniforms-ranked-2026).
-- **Last regular-season weekend:** [College Football Rivalry Week Uniforms 2026](/stories/college-football-rivalry-week-uniforms-2026).
+- **Every bowl, one page each:** our [bowl games hub](/bowl-games).
+- **The playoff:** [College Football Playoff uniforms 2026-27](/stories/college-football-playoff-uniforms-2026-27), the bracket and every seed.
+- **The first round:** [College Football Playoff first round uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
+- **Every playoff team's record in every jersey:** [College Football Playoff teams' records by uniform](/stories/college-football-playoff-teams-record-by-uniform-2026).
+- **Championship week:** [College Football Conference Championship Uniforms 2026](/stories/college-football-conference-championship-uniforms-2026), with what all 20 teams wore.
 - **Where the colors came from:** [How every college football team got its colors](/stories/how-every-college-football-team-got-its-colors).
 
-We update this page as the rest of the bowl matchups are set, and again as every team posts its bowl uniform.
-
-<!-- JAKE'S TAKE: -->
+We update this page every day as teams post their bowl uniforms, and again after every game with what was worn and the final score.
