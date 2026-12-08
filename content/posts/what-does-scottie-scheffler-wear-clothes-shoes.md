@@ -3,7 +3,7 @@ title: "What Does Scottie Scheffler Wear? His Nike Clothes And Shoes, Major By M
 author: "colorway-sports-staff"
 category: "Golf"
 date: "2026-12-07"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "Scottie Scheffler wears Nike clothing and Nike shoes. Here is what he wore at the 2026 Masters, PGA Championship and U.S. Open, round by round where the tours' own posts show it, the Nike shoe built around his footwork, how to find out what he is wearing on any given day, and every 2027 major date."
 gradient: "linear-gradient(135deg, #111111 0%, #3A3F45 55%, #F2F2F2 130%)"
 cardStyle: words
@@ -111,6 +111,19 @@ Scheffler finished T4 at even par after 72, 68, 69 and 71, per [ESPN](https://ww
 
 Scheffler finished T4 at 7 under after 68, 68, 70 and 67, per [ESPN](https://www.espn.com/golf/player/results/_/id/9478). Ryan Fox won. We have not found an official post that clearly shows his clothing in any round at Birkdale, so we are not describing it here.
 
+## The Hero World Challenge, December 3 To 6, Albany: Scheffler Won, Tiger Had The Look
+
+Scheffler closed his year by winning the Hero World Challenge in The Bahamas, per the [AP](https://www.ajc.com/news/2026/12/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/). We have not found an official post that clearly shows his clothing that week, so we are not describing it here.
+
+**But the best look of the week was not Scheffler's. Tiger Woods's Sun Day Red look was definitely the best look of the week.** Woods hosts the event and played it, his first tournament since July 2024. He finished last of the 19 players who completed four rounds, at 300, and wore his traditional red on Sunday, per the [AP](https://www.ajc.com/news/2026/12/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-he-never-broke-par/). It was the first time he had finished 72 holes since the 2024 Masters, and he stayed to present Scheffler the trophy.
+
+Sun Day Red is Woods's own clothing brand with TaylorMade. On the first day it posted him in a **pale pink short-sleeved polo with gray stripes across the lower chest** and the small black tiger logo, **navy pants**, a **navy cap with the white tiger logo** and **white shoes**, calling the shirt "the all new Rhythm Pique Polo."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DggJ6WEkvrF/" data-instgrm-version="14" data-instgrm-captioned style="max-width: 540px; width: 100%;"><a href="https://www.instagram.com/p/DggJ6WEkvrF/" target="_blank" rel="noopener">View Tiger Woods in Sun Day Red at the Hero World Challenge on Instagram</a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Tiger Woods in the pink Rhythm Pique Polo, via <a href="https://www.instagram.com/sundayred/" target="_blank" rel="noopener">@sundayred</a> on Instagram</p>
+
 ## His Shoes
 
 Scheffler wears Nike golf shoes. The PGA Tour's account of how Nike built the **Nike Victory Pro 4** says the shoe was designed around his footwork, the shuffle of his right foot through impact, after two years of prototypes and testing. His first answer to the first prototype was "This isn't it," per the [PGA Tour](https://www.pgatour.com/article/news/equipment-report/2025/04/07/the-inside-story-of-scottie-scheffles-new-golf-shoes-nike-masters-augusta-national). [GOLF.com](https://golf.com/gear/shoes/scottie-scheffler-athletic-nike-golf-shoes-suit-powerful-swing/) reported he wore the Victory Pro 4 when he won the FedEx St. Jude Championship on August 16, 2026.
@@ -183,3 +196,6 @@ No. He is not on any of the seven team rosters for the 2027 TGL season.
 
 The PGA Tour's 2027 season opens with The American Express, January 21 to 24, an event he won in 2026. The 2027 Masters is April 8 to 11.
 
+**What did Tiger Woods wear at the 2026 Hero World Challenge?**
+
+Sun Day Red, his own brand with TaylorMade. On the first day it was a pale pink striped polo, navy pants, a navy tiger-logo cap and white shoes, per Sun Day Red's own post, and he wore his traditional red on Sunday. We think it was the best look of the week, even though Scheffler won.
