@@ -6,9 +6,16 @@ updatedDate: "2026-10-13"
 author: "colorway-sports-staff"
 excerpt: "Commanders jerseys 2026, ranked and graded: the black Hail Raiser, the burgundy heritage set and the new white primary, plus when Washington wears each of its uniforms."
 gradient: "linear-gradient(135deg, #5A1414 0%, #3a0d0d 55%, #FFB612 130%)"
+coverImage: "/images/posts/commanders-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "50% 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Seattle_Seahawks_(55685986166).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-washington-commanders.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams:

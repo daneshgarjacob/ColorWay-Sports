@@ -6,7 +6,14 @@ date: "2026-08-18"
 updatedDate: "2026-12-07"
 excerpt: "The 2026 NFL uniform schedule, updated December 7: uniforms for all 32 NFL teams, what every team wears in Week 14, each club's next game and every alternate, throwback and Rivalries date left."
 gradient: "linear-gradient(135deg, #13294B 0%, #0B1A2F 52%, #2f6bed 100%)"
-cardStyle: words
+coverImage: "/images/posts/nfl-uniform-schedule-2026/cover.jpg"
+coverImagePosition: "40% 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_San_Francisco_49ers_(55685549982).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 kicker: Uniform Schedule
 logoSrc: "/logos/leagues/nfl.png"
 league: "nfl"

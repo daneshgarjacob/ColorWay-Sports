@@ -6,9 +6,16 @@ updatedDate: "2026-10-13"
 author: "colorway-sports-staff"
 excerpt: "Eagles jerseys 2026, ranked and graded: Kelly Green, midnight green, the white road set and the black alternate, plus the dates for all four Philadelphia uniforms."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007A33 130%)"
+coverImage: "/images/posts/eagles-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "40% 45%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Philadelphia_Eagles_(55683862796).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-philadelphia-eagles.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams:

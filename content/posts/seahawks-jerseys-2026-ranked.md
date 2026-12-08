@@ -5,9 +5,16 @@ date: "2026-09-16"
 updatedDate: "2026-10-13"
 excerpt: "Seahawks jerseys 2026, ranked: all four Seattle uniforms graded, from the white road set up to the royal blue throwback, plus when each one is worn."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a6b 55%, #69BE28 130%)"
+coverImage: "/images/posts/seahawks-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "45% 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Seattle_Seahawks_(55685986041).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-seattle-seahawks.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 author: "colorway-sports-staff"

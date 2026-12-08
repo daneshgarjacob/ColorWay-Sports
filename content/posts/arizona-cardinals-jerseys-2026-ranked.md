@@ -5,10 +5,17 @@ date: "2026-09-16"
 updatedDate: "2026-10-13"
 excerpt: "Arizona Cardinals jerseys 2026, ranked: the desert Rivalries jersey, cardinal red, white and black, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
+coverImage: "/images/posts/arizona-cardinals-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "45% 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_Arizona_Cardinals_(55683538424).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 author: "colorway-sports-staff"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-arizona-cardinals.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams: ["arizona-cardinals"]

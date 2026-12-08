@@ -5,10 +5,14 @@ date: "2026-08-05"
 updatedDate: "2026-12-07"
 excerpt: "The Cowboys uniform this week and every 2026 game: white ten times, navy three, the all-white Color Rush three and the Thanksgiving Classic."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
-cardStyle: words
 coverImage: "/images/posts/cowboys-uniform-schedule-2026/cover.jpg"
-coverImagePosition: "center center"
+coverImagePosition: "75% 35%"
 coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_Dallas_Cowboys_(55684974387).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-dallas-cowboys.png"
 league: nfl

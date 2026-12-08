@@ -5,10 +5,14 @@ date: "2026-08-05"
 updatedDate: "2026-12-06"
 excerpt: "The Eagles uniform this week and every 2026 game: Kelly Green in Week 9 vs. the Giants and Week 16 vs. the Texans, all-black in Week 15 vs. Seattle."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
-cardStyle: words
 coverImage: "/images/posts/eagles-uniform-schedule-2026/cover.jpg"
-coverImagePosition: "center center"
+coverImagePosition: "40% 35%"
 coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:2026_Commanders_at_Eagles_-_Jalen_Hurts_%26_Nick_Cross.jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-philadelphia-eagles.png"
 league: nfl

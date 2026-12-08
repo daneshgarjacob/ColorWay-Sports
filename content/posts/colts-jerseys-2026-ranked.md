@@ -5,10 +5,17 @@ date: "2026-09-16"
 updatedDate: "2026-11-19"
 excerpt: "Indianapolis Colts jerseys 2026, ranked: Indiana Nights, the royal blue home, the white and the new Anvil Strike, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
+coverImage: "/images/posts/colts-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "55% 45%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Indianapolis_Colts_(55686771115).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 author: "colorway-sports-staff"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-indianapolis-colts.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams: ["indianapolis-colts"]

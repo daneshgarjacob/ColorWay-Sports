@@ -5,10 +5,17 @@ date: "2026-09-16"
 updatedDate: "2026-10-13"
 excerpt: "New York Giants jerseys 2026, ranked: all four uniforms graded from the Legacy Blue throwback to the white road set, with every date each one is worn."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
+coverImage: "/images/posts/new-york-giants-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "35% 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._New_York_Giants_(55685384477).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 author: "colorway-sports-staff"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-new-york-giants.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams: ["new-york-giants"]

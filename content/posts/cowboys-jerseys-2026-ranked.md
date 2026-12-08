@@ -6,9 +6,16 @@ updatedDate: "2026-10-13"
 author: "colorway-sports-staff"
 excerpt: "Cowboys jerseys 2026, ranked and graded: the white home set, the navy road jersey, the all-white Color Rush and the Thanksgiving Classic uniforms, plus every date."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
+coverImage: "/images/posts/cowboys-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "35% 40%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_Dallas_Cowboys_(55686087278).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-dallas-cowboys.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams:

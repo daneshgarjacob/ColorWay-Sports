@@ -6,9 +6,16 @@ updatedDate: "2026-10-13"
 author: "colorway-sports-staff"
 excerpt: "49ers jerseys 2026, ranked and graded: scarlet, white, both 1994 throwback uniforms and the all-black Rivalries set, with every date San Francisco wears them."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
+coverImage: "/images/posts/49ers-jerseys-2026-ranked/cover.jpg"
+coverImagePosition: "30% 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "All-Pro Reels / Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_San_Francisco_49ers_(55686952405).jpg"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-san-francisco-49ers.png"
-cardStyle: words
 kicker: Ranked
 league: nfl
 teams:
