@@ -105,18 +105,30 @@ export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; classNa
   const href = day === today ? OTD_PATH : `${OTD_PATH}/${otdSlug(day)}`;
   // Same frame and type scale as the homepage Jersey of the Day card above it.
   return (
-    <div className={`rounded-xl border border-border bg-white p-4 ${className}`}>
-      <Link prefetch={false} href={href} className="group block no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
-        {/* Jake 12/7: no credit line on the homepage card; the credit shows on the day page. */}
-        <OtdImage entry={lead} className="mb-3" showCredit={false} />
-        <p className="m-0 font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
-          On This Day &middot; {lead.year}
-        </p>
-        <p className="mt-1 mb-0 font-display text-[17px] font-extrabold text-black leading-tight group-hover:text-orange transition-colors">
-          {lead.headline}
-        </p>
-        <p className="mt-1.5 mb-0 text-[14px] text-[#3a3f47] leading-snug line-clamp-3">{lead.text}</p>
-        <p className="mt-2 mb-0 font-display text-[12px] font-extrabold text-orange">More from this day &rarr;</p>
+    <div className={`rounded-xl border border-border bg-white p-3 ${className}`}>
+      <Link prefetch={false} href={href} className="group flex items-center gap-3 no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
+        {/* Jake 12/7: compact row so the card doesn't outweigh the lead story; no credit line here (it shows on the day page). */}
+        {lead.image && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={lead.image}
+            alt={lead.imageAlt ?? lead.headline}
+            width={96}
+            height={96}
+            loading="lazy"
+            decoding="async"
+            className="block h-24 w-24 shrink-0 rounded-lg object-cover m-0!"
+          />
+        )}
+        <span className="block min-w-0">
+          <span className="block font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
+            On This Day &middot; {lead.year}
+          </span>
+          <span className="mt-1 block font-display text-[15px] font-extrabold text-black leading-tight group-hover:text-orange transition-colors">
+            {lead.headline}
+          </span>
+          <span className="mt-1.5 block font-display text-[12px] font-extrabold text-orange">More from this day &rarr;</span>
+        </span>
       </Link>
     </div>
   );
