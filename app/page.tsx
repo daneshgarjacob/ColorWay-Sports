@@ -206,7 +206,8 @@ export default async function Home() {
     // why LSU wears white (Texas at LSU tonight; team-free Tiger Stadium cover).
     // Right = Miami's 2001 throwbacks, worn again today in orange vs Duke.
     // 11/18 (Jake): Winter Classic jerseys are the hot topic; pin the Utah/Colorado reveal (NHL reveal photo cover).
-    { slug: "utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027", pinned: "2026-11-18" },
+    // 12/8 (Jake): the throwbacks ranking is a top story (replaces the expired Utah/Colorado pin).
+    { slug: "best-nfl-throwback-uniforms-2026-ranked", pinned: "2026-12-08" },
     { slug: "nfl-uniform-tracker-2026", pinned: "2026-09-16", standing: true },
     { slug: "miami-2001-throwback-uniforms", pinned: "2026-11-14" },
   ];

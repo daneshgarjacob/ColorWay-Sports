@@ -8,6 +8,9 @@
  */
 import data from "@/content/data/on-this-day.json";
 import { etToday } from "@/lib/jerseyOfTheDay";
+import { srcSetFor } from "@/lib/imageVariants";
+import { cfbTeamBySchool } from "@/lib/cfbTeams";
+import { LEAGUE_LOGOS, TEAM_LOGOS, TEAM_LOGO_BY_SLUG, displayNameForSlug, teamSlug } from "@/lib/teamLogos";
 
 export interface OnThisDayEntry {
   year: number;
@@ -105,4 +108,55 @@ export function otdDescription(mmdd: string): string {
   const base = `What happened in sports uniforms on ${otdLabel(mmdd)}: logo unveilings, jersey debuts and retired numbers, each with its source.`;
   const full = lead ? `${base} ${lead}.` : base;
   return full.length > 220 ? `${full.slice(0, 217).replace(/\s+\S*$/, "")}...` : full;
+}
+
+// ---------------------------------------------------------------------------
+// Card tile (12/8). The homepage card shows a 96px tile every day it can,
+// without a drawn stand-in. Resolved server-side, first hit wins:
+//   1. the entry's own image;
+//   2. the teams' logos (one, or two side by side), or the league logo when a
+//      team has no logo of its own (old names like the St. Louis Rams).
+// Nothing resolves -> no tile, text only.
+
+export type OtdTile =
+  | { kind: "image"; src: string; srcSet?: string; alt: string; source: "entry" }
+  | { kind: "logos"; logos: { src: string; alt: string }[]; source: "teams" | "league" };
+
+// Real league marks only; the college ball icons are drawn in-house, so they are left out.
+const OTD_LEAGUE_LOGOS: Record<string, { src: string; name: string }> = {
+  NFL: { src: LEAGUE_LOGOS.nfl, name: "NFL" },
+  NBA: { src: LEAGUE_LOGOS.nba, name: "NBA" },
+  MLB: { src: LEAGUE_LOGOS.mlb, name: "MLB" },
+  NHL: { src: LEAGUE_LOGOS.nhl, name: "NHL" },
+};
+
+/** A logo for a team name as an entry writes it ("Army", "Miami Heat"). Historic names stay unresolved. */
+function otdTeamLogo(name: string, league: string): { src: string; slug: string; fullName: string } | null {
+  const exact = TEAM_LOGOS[name];
+  if (exact) return { src: exact, slug: teamSlug(name), fullName: name };
+  if (/college/i.test(league)) {
+    const cfb = cfbTeamBySchool(name);
+    if (cfb?.logo) return { src: cfb.logo, slug: cfb.id, fullName: cfb.fullName ?? name };
+    // Basketball-only schools (Creighton) live in the slug map.
+    const prefix = `${teamSlug(name)}-`;
+    const hit = Object.entries(TEAM_LOGO_BY_SLUG).find(([s, src]) => s.startsWith(prefix) && src.includes("/ncaa-"));
+    if (hit) return { src: hit[1], slug: hit[0], fullName: displayNameForSlug(hit[0]) };
+  }
+  return null;
+}
+
+export function otdTile(entry: OnThisDayEntry): OtdTile | null {
+  if (entry.image) {
+    return { kind: "image", src: entry.image, srcSet: srcSetFor(entry.image), alt: entry.imageAlt ?? entry.headline, source: "entry" };
+  }
+  const teams = entry.teams.map((t) => otdTeamLogo(t, entry.league));
+
+  // Jake 12/8: a related story's cover can show a different year's uniform than the
+  // headline, so it is not used; logos unless the entry has its own exact photo.
+  if (teams.length > 0 && teams.length <= 2 && teams.every(Boolean)) {
+    return { kind: "logos", source: "teams", logos: teams.map((t) => ({ src: t!.src, alt: `${t!.fullName} logo` })) };
+  }
+  const league = OTD_LEAGUE_LOGOS[entry.league];
+  if (league) return { kind: "logos", source: "league", logos: [{ src: league.src, alt: `${league.name} logo` }] };
+  return null;
 }

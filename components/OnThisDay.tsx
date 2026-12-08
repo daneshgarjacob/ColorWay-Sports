@@ -4,6 +4,7 @@ import {
   otdEntries,
   otdLabel,
   otdSlug,
+  otdTile,
   otdToday,
   type OnThisDayEntry,
 } from "@/lib/onThisDay";
@@ -101,6 +102,7 @@ export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; classNa
   const entries = otdEntries(day);
   if (entries.length === 0) return null;
   const lead = entries[entries.length - 1]; // most recent year first in the card
+  const tile = otdTile(lead);
   // Today's entries live at /on-this-day itself; other days at their dated page.
   const href = day === today ? OTD_PATH : `${OTD_PATH}/${otdSlug(day)}`;
   // Same frame and type scale as the homepage Jersey of the Day card above it.
@@ -108,17 +110,37 @@ export function OnThisDayCard({ mmdd, className = "" }: { mmdd?: string; classNa
     <div className={`rounded-xl border border-border bg-white p-3 ${className}`}>
       <Link prefetch={false} href={href} className="group flex items-center gap-3 no-underline" aria-label={`On this day in uniform history, ${otdLabel(day)}: ${lead.headline}`}>
         {/* Jake 12/7: compact row so the card doesn't outweigh the lead story; no credit line here (it shows on the day page). */}
-        {lead.image && (
+        {/* Jake 12/8: a visual every day, 80px so the card stays as short as the text-only row. Entry photo, else team/league logos (lib/onThisDay otdTile). */}
+        {tile?.kind === "image" && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={lead.image}
-            alt={lead.imageAlt ?? lead.headline}
-            width={96}
-            height={96}
+            src={tile.src}
+            srcSet={tile.srcSet}
+            sizes="80px"
+            alt={tile.alt}
+            width={80}
+            height={80}
             loading="lazy"
             decoding="async"
-            className="block h-24 w-24 shrink-0 rounded-lg object-cover m-0!"
+            className="block h-20 w-20 shrink-0 rounded-lg object-cover m-0!"
           />
+        )}
+        {tile?.kind === "logos" && (
+          <span className="flex h-20 w-20 shrink-0 items-center justify-center gap-1 rounded-lg border border-border bg-[#f7f8fa] p-2">
+            {tile.logos.map((l) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={l.src}
+                src={l.src}
+                alt={l.alt}
+                width={tile.logos.length > 1 ? 30 : 56}
+                height={tile.logos.length > 1 ? 30 : 56}
+                loading="lazy"
+                decoding="async"
+                className={`block object-contain m-0! ${tile.logos.length > 1 ? "h-[30px] w-[30px]" : "h-14 w-14"}`}
+              />
+            ))}
+          </span>
         )}
         <span className="block min-w-0">
           <span className="block font-display text-[10px] font-extrabold uppercase tracking-[0.16em] text-orange">
