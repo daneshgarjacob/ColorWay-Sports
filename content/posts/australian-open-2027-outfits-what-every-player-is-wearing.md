@@ -38,7 +38,7 @@ The brand column is the brand each player wore in Melbourne in January 2026. New
 | Frances Tiafoe | lululemon | Not shown yet | White and blue batik-style print ([Tennisnerd](https://www.tennisnerd.net/gear/apparel/australian-open-2026-the-fashion-and-looks-of-the-tournament/62942)) |
 | Aryna Sabalenka | Nike | Not shown yet; last year she showed it January 7 | Sleeveless dress in curved blocks of hot pink, orange and black with thin blue trim ([SI](https://www.si.com/onsi/serve/style/two-legends-inspired-sabalenka-nike-kit-for-australian-open)) |
 | Elena Rybakina | Yonex | Not shown yet | Yonex Melbourne Dress in the final ([Women's Tennis Blog](https://womenstennisblog.com/2026/01/31/rybakina-australian-open-champion)) |
-| Coco Gauff | New Balance | Not shown yet; last year New Balance launched it January 16 | Marigold tank and pleated skirt, matching headband and wristband, white New Balance shoes ([New Balance on X](https://twitter.com/newbalance/status/2012300485147951531)) |
+| Coco Gauff | New Balance | Not shown yet; last year New Balance launched it January 16 | Tank and pleated skirt with matching headband and wristband: periwinkle (light purple) for day matches, marigold for night, white New Balance shoes ([New Balance on X](https://twitter.com/newbalance/status/2012300485147951531)) |
 | Iga Swiatek | On | Not shown yet | On; a mostly white tank and skirt appeared on On's site before the event ([SI](https://www.si.com/onsi/serve/style/tennis-fans-react-iga-swiatek-australian-open-kit)) |
 | Naomi Osaka | Nike | Not shown yet; hers was first seen on court last year | All-white walk-on look with hat, veil and parasol, then a turquoise tie-dye match kit ([ausopen.com](https://ausopen.com/articles/news/rod-laver-runway-osaka-turns-heads-court-meets-couture)) |
 
@@ -87,7 +87,7 @@ The year before, adidas released its 2025 Melbourne collection on January 8, 202
 
 **2027:** Gauff wears New Balance, which has given her a signature collection. Last year New Balance launched it on January 16, the day before the main draw.
 
-**2026:** The Coco Gauff Signature Collection: a marigold (deep orange-yellow) tank and pleated skirt with a matching headband and wristband, and white New Balance shoes. New Balance posted it here:
+**2026:** The Coco Gauff Signature Collection: a tank and pleated skirt with a matching headband and wristband, and white New Balance shoes, in two colors. She wore periwinkle (a light purple) for day matches, and the marigold (deep orange-yellow) version was made for night, per [Tennis.com](https://prod.tennis.com/news/articles/coco-gauff-custom-kit-new-balance-australian-open-now-shop). New Balance posted the marigold look here:
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/newbalance/status/2012300485147951531"></a></blockquote>
@@ -160,7 +160,7 @@ For her walk-on, a white wide-brimmed hat with a long sheer veil, a white paraso
 
 **What did Coco Gauff wear at the 2026 Australian Open?**
 
-The New Balance Coco Gauff Signature Collection: a marigold tank and pleated skirt with a matching headband and wristband, and white New Balance shoes, launched January 16, 2026.
+The New Balance Coco Gauff Signature Collection, launched January 16, 2026: a tank and pleated skirt with a matching headband and wristband, and white New Balance shoes. She wore the periwinkle (light purple) version for day matches, and the marigold version was made for night.
 
 **Who won the 2026 Australian Open?**
 
