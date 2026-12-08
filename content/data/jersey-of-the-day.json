@@ -1659,6 +1659,46 @@
    ],
    "shopQuery": "Seattle Seahawks royal throwback jersey",
    "_editorNote": "Added by the Mon 12/7 scheduled morning run; NOT yet seen by Jake (it was first on the option list given to him Sunday night; he had not picked). Worn that day: team-announced 12/2, x.com/Seahawks/status/2128188370237190321 (verified via syndication: @Seahawks, Dec 2 2026, one photo). colorwayGrade A- is the existing grade in seahawks-jerseys-2026-ranked ('We rank the royal blue throwback first and grade it an A-'), not a new grade. 'why' is a placeholder in our voice. Image is the photo from that Seahawks post (Cooper Kupp in the throwback), also the cover of the Monday night story. This jersey was also Jersey of the Day on 10/25. Other options for Jake: Pacers Statement vs. Heat, Pelicans Statement vs. Warriors, Nets Statement at Bulls (no grades on file). After the game: flip status to Confirmed from ESPN game photos and add the final. Mon 12/7 night pass: worn confirmed from ESPN's game photos (status flipped), final added (Seahawks 36, Cowboys 10, ESPN game 401873108); story moved to past tense. colorwayGrade and the placeholder why left unchanged."
+  },
+    "2026-12-08": {
+      "team": "San Jose Sharks",
+      "teamShort": "Sharks",
+      "league": "NHL",
+      "season": "2026-27",
+      "edition": "Hometown Remix",
+      "jerseyName": "Teal Hometown Remix",
+      "image": "/images/posts/nhl-daily-tracker/sharks-remix.jpg",
+      "imageAlt": "San Jose Sharks teal Hometown Remix jersey with the SJ shark crest, black sleeves and sleeve bands cut into rows of shark teeth with a pink gum line",
+      "imagePosition": "center center",
+      "imageFit": "contain",
+      "credit": {
+        "text": "San Jose Sharks",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/SanJoseSharks/status/2117272736406081769",
+        "label": "The Hometown Remix reveal, from the Sharks"
+      },
+      "worn": {
+        "date": "2026-12-08",
+        "matchup": "vs. Seattle Kraken, 10:00 p.m. ET, SAP Center",
+        "status": "Scheduled"
+      },
+      "why": "A great teal, and sleeve bands cut into rows of shark teeth with a pink gum line. Most people are knocking the teeth. We really like them.",
+      "whyPlaceholder": true,
+      "story": "The Sharks wear their teal Hometown Remix sweater tonight at home against the Seattle Kraken, the fourth of eight nights on the team's schedule for it this season. It debuted November 2 against Calgary. The crest is an SJ with the shark cutting through it, the sleeves and hem are black, and the sleeve bands are cut into rows of shark teeth over a pink gum line. We ranked it fifth of all 32 Remix jerseys.",
+      "scheduleSlug": "sharks-uniform-schedule-2026-27",
+      "scheduleLabel": "Sharks 2026-27 uniform schedule",
+      "related": [
+        {
+          "slug": "nhl-hometown-remix-jerseys-ranked",
+          "label": "Every Hometown Remix jersey, ranked"
+        },
+        {
+          "slug": "nhl-uniform-tracker-2026-27",
+          "label": "NHL uniform tracker: what every team wore"
+        }
+      ]
+    }
   }
- }
 }
