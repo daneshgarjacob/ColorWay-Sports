@@ -1639,12 +1639,12 @@
    "worn": {
     "date": "2026-12-07",
     "matchup": "vs. Dallas Cowboys, 8:15 p.m. ET on ESPN (Monday Night Football, Week 13)",
-    "status": "Announced",
-    "note": "Announced by the team on December 2 (\"Old school threads\"): the silver helmet, royal blue jersey and silver pants at Lumen Field. Dallas is scheduled in its primary white."
+    "status": "Confirmed",
+    "note": "Worn as announced, confirmed from ESPN's game photos: the silver helmet, royal blue jersey and silver pants. Dallas wore the silver star helmet, white jersey and silver-green pants. Final: Seahawks 36, Cowboys 10."
    },
    "why": "The last royal blue night of 2026, and the Seahawks jersey we rank first.",
    "whyPlaceholder": true,
-   "story": "The Seahawks wear their royal blue throwback against the Cowboys on Monday Night Football at Lumen Field: the silver helmet with the original hawk logo, a royal blue jersey with white block numbers and green trim, and silver pants. Per the team, it is the third and final throwback game of 2026 and the tenth since the uniform returned in 2023, and Seattle is 5-4 in it. This season it is 1-1: a 17-14 loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. We rank it first among Seattle's four uniforms and grade it an A-.",
+   "story": "The Seahawks wore their royal blue throwback against the Cowboys on Monday Night Football at Lumen Field: the silver helmet with the original hawk logo, a royal blue jersey with white block numbers and green trim, and silver pants. Per the team, it was the third and final throwback game of 2026 and the tenth since the uniform returned in 2023, and Seattle was 5-4 in it. Seattle won 36-10, so the throwback is 2-1 this season, after a 17-14 loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7, and 6-4 since 2023. Dallas wore the silver star helmet, white jersey and silver-green pants. We rank it first among Seattle's four uniforms and grade it an A-.",
    "scheduleSlug": "seahawks-uniform-schedule-2026",
    "scheduleLabel": "Seahawks 2026 uniform schedule",
    "related": [
@@ -1658,7 +1658,7 @@
     }
    ],
    "shopQuery": "Seattle Seahawks royal throwback jersey",
-   "_editorNote": "Added by the Mon 12/7 scheduled morning run; NOT yet seen by Jake (it was first on the option list given to him Sunday night; he had not picked). Worn that day: team-announced 12/2, x.com/Seahawks/status/2128188370237190321 (verified via syndication: @Seahawks, Dec 2 2026, one photo). colorwayGrade A- is the existing grade in seahawks-jerseys-2026-ranked ('We rank the royal blue throwback first and grade it an A-'), not a new grade. 'why' is a placeholder in our voice. Image is the photo from that Seahawks post (Cooper Kupp in the throwback), also the cover of the Monday night story. This jersey was also Jersey of the Day on 10/25. Other options for Jake: Pacers Statement vs. Heat, Pelicans Statement vs. Warriors, Nets Statement at Bulls (no grades on file). After the game: flip status to Confirmed from ESPN game photos and add the final."
+   "_editorNote": "Added by the Mon 12/7 scheduled morning run; NOT yet seen by Jake (it was first on the option list given to him Sunday night; he had not picked). Worn that day: team-announced 12/2, x.com/Seahawks/status/2128188370237190321 (verified via syndication: @Seahawks, Dec 2 2026, one photo). colorwayGrade A- is the existing grade in seahawks-jerseys-2026-ranked ('We rank the royal blue throwback first and grade it an A-'), not a new grade. 'why' is a placeholder in our voice. Image is the photo from that Seahawks post (Cooper Kupp in the throwback), also the cover of the Monday night story. This jersey was also Jersey of the Day on 10/25. Other options for Jake: Pacers Statement vs. Heat, Pelicans Statement vs. Warriors, Nets Statement at Bulls (no grades on file). After the game: flip status to Confirmed from ESPN game photos and add the final. Mon 12/7 night pass: worn confirmed from ESPN's game photos (status flipped), final added (Seahawks 36, Cowboys 10, ESPN game 401873108); story moved to past tense. colorwayGrade and the placeholder why left unchanged."
   }
  }
 }

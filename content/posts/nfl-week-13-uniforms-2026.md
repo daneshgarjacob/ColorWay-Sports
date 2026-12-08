@@ -33,6 +33,8 @@ Week 13 of the 2026 NFL season runs from Thursday, December 3 to Monday, Decembe
 
 **Update, Monday, December 7:** our grade for Monday night's **Cowboys at Seahawks** matchup is an **A+**, up from the A- we had it at. Seattle's royal blue throwback, with the silver helmet and silver pants, against Dallas in the silver star helmet, white jersey and silver pants: we absolutely love this jersey combination, and we love the different shades of blue and silver together. [The full Monday night story](/stories/cowboys-seahawks-monday-night-football-uniforms-2026).
 
+**Update, Monday night, December 7:** Week 13 is complete. **Final: Seahawks 36, Cowboys 10.** Both teams wore what was announced, checked against ESPN's game photos: Seattle in the **royal blue throwback with the silver helmet and silver pants**, and Dallas in the **silver star helmet, white jersey and silver-green pants**. The throwback is now 2-1 this season.
+
 Below is every Week 13 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look.
 
 ## The Week 13 Alternates And Throwbacks
@@ -127,7 +129,7 @@ San Francisco is **scheduled** in **white** on the uniform schedule it released 
 
 The wordmark helmet and striped pants are the best thing in the Giants' closet, and white and gold is a good opponent for royal blue. Our matchup grade: **B+**. See the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026) and the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
 
-### Dallas Cowboys At Seattle Seahawks: Royal Blue Throwback On Monday Night
+### Dallas Cowboys At Seattle Seahawks: Royal Blue Throwback On Monday Night (Final: Seahawks 36, Cowboys 10)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2128188370237190321"></a></blockquote>
@@ -139,11 +141,11 @@ The wordmark helmet and striped pants are the best thing in the Giants' closet, 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Cowboys' 2026 uniform schedule, with Week 13 at Seattle in primary white, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Seattle gave its **royal blue throwback** three prime-time dates in 2026, and this is the third, **confirmed**: the team posted "Old school threads" on Wednesday, December 2, with a story saying it wears **its royal blue jerseys and silver pants** against Dallas, with the **silver helmet**, the 1990s look the team brought back in 2023. It is 1-1 this season: a 17-14 overtime loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. Per the team, this is the third and final throwback game of 2026 and the tenth since the 2023 debut, and Seattle is **5-4** in it.
+**Monday, 8:15 p.m. ET, ESPN and ABC. Final: Seahawks 36, Cowboys 10.** Both teams wore what was announced, checked against ESPN's game photos: Seattle in the royal blue throwback, silver helmet and silver pants, and Dallas in the silver star helmet, white jersey and silver-green pants. Zach Charbonnet ran for two touchdowns, and the throwback is now 2-1 this season and, counting from the team's 5-4, 6-4 since 2023. Seattle gave its **royal blue throwback** three prime-time dates in 2026, and this is the third, **confirmed**: the team posted "Old school threads" on Wednesday, December 2, with a story saying it wears **its royal blue jerseys and silver pants** against Dallas, with the **silver helmet**, the 1990s look the team brought back in 2023. It is 1-1 this season: a 17-14 overtime loss at Denver in Week 6 and a 20-3 win over Kansas City in Week 7. Per the team, this is the third and final throwback game of 2026 and the tenth since the 2023 debut, and Seattle is **5-4** in it.
 
-Dallas put "DAL @ SEA, Primary White" on the uniform schedule it posted on September 2, **scheduled**: the **silver star helmet, white jersey and silver pants**. The graphic does not name the pants; the Cowboys have worn the blue-green silver pants with white on the road.
+Dallas put "DAL @ SEA, Primary White" on the uniform schedule it posted on September 2, and wore it: the **silver star helmet, white jersey and silver-green pants**. The graphic did not name the pants; the game photos show the blue-green silver pants the Cowboys have worn with white on the road.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-white-home.jpg" alt="Dallas Cowboys white jersey, scheduled at Seattle on Monday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue throwback jersey, confirmed against the Cowboys on Monday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-white-home.jpg" alt="Dallas Cowboys white jersey, worn at Seattle on Monday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue throwback jersey, worn against the Cowboys on Monday Night Football in Week 13 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure></div>
 
 Royal blue and silver against white and silver, two silver helmets, under the lights. We absolutely love this jersey combination, and we love the different shades of blue and silver together. Our matchup grade: **A+**. Every detail is in [Cowboys vs. Seahawks on Monday Night Football](/stories/cowboys-seahawks-monday-night-football-uniforms-2026). See the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026) and the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026).
 
@@ -151,7 +153,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 - **Thursday, 8:15 p.m. ET, Prime Video:** Chiefs at Rams, white against the gold Classic Sol throwback. Both worn as listed. Final: Chiefs 17, Rams 10.
 - **Sunday, 8:20 p.m. ET, NBC:** Texans at Steelers, all white against the 1933 throwback and gold helmet. Both worn as announced. Final: Steelers 13, Texans 10.
-- **Monday, 8:15 p.m. ET, ESPN and ABC:** Cowboys at Seahawks, white against the royal blue throwback. Seahawks confirmed, Cowboys scheduled.
+- **Monday, 8:15 p.m. ET, ESPN and ABC:** Cowboys at Seahawks, white against the royal blue throwback. Both worn. Final: Seahawks 36, Cowboys 10.
 
 ## The Rest Of Week 13
 
@@ -266,7 +268,7 @@ Royal blue and silver against white and silver, two silver helmets, under the li
 
 ### Monday, December 7
 
-- **Dallas Cowboys at Seattle Seahawks**, 8:15 p.m. ET, ESPN and ABC. Cowboys: silver helmet, white jersey (scheduled). Seahawks: royal blue throwback, silver helmet, silver pants (confirmed). Matchup grade: A+.
+- **Dallas Cowboys at Seattle Seahawks**, final: Seahawks 36, Cowboys 10. Cowboys: silver helmet, white jersey, silver-green pants (worn). Seahawks: royal blue throwback, silver helmet, silver pants (worn). Matchup grade: A+.
 
 ### Byes
 
@@ -284,7 +286,7 @@ Every unbeaten and winless uniform on the field this week, from the Dolphins' 0-
 
 **What uniforms are NFL teams wearing in Week 13 of 2026?**
 
-The Rams wore the gold Classic Sol throwback and lost 17-10 to the Chiefs on Thursday night. On Sunday the Chargers wore gold Charger Power at Tampa Bay against the Buccaneers' white creamsicle throwback (Buccaneers 20-12), the Patriots wore the Nor'easter Rivalries uniform against Buffalo (Patriots 26-24), the Falcons wore the 1966 throwback against Detroit (Lions 20-12), the Giants wore Legacy Blue against San Francisco (49ers 33-23) and the Bears wore their white 1936 Classic against Jacksonville (Bears 27-9). On Sunday night the Steelers wore the 1933 throwback with the gold helmet and beat Houston 13-10, and on Monday night the Seahawks wear their royal blue throwback against Dallas. Most other teams wear their standard sets, home in color and visitors in white.
+The Rams wore the gold Classic Sol throwback and lost 17-10 to the Chiefs on Thursday night. On Sunday the Chargers wore gold Charger Power at Tampa Bay against the Buccaneers' white creamsicle throwback (Buccaneers 20-12), the Patriots wore the Nor'easter Rivalries uniform against Buffalo (Patriots 26-24), the Falcons wore the 1966 throwback against Detroit (Lions 20-12), the Giants wore Legacy Blue against San Francisco (49ers 33-23) and the Bears wore their white 1936 Classic against Jacksonville (Bears 27-9). On Sunday night the Steelers wore the 1933 throwback with the gold helmet and beat Houston 13-10, and on Monday night the Seahawks wore their royal blue throwback and beat Dallas 36-10. Most other teams wear their standard sets, home in color and visitors in white.
 
 **Are the Rams and Chargers both wearing gold this week?**
 
@@ -312,7 +314,7 @@ Yes, Legacy Blue, on the schedule the Giants published September 2 and confirmed
 
 **Are the Seahawks wearing throwbacks on Monday Night Football?**
 
-Yes. Seattle confirmed on December 2 that it wears the royal blue throwback with the silver helmet and silver pants against Dallas on Monday, December 7, the third and final throwback game of 2026. Seattle is 5-4 in the uniform since 2023. Dallas is scheduled in primary white. We grade the matchup an A+.
+Yes. Seattle confirmed on December 2 that it would wear the royal blue throwback with the silver helmet and silver pants against Dallas on Monday, December 7, the third and final throwback game of 2026, and it did, in a 36-10 win. Seattle was 5-4 in the uniform since 2023 before the game, per the team. Dallas wore primary white with silver-green pants. We grade the matchup an A+.
 
 **Are the Steelers wearing the 1933 throwback on Sunday Night Football?**
 

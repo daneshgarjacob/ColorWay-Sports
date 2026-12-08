@@ -147,17 +147,6 @@ const result = (r) => `a ${Math.max(r.mine, r.theirs)}-${Math.min(r.mine, r.thei
 function nowParagraph(tri, short, rows) {
   const last = rows.filter((r) => r.played).at(-1);
   const next = rows.find((r) => !r.played && r.d >= today);
-  // tonight: the first date from today on with a game not yet played
-  const jshort = (tri, call) => (call ? jersey(tri, call).replace(/^the /, "").replace(/ jersey(?= with|$)/, "") : "jersey call not posted yet");
-  const night = games.filter((g) => g.d >= today && !WORN[`${g.d} ${g.a}@${g.h}`]?.score).map((g) => g.d).sort()[0];
-  const nightGames = night ? games.filter((g) => g.d === night).sort((x, y) => x.h.localeCompare(y.h)) : [];
-  const isTonight = night === today;
-  const nightRows = nightGames.map((g) => `| ${link(g.a)} at ${link(g.h)}${isQF(g) ? " (NBA Cup)" : ""} | ${jshort(g.a, ANN[g.a]?.games?.[g.d])} | ${jshort(g.h, ANN[g.h]?.games?.[g.d])} |`);
-  const nightBlock = night
-    ? `### ${isTonight ? `What NBA Teams Are Wearing Tonight (${dayFmt(night)})` : `What NBA Teams Wear Next: ${dayFmt(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\nEvery jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).`
-    : "The 2026-27 regular season is complete.";
-  const nightSpecial = nightGames.flatMap((g) => [[g.a, g.h, false], [g.h, g.a, true]]).filter(([tri]) => { const c = ANN[tri]?.games?.[night]; return c && !BASIC.has(c); });
-  const answer = `**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. ${night ? `${isTonight ? "Tonight" : `On ${dayFmt(night)}`} there ${nightGames.length === 1 ? "is one game" : `are ${num(nightGames.length)} games`}${nightSpecial.length ? `, and the special jerseys are ${list(nightSpecial.map(([tri, o, home]) => `the ${NAME[tri]} in ${jersey(tri, ANN[tri].games[night])} ${home ? "against" : "at"} the ${NAME[o]}`))}` : ", all in Association, Icon or Statement jerseys"}. ` : ""}Every team's jersey for every game is on its page below, updated the morning after each game.`;
 
   let p = `**Updated ${dayFmt(today)}.** `;
   if (last) {

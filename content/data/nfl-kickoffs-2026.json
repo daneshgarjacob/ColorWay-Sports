@@ -1,6 +1,6 @@
 {
  "source": "ESPN week scoreboard",
- "fetched": "2026-11-24T19:17:48.679Z",
+ "fetched": "2026-12-08T04:08:20.558Z",
  "games": [
   {
    "week": 1,
@@ -1615,6 +1615,15 @@
   },
   {
    "week": 13,
+   "away": "Cowboys",
+   "home": "Seahawks",
+   "kickoff": "2026-12-08T01:15Z",
+   "timeSet": true,
+   "venue": "Lumen Field",
+   "neutral": false
+  },
+  {
+   "week": 13,
    "away": "Chiefs",
    "home": "Rams",
    "kickoff": "2026-12-04T01:15Z",
@@ -1731,21 +1740,21 @@
    "neutral": false
   },
   {
-   "week": 13,
-   "away": "Cowboys",
-   "home": "Seahawks",
-   "kickoff": "2026-12-08T01:15Z",
-   "timeSet": true,
-   "venue": "Lumen Field",
-   "neutral": false
-  },
-  {
    "week": 14,
    "away": "Vikings",
    "home": "Patriots",
    "kickoff": "2026-12-11T01:15Z",
    "timeSet": true,
    "venue": "Gillette Stadium",
+   "neutral": false
+  },
+  {
+   "week": 14,
+   "away": "Chiefs",
+   "home": "Bengals",
+   "kickoff": "2026-12-13T18:00Z",
+   "timeSet": true,
+   "venue": "Paycor Stadium",
    "neutral": false
   },
   {
@@ -1827,15 +1836,6 @@
    "kickoff": "2026-12-13T21:05Z",
    "timeSet": true,
    "venue": "Allegiant Stadium",
-   "neutral": false
-  },
-  {
-   "week": 14,
-   "away": "Chiefs",
-   "home": "Bengals",
-   "kickoff": "2026-12-13T21:25Z",
-   "timeSet": true,
-   "venue": "Paycor Stadium",
    "neutral": false
   },
   {

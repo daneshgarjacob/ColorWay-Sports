@@ -4731,6 +4731,62 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Knicks white Association; Wizards red Icon; https://www.espn.com/nba/game/_/gameId/401937099)"
+    },
+    "2026-12-07 BKN@CHI": {
+      "score": {
+        "away": 118,
+        "home": 91
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Bulls white Association, Nets black NETS Statement; https://www.espn.com/nba/game/_/gameId/401937105)"
+    },
+    "2026-12-07 CHA@TOR": {
+      "score": {
+        "away": 111,
+        "home": 117
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Raptors red Icon, Hornets white CHARLOTTE Association; https://www.espn.com/nba/game/_/gameId/401937104)"
+    },
+    "2026-12-07 GSW@NOP": {
+      "score": {
+        "away": 120,
+        "home": 119
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pelicans red Crescent City Statement, Warriors royal blue Icon; https://www.espn.com/nba/game/_/gameId/401937106)"
+    },
+    "2026-12-07 MIA@IND": {
+      "score": {
+        "away": 110,
+        "home": 138
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pacers yellow pinstripe INDIANA Statement, Heat black Icon; https://www.espn.com/nba/game/_/gameId/401937103)"
     }
   }
 }
