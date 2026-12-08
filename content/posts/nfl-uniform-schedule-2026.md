@@ -181,6 +181,7 @@ The 2026 season is the most jersey-heavy year the NFL has had, with all sixteen 
 ## More NFL Uniform Coverage
 
 - [2026 NFL Uniform Tracker](/stories/nfl-uniform-tracker-2026): what every team actually wore, game by game, graded
+- [NFL Week 14 Uniforms 2026](/stories/nfl-week-14-uniforms-2026): every Week 14 matchup, including the Patriots' Pat Patriot throwback, the 49ers in all black and the Dolphins' white throwback
 - [NFL Week 13 Uniforms 2026](/stories/nfl-week-13-uniforms-2026): every Week 13 matchup, with pictures, pants and the story behind every alternate
 - [NFL Week 12 Uniforms 2026](/stories/nfl-week-12-uniforms-2026): Thanksgiving week, every look
 - [NFL Christmas Day Uniforms 2026](/stories/nfl-christmas-day-uniforms-2026): every team playing on December 25 and what it wears

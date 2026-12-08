@@ -282,7 +282,7 @@ export function nextQuiz(slug: string): Quiz {
 /** The best "keep reading" hub for each league, for the end-of-quiz screen.
  *  Dated on purpose: update the NFL line each week with the new week guide. */
 const LEAGUE_HUB: Record<string, QuizLink> = {
-  nfl: { label: "NFL Week 13 Uniforms: What Every Team Is Wearing", href: "/stories/nfl-week-13-uniforms-2026" },
+  nfl: { label: "NFL Week 14 Uniforms: What Every Team Is Wearing", href: "/stories/nfl-week-14-uniforms-2026" },
   nhl: { label: "NHL Hometown Remix Jerseys: All 32, With Debut Dates", href: "/stories/nhl-hometown-remix-2026-27" },
   nba: { label: "NBA Uniform Tracker: What Every Team Wore", href: "/nba-tracker" },
   mlb: { label: "MLB Uniform Tracker: What Every Team Wore", href: "/mlb-tracker" },

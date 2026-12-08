@@ -2,7 +2,7 @@
 title: "NBA Cup Semifinals 2026 Uniforms: Celtics Vs. Hawks And Spurs Vs. Grizzlies Jerseys, Courts And Records"
 category: "NBA"
 date: "2026-12-07"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "NBA Cup semifinal uniforms for Tuesday, December 8, 2026: the Celtics wear white at the Hawks, who wear their black Statement jersey, and the Spurs wear white at the Grizzlies, who wear their light blue Statement jersey, per the NBA's official uniform schedule. Tip times, Prime Video, both painted Cup courts and each team's record in tonight's jersey."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #5D76A9 55%, #C8A24A 130%)"
 cardStyle: words
@@ -52,6 +52,22 @@ The winners meet in the championship on **Friday, December 11, at Hinkle Fieldho
 <img src="/images/courts/nba/2026-27/cup/grizzlies.jpg" alt="Memphis Grizzlies 2026 NBA Cup court: gray floor, the blue bear-head logo on the gold trophy and a navy apron with light blue MEMPHIS wordmarks" style="display: block; width: 100%; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Grizzlies' NBA Cup court. Image: NBA</p>
+
+**The Grizzlies showed the court going down.** On Monday the team posted a video of the crew laying the Cup floor piece by piece on the bare concrete at FedExForum.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/memgrizz/status/2130035506196930723"></a></blockquote>
+</div>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The NBA Cup court being put together at FedExForum, via <a href="https://x.com/memgrizz" target="_blank" rel="noopener">@memgrizz</a></p>
+
+**Memphis confirmed the light blue on Tuesday** with its "Semifinal Kit Spotlight" post, four photos of the Statement jersey for tonight.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/memgrizz/status/2130361900395327976"></a></blockquote>
+</div>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Grizzlies' light blue Statement jersey for the semifinal, via <a href="https://x.com/memgrizz" target="_blank" rel="noopener">@memgrizz</a></p>
 
 ## Every Semifinal Jersey At A Glance
 
