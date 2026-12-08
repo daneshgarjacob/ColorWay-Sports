@@ -914,6 +914,7 @@
     "2026-12-07 COL@NYI": {"confirmed": true, "source": "MSG highlight frames via ESPN (Islanders home blue with orange; Avalanche road white with burgundy and blue)"},
     "2026-12-07 CBJ@TBL": {"confirmed": true, "source": "ESPN highlight frames (Lightning home blue; Blue Jackets road white with navy and red)"},
     "2026-12-07 NJD@NYR": {"confirmed": true, "source": "MSG highlight frames via ESPN (Rangers home blue; Devils road white with red and black)"},
+    "2026-12-07 WSH@VAN": {"confirmed": true, "source": "Sportsnet highlight frames via ESPN (Canucks black Skate alternate: black body with red and yellow stripes and the flying skate crest; Capitals road white with red and navy)", "home": {"call": "Black Skate Alternate", "color": "#000000", "image": "/images/posts/nhl-daily-tracker/canucks-skate.jpg"}},
     "2026-12-08 NSH@CGY": {"note": "Hometown Remix (team schedule, revealed Nov 2)", "home": {"call": "Hometown Remix", "color": "#C8102E"}},
     "2026-12-08 SEA@SJS": {"note": "Hometown Remix (team schedule, revealed Nov 2)", "home": {"call": "Hometown Remix", "color": "#006D75"}},
     "2026-12-08 VGK@MTL": {"note": "Hometown Remix (team schedule, revealed Nov 2)", "home": {"call": "Hometown Remix", "color": "#AF1E2D"}},

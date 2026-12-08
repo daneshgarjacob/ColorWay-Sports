@@ -1,9 +1,9 @@
 ---
-title: "Cowboys Vs. Seahawks Uniforms Tonight: Royal Blue Throwback Vs. White On Monday Night Football, Graded A+"
+title: "Cowboys Vs. Seahawks Uniforms: Royal Blue Throwback Vs. White On Monday Night Football, Graded A+"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "Cowboys vs. Seahawks uniforms for Monday Night Football, December 7, 2026: Seattle's royal blue throwback with the silver helmet and silver pants against Dallas in the silver star helmet, white jersey and silver pants. We grade the matchup an A+. Kickoff, TV, each team's record in these looks and what to watch for."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0b1a33 55%, #869397 130%)"
 cardStyle: words

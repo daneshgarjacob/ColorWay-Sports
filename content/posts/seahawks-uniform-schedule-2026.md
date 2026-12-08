@@ -3,7 +3,7 @@ topViewsRank: 9
 title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Christmas Day Rivalries jersey and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
@@ -132,7 +132,7 @@ Week 13 against Dallas on Monday Night Football, December 7, worn: the royal blu
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2115587643509723630"></a></blockquote>
 </div>
 
-Last week, Week 7 against Kansas City on Sunday Night Football, October 25, worn: the royal blue throwback with the silver helmet and silver pants. The Chiefs wore white over white pants, and Seattle won 20-3. We grade the matchup an A. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wears the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+In Week 7 against Kansas City on Sunday Night Football, October 25, Seattle wore the royal blue throwback with the silver helmet and silver pants. The Chiefs wore white over white pants, and Seattle won 20-3. We grade the matchup an A.
 
 **What uniform did the Seahawks wear last week?**
 

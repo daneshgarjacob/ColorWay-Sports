@@ -2,7 +2,7 @@
 title: "New York Rangers Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "What the Rangers wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #0038A8 0%, #CE1126 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["new-york-rangers"]
 ---
 
 <!-- nhl-top:start -->
-The New York Rangers wore the blue home sweater in their last game, a 9-2 loss to the New Jersey Devils at Madison Square Garden on Monday, December 7. Next up is Tuesday, December 8, on the road against the Carolina Hurricanes at Lenovo Center, and the Rangers are expected in the white road sweater.
+The New York Rangers wore the blue home sweater in their last game, a 9-2 loss to the New Jersey Devils at Madison Square Garden on Monday, December 7. Next up is tonight, Tuesday, December 8, on the road against the Carolina Hurricanes at Lenovo Center, and the Rangers are expected in the white road sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Rangers Sweater Check, Updated Monday, December 7, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>13</strong>, the blue home sweater <strong>12</strong>, the navy Shield third jersey <strong>4</strong>, the light blue Centennial jersey <strong>1</strong> <span style="color: #8892a0;">(30 of 30 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">None announced yet. Third jersey nights go into the game log below as soon as the Rangers announce them.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Rangers Sweater Check, Updated Tuesday, December 8, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>13</strong>, the blue home sweater <strong>12</strong>, the navy Shield third jersey <strong>4</strong>, the light blue Centennial jersey <strong>1</strong> <span style="color: #8892a0;">(30 of 30 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">None announced yet. Third jersey nights go into the game log below as soon as the Rangers announce them.</span></div></div>
 
 This is the full New York Rangers uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -70,7 +70,7 @@ The home dark, the road white, and the Navy Shield third. The league-wide Hometo
 
 **What are the New York Rangers wearing tonight?**
 
-Next game, Tuesday, December 8, on the road at the Carolina Hurricanes: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Rangers have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, on the road at the Carolina Hurricanes: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Rangers have announced a special, and every game is confirmed from game photos the morning after.
 
 **Did the Rangers wear their Centennial jerseys this season?**
 

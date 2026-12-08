@@ -2,7 +2,7 @@
 title: "NBA Cup Quarterfinals 2026 Uniforms: What Every Team Wears, Its Record In That Jersey And All Four Courts"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "NBA Cup quarterfinal uniforms for December 4 and 5: 76ers at Hawks, Spurs at Mavericks, Celtics at Pistons and Grizzlies at Trail Blazers, all on Prime Video. Every home team wears its Statement jersey on its painted Cup court and every visitor wears white. Final scores: Hawks 107-98, Spurs 129-122, Celtics 117-103 and Grizzlies 102-88, so the road team in white went 2-2 and the Trail Blazers lost in red for the first time. Every jersey by color, each team's record in it, tip times, TV and the Hinkle Fieldhouse final court."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #1d3f7a 55%, #C8A24A 130%)"
 cardStyle: words
@@ -178,7 +178,7 @@ The quarterfinals are the last NBA Cup games on the teams' own painted courts. T
 
 ## What Happens After The Quarterfinals
 
-The two East winners, the Hawks and Celtics, meet in one semifinal and the two West winners, the Spurs and Grizzlies, in the other, on December 8 or 9, at the higher seed's arena. The championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis, on Prime Video, and it does not count in the regular-season standings. The four teams that lose on December 4 and 5 still get an 82nd regular-season game, which the league adds later. We will post the semifinal jerseys as soon as the NBA lists them. Every NBA team's game-by-game jerseys are in our [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and every new jersey this season is in our [NBA uniforms guide](/stories/nba-uniforms-2026-27).
+The two East winners, the Hawks and Celtics, meet in one semifinal and the two West winners, the Spurs and Grizzlies, in the other, on Tuesday, December 8, at the higher seed's arena. The championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis, on Prime Video, and it does not count in the regular-season standings. The four teams that lose on December 4 and 5 still get an 82nd regular-season game, which the league adds later. We will post the semifinal jerseys as soon as the NBA lists them. Every NBA team's game-by-game jerseys are in our [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and every new jersey this season is in our [NBA uniforms guide](/stories/nba-uniforms-2026-27).
 
 ## Frequently Asked Questions
 
@@ -204,7 +204,7 @@ Yes. Each quarterfinal is at the home team's arena on its painted NBA Cup court,
 
 **Where are the NBA Cup semifinals and final?**
 
-The semifinals are December 8 or 9 at the higher seed's arena. The championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
+The semifinals are Tuesday, December 8, at the higher seed's arena. The championship is Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
 
 **Does the NBA Cup championship count in the standings?**
 

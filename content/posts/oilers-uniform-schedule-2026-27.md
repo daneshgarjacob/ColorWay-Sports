@@ -2,7 +2,7 @@
 title: "Oilers Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "What the Oilers wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #FF4C00 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["edmonton-oilers"]
 ---
 
 <!-- nhl-top:start -->
-The Edmonton Oilers wore the white road sweater in their last game, a 4-2 win over the Chicago Blackhawks at United Center on Sunday, December 6. Next up is Tuesday, December 8, on the road against the Minnesota Wild at Grand Casino Arena, and the Oilers are expected in the white road sweater.
+The Edmonton Oilers wore the white road sweater in their last game, a 4-2 win over the Chicago Blackhawks at United Center on Sunday, December 6. Next up is tonight, Tuesday, December 8, on the road against the Minnesota Wild at Grand Casino Arena, and the Oilers are expected in the white road sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Oilers Sweater Check, Updated Monday, December 7, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>13</strong>, the royal blue home sweater <strong>12</strong>, the cream Oil Country Tan alternate <strong>5</strong>, the black Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(32 of 32 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Thursday, December 17 vs. the Dallas Stars: the black Hometown Remix sweater, its 3rd night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Oilers Sweater Check, Updated Tuesday, December 8, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>13</strong>, the royal blue home sweater <strong>12</strong>, the cream Oil Country Tan alternate <strong>5</strong>, the black Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(32 of 32 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Thursday, December 17 vs. the Dallas Stars: the black Hometown Remix sweater, its 3rd night this season.</span></div></div>
 
 This is the full Edmonton Oilers uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -75,7 +75,7 @@ The home dark, the road white, and the Oil Country Tan Alternate third. The leag
 
 **What are the Edmonton Oilers wearing tonight?**
 
-Next game, Tuesday, December 8, on the road at the Minnesota Wild: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Oilers have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, on the road at the Minnesota Wild: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Oilers have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Edmonton Oilers Hometown Remix jersey look like?**
 
