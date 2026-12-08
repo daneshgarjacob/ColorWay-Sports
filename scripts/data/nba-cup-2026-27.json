@@ -1,11 +1,12 @@
 {
- "_readme": "NBA Cup 2026-27 knockout state, read by scripts/gen-nba-uniform-counts.mjs and gen-nba-schedule-tables.mjs. Update as rounds are played: add semifinal games to nba-schedule-2026-27.txt once the league dates them (Dec 8 or 9), and the quarterfinal losers' 82nd games (Dec 7, 9 or 10) once set. The championship does not count as a regular-season game and stays out of the schedule file.",
- "checked": "2026-11-29",
+ "_readme": "NBA Cup 2026-27 knockout state, read by scripts/gen-nba-uniform-counts.mjs, gen-nba-schedule-tables.mjs and lib/weekendHub.ts. Quarterfinals and semifinals are keyed date|away|home, value = conference; both rounds are also rows in nba-schedule-2026-27.txt (they count in the standings). quarterfinalLoserGames are the four quarterfinal losers' 82nd games, also in the schedule file. The championship does not count as a regular-season game and stays out of the schedule file.",
+ "checked": "2026-12-07",
  "sources": [
   "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
   "https://www.nba.com/news/nba-cup-101",
   "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-  "content-api-prod.nba.com team schedules (gameSubtype in-season-knockout, LockerVision uniform calls)"
+  "content-api-prod.nba.com team schedules (gameSubtype in-season-knockout, LockerVision uniform calls)",
+  "site.api.espn.com NBA scoreboard, dates 2026-12-07 to 2026-12-11 (checked 2026-12-07)"
  ],
  "groupPlayEnded": "2026-11-27",
  "quarterfinals": {
@@ -14,7 +15,15 @@
   "2026-12-05|BOS|DET": "East",
   "2026-12-05|MEM|POR": "West"
  },
- "semifinals": "December 8 or 9, at the higher seed's arena",
- "championship": "Friday, December 11 at Hinkle Fieldhouse in Indianapolis",
+ "semifinals": {
+  "2026-12-08|BOS|ATL": "East",
+  "2026-12-08|SAS|MEM": "West"
+ },
+ "semifinalTimes": {
+  "2026-12-08|BOS|ATL": "7:00 p.m. ET, Prime Video, State Farm Arena",
+  "2026-12-08|SAS|MEM": "9:30 p.m. ET, Prime Video, FedExForum"
+ },
+ "quarterfinalLoserGames": ["2026-12-10|DET|PHI", "2026-12-10|POR|DAL"],
+ "championship": "Friday, December 11 at Hinkle Fieldhouse in Indianapolis (8:00 p.m. ET, Prime Video)",
  "nonKnockoutGames": ["2026-12-06", "2026-12-07", "2026-12-10"]
 }

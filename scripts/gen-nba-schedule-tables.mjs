@@ -64,7 +64,9 @@ const WORN = fs.existsSync("scripts/data/nba-worn-2026-27.json")
   : {};
 
 const CUP = JSON.parse(fs.readFileSync("scripts/data/nba-cup-2026-27.json", "utf8"));
-const CUP_ADDED = new Set([...Object.keys(CUP.quarterfinals).map((k) => k.split("|")[0]), ...CUP.nonKnockoutGames]);
+const SEMIS = typeof CUP.semifinals === "object" ? CUP.semifinals : {};
+const CUP_ADDED = new Set([...Object.keys(CUP.quarterfinals), ...Object.keys(SEMIS)].map((k) => k.split("|")[0]).concat(CUP.nonKnockoutGames));
+const KO_KEYS = new Set([...Object.keys(CUP.quarterfinals), ...Object.keys(SEMIS), ...(CUP.quarterfinalLoserGames || [])]);
 const TODAY = process.argv.slice(2).find((a, i, xs) => xs[i - 1] === "--date")
   || new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 
@@ -142,7 +144,11 @@ for (const [slug, tri] of Object.entries(TEAMS)) {
     const added = mine.filter((g) => CUP_ADDED.has(g.d));
     if (added.length) {
       const pend = added.filter((g) => !ann.games[g.d]).length;
-      const what = added.length === 1 ? "The NBA Cup quarterfinal was" : `The ${added.length === 2 ? "two" : added.length} December games after NBA Cup group play were`;
+      const ko = added.map((g) => `${g.d}|${g.a}|${g.h}`);
+      const what = added.length === 1 ? "The NBA Cup quarterfinal was"
+        : ko.some((k) => k in SEMIS) ? "The NBA Cup quarterfinal and semifinal were"
+        : ko.some((k) => k in CUP.quarterfinals) && ko.every((k) => KO_KEYS.has(k)) ? "The NBA Cup quarterfinal and the game against another quarterfinal loser were"
+        : `The ${added.length === 2 ? "two" : added.length} December games after NBA Cup group play were`;
       note += ` ${what} added by the league after group play ended November 27${pend ? `; ${pend === added.length ? (pend === 1 ? "its jersey call is" : "their jersey calls are") : `${pend} jersey ${pend === 1 ? "call is" : "calls are"}`} not posted yet (TBA)` : `, with the league's posted jersey ${added.length === 1 ? "call" : "calls"}`}.`;
     }
   }

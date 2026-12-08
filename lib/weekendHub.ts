@@ -592,7 +592,7 @@ function buildNba(days: string[]) {
       id: `nba-${d}-${a}-${h}`.toLowerCase(),
       league: "NBA",
       date: d,
-      label: ko ? `NBA Cup Quarterfinal, ${ko}` : undefined,
+      label: ko ? `NBA Cup ${typeof cup.semifinals === "object" && `${d}|${a}|${h}` in cup.semifinals ? "Semifinal" : "Quarterfinal"}, ${ko}` : undefined,
       special: Boolean(tag),
       tag,
       grade: grades[`${d}|${a}|${h}`],

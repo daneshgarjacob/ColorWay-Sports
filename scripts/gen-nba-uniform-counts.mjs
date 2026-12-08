@@ -82,8 +82,12 @@ const games = fs.readFileSync("scripts/data/nba-schedule-2026-27.txt", "utf8")
 const ANN = JSON.parse(fs.readFileSync("scripts/data/nba-announced-uniforms-2026-27.json", "utf8"));
 const WORN = JSON.parse(fs.readFileSync("scripts/data/nba-worn-2026-27.json", "utf8")).games;
 const CUP = JSON.parse(fs.readFileSync("scripts/data/nba-cup-2026-27.json", "utf8"));
-const CUP_ADDED = new Set([...Object.keys(CUP.quarterfinals).map((k) => k.split("|")[0]), ...CUP.nonKnockoutGames]);
+const SEMIS = typeof CUP.semifinals === "object" ? CUP.semifinals : {};
+const QF_LOSER = new Set(CUP.quarterfinalLoserGames || []);
+const CUP_ADDED = new Set([...Object.keys(CUP.quarterfinals), ...Object.keys(SEMIS)].map((k) => k.split("|")[0]).concat(CUP.nonKnockoutGames));
 const isQF = (g) => `${g.d}|${g.a}|${g.h}` in CUP.quarterfinals;
+const isSF = (g) => `${g.d}|${g.a}|${g.h}` in SEMIS;
+const semisText = typeof CUP.semifinals === "string" ? CUP.semifinals : "Tuesday, December 8, at the higher seed's arena";
 
 // --- jersey color descriptions, from every NBA post's closet cards
 const TILE = Object.fromEntries([...fs.readFileSync("lib/nbaTileColors.ts", "utf8")
@@ -125,7 +129,7 @@ function teamGames(tri) {
     const played = Boolean(w && w.score);
     const sched = ANN[tri]?.games?.[g.d] || null;
     const side = played ? (home ? w.home : w.away) || {} : {};
-    const r = { ...g, home, oTri, opp: NAME[oTri], sched, played, qf: isQF(g), cupAdded: CUP_ADDED.has(g.d) };
+    const r = { ...g, home, oTri, opp: NAME[oTri], sched, played, qf: isQF(g), sf: isSF(g), qfLoser: QF_LOSER.has(`${g.d}|${g.a}|${g.h}`), cupAdded: CUP_ADDED.has(g.d) };
     if (played) {
       r.mine = home ? w.score.home : w.score.away;
       r.theirs = home ? w.score.away : w.score.home;
@@ -273,11 +277,15 @@ for (const [slug, tri] of Object.entries(hubOnly ? {} : TEAMS)) {
     let cup;
     const qf = rows.find((r) => r.qf);
     const added = rows.filter((r) => r.cupAdded && !r.qf);
-    if (qf) {
+    const g82 = rows.find((r) => r.sf || r.qfLoser);
+    if (qf && g82) {
+      cup = `That covers all ${rows.length} of the ${short}' games${called.length < rows.length ? ` (${called.length} with a posted jersey call)` : ""}, including the NBA Cup quarterfinal, ${dayFmt(qf.d)} ${where(qf)}${qf.sched ? `, in ${jersey(tri, qf.sched)}` : ""}, and game 82, ${g82.sf ? "the NBA Cup semifinal" : "one more regular-season game against another quarterfinal loser"}, ${dayFmt(g82.d)} ${where(g82)}${g82.sched ? `, in ${jersey(tri, g82.sched)}` : ", with the jersey call not posted yet"}.`;
+      cup += g82.sf ? ` The semifinal counts in the standings; the championship, ${CUP.championship}, does not.` : "";
+    } else if (qf) {
       cup = `That covers ${rows.length} of the ${short}' 82 games${called.length < rows.length ? ` (${called.length} with a posted jersey call)` : ""}, including the NBA Cup quarterfinal, ${dayFmt(qf.d)} ${where(qf)}`;
       cup += qf.sched ? `, in ${jersey(tri, qf.sched)}.` : ".";
       if (!qf.played) {
-        cup += ` Game 82 depends on that result. A win sends the ${short} to the semifinal, ${CUP.semifinals}, which counts as game 82. A loss means one more regular-season game against another quarterfinal loser, on December 7, 9 or 10, with the date and opponent set after the quarterfinals. The championship, ${CUP.championship}, does not count in the standings.`;
+        cup += ` Game 82 depends on that result. A win sends the ${short} to the semifinal, ${semisText}, which counts as game 82. A loss means one more regular-season game against another quarterfinal loser, on December 7, 9 or 10, with the date and opponent set after the quarterfinals. The championship, ${CUP.championship}, does not count in the standings.`;
       } else {
         cup += ` The ${short} ${qf.won ? "won it and play in the semifinal" : "lost it and play one more regular-season game against another quarterfinal loser"}; we add game 82 here as soon as the league dates it.`;
       }
@@ -377,7 +385,7 @@ The big number is how many games each jersey is scheduled for this season; the l
   const night = games.filter((g) => g.d >= today && !WORN[`${g.d} ${g.a}@${g.h}`]?.score).map((g) => g.d).sort()[0];
   const nightGames = night ? games.filter((g) => g.d === night).sort((x, y) => x.h.localeCompare(y.h)) : [];
   const isTonight = night === today;
-  const nightRows = nightGames.map((g) => `| ${link(g.a)} at ${link(g.h)}${isQF(g) ? " (NBA Cup)" : ""} | ${jshort(g.a, ANN[g.a]?.games?.[g.d])} | ${jshort(g.h, ANN[g.h]?.games?.[g.d])} |`);
+  const nightRows = nightGames.map((g) => `| ${link(g.a)} at ${link(g.h)}${isQF(g) ? " (NBA Cup)" : isSF(g) ? " (NBA Cup semifinal)" : ""} | ${jshort(g.a, ANN[g.a]?.games?.[g.d])} | ${jshort(g.h, ANN[g.h]?.games?.[g.d])} |`);
   const nightBlock = night
     ? `### ${isTonight ? `What NBA Teams Are Wearing Tonight (${dayFmt(night)})` : `What NBA Teams Wear Next: ${dayFmt(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\nEvery jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).`
     : "The 2026-27 regular season is complete.";
@@ -404,7 +412,20 @@ The big number is how many games each jersey is scheduled for this season; the l
     if (g.w?.score) return `${dayFmt(g.d)}: ${link(g.a)} ${g.w.score.away}, ${link(g.h)} ${g.w.score.home}`;
     return `${dayFmt(g.d)}: ${link(g.a)} at ${link(g.h)}${ja && jh ? `, the ${NAME[g.h]} in ${jh} and the ${NAME[g.a]} in ${ja}` : ""}`;
   };
-  const cup = `**NBA Cup:** group play ended ${dayFmt(CUP.groupPlayEnded)}. The quarterfinals are at the higher seed's arena, with jerseys from the league's posted calls:\n\n${qf.map((g) => `- ${qfLine(g)}`).join("\n")}\n\nThe semifinals are ${CUP.semifinals}, and the championship is ${CUP.championship}; it does not count in the standings. The other 22 clubs got two more regular-season games each, on ${list(CUP.nonKnockoutGames.map(fmt))}; those jersey calls are on each club page as soon as they are posted.`;
+  const sf = Object.keys(SEMIS).map((k) => { const [d, a, h] = k.split("|"); return { d, a, h, k, w: WORN[`${d} ${a}@${h}`] }; });
+  const sfLine = (g) => {
+    const ja = jersey(g.a, ANN[g.a]?.games?.[g.d]), jh = jersey(g.h, ANN[g.h]?.games?.[g.d]);
+    if (g.w?.score) return `${SEMIS[g.k]} semifinal, ${dayFmt(g.d)}: ${link(g.a)} ${g.w.score.away}, ${link(g.h)} ${g.w.score.home}`;
+    return `${SEMIS[g.k]} semifinal, ${dayFmt(g.d)}${CUP.semifinalTimes?.[g.k] ? `, ${CUP.semifinalTimes[g.k]}` : ""}: ${link(g.a)} at ${link(g.h)}${ja && jh ? `, the ${NAME[g.h]} in ${jh} and the ${NAME[g.a]} in ${ja}` : ""}`;
+  };
+  const sfBlock = sf.length
+    ? `The semifinals, also at the higher seed's arena and also counting in the standings:\n\n${sf.map((g) => `- ${sfLine(g)}`).join("\n")}\n\n`
+    : `The semifinals are ${semisText}. `;
+  const qfl = [...QF_LOSER].map((k) => { const [d, a, h] = k.split("|"); return { d, a, h }; });
+  const qflText = qfl.length
+    ? `The four quarterfinal losers play their 82nd game ${qfl.every((g) => g.d === qfl[0].d) ? dayFmt(qfl[0].d) : "in December"}: ${list(qfl.map((g) => { const ja = jersey(g.a, ANN[g.a]?.games?.[g.d]), jh = jersey(g.h, ANN[g.h]?.games?.[g.d]); return `${link(g.a)} at ${link(g.h)}${ja && jh ? ` (the ${NAME[g.h]} in ${jh}, the ${NAME[g.a]} in ${ja})` : ""}`; }))}. `
+    : "";
+  const cup = `**NBA Cup:** group play ended ${dayFmt(CUP.groupPlayEnded)}. The quarterfinals are at the higher seed's arena, with jerseys from the league's posted calls:\n\n${qf.map((g) => `- ${qfLine(g)}`).join("\n")}\n\n${sfBlock}${qflText}The championship is ${CUP.championship}; it does not count in the standings. The other 22 clubs got two more regular-season games each, on ${list(CUP.nonKnockoutGames.map(fmt))}; those jersey calls are on each club page as soon as they are posted.`;
 
   const hubNow = `<!-- nba-hub-now:start -->\n${answer}\n\n${nightBlock}\n\n${p}\n\n${week}\n\n${cup}\n<!-- nba-hub-now:end -->`;
   if (s.includes("<!-- nba-hub-now:start -->")) {
