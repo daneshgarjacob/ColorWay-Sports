@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-07"
 homepageHero: "2026-12-09"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "The Washington Commanders wore the burgundy helmet, white jersey and gold pants in a 27-20 loss at Tennessee on December 6, 2026, the same combination as Week 6 at San Francisco. We love this look. Every game Washington has worn it, the record, the history of the gold pants since 1937 and what the Commanders wear next."
 gradient: "linear-gradient(135deg, #5A1414 0%, #FFFFFF 55%, #FFB612 120%)"
 coverImage: "/images/posts/commanders-white-jersey-gold-pants-2026/cover.jpg"
@@ -69,6 +69,20 @@ The white jersey became Washington's primary in 2026, after only three games as 
 **Week 6 at San Francisco.** Both teams wore what they announced, and gold pants on both sides tied the picture together, with white against scarlet on top. The 49ers won 23-17 at Levi's Stadium.
 
 **Week 13 at Tennessee.** Carnell Tate caught an 83-yard touchdown pass on the Titans' first play, Jayden Daniels left in the first quarter with an injury, and Tennessee won 27-20 at Nissan Stadium. Both looks were checked against ESPN's game photos.
+
+**Our take on Commanders vs. Titans.** The game-day photos and video from Nashville put the two jerseys next to each other, Washington's white over gold pants against Titans Blue, and they look really good together. The Commanders finally are starting to have an identity with their jersey, which is nice. We still think they should change the logo on the helmet, but it is just nice to see.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Titans/status/2130064445606948906"></a></blockquote>
+</div>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Game-day photos from Titans vs. Commanders, December 6, via <a href="https://x.com/Titans" target="_blank" rel="noopener">@Titans</a></p>
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Titans/status/2130081224001515541"></a></blockquote>
+</div>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Slow-motion game footage, Titans Blue against Washington's white and gold, via <a href="https://x.com/Titans" target="_blank" rel="noopener">@Titans</a></p>
 
 ## Washington's Record In Every Combination This Season
 
