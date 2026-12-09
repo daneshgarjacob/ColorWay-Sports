@@ -35,6 +35,10 @@ export type MyTeamCard = {
     confirmed?: boolean;
     /** Sort key, ms. */
     at: number;
+    /** NBA/NHL: the game's date ("2026-12-09") and this club's raw jersey call
+     *  ("Statement Edition"), for the court strip on /tonight (lib/nbaCourts.mjs). */
+    date?: string;
+    call?: string;
     /** The other club in this game, when we track it (withOpponents). */
     vs?: { nickname: string; logo: string; look?: string; img?: string };
   };
@@ -133,6 +137,8 @@ function winterCards(now: Date, n: number): MyTeamCard[] {
         : undefined),
       confirmed: g.confirmed,
       at: Date.parse(`${g.date}T12:00:00Z`),
+      date: g.date,
+      call: g.uniform ?? g.expected,
     }));
     return withGames(card, list, n);
   });

@@ -5,7 +5,9 @@ import { Fragment } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { teamPagePath, type MyTeamCard } from "@/lib/myTeams";
-import { ORDER, LEAGUE_NAME, LEAGUE_LOGO, tonightMatchups } from "@/lib/tonight";
+import { ORDER, LEAGUE_NAME, LEAGUE_LOGO, tonightMatchups, type Matchup } from "@/lib/tonight";
+import { nbaCourtFor, NBA_SLUG_TRI } from "@/lib/nbaCourts.mjs";
+import { smallCopy } from "@/lib/imageVariants";
 import { revalidatePageWithin } from "@/lib/gameDayTitle";
 import { getAllPosts } from "@/lib/posts";
 
@@ -38,6 +40,33 @@ function Side({ c, solo }: { c?: MyTeamCard; solo?: boolean }) {
       <div className="text-[12px] leading-snug text-steel mt-0.5">{c.next?.look}</div>
       {solo && <div className="text-[11px] text-steel mt-0.5">{c.next?.opp}</div>}
     </Link>
+  );
+}
+
+// NBA games show the floor they are played on under the jerseys, the way the
+// 2026 playoff trackers did (Jake 12/9). lib/nbaCourts.mjs decides the court and
+// returns null when we are not sure, so those cards stay as they were.
+function Court({ g }: { g: Matchup }) {
+  if (g.league !== "NBA" || !g.away || g.away === g.home) return null;
+  const tri = NBA_SLUG_TRI[g.home.id.split(":")[1] as keyof typeof NBA_SLUG_TRI];
+  const n = g.home.next;
+  const court = tri && n?.date ? nbaCourtFor(tri, n.date, n.call) : null;
+  if (!court) return null;
+  return (
+    <figure className="mx-3 -mt-1 mb-4">
+      <div className="rounded-xl overflow-hidden bg-[#0b1a2f] aspect-[2/1]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={smallCopy(court.src, 600)}
+          alt={`${court.label} for ${g.away.nickname} at ${g.home.nickname}`}
+          className={`w-full h-full ${court.fit === "contain" ? "object-contain" : "object-cover"}`}
+          style={{ objectPosition: court.pos }}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <figcaption className="mt-1.5 text-center font-display text-[12px] font-extrabold uppercase tracking-[0.12em] text-steel">{court.label}</figcaption>
+    </figure>
   );
 }
 
@@ -103,7 +132,8 @@ export default async function TonightPage() {
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {/* items-start: NBA cards with a court strip are taller; the others keep their own height. */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 items-start">
               {games.filter((g) => g.league === l).map((g) => (
                 <div key={g.home.id + (g.away?.id ?? "")} className="rounded-2xl bg-white border border-black/[0.07] shadow-[0_1px_3px_rgba(0,0,0,0.04)] overflow-hidden hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow">
                   <div className="flex items-center justify-between px-4 pt-3 text-[10.5px] font-black uppercase tracking-[0.14em] text-steel font-display">
@@ -121,6 +151,7 @@ export default async function TonightPage() {
                       <Side c={g.home} solo />
                     )}
                   </div>
+                  <Court g={g} />
                 </div>
               ))}
             </div>

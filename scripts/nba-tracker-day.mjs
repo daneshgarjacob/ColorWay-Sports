@@ -40,6 +40,7 @@ import fs from "node:fs";
 import sharp from "sharp";
 import { cardShell } from "./nhl-card-d5.mjs";
 import { sideD5 } from "./mlb-card-d5.mjs";
+import { nbaCourtFor } from "../lib/nbaCourts.mjs";
 
 const POST = "content/posts/nba-uniform-tracker-2026-27.md";
 const WORN = JSON.parse(fs.readFileSync("scripts/data/nba-worn-2026-27.json", "utf8")).games;
@@ -47,6 +48,7 @@ const ANN = JSON.parse(fs.readFileSync("scripts/data/nba-announced-uniforms-2026
 const GRADES = JSON.parse(fs.readFileSync("scripts/data/nba-matchup-grades-2026-27.json", "utf8"));
 const TILES = new Set(JSON.parse(fs.readFileSync("lib/nbaTileFiles.json", "utf8")));
 const TILE_DIR = "/images/posts/nba-daily-tracker";
+const VARIANTS = JSON.parse(fs.readFileSync("lib/imageVariants.json", "utf8"));
 
 // tricode -> full name, short name (nickname), tile + /nba-tracker key
 const NBA_TEAMS = {
@@ -211,6 +213,19 @@ function sideHtml(info, oppShort, date) {
   return html.replace(/<img src="[^"]*"[^>]*\/>/, placeholder(info.name, info.call, info.swatch));
 }
 
+// The home floor under the score bar, like the 2026 playoff trackers' court
+// cards (Jake 12/9). lib/nbaCourts.mjs returns null when we are not sure which
+// floor a game was on; then the card has no court strip at all.
+function courtHtml(H, A, date, homeCall) {
+  const c = nbaCourtFor(H, date, homeCall);
+  if (!c) return "";
+  if (!fs.existsSync(`public${c.src}`)) { problems.push(`${date} ${A}@${H}: court image missing (public${c.src}), no court shown`); return ""; }
+  const src = VARIANTS[c.src]?.v.find(([w]) => w >= 600)?.[1] ?? c.src;
+  const alt = `${c.label} for ${NBA_TEAMS[A][1]} at ${NBA_TEAMS[H][1]}, ${dateWords(date)}`;
+  return `
+  <div data-court style="margin: clamp(10px, 2.6vw, 14px) 0 0;"><div style="border-radius: 10px; overflow: hidden; aspect-ratio: 2 / 1; background: #050c17; border: 1px solid rgba(255,255,255,0.14);"><img src="${src}" alt="${alt}" loading="lazy" decoding="async" style="display: block; width: 100%; height: 100%; object-fit: ${c.fit}; object-position: ${c.pos}; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none;" /></div><div style="margin: 7px 0 0; color: rgba(255,255,255,0.82); font-size: clamp(11px, 2.8vw, 12px); font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; text-align: center;">${c.label}</div></div>`;
+}
+
 const ESPN_TRI = { GS: "GSW", NY: "NYK", NO: "NOP", SA: "SAS", UTAH: "UTA", WSH: "WAS" };
 async function tipTimes(date) {
   const out = new Map();
@@ -268,6 +283,7 @@ async function buildDay(date) {
       awayScore: done ? entry.score.away : undefined,
       homeScore: done ? entry.score.home : undefined,
       sub: entry.ot ? "OT" : "",
+      court: courtHtml(H, A, date, h.call),
     }));
   }
 

@@ -17,6 +17,7 @@ import sharp from "sharp";
 import { promises as fs } from "fs";
 import path from "path";
 import { pathToFileURL } from "url";
+import { allNbaCourtImages } from "../lib/nbaCourts.mjs";
 
 const ROOT = process.cwd();
 const PUBLIC = path.join(ROOT, "public");
@@ -24,6 +25,7 @@ const MANIFEST = path.join(ROOT, "lib", "imageVariants.json");
 const RECENT_DAYS = 21; // covers of posts dated or updated this recently
 const COVER_W = 800;
 const JOTD_W = 400;
+const COURT_W = 640;
 const WEBP = { quality: 72, effort: 5 };
 const VARIANT_RE = /\.w(\d+)\.webp$/;
 
@@ -135,6 +137,8 @@ export async function makeImageVariants({ dry = false } = {}) {
   if (!dry) {
     for (const src of await recentCovers()) await makeVariant(src, COVER_W, log);
     for (const src of await jotdImages()) await makeVariant(src, JOTD_W, log);
+    // NBA court strips on game cards (lib/nbaCourts.mjs), shown ~350-400px wide.
+    for (const src of allNbaCourtImages()) await makeVariant(src, COURT_W, log);
   }
   const manifest = await buildManifest();
   if (!dry) await fs.writeFile(MANIFEST, JSON.stringify(manifest, null, 1) + "\n", "utf8");

@@ -9,6 +9,12 @@ import manifest from "@/lib/imageVariants.json";
 type Entry = { w: number; v: [number, string][] };
 const VARIANTS = manifest as unknown as Record<string, Entry>;
 
+/** The smallest copy at least `minW` wide (e.g. the 640px court strips), else the original. */
+export function smallCopy(src: string, minW: number): string {
+  const e = VARIANTS[src];
+  return e?.v.find(([w]) => w >= minW)?.[1] ?? src;
+}
+
 /** `srcSet` for an image, or undefined when no smaller copy exists (the plain src is used). */
 export function srcSetFor(src: string | undefined | null): string | undefined {
   if (!src) return undefined;

@@ -90,7 +90,7 @@ export function gradeChip(grade) {
 //   caption     small text next to the logo (optional)
 //   chip        grade chip HTML (default gradeChip(grade))
 //   hidden      extra machine-readable markup appended inside the card (optional)
-export function cardShell({ id, logo, grade, chip, caption, A, H, away, home, awayScore, homeScore, sub, status = "Final", hidden = "" }) {
+export function cardShell({ id, logo, grade, chip, caption, A, H, away, home, awayScore, homeScore, sub, status = "Final", hidden = "", court = "" }) {
   const done = typeof awayScore === "number" && typeof homeScore === "number";
   const aWon = done && awayScore > homeScore, hWon = done && homeScore > awayScore;
   const subHtml = sub ? `<span style="color: rgba(255,255,255,0.6); font-size: 8.5px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; margin-top: 2px; white-space: nowrap;">${sub}</span>` : "";
@@ -112,7 +112,7 @@ ${home}
     <div style="display: flex; align-items: center; min-height: 42px; min-width: 0; background: linear-gradient(180deg, ${A.top} 0%, ${A.bot} 100%); border-left: 4px solid ${A.accent};">${abbrSpan(A.abbr, "left")}${scoreSpan("away", done ? awayScore : null, aWon)}</div>
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 clamp(6px, 2.4vw, 14px); background: #050c17;"><span data-status style="color: #ffffff; font-size: 10px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap;">${status}</span>${subHtml}</div>
     <div style="display: flex; align-items: center; min-height: 42px; min-width: 0; background: linear-gradient(180deg, ${H.top} 0%, ${H.bot} 100%); border-right: 4px solid ${H.accent};">${scoreSpan("home", done ? homeScore : null, hWon)}${abbrSpan(H.abbr, "right")}</div>
-  </div>${hidden}
+  </div>${court}${hidden}
 </div>
 </div>`;
 }

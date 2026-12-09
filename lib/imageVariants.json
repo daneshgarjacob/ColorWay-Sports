@@ -1,4 +1,589 @@
 {
+ "/images/courts/nba/2026-27/classic/nets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/classic/nets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/classic/nuggets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/classic/nuggets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/classic/pacers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/classic/pacers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/classic/spurs.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/classic/spurs.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/76ers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/76ers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/bucks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/bucks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/bulls.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/bulls.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/cavaliers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/cavaliers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/celtics.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/celtics.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/clippers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/clippers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/grizzlies.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/grizzlies.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/hawks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/hawks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/heat.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/heat.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/hornets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/hornets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/jazz.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/jazz.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/kings.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/kings.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/knicks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/knicks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/lakers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/lakers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/magic.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/magic.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/mavericks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/mavericks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/nets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/nets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/nuggets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/nuggets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/pacers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/pacers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/pelicans.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/pelicans.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/pistons.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/pistons.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/raptors.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/raptors.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/rockets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/rockets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/spurs.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/spurs.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/suns.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/suns.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/thunder.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/thunder.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/timberwolves.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/timberwolves.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/trail-blazers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/trail-blazers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/warriors.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/warriors.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/core/wizards.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/core/wizards.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/76ers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/76ers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/bucks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/bucks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/bulls.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/bulls.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/cavaliers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/cavaliers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/celtics.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/celtics.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/clippers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/clippers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/grizzlies.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/grizzlies.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/hawks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/hawks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/heat.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/heat.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/hornets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/hornets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/jazz.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/jazz.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/kings.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/kings.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/knicks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/knicks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/lakers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/lakers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/magic.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/magic.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/mavericks.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/mavericks.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/nets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/nets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/nuggets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/nuggets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/pacers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/pacers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/pelicans.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/pelicans.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/pistons.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/pistons.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/raptors.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/raptors.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/rockets.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/rockets.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/spurs.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/spurs.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/suns.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/suns.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/thunder.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/thunder.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/timberwolves.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/timberwolves.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/trail-blazers.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/trail-blazers.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/warriors.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/warriors.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/cup/wizards.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/cup/wizards.w640.webp"
+   ]
+  ]
+ },
+ "/images/courts/nba/2026-27/statement/timberwolves.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    640,
+    "/images/courts/nba/2026-27/statement/timberwolves.w640.webp"
+   ]
+  ]
+ },
  "/images/jersey-of-the-day/bills-cold-front-2026-11-22.jpg": {
   "w": 1080,
   "v": [
@@ -642,6 +1227,10 @@
   "w": 1600,
   "v": [
    [
+    640,
+    "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.w640.webp"
+   ],
+   [
     800,
     "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.w800.webp"
    ]
@@ -864,6 +1453,15 @@
    [
     800,
     "/images/posts/nhl-daily-tracker/cover-branded.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/nhl-daily-tracker/kings-remix.jpg": {
+  "w": 780,
+  "v": [
+   [
+    400,
+    "/images/posts/nhl-daily-tracker/kings-remix.w400.webp"
    ]
   ]
  },
