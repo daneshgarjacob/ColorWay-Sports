@@ -4787,6 +4787,34 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Pacers yellow pinstripe INDIANA Statement, Heat black Icon; https://www.espn.com/nba/game/_/gameId/401937103)"
+    },
+    "2026-12-08 BOS@ATL": {
+      "score": {
+        "away": 111,
+        "home": 97
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game photos and highlights (Hawks black Statement with red and yellow HAWKS, Celtics white Association; https://www.espn.com/nba/game/_/gameId/401937079)"
+    },
+    "2026-12-08 SAS@MEM": {
+      "score": {
+        "away": 109,
+        "home": 91
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game photos and highlights (Grizzlies light blue Statement, Spurs white Association with black side panels; https://www.espn.com/nba/game/_/gameId/401937080)"
     }
   }
 }

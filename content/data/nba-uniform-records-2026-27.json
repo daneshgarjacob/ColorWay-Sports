@@ -1,12 +1,12 @@
 {
  "league": "nba",
  "season": "2026-27",
- "through": "2026-12-07",
+ "through": "2026-12-08",
  "built": "2026-12-09",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 680,
+  "teamGamesCounted": 684,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -14,10 +14,10 @@
    "key": "hawks",
    "name": "Atlanta Hawks",
    "nickname": "Hawks",
-   "gamesPlayed": 22,
-   "gamesCounted": 22,
+   "gamesPlayed": 23,
+   "gamesCounted": 23,
    "w": 14,
-   "l": 8,
+   "l": 9,
    "t": 0,
    "missing": [],
    "combos": [
@@ -166,7 +166,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/hawks-statement.jpg",
      "w": 5,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "games": [
       {
@@ -236,6 +236,16 @@
        "teamScore": 107,
        "oppScore": 98,
        "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "Boston Celtics",
+       "home": true,
+       "teamScore": 97,
+       "oppScore": 111,
+       "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -327,9 +337,9 @@
    "key": "celtics",
    "name": "Boston Celtics",
    "nickname": "Celtics",
-   "gamesPlayed": 23,
-   "gamesCounted": 23,
-   "w": 15,
+   "gamesPlayed": 24,
+   "gamesCounted": 24,
+   "w": 16,
    "l": 8,
    "t": 0,
    "missing": [],
@@ -348,7 +358,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/celtics-association.jpg",
-     "w": 8,
+     "w": 9,
      "l": 5,
      "t": 0,
      "games": [
@@ -478,6 +488,16 @@
        "home": false,
        "teamScore": 117,
        "oppScore": 103,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "Atlanta Hawks",
+       "home": false,
+       "teamScore": 111,
+       "oppScore": 97,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -4266,10 +4286,10 @@
    "key": "grizzlies",
    "name": "Memphis Grizzlies",
    "nickname": "Grizzlies",
-   "gamesPlayed": 24,
-   "gamesCounted": 24,
+   "gamesPlayed": 25,
+   "gamesCounted": 25,
    "w": 16,
-   "l": 8,
+   "l": 9,
    "t": 0,
    "missing": [],
    "combos": [
@@ -4408,7 +4428,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/grizzlies-statement.jpg",
      "w": 6,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "games": [
       {
@@ -4497,6 +4517,16 @@
        "home": true,
        "teamScore": 95,
        "oppScore": 103,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "San Antonio Spurs",
+       "home": true,
+       "teamScore": 91,
+       "oppScore": 109,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -7982,9 +8012,9 @@
    "key": "spurs",
    "name": "San Antonio Spurs",
    "nickname": "Spurs",
-   "gamesPlayed": 24,
-   "gamesCounted": 24,
-   "w": 19,
+   "gamesPlayed": 25,
+   "gamesCounted": 25,
+   "w": 20,
    "l": 5,
    "t": 0,
    "missing": [],
@@ -8003,7 +8033,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/spurs-association.jpg",
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0,
      "games": [
@@ -8113,6 +8143,16 @@
        "home": false,
        "teamScore": 129,
        "oppScore": 122,
+       "result": "W",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "Memphis Grizzlies",
+       "home": false,
+       "teamScore": 109,
+       "oppScore": 91,
        "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"

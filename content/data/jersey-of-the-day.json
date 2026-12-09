@@ -1683,11 +1683,12 @@
       "worn": {
         "date": "2026-12-08",
         "matchup": "vs. Seattle Kraken, 10:00 p.m. ET, SAP Center",
-        "status": "Scheduled"
+        "status": "Confirmed",
+        "note": "Worn as scheduled, confirmed from ESPN's in-game highlight frames: the teal Hometown Remix with the SJ shark crest, black sleeves and the teeth sleeve bands. Seattle wore its white road sweater. Final: Sharks 5, Kraken 4 in overtime."
       },
       "why": "A great teal, and sleeve bands cut into rows of shark teeth with a pink gum line. Most people are knocking the teeth. We really like them.",
       "whyPlaceholder": true,
-      "story": "The Sharks wear their teal Hometown Remix sweater tonight at home against the Seattle Kraken, the fourth of eight nights on the team's schedule for it this season. It debuted November 2 against Calgary. The crest is an SJ with the shark cutting through it, the sleeves and hem are black, and the sleeve bands are cut into rows of shark teeth over a pink gum line. We ranked it fifth of all 32 Remix jerseys.",
+      "story": "The Sharks wore their teal Hometown Remix sweater at home against the Seattle Kraken on Tuesday night, the fourth of eight nights on the team's schedule for it this season, and won 5-4 in overtime on a Will Smith goal. It debuted November 2 against Calgary. The crest is an SJ with the shark cutting through it, the sleeves and hem are black, and the sleeve bands are cut into rows of shark teeth over a pink gum line. Seattle wore white. We ranked it fifth of all 32 Remix jerseys.",
       "scheduleSlug": "sharks-uniform-schedule-2026-27",
       "scheduleLabel": "Sharks 2026-27 uniform schedule",
       "related": [
@@ -1700,6 +1701,47 @@
           "label": "NHL uniform tracker: what every team wore"
         }
       ]
+    },
+    "2026-12-09": {
+      "team": "Los Angeles Kings",
+      "teamShort": "Kings",
+      "league": "NHL",
+      "season": "2026-27",
+      "edition": "Hometown Remix",
+      "jerseyName": "Purple Hometown Remix",
+      "image": "/images/posts/nhl-daily-tracker/kings-remix.jpg",
+      "imageAlt": "Los Angeles Kings purple Hometown Remix jersey with gold and black stripes and a Hollywood-style Kings crest",
+      "imagePosition": "center center",
+      "imageFit": "contain",
+      "credit": {
+        "text": "Los Angeles Kings",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/LAKings/status/2117305664448217509",
+        "label": "\"On Wednesdays we wear purple,\" from the Kings"
+      },
+      "worn": {
+        "date": "2026-12-09",
+        "matchup": "vs. San Jose Sharks, 9:30 p.m. ET, Crypto.com Arena",
+        "status": "Scheduled"
+      },
+      "why": "Purple and gold are back in Los Angeles for a night. Purple should be in the Kings' primary uniforms, and we are glad to at least get it here.",
+      "whyPlaceholder": true,
+      "story": "The Kings wear their purple Hometown Remix sweater tonight at home against the San Jose Sharks, the second of seven nights on the team's schedule for it, all on Wednesday home dates. It debuted November 4, also against San Jose, a 7-2 Kings win. The sweater is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season. We ranked it sixth of all 32 Remix jerseys.",
+      "scheduleSlug": "los-angeles-kings-uniform-schedule-2026-27",
+      "scheduleLabel": "Kings 2026-27 uniform schedule",
+      "related": [
+        {
+          "slug": "nhl-hometown-remix-jerseys-ranked",
+          "label": "Every Hometown Remix jersey, ranked"
+        },
+        {
+          "slug": "nhl-uniform-tracker-2026-27",
+          "label": "NHL uniform tracker: what every team wore"
+        }
+      ],
+      "_editorNote": "Added by the Wed 12/9 scheduled morning run; NOT yet seen by Jake. No letter grade exists for the Kings Remix on the site (ranked No. 6 of 32 only), so colorwayGrade is left out until Jake gives one. Why-line is taken from our ranking blurb. Tweet is the Kings' pinned Nov. 2 post, opened on X 12/9."
     }
   }
 }

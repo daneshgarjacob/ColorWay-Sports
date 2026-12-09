@@ -537,12 +537,14 @@ const NHL_SPECIALS = {
   "blackhawks-centennial": ["Red", "Centennial", "Centennial Jersey", "#CF0A2C"],
   "sharks-cali-fin": ["Black", "Third", "Cali Fin Third", "#111111"],
   "stars-the-99": ["Black", "Third", "The 99 Alternate", "#111111"],
+  "wild-78s": ["Kelly Green", "Third", "78s Alternate", "#00843D"],
 };
 // Calls whose sweater is not the tile they point at.
 const NHL_CALL_KEYS = {
   "WPG|Heritage Classic": "jets-heritage-classic", // the white outdoor sweater; the tile shows the navy alternate
   "MTL|Heritage Classic": "canadiens-heritage-classic",
   "CHI|Centennial Jersey": "blackhawks-centennial", // 2025-26 Centennial, worn 2026-11-17; own tile since 12/4
+  "MIN|78s Alternate": "wild-78s", // kelly green and yellow alternate, first logged 2026-12-08 vs EDM; no tile yet
 };
 // Tile photo for an override key (none for the Jets' white Heritage Classic: no tile of it exists).
 const NHL_KEY_TILE = { "canadiens-heritage-classic": "canadiens-heritage.jpg" };

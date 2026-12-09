@@ -2,8 +2,8 @@
 title: "NBA Cup Semifinals 2026 Uniforms: Celtics Vs. Hawks And Spurs Vs. Grizzlies Jerseys, Courts And Records"
 category: "NBA"
 date: "2026-12-07"
-updatedDate: "2026-12-08"
-excerpt: "NBA Cup semifinal uniforms for Tuesday, December 8, 2026: the Celtics wear white at the Hawks, who wear their black Statement jersey, and the Spurs wear white at the Grizzlies, who wear their light blue Statement jersey, per the NBA's official uniform schedule. Tip times, Prime Video, both painted Cup courts and each team's record in tonight's jersey."
+updatedDate: "2026-12-09"
+excerpt: "NBA Cup semifinal uniforms from Tuesday, December 8, 2026: the Celtics wore white and beat the Hawks, in their black Statement jersey, 111-97, and the Spurs wore white and beat the Grizzlies, in their light blue Statement jersey, 109-91. Both painted Cup courts, each team's record in the jersey it wore, and the Celtics vs. Spurs championship on Friday."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #5D76A9 55%, #C8A24A 130%)"
 cardStyle: words
 kicker: "NBA Cup"
@@ -13,9 +13,9 @@ league: "nba"
 teams: ["atlanta-hawks", "boston-celtics", "san-antonio-spurs", "memphis-grizzlies"]
 ---
 
-**The NBA Cup semifinals are Tuesday, December 8, and the jersey rule from the quarterfinals holds: both home teams wear their Statement Edition jersey and both visitors wear white.** The **Celtics play at the Hawks** at 7:00 p.m. ET, with Atlanta in **black** and Boston in **white**, and the **Spurs play at the Grizzlies** at 9:30 p.m. ET, with Memphis in **light blue** and San Antonio in **white**. Both games are on Prime Video and on the home team's painted Cup court. The calls come from the NBA's official game-by-game uniform schedule on NBA.com.
+**The NBA Cup semifinals were played Tuesday, December 8, and the jersey rule from the quarterfinals held: both home teams wore their Statement Edition jersey and both visitors wore white.** The **Celtics played at the Hawks**, with Atlanta in **black** and Boston in **white**, and the **Spurs played at the Grizzlies**, with Memphis in **light blue** and San Antonio in **white**. Both games were on Prime Video and on the home team's painted Cup court. The calls come from the NBA's official game-by-game uniform schedule on NBA.com.
 
-The winners meet in the championship on **Friday, December 11, at Hinkle Fieldhouse in Indianapolis**.
+The championship is **Friday, December 11, at Hinkle Fieldhouse in Indianapolis**.
 
 **Results (Tuesday night):** the **Celtics beat the Hawks 111-97** and the **Spurs beat the Grizzlies 109-91**. Both road teams won in white. Boston is now 9-5 in white and San Antonio is 9-3; the Hawks fell to 5-3 in black and the Grizzlies to 6-4 in light blue. **Celtics vs. Spurs** is the championship, Friday at 8 p.m. ET on Prime Video. Here is [the Hinkle Fieldhouse championship court](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
 
@@ -23,7 +23,7 @@ The winners meet in the championship on **Friday, December 11, at Hinkle Fieldho
 
 - **Celtics at Hawks:** Tuesday, December 8, 7:00 p.m. ET, Prime Video, State Farm Arena. **Hawks in black (Statement), Celtics in white (Association).** East semifinal.
 - **Spurs at Grizzlies:** Tuesday, December 8, 9:30 p.m. ET, Prime Video, FedExForum. **Grizzlies in light blue (Statement), Spurs in white (Association).** West semifinal.
-- **Records in tonight's jerseys:** Hawks **5-2** in black, Celtics **8-5** in white, Grizzlies **6-3** in light blue, Spurs **8-3** in white, from our own log through December 6.
+- **Records in these jerseys going in:** Hawks **5-2** in black, Celtics **8-5** in white, Grizzlies **6-3** in light blue, Spurs **8-3** in white, from our own log through December 6. Both road teams won, so Boston is now 9-5 and San Antonio 9-3 in white.
 - **Courts:** Atlanta's red Cup court with a yellow apron, and Memphis's gray Cup court with a navy apron.
 - **Do the semifinals count in the standings?** Yes. The championship on December 11 is the only Cup game that does not.
 
@@ -63,7 +63,7 @@ The winners meet in the championship on **Friday, December 11, at Hinkle Fieldho
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The NBA Cup court being put together at FedExForum, via <a href="https://x.com/memgrizz" target="_blank" rel="noopener">@memgrizz</a></p>
 
-**Memphis confirmed the light blue on Tuesday** with its "Semifinal Kit Spotlight" post, four photos of the Statement jersey for tonight.
+**Memphis confirmed the light blue on Tuesday** with its "Semifinal Kit Spotlight" post, four photos of the Statement jersey for the game.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/memgrizz/status/2130361900395327976"></a></blockquote>
