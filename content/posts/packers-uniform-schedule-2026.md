@@ -2,7 +2,7 @@
 title: "Packers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-09"
 excerpt: "The Packers uniform this week and every 2026 game: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/packers-uniform-schedule-2026/cover.jpg"
@@ -17,6 +17,13 @@ teams: ["green-bay-packers"]
 Green Bay is getting a new uniform this year, and now we have seen all of it. The Packers are part of the 2026 Rivalries wave alongside the rest of the NFC North, and their set arrived at the league-wide reveal on August 25: a vintage 1919-inspired look with a cream matte helmet, the old interlocking GB logo, and a debut confirmed for **Week 5 against the Bears on October 11**. Here is the Packers 2026 uniform schedule week by week, with the new uniform where it lands.
 
 **Update, October 22: Week 7 is confirmed.** At Detroit on Sunday, October 25 (4:25 p.m. ET, FOX), the Packers wear the **gold helmet, white jersey and gold pants**. The Lions go black. Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
+
+**Update, December 9: the 1923 throwback is on for Sunday night.** In game week before Buffalo, Green Bay posted "Way back Wednesday (1923 specifically)" with 1923 wallpapers: the **brown leather-look helmet and a navy jersey with gold numbers and gold sleeve stripes**. It is the throwback's first game of 2026. The Bills confirmed all white the same day. [What both teams wear on Sunday night](/stories/bills-packers-sunday-night-football-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2130735035854508384"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Way back Wednesday (1923 specifically)," December 9, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
 **Update, December 6: what the Packers wore in Week 13.** Green Bay won **33-20 at the New Orleans Saints** in **the gold helmet, white jersey and gold pants**, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Next up is Week 14 against Buffalo at home on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -52,14 +59,14 @@ Nine home games, eight on the road, and a Week 11 bye.
   <div style="background: #eceff3; color: #98a0ac; border: 1px dashed #cdd3db; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
   <div style="background: #203731; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Rams</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Saints</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Gold Pants</div></div>
-  <div style="background: #1c2841; color: #FFB612; border: 2px solid #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bills</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">1923 Classic</div></div>
+  <div style="background: #1c2841; color: #FFB612; border: 2px solid #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bills</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ 1923 Classic</div></div>
   <div style="background: #203731; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bears</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #203731; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
   <div style="background: #203731; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
 </div>
 
-<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Green Bay has not published a game-by-game uniform schedule, so the grid is our call on the standard home-and-away rotation with confirmed exceptions starred above: <strong>Week 5 against the Bears is the Rivalries game</strong>, and Week 13 at New Orleans is white over gold pants, as the team posted on December 3. We also have the green jersey on the road at Tampa Bay in Week 4, where the Buccaneers wear white, and the 1923 Classic at home against Buffalo in Week 14.</p>
+<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Green Bay has not published a game-by-game uniform schedule, so the grid is our call on the standard home-and-away rotation with confirmed exceptions starred above: <strong>Week 5 against the Bears is the Rivalries game</strong>, and Week 13 at New Orleans is white over gold pants, as the team posted on December 3. Week 14 against Buffalo is the 1923 Classic, from the team's December 9 game-week post. We also have the green jersey on the road at Tampa Bay in Week 4, where the Buccaneers wear white.</p>
 
 ## The Rivalries Uniform, Revealed (Week 5 vs. Bears)
 
@@ -117,7 +124,7 @@ Green Bay published its **2026 Uniform Lineup** on September 4, and it settles a
 <img src="/images/posts/packers-uniform-schedule-2026/uniform-lineup-2026.jpg" alt="Green Bay Packers 2026 uniform lineup graphic showing four uniforms: the 1923 navy and gold throwback, Vintage Green, Classic White, and the new Rivalries set" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.5em 0 1.5em;">Credit: Green Bay Packers</p>
 
-The **1923 Classic** returns, which is the news. It is the navy and gold set with the tan leather-look helmet, worn in 2025 and carried into 2026 rather than retired, and it is the most distinctive thing in the closet by a distance. We have it at Lambeau in Week 14 against Buffalo.
+The **1923 Classic** returns, which is the news. It is the navy and gold set with the tan leather-look helmet, worn in 2025 and carried into 2026 rather than retired, and it is the most distinctive thing in the closet by a distance. It comes out at Lambeau in Week 14 against Buffalo, from the team's December 9 game-week post.
 
 The other correction is that the **all-white alternate does not appear in the 2026 lineup**. Green Bay ran it the last two seasons and we had it listed here as a live possibility; the club's own graphic leaves it out. Treat it as gone for this year unless the Packers say otherwise.
 
@@ -129,11 +136,11 @@ How does every one of these jerseys stack up? See our [Packers jerseys 2026 rank
 
 **What jersey are the Packers wearing today?**
 
-Week 13 at New Orleans, December 6, worn: the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 against Buffalo at home on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. This answer updates every week. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
+Week 13 at New Orleans, December 6, worn: the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 against Buffalo at home on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in the 1923 throwback, from the team's December 9 post. This answer updates every week. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
 
 **What jerseys are the Packers wearing this week?**
 
-Week 13 at New Orleans, December 6, worn: the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 against Buffalo at home on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
+Week 13 at New Orleans, December 6, worn: the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Next up is Week 14 against Buffalo at home on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in the 1923 throwback, from the team's December 9 post. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
 
 **What uniform did the Packers wear last week?**
 
@@ -141,7 +148,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Packers wearing next week?**
 
-The 1923 throwback at home against Buffalo in Week 14 on Sunday Night Football, December 13. In Week 13 at New Orleans, Green Bay wore the gold helmet, white jersey and gold pants it posted on December 3 and won 33-20. Otherwise green at home and white on the road.
+The 1923 throwback at home against Buffalo in Week 14 on Sunday Night Football, December 13, from the team's December 9 game-week post. The Bills wear all white. In Week 13 at New Orleans, Green Bay wore the gold helmet, white jersey and gold pants it posted on December 3 and won 33-20. Otherwise green at home and white on the road.
 
 **What jerseys do the Packers have in 2026?**
 
@@ -165,11 +172,11 @@ The green jersey with gold pants at home, and the white jersey with gold pants o
 
 **Is the full Packers 2026 uniform schedule official?**
 
-No. Green Bay has not published a game-by-game uniform schedule. The grid is our call on the standard home-and-away rotation, with the confirmed Rivalries game in Week 5, the 1923 throwback in Week 14 against Buffalo, and green on the road wherever the host wears white.
+No. Green Bay has not published a game-by-game uniform schedule. The grid is our call on the standard home-and-away rotation, with the confirmed Rivalries game in Week 5, the 1923 throwback in Week 14 against Buffalo from the team's December 9 post, and green on the road wherever the host wears white.
 
 **Why are the Packers wearing blue?**
 
-The navy and gold set is the 1923 Classic throwback, with tan pants and a hand-painted, leather-look brown helmet. It honors 1923, the Packers' first season as a publicly owned corporation, after a stock sale saved the franchise from bankruptcy. It is in the 2026 lineup, and we have it in Week 14 against Buffalo at Lambeau Field.
+The navy and gold set is the 1923 Classic throwback, with tan pants and a hand-painted, leather-look brown helmet. It honors 1923, the Packers' first season as a publicly owned corporation, after a stock sale saved the franchise from bankruptcy. It is in the 2026 lineup, and it comes out in Week 14 against Buffalo at Lambeau Field on December 13, per the team's December 9 post.
 
 **Why are the Packers wearing white at home?**
 

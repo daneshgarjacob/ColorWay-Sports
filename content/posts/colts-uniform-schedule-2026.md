@@ -2,7 +2,7 @@
 title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-09"
 excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -15,6 +15,13 @@ teams: ["indianapolis-colts"]
 
 <img src="/images/posts/colts-uniform-schedule-2026/cover.jpg" alt="Indianapolis Colts 2026 game themes and promotions graphic announcing the alternate uniform schedule" style="width: 100%; border-radius: 10px; margin-bottom: 2.5em;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -2em; margin-bottom: 2.5em;">via the Indianapolis Colts</p>
+
+**Next: Week 14 at the Philadelphia Eagles on Sunday, December 13, at 1:00 p.m. ET on FOX.** Indianapolis is **expected** in **white**: all three Colts alternates are home games. The Colts' own game graphic, posted December 9, shows Colts players in white jerseys and white pants and Eagles players in green helmets, green jerseys and white pants. It is a hype graphic, not a uniform announcement, so we keep it as expected until the team posts its game-day look. Every Week 14 game is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2130743412395548844"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Sunday's showdown," the Colts' game graphic for Philadelphia, December 9, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
 
 The Colts have locked in their 2026 alternate uniform schedule, and it is a three-game slate with real range: a brand-new Rivalries jersey, an all-white "White Out," and the return of the Indiana Nights set that has quietly become one of the best alternates in the AFC. All three come out at home at Lucas Oil Stadium, and they are spread cleanly across the season so no single stretch gets loud all at once.
 

@@ -3,6 +3,7 @@ title: "The 5 Best NFL Throwback Uniforms Of 2026, Ranked: Our Favorite Throwbac
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-08"
+updatedDate: "2026-12-09"
 excerpt: "The best NFL throwback uniforms of 2026, ranked: our five favorites, counting down from the Jaguars' Prowler throwback and the Dolphins' white throwback to the Patriots' red Pat Patriot, the Buccaneers' creamsicle and our No. 1, the Seahawks' royal blue. Every date each one is worn this season, the team's record in it and when you can see it next."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0B162A 50%, #C60C30 130%)"
 cardStyle: words
@@ -46,7 +47,7 @@ See the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) 
 - **What it copies:** the set the Dolphins wore through the championship years of the early 1970s.
 - **Worn in 2026:** once, and it has not been worn yet. Miami set aside **Week 14 against the Chicago Bears** as its throwback game.
 - **Record in it this season:** no games yet.
-- **Next:** **Sunday, December 13, at 1:00 p.m. ET on CBS, at home against Chicago.** Because the throwback is white, the Bears are expected in navy on the road. We grade the matchup a **B+**. The only other special uniform on Miami's 2026 schedule is the Dark Water Rivalries set against Buffalo on January 3.
+- **Next:** **Sunday, December 13, at 1:00 p.m. ET on CBS, at home against Chicago.** The team posted the throwback for the game on December 9, "It's throwback week." Because the throwback is white, the Bears are expected in navy on the road. [Dolphins throwback game vs. the Bears](/stories/dolphins-throwback-uniform-bears-2026). We grade the matchup a **B+**. The only other special uniform on Miami's 2026 schedule is the Dark Water Rivalries set against Buffalo on January 3.
 
 See the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026) and [every Dolphins jersey, ranked](/stories/dolphins-jerseys-2026-ranked).
 
@@ -118,7 +119,7 @@ Other NFL throwbacks on the field in 2026, with dates and records from our team 
 - **Philadelphia Eagles, Kelly Green:** lost 19-11 to the Giants on November 8; the second date is Week 16 against the Texans. [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026)
 - **Los Angeles Rams, Classic Sol:** the gold uniform honoring the 1951 champions went 1-1, a 28-6 win over the Giants and a 17-10 loss to the Chiefs on December 3. [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026)
 - **Pittsburgh Steelers, 1933 throwback:** the gold helmet and gold jersey of the franchise's first season, a 13-10 win over Houston on December 6. [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026)
-- **Green Bay Packers, 1923 Classic:** on the Packers' 2026 Uniform Lineup; our call is the Sunday night home game against Buffalo on December 13. [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026)
+- **Green Bay Packers, 1923 Classic:** on the Packers' 2026 Uniform Lineup; it comes out at home against Buffalo on Sunday night, December 13, per the team's December 9 "Way back Wednesday (1923 specifically)" post. The Bills wear all white. [Bills vs. Packers uniforms](/stories/bills-packers-sunday-night-football-uniforms-2026). [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026)
 - **Atlanta Falcons, 1966 throwback:** 1-1, a 29-20 win over San Francisco and a 20-12 loss to Detroit. [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026)
 - **Chicago Bears, 1936 Classic:** a 27-9 win over Jacksonville on December 6, its only game of 2026. [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026)
 - **New York Giants, Legacy Blue:** the 1980-1999 look went 1-1, a 36-24 win over Arizona and a 33-23 loss to San Francisco. [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026)
@@ -175,7 +176,7 @@ Yes. The Jaguars' September 23 post showed two Prowler dates, Week 3 against New
 
 **Which NFL teams wear throwbacks in Week 14 of 2026?**
 
-The Patriots (Pat Patriot) on Thursday night, the Dolphins (white throwback) on Sunday afternoon and the Jaguars (Prowler) on Monday night are all on our list. We also expect the Packers in the 1923 Classic against Buffalo on Sunday night.
+The Patriots (Pat Patriot) on Thursday night, the Dolphins (white throwback) on Sunday afternoon and the Jaguars (Prowler) on Monday night are all on our list. The Packers also wear the 1923 Classic against Buffalo on Sunday night, per the team's December 9 post.
 
 ## More NFL Uniform Coverage
 

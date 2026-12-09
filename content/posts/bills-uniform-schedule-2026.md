@@ -2,7 +2,7 @@
 title: "Bills Uniform Schedule 2026: What The Bills Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-09"
 excerpt: "The Bills uniform this week and every 2026 game: two Nickel City games, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 coverImage: "/images/posts/bills-uniform-schedule-2026/cover.jpg"
@@ -14,9 +14,16 @@ league: nfl
 teams: ["buffalo-bills"]
 ---
 
-**Next: Week 14 at the Green Bay Packers on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in white**, since every Bills road game this season has been white except Week 1 at Houston, where the Texans wore white at home. **Last game: Week 13 at New England, Sunday, December 6.** The Bills wore the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos, against the Patriots' Storm Blue **Nor'easter** Rivalries uniform, and lost 26-24 when New England stopped Josh Allen at the goal line. **After Green Bay:** gray Nickel City at home against the Bears in Week 15 and the red helmet with the white set at Denver on Christmas Day.
+**Next: Week 14 at the Green Bay Packers on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in all white: the white helmet, white jersey and white pants, confirmed by the team on December 9.** Green Bay wears its navy 1923 throwback. [What both teams wear on Sunday night](/stories/bills-packers-sunday-night-football-uniforms-2026). **Last game: Week 13 at New England, Sunday, December 6.** The Bills wore the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos, against the Patriots' Storm Blue **Nor'easter** Rivalries uniform, and lost 26-24 when New England stopped Josh Allen at the goal line. **After Green Bay:** gray Nickel City at home against the Bears in Week 15 and the red helmet with the white set at Denver on Christmas Day.
 
 Most teams dribble their uniform news out one week at a time. The Bills did the opposite: ahead of the Return of Blue & Red scrimmage at the new Highmark Stadium, they published the jersey they will wear for every single 2026 home game at once. That means the Buffalo half of this schedule is confirmed, not projected, and it answers the question people actually search for. The new gray **Nickel City** set goes twice, the all-white **Cold Front** Rivalries uniform gets Salute to Service against Miami, the **red alternate** closes the season, and the blue primary carries the other four. Buffalo has since added the road half of the story too: the **red helmet** returns on Christmas Day at Denver. Here is the full Bills 2026 uniform schedule, week by week.
+
+**Update, December 9: the Bills confirmed all white for Green Bay.** "All white everything," the team posted on Wednesday, with a Week 14 "at GB" uniform graphic: **white helmet, white jersey, white pants**. Buffalo is 3-0 in that combination this season, at the Rams, at Minnesota and at the Jets.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2130727931194618158"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"All white everything," the Week 14 uniform at Green Bay, December 9, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
 
 **Update, December 6: what the Bills wore in Week 13.** Buffalo lost **26-24 at the New England Patriots** in **the white helmet, white jersey and royal blue pants**, confirmed from ESPN's game photos. The Patriots wore the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants. Next up is Week 14 at Green Bay on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -72,7 +79,7 @@ Home games carry the confirmed jersey. Road games follow the white road set, wit
   <div style="background: #ffffff; color: #00338D; border: 2px solid #00338D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Dolphins</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Cold Front</div></div>
   <div style="background: #00338D; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chiefs</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue Primary</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Patriots</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Blue Pants</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
   <div style="background: #9EA2A2; color: #14223f; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bears</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Nickel City</div></div>
   <div style="background: #ffffff; color: #C60C30; border: 2px solid #C60C30; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #00338D;">at Broncos</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Red Helmet</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
@@ -171,7 +178,7 @@ How does every one of these jerseys stack up? See our [Bills jerseys 2026 rankin
 
 **What jersey are the Bills wearing today?**
 
-Week 13 at New England, December 6, worn: the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos. The Patriots wore the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 at Green Bay on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. This answer updates every week. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray gets Weeks 3 and 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
+Week 13 at New England, December 6, worn: the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos. The Patriots wore the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 at Green Bay on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in all white, confirmed by the team on December 9. This answer updates every week. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray gets Weeks 3 and 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
 
 **What color are the Bills end zones for the home opener?**
 
@@ -179,7 +186,7 @@ Red. Bills Mafia voted for red end zones in an official poll posted by team COO 
 
 **What jerseys are the Bills wearing this week?**
 
-Week 13 at New England, December 6, worn: the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos. The Patriots wore the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 at Green Bay on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray gets Weeks 3 and 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
+Week 13 at New England, December 6, worn: the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos. The Patriots wore the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 at Green Bay on Sunday Night Football, December 13, at 8:20 p.m. ET on NBC, in all white, confirmed by the team on December 9. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray gets Weeks 3 and 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
 
 **What uniform did the Bills wear last week?**
 
@@ -187,7 +194,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Bills wearing next week?**
 
-White at Green Bay in Week 14 on Sunday Night Football, December 13: it is a road game, and every road week is white. In Week 13 at New England, Buffalo wore the white helmet, white jersey and royal blue pants and lost 26-24. For home games, check the grid above, because Buffalo confirmed its home schedule and it rotates four different looks.
+All white at Green Bay in Week 14 on Sunday Night Football, December 13: the white helmet, white jersey and white pants, confirmed by the team on December 9. In Week 13 at New England, Buffalo wore the white helmet, white jersey and royal blue pants and lost 26-24. For home games, check the grid above, because Buffalo confirmed its home schedule and it rotates four different looks.
 
 **What jerseys do the Bills have in 2026?**
 

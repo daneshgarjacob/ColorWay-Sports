@@ -2,7 +2,7 @@
 title: "Eagles Uniform Schedule 2026: What The Eagles Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-09"
 excerpt: "The Eagles uniform this week and every 2026 game: Kelly Green in Week 9 vs. the Giants and Week 16 vs. the Texans, all-black in Week 15 vs. Seattle."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
 coverImage: "/images/posts/eagles-uniform-schedule-2026/cover.jpg"
@@ -20,6 +20,13 @@ teams: ["philadelphia-eagles"]
 ---
 
 No alternate jersey in the NFL generates the reaction Kelly Green does, and the Eagles know it, which is why they ration it to about three games a year. For 2026 the closet is midnight green at home, white on the road, Kelly Green for a small number of showcase dates, and the black alternate for one. The first Kelly Green date is now official: Week 9 against the Giants on November 8, with New York in its Vintage White throwback. The wordmark got a subtle update this year too. Here is the Eagles 2026 uniform schedule week by week, plus the games the Kelly Greens are most likely to land on.
+
+**Update, December 9: the Colts' game graphic.** For Sunday's game against Indianapolis, the Colts posted a "Sunday's showdown" graphic that shows Eagles players in green helmets, green jerseys and white pants, and Colts players in white. It is the Colts' hype graphic, not an Eagles uniform announcement, so midnight green stays **expected** until Philadelphia posts its game-day look.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2130743412395548844"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Sunday's showdown," the Colts' game graphic for the Eagles game, December 9, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
 
 **Update, December 6: what the Eagles wore in Week 13.** Philadelphia lost **39-38 at the Arizona Cardinals** in **the midnight green helmet, white jersey and white pants**, confirmed from ESPN's game photos. The Cardinals wore the white helmet, Cardinal Red jersey and red pants. Next up is Week 14 against Indianapolis at home on Sunday, December 13, at 1:00 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 

@@ -2,7 +2,7 @@
 title: "Patriots Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-09"
 excerpt: "The Patriots uniform this week and every 2026 game: the red Pat Patriot throwback in Weeks 5 and 14 and the Nor'easter Rivalries uniform in Week 13."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,18 @@ teams: ["new-england-patriots"]
 ---
 
 New England owns two of the better alternate uniforms in the AFC, and as of the end of August both have dates. The red **Pat Patriot** throwback comes out twice: Week 5 against the Raiders on Sunday, October 11, the day the team honors the 25th anniversary of the 2001 Super Bowl champions, and Week 14 against the Vikings on Thursday night, December 10. The Storm Blue **Nor'easter** Rivalries uniform gets Week 13 against Buffalo. Here is the full New England Patriots 2026 uniform schedule, week by week, with the three alternate dates first.
+
+**Update, December 9: the red throwback is set for Thursday night.** New England posted its "Uniform Week 14" graphic for the Vikings game, "Rivalries to the Throwback reds": the **white Pat Patriot helmet, red jersey with white numbers and white pants with a red and blue stripe**, for Thursday, December 10, at 8:15 p.m. ET. The team also posted a video laying out the throwback gear. The Patriots are 1-0 in the red throwback this season, a 45-17 win over the Raiders on October 11.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130770713250254979"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Rivalries to the Throwback reds," the Week 14 uniform against the Vikings, December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130757877703098532"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Putting together the Patriots Throwback uniform," December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
 
 **Update, December 6: what the Patriots wore in Week 13.** New England beat the **Buffalo Bills 26-24** in **the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants**, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -71,7 +83,7 @@ New England's red throwback, with the tricorne-hatted Pat Patriot logo on a whit
 
 The first is **Week 5 against the Raiders on Sunday, October 11**, the second home game of the season, which doubles as the day the Patriots honor the 25th anniversary of the 2001 Super Bowl team, the group that started the dynasty. Pat Patriot goes on the field paint at midfield for it. Red throwbacks against Las Vegas in silver and black, with the 2001 team in the building, is as good a throwback day as a franchise can build.
 
-The second is **Week 14 against the Vikings on Thursday night, December 10**. That was our guess for the slot back in August, for the obvious reason: it is New England's remaining standalone national window at home, and a Thursday night in December is exactly where a club puts its best-looking uniform.
+The second is **Week 14 against the Vikings on Thursday night, December 10**. That was our guess for the slot back in August, for the obvious reason: it is New England's remaining standalone national window at home, and a Thursday night in December is exactly where a club puts its best-looking uniform. On December 9 the team posted the game-week graphic: white Pat Patriot helmet, red jersey, white pants.
 
 ## Navy at Gillette (5 Games)
 
