@@ -3,7 +3,7 @@ title: "2028 Final Four Logo Revealed: The Las Vegas Marquee, The Hidden LVN And
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-07"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-08"
 excerpt: "The NCAA revealed the 2028 Men's Final Four logo in Las Vegas on December 7, 2026: a light bulb marquee, neon-colored brackets, a shape and star taken from the Welcome to Fabulous Las Vegas sign and the letters LVN hidden in the design. The first Final Four in Las Vegas is April 1 and 3, 2028, at Allegiant Stadium."
 gradient: "linear-gradient(135deg, #1a0b2e 0%, #c8102e 55%, #2ec4c4 130%)"
 logoSrc: "/logos/ncaa-final-four.png"
@@ -57,7 +57,7 @@ The @MFinalFour account posted the logo with a 33-second video at 10:41 a.m. Pac
 - **2027, Detroit.** Revealed December 19, 2025, at Ford Field: street signs, license plates, the 313 area code and a basketball drawn as a vinyl record for Motown. Every detail is in our [March Madness 2027 guide](/stories/march-madness-uniforms-2027).
 - **2028, Las Vegas.** Revealed December 7, 2026: the marquee, the Welcome sign star and the hidden LVN.
 
-**Our take:** some fans are calling this the best Final Four logo in years. We don't think the 2028 Las Vegas logo is that much better than the others. Put it next to 2026 and 2027 and they all look pretty boring. None of them truly captures the energy and vibe of its city the way Final Four logos used to.
+**Our grade: C+.** Some fans are calling this the best Final Four logo in years. We don't think the 2028 Las Vegas logo is that much better than the others. Put it next to 2026 and 2027 and they all look pretty boring. None of them truly captures the energy and vibe of its city the way Final Four logos used to.
 
 ## What Comes Next
 

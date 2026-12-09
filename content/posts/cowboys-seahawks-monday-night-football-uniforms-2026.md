@@ -13,16 +13,12 @@ logoSrc2: "/logos/teams/nfl-dallas-cowboys.png"
 league: "nfl"
 teams: ["seattle-seahawks", "dallas-cowboys"]
 resurfaceOnUpdate: true
-coverImage: "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover.jpg"
+coverImage: "/images/posts/cowboys-seahawks-monday-night-football-uniforms-2026/cover-seahawks-throwback.jpg"
 coverImagePosition: "center"
 coverImageFit: "cover"
 coverCredit:
-  author: "Carol M. Highsmith / Library of Congress (Cowboys)"
-  url: "https://commons.wikimedia.org/wiki/File:Game_images_from_a_contest_between_the_National_Football_League_Dallas_Cowboys_and_the_Denver_Broncos_at_the_Cowboys%27_home_field_AT%26T_Stadium_in_Arlington,_Texas_LCCN2015630558.tif"
-  license: "public domain"
-coverCredit2:
-  author: "Seattle Seahawks (Seahawks)"
-  url: "https://x.com/Seahawks/status/2128188370237190321"
+  author: "Seattle Seahawks"
+  url: "https://x.com/Seahawks/status/2130410840746856498"
   license: "via the team"
 homepageHero: "2026-12-08"
 ---
