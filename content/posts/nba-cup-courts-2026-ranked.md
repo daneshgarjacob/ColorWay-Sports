@@ -20,7 +20,7 @@ The NBA revealed all 30 **Emirates NBA Cup 2026** courts on October 13 in a [thr
 
 ## How the NBA Cup Courts Work
 
-Every Cup court is **painted solid in a team color** with an **oversized tonal wordmark**, the team logo on the **gold NBA Cup trophy** at center court and a gold trophy graphic in each lane. The [NBA confirmed](https://x.com/NBAPR/status/2110039663444427240) all Cup games are played on these painted floors.
+Every Cup court is **painted solid in a team color** with an **oversized tonal wordmark**, the team logo on the **gold NBA Cup trophy** at center court and a gold trophy graphic in each lane. The [NBA confirmed](https://x.com/NBAPR/status/2110039663444427240) all Cup games are played on these painted floors. One change for the knockout rounds: in the semifinals the team logo came off center court, and the **Emirates NBA Cup logo** sat there next to the gold trophy instead. The images below show each court as designed for group play.
 
 The look is **inspired by Nike's "End of Ordinary" NBA Standard Issue Collection**, and teams wear their **Statement Edition uniforms** in every Cup game, per [NBC Sports](https://www.nbcsports.com/nba/news/nba-unveils-nba-cup-courts-bold-colors-are-back-fans-will-know-its-a-cup-game).
 
@@ -364,7 +364,7 @@ Purple floor and a light blue apron with mountain shapes at Delta Center, with t
 
 **What do the 2026 NBA Cup courts look like?**
 
-Each court is painted solid in team colors, with a big tonal team wordmark and the team logo on a gold NBA Cup trophy at center court.
+Each court is painted solid in team colors, with a big tonal team wordmark and the team logo on a gold NBA Cup trophy at center court. In the knockout rounds the Emirates NBA Cup logo replaces the team logo at center court.
 
 **Which team has the best NBA Cup court?**
 

@@ -17,6 +17,8 @@ teams: ["atlanta-hawks", "boston-celtics", "san-antonio-spurs", "memphis-grizzli
 
 The winners meet in the championship on **Friday, December 11, at Hinkle Fieldhouse in Indianapolis**.
 
+**Results (Tuesday night):** the **Celtics beat the Hawks 111-97** and the **Spurs beat the Grizzlies 109-91**. Both road teams won in white. Boston is now 9-5 in white and San Antonio is 9-3; the Hawks fell to 5-3 in black and the Grizzlies to 6-4 in light blue. **Celtics vs. Spurs** is the championship, Friday at 8 p.m. ET on Prime Video. Here is [the Hinkle Fieldhouse championship court](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
+
 ## Quick Answers
 
 - **Celtics at Hawks:** Tuesday, December 8, 7:00 p.m. ET, Prime Video, State Farm Arena. **Hawks in black (Statement), Celtics in white (Association).** East semifinal.
@@ -33,11 +35,11 @@ The winners meet in the championship on **Friday, December 11, at Hinkle Fieldho
 
 - **Hawks:** the **black Statement Edition** jersey. Atlanta is **5-2** in it this season and **3-0 at home**, including the 107-98 quarterfinal win over Philadelphia on Friday. Its two losses in black were both on the road, at Houston and New Orleans in October.
 - **Celtics:** the **white Association Edition** jersey. Boston is **8-5** in white, including Saturday's 117-103 quarterfinal win at Detroit.
-- **The court:** a **red floor** with the Hawks head logo on the gold NBA Cup trophy at center court, a **bright yellow apron** and black HAWKS wordmarks. We graded it a **C-** in our [NBA Cup court rankings](/stories/nba-cup-courts-2026-ranked): the yellow is so loud the red floor feels secondary.
+- **The court:** a **red floor**, a **bright yellow apron** and black HAWKS wordmarks. **Center court is different in the knockout rounds:** the Hawks head logo that sat on the gold trophy in group play is gone, and the big **Emirates NBA Cup logo** sits at center court next to the gold trophy instead. We graded it a **C-** in our [NBA Cup court rankings](/stories/nba-cup-courts-2026-ranked): the yellow is so loud the red floor feels secondary.
 
-<img src="/images/courts/nba/2026-27/cup/hawks.jpg" alt="Atlanta Hawks 2026 NBA Cup court: red floor, gold trophy at center court and a bright yellow apron with black HAWKS wordmarks" style="display: block; width: 100%; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
+<img src="/images/courts/nba/2026-27/cup/hawks.jpg" alt="Atlanta Hawks 2026 NBA Cup court as designed for group play: red floor, the Hawks head logo on the gold trophy at center court and a bright yellow apron with black HAWKS wordmarks. In the semifinal the NBA Cup logo replaced the team logo at center court" style="display: block; width: 100%; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' NBA Cup court. Image: NBA</p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Hawks' NBA Cup court as drawn for group play. In the semifinal, center court had the NBA Cup logo instead of the Hawks logo. Image: NBA</p>
 
 ## Spurs At Grizzlies: Light Blue Vs. White
 
@@ -47,11 +49,11 @@ The winners meet in the championship on **Friday, December 11, at Hinkle Fieldho
 
 - **Grizzlies:** the **light blue Statement Edition** jersey. Memphis is **6-3** in it, but only **2-2 at home**; it is 4-1 in light blue on the road. Its last game in it was a 103-95 loss to the Lakers on November 29. The Grizzlies reached the semifinal in white, 102-88 at Portland on Saturday.
 - **Spurs:** the **white Association Edition** jersey. San Antonio is **8-3** in white and **5-1 on the road** in it, including the 129-122 quarterfinal win at Dallas on Friday. The Spurs are 19-5 overall, the most wins in the NBA through December 6.
-- **The court:** a **gray floor** with the blue bear-head logo on the gold trophy, a **navy apron** with light blue MEMPHIS wordmarks and a light blue patterned stripe along the sideline. We raised our grade to a **C** in our [NBA Cup court rankings](/stories/nba-cup-courts-2026-ranked) (it was a D-). The bear head on the trophy is the best part, and the gray floor is pretty tame: not too out there and colorful. It is one of the few Cup floors we think is better than the team's normal court, because we don't like the Grizzlies' normal court.
+- **The court:** a **gray floor**, a **navy apron** with light blue MEMPHIS wordmarks and a light blue patterned stripe along the sideline. **Center court is different in the knockout rounds:** the blue bear head that sat on the gold trophy in group play is gone, and the big **Emirates NBA Cup logo** sits at center court next to the gold trophy instead. We raised our grade to a **C** in our [NBA Cup court rankings](/stories/nba-cup-courts-2026-ranked) (it was a D-). The bear head on the trophy was the best part of the group-play version, and the gray floor is pretty tame: not too out there and colorful. It is one of the few Cup floors we think is better than the team's normal court, because we don't like the Grizzlies' normal court.
 
-<img src="/images/courts/nba/2026-27/cup/grizzlies.jpg" alt="Memphis Grizzlies 2026 NBA Cup court: gray floor, the blue bear-head logo on the gold trophy and a navy apron with light blue MEMPHIS wordmarks" style="display: block; width: 100%; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
+<img src="/images/courts/nba/2026-27/cup/grizzlies.jpg" alt="Memphis Grizzlies 2026 NBA Cup court as designed for group play: gray floor, the blue bear-head logo on the gold trophy and a navy apron with light blue MEMPHIS wordmarks. In the semifinal the NBA Cup logo replaced the bear head at center court" style="display: block; width: 100%; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Grizzlies' NBA Cup court. Image: NBA</p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Grizzlies' NBA Cup court as drawn for group play. In the semifinal, center court had the NBA Cup logo instead of the bear head. Image: NBA</p>
 
 **The Grizzlies showed the court going down.** On Monday the team posted a video of the crew laying the Cup floor piece by piece on the bare concrete at FedExForum.
 
