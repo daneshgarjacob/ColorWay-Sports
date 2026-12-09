@@ -377,6 +377,8 @@ export default async function Home() {
     <>
       <Header />
       <main>
+        {/* Mediavine 12/8: one container at the sections' max width so Dual Edge side ads can measure the side space on the homepage. */}
+        <div className="mv-content mx-auto max-w-[1200px]">
         <h1 className="sr-only">
           ColorWay Sports — Every Jersey. Every Logo. Every Detail. Covering sports jerseys, uniforms, logos, scorebugs, and stadium design.
         </h1>
@@ -541,6 +543,7 @@ export default async function Home() {
           </div>
         </section>
 
+        </div>
       </main>
       <Footer />
     </>
