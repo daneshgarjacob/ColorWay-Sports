@@ -1,0 +1,157 @@
+---
+title: "NBA Cup Championship 2026 Uniforms: Celtics Vs. Spurs Jerseys, Court And Records"
+category: "NBA"
+date: "2026-12-09"
+updatedDate: "2026-12-09"
+excerpt: "The 2026 Emirates NBA Cup Championship is Celtics vs. Spurs, Friday, December 11, at 8 p.m. ET on Prime Video at Hinkle Fieldhouse in Indianapolis. The NBA has not listed the final's jerseys yet. Both teams won their quarterfinal and semifinal in white, and here is every Cup jersey they have worn, each team's record in it through December 8, and the brick court they will play on."
+gradient: "linear-gradient(135deg, #0b0b12 0%, #007A33 55%, #C8A24A 130%)"
+coverImage: "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.jpg"
+coverImageFit: "cover"
+coverCredit:
+  author: "NBA"
+  url: "https://x.com/NBA/status/2128897343663567222"
+  license: "via the league"
+homepageHero: "2026-12-09"
+kicker: "NBA Cup"
+author: "colorway-sports-staff"
+logoSrc: "/logos/leagues/nba.png"
+league: "nba"
+teams: ["boston-celtics", "san-antonio-spurs"]
+---
+
+**The 2026 Emirates NBA Cup Championship is the Boston Celtics against the San Antonio Spurs, Friday, December 11, at 8 p.m. ET on Prime Video.** It is played at **Hinkle Fieldhouse** in Indianapolis, on a brick-patterned court built for the final. It is the first NBA Cup final outside Las Vegas.
+
+Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 at the Hawks** and the **Spurs won 109-91 at the Grizzlies**, both in their white Association Edition jerseys. They wore white in the quarterfinals too.
+
+**The NBA has not listed the jerseys for the final yet.** Its official uniform schedule has a call for every Celtics and Spurs game through the semifinal, but no entry for Friday. We will add the calls here as soon as the league posts them.
+
+## Quick Answers
+
+- **When is the NBA Cup final?** Friday, December 11, 2026, 8 p.m. ET.
+- **Who is playing?** Celtics vs. Spurs. Boston won the East and San Antonio won the West.
+- **Where?** Hinkle Fieldhouse, Indianapolis, home of Butler basketball since 1928.
+- **What channel?** Prime Video.
+- **What jerseys?** Not listed by the NBA yet. In the knockout rounds both teams have worn white: the Celtics are **2-0** and the Spurs are **2-0**.
+- **Record in white this season:** Celtics **9-5**, Spurs **9-3**, through December 8.
+- **Does the final count in the standings?** No. The semifinals did; the championship does not.
+
+## The Jerseys The Celtics And Spurs Have Worn In The Cup
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/celtics-association.jpg" alt="Boston Celtics white Association Edition jersey, worn in the 2026 NBA Cup quarterfinal and semifinal" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Celtics &middot; White</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/spurs-association.jpg" alt="San Antonio Spurs white Association Edition jersey, worn in the 2026 NBA Cup quarterfinal and semifinal" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Spurs &middot; White</figcaption></figure></div>
+
+**In the knockout rounds, both teams were the road team and both wore white.** That is how the NBA's schedule set up every quarterfinal and semifinal: the home team in its Statement Edition, the visitor in white.
+
+- **Celtics:** white Association Edition, **117-103 at the Pistons** in the quarterfinal on December 5 and **111-97 at the Hawks** in the semifinal on December 8.
+- **Spurs:** white Association Edition, **129-122 at the Mavericks** in the quarterfinal on December 4 and **109-91 at the Grizzlies** in the semifinal on December 8.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/celtics-statement.jpg" alt="Boston Celtics black Statement Edition jersey, worn at home against the Bulls on the Celtics' NBA Cup court on October 30, 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Celtics &middot; Black</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/spurs-statement.jpg" alt="San Antonio Spurs silver Statement Edition jersey, worn at home against the Warriors and the Lakers in NBA Cup group play in November 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Spurs &middot; Silver</figcaption></figure></div>
+
+**In group play at home, on their own painted Cup courts, both wore Statement.**
+
+- **Celtics:** the **black Statement Edition** against the Bulls on October 30, a 125-111 win. Boston is **2-1** in black this season, all at home.
+- **Spurs:** the **silver Statement Edition** against the Warriors on November 13, a 123-85 win, and against the Lakers on November 27, the 99-96 comeback from 20 down that knocked the Lakers out. San Antonio is **3-0** in silver this season.
+
+Both teams went 3-1 in group play. Every quarterfinal jersey is in our [NBA Cup quarterfinals uniform story](/stories/nba-cup-quarterfinals-2026-jerseys-courts), and every semifinal jersey is in our [NBA Cup semifinals uniform story](/stories/nba-cup-semifinals-2026-jerseys-courts).
+
+## Celtics And Spurs Records In Every Jersey
+
+| Team | Jersey | Record | Home / road |
+|---|---|---|---|
+| Celtics | White (Association) | **9-5** | 2-1 home, 7-4 road |
+| Celtics | Green (Icon) | 4-2 | |
+| Celtics | Black (Statement) | 2-1 | 2-1 home |
+| Celtics | Specter | 1-0 | 1-0 home |
+| Spurs | White (Association) | **9-3** | 3-2 home, 6-1 road |
+| Spurs | Black (Icon) | 7-2 | |
+| Spurs | Silver (Statement) | 3-0 | 2-0 home, 1-0 road |
+| Spurs | Silver (Classic) | 1-0 | 1-0 home |
+
+Records are from our own log of every NBA game, checked against game photos, through Tuesday, December 8. The Celtics are **16-8** overall and the Spurs are **20-5**. Every game is in the [Celtics record in every jersey](/stories/celtics-record-in-every-jersey-2026-27) and [Spurs record in every jersey](/stories/spurs-record-in-every-jersey-2026-27) pages.
+
+**They have met once this season.** On November 29 in San Antonio, the **Spurs won 126-105**, with the Spurs in their black Icon jersey and the Celtics in their green Icon jersey.
+
+<!-- JAKE'S TAKE: -->
+
+## The Court: Bricks At Hinkle Fieldhouse
+
+<div style="margin: 2em 0 0.5em; text-align: center;">
+  <img src="/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.jpg" alt="2026 Emirates NBA Cup Championship court at Hinkle Fieldhouse, where the Celtics and Spurs play for the Cup on December 11: tan hardwood with a brick pattern across the middle, a gold NBA Cup trophy at center court, gold trophy graphics in both lanes, a black surround and HINKLE FIELDHOUSE on the sideline" style="display: block; width: 100%; margin: 0 auto; border-radius: 10px;" loading="lazy" decoding="async" />
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Image: <a href="https://x.com/NBA/status/2128897343663567222" target="_blank" rel="noopener">NBA</a></p>
+
+The NBA revealed the championship court on December 4. Here is what is on it:
+
+- **A tan hardwood floor** with a lighter tan **brick pattern** across the middle, which the NBA says honors the brick exterior of Hinkle Fieldhouse.
+- **A gold NBA Cup trophy** at center court, with smaller gold trophy graphics in both lanes.
+- **A black surround** with a dark repeating pattern, and red and blue bracket lines on the baselines.
+- **HINKLE FIELDHOUSE** in white letters on the sideline.
+
+Neither team plays on its own floor. The Celtics' Cup court is kelly green and the Spurs' is charcoal; both are in our [NBA Cup courts ranked](/stories/nba-cup-courts-2026-ranked). Our full look at the final's floor is in the [NBA Cup championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
+
+## Past NBA Cup Champions
+
+- **2023:** the Lakers beat the Pacers 123-109 in Las Vegas.
+- **2024:** the Bucks beat the Thunder 97-81 in Las Vegas.
+- **2025:** the Knicks beat the Spurs in Las Vegas.
+- **2026:** Celtics vs. Spurs at Hinkle Fieldhouse, Friday, December 11.
+
+The Spurs are back in the final a year after losing it to the Knicks.
+
+## Frequently Asked Questions
+
+**Who is in the 2026 NBA Cup final?**
+
+The Boston Celtics and the San Antonio Spurs.
+
+**When is the NBA Cup championship game?**
+
+Friday, December 11, 2026, at 8 p.m. ET.
+
+**What channel is the NBA Cup final on?**
+
+Prime Video.
+
+**Where is the 2026 NBA Cup final?**
+
+Hinkle Fieldhouse in Indianapolis, on the Butler University campus.
+
+**What jerseys will the Celtics and Spurs wear in the NBA Cup final?**
+
+The NBA has not listed them yet. Both teams wore their white Association Edition jerseys in the quarterfinals and semifinals.
+
+**What were the NBA Cup semifinal scores?**
+
+Celtics 111, Hawks 97, and Spurs 109, Grizzlies 91, on Tuesday, December 8.
+
+**What is the Celtics' record in white?**
+
+9-5 this season through December 8, and 7-4 on the road.
+
+**What is the Spurs' record in white?**
+
+9-3 this season through December 8, and 6-1 on the road.
+
+**Have the Celtics and Spurs played this season?**
+
+Yes. The Spurs beat the Celtics 126-105 in San Antonio on November 29.
+
+**Does the NBA Cup final count in the standings?**
+
+No. The championship is not a regular-season game. The quarterfinals and semifinals did count.
+
+**What does the NBA Cup championship court look like?**
+
+A tan floor with a brick pattern across the middle, a gold NBA Cup trophy at center court, gold trophy graphics in both lanes and a black surround.
+
+**Who won the NBA Cup before?**
+
+The Lakers in 2023, the Bucks in 2024 and the Knicks in 2025.
+
+## More NBA Cup Uniforms
+
+- The round before: [NBA Cup semifinals 2026 uniforms](/stories/nba-cup-semifinals-2026-jerseys-courts)
+- The final's floor: [NBA Cup championship court at Hinkle Fieldhouse](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse)
+- All 30 floors, ranked: [NBA Cup courts 2026](/stories/nba-cup-courts-2026-ranked)
+- Every jersey, every game: [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27), [Spurs uniform schedule](/stories/spurs-uniform-schedule-2026-27)
+
+*Sources: NBA.com's official 2026-27 team schedules and uniform calls, the NBA's championship court reveal, and our own log of every 2026-27 NBA game and jersey. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA or any of its teams.*

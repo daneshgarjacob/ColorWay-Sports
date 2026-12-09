@@ -3,7 +3,6 @@ title: "Commanders White Jersey With Gold Pants: Every Game In The Look In 2026,
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-07"
-homepageHero: "2026-12-09"
 updatedDate: "2026-12-08"
 excerpt: "The Washington Commanders wore the burgundy helmet, white jersey and gold pants in a 27-20 loss at Tennessee on December 6, 2026, the same combination as Week 6 at San Francisco. We love this look. Every game Washington has worn it, the record, the history of the gold pants since 1937 and what the Commanders wear next."
 gradient: "linear-gradient(135deg, #5A1414 0%, #FFFFFF 55%, #FFB612 120%)"
