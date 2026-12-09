@@ -2,7 +2,7 @@
 title: "Utah Mammoth And Avalanche Winter Classic Jerseys 2027: Every Detail And Our Grades"
 category: "NHL"
 date: "2026-11-18"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-09"
 excerpt: "The Mammoth and Avalanche revealed their 2027 Winter Classic jerseys for New Year's Eve at Rice-Eccles Stadium. Utah goes Mountain Blue and brown, with stripes from Hygeia Iceland, the state's first rink. Colorado goes cream with a burgundy Tuscan C and its first burgundy helmets. Every detail, the game info and our grades."
 gradient: "linear-gradient(135deg, #5fb4e5 0%, #4a2c1f 60%, #6F263D 120%)"
 author: "jake-daneshgar"
@@ -22,6 +22,8 @@ teams: ["utah-mammoth", "colorado-avalanche"]
 The NHL says both sweaters are "inspired by outdoor hockey played at the base of ski hills." Utah wears **Mountain Blue with brown and beige**. Colorado wears **cream-white with blue stripes and a burgundy "C"**, plus burgundy helmets for the first time in team history.
 
 **Update, November 26: Colorado will wear it twice.** The Avalanche will wear the Winter Classic jersey again at home, on **Monday, January 4 against the Vegas Golden Knights at Ball Arena**, per the team's [Instagram account](https://www.instagram.com/coloradoavalanche/). That is four days after the outdoor game, and the first time the cream sweater and burgundy helmets are seen in Denver.
+
+**Update, December 9: the Mammoth goalie gear is here.** Utah showed its Winter Classic goalie pads on Tuesday evening, December 8, in a video from practice. Two different sets appear: one with **black mountain peaks** on light blue, tan and brown pads, and one with a **black mammoth head and curled tusks** on light blue pads with tan stripes. [See both sets below](#the-mammoth-winter-classic-goalie-gear).
 
 ## Quick Answers
 
@@ -55,6 +57,21 @@ The NHL says both sweaters are "inspired by outdoor hockey played at the base of
 **The helmet.** Mountain Blue, with "Utah" in script on the side. The NHL says a tusk forms the crossbar of the "T."
 
 **Pants, gloves and socks.** Brown pants with a Utah-shaped "UTAH" logo, brown gloves, and Mountain Blue socks with beige stripes to match the sleeves.
+
+## The Mammoth Winter Classic Goalie Gear
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/utahmammoth/status/2130457341917323624"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Winter Classic goalie gear is here," December 8, via the <a href="https://x.com/utahmammoth" target="_blank" rel="noopener">Utah Mammoth</a></p>
+
+The team's video shows two sets of pads at practice, both built on the jersey's **light blue, tan and brown**. The team has not said which goalie wears which set.
+
+**The mountain set.** Bauer pads in **light blue** and **tan** blocks, with **brown** on the toe and along the top. A **black mountain range with tan snowcaps** sits on the lower front of each pad, above the knee roll, with light blue stripes running across the pad above it. The matching blocker and glove are bright blue. A close-up in the locker room shows small text reading "2027 Winter Classic" near the top of the pad.
+
+**The mammoth set.** Light blue pads with a **black mammoth head and curled tusks** on the front of each leg, the tusks in tan. Below the mammoth are **tan and light blue stripes**, like the jersey's sleeves. The goalie wearing them has a blue mask with gold on top.
+
+Both goalies wore the team's black practice jersey in the video, so we have not seen the pads with the Winter Classic sweater yet.
 
 ## The Colorado Avalanche Winter Classic Jersey
 
