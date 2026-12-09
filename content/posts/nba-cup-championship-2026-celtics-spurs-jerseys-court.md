@@ -86,6 +86,13 @@ The NBA revealed the championship court on December 4. Here is what is on it:
 - **A black surround** with a dark repeating pattern, and red and blue bracket lines on the baselines.
 - **HINKLE FIELDHOUSE** in white letters on the sideline.
 
+**First look, December 9: the court is down.** Butler's men's basketball team practiced on the finished floor on Wednesday and posted 10 photos, and the NBA posted a time-lapse of the install. Our [first look at the court inside Hinkle](/stories/nba-cup-championship-court-hinkle-fieldhouse-first-look-2026) has every detail.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ButlerMBB/status/2130775229945233706"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The championship court at Butler's practice, December 9, via <a href="https://x.com/ButlerMBB" target="_blank" rel="noopener">@ButlerMBB</a></p>
+
 Neither team plays on its own floor. The Celtics' Cup court is kelly green and the Spurs' is charcoal; both are in our [NBA Cup courts ranked](/stories/nba-cup-courts-2026-ranked). Our full look at the final's floor is in the [NBA Cup championship court story](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse).
 
 ## Past NBA Cup Champions
@@ -151,6 +158,7 @@ The Lakers in 2023, the Bucks in 2024 and the Knicks in 2025.
 
 - The round before: [NBA Cup semifinals 2026 uniforms](/stories/nba-cup-semifinals-2026-jerseys-courts)
 - The final's floor: [NBA Cup championship court at Hinkle Fieldhouse](/stories/nba-cup-championship-court-2026-hinkle-fieldhouse)
+- The court installed: [first look at the floor inside Hinkle Fieldhouse](/stories/nba-cup-championship-court-hinkle-fieldhouse-first-look-2026)
 - All 30 floors, ranked: [NBA Cup courts 2026](/stories/nba-cup-courts-2026-ranked)
 - Every jersey, every game: [Celtics uniform schedule](/stories/celtics-uniform-schedule-2026-27), [Spurs uniform schedule](/stories/spurs-uniform-schedule-2026-27)
 

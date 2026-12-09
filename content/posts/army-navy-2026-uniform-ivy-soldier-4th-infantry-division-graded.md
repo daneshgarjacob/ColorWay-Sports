@@ -3,7 +3,7 @@ title: "Army-Navy Uniforms 2026: Army's Green Ivy Soldier Vs. Navy's Navy SEALs 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-11"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-09"
 excerpt: "Both Army-Navy uniforms for 2026 are out. Army wears the Nike Ivy Soldier, an ivy-green camo set for the 4th Infantry Division with a IV helmet and a 9/11 decal. Navy wears an Under Armour Naval Special Warfare tribute to the SEALs: white jersey, tonal blue camo, a Bone Frog on the helmet. Every detail, our grades, and the 127th game on December 12 at MetLife Stadium on CBS."
 gradient: "linear-gradient(135deg, #1f2a14 0%, #4a5d23 55%, #9acd32 130%)"
 kicker: "Uniform Grade"
@@ -35,6 +35,24 @@ This page is the full breakdown of Army's set. Navy's is in [Navy's 2026 Army-Na
 - **Next year:** The 128th game is Saturday, December 4, 2027, at Lincoln Financial Field in Philadelphia.
 
 Every regular-season look both teams wore this fall, game by game, is in the [Army 2026 uniform schedule](/stories/army-uniform-schedule-2026) and the [Navy 2026 uniform schedule](/stories/navy-uniform-schedule-2026). We will add what both teams actually wear, from the CBS broadcast and the teams' own photos, after kickoff on December 12.
+
+### Update, December 9: How Both Uniforms Were Made
+
+Both sides posted behind-the-scenes videos this week.
+
+**Army.** On December 8, UNISWAG posted "Behind the Swag," a look at how the Ivy Soldier set was made. The video opens at West Point and then moves to a Nike factory floor. It says the facility has hand-crafted Army's custom rivalry uniforms for the past decade, each one honoring a historic military unit. It shows the olive camo fabric being printed and cut, the swoosh being stitched on, black-and-white film of the 4th Infantry Division from 1917, and Nike designer Jason Cochran, a U.S. Marine Corps veteran. It ends with a finished green camo jersey held up with **IVY SOLDIER** above the numbers.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UNISWAG/status/2130500037646102675"></a></blockquote>
+</div>
+<p style="text-align:center;font-size:0.85em;color:#777;margin-top:-1em;">"Behind the Swag," the Ivy Soldier, via <a href="https://x.com/UNISWAG/status/2130500037646102675">@UNISWAG</a></p>
+
+**Navy.** On December 6, Navy Athletics posted a trailer for a documentary on its uniform, "from the first sketch to the final frame." It shows the reveal photo shoot on a beach, with a player in the white **NAVY 26** jersey walking out of the surf beside special operators, plus a boat, a helicopter and an artist hand-painting a helmet. Navy says the full documentary is coming soon.
+
+<div style="display: flex; justify-content: center; margin: 2em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NavyAthletics/status/2129697393881018388"></a></blockquote>
+</div>
+<p style="text-align:center;font-size:0.85em;color:#777;margin-top:-1em;">"From the first sketch to the final frame," via <a href="https://x.com/NavyAthletics/status/2129697393881018388">@NavyAthletics</a></p>
 
 ### Every Army-Navy Uniform Matchup Since 2020
 

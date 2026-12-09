@@ -186,7 +186,7 @@ The Ravens in their dark jerseys: we don't love this matchup. Our matchup grade:
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Sunday's showdown," the Colts' game graphic, December 9, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
 
-This one will actually look nice on the field. Our matchup grade: **B-**. See the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) and the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026).
+This one will actually look nice on the field. Our matchup grade: **B-**. Each team's record in its expected look is in our [Colts vs. Eagles uniform story](/stories/colts-eagles-uniforms-week-14-2026). See the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) and the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026).
 
 ### Houston Texans At Washington Commanders
 

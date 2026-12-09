@@ -2,7 +2,7 @@
 title: "NBA Cup Championship Court 2026 Revealed: Bricks At Hinkle Fieldhouse, And Way Too Much Black"
 category: "NBA"
 date: "2026-12-04"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-09"
 excerpt: "The NBA revealed the 2026 Emirates NBA Cup Championship court on December 4: a tan floor with a brick pattern for Hinkle Fieldhouse in Indianapolis, a gold Cup trophy at center court and a black surround. The final is Friday, December 11. Our take: the bricks are fine, the rest is too dark and too boring, and the NBA Cup is still the stupidest thing in the league."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a2620 55%, #C8A24A 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ teams: ["los-angeles-lakers", "atlanta-hawks", "philadelphia-76ers", "dallas-mav
 ---
 
 **The NBA revealed the court for the 2026 Emirates NBA Cup Championship on Friday morning, December 4, and it is built around one idea: bricks.** The final is Friday, December 11 at **Hinkle Fieldhouse** in Indianapolis, Butler University's 98-year-old brick gym, and the floor has a brick pattern running across the middle of the court to match the building's exterior. It is the first NBA Cup final played outside Las Vegas, and the first on a college campus.
+
+**Update, December 9:** the court is installed, and Butler practiced on it. See our [first look at the floor inside Hinkle](/stories/nba-cup-championship-court-hinkle-fieldhouse-first-look-2026).
 
 Our take, plainly: **we think it's too boring, and there's too much black.** The bricks are the one part we kind of like. The rest of the floor is too dark.
 
