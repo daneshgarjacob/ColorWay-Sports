@@ -3,7 +3,7 @@ title: "Utah Uniform Schedule 2026: Every Jersey and When the Utes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-10"
 excerpt: "Utah Utes uniform schedule 2026: every jersey, helmet and uniform combo week by week, from the all-red opener to Ute Proud, Red Out and the Holy War."
 gradient: "linear-gradient(135deg, #CC0000 0%, #a10000 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 10:** Utah has **not announced** its helmet or uniform for the **Fiesta Bowl** on Wednesday, December 30, against the Miami-Texas Tech winner. A fan-made concept is circulating on X; it is not a team reveal. Every special helmet Utah has worn before, from the two Rose Bowls to the Big 12 title: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
 
 **Update, December 6:** Utah is the **No. 2 seed** in the College Football Playoff, with a bye, and plays the **Texas Tech-Miami winner** in the **Fiesta Bowl** on Wednesday, December 30, at 7:30 p.m. Eastern on TNT. All red is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
