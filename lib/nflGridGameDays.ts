@@ -69,6 +69,16 @@ function isDark(style: string): boolean {
   return 0.299 * r + 0.587 * g + 0.114 * b < 150;
 }
 
+/** The club's real game day that week from the kickoff file: "Sun, Dec 13"
+ *  (short) or "Sunday, December 13" (long). Undefined on a bye or unknown game. */
+export function nflKickoffDay(week: number, nickname: string, style: "short" | "long" = "short"): string | undefined {
+  const k = KICKOFFS.find((g) => g.week === week && (g.away === nickname || g.home === nickname));
+  if (!k) return undefined;
+  return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: style, month: style, day: "numeric" }).format(
+    new Date(Date.parse(k.kickoff)),
+  );
+}
+
 export function addNflGameDays(html: string, nickname: string): string {
   return html.replace(CELL, (cell: string, _all: string, style: string, weekStr: string) => {
     const week = Number(weekStr);

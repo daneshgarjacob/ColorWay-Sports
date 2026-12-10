@@ -40,7 +40,7 @@ import NflWeekBoard from "@/components/NflWeekBoard";
 import { buildNflWeekSlate, nflWeekAnswers } from "@/lib/nflWeekSlate";
 import { getNflLatestFromTracker, nflComboSentence, nflWearQuestions } from "@/lib/nflTeamLatest";
 import { buildNflTeamIndex } from "@/lib/nflTrackerTeamIndex";
-import { buildCollegeWear, buildMlbWear, buildNflWear, normQuestion } from "@/lib/teamWearAnswers";
+import { buildCollegeWear, buildMlbWear, buildNflWear, nflOpponentNote, nflUniformName as nflCleanLabel, normQuestion } from "@/lib/teamWearAnswers";
 import { gameDayForPost, revalidatePageWithin } from "@/lib/gameDayTitle";
 import UpNext from "@/components/UpNext";
 import { getNbaTeamNext } from "@/lib/nbaTonight";
@@ -51,11 +51,12 @@ import { notFound } from "next/navigation";
 import { getPostBySlug, getAllPosts, getRelatedPosts, trimLogSections } from "@/lib/posts";
 import AuthorBio from "@/components/AuthorBio";
 import FollowCard from "@/components/FollowCard";
-import { addNflGameDays, nflGridEnd } from "@/lib/nflGridGameDays";
+import { addNflGameDays, nflGridEnd, nflKickoffDay } from "@/lib/nflGridGameDays";
 import UniformLogBox from "@/components/UniformLogBox";
 import UniformRecordCard from "@/components/UniformRecordCard";
 import {
   nbaNextRecord,
+  nflJerseyDisplay,
   nflNextRecord,
   nflThisWeek,
   uniformRecordCard,
@@ -545,24 +546,50 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     const h = nflWear?.headline ?? null;
     const hWeek = Number(/Week (\d+)/.exec(h?.detail ?? "")?.[1] ?? 0);
     if (h) {
-      // "Week 14 · Thu, Dec 10 – Mon, Dec 14 · at Dolphins"; the uniform is "Navy · MIA in White".
+      // "Week 14 · Sunday, December 13 · at Dolphins": the game day comes from the
+      // kickoff file; the week's range stays only when no date is known.
       const parts = h.detail.split(" · ");
       const opp = /^(vs|at)\b/.test(parts[parts.length - 1] ?? "") ? parts.pop()! : "";
-      const [ours, theirs] = h.uniform.split(" · ");
-      const theirsM = theirs ? /^[A-Z]{2,4} in (.+)$/.exec(theirs) : null;
+      const wi = parts.findIndex((p) => /^Week \d+$/.test(p));
+      const kick = nflKickoffDay(hWeek, nick);
+      if (wi >= 0 && kick && parts[wi + 1]) parts[wi + 1] = kick;
       const oppLink = nextOpp("nfl", h.opponent);
       bar.heading = h.question;
       bar.next = {
         when: parts.join(" · "),
         opp,
-        uniform: theirsM ? ours : h.uniform,
+        uniform: h.uniform,
         img: h.img ?? undefined,
         imgAlt: h.imgAlt,
         status: wearStatus(h.confirmed),
         confirmed: h.confirmed,
       };
-      if (theirsM) {
-        bar.opponent = { name: opp.replace(/^(vs|at)\s+/, ""), href: oppLink?.href, uniform: theirsM[1] };
+      // The opponent's look: their own grid when the club confirmed it, else
+      // the note on our cell ("MIA in White"), else their expected look.
+      const oppTeam = h.opponent ? buildNflTeamIndex().find((t) => t.nickname === h.opponent) : undefined;
+      const oppGame = oppTeam?.games.find((g) => g.week === hWeek && !g.bye);
+      const note = nflOpponentNote(nflTeam.games.find((g) => g.week === hWeek)?.uniform ?? "");
+      const COLORS = "white|black|navy|blue|royal|red|green|gold|silver|gray|grey|orange|teal|aqua|purple|scarlet|maroon|brown|yellow|powder|light|midnight|kelly|cream|bone";
+      let oppName = oppTeam && oppGame ? nflJerseyDisplay(oppTeam.name, oppGame.uniform) : "";
+      // A look named without its color ("Throwback") on a white grid cell is a white one.
+      if (oppName && oppGame && !new RegExp(`\\b(${COLORS})\\b`, "i").test(oppName) && /^#f{3}(f{3})?$/i.test(oppGame.background.trim())) {
+        oppName = `White ${oppName}`;
+      }
+      // Plain colors read "in white"; generic looks "in their white throwback"; named ones keep their name.
+      const phrase = (n: string) => {
+        const generic = new RegExp(`^((${COLORS}|all|throwback|alternate|classic|color|rush)\\s*)+$`, "i").test(n);
+        if (generic && !/throwback|alternate|classic|rush/i.test(n)) return n.toLowerCase();
+        return generic ? `their ${n.toLowerCase()}` : `their ${n}`;
+      };
+      const oppLook = oppGame?.confirmed && oppName
+        ? `${phrase(oppName)} (confirmed)`
+        : note
+          ? note.toLowerCase()
+          : oppName
+            ? `${phrase(oppName)} (expected)`
+            : "";
+      if (oppLook) {
+        bar.opponent = { name: h.opponent!, href: oppLink?.href, uniform: oppLook };
       } else if (oppLink) {
         bar.links.push({ href: oppLink.href, label: oppLink.label });
       }
@@ -576,9 +603,9 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       .filter((g) => !g.bye && hWeek > 0 && g.week > hWeek)
       .slice(0, 2)
       .map((g): BarGame => ({
-        when: g.date ? `Week ${g.week} · ${shortDate(g.date)}` : `Week ${g.week}`,
+        when: `Week ${g.week}${(g.date ? shortDate(g.date) : nflKickoffDay(g.week, nick)) ? ` · ${g.date ? shortDate(g.date) : nflKickoffDay(g.week, nick)}` : ""}`,
         opp: `${g.home ? "vs" : "at"} ${g.opponent.split(" ").slice(-1)[0]}`,
-        uniform: g.uniform.split(" · ")[0],
+        uniform: nflCleanLabel(g.uniform).split(" · ")[0],
         img: g.img,
         status: g.confirmed ? "Confirmed" : "Expected",
         confirmed: g.confirmed,
@@ -632,7 +659,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         status: wearStatus(nbaNext.jersey !== "TBA", "Confirmed by the NBA's uniform schedule"),
         confirmed: nbaNext.jersey !== "TBA",
       };
-      bar.opponent = { name: nbaNext.opp.name, href: nbaNext.opp.href, uniform: nbaFull(nbaNext.opp.jersey), grade: nbaNext.grade };
+      bar.opponent = { name: nbaNext.opp.name, href: nbaNext.opp.href, uniform: `the ${nbaFull(nbaNext.opp.jersey)}`, grade: nbaNext.grade };
       bar.following = upcoming.filter((x) => x.date > nbaNextDate).slice(0, 2).map(asGame);
       bar.record = nbaNextRec;
       const o = nextOpp("nba", nbaNext.opp.name);

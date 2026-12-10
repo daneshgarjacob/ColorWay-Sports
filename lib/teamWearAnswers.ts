@@ -14,6 +14,7 @@
 import type { NflTeamEntry } from "./nflTrackerTeamIndex";
 import { nflComboSentence, type NflLatest } from "./nflTeamLatest";
 import { mlbEtTodayLong } from "./mlbConfirmed";
+import { nflKickoffDay } from "./nflGridGameDays";
 
 export type WearAnswer = { q: string; a: string };
 
@@ -72,10 +73,37 @@ export function nflCurrentWeek(now: Date): number {
 // list as the week board (lib/nflWeekSlate.ts).
 const NFL_WINDOW_TAG = /^(TNF|SNF|MNF|Wed(nesday)?|Thu(rsday)?|Sat(urday)?|Christmas|Thanksgiving|Black Friday|Netflix|London|Dublin|Paris|Madrid|Munich|Berlin|Melbourne|Rio|São Paulo|Sao Paulo|Mexico City|Toronto)$/i;
 
-/** "1933 Throwback · SNF" -> "1933 Throwback"; "White · Gold Pants" is kept whole. */
+// Other game notes some grid cells carry after the uniform: the opponent's
+// look ("MIA in White"), a final score ("W 41-10"), or the word "Road".
+const NFL_GAME_NOTE = /^([A-Z]{2,4} in .+|[WLT] \d+-\d+|Road|Home)$/;
+
+/** "1933 Throwback · SNF" -> "1933 Throwback"; "Navy · MIA in White" -> "Navy"; "White · Gold Pants" is kept whole. */
 export function nflUniformName(label: string): string {
   const parts = label.split(/\s*·\s*/).filter(Boolean);
-  return parts.filter((p) => !NFL_WINDOW_TAG.test(p)).join(" · ") || label;
+  return parts.filter((p) => !NFL_WINDOW_TAG.test(p) && !NFL_GAME_NOTE.test(p)).join(" · ") || label;
+}
+
+/** The opponent's look when the grid cell notes it: "Navy · MIA in White" -> "White". */
+export function nflOpponentNote(label: string): string | null {
+  for (const p of label.split(/\s*·\s*/)) {
+    const m = /^[A-Z]{2,4} in (.+)$/.exec(p);
+    if (m) return m[1];
+  }
+  return null;
+}
+
+// Color words and generic look words read in lower case mid-sentence ("their
+// navy uniform", "their throwback uniform"); named looks keep their capitals.
+const PLAIN_COLOR = /^((all|white|black|navy|blue|royal|red|green|gold|silver|gray|grey|orange|teal|aqua|purple|scarlet|maroon|burgundy|brown|yellow|powder|light|midnight|kelly|color|rush|throwback|alternate)\s*)+$/i;
+
+/** The uniform in a sentence: "navy uniform", "navy jersey with white pants", "Pat Patriot uniform". */
+export function nflLookPhrase(label: string): string {
+  const [first, ...rest] = nflUniformName(label).replace(/\s*\((Announced|Expected|Confirmed)\)/gi, "").split(/\s*·\s*/);
+  const name = PLAIN_COLOR.test(first) ? first.toLowerCase() : first;
+  if (rest.length === 0) return `${name} uniform`;
+  const extras = rest.map((p) => (/(Pants|Helmet|Socks)$/.test(p) ? p.toLowerCase() : p));
+  const list = extras.length === 1 ? extras[0] : `${extras.slice(0, -1).join(", ")} and ${extras[extras.length - 1]}`;
+  return `${name} jersey with ${list}`;
 }
 
 export function buildNflWear(
@@ -106,14 +134,15 @@ export function buildNflWear(
         question: `What Are the ${n} Wearing Next Game?`,
         uniform: nflUniformName(after.uniform),
         confirmed: after.confirmed,
-        detail: `Bye this week · Week ${after.week} · ${after.date ?? after.window} · ${after.home ? "vs" : "at"} ${after.opponent}`,
+        detail: `Bye this week · Week ${after.week} · ${after.date ? after.date : nflKickoffDay(after.week, n) ?? after.window} · ${after.home ? "vs" : "at"} ${after.opponent}`,
         img: after.img,
         imgAlt: `${entry.name} ${after.uniform.split(" · ")[0]} jersey, ${after.confirmed ? "confirmed" : "expected"} for Week ${after.week}`,
         opponent: after.opponent,
       };
     }
   } else if (game) {
-    const when = game.date ?? game.window;
+    // The real game day from the kickoff file; the week's range only when it is unknown.
+    const when = game.date ?? nflKickoffDay(week, n, "long") ?? game.window;
     const where = game.home ? `at home against the ${game.opponent}` : `on the road at the ${game.opponent}`;
     const verb = game.confirmed ? "are wearing" : "are expected to wear";
     const source = game.confirmed ? "The team has confirmed it." : "The team has not confirmed it yet.";
@@ -126,15 +155,15 @@ export function buildNflWear(
       imgAlt: `${entry.name} ${game.uniform.split(" · ")[0]} jersey, ${game.confirmed ? "confirmed" : "expected"} for Week ${week} ${game.home ? "against" : "at"} the ${game.opponent}`,
       opponent: game.opponent,
     };
-    const look = nflUniformName(game.uniform).replace(/\s*·\s*/g, ", ");
+    const look = nflLookPhrase(game.uniform);
     answers.push(
       {
         q: `What jerseys are the ${n} wearing today?`,
-        a: `In Week ${week} (${when}) the ${n} ${verb} their ${look} uniform ${where}. ${source}`,
+        a: `In Week ${week} (${when}) the ${n} ${verb} their ${look} ${where}. ${source}`,
       },
       {
         q: `What color are the ${n} wearing this week?`,
-        a: `${look}, ${where} in Week ${week}. ${source}`,
+        a: `${look.charAt(0).toUpperCase()}${look.slice(1)}, ${where} in Week ${week}. ${source}`,
       },
     );
   }

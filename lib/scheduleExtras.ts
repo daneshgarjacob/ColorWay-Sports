@@ -252,6 +252,16 @@ export function nflUniformName(teamName: string, label: string): string {
   return (match && aliasFor(teamName, match)?.display) || label;
 }
 
+/** A grid label as a full jersey name from the records data, color first:
+ *  "Throwback" -> "Aqua Throwback". Falls back to the label itself. */
+export function nflJerseyDisplay(teamName: string, gridLabel: string): string {
+  const label = nflJerseyOnly(gridLabel);
+  const rec = recordTeam("nfl", teamName);
+  const matched = rec && label ? matchNflJersey(rec, label) : null;
+  const combo = matched && rec ? rec.combos.find((c) => c.jerseyName === matched) : undefined;
+  return combo && rec ? nflJerseyLabel(combo, rec.name) : label;
+}
+
 export function nflNextRecord(teamName: string, nickname: string, gridLabel: string, week: number): NextRecord | null {
   const team = recordTeam("nfl", teamName);
   if (!team) return null;

@@ -35,6 +35,7 @@ export interface TeamBarData {
   /** Plain-text answer to the heading, shown in full under the next game. */
   answer?: string | null;
   /** NBA: the opponent's jersey and our matchup grade. */
+  /** `uniform` is the whole phrase after "in": "the Association Edition (White)", "white". */
   opponent?: { name: string; href?: string; uniform: string; grade?: string | null } | null;
   following?: BarGame[];
   /** Last game. Short form sits in the heading row; with no next game it becomes the main row. */
@@ -218,7 +219,7 @@ export default function ScheduleTeamBar({ data }: { data: TeamBarData }) {
               ) : (
                 opponent.name
               )}{" "}
-              in the {opponent.uniform}
+              in {opponent.uniform}
               {opponent.grade && (
                 <>
                   {" · "}
@@ -241,9 +242,15 @@ export default function ScheduleTeamBar({ data }: { data: TeamBarData }) {
                   <span className="min-w-0">
                     <span className="block text-[13px] font-semibold text-black/55">
                       {g.when} · {g.opp}
-                      {g.status && <span style={{ color: statusColor(g) }}> · {g.status}</span>}
                     </span>
-                    <span className="block text-[16px] font-extrabold leading-snug text-[#0b0b0f]">{g.uniform}</span>
+                    <span className="block text-[16px] font-extrabold leading-snug text-[#0b0b0f]">
+                      {g.uniform}
+                      {g.status && (
+                        <span className="ml-2 text-[12.5px] font-semibold" style={{ color: statusColor(g) }}>
+                          {g.status}
+                        </span>
+                      )}
+                    </span>
                   </span>
                 </li>
               ))}
