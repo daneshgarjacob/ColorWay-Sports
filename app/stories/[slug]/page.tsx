@@ -19,9 +19,8 @@ import TrackerJumpNav, { type JumpNavItem } from "@/components/TrackerJumpNav";
 import TrackerSearch from "@/components/TrackerSearch";
 import TrackerTeamIndex from "@/components/TrackerTeamIndex";
 import TrackerToolbar from "@/components/TrackerToolbar";
-import TeamQuickLinks from "@/components/TeamQuickLinks";
 import TeamMoreBlock from "@/components/TeamMoreBlock";
-import TeamHubLink from "@/components/TeamHubLink";
+import ScheduleTeamBar, { TeamLinksRow, type BarGame, type TeamBarData } from "@/components/ScheduleTeamBar";
 import { teamHubsForTags } from "@/lib/myTeams";
 import TeamUniformAlerts from "@/components/TeamUniformAlerts";
 import { TEAM_ALERTS_LIVE, teamAlertId } from "@/lib/teamAlerts";
@@ -33,7 +32,6 @@ import { buildTeamQuickLinks, resolveTeamQuickLinks } from "@/lib/teamQuickLinks
 import { buildMlbTeamIndex } from "@/lib/mlbTrackerTeamIndex";
 import TeamWoreLastNight from "@/components/TeamWoreLastNight";
 import { getTeamLatestFromTracker, teamWearQuestions } from "@/lib/mlbTeamLatest";
-import TeamWearBox from "@/components/TeamWearBox";
 import Breadcrumbs from "@/components/browse/Breadcrumbs";
 import { groupPath, hubByKey, locateTag } from "@/lib/teamGroups";
 import WinterCalendarGrid from "@/components/WinterCalendarGrid";
@@ -56,13 +54,13 @@ import FollowCard from "@/components/FollowCard";
 import { addNflGameDays, nflGridEnd } from "@/lib/nflGridGameDays";
 import UniformLogBox from "@/components/UniformLogBox";
 import UniformRecordCard from "@/components/UniformRecordCard";
-import { NflThisWeekStrip, WinterThisWeekStrip } from "@/components/ThisWeekStrip";
 import {
   nbaNextRecord,
   nflNextRecord,
   nflThisWeek,
   uniformRecordCard,
   winterThisWeek,
+  winterUniformLabel,
 } from "@/lib/scheduleExtras";
 import { mlbEtToday } from "@/lib/mlbConfirmed";
 import { nflUniformLog, winterUniformLog } from "@/lib/uniformLog";
@@ -231,13 +229,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   // NBA team schedule posts: next game, both jerseys, our grade, link to the opponent's page.
   const nbaFull = (j: string) => ({ Association: "Association Edition (White)", Icon: "Icon Edition", Statement: "Statement Edition", Classic: "Classic Edition", Specter: "Specter Edition" } as Record<string, string>)[j] ?? j;
   const nbaNext = post.league === "nba" && slug.endsWith("-uniform-schedule-2026-27") ? getNbaTeamNext(slug, now) : null;
-  // The jersey's colors, read from the post's own Uniform Closet cards (Lakers Icon = gold).
-  const nbaSwatch = (j: string) => {
-    if (j === "Association") return { bg: "#ffffff", fg: "#0b0b0f" };
-    const html = post.contentHtml.slice(Math.max(0, post.contentHtml.indexOf("Uniform Closet for")));
-    const m = html.match(new RegExp(`<div style="background: (#[0-9A-Fa-f]{3,6}); color: (#[0-9A-Fa-f]{3,6});[^"]*"><div[^>]*>${nbaFull(j)}</div>`));
-    return m ? { bg: m[1], fg: m[2] } : undefined;
-  };
+
 
   // Game days: same window as the <title>. Re-rendering on that schedule is
   // what keeps the title, this heading and the "this week" box current
@@ -484,33 +476,16 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     .slice(0, 3);
   const upNextPost = relatedPosts[0];
 
-  // One team email signup per schedule post. Clarity 11/19: under the this-week
-  // box it landed ~1,000px down on phones, right where Mediavine's floating
-  // video player and the sticky ad sit, and a reader sat 30 seconds with the
-  // player over the field. So when a this-week box renders, the signup goes
-  // inside it, straight after the headline answer and before the FAQ list.
-  const alertSignup =
-    scheduleTeam && storyTeams[0]
-      ? (embedded: boolean) => (
-          <TeamAlertSignup
-            team={storyTeams[0]}
-            who={post.league === "college" || post.league === "cbb" ? `${scheduleTeam}'s` : `the ${scheduleTeam}'`}
-            accent={nflTeam?.color ?? "#0025CC"}
-            embedded={embedded}
-          />
-        )
-      : null;
-  // Exactly one box carries it, the first that renders.
-  const signupBox: "nfl" | "nba" | "college" | null = !alertSignup
-    ? null
-    : nflTeam && nflWear && (nflWear.headline || nflLatest)
-      ? "nfl"
-      : nbaNext
-        ? "nba"
-        : collegeTeam && collegeWear && (collegeWear.headline || collegeWear.last)
-          ? "college"
-          : null;
-  const alertSignupInBox = signupBox !== null;
+  // One team email signup per schedule post, as one line inside the team bar
+  // (Clarity 11/19: lower on phones it sat under Mediavine's floating player).
+  const barSignup =
+    scheduleTeam && storyTeams[0] ? (
+      <TeamAlertSignup
+        team={storyTeams[0]}
+        who={post.league === "college" || post.league === "cbb" ? `${scheduleTeam}'s` : `the ${scheduleTeam}'`}
+        accent="#0025CC"
+      />
+    ) : null;
   // "Next Opponent" link inside the this-week box (Clarity 11/19: readers who
   // go on to a second page mostly open the opponent's schedule). Resolved from
   // the same game the box shows; nothing renders when that team has no post.
@@ -534,7 +509,169 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           { label: scheduleTeam!, href: `/teams/${crumbAt.league}/${crumbAt.team}` },
         ]
       : null;
-  const boxSignup = (box: typeof signupBox) => (alertSignup && signupBox === box ? alertSignup(true) : null);
+
+  // ---- The team bar (Jake 12/9, direction A): one module under the byline on
+  // every team schedule post in place of the old stack (hub pill, record and
+  // this-week pills, signup card, "Track the" card, and the NFL / NBA / college
+  // "what are they wearing" box). Each slot is filled only when its data exists.
+  const hubLinks = teamHubs.map((h) => ({ id: h.id, label: `${h.nickname} Hub`, logo: h.logo }));
+  const quickLinks = (quickLinkTeams[0]?.links ?? []).map((l) => ({
+    href: l.href,
+    label: l.kind === "calendar" ? "Uniform Calendar" : "Uniform Schedule",
+  }));
+  const shortDate = (d: string) => d.replace(/^([A-Z][a-z]{2})[a-z]*, ([A-Z][a-z]{2})[a-z]* (\d+).*$/, "$1, $2 $3");
+  const MON3 = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const DOW3 = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const fmtDay = (iso: string) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return `${DOW3[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}, ${MON3[m - 1]} ${d}`;
+  };
+  const wearStatus = (confirmed: boolean, label = "Confirmed by the team") => (confirmed ? label : "Expected · not yet confirmed");
+
+  let bar: TeamBarData | null = null;
+  if (scheduleTeam) {
+    bar = {
+      team: { name: scheduleTeam, nickname: teamMore?.short ?? scheduleTeam, logo: hubLinks[0]?.logo },
+      heading: `${scheduleTeam} Uniforms`,
+      hubs: hubLinks,
+      links: quickLinks,
+      signup: barSignup,
+    };
+  }
+
+  if (bar && nflTeam) {
+    const nick = nflTeam.nickname;
+    bar.team = { name: nflTeam.name, nickname: nick, logo: nflTeam.logo };
+    const h = nflWear?.headline ?? null;
+    const hWeek = Number(/Week (\d+)/.exec(h?.detail ?? "")?.[1] ?? 0);
+    if (h) {
+      // "Week 14 · Thu, Dec 10 – Mon, Dec 14 · at Dolphins"; the uniform is "Navy · MIA in White".
+      const parts = h.detail.split(" · ");
+      const opp = /^(vs|at)\b/.test(parts[parts.length - 1] ?? "") ? parts.pop()! : "";
+      const [ours, theirs] = h.uniform.split(" · ");
+      const theirsM = theirs ? /^[A-Z]{2,4} in (.+)$/.exec(theirs) : null;
+      const oppLink = nextOpp("nfl", h.opponent);
+      bar.heading = h.question;
+      bar.next = {
+        when: parts.join(" · "),
+        opp,
+        uniform: theirsM ? ours : h.uniform,
+        img: h.img ?? undefined,
+        imgAlt: h.imgAlt,
+        status: wearStatus(h.confirmed),
+        confirmed: h.confirmed,
+      };
+      if (theirsM) {
+        bar.opponent = { name: opp.replace(/^(vs|at)\s+/, ""), href: oppLink?.href, uniform: theirsM[1] };
+      } else if (oppLink) {
+        bar.links.push({ href: oppLink.href, label: oppLink.label });
+      }
+      bar.answer = nflWear!.answers[0]?.a ?? null;
+      bar.answers = nflWear!.answers.slice(1);
+    } else {
+      bar.heading = nflLatest ? `What Did The ${nick} Wear Last Game?` : `${nflTeam.name} Uniforms`;
+      bar.answers = nflWear?.answers ?? [];
+    }
+    bar.following = nflTeam.games
+      .filter((g) => !g.bye && hWeek > 0 && g.week > hWeek)
+      .slice(0, 2)
+      .map((g): BarGame => ({
+        when: g.date ? `Week ${g.week} · ${shortDate(g.date)}` : `Week ${g.week}`,
+        opp: `${g.home ? "vs" : "at"} ${g.opponent.split(" ").slice(-1)[0]}`,
+        uniform: g.uniform.split(" · ")[0],
+        img: g.img,
+        status: g.confirmed ? "Confirmed" : "Expected",
+        confirmed: g.confirmed,
+      }));
+    if (nflLatest) {
+      const f = /^(.+?) (\d+), (.+?) (\d+)\.?$/.exec(nflLatest.final);
+      const oppNick = nflLatest.opponent.split(" ").slice(-1)[0];
+      const vs = `${nflLatest.home ? "vs" : "at"} ${oppNick}`;
+      let short = vs;
+      if (f) {
+        const mineFirst = f[1].includes(nick);
+        const [a, b] = mineFirst ? [Number(f[2]), Number(f[4])] : [Number(f[4]), Number(f[2])];
+        short = `${a > b ? "W" : a < b ? "L" : "T"} ${a}-${b} ${vs}`;
+      }
+      bar.last = {
+        short,
+        eyebrow: `Last game · ${nflLatest.day} · ${vs}`,
+        sentence: `The ${nflLatest.nickname} wore ${nflComboSentence(nflLatest)}`,
+        detail: `Final: ${nflLatest.final}.`,
+      };
+      bar.links.push({ href: nflLatest.trackerHref, label: "NFL Uniform Tracker" });
+    }
+    bar.record = nflNextRec;
+    if (nflWeekStrip?.guide) bar.links.push({ href: nflWeekStrip.guide.href, label: `Week ${nflWeekStrip.week} Uniform Guide` });
+    for (const l of nflExtraLinks) {
+      bar.links.push({
+        href: l.href,
+        label: l.href.startsWith("/uniform-records/") ? "Record In Every Uniform" : "NFL Uniforms That Have Not Lost",
+      });
+    }
+  } else if (bar && winterTeam) {
+    const today = mlbEtToday(now);
+    const upcoming = winterTeam.games.filter((g) => g.date >= today && !(g.date === today && g.result));
+    const nick = winterTeam.nickname;
+    bar.team = { name: winterTeam.name, nickname: nick, logo: winterTeam.logo };
+    const asGame = (g: (typeof upcoming)[number]): BarGame => ({
+      when: g.date === today ? "Tonight" : fmtDay(g.date),
+      opp: `${g.home ? "vs" : "at"} ${g.opp?.nickname ?? g.opponent}`,
+      uniform: winterUniformLabel(winterTeam, g) ?? "To be announced",
+      img: g.image || g.expectedImage || undefined,
+    });
+    if (winterTeam.league === "nba" && nbaNext) {
+      const g = upcoming.find((x) => x.date === nbaNextDate);
+      bar.heading = nbaNext.isToday ? `What are the ${nbaNext.team} wearing tonight?` : `What are the ${nbaNext.team} wearing next game?`;
+      bar.next = {
+        when: nbaNext.isToday ? "Tonight" : nbaNext.dayLabel,
+        opp: `${nbaNext.home ? "vs" : "at"} ${nbaNext.opp.name}`,
+        // Color first, like the games after it ("Purple (Statement)"); TBA stays as the old box said it.
+        uniform: (nbaNext.jersey !== "TBA" && g && winterUniformLabel(winterTeam, g)) || nbaFull(nbaNext.jersey),
+        img: g?.image || g?.expectedImage || undefined,
+        status: wearStatus(nbaNext.jersey !== "TBA", "Confirmed by the NBA's uniform schedule"),
+        confirmed: nbaNext.jersey !== "TBA",
+      };
+      bar.opponent = { name: nbaNext.opp.name, href: nbaNext.opp.href, uniform: nbaFull(nbaNext.opp.jersey), grade: nbaNext.grade };
+      bar.following = upcoming.filter((x) => x.date > nbaNextDate).slice(0, 2).map(asGame);
+      bar.record = nbaNextRec;
+      const o = nextOpp("nba", nbaNext.opp.name);
+      if (o && o.href !== nbaNext.opp.href) bar.links.push(o);
+    } else if (upcoming.length > 0) {
+      const [first, ...rest] = upcoming;
+      bar.heading = `What are the ${nick} wearing ${first.date === today ? "tonight" : "next game"}?`;
+      bar.next = asGame(first);
+      bar.following = rest.slice(0, 2).map(asGame);
+      bar.record = winterTeam.league === "nhl" ? winterWeek?.nextRecord ?? null : nbaNextRec;
+    }
+    if (quickLinks.length === 0) bar.links.push({ href: "#calendar", label: "Uniform Calendar" });
+    for (const l of winterWeek?.links ?? []) {
+      bar.links.push({ href: l.href, label: l.label.replace(/^The .+? Record In Every /, "Record In Every ") });
+    }
+  } else if (bar && collegeTeam && collegeWear) {
+    const h = collegeWear.headline;
+    const last = collegeWear.last;
+    if (h) {
+      const [when, ...opp] = h.detail.split(" · ");
+      bar.heading = h.question;
+      bar.next = { when, opp: opp.join(" · "), uniform: h.uniform, status: wearStatus(h.confirmed), confirmed: h.confirmed };
+      bar.answer = collegeWear.answers[0]?.a ?? null;
+      bar.answers = collegeWear.answers.slice(1);
+      const o = nextOpp("college", h.opponent, true);
+      if (o) bar.links.push(o);
+    } else {
+      if (last) bar.heading = `What Did ${collegeTeam} Wear Last Game?`;
+      bar.answers = collegeWear.answers;
+    }
+    if (last) {
+      bar.last = {
+        short: `${last.label} ${last.matchup}`,
+        eyebrow: `Last game · ${last.label} · ${last.matchup}`,
+        sentence: `${collegeTeam} wore ${last.uniform}`,
+        detail: "Confirmed from the game.",
+      };
+    }
+  }
 
   return (
     <>
@@ -591,30 +728,23 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
               })}
             </time>
           </div>
-          {teamHubs.length > 0 && (
-            <nav aria-label="Team Hubs" className="flex flex-wrap gap-2 mt-4">
-              {teamHubs.map((h) => (
-                <TeamHubLink
-                  key={h.id}
-                  teamId={h.id}
-                  placement="story"
-                  className="inline-flex items-center gap-2 min-h-[44px] max-w-full pl-2.5 pr-3.5 rounded-full border border-black/15 bg-white font-display font-extrabold text-[15px] text-black hover:border-black/40 hover:text-orange transition-colors"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={h.logo} alt="" width={24} height={24} className="w-6 h-6 object-contain shrink-0" />
-                  <span className="truncate">{`${h.nickname} Hub`}</span>
-                  <span aria-hidden className="text-black/40">&rarr;</span>
-                </TeamHubLink>
-              ))}
-            </nav>
-          )}
-          {post.league === "nfl" && /-uniform-schedule-2026$/.test(slug) && slug !== "nfl-uniform-schedule-2026" && (
-            <CyberWeekLine className="mt-4" />
-          )}
           {(() => {
             const sponsor = sponsorForPost(post.slug);
             return sponsor ? <SponsorStrip sponsor={sponsor} /> : null;
           })()}
+          {post.league === "nfl" && /-uniform-schedule-2026$/.test(slug) && slug !== "nfl-uniform-schedule-2026" && (
+            <CyberWeekLine className="mt-4" />
+          )}
+          {/* Stories that are not a team schedule: the team's hub and its
+              schedule / calendar as one quiet text row (the bar's link row). */}
+          {!bar && (
+            <TeamLinksRow
+              hubs={hubLinks}
+              links={quickLinks}
+              className="mt-4"
+              label={storyTeams.length === 1 ? "Team pages" : "Team hubs"}
+            />
+          )}
           {post.coverCredit && (
             <p className="mt-2 text-xs text-black/50">
               Cover photo:{" "}
@@ -655,102 +785,14 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           a row of team chips to each club's calendar. Renders nothing elsewhere. */}
       <TrackerToolbar slug={slug} headings={view.headings} />
 
+      {bar && <ScheduleTeamBar data={bar} />}
+
       {teamLatest?.latest && (
         <TeamWoreLastNight data={teamLatest} accent={leagueColor(post.category)} answers={mlbWear} />
       )}
 
-      {nflTeam && nflWear && (
-        <TeamWearBox
-          accent={nflTeam.color}
-          badge={
-            nflLatest
-              ? `Updated every game · ${nflLatest.logged} ${nflLatest.logged === 1 ? "game" : "games"} logged`
-              : "Updated every game"
-          }
-          headline={nflWear.headline}
-          lastGame={
-            nflLatest && {
-              eyebrow: `Last game · ${nflLatest.day} · ${nflLatest.home ? "vs" : "at"} ${nflLatest.opponent.split(" ").slice(-1)[0]}`,
-              sentence: `The ${nflLatest.nickname} wore ${nflComboSentence(nflLatest)}`,
-              // No photo here: the box's picture is this week's jersey, and a
-              // second jersey under it read as the upcoming one (Jake 11/4).
-              detail: `Final: ${nflLatest.final}.`,
-            }
-          }
-          answers={nflWear.answers}
-          link={nflLatest ? { href: nflLatest.trackerHref, label: "See the game in the NFL uniform tracker" } : null}
-          extraLinks={nflExtraLinks}
-          nextOpponent={nflWear.headline ? nextOpp("nfl", nflWear.headline.opponent) : null}
-          signup={boxSignup("nfl")}
-          record={nflNextRec}
-        />
-      )}
-
-      {nflTeam && nflWeekStrip && (
-        <NflThisWeekStrip data={nflWeekStrip} nickname={nflTeam.nickname} accent={nflTeam.color} />
-      )}
-
-      {nbaNext && (
-        <TeamWearBox
-          accent="#C8102E"
-          badge="Official NBA uniform schedule · graded by ColorWay"
-          confirmedLabel="Confirmed by the NBA's uniform schedule"
-          headline={{
-            question: nbaNext.isToday ? `What are the ${nbaNext.team} wearing tonight?` : `What are the ${nbaNext.team} wearing next game?`,
-            uniform: nbaFull(nbaNext.jersey),
-            swatch: nbaSwatch(nbaNext.jersey),
-            confirmed: nbaNext.jersey !== "TBA",
-            detail: `${nbaNext.isToday ? "Tonight" : "Next game"} · ${nbaNext.dayLabel} · ${nbaNext.home ? "vs" : "at"} ${nbaNext.opp.name}`,
-          }}
-          answers={[
-            {
-              q: `What are the ${nbaNext.opp.name} wearing ${nbaNext.isToday ? "tonight" : "that night"}?`,
-              a: `The ${nbaNext.opp.name} are in their ${nbaFull(nbaNext.opp.jersey)}.`,
-            },
-            ...(nbaNext.grade
-              ? [{ q: "How does the matchup look?", a: `We grade the ${nbaNext.team}-${nbaNext.opp.name} jersey matchup a ${nbaNext.grade}.` }]
-              : []),
-          ]}
-          link={{ href: nbaNext.opp.href, label: `See every ${nbaNext.opp.name} jersey this season` }}
-          nextOpponent={nextOpp("nba", nbaNext.opp.name)}
-          signup={boxSignup("nba")}
-          record={nbaNextRec}
-        />
-      )}
-
-      {winterTeam && winterWeek && (
-        <WinterThisWeekStrip data={winterWeek} accent={winterTeam.color} showRecord={winterTeam.league === "nhl"} />
-      )}
-
       {nflWeekSlate && nflWeekSlate.games.length > 0 && (
         <NflWeekBoard slate={nflWeekSlate} answers={nflWeekQa} />
-      )}
-
-      {collegeTeam && collegeWear && (
-        <TeamWearBox
-          accent={leagueColor(post.category)}
-          badge="Updated every Saturday"
-          headline={collegeWear.headline}
-          lastGame={
-            collegeWear.last && {
-              eyebrow: `Last game · ${collegeWear.last.label} · ${collegeWear.last.matchup}`,
-              sentence: `${collegeTeam} wore ${collegeWear.last.uniform}`,
-              detail: "Confirmed from the game.",
-            }
-          }
-          answers={collegeWear.answers}
-          nextOpponent={collegeWear.headline ? nextOpp("college", collegeWear.headline.opponent, true) : null}
-          signup={boxSignup("college")}
-        />
-      )}
-
-      {/* Team email signup (Jake 11/13). When a this-week box is on the page
-          it renders inside it, right under the headline answer (see
-          alertSignupInBox); otherwise it sits here under the hero. */}
-      {alertSignup && !alertSignupInBox && (
-        <div className={ARTICLE_ROW}>
-          <div className={ARTICLE_COL}>{alertSignup(false)}</div>
-        </div>
       )}
 
       {jumpItems.length > 0 &&
@@ -775,14 +817,6 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
             heading="Never check the site to find out."
             body="We log every uniform in every game, every day. Get the day's slate, the standouts, and the misses in one email."
           />
-          </div>
-        </div>
-      )}
-
-      {quickLinkTeams.length > 0 && (
-        <div className={`${ARTICLE_ROW} pt-8`}>
-          <div className={ARTICLE_COL}>
-            <TeamQuickLinks teams={quickLinkTeams} />
           </div>
         </div>
       )}

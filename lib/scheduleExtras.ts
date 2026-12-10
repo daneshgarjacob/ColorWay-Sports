@@ -476,6 +476,20 @@ const TRACKER: Record<"nba" | "nhl", { slug: string; label: string }> = {
   nhl: { slug: "nhl-uniform-tracker-2026-27", label: "NHL Uniform Tracker" },
 };
 
+/** A game's jersey in words, color first where we know it: NHL "Navy Remix",
+ *  NBA "Gold (Icon)". Undefined when nothing is logged or expected. */
+export function winterUniformLabel(entry: WinterTeamEntry, g: WinterTeamEntry["games"][number]): string | undefined {
+  if (entry.league === "nhl") {
+    const call = g.uniform ?? g.expected;
+    return call ? nhlSweaterName(entry, call, g.home) : undefined;
+  }
+  const ed = g.uniform ?? g.expected;
+  if (!ed) return undefined;
+  const short = ed.replace(/ Edition$/, "").replace(/ White$/, "");
+  const color = NBA_TILE_COLORS[`${entry.key}-${short.toLowerCase().replace(/ /g, "-")}.jpg`];
+  return color ? `${color} (${short})` : ed;
+}
+
 /** Up to four games in the next seven days (at least the next game). */
 export function winterThisWeek(entry: WinterTeamEntry, now: Date): WinterThisWeek | null {
   const today = mlbEtToday(now);
@@ -486,17 +500,7 @@ export function winterThisWeek(entry: WinterTeamEntry, now: Date): WinterThisWee
   const week = upcoming.filter((g) => g.date <= horizon).slice(0, 4);
   const list = week.length > 0 ? week : upcoming.slice(0, 1);
 
-  const label = (g: (typeof list)[number]): string | undefined => {
-    if (entry.league === "nhl") {
-      const call = g.uniform ?? g.expected;
-      return call ? nhlSweaterName(entry, call, g.home) : undefined;
-    }
-    const ed = g.uniform ?? g.expected;
-    if (!ed) return undefined;
-    const short = ed.replace(/ Edition$/, "").replace(/ White$/, "");
-    const color = NBA_TILE_COLORS[`${entry.key}-${short.toLowerCase().replace(/ /g, "-")}.jpg`];
-    return color ? `${color} (${short})` : ed;
-  };
+  const label = (g: (typeof list)[number]) => winterUniformLabel(entry, g);
 
   const games = list.map((g) => {
     const [gy, gm, gd] = g.date.split("-").map(Number);

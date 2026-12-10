@@ -17,6 +17,9 @@ import { useState } from "react";
  * list; on phones the field and button stack full width; and focusing the
  * field scrolls it into the clear upper part of the screen. UpNext hides while
  * any email form is on screen (data-signup).
+ *
+ * 12/9: it now sits unframed as one line inside the team bar
+ * (components/ScheduleTeamBar.tsx), so it has no card of its own.
  */
 function liftIntoView(el: HTMLElement) {
   // After the keyboard opens, put the field about a third of the way down the
@@ -34,13 +37,10 @@ export default function TeamAlertSignup({
   team,
   who,
   accent = "#0025CC",
-  embedded = false,
 }: {
   team: string;
   who: string;
   accent?: string;
-  /** Inside the this-week box: tinted panel instead of a separate card. */
-  embedded?: boolean;
 }) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -69,11 +69,6 @@ export default function TeamAlertSignup({
     <aside
       aria-label="Team uniform email"
       data-signup=""
-      className={
-        embedded
-          ? "mt-5 rounded-xl border border-black/10 bg-[#f5f7fb] px-4 pt-4 pb-5 sm:px-5"
-          : "mt-3 rounded-2xl border border-black/10 bg-white px-5 pt-4 pb-5 sm:pb-4"
-      }
     >
       {status === "success" ? (
         <p className="text-[15px] font-bold" style={{ color: accent }}>
@@ -98,12 +93,12 @@ export default function TeamAlertSignup({
                 setEmail(e.target.value);
                 if (status === "error") setStatus("idle");
               }}
-              className="w-full min-w-0 sm:w-[200px] rounded-lg border border-black/15 bg-white px-3 py-3 sm:py-2.5 text-[16px] sm:text-[15px] outline-none focus:border-black/40"
+              className="w-full min-w-0 sm:w-[200px] rounded-lg border border-black/15 bg-white px-3 py-3 sm:py-2.5 text-[16px] sm:text-[15px] outline-none focus:border-black/40 focus-visible:ring-2 focus-visible:ring-[#0025CC]/40"
             />
             <button
               type="submit"
               disabled={status === "loading"}
-              className="w-full sm:w-auto rounded-lg px-4 py-3 sm:py-2.5 text-[15px] sm:text-[14px] font-bold text-white disabled:opacity-50 whitespace-nowrap"
+              className="w-full sm:w-auto rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#0025CC] px-4 py-3 sm:py-2.5 text-[15px] sm:text-[14px] font-bold text-white disabled:opacity-50 whitespace-nowrap"
               style={{ background: accent }}
             >
               {status === "loading" ? "…" : "Sign Up"}
