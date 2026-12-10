@@ -1,9 +1,9 @@
 ---
-title: "NBA Cup Championship 2026 Uniforms: Celtics Vs. Spurs Jerseys, Court And Records"
+title: "NBA Cup Championship 2026 Uniforms: Celtics In Black Vs. Spurs In Silver, Court And Records"
 category: "NBA"
 date: "2026-12-09"
-updatedDate: "2026-12-09"
-excerpt: "The 2026 Emirates NBA Cup Championship is Celtics vs. Spurs, Friday, December 11, at 8 p.m. ET on Prime Video at Hinkle Fieldhouse in Indianapolis. The NBA has not listed the final's jerseys yet. Both teams won their quarterfinal and semifinal in white, and here is every Cup jersey they have worn, each team's record in it through December 8, and the brick court they will play on."
+updatedDate: "2026-12-10"
+excerpt: "The 2026 Emirates NBA Cup Championship is Celtics vs. Spurs, Friday, December 11, at 8 p.m. ET on Prime Video at Hinkle Fieldhouse in Indianapolis. The NBA's uniform schedule now lists the jerseys: the Celtics, the designated home team, in their black Statement Edition and the Spurs in their silver Statement Edition. Boston is 2-1 in black this season and San Antonio is 3-0 in silver. Every Cup jersey both teams have worn, each record through December 8, and the brick court they will play on."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #007A33 55%, #C8A24A 130%)"
 coverImage: "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.jpg"
 coverImageFit: "cover"
@@ -23,7 +23,11 @@ teams: ["boston-celtics", "san-antonio-spurs"]
 
 Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 at the Hawks** and the **Spurs won 109-91 at the Grizzlies**, both in their white Association Edition jerseys. They wore white in the quarterfinals too.
 
-**The NBA has not listed the jerseys for the final yet.** Its official uniform schedule has a call for every Celtics and Spurs game through the semifinal, but no entry for Friday. We will add the calls here as soon as the league posts them.
+**Update, December 10: the NBA has listed the jerseys for the final.** Its official uniform schedule, the league's LockerVision calls on NBA.com, now has an entry for Friday's game: **the Celtics in their black Statement Edition** and **the Spurs in their silver Statement Edition**. Boston is listed as the home team and San Antonio as the visitor. So after two rounds in white, both teams wear Statement for the title, the same jerseys each wore at home on its own painted Cup court in group play. Boston is **2-1** in black this season and San Antonio is **3-0** in silver.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/celtics-statement.jpg" alt="Boston Celtics black Statement Edition jersey, listed by the NBA for the 2026 NBA Cup final against the Spurs on December 11" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Celtics &middot; Black &middot; Final</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/spurs-statement.jpg" alt="San Antonio Spurs silver Statement Edition jersey, listed by the NBA for the 2026 NBA Cup final against the Celtics on December 11" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Spurs &middot; Silver &middot; Final</figcaption></figure></div>
+
+These are the league's listed calls. We confirm what was actually worn from the game photos after the final.
 
 ## Quick Answers
 
@@ -31,7 +35,8 @@ Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 a
 - **Who is playing?** Celtics vs. Spurs. Boston won the East and San Antonio won the West.
 - **Where?** Hinkle Fieldhouse, Indianapolis, home of Butler basketball since 1928.
 - **What channel?** Prime Video.
-- **What jerseys?** Not listed by the NBA yet. In the knockout rounds both teams have worn white: the Celtics are **2-0** and the Spurs are **2-0**.
+- **What jerseys?** The NBA lists the Celtics in their **black Statement Edition** and the Spurs in their **silver Statement Edition**. In the knockout rounds before the final both teams wore white: the Celtics went **2-0** and the Spurs went **2-0**.
+- **Record in the final's jerseys:** Celtics **2-1** in black, Spurs **3-0** in silver, through December 8.
 - **Record in white this season:** Celtics **9-5**, Spurs **9-3**, through December 8.
 - **Does the final count in the standings?** No. The semifinals did; the championship does not.
 
@@ -124,7 +129,15 @@ Hinkle Fieldhouse in Indianapolis, on the Butler University campus.
 
 **What jerseys will the Celtics and Spurs wear in the NBA Cup final?**
 
-The NBA has not listed them yet. Both teams wore their white Association Edition jerseys in the quarterfinals and semifinals.
+The NBA's uniform schedule lists the Celtics in their black Statement Edition and the Spurs in their silver Statement Edition, with Boston as the home team. Both teams wore their white Association Edition jerseys in the quarterfinals and semifinals.
+
+**What is the Celtics' record in their black jersey?**
+
+2-1 this season through December 8, all at home.
+
+**What is the Spurs' record in their silver jersey?**
+
+3-0 this season through December 8: 2-0 at home and 1-0 on the road.
 
 **What were the NBA Cup semifinal scores?**
 

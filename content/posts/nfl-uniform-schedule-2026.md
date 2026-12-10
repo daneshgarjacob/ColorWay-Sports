@@ -3,8 +3,8 @@ topViewsRank: 5
 title: "NFL Uniform Schedule 2026: Every Team's Uniforms This Week"
 category: "NFL"
 date: "2026-08-18"
-updatedDate: "2026-12-09"
-excerpt: "The 2026 NFL uniform schedule, updated December 9: uniforms for all 32 NFL teams, what every team wears in Week 14, each club's next game and every alternate, throwback and Rivalries date left."
+updatedDate: "2026-12-10"
+excerpt: "The 2026 NFL uniform schedule, updated December 10: uniforms for all 32 NFL teams, what every team wears in Week 14, each club's next game and every alternate, throwback and Rivalries date left."
 gradient: "linear-gradient(135deg, #13294B 0%, #0B1A2F 52%, #2f6bed 100%)"
 coverImage: "/images/posts/nfl-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "40% 30%"
@@ -21,7 +21,7 @@ teams: []
 ---
 
 <!-- nfl-hub-answer:start -->
-**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **99 alternate, throwback and Rivalries games** on the 2026 calendar, **35 of them still to come**. Week 14 has 15 games starting Thursday, December 10 with Vikings at Patriots, and eight teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Wednesday, December 9.
+**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **99 alternate, throwback and Rivalries games** on the 2026 calendar, **35 of them still to come**. Week 14 has 15 games starting Thursday, December 10 with Vikings at Patriots, and eight teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Thursday, December 10.
 <!-- nfl-hub-answer:end -->
 
 ## This Week's NFL Uniforms
@@ -34,7 +34,7 @@ teams: []
 | Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
 |---|---|---|---|
 | Thu 12/10, 8:15 p.m. | [Vikings](/stories/vikings-uniform-schedule-2026) at [Patriots](/stories/patriots-uniform-schedule-2026) | White (schedule) | Pat Patriot (confirmed) |
-| Sun 12/13, 1:00 p.m. | [Chiefs](/stories/chiefs-uniform-schedule-2026) at [Bengals](/stories/bengals-uniform-schedule-2026) | White (schedule) | Orange (schedule) |
+| Sun 12/13, 1:00 p.m. | [Chiefs](/stories/chiefs-uniform-schedule-2026) at [Bengals](/stories/bengals-uniform-schedule-2026) | White (schedule) | Orange, black pants (confirmed) |
 | Sun 12/13, 1:00 p.m. | [Falcons](/stories/falcons-uniform-schedule-2026) at [Browns](/stories/browns-uniform-schedule-2026) | White (confirmed) | Brown (schedule) |
 | Sun 12/13, 1:00 p.m. | [Titans](/stories/titans-uniform-schedule-2026) at [Lions](/stories/lions-uniform-schedule-2026) | White (schedule) | Honolulu Blue (schedule) |
 | Sun 12/13, 1:00 p.m. | [Bears](/stories/bears-uniform-schedule-2026) at [Dolphins](/stories/dolphins-uniform-schedule-2026) | Navy (schedule) | Throwback (confirmed) |
@@ -67,7 +67,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Buffalo Bills](/stories/bills-uniform-schedule-2026) | Blue (4 of 8) | 5 (3 left) | Wk 14, Sun 12/13 at Packers: All White (confirmed) |
 | [Carolina Panthers](/stories/panthers-uniform-schedule-2026) | Black (6 of 9) | 3 (1 left) | Wk 14, Sun 12/13 vs Saints: Panther Blue (confirmed) |
 | [Chicago Bears](/stories/bears-uniform-schedule-2026) | Navy (7 of 9) | 2 (1 left) | Wk 14, Sun 12/13 at Dolphins: Navy (schedule) |
-| [Cincinnati Bengals](/stories/bengals-uniform-schedule-2026) | Black (4 of 8) | 4 (1 left) | Wk 14, Sun 12/13 vs Chiefs: Orange (schedule) |
+| [Cincinnati Bengals](/stories/bengals-uniform-schedule-2026) | Black (4 of 8) | 4 (1 left) | Wk 14, Sun 12/13 vs Chiefs: Orange, black pants (confirmed) |
 | [Cleveland Browns](/stories/browns-uniform-schedule-2026) | Brown (5 of 8) | 3 (all played) | Wk 14, Sun 12/13 vs Falcons: Brown (schedule) |
 | [Dallas Cowboys](/stories/cowboys-uniform-schedule-2026) | White (6 of 9) | 4 (1 left) | Wk 15, Sun 12/20 at Rams: Navy (confirmed) |
 | [Denver Broncos](/stories/broncos-uniform-schedule-2026) | Sunset Orange (4 of 8) | 4 (2 left) | Wk 14, Sun 12/13 at Jets: Summit White (schedule) |
@@ -103,7 +103,7 @@ The special uniforms are the reason most people look up the NFL uniform schedule
 
 <!-- nfl-hub-alts:start -->
 - **Thursday, December 10 (Week 14):** The [Patriots](/stories/patriots-uniform-schedule-2026) in the Pat Patriot against the Vikings.
-- **Sunday, December 13 (Week 14):** The [Bengals](/stories/bengals-uniform-schedule-2026) in orange against the Chiefs (schedule), the [Dolphins](/stories/dolphins-uniform-schedule-2026) in the throwback against the Bears, the [Panthers](/stories/panthers-uniform-schedule-2026) in the Panther Blue against the Saints, the [Ravens](/stories/ravens-uniform-schedule-2026) in the Darkness Falls against the Buccaneers (schedule), the [49ers](/stories/49ers-uniform-schedule-2026) in the black Rivalries uniform against the Rams and the [Packers](/stories/packers-uniform-schedule-2026) in the 1923 Classic against the Bills.
+- **Sunday, December 13 (Week 14):** The [Bengals](/stories/bengals-uniform-schedule-2026) in orange against the Chiefs, the [Dolphins](/stories/dolphins-uniform-schedule-2026) in the throwback against the Bears, the [Panthers](/stories/panthers-uniform-schedule-2026) in the Panther Blue against the Saints, the [Ravens](/stories/ravens-uniform-schedule-2026) in the Darkness Falls against the Buccaneers (schedule), the [49ers](/stories/49ers-uniform-schedule-2026) in the black Rivalries uniform against the Rams and the [Packers](/stories/packers-uniform-schedule-2026) in the 1923 Classic against the Bills.
 - **Monday, December 14 (Week 14):** The [Jaguars](/stories/jaguars-uniform-schedule-2026) in the throwback Teal against the Steelers (schedule).
 - **Thursday, December 17 (Week 15):** The [49ers](/stories/49ers-uniform-schedule-2026) in the white 1994 throwback at the Chargers.
 - **Saturday, December 19 (Week 15):** The [Eagles](/stories/eagles-uniform-schedule-2026) in the black alternate against the Seahawks and the [Bills](/stories/bills-uniform-schedule-2026) in the Nickel City against the Bears.
@@ -131,7 +131,7 @@ The NFL x Nike Rivalries program gives a club a jersey built around its division
 
 <!-- nfl-hub-faq:start -->
 **What uniforms are NFL teams wearing this week?**
-Week 14 runs Thursday, December 10 to Monday, December 14: 15 games, and 9 of the 30 uniforms are confirmed by the teams so far. The alternates: the Patriots in the Pat Patriot against the Vikings, the Bengals in orange against the Chiefs, the Dolphins in the throwback against the Bears, the Panthers in the Panther Blue against the Saints, the Ravens in the Darkness Falls against the Buccaneers, the 49ers in the black Rivalries uniform against the Rams, the Packers in the 1923 Classic against the Bills and the Jaguars in the throwback Teal against the Steelers. The full matchup table is at the top of this page.
+Week 14 runs Thursday, December 10 to Monday, December 14: 15 games, and 10 of the 30 uniforms are confirmed by the teams so far. The alternates: the Patriots in the Pat Patriot against the Vikings, the Bengals in orange against the Chiefs, the Dolphins in the throwback against the Bears, the Panthers in the Panther Blue against the Saints, the Ravens in the Darkness Falls against the Buccaneers, the 49ers in the black Rivalries uniform against the Rams, the Packers in the 1923 Classic against the Bills and the Jaguars in the throwback Teal against the Steelers. The full matchup table is at the top of this page.
 
 **How many alternate uniform games are left in the 2026 NFL season?**
 35 of the 99 alternate, throwback and Rivalries games on the 2026 calendar are still to be played, every one listed by date on this page.
