@@ -204,7 +204,7 @@ Tampa Bay is **confirmed** too. The Buccaneers posted "Headed to Baltimore in wh
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/buccaneers-white-road.jpg" alt="Tampa Bay Buccaneers white road jersey, confirmed with pewter pants at Baltimore in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Buccaneers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg" alt="Baltimore Ravens purple home jersey, confirmed with white pants against the Buccaneers in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Confirmed</figcaption></figure></div>
 
-The uniforms changed after we graded this one in black, so the old grade is off. Our matchup grade: **coming soon**. See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
+Purple over white against white over pewter is a plain one. Our matchup grade: **C+**. See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
 
 ### Los Angeles Chargers At Las Vegas Raiders
 
@@ -239,7 +239,7 @@ The uniforms changed after we graded this one in black, so the old grade is off.
 - **Indianapolis Colts at Philadelphia Eagles**, 1:00 p.m. ET, FOX. Colts: white helmet, white jersey (expected). Eagles: midnight green helmet, midnight green jersey (expected). Matchup grade: B-.
 - **Houston Texans at Washington Commanders**, 1:00 p.m. ET, CBS. Texans: navy helmet, white jersey (expected). Commanders: burgundy helmet, burgundy jersey (scheduled). Matchup grade: C-.
 - **New Orleans Saints at Carolina Panthers**, 1:00 p.m. ET, CBS. Saints: gold helmet, white jersey (scheduled). Panthers: black helmet, Panther blue jersey (scheduled). Matchup grade: D.
-- **Tampa Bay Buccaneers at Baltimore Ravens**, 1:00 p.m. ET, FOX. Buccaneers: pewter helmet, white jersey, pewter pants (confirmed). Ravens: black helmet, purple jersey, white pants (confirmed). Matchup grade: coming soon.
+- **Tampa Bay Buccaneers at Baltimore Ravens**, 1:00 p.m. ET, FOX. Buccaneers: pewter helmet, white jersey, pewter pants (confirmed). Ravens: black helmet, purple jersey, white pants (confirmed). Matchup grade: C+.
 - **Los Angeles Chargers at Las Vegas Raiders**, 4:05 p.m. ET, CBS. Chargers: white helmet, white jersey, white pants (scheduled). Raiders: silver helmet, black jersey, silver pants (expected). Matchup grade: C.
 - **Los Angeles Rams at San Francisco 49ers**, 4:25 p.m. ET, FOX. Rams: royal helmet, white jersey (scheduled). 49ers: black Rivalries, black helmet, black jersey, black pants (scheduled). Matchup grade: B+.
 - **New York Giants at Seattle Seahawks**, 4:25 p.m. ET, FOX. Giants: blue helmet, white jersey, white pants (scheduled). Seahawks: navy helmet, college navy jersey, navy pants (confirmed). Matchup grade: B.
