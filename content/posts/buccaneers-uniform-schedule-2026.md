@@ -3,7 +3,7 @@ topViewsRank: 4
 title: "Buccaneers Uniform Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-08-13"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-10"
 excerpt: "The Buccaneers uniform this week and every 2026 game: the 1976 creamsicle throwback, the all-pewter look and the result of every game."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -21,6 +21,13 @@ teams: ["tampa-bay-buccaneers"]
 ---
 
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
+
+**Update, December 10: Week 14 is confirmed, white and pewter.** At Baltimore on Sunday, December 13 (1:00 p.m. ET, FOX), the Buccaneers wear the **pewter helmet, white jersey and pewter pants**. The team posted "Headed to Baltimore in white & pewter" on December 9 with a Week 14 graphic. The Ravens wear the primary black helmet, purple jersey, white pants and purple socks, from their December 10 "Gameday Threads" post. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2130724157474341213"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Buccaneers' Week 14 uniform: pewter helmet, white jersey, pewter pants, via <a href="https://x.com/Buccaneers" target="_blank" rel="noopener">@Buccaneers</a></p>
 
 **Update, December 6: what the Buccaneers wore in Week 13.** Tampa Bay beat the **Los Angeles Chargers 20-12** in **the creamsicle throwback, the white helmet with Bucco Bruce, white jersey with orange numbers and white pants**, as the team announced and as ESPN's game photos show. The Chargers wore the white helmet, gold Charger Power jersey and white pants. Next up is Week 14 at Baltimore on Sunday, December 13, at 1:00 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -120,7 +127,7 @@ White at home through the early-season heat, red at Raymond James from there, wh
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
   <div style="background: #D50A0A; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Red · Pewter Pants</div></div>
   <div style="background: #ffffff; color: #E87722; border: 2px solid #E87722; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chargers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White 1976 Throwback</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Pewter Pants</div></div>
   <div style="background: #34302B; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Saints</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All-Pewter</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #D50A0A; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Rams</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
@@ -137,7 +144,7 @@ How does every one of these jerseys stack up? See our [Buccaneers jerseys 2026 r
 
 **What jersey are the Buccaneers wearing today?**
 
-Week 13 against the Chargers, December 6, worn: the creamsicle throwback, the white helmet with Bucco Bruce, white jersey with orange numbers and white pants, as the team announced and as ESPN's game photos show. The Chargers wore the white helmet, gold Charger Power jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Baltimore on Sunday, December 13, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 13 against the Chargers, December 6, worn: the creamsicle throwback, the white helmet with Bucco Bruce, white jersey with orange numbers and white pants, as the team announced and as ESPN's game photos show. The Chargers wore the white helmet, gold Charger Power jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Baltimore on Sunday, December 13, at 1:00 p.m. ET on FOX, in the pewter helmet, white jersey and pewter pants, confirmed by the team on December 9. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
 
 **What is the Buccaneers' uniform schedule for 2026?**
 
@@ -169,7 +176,7 @@ Unknown. Only the December 20 game has been confirmed.
 
 **What are the Buccaneers wearing this week?**
 
-Week 13 against the Chargers, December 6, worn: the creamsicle throwback, the white helmet with Bucco Bruce, white jersey with orange numbers and white pants, as the team announced and as ESPN's game photos show. The Chargers wore the white helmet, gold Charger Power jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Baltimore on Sunday, December 13, at 1:00 p.m. ET on FOX. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 13 against the Chargers, December 6, worn: the creamsicle throwback, the white helmet with Bucco Bruce, white jersey with orange numbers and white pants, as the team announced and as ESPN's game photos show. The Chargers wore the white helmet, gold Charger Power jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Baltimore on Sunday, December 13, at 1:00 p.m. ET on FOX, in the pewter helmet, white jersey and pewter pants, confirmed by the team on December 9. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
 
 **What color pants do the Buccaneers wear with the pewter jersey?**
 

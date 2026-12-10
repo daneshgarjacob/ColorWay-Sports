@@ -1,0 +1,101 @@
+---
+title: "Patriots Pat Patriot Throwback Tonight: The Red Uniform On Thursday Night Football Vs. The Vikings"
+author: "colorway-sports-staff"
+category: "NFL"
+date: "2026-12-10"
+updatedDate: "2026-12-10"
+excerpt: "The Patriots wear the red Pat Patriot throwback tonight on Thursday Night Football against the Vikings: the white helmet with Pat Patriot, red jersey and white pants. It is the second and last Pat Patriot game of 2026, and New England is 1-0 in it this season."
+gradient: "linear-gradient(135deg, #C60C30 0%, #8a0a22 55%, #002244 130%)"
+cardStyle: words
+kicker: "Tonight"
+logoSrc: "/logos/leagues/nfl.png"
+logoSrc2: "/logos/teams/nfl-new-england-patriots.png"
+league: "nfl"
+teams: ["new-england-patriots", "minnesota-vikings"]
+---
+
+**The New England Patriots wear the red Pat Patriot throwback tonight, Thursday, December 10, against the Minnesota Vikings on Thursday Night Football** at Gillette Stadium, 8:15 p.m. ET on Prime Video. It is the **white helmet with the Pat Patriot logo, a red jersey with white numbers and white pants with a red and blue stripe**, from the team's "Uniform Week 14" graphic on December 9, which it captioned "Rivalries to the Throwback reds."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130770713250254979"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Rivalries to the Throwback reds," the Week 14 uniform graphic for the Vikings game, December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
+
+## Quick Answers
+
+- **What are the Patriots wearing tonight?** The red Pat Patriot throwback: white helmet with Pat Patriot, red jersey, white pants.
+- **Is it confirmed?** Yes. The team announced both 2026 throwback dates on August 31 and posted the game-week graphic on December 9.
+- **When is the game?** Thursday, December 10, 2026, 8:15 p.m. ET, Prime Video, Vikings at Patriots.
+- **How many times do they wear it in 2026?** Twice. Tonight is the second and last.
+- **What is their record in it this season?** 1-0, a 45-17 win over the Raiders on October 11.
+- **What are the Vikings wearing?** We expect the white road jersey with the purple helmet. The Vikings had not posted their game-week look when we last checked.
+
+## The Uniform
+
+The helmet is white with Pat Patriot on the side, the Minuteman in a tricorn hat crouched over a football. The jersey is red with white numbers, and the pants are white with a red and blue stripe. On December 9 the Patriots also posted a video of the throwback gear being laid out.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130757877703098532"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Putting together the Patriots Throwback uniform," December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
+
+Red, white and the old Pat Patriot logo against purple and white on a December Thursday night. Our matchup grade for Vikings at Patriots is an **A-**, the top grade of Week 14. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
+
+## The 2026 Pat Patriot Games
+
+New England announced two dates for the throwback on August 31, 2026:
+
+1. **Week 5, Sunday, October 11, against the Raiders**, the day the team honored the 25th anniversary of the 2001 Super Bowl champions. The Patriots won 45-17.
+2. **Week 14, Thursday, December 10, against the Vikings**, tonight.
+
+Every other Patriots game this season, and what they wore in each, is on our [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
+
+## Where Pat Patriot Comes From
+
+Pat Patriot was the team's primary logo from **1961 through 1992**. He was drawn by Phil Bissell, a sports cartoonist for the Boston Globe, and owner Billy Sullivan made him the official logo in 1961, per the team's history. Pat sat on white helmets through the whole red-and-white era. A replacement logo was put to a crowd vote at a home game against San Diego around 1979 or 1980 and was booed, so Pat stayed until the Flying Elvis arrived in 1993.
+
+The red uniforms came back as throwbacks for a Thanksgiving game at Detroit in 2002, four times in 2009 for the AFL's 50th anniversary, and once a year through 2012, per the team. A 2013 league rule limited each club to one helmet, and since New England would not put the red jerseys under the silver Flying Elvis helmet, the throwback went away. When the NFL loosened the rule for 2022, the Patriots brought back the red jerseys with the white Pat Patriot helmet, announced on June 22, 2022. The full story of every logo is in our [New England Patriots logo history](/stories/new-england-patriots-logo-history).
+
+## Frequently Asked Questions
+
+**What are the Patriots wearing tonight?**
+
+The red Pat Patriot throwback: the white helmet with the Pat Patriot logo, a red jersey with white numbers and white pants with a red and blue stripe, against the Vikings on Thursday Night Football on December 10, 2026.
+
+**Are the Patriots wearing throwbacks on Thursday Night Football?**
+
+Yes. The team announced the red throwback for the Week 14 Thursday night game against Minnesota on August 31 and posted its game-week uniform graphic on December 9.
+
+**How many times do the Patriots wear the Pat Patriot throwback in 2026?**
+
+Twice: Week 5 against the Raiders on October 11, a 45-17 win, and Week 14 against the Vikings on December 10.
+
+**What is the Patriots' record in the red throwback this season?**
+
+1-0 going into Thursday night, from the 45-17 win over Las Vegas on October 11.
+
+**What time is Vikings vs. Patriots?**
+
+8:15 p.m. ET on Thursday, December 10, 2026, on Prime Video, at Gillette Stadium.
+
+**Who drew Pat Patriot?**
+
+Phil Bissell, a Boston Globe sports cartoonist. Owner Billy Sullivan made Pat the official logo in 1961, and he stayed on the helmet through 1992.
+
+**Why did the Patriots stop wearing Pat Patriot from 2013 to 2021?**
+
+A 2013 league rule required one helmet per team for the whole season. The Patriots' main helmet is silver with the Flying Elvis, so the white Pat Patriot helmet could not be worn until the rule was loosened for 2022.
+
+**What are the Vikings wearing against the Patriots?**
+
+We expect the white road jersey with the purple helmet. Minnesota published its home uniforms in July, but not its road looks, and it had not posted its game-week look when we last checked. Our [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026) logs what was worn.
+
+## More Patriots And NFL Coverage
+
+- [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026)
+- [New England Patriots logo history](/stories/new-england-patriots-logo-history)
+- [Every Patriots jersey, ranked](/stories/patriots-jerseys-2026-ranked)
+- [NFL Week 14 uniforms 2026](/stories/nfl-week-14-uniforms-2026)
+- [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
+
+*Sources: @Patriots on X (December 9, 2026: the Week 14 uniform graphic and the throwback gear video); the Patriots' August 31, 2026 announcement of the throwback dates; Patriots.com, "The Evolution of the Patriots Logo and Uniform" and "History of the Logo and Uniform"; ESPN, June 22, 2022 (the red throwback and Pat Patriot helmet return); our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, the New England Patriots or the Minnesota Vikings.*

@@ -329,7 +329,7 @@ const xmas = christmas.length
 const faq = [
   [`What uniforms are NFL teams wearing this week?`, `Week ${showWeek} runs ${windowOf(showGames)}: ${num(showGames.length)} games, and ${confirmedNext} of the ${totalNext} uniforms are confirmed by the teams so far. ${nxAlts.length ? `The alternates: ${list(nxAlts.map((s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")))}.` : "No team is in an alternate."} The full matchup table is at the top of this page.`],
   [`How many alternate uniform games are left in the 2026 NFL season?`, `${altLeft} of the ${altTotal} alternate, throwback and Rivalries games on the 2026 calendar are still to be played, every one listed by date on this page.`],
-  [`Which NFL team wears the most alternate uniforms in 2026?`, `The ${list(leaders)}, with ${topN} alternate, throwback or Rivalries games each.${zero.length ? ` The ${list(zero)} have none: the regular home and road set every week.` : ""}`],
+  [`Which NFL team wears the most alternate uniforms in 2026?`, `The ${list(leaders)}, with ${topN} alternate, throwback or Rivalries games${leaders.length > 1 ? " each" : ""}.${zero.length ? ` The ${list(zero)} have none: the regular home and road set every week.` : ""}`],
   ...(whiteAtHome.length ? [[`Which NFL teams wear white at home in 2026?`, `${cap(list(whiteAtHome.map((t) => `the ${t}`)))} wear white in more home games than any other look, which puts their visitors in color. Everyone else wears its color at home most weeks.`]] : []),
   ...(xmas.length ? [[`What uniforms are NFL teams wearing on Christmas Day 2026?`, `${cap(xmas.join("; "))}. Every detail is in [NFL Christmas Day uniforms 2026](/stories/nfl-christmas-day-uniforms-2026).`]] : []),
 ].map(([q, a]) => `**${q}**\n${a}`).join("\n\n");
