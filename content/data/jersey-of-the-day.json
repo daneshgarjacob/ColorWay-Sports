@@ -1724,11 +1724,12 @@
       "worn": {
         "date": "2026-12-09",
         "matchup": "vs. San Jose Sharks, 9:30 p.m. ET, Crypto.com Arena",
-        "status": "Scheduled"
+        "status": "Confirmed",
+        "note": "Worn as scheduled, confirmed from ESPN's in-game highlight frames: the purple Hometown Remix with gold and black stripes and black pants. San Jose wore its white road sweater. Final: Kings 6, Sharks 3."
       },
       "why": "Purple and gold are back in Los Angeles for a night. Purple should be in the Kings' primary uniforms, and we are glad to at least get it here.",
       "whyPlaceholder": true,
-      "story": "The Kings wear their purple Hometown Remix sweater tonight at home against the San Jose Sharks, the second of seven nights on the team's schedule for it, all on Wednesday home dates. It debuted November 4, also against San Jose, a 7-2 Kings win. The sweater is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season. We ranked it sixth of all 32 Remix jerseys.",
+      "story": "The Kings wore their purple Hometown Remix sweater at home against the San Jose Sharks on Wednesday night, the second of seven nights on the team's schedule for it, all on Wednesday home dates, and won 6-3. It debuted November 4, also against San Jose, a 7-2 Kings win, so Los Angeles is 2-0 in it. The sweater is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season. San Jose wore white. We ranked it sixth of all 32 Remix jerseys.",
       "scheduleSlug": "los-angeles-kings-uniform-schedule-2026-27",
       "scheduleLabel": "Kings 2026-27 uniform schedule",
       "related": [
@@ -1741,7 +1742,51 @@
           "label": "NHL uniform tracker: what every team wore"
         }
       ],
-      "_editorNote": "Added by the Wed 12/9 scheduled morning run; NOT yet seen by Jake. No letter grade exists for the Kings Remix on the site (ranked No. 6 of 32 only), so colorwayGrade is left out until Jake gives one. Why-line is taken from our ranking blurb. Tweet is the Kings' pinned Nov. 2 post, opened on X 12/9."
+      "_editorNote": "Added by the Wed 12/9 scheduled morning run; NOT yet seen by Jake. No letter grade exists for the Kings Remix on the site (ranked No. 6 of 32 only), so colorwayGrade is left out until Jake gives one. Why-line is taken from our ranking blurb. Tweet is the Kings' pinned Nov. 2 post, opened on X 12/9. Thu 12/10 morning run: worn confirmed from ESPN highlight frames (status flipped), final added (Kings 6, Sharks 3), story moved to past tense."
+    },
+    "2026-12-10": {
+      "team": "New England Patriots",
+      "teamShort": "Patriots",
+      "league": "NFL",
+      "season": "2026",
+      "edition": "Pat Patriot red throwback (Thursday Night Football, last game of 2026)",
+      "jerseyName": "Pat Patriot Red Throwback (White Helmet, Red Jersey, White Pants)",
+      "colorwayGrade": "A",
+      "image": "/images/jersey-of-the-day/patriots-pat-patriot-throwback-2026-12-10.jpg",
+      "imageAlt": "The Patriots' Week 14 uniform graphic for the Vikings game, reading Throwback Reds: Romeo Doubs, No. 87, and Mack Hollins, No. 13, in the white Pat Patriot helmet, red jersey and white pants with red and blue stripes",
+      "imagePosition": "center 55%",
+      "credit": {
+        "text": "New England Patriots",
+        "url": "https://x.com/Patriots/status/2130770713250254979",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/Patriots/status/2130770713250254979",
+        "label": "\"Rivalries to the Throwback reds,\" from the Patriots"
+      },
+      "worn": {
+        "date": "2026-12-10",
+        "matchup": "vs. Minnesota Vikings, 8:15 p.m. ET on Prime Video (Thursday Night Football, Week 14)",
+        "status": "Confirmed",
+        "note": "Confirmed by the team: the Patriots posted their Week 14 uniform graphic on December 9."
+      },
+      "why": "Pat Patriot is the best logo the franchise has ever had, and this is the best uniform in the Patriots' closet by a wide margin.",
+      "whyPlaceholder": true,
+      "story": "The Patriots wear their red Pat Patriot throwback tonight against the Vikings on Thursday Night Football at Gillette Stadium: the white helmet with the tricorne-hatted Pat Patriot logo, a red jersey with white numbers and blue and white shoulder stripes, and white pants with a red and blue stripe. It is the second and last of the two dates the team announced for it on August 31. The first was Week 5 against the Raiders on October 11, a 45-17 Patriots win. We rank it first among New England's four jerseys and grade it an A.",
+      "scheduleSlug": "patriots-uniform-schedule-2026",
+      "scheduleLabel": "Patriots 2026 uniform schedule",
+      "related": [
+        {
+          "slug": "nfl-week-14-uniforms-2026",
+          "label": "NFL Week 14 uniforms: every game"
+        },
+        {
+          "slug": "patriots-jerseys-2026-ranked",
+          "label": "Every Patriots jersey ranked"
+        }
+      ],
+      "shopQuery": "New England Patriots Pat Patriot throwback jersey",
+      "_editorNote": "Added by the Thu 12/10 scheduled morning run; NOT yet seen by Jake. colorwayGrade A is the existing jersey grade in patriots-jerseys-2026-ranked (the A- in nfl-week-14-uniforms-2026 is the MATCHUP grade). Why-line is taken from that ranking's blurb, placeholder until Jake OKs it. Image and tweet are the Patriots' Dec. 9 'Uniform Week 14' post, read through X's embed feed 12/10."
     }
   }
 }

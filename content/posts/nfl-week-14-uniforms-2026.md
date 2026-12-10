@@ -19,6 +19,7 @@ kicker: "This Week"
 league: nfl
 teams: []
 resurfaceOnUpdate: true
+homepageHero: "2026-12-10"
 ---
 
 Week 14 of the 2026 NFL season runs from Thursday, December 10 to Monday, December 14: 15 games, with the Cardinals and Cowboys on bye. It opens with a throwback. **The Patriots wear the red Pat Patriot throwback** against the Vikings on Thursday night, the second and last date the team announced for it in August. On Sunday the **49ers wear their all-black Rivalries uniform** against the Rams, its only game on San Francisco's 2026 uniform schedule, and the **Dolphins bring out their white throwback** against the Bears, which puts Chicago in navy on the road. On Sunday night the **Packers wear the 1923 throwback** and the **Bills wear all white**, both posted by the teams on December 9. We also have the Jaguars in the **Prowler throwback** against Pittsburgh on Monday night, the Ravens in their **black Darkness Falls jersey** against Tampa Bay and the Bengals in **orange** against Kansas City. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
