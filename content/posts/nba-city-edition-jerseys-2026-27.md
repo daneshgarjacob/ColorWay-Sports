@@ -1,9 +1,9 @@
 ---
-title: "NBA City Jerseys 2027: All 30 City Edition Jerseys Ranked + Release Date"
+title: "NBA City Jerseys 2027 Release Date: January 14, Plus All 30 Ranked"
 category: "NBA"
 date: "2026-08-27"
-updatedDate: "2026-11-30"
-excerpt: "Every 2027 NBA City jersey, ranked 30 to 1 and graded, plus the release date: the 2026-27 City Editions hit the floor January 14, 2027. Year ten brings back each team's favorite design. Here is which returns worked."
+updatedDate: "2026-12-11"
+excerpt: "The 2027 NBA City jerseys, the 2026-27 City Edition, first hit the floor January 14, 2027, per the NBA's uniform schedule, and every team has worn its City Edition by January 29. Plus all 30 ranked and graded, and the report that this is the last City Edition."
 gradient: "linear-gradient(135deg, #2d2540 0%, #1d2340 55%, #12172b 100%)"
 coverImage: "/images/posts/nba-city-edition-jerseys-2026-27/cover.jpg"
 coverImagePosition: "center center"
@@ -13,6 +13,8 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: []
 ---
+
+**When do the 2027 NBA City jerseys come out?** The 2026-27 City Edition uniforms first hit the floor on **Thursday, January 14, 2027**, the first City Edition night on the NBA's official uniform schedule, when eight teams wear theirs: the Bulls, Pistons, Lakers, Knicks, Magic, 76ers, Spurs and Jazz. No team wears its City Edition before January, and every team has worn it at least once by January 29. Each team's dates are in the [debut table below](#when-every-team-wears-its-city-edition-in-2026-27). On the program's future: the Basketball Jersey Archive reported on October 30 that Nike and the NBA will replace City Edition with "Crafted" alternate uniforms in 2027-28. Neither the NBA nor Nike has confirmed it.
 
 Every NBA team brought back an old City Edition this year, so this is the teams voting on their own best ones. Some got it right. Some picked the wrong one. Indiana's is the best. All 30 are ranked below, worst to best.
 

@@ -390,7 +390,19 @@ The big number is how many games each jersey is scheduled for this season; the l
     ? `### ${isTonight ? `What NBA Teams Are Wearing Tonight (${dayFmt(night)})` : `What NBA Teams Wear Next: ${dayFmt(night)}`}\n\n| Game | Road Team Wears | Home Team Wears |\n|---|---|---|\n${nightRows.join("\n")}\n\nEvery jersey here is the call on the NBA's official uniform schedule, and we confirm what was actually worn from the game photos the next morning on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27).`
     : "The 2026-27 regular season is complete.";
   const nightSpecial = nightGames.flatMap((g) => [[g.a, g.h, false], [g.h, g.a, true]]).filter(([tri]) => { const c = ANN[tri]?.games?.[night]; return c && !BASIC.has(c); });
-  const answer = `**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. ${night ? `${isTonight ? "Tonight" : `On ${dayFmt(night)}`} there ${nightGames.length === 1 ? "is one game" : `are ${num(nightGames.length)} games`}${nightSpecial.length ? `, and the special jerseys are ${list(nightSpecial.map(([tri, o, home]) => `the ${NAME[tri]} in ${jersey(tri, ANN[tri].games[night])} ${home ? "against" : "at"} the ${NAME[o]}`))}` : ", all in Association, Icon or Statement jerseys"}. ` : ""}Every team's jersey for every game is on its page below, updated the morning after each game.`;
+  // The first line answers "what are NBA teams wearing tonight" (Search Console
+  // 12/11: "nba jersey schedule" at position 3 but 1.3% CTR). The Cup
+  // championship is not in the schedule file, so on its date the lead names it
+  // from CUP.championshipGame.
+  const champ = CUP.championshipGame?.date === today ? CUP.championshipGame : null;
+  const nightCount = nightGames.length === 1 ? "one game" : `${num(nightGames.length)} games`;
+  const nightSpecialText = nightSpecial.length ? `; the special jerseys are ${list(nightSpecial.map(([tri, o, home]) => `the ${NAME[tri]} in ${jersey(tri, ANN[tri].games[night])} ${home ? "against" : "at"} the ${NAME[o]}`))}` : ", all in Association, Icon or Statement jerseys";
+  const lead = champ
+    ? `**What NBA teams are wearing tonight (${dayFmt(today)}):** the only game is the NBA Cup Championship, ${champ.text}${champ.story ? ` ([the full jersey matchup](${champ.story}))` : ""}.${night ? ` The next regular-season slate is ${dayFmt(night)}, ${nightCount}, with both teams' jerseys in the table below${nightSpecialText}.` : ""}`
+    : night
+      ? `**What NBA teams are wearing ${isTonight ? `tonight (${dayFmt(night)})` : `next (${dayFmt(night)})`}:** ${nightCount}, with both teams' jerseys in the table below${nightSpecialText}.`
+      : "";
+  const answer = `${lead ? `${lead} ` : ""}The 2026-27 NBA jersey schedule gives every club a call for every game, from the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. Every team's jersey for every game is on its page below, updated the morning after each game.`;
 
   let p = `**Updated ${dayFmt(today)}.** Every club page below opens with what that team wore in its last game and what it wears next, and its game-by-game table flips each played game to the jersey actually worn, the morning after.`;
   if (lastNight) p += ` The latest night logged is ${dayFmt(lastNight)}: ${num(lastGames.length)} ${lastGames.length === 1 ? "game" : "games"}, ${lastConfirmed === lastGames.length ? "every jersey confirmed from the game photos" : `${num(lastConfirmed)} confirmed from the game photos so far`}, all on the [daily uniform tracker](/stories/nba-uniform-tracker-2026-27).`;
@@ -481,7 +493,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 
   const weekSpecials = spec.length;
   const faq = [
-    [`What jersey are NBA teams wearing tonight?`, night ? `${isTonight ? "Tonight" : `The next game day is ${dayFmt(night)}, and`} ${nightGames.length === 1 ? "one game is" : `${num(nightGames.length)} games are`} on the schedule${nightSpecial.length ? `, with special jerseys for ${list(nightSpecial.map(([tri]) => `the ${NAME[tri]}`))}` : ", every club in its Association, Icon or Statement Edition"}. Both jerseys for every game are in the table at the top of this page, from the NBA's official uniform schedule.` : "The 2026-27 regular season is complete."],
+    [`What jersey are NBA teams wearing tonight?`, champ ? `Tonight's only game is the NBA Cup Championship, ${champ.text}.${night ? ` The next regular-season game day is ${dayFmt(night)}, with ${nightCount}; both jerseys for each are in the table at the top of this page.` : ""}` : night ? `${isTonight ? "Tonight" : `The next game day is ${dayFmt(night)}, and`} ${nightGames.length === 1 ? "one game is" : `${num(nightGames.length)} games are`} on the schedule${nightSpecial.length ? `, with special jerseys for ${list(nightSpecial.map(([tri]) => `the ${NAME[tri]}`))}` : ", every club in its Association, Icon or Statement Edition"}. Both jerseys for every game are in the table at the top of this page, from the NBA's official uniform schedule.` : "The 2026-27 regular season is complete."],
     [`What special NBA jerseys are being worn this week?`, weekSpecials ? `${cap(num(weekSpecials))} special-jersey ${weekSpecials === 1 ? "night is" : "nights are"} scheduled from ${fmt(today)} to ${fmt(weekEnd)}, listed by date at the top of this page.` : `None from ${fmt(today)} to ${fmt(weekEnd)}: every game is an Association, Icon or Statement night.`],
     [`How many City Edition, Classic and Specter games are left this NBA season?`, `${specLeft} of the ${specTotal} City, Classic and Specter Edition team-games on the 2026-27 schedule are still to be played. Each club's count is in the 30-team table on this page.`],
   ].map(([q, a]) => `**${q}**\n\n${a}`).join("\n\n");
@@ -490,7 +502,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 
   // stale preseason lines
   s = s.replace("Every club page carries the full closet and the scheduled jersey for all 80 dated games,", "Every club page carries the full closet and the scheduled jersey for every game,");
-  s = s.replace(/^excerpt: .*$/m, `excerpt: "The NBA uniform schedule and jersey schedule for 2026-27, updated ${fmt(today)}: what every NBA team is wearing tonight, all 30 teams' jerseys for every game, the special jerseys this week and the NBA Cup."`);
+  s = s.replace(/^excerpt: .*$/m, `excerpt: "NBA jersey schedule for tonight, updated ${fmt(today)}: both teams' jerseys for every game on the next slate, from the NBA's official uniform schedule, plus all 30 teams' 2026-27 jerseys for every game and the special jerseys this week."`);
   s = s.replace("30 clubs, one format, updated all season. Start with your team above.", "30 clubs, one format, updated the morning after every game. Start with your team above.");
 
   if (s !== orig) {

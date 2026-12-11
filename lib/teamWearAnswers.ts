@@ -14,7 +14,7 @@
 import type { NflTeamEntry } from "./nflTrackerTeamIndex";
 import { nflComboSentence, type NflLatest } from "./nflTeamLatest";
 import { mlbEtTodayLong } from "./mlbConfirmed";
-import { nflKickoffDay } from "./nflGridGameDays";
+import { nflGameDayPassed, nflKickoffDay } from "./nflGridGameDays";
 
 export type WearAnswer = { q: string; a: string };
 
@@ -110,13 +110,20 @@ export function buildNflWear(
   entry: NflTeamEntry,
   latest: NflLatest | null,
   now: Date,
-): { headline: WearHeadline | null; answers: WearAnswer[] } {
+): { headline: WearHeadline | null; answers: WearAnswer[]; lead: string | null } {
   const n = entry.nickname;
   let week = nflCurrentWeek(now);
   // Once this week's game is already in the tracker (Thursday and Sunday
-  // teams on a Monday), "this week" for the reader is the next game.
+  // teams on a Monday), "this week" for the reader is the next game. Same once
+  // its game day has passed on the kickoff file (12/11: a Thursday game not
+  // yet logged in the tracker kept the box on it through Friday).
   const thisWeek = entry.games.find((g) => g.week === week);
-  if (latest && thisWeek && !thisWeek.bye && latest.opponent.endsWith(` ${thisWeek.opponent}`)) week += 1;
+  if (
+    thisWeek &&
+    !thisWeek.bye &&
+    ((latest && latest.opponent.endsWith(` ${thisWeek.opponent}`)) || nflGameDayPassed(week, n, now))
+  )
+    week += 1;
   const game = entry.games.find((g) => g.week === week);
   const answers: WearAnswer[] = [];
   let headline: WearHeadline | null = null;
@@ -176,7 +183,33 @@ export function buildNflWear(
     );
   }
 
-  return { headline, answers };
+  return { headline, answers, lead: nflLeadSentence(entry, game, week, week !== nflCurrentWeek(now)) };
+}
+
+/**
+ * The one-sentence answer that opens an NFL team schedule post (12/11, for the
+ * "what are the <team> wearing today / this week" searches): "This week (Week
+ * 15, Sunday, December 20 vs. the Lions): the Vikings wear their Purple
+ * Rivalries uniform, as announced by the team."
+ *
+ * Read off the same grid cell as the team bar. A starred cell is one the club
+ * announced (week-of post or its published season schedule), so it says
+ * "announced by the team", never "confirmed"; anything else is "expected".
+ * Bye week, season over, no cell, or a cell with no jersey named: null.
+ */
+function nflLeadSentence(
+  entry: NflTeamEntry,
+  game: NflTeamEntry["games"][number] | undefined,
+  week: number,
+  isNextGame: boolean,
+): string | null {
+  if (!game || game.bye || !game.opponent) return null;
+  const jersey = nflUniformName(game.uniform).replace(/\s*\((Announced|Expected|Confirmed)\)/gi, "").trim();
+  if (!jersey || /^(tbd|tba|to be (announced|determined)|\?+)$/i.test(jersey)) return null;
+  const when = nflKickoffDay(week, entry.nickname, "long") ?? game.date;
+  const opp = `${game.home ? "vs." : "at"} the ${game.opponent}`;
+  const verb = game.confirmed ? "wear" : "are expected to wear";
+  return `${isNextGame ? "Next game" : "This week"} (Week ${week}${when ? `, ${when}` : ""} ${opp}): the ${entry.nickname} ${verb} their ${nflLookPhrase(game.uniform)}${game.confirmed ? ", as announced by the team" : ""}.`;
 }
 
 /* -------------------------------------------------------------- College -- */

@@ -25,5 +25,10 @@
  },
  "quarterfinalLoserGames": ["2026-12-10|DET|PHI", "2026-12-10|POR|DAL"],
  "championship": "Friday, December 11 at Hinkle Fieldhouse in Indianapolis (8:00 p.m. ET, Prime Video)",
+ "championshipGame": {
+  "date": "2026-12-11",
+  "text": "Spurs vs. Celtics at 8:00 p.m. ET on Prime Video, with the Celtics, the designated home team, in their black Statement Edition jersey and the Spurs in their silver Statement Edition jersey, per the NBA's uniform schedule",
+  "story": "/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court"
+ },
  "nonKnockoutGames": ["2026-12-06", "2026-12-07", "2026-12-10"]
 }

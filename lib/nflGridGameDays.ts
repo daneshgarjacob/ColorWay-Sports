@@ -69,6 +69,15 @@ function isDark(style: string): boolean {
   return 0.299 * r + 0.587 * g + 0.114 * b < 150;
 }
 
+/** True once the club's game that week is on an earlier Eastern calendar day
+ *  than `now` (the game has been played). False on a bye or unknown game. */
+export function nflGameDayPassed(week: number, nickname: string, now: Date): boolean {
+  const k = KICKOFFS.find((g) => g.week === week && (g.away === nickname || g.home === nickname));
+  if (!k) return false;
+  const etDay = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  return etDay(new Date(Date.parse(k.kickoff))) < etDay(now);
+}
+
 /** The club's real game day that week from the kickoff file: "Sun, Dec 13"
  *  (short) or "Sunday, December 13" (long). Undefined on a bye or unknown game. */
 export function nflKickoffDay(week: number, nickname: string, style: "short" | "long" = "short"): string | undefined {

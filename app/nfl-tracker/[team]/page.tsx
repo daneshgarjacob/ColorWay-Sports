@@ -12,6 +12,7 @@ import TeamUniformAlerts from "@/components/TeamUniformAlerts";
 import { TEAM_ALERTS_LIVE } from "@/lib/teamAlerts";
 import { buildTeamMoreLinks } from "@/lib/teamMoreLinks";
 import { getPostBySlug } from "@/lib/posts";
+import { isNoindexTestTeam } from "@/lib/nflTrackerNoindex";
 import { getNflLatestFromTracker, nflComboSentence } from "@/lib/nflTeamLatest";
 import { nflTrackerFaq } from "@/lib/trackerWearFaq";
 import TrackerRecordsSection, {
@@ -54,6 +55,10 @@ export async function generateMetadata({
     // The week grid is already in the club's schedule post, the page fans search
     // for, so Google is pointed there (Jake 11/4: the two were competing).
     alternates: { canonical: `/stories/${entry.scheduleSlug}` },
+    // Two-team noindex test (lib/nflTrackerNoindex.ts). Links are still followed.
+    ...(isNoindexTestTeam(team)
+      ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
+      : {}),
     openGraph: { title, description, url: `/nfl-tracker/${team}`, type: "article" },
   };
 }

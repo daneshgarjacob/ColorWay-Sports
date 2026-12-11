@@ -19,7 +19,7 @@ league: "nfl"
 teams: ["san-francisco-49ers"]
 ---
 
-The 49ers released their 2026 uniform schedule, and it is a tale of two alternates: the look everybody loves and the look nobody asked for. San Francisco will break out its gorgeous 1994 throwbacks three separate times, and it will also bring back the all-black Rivalries uniform that has divided the fan base since the day it dropped. Here is every special look on the calendar and what we make of each.
+The 49ers released their 2026 uniform schedule in July. San Francisco wears four looks this season: the scarlet home jersey for most home games, the white road set for most away games, the 1994 throwbacks three times (the red version at Dallas in Week 10 and at home against the Eagles in Week 17, and the white version at the Chargers in Week 15), and the all-black Rivalries uniform once, in Week 14 at home against the Rams. Every game is in the week-by-week grid below.
 
 **Update, December 6: what the 49ers wore in Week 13.** San Francisco won **33-23 at the New York Giants** in **the gold helmet, white jersey and gold pants**, as the team scheduled and as ESPN's game photos show. The Giants wore Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants. Next up is Week 14 against the Rams at home on Sunday, December 13, at 4:25 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 

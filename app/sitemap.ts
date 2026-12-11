@@ -3,6 +3,7 @@ import { getAllPosts } from "@/lib/posts";
 import { getAllNewsMeta } from "@/lib/news";
 import { allTeamKeys } from "@/lib/mlbTrackerTeamIndex";
 import { allNflTeamKeys } from "@/lib/nflTrackerTeamIndex";
+import { isNoindexTestTeam } from "@/lib/nflTrackerNoindex";
 import { winterTeamKeys } from "@/lib/winterTrackerIndex";
 import { indexableLeagues, indexableTeams } from "@/lib/storyFilters";
 import { AUTHORS } from "@/lib/authors";
@@ -87,7 +88,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
-    ...allNflTeamKeys().map((team) => ({
+    // Noindex test pages stay out of the sitemap (lib/nflTrackerNoindex.ts).
+    ...allNflTeamKeys().filter((team) => !isNoindexTestTeam(team)).map((team) => ({
       url: `https://www.colorwaysports.com/nfl-tracker/${team}`,
       lastModified: new Date(),
       changeFrequency: "daily" as const,

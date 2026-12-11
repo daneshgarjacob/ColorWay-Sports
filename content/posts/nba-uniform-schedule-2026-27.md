@@ -1,9 +1,9 @@
 ---
-title: "NBA Uniform Schedule 2026-27: Every Team's Jersey Tonight And All Season"
+title: "NBA Jersey Schedule Tonight: 2026-27 Uniform Schedule For All 30 Teams"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-11"
-excerpt: "The NBA uniform schedule and jersey schedule for 2026-27, updated December 11: what every NBA team is wearing tonight, all 30 teams' jerseys for every game, the special jerseys this week and the NBA Cup."
+excerpt: "NBA jersey schedule for tonight, updated December 11: both teams' jerseys for every game on the next slate, from the NBA's official uniform schedule, plus all 30 teams' 2026-27 jerseys for every game and the special jerseys this week."
 gradient: "linear-gradient(135deg, #C8102E 0%, #14284b 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,7 +13,7 @@ teams: []
 ---
 
 <!-- nba-hub-now:start -->
-**The 2026-27 NBA uniform schedule, in short:** every club has a jersey call for every game on the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. On Saturday, December 12 there are eight games, and the special jerseys are the 76ers in the black Specter Edition jersey with red stars against the Magic. Every team's jersey for every game is on its page below, updated the morning after each game.
+**What NBA teams are wearing tonight (Friday, December 11):** the only game is the NBA Cup Championship, Spurs vs. Celtics at 8:00 p.m. ET on Prime Video, with the Celtics, the designated home team, in their black Statement Edition jersey and the Spurs in their silver Statement Edition jersey, per the NBA's uniform schedule ([the full jersey matchup](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court)). The next regular-season slate is Saturday, December 12, eight games, with both teams' jerseys in the table below; the special jerseys are the 76ers in the black Specter Edition jersey with red stars against the Magic. The 2026-27 NBA jersey schedule gives every club a call for every game, from the NBA's official uniform schedule, rotating the white Association, the Icon, the Statement and the City Edition, with Classic and Specter nights for a few teams. Every team's jersey for every game is on its page below, updated the morning after each game.
 
 ### What NBA Teams Wear Next: Saturday, December 12
 
@@ -125,7 +125,7 @@ It is the same format as our [NFL Uniform Schedule](/stories/nfl-uniform-schedul
 <!-- nba-hub-faq:start -->
 **What jersey are NBA teams wearing tonight?**
 
-The next game day is Saturday, December 12, and eight games are on the schedule, with special jerseys for the 76ers. Both jerseys for every game are in the table at the top of this page, from the NBA's official uniform schedule.
+Tonight's only game is the NBA Cup Championship, Spurs vs. Celtics at 8:00 p.m. ET on Prime Video, with the Celtics, the designated home team, in their black Statement Edition jersey and the Spurs in their silver Statement Edition jersey, per the NBA's uniform schedule. The next regular-season game day is Saturday, December 12, with eight games; both jerseys for each are in the table at the top of this page.
 
 **What special NBA jerseys are being worn this week?**
 

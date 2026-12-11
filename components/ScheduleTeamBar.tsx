@@ -34,6 +34,9 @@ export interface TeamBarData {
   next?: BarGame | null;
   /** Plain-text answer to the heading, shown in full under the next game. */
   answer?: string | null;
+  /** One-sentence answer shown first, right under the heading (NFL, 12/11):
+   *  server-rendered plain text so it can be a search snippet. */
+  lead?: string | null;
   /** NBA: the opponent's jersey and our matchup grade. */
   /** `uniform` is the whole phrase after "in": "the Association Edition (White)", "white". */
   opponent?: { name: string; href?: string; uniform: string; grade?: string | null } | null;
@@ -154,6 +157,10 @@ export default function ScheduleTeamBar({ data }: { data: TeamBarData }) {
               </span>
             )}
           </div>
+
+          {data.lead && (
+            <p className="m-0 pt-3 text-[16px] sm:text-[17px] font-semibold leading-snug text-[#0b0b0f]">{data.lead}</p>
+          )}
 
           {next && (
             <div className="flex items-center gap-4 sm:gap-6 py-4">

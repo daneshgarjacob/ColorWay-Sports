@@ -593,8 +593,16 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       } else if (oppLink) {
         bar.links.push({ href: oppLink.href, label: oppLink.label });
       }
-      bar.answer = nflWear!.answers[0]?.a ?? null;
-      bar.answers = nflWear!.answers.slice(1);
+      // The one-sentence answer opens the bar (12/11). With it showing, the
+      // longer first answer moves into the quick-answers fold instead of
+      // repeating it, so every FAQ-schema answer is still on the page.
+      if (nflWear!.lead) {
+        bar.lead = nflWear!.lead;
+        bar.answers = nflWear!.answers;
+      } else {
+        bar.answer = nflWear!.answers[0]?.a ?? null;
+        bar.answers = nflWear!.answers.slice(1);
+      }
     } else {
       bar.heading = nflLatest ? `What Did The ${nick} Wear Last Game?` : `${nflTeam.name} Uniforms`;
       bar.answers = nflWear?.answers ?? [];
