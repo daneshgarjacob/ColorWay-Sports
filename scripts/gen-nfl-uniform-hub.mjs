@@ -244,7 +244,7 @@ if (weekUnderway && curLeft.length) {
     : `### Still To Play In Week ${curWeek}`;
   week += `${head}\n\n${weekTable(curLeft)}\n\n`;
   const played = curGames.length - curLeft.length;
-  week += `The other ${num(played)} Week ${curWeek} games are final, with what both teams wore in each one, in the [NFL Week ${curWeek} uniforms guide](/stories/nfl-week-${curWeek}-uniforms-2026) and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).\n\n`;
+  week += `${played === 1 ? `The other Week ${curWeek} game is final, with what both teams wore,` : `The other ${num(played)} Week ${curWeek} games are final, with what both teams wore in each one,`} in the [NFL Week ${curWeek} uniforms guide](/stories/nfl-week-${curWeek}-uniforms-2026) and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).\n\n`;
 }
 const showWeek = nextWeek ?? curWeek;
 const showGames = nextWeek ? nextGames : curGames;

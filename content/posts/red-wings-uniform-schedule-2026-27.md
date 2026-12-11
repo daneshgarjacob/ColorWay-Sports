@@ -2,7 +2,7 @@
 title: "Red Wings Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "What the Red Wings wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #CE1126 0%, #FFFFFF 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["detroit-red-wings"]
 ---
 
 <!-- nhl-top:start -->
-The Detroit Red Wings wore the white road sweater in their last game, a 7-1 loss to the New Jersey Devils at Prudential Center on Wednesday, December 9. Next up is Friday, December 11, at home against the New York Rangers at Little Caesars Arena, and the Red Wings are expected in the red home sweater.
+The Detroit Red Wings wore the white road sweater in their last game, a 7-1 loss to the New Jersey Devils at Prudential Center on Wednesday, December 9. Next up is tonight, Friday, December 11, at home against the New York Rangers at Little Caesars Arena, and the Red Wings are expected in the red home sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Red Wings Sweater Check, Updated Thursday, December 10, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the red home sweater <strong>14</strong>, the white road sweater <strong>13</strong>, the red Centennial sweater <strong>3</strong> <span style="color: #8892a0;">(30 of 30 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Sunday, December 20 vs. the Tampa Bay Lightning: the red and white Hometown Remix sweater, its 1st night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Red Wings Sweater Check, Updated Friday, December 11, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the red home sweater <strong>14</strong>, the white road sweater <strong>13</strong>, the red Centennial sweater <strong>3</strong> <span style="color: #8892a0;">(30 of 30 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Sunday, December 20 vs. the Tampa Bay Lightning: the red and white Hometown Remix sweater, its 1st night this season.</span></div></div>
 
 This is the full Detroit Red Wings uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -72,7 +72,7 @@ The home dark, the road white, and the Centennial Sweater third. There is also a
 
 **What are the Detroit Red Wings wearing tonight?**
 
-Next game, Friday, December 11, at home against the New York Rangers: expected to wear the red home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Red Wings have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the New York Rangers: expected to wear the red home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Red Wings have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Detroit Red Wings Hometown Remix jersey look like?**
 

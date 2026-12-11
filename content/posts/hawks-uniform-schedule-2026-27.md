@@ -2,8 +2,8 @@
 title: "Hawks Jersey Schedule 2026-27: What The Hawks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-09"
-excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 7: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-11"
+excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 11: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #C1D32F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["atlanta-hawks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 7.** The Hawks wore the black Statement Edition jersey in their last game, a 107-98 win over the 76ers on Friday, December 4. Next is Tuesday, December 8 at home against the Celtics, in the black Statement Edition jersey, with the Celtics in the white Association Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 11.** The Hawks wore the black Statement Edition jersey in their last game, a 111-97 loss to the Celtics on Tuesday, December 8. Next is Saturday, December 12 at the Trail Blazers, in the black Statement Edition jersey, with the Trail Blazers in the red Statement Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 22 games played, 14-8. They have worn the Association Edition 11 times, the Statement Edition seven times, the Icon Edition three times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 34 games. The next special night is **Wednesday, December 23 vs the Pistons**: the black Specter Edition jersey with blue and teal spray, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
+**Season so far:** 23 games played, 14-9. They have worn the Association Edition 11 times, the Statement Edition eight times, the Icon Edition three times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 34 games. The next special night is **Wednesday, December 23 vs the Pistons**: the black Specter Edition jersey with blue and teal spray, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -26,7 +26,7 @@ teams: ["atlanta-hawks"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">34</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 22 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">20</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 7 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">20</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 8 so far</div></div>
   <div style="background: #C8102E; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">17</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">8 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 3 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">8</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">8 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
   <div style="background: #0f2e45; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Specter Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">3</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">3 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 1 so far</div></div>
@@ -99,7 +99,7 @@ Association Edition, Statement Edition, Icon Edition, City Edition and Specter E
 
 **What are the Atlanta Hawks wearing tonight?**
 
-The next Hawks game is Tuesday, December 8 vs the Celtics, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Hawks game is Saturday, December 12 at the Trail Blazers, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Atlanta Hawks wear in a season?**
 
@@ -107,10 +107,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Atlanta Hawks wore last game?**
 
-Right here. Last game, a 107-98 win over the 76ers on December 4, the Hawks wore the black Statement Edition jersey. This page is the Hawks uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 111-97 loss to the Celtics on December 8, the Hawks wore the black Statement Edition jersey. This page is the Hawks uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Hawks are 14-8 through 22 games, and the Association Edition has been on the floor most, 11 times. For the full season it is an Association Edition year first, 34 games, with 20 Statement Edition, 17 Icon Edition, 8 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
+The Hawks are 14-9 through 23 games, and the Association Edition has been on the floor most, 11 times. For the full season it is an Association Edition year first, 34 games, with 20 Statement Edition, 17 Icon Edition, 8 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

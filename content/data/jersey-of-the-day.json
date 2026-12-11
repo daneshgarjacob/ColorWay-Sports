@@ -1766,13 +1766,13 @@
       },
       "worn": {
         "date": "2026-12-10",
-        "matchup": "vs. Minnesota Vikings, 8:15 p.m. ET on Prime Video (Thursday Night Football, Week 14)",
+        "matchup": "vs. Minnesota Vikings, Thursday Night Football, Week 14, Gillette Stadium",
         "status": "Confirmed",
-        "note": "Confirmed by the team: the Patriots posted their Week 14 uniform graphic on December 9."
+        "note": "Worn as the team posted, confirmed from ESPN's game photos: the white Pat Patriot helmet, red jersey and white pants. Minnesota wore the purple helmet, white jersey and purple pants. Final: Vikings 10, Patriots 9."
       },
       "why": "Pat Patriot is the best logo the franchise has ever had, and this is the best uniform in the Patriots' closet by a wide margin.",
       "whyPlaceholder": true,
-      "story": "The Patriots wear their red Pat Patriot throwback tonight against the Vikings on Thursday Night Football at Gillette Stadium: the white helmet with the tricorne-hatted Pat Patriot logo, a red jersey with white numbers and blue and white shoulder stripes, and white pants with a red and blue stripe. It is the second and last of the two dates the team announced for it on August 31. The first was Week 5 against the Raiders on October 11, a 45-17 Patriots win. We rank it first among New England's four jerseys and grade it an A.",
+      "story": "The Patriots wore their red Pat Patriot throwback against the Vikings on Thursday Night Football at Gillette Stadium: the white helmet with the tricorne-hatted Pat Patriot logo, a red jersey with white numbers and blue and white shoulder stripes, and white pants with a red and blue stripe. Minnesota, in the purple helmet, white jersey and purple pants, won 10-9. It was the second and last of the two dates the team announced for the throwback on August 31. The first was Week 5 against the Raiders on October 11, a 45-17 Patriots win, so New England went 1-1 in it this season. We rank it first among New England's four jerseys and grade it an A.",
       "scheduleSlug": "patriots-uniform-schedule-2026",
       "scheduleLabel": "Patriots 2026 uniform schedule",
       "related": [
@@ -1786,7 +1786,48 @@
         }
       ],
       "shopQuery": "New England Patriots Pat Patriot throwback jersey",
-      "_editorNote": "Added by the Thu 12/10 scheduled morning run; NOT yet seen by Jake. colorwayGrade A is the existing jersey grade in patriots-jerseys-2026-ranked (the A- in nfl-week-14-uniforms-2026 is the MATCHUP grade). Why-line is taken from that ranking's blurb, placeholder until Jake OKs it. Image and tweet are the Patriots' Dec. 9 'Uniform Week 14' post, read through X's embed feed 12/10."
+      "_editorNote": "Added by the Thu 12/10 scheduled morning run; NOT yet seen by Jake. colorwayGrade A is the existing jersey grade in patriots-jerseys-2026-ranked (the A- in nfl-week-14-uniforms-2026 is the MATCHUP grade). Why-line is taken from that ranking's blurb, placeholder until Jake OKs it. Image and tweet are the Patriots' Dec. 9 'Uniform Week 14' post, read through X's embed feed 12/10. Fri 12/11 morning run: worn confirmed from ESPN game photos, final added (Vikings 10, Patriots 9), story moved to past tense."
+    },
+    "2026-12-11": {
+      "team": "San Antonio Spurs",
+      "teamShort": "Spurs",
+      "league": "NBA",
+      "season": "2026-27",
+      "edition": "Statement Edition (NBA Cup Championship)",
+      "jerseyName": "Statement Edition (Silver, SAN ANTONIO Across the Chest)",
+      "image": "/images/posts/nba-daily-tracker/spurs-statement.jpg",
+      "imageAlt": "San Antonio Spurs silver Statement Edition jersey with SAN ANTONIO across the chest",
+      "imagePosition": "center 40%",
+      "credit": {
+        "text": "Product image"
+      },
+      "tweet": {
+        "url": "https://x.com/spurs/status/2131389696982843548",
+        "label": "\"Cup Championship game day,\" from the Spurs, with the silver jersey on the graphic"
+      },
+      "worn": {
+        "date": "2026-12-11",
+        "matchup": "vs. Boston Celtics, 8 p.m. ET on Prime Video (NBA Cup Championship, Hinkle Fieldhouse, Indianapolis)",
+        "status": "Announced",
+        "note": "Listed on the NBA's official uniform schedule for the final, with the Celtics in their black Statement jersey. We confirm what was worn from the game photos."
+      },
+      "why": "The Spurs have not lost in silver this season, and tonight they wear it with a trophy on the line.",
+      "whyPlaceholder": true,
+      "story": "The NBA's uniform schedule lists the Spurs in their silver Statement jersey, SAN ANTONIO across the chest, for tonight's NBA Cup Championship against the Celtics at Hinkle Fieldhouse in Indianapolis, the first Cup final outside Las Vegas. Boston is listed in its black Statement jersey. San Antonio is 3-0 in silver this season, including Cup group wins over the Warriors, 123-85 on November 13, and the Lakers, 99-96 on November 27. Both teams wore white in the quarterfinals and semifinals.",
+      "scheduleSlug": "spurs-uniform-schedule-2026-27",
+      "scheduleLabel": "Spurs 2026-27 uniform schedule",
+      "related": [
+        {
+          "slug": "nba-cup-championship-2026-celtics-spurs-jerseys-court",
+          "label": "NBA Cup final: the jerseys, the court and the records"
+        },
+        {
+          "slug": "spurs-record-in-every-jersey-2026-27",
+          "label": "The Spurs' record in every jersey"
+        }
+      ],
+      "shopQuery": "San Antonio Spurs Statement Edition jersey",
+      "_editorNote": "Added by the Fri 12/11 scheduled morning run; NOT yet seen by Jake. Worn today per the NBA's official uniform schedule (cited in nba-cup-championship-2026-celtics-spurs-jerseys-court, update of Dec. 10). No colorwayGrade: the site has no letter grade for this jersey, so it is left out until Jake gives one. Why-line is a placeholder in our voice. Image is the product tile already on the site; Tweet is the Spurs' Dec. 11 game-day graphic (Stephon Castle, No. 5, in the silver SAN ANTONIO jersey), read through X's embed feed 12/11; a game-day graphic is not a uniform announcement, so status stays Announced. Alternative for Jake: the Celtics' black Statement in the same game (2-1 in black)."
     }
   }
 }

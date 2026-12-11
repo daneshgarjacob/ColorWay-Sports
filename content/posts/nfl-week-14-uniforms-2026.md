@@ -3,7 +3,7 @@ title: "NFL Week 14 Uniforms 2026: What Every Team Is Wearing, Including The Pat
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-08"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "NFL Week 14 uniforms (Dec. 10-14): the Patriots wear the red Pat Patriot throwback against the Vikings on Thursday night, the 49ers wear their all-black Rivalries uniform against the Rams, the Dolphins bring out the white throwback against the Bears, plus the Bills in all white against the Packers' 1923 throwback on Sunday night, the Jaguars' Prowler throwback on Monday night and every other game, with grades."
 gradient: "linear-gradient(135deg, #C60C30 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/49ers-uniform-schedule-2026/cover.jpg"
@@ -24,27 +24,29 @@ homepageHero: "2026-12-10"
 
 Week 14 of the 2026 NFL season runs from Thursday, December 10 to Monday, December 14: 15 games, with the Cardinals and Cowboys on bye. It opens with a throwback. **The Patriots wear the red Pat Patriot throwback** against the Vikings on Thursday night, the second and last date the team announced for it in August. On Sunday the **49ers wear their all-black Rivalries uniform** against the Rams, its only game on San Francisco's 2026 uniform schedule, and the **Dolphins bring out their white throwback** against the Bears, which puts Chicago in navy on the road. On Sunday night the **Packers wear the 1923 throwback** and the **Bills wear all white**, both posted by the teams on December 9. We also have the Jaguars in the **Prowler throwback** against Pittsburgh on Monday night and the Bengals in **orange** against Kansas City. The Ravens, who we had in black, posted **purple over white** for Tampa Bay on December 10. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
+**Update, Friday, December 11:** Thursday night is final and logged. **Final: Vikings 10, Patriots 9.** New England wore the **red Pat Patriot throwback, the white helmet, red jersey and white pants**, as the team posted, and Minnesota wore the **purple helmet, white jersey and purple pants**, both checked against ESPN's game photos. The Patriots are 1-1 in the red throwback this season.
+
 Below is every Week 14 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look.
 
 ## The Week 14 Alternates And Throwbacks
 
-### Minnesota Vikings At New England Patriots: Pat Patriot On Thursday Night
+### Minnesota Vikings At New England Patriots: Pat Patriot On Thursday Night (Final: Vikings 10, Patriots 9)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130770713250254979"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Rivalries to the Throwback reds," the Week 14 uniform graphic for the Vikings game, December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
 
-**Thursday, 8:15 p.m. ET, Prime Video.** New England announced two dates for the red **Pat Patriot** throwback on August 31, and this is the second. It is the **white helmet with the tricorne-hatted Pat Patriot logo, a red jersey and white pants**, the look the Patriots wore in Week 5 against the Raiders on October 11, the day the team honored the 25th anniversary of the 2001 Super Bowl champions. They won that one 45-17. **Confirmed**, and on December 9 the team posted its "Uniform Week 14" graphic with the white Pat Patriot helmet, red jersey and white pants, plus a video laying out the throwback gear.
+**Thursday, 8:15 p.m. ET, Prime Video. Final: Vikings 10, Patriots 9.** New England announced two dates for the red **Pat Patriot** throwback on August 31, and this is the second. It is the **white helmet with the tricorne-hatted Pat Patriot logo, a red jersey and white pants**, the look the Patriots wore in Week 5 against the Raiders on October 11, the day the team honored the 25th anniversary of the 2001 Super Bowl champions. They won that one 45-17. **Confirmed**, and on December 9 the team posted its "Uniform Week 14" graphic with the white Pat Patriot helmet, red jersey and white pants, plus a video laying out the throwback gear. The Patriots wore exactly that look on Thursday, as ESPN's game photos show, and are now 1-1 in it this season.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130757877703098532"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Putting together the Patriots Throwback uniform," December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
 
-Minnesota is **expected** in **white** with the purple helmet. The Vikings published every home uniform in July, but the road games are not on that list, and five of their eight trips project to the white road set. The pants come with the team's game-week post.
+Minnesota wore the **purple helmet, white jersey and purple pants**, confirmed from ESPN's game photos. The Vikings published every home uniform in July, but the road games are not on that list, so the white jersey was our projection and the purple pants were the piece nobody had announced.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/vikings-white-road.jpg" alt="Minnesota Vikings white road jersey, expected at New England on Thursday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Vikings &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/patriots-red-throwback.jpg" alt="New England Patriots red Pat Patriot throwback jersey, confirmed against the Vikings on Thursday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Patriots &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/vikings-white-road.jpg" alt="Minnesota Vikings white road jersey, worn with purple pants at New England on Thursday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Vikings &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/patriots-red-throwback.jpg" alt="New England Patriots red Pat Patriot throwback jersey, worn against the Vikings on Thursday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Patriots &middot; Worn</figcaption></figure></div>
 
 Red, white and the old Pat Patriot logo against purple and white on a December Thursday night. We love it, and we really like the colors; it is not an A+ only because the colors are a bit contrasting. Is Pat Patriot the best throwback in the league? No, but it is one of the best. Our favorite throwback is the royal blue set the Seahawks just wore on Monday night, and we think Seattle has to make it its primary uniform. Our matchup grade: **A-**. See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and the [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026).
 
@@ -137,7 +139,7 @@ Teal and black against black and gold, a week after the Steelers won in their ow
 
 ## The Prime-Time Games
 
-- **Thursday, 8:15 p.m. ET, Prime Video:** Vikings at Patriots, white against the red Pat Patriot throwback.
+- **Thursday, 8:15 p.m. ET, Prime Video:** Vikings at Patriots, white against the red Pat Patriot throwback. Both worn as listed. Final: Vikings 10, Patriots 9.
 - **Sunday, 8:20 p.m. ET, NBC:** Bills at Packers, white against the 1923 throwback.
 - **Monday, 8:15 p.m. ET, ESPN:** Steelers at Jaguars, white against the Prowler throwback.
 
@@ -227,7 +229,7 @@ Purple over white against white over pewter is a plain one. Our matchup grade: *
 
 ### Thursday, December 10
 
-- **Minnesota Vikings at New England Patriots**, 8:15 p.m. ET, Prime Video. Vikings: purple helmet, white jersey (expected). Patriots: Pat Patriot throwback, white helmet, red jersey, white pants (confirmed). Matchup grade: A-.
+- **Minnesota Vikings at New England Patriots**, 8:15 p.m. ET, Prime Video. Vikings: purple helmet, white jersey, purple pants (worn). Patriots: Pat Patriot throwback, white helmet, red jersey, white pants (worn). Matchup grade: A-. Final: Vikings 10, Patriots 9, both looks confirmed from ESPN's game photos.
 
 ### Sunday, December 13
 
@@ -269,7 +271,7 @@ The Patriots wear the red Pat Patriot throwback against the Vikings on Thursday 
 
 **What are the Patriots wearing against the Vikings?**
 
-The red Pat Patriot throwback: a white helmet with the Pat Patriot logo, a red jersey and white pants. New England announced the Thursday, December 10 game as one of its two Pat Patriot dates on August 31. The Patriots beat the Raiders 45-17 in it in Week 5. We grade the matchup an A-.
+The red Pat Patriot throwback: a white helmet with the Pat Patriot logo, a red jersey and white pants. New England announced the Thursday, December 10 game as one of its two Pat Patriot dates on August 31. The Patriots beat the Raiders 45-17 in it in Week 5 and lost to the Vikings 10-9 in it on Thursday night, with Minnesota in the purple helmet, white jersey and purple pants. We grade the matchup an A-.
 
 **Are the 49ers wearing black against the Rams?**
 

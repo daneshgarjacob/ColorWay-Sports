@@ -3,7 +3,7 @@ title: "New England Patriots Logo History: Every Logo From 1960 To Today, And Wh
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-07"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "The New England Patriots logo history in one place: the 1960 tricorn hat, Pat Patriot from 1961 to 1992, and the Flying Elvis since 1993, darkened to Nautical Blue in 2000. Three primary logos by the team's own count, plus why each one changed and when Pat Patriot comes back."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 cardStyle: words
@@ -14,7 +14,7 @@ league: "nfl"
 teams: ["new-england-patriots"]
 ---
 
-**Tonight, December 10:** Pat Patriot is back on the helmet. The Patriots wear the red Pat Patriot throwback, the white helmet with Pat, red jersey and white pants, against the Vikings on Thursday Night Football (8:15 p.m. ET, Prime Video), the second and last throwback game of 2026. See [the Pat Patriot throwback tonight](/stories/patriots-pat-patriot-throwback-thursday-night-football-vikings-2026), the [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026) and the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
+**Thursday, December 10:** Pat Patriot was back on the helmet. The Patriots wore the red Pat Patriot throwback, the white helmet with Pat, red jersey and white pants, against the Vikings on Thursday Night Football, the second and last throwback game of 2026. Minnesota won 10-9. See [the Pat Patriot throwback on Thursday night](/stories/patriots-pat-patriot-throwback-thursday-night-football-vikings-2026), the [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026) and the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
 
 **The Patriots' current logo is the "Flying Elvis," a streamlined Minuteman's head in a navy tricorn hat with a white star, with red and white stripes streaming back behind it and a silver face. It arrived in 1993, and its blue was darkened when the team moved to Nautical Blue in 2000. By the team's own count, that makes three primary logos in franchise history: a tricorn hat (1960), Pat Patriot (1961-1992) and the Flying Elvis (1993-present).**
 

@@ -11,7 +11,7 @@ coverCredit:
   author: "NBA"
   url: "https://x.com/NBA/status/2128897343663567222"
   license: "via the league"
-homepageHero: "2026-12-09"
+homepageHero: "2026-12-11"
 kicker: "NBA Cup"
 author: "colorway-sports-staff"
 logoSrc: "/logos/leagues/nba.png"

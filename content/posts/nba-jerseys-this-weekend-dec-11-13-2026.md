@@ -2,7 +2,7 @@
 title: "NBA Jerseys This Weekend (Dec. 11-13): The Cup Final In Black And Silver, The 76ers' Specter, The Pacers' ABA Throwback And Every Team's Record In Its Jersey"
 category: "NBA"
 date: "2026-12-10"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "What every NBA team wears this weekend, December 11-13, from the NBA's official uniform schedule: the Celtics in black and the Spurs in silver for Friday's NBA Cup final, the 76ers' black Specter jersey Saturday, the Pacers' blue ABA Classic Edition and court Sunday, and 12 more games. Every jersey by color with each team's record in it: the Spurs are 3-0 in silver, the Rockets 4-0 in black, the Bucks 0-5 in black."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #002D62 55%, #C4CED4 130%)"
 cardStyle: words
@@ -17,7 +17,7 @@ teams: ["boston-celtics", "san-antonio-spurs", "philadelphia-76ers", "orlando-ma
 
 Three special looks are on the schedule: the **Celtics and Spurs both in Statement** for the Cup final, the **76ers in their black Specter Edition** on Saturday, and the **Pacers in their blue ABA Classic Edition**, on their Classic Edition court, on Sunday.
 
-*Thursday night's games are not counted in the records below yet. Teams that play Thursday in the same jersey they wear this weekend: the Knicks (white), Wizards (red), Nets (black), Trail Blazers (red), Thunder (blue), Suns (black), Jazz (white), Timberwolves (white) and Clippers (blue).*
+*Updated Friday, December 11: the records below now count Thursday night's games. Nine teams played Thursday in the same jersey they wear this weekend. The Knicks (white), Wizards (red), Nets (black), Thunder (blue) and Jazz (white) won. The Trail Blazers (red), Suns (black), Timberwolves (white) and Clippers (blue) lost.*
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; max-width: 640px; margin: 1.6em auto 0.4em;">
   <div style="text-align: center;"><img src="/images/posts/nba-daily-tracker/celtics-statement.jpg" alt="Boston Celtics black Statement Edition jersey, listed for the NBA Cup final on December 11, 2026" style="width: 100%; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 10px;" loading="lazy" decoding="async" /><div style="font-size: 0.78em; font-weight: 700; margin-top: 6px;">Celtics: Fri., Cup final</div></div>
@@ -32,8 +32,8 @@ Three special looks are on the schedule: the **Celtics and Spurs both in Stateme
 - **Friday, Dec. 11 (NBA Cup final):** Spurs (silver) vs. Celtics (black), 8 p.m. ET, Prime Video, Hinkle Fieldhouse.
 - **Saturday, Dec. 12:** Bucks (black) at Grizzlies (white), Hornets (white) at Wizards (red), Magic (white) at 76ers (black Specter), Warriors (white) at Cavaliers (black), Knicks (white) at Heat (black), Timberwolves (white) at Suns (black), Nuggets (navy) at Jazz (white), Hawks (black) at Trail Blazers (red).
 - **Sunday, Dec. 13:** Celtics (green) at Nets (black), Raptors (white) at Thunder (blue), Pistons (white) at Pacers (blue Classic), Rockets (black) at Bulls (white), Clippers (blue) at Spurs (silver), Pelicans (navy) at Kings (white).
-- **Best records in this weekend's jerseys:** Rockets **4-0** in black, Spurs **3-0** in silver (twice this weekend), Trail Blazers **7-1** in red, Nuggets **6-1** in navy.
-- **Worst:** Bucks **0-5** in black, Kings **1-8** in white, Suns **1-7** in black, Clippers **1-6** in blue.
+- **Best records in this weekend's jerseys:** Rockets **4-0** in black, Spurs **3-0** in silver (twice this weekend), Trail Blazers **7-2** in red, Nuggets **6-1** in navy.
+- **Worst:** Bucks **0-5** in black, Kings **1-8** in white, Suns **1-8** in black, Clippers **1-7** in blue.
 - **Special jerseys:** the 76ers' black Specter Edition (Saturday) and the Pacers' blue ABA Classic Edition (Sunday). The Cup final is in Statement.
 
 ## Every Team's Jersey And Record This Weekend
@@ -45,28 +45,28 @@ Three special looks are on the schedule: the **Celtics and Spurs both in Stateme
 | Sat | Bucks | Black Statement | 0-5 |
 | Sat | Grizzlies | White Association | 7-3 |
 | Sat | Hornets | White Association | 2-8 |
-| Sat | Wizards | Red Icon | 3-2 |
+| Sat | Wizards | Red Icon | 4-2 |
 | Sat | Magic | White Association | 8-4 |
 | Sat | 76ers | Black Specter | 1-0 |
 | Sat | Warriors | White Association | 4-4 |
 | Sat | Cavaliers | Black Statement | 6-3 |
-| Sat | Knicks | White Association | 6-7 |
+| Sat | Knicks | White Association | 7-7 |
 | Sat | Heat | Black Icon | 5-4 |
-| Sat | Timberwolves | White Association | 5-5 |
-| Sat | Suns | Black Statement | 1-7 |
+| Sat | Timberwolves | White Association | 5-6 |
+| Sat | Suns | Black Statement | 1-8 |
 | Sat | Nuggets | Navy Icon | 6-1 |
-| Sat | Jazz | White Association | 4-10 |
+| Sat | Jazz | White Association | 5-10 |
 | Sat | Hawks | Black Statement | 5-3 |
-| Sat | Trail Blazers | Red Statement | 7-1 |
+| Sat | Trail Blazers | Red Statement | 7-2 |
 | Sun | Celtics | Green Icon | 4-2 |
-| Sun | Nets | Black Icon | 1-3 |
+| Sun | Nets | Black Icon | 2-3 |
 | Sun | Raptors | White Association | 3-3 |
-| Sun | Thunder | Blue Icon | 5-5 |
+| Sun | Thunder | Blue Icon | 6-5 |
 | Sun | Pistons | White Association | 8-3 |
 | Sun | Pacers | Blue ABA Classic | 2-4 |
 | Sun | Rockets | Black Statement | **4-0** |
 | Sun | Bulls | White Association | 3-8 |
-| Sun | Clippers | Blue Icon | 1-6 |
+| Sun | Clippers | Blue Icon | 1-7 |
 | Sun | Spurs | Silver Statement | **3-0** |
 | Sun | Pelicans | Navy Icon | 2-5 |
 | Sun | Kings | White Association | 1-8 |
@@ -95,7 +95,7 @@ Records are through Tuesday, December 8. Every team's game-by-game log is in the
 
 **What they wear:** the Trail Blazers in their **red Statement Edition** with the black pinwheel, the Hawks in their **black Statement Edition**. Neither team is in white.
 
-**Record in these jerseys:** Portland is **7-1 in red**, its one loss the NBA Cup quarterfinal against Memphis. Atlanta is **5-3 in black**. See the [Trail Blazers uniform schedule](/stories/trail-blazers-uniform-schedule-2026-27) and the [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
+**Record in these jerseys:** Portland is **7-2 in red**, its losses the NBA Cup quarterfinal against Memphis and Thursday night at Dallas, 129-95. Atlanta is **5-3 in black**. See the [Trail Blazers uniform schedule](/stories/trail-blazers-uniform-schedule-2026-27) and the [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
 
 ## Saturday, Knicks At Heat: White Against Black On ABC
 
@@ -103,7 +103,7 @@ Records are through Tuesday, December 8. Every team's game-by-game log is in the
 
 **What they wear:** the Heat in their **black Icon Edition**, the Knicks in **white**.
 
-**Record in these jerseys:** Miami is **5-4 in black**. New York is **6-7 in white**. See the [Heat uniform schedule](/stories/miami-heat-uniform-schedule-2026-27) and the [Knicks record in every jersey](/stories/knicks-record-in-every-jersey-2026-27).
+**Record in these jerseys:** Miami is **5-4 in black**. New York is **7-7 in white**. See the [Heat uniform schedule](/stories/miami-heat-uniform-schedule-2026-27) and the [Knicks record in every jersey](/stories/knicks-record-in-every-jersey-2026-27).
 
 ## Sunday, Pistons At Pacers: The ABA Classic Edition And Court
 
@@ -153,7 +153,7 @@ The Bucks are 0-5 in their black Statement Edition, which they wear Saturday at 
 
 **What are the Knicks wearing against the Heat?**
 
-White. The Knicks are 6-7 in white this season. The Heat wear their black Icon Edition.
+White. The Knicks are 7-7 in white this season. The Heat wear their black Icon Edition.
 
 **Where do these jersey calls come from?**
 

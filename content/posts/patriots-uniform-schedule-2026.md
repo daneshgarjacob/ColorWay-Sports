@@ -2,7 +2,7 @@
 title: "Patriots Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-11"
 excerpt: "The Patriots uniform this week and every 2026 game: the red Pat Patriot throwback in Weeks 5 and 14 and the Nor'easter Rivalries uniform in Week 13."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
@@ -16,7 +16,7 @@ teams: ["new-england-patriots"]
 
 New England owns two of the better alternate uniforms in the AFC, and as of the end of August both have dates. The red **Pat Patriot** throwback comes out twice: Week 5 against the Raiders on Sunday, October 11, the day the team honors the 25th anniversary of the 2001 Super Bowl champions, and Week 14 against the Vikings on Thursday night, December 10. The Storm Blue **Nor'easter** Rivalries uniform gets Week 13 against Buffalo. Here is the full New England Patriots 2026 uniform schedule, week by week, with the three alternate dates first.
 
-**Update, December 9: the red throwback is set for Thursday night.** New England posted its "Uniform Week 14" graphic for the Vikings game, "Rivalries to the Throwback reds": the **white Pat Patriot helmet, red jersey with white numbers and white pants with a red and blue stripe**, for Thursday, December 10, at 8:15 p.m. ET. The team also posted a video laying out the throwback gear. The Patriots are 1-0 in the red throwback this season, a 45-17 win over the Raiders on October 11. The uniform and its history are in [the Pat Patriot throwback tonight](/stories/patriots-pat-patriot-throwback-thursday-night-football-vikings-2026).
+**Update, December 9: the red throwback was set for Thursday night.** New England posted its "Uniform Week 14" graphic for the Vikings game, "Rivalries to the Throwback reds": the **white Pat Patriot helmet, red jersey with white numbers and white pants with a red and blue stripe**, for Thursday, December 10, at 8:15 p.m. ET. The team also posted a video laying out the throwback gear. The Patriots are 1-0 in the red throwback this season, a 45-17 win over the Raiders on October 11. The uniform and its history are in [the Pat Patriot throwback tonight](/stories/patriots-pat-patriot-throwback-thursday-night-football-vikings-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2130770713250254979"></a></blockquote>
@@ -28,7 +28,7 @@ New England owns two of the better alternate uniforms in the AFC, and as of the 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Putting together the Patriots Throwback uniform," December 9, via <a href="https://x.com/Patriots" target="_blank" rel="noopener">@Patriots</a></p>
 
-**Update, December 6: what the Patriots wore in Week 13.** New England beat the **Buffalo Bills 26-24** in **the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants**, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Update, December 11: what the Patriots wore in Week 14.** New England lost to the **Minnesota Vikings 10-9** in **the red Pat Patriot throwback, the white helmet with the Pat Patriot logo, red jersey and white pants**, as the team posted and as ESPN's game photos show. The Vikings wore the purple helmet, white jersey and purple pants. The Patriots went 1-1 in the red throwback this season. Next up is Week 15 at Kansas City on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, November 30: what the Patriots wore in Week 12.** New England won at the **Los Angeles Chargers on Sunday, November 29**, **Patriots 35, Chargers 10**, in the **silver helmet, white jersey and navy pants** from the team's [Week 12 uniform post](https://x.com/Patriots/status/2126331041480684020) on November 27, "White On Blue." The Chargers wore the all-navy Super Chargers set. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
@@ -83,7 +83,7 @@ New England's red throwback, with the tricorne-hatted Pat Patriot logo on a whit
 
 The first is **Week 5 against the Raiders on Sunday, October 11**, the second home game of the season, which doubles as the day the Patriots honor the 25th anniversary of the 2001 Super Bowl team, the group that started the dynasty. Pat Patriot goes on the field paint at midfield for it. Red throwbacks against Las Vegas in silver and black, with the 2001 team in the building, is as good a throwback day as a franchise can build.
 
-The second is **Week 14 against the Vikings on Thursday night, December 10**. That was our guess for the slot back in August, for the obvious reason: it is New England's remaining standalone national window at home, and a Thursday night in December is exactly where a club puts its best-looking uniform. On December 9 the team posted the game-week graphic: white Pat Patriot helmet, red jersey, white pants.
+The second is **Week 14 against the Vikings on Thursday night, December 10**. That was our guess for the slot back in August, for the obvious reason: it is New England's remaining standalone national window at home, and a Thursday night in December is exactly where a club puts its best-looking uniform. On December 9 the team posted the game-week graphic: white Pat Patriot helmet, red jersey, white pants. New England wore it and lost 10-9.
 
 ## Navy at Gillette (5 Games)
 
@@ -121,11 +121,11 @@ How does every one of these jerseys stack up? See our [Patriots jerseys 2026 ran
 
 **What jersey are the Patriots wearing today?**
 
-Week 13 against Buffalo, December 6, worn: the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 14 against Minnesota on Thursday Night Football, December 10, worn: the red Pat Patriot throwback, the white helmet with the Pat Patriot logo, red jersey and white pants, as the team posted and as ESPN's game photos show. The Vikings wore the purple helmet, white jersey and purple pants. Final: Vikings 10, Patriots 9. We grade the matchup an A-. Next up is Week 15 at Kansas City on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC. This answer updates every week. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 **What jerseys are the Patriots wearing this week?**
 
-Week 13 against Buffalo, December 6, worn: the Nor'easter Rivalries uniform, the white helmet with a navy stripe, Storm Blue jersey and white pants, as the team announced and as ESPN's game photos show. The Bills wore the white helmet, white jersey and royal blue pants. Final: Patriots 26, Bills 24. We grade the matchup a B+. Next up is Week 14 against Minnesota at home on Thursday Night Football, December 10, at 8:15 p.m. ET on Prime Video. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
+Week 14 against Minnesota on Thursday Night Football, December 10, worn: the red Pat Patriot throwback, the white helmet with the Pat Patriot logo, red jersey and white pants, as the team posted and as ESPN's game photos show. The Vikings wore the purple helmet, white jersey and purple pants. Final: Vikings 10, Patriots 9. We grade the matchup an A-. Next up is Week 15 at Kansas City on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC. For the rest of the season: Navy if New England is at Gillette Stadium, white if they are on the road, except navy at Miami in Week 8. The three confirmed alternate games are the red Pat Patriot throwback in Week 5 against the Raiders and Week 14 against the Vikings, and the Storm Blue Nor'easter in Week 13 against the Bills.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2115881855765623153"></a></blockquote></div>
 
