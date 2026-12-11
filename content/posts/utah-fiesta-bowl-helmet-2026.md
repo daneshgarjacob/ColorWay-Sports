@@ -17,13 +17,13 @@ teams: ["utah-utes", "big-12"]
 
 The last two times Utah played in a game this big, it made a helmet just for it. Here is every special Utah helmet of the last five seasons that we could confirm from the team's own posts, from the two Rose Bowls to the Big 12 title game, and what we know so far about the next one.
 
-<!-- JAKE'S TAKE: -->
-
 ## What Utah Has Said About The Fiesta Bowl Look
 
 Nothing yet. Utah's football account has spent this week posting Big 12 Championship recaps, and has shown no helmet, jersey or uniform for December 30.
 
 A fan-made concept of a Fiesta Bowl helmet has been going around on X this week, and the Fiesta Bowl's own account reposted it. That is a fan's design, not a team reveal. Utah has not shown its Fiesta Bowl helmet.
+
+**Jake's Take:** I love that fan design. It is a really unique helmet, and it would be really cool if Utah actually wore it in the Fiesta Bowl. If they do, it gets an A+ from me.
 
 Our [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026) lists all red as the expected look, the red helmet, red jersey and red pants Utah wore to win the Big 12, because Utah is 5-0 in it this season. That is an expectation, not an announcement. **We will update this page when Utah reveals its Fiesta Bowl look.**
 
