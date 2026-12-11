@@ -2,7 +2,7 @@
 title: "NBA Cup Championship 2026 Uniforms: Celtics In Black Vs. Spurs In Silver, Court And Records"
 category: "NBA"
 date: "2026-12-09"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "The 2026 Emirates NBA Cup Championship is Celtics vs. Spurs, Friday, December 11, at 8 p.m. ET on Prime Video at Hinkle Fieldhouse in Indianapolis. The NBA's uniform schedule now lists the jerseys: the Celtics, the designated home team, in their black Statement Edition and the Spurs in their silver Statement Edition. Boston is 2-1 in black this season and San Antonio is 3-0 in silver. Every Cup jersey both teams have worn, each record through December 8, and the brick court they will play on."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #007A33 55%, #C8A24A 130%)"
 coverImage: "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.jpg"
@@ -20,6 +20,24 @@ teams: ["boston-celtics", "san-antonio-spurs"]
 ---
 
 **The 2026 Emirates NBA Cup Championship is the Boston Celtics against the San Antonio Spurs, Friday, December 11, at 8 p.m. ET on Prime Video.** It is played at **Hinkle Fieldhouse** in Indianapolis, on a brick-patterned court built for the final. It is the first NBA Cup final outside Las Vegas.
+
+## Tonight's Jersey Matchup
+
+**Celtics in their black Statement Edition, Spurs in their silver Statement Edition.** That is the NBA's own call on its LockerVision uniform schedule, which lists the game as Spurs (Statement) at Celtics (Statement), Hinkle Fieldhouse, 8 p.m. ET.
+
+The Spurs' game-day post on Friday morning shows the silver jersey they will wear tonight:
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/spurs/status/2131389696982843548"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Spurs' silver Statement jersey in their game-day post, December 11, via <a href="https://x.com/spurs" target="_blank" rel="noopener">@spurs</a></p>
+
+The Celtics' game-day posts on Friday used their green and white jerseys, so here is the black Statement jersey as the Celtics posted it from their NBA Cup opener, Jayson Tatum against the Bulls on October 30:
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2116351431997604228"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' black Statement jersey against the Bulls, October 30, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
 
 Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 at the Hawks** and the **Spurs won 109-91 at the Grizzlies**, both in their white Association Edition jerseys. They wore white in the quarterfinals too.
 
