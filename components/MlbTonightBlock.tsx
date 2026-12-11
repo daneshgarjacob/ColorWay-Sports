@@ -55,7 +55,8 @@ export default async function MlbTonightBlock({
   try {
     const res = await fetch(
       `https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=${today}&teamId=${id}`,
-      { next: { revalidate: 1800 } },
+      // Off-season: once a day (2026-12-11). Restore to 1800 before Opening Day 2027.
+      { next: { revalidate: 86400 } },
     );
     if (res.ok) {
       const data = await res.json();

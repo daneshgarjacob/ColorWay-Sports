@@ -40,8 +40,10 @@ function etDate(): { long: string; iso: string } {
   };
 }
 
-// ISR: regenerate hourly so the "wearing today" block stays current.
-export const revalidate = 1800;
+// ISR: once a day while MLB is out of season (changed 2026-12-11 to cut Vercel
+// ISR writes). RESTORE to 1800 before Opening Day 2027 so the "wearing today"
+// block stays current; do the same in components/MlbTonightBlock.tsx.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return allTeamKeys().map((team) => ({ team }));
