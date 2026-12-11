@@ -209,7 +209,98 @@ function nflLeadSentence(
   const when = nflKickoffDay(week, entry.nickname, "long") ?? game.date;
   const opp = `${game.home ? "vs." : "at"} the ${game.opponent}`;
   const verb = game.confirmed ? "wear" : "are expected to wear";
-  return `${isNextGame ? "Next game" : "This week"} (Week ${week}${when ? `, ${when}` : ""} ${opp}): the ${entry.nickname} ${verb} their ${nflLookPhrase(game.uniform)}${game.confirmed ? ", as announced by the team" : ""}.`;
+  return `${isNextGame ? "Next game" : "This week"} (Week ${week}${when ? `, ${when}` : ""} ${opp}): the ${entry.nickname} ${verb} their ${nflLeadLook(entry.nickname, game.uniform)}${game.confirmed ? ", as announced by the team" : ""}.`;
+}
+
+// Plain words for the lead sentence: colors and generic look words read in
+// lower case; anything else is a name the club styles in capitals ("Summit
+// White", "Hail Raiser", "Color Rush"). Two-word named looks made only of
+// plain words are listed so they keep their capitals.
+const LEAD_PLAIN = new Set([
+  "white", "black", "navy", "blue", "royal", "red", "green", "gold", "silver", "gray", "grey", "orange", "teal",
+  "aqua", "purple", "scarlet", "maroon", "burgundy", "brown", "yellow", "powder", "pewter", "midnight", "kelly",
+  "light", "wolf", "throwback", "alternate", "alt", "primary",
+]);
+const LEAD_GENERIC = new Set(["throwback", "alternate"]);
+const LEAD_NAMED = new Set(["midnight navy"]);
+// Cells that name only part of the look; worded from the post itself.
+const LEAD_OVERRIDE: Record<string, string> = {
+  // Bills, Christmas at Denver: "the white set is paired with the red helmet".
+  "Bills|Red Helmet": "white uniform with the red helmet",
+};
+
+const isPlainWord = (w: string) => LEAD_PLAIN.has(w.toLowerCase());
+const listJoin = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+
+/** "Black Rivalries" -> "black Rivalries"; "All White" -> "all-white"; "Throwback Teal" -> "teal throwback". */
+function leadName(raw: string): string {
+  const name = raw.replace(/\bAlt\b/, "Alternate").trim();
+  const all = /^All[- ](\w+)$/i.exec(name);
+  if (all) return `all-${all[1].toLowerCase()}`;
+  const on = /^(\w+) on (\w+)$/i.exec(name);
+  if (on && isPlainWord(on[1]) && isPlainWord(on[2])) return `${on[1]}-on-${on[2]}`.toLowerCase();
+  const words = name.split(/\s+/);
+  if (!LEAD_NAMED.has(name.toLowerCase()) && words.every(isPlainWord)) {
+    const lower = words.map((w) => w.toLowerCase());
+    // "primary" leads, generic words go after the colors: "blue primary" ->
+    // "primary blue", "throwback teal" -> "teal throwback".
+    const head = lower.filter((w) => w === "primary");
+    const colors = lower.filter((w) => w !== "primary" && !LEAD_GENERIC.has(w));
+    return [...head, ...colors, ...lower.filter((w) => LEAD_GENERIC.has(w))].join(" ");
+  }
+  // A color in front of a club name or a year: "Black Rivalries", "Red 1994 Throwback".
+  const lead = words.findIndex((w) => !isPlainWord(w));
+  if (lead > 0 && /^(Rivalries|\d{4})$/.test(words[lead]))
+    return [...words.slice(0, lead).map((w) => w.toLowerCase()), ...words.slice(lead)].join(" ");
+  return name;
+}
+
+/** Pants, helmet or socks in a sentence: "Gold Pants" -> "gold pants", "Powder Pants" -> "powder blue pants", "Sol Pants" kept. */
+const leadPiece = (p: string) =>
+  p
+    .replace(/^Powder Pants$/i, "Powder Blue Pants")
+    .split(/\s+/)
+    .map((w) => (w === "Sol" ? w : w.toLowerCase()))
+    .join(" ");
+
+/**
+ * The uniform as the lead sentence says it, after "their": "white uniform",
+ * "all-white uniform", "black Rivalries uniform", "Summit White uniform",
+ * "purple jersey with white pants", "red jersey with the black helmet".
+ */
+export function nflLeadLook(nickname: string, label: string): string {
+  const cleaned = nflUniformName(label)
+    .replace(/\s*\((Announced|Expected|Confirmed|Worn)\)/gi, "")
+    .replace(/★/g, "")
+    .replace(/^Worn:\s*/i, "")
+    .trim();
+  const override = LEAD_OVERRIDE[`${nickname}|${cleaned}`];
+  if (override) return override;
+
+  const parts = cleaned.split(/\s*·\s*/).filter(Boolean);
+  const helmets = parts.filter((p) => /Helmet$/i.test(p)).map(leadPiece);
+  const lower = parts.filter((p) => /(Pants|Socks)$/i.test(p)).map(leadPiece);
+  const rest = parts.filter((p) => !/(Helmet|Pants|Socks)$/i.test(p));
+  let jersey = rest[0] ?? "";
+  // "1936 Classic · White": the white version of a named look.
+  if (rest[1] && rest[1].split(/\s+/).every(isPlainWord) && !jersey.split(/\s+/).every(isPlainWord)) jersey = `${rest[1]} ${jersey}`;
+  // "Purple / White": jersey over pants.
+  const slash = /^(\w+)\s*\/\s*(\w+)$/.exec(jersey);
+  if (slash && isPlainWord(slash[1]) && isPlainWord(slash[2])) {
+    jersey = slash[1];
+    lower.unshift(`${slash[2].toLowerCase()} pants`);
+  }
+  if (!jersey) return nflLookPhrase(label);
+  const name = leadName(jersey);
+  if (/\b(uniform|jersey|set|look)$/i.test(name) && lower.length === 0 && helmets.length === 0) return name;
+
+  // A plain color with pants or a helmet is a jersey; a full look stays a uniform.
+  const plainColor = name.split(/\s+/).every(isPlainWord);
+  const noun = lower.length || (helmets.length && plainColor) ? "jersey" : "uniform";
+  const base = /\b(uniform|jersey|set|look)$/i.test(name) ? name : `${name} ${noun}`;
+  const helmet = helmets.length ? `the ${listJoin(helmets)}` : "";
+  if (lower.length) return `${base} with ${listJoin(lower)}${helmet ? ` and ${helmet}` : ""}`;
+  return helmet ? `${base} with ${helmet}` : base;
 }
 
 /* -------------------------------------------------------------- College -- */
