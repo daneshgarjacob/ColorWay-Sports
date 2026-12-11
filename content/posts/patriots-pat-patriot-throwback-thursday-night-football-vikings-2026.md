@@ -30,6 +30,7 @@ teams: ["new-england-patriots", "minnesota-vikings"]
 - **When was the game?** Thursday, December 10, 2026, on Prime Video. Final: Vikings 10, Patriots 9.
 - **How many times do they wear it in 2026?** Twice. Thursday night was the second and last.
 - **What is their record in it this season?** 1-1: a 45-17 win over the Raiders on October 11 and a 10-9 loss to the Vikings on December 10.
+- **What is their record in it since 2022?** 3-7, all at home.
 - **What did the Vikings wear?** The purple helmet, white jersey and purple pants, confirmed from ESPN's game photos.
 
 ## The Uniform
@@ -51,6 +52,26 @@ New England announced two dates for the throwback on August 31, 2026:
 2. **Week 14, Thursday, December 10, against the Vikings**. The Vikings won 10-9.
 
 Every other Patriots game this season, and what they wore in each, is on our [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
+
+## The Patriots' Record In The Pat Patriot Throwback
+
+**Since the red throwback and white Pat Patriot helmet returned in 2022, the Patriots are 3-7 in it, all ten games at Gillette Stadium.**
+
+| Season | Date | Opponent | Home / road | Result |
+|---|---|---|---|---|
+| 2022 | Sun., Oct. 9 | Detroit Lions | Home | **W 29-0** |
+| 2022 | Thu., Dec. 1 | Buffalo Bills | Home | L 24-10 |
+| 2023 | Sun., Sept. 17 | Miami Dolphins | Home | L 24-17 |
+| 2023 | Sun., Dec. 3 | Los Angeles Chargers | Home | L 6-0 |
+| 2024 | Sun., Oct. 13 | Houston Texans | Home | L 41-21 |
+| 2024 | Sun., Dec. 1 | Indianapolis Colts | Home | L 25-24 |
+| 2025 | Sun., Sept. 21 | Pittsburgh Steelers | Home | L 21-14 |
+| 2025 | Mon., Dec. 1 | New York Giants | Home | **W 33-15** |
+| 2026 | Sun., Oct. 11 | Las Vegas Raiders | Home | **W 45-17** |
+| 2026 | Thu., Dec. 10 | Minnesota Vikings | Home | L 10-9 |
+| **Total** | | | 10 home, 0 road | **3-7** |
+
+By season: 1-1 in 2022, 0-2 in 2023, 0-2 in 2024, 1-1 in 2025 and 1-1 in 2026. Each game is matched to the team's announced throwback date and game-week coverage, and each score to ESPN's Patriots schedule. Four of the seven losses were by one score: 24-17 to Miami, 6-0 to the Chargers, 25-24 to the Colts and 10-9 to the Vikings. This table counts only the current era; the red uniforms were also worn as an occasional throwback before 2013, and those games are not included here.
 
 ## Where Pat Patriot Comes From
 
@@ -76,6 +97,18 @@ Twice: Week 5 against the Raiders on October 11, a 45-17 win, and Week 14 agains
 
 1-1. New England beat Las Vegas 45-17 in it on October 11 and lost to Minnesota 10-9 in it on December 10.
 
+**What is the Patriots' record in the Pat Patriot throwbacks?**
+
+3-7 since the red throwback returned in 2022. The wins are 29-0 over the Lions in 2022, 33-15 over the Giants in 2025 and 45-17 over the Raiders in 2026. The losses are to the Bills, Dolphins, Chargers, Texans, Colts, Steelers and Vikings.
+
+**Have the Patriots won in the red throwbacks this season?**
+
+Yes, once. They beat the Raiders 45-17 on October 11, 2026, then lost 10-9 to the Vikings on December 10, for a 1-1 record this season.
+
+**Where have the Patriots worn the red throwback since 2022?**
+
+Only at home. All ten games since 2022 have been at Gillette Stadium, two a season.
+
 **When was Vikings vs. Patriots?**
 
 Thursday, December 10, 2026, on Prime Video, at Gillette Stadium. The Vikings won 10-9.
@@ -100,4 +133,4 @@ The purple helmet, white jersey and purple pants, confirmed from ESPN's game pho
 - [NFL Week 14 uniforms 2026](/stories/nfl-week-14-uniforms-2026)
 - [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
 
-*Sources: @Patriots on X (December 9, 2026: the Week 14 uniform graphic and the throwback gear video); the Patriots' August 31, 2026 announcement of the throwback dates; Patriots.com, "The Evolution of the Patriots Logo and Uniform" and "History of the Logo and Uniform"; ESPN, June 22, 2022 (the red throwback and Pat Patriot helmet return); our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, the New England Patriots or the Minnesota Vikings.*
+*Sources: @Patriots on X (December 9, 2026: the Week 14 uniform graphic and the throwback gear video); the Patriots' August 31, 2026 announcement of the throwback dates; Patriots.com, "The Evolution of the Patriots Logo and Uniform" and "History of the Logo and Uniform"; ESPN, June 22, 2022 (the red throwback and Pat Patriot helmet return); the Patriots' announced throwback dates and game previews for 2022 through 2025; CBS News Boston (results in the throwback, 2022 through 2024); ESPN's weekly NFL uniform columns; ESPN's Patriots schedules, 2022 through 2026 (scores); our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, the New England Patriots or the Minnesota Vikings.*
