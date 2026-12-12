@@ -2,7 +2,7 @@
 title: "NBA Jerseys This Weekend (Dec. 11-13): The Cup Final In Black And Silver, The 76ers' Specter, The Pacers' ABA Throwback And Every Team's Record In Its Jersey"
 category: "NBA"
 date: "2026-12-10"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-12"
 excerpt: "What every NBA team wears this weekend, December 11-13, from the NBA's official uniform schedule: the Celtics in black and the Spurs in silver for Friday's NBA Cup final, the 76ers' black Specter jersey Saturday, the Pacers' blue ABA Classic Edition and court Sunday, and 12 more games. Every jersey by color with each team's record in it: the Spurs are 3-0 in silver, the Rockets 4-0 in black, the Bucks 0-5 in black."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #002D62 55%, #C4CED4 130%)"
 cardStyle: words
@@ -79,7 +79,7 @@ Records are through Tuesday, December 8. Every team's game-by-game log is in the
 
 **What they wear:** the NBA's schedule lists the **Celtics in their black Statement Edition** and the **Spurs in their silver Statement Edition**. Both teams won their quarterfinal and semifinal in white, so the title game is the first time either team wears Statement in the knockout rounds.
 
-**Record in these jerseys:** the Spurs are **3-0 in silver**, including the 99-96 comeback that knocked the Lakers out of group play. The Celtics are **2-1 in black**, all at home. The game is played on the brick-pattern championship court built for Hinkle. Everything about the final is in our [NBA Cup championship uniforms story](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court).
+**Result:** Celtics 94, Spurs 84, with both teams in the jerseys listed, so Boston is now 3-1 in black and San Antonio 3-1 in silver. **Record in these jerseys going in:** the Spurs were **3-0 in silver**, including the 99-96 comeback that knocked the Lakers out of group play. The Celtics were **2-1 in black**, all at home. The game was played on the brick-pattern championship court built for Hinkle. Everything about the final is in our [NBA Cup championship uniforms story](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court).
 
 ## Saturday, Magic At 76ers: The Specter Jersey
 

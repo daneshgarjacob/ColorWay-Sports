@@ -1812,9 +1812,9 @@
         "note": "Worn in the final, confirmed from the Spurs' own game photos. The Celtics won 94-84 in their black Statement jersey."
       },
       "colorwayGrade": "B-",
-      "why": "The Spurs have not lost in silver this season, and tonight they wear it with a trophy on the line.",
+      "why": "The Spurs had not lost in silver this season, and they wore it with a trophy on the line.",
       "whyPlaceholder": true,
-      "story": "The NBA's uniform schedule lists the Spurs in their silver Statement jersey, SAN ANTONIO across the chest, for tonight's NBA Cup Championship against the Celtics at Hinkle Fieldhouse in Indianapolis, the first Cup final outside Las Vegas. Boston is listed in its black Statement jersey. San Antonio is 3-0 in silver this season, including Cup group wins over the Warriors, 123-85 on November 13, and the Lakers, 99-96 on November 27. Both teams wore white in the quarterfinals and semifinals.",
+      "story": "The Spurs wore their silver Statement jersey, SAN ANTONIO across the chest, in Friday's NBA Cup Championship against the Celtics at Hinkle Fieldhouse in Indianapolis, the first Cup final outside Las Vegas. Boston, in its black Statement jersey, won 94-84. San Antonio had been 3-0 in silver this season, including Cup group wins over the Warriors, 123-85 on November 13, and the Lakers, 99-96 on November 27, so the Spurs are now 3-1 in it. Both teams wore white in the quarterfinals and semifinals.",
       "scheduleSlug": "spurs-uniform-schedule-2026-27",
       "scheduleLabel": "Spurs 2026-27 uniform schedule",
       "related": [
@@ -1828,7 +1828,51 @@
         }
       ],
       "shopQuery": "San Antonio Spurs Statement Edition jersey",
-      "_editorNote": "Added by the Fri 12/11 scheduled morning run; NOT yet seen by Jake. Worn today per the NBA's official uniform schedule (cited in nba-cup-championship-2026-celtics-spurs-jerseys-court, update of Dec. 10). No colorwayGrade: the site has no letter grade for this jersey, so it is left out until Jake gives one. Why-line is a placeholder in our voice. Image is the product tile already on the site; Tweet is the Spurs' Dec. 11 game-day graphic (Stephon Castle, No. 5, in the silver SAN ANTONIO jersey), read through X's embed feed 12/11; a game-day graphic is not a uniform announcement, so status stays Announced. Alternative for Jake: the Celtics' black Statement in the same game (2-1 in black)."
+      "_editorNote": "Added by the Fri 12/11 scheduled morning run; NOT yet seen by Jake. Worn today per the NBA's official uniform schedule (cited in nba-cup-championship-2026-celtics-spurs-jerseys-court, update of Dec. 10). No colorwayGrade: the site has no letter grade for this jersey, so it is left out until Jake gives one. Why-line is a placeholder in our voice. Image is the product tile already on the site; Tweet is the Spurs' Dec. 11 game-day graphic (Stephon Castle, No. 5, in the silver SAN ANTONIO jersey), read through X's embed feed 12/11; a game-day graphic is not a uniform announcement, so status stays Announced. Alternative for Jake: the Celtics' black Statement in the same game (2-1 in black). Sat 12/12 morning run: story and why-line moved to past tense with the final (Celtics 94, Spurs 84)."
+    },
+    "2026-12-12": {
+      "team": "Navy Midshipmen",
+      "teamShort": "Navy",
+      "league": "College Football",
+      "season": "2026",
+      "edition": "Naval Special Warfare (127th Army-Navy Game)",
+      "jerseyName": "Naval Special Warfare Tribute (Navy Helmet, White Jersey, Navy Pants)",
+      "colorwayGrade": "A-",
+      "image": "/images/posts/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded/cover.jpg",
+      "imageAlt": "Navy's 2026 Army-Navy uniform from the team's reveal: a dark navy helmet, a white NAVY 26 jersey with tonal blue camouflage on the shoulders and sleeves, and navy pants with the SEAL Trident, in front of an American flag on a beach",
+      "imagePosition": "center 25%",
+      "credit": {
+        "text": "Navy Athletics",
+        "url": "https://x.com/NavyAthletics/status/2120913432878723117",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/NavyAthletics/status/2120913432878723117",
+        "label": "\"On Time. On Target. Never Quit.\" The reveal, from Navy Athletics"
+      },
+      "worn": {
+        "date": "2026-12-12",
+        "matchup": "vs. Army, 3 p.m. ET on CBS (127th Army-Navy Game, MetLife Stadium, East Rutherford, New Jersey)",
+        "status": "Announced",
+        "note": "Navy revealed this uniform on November 12 for today's game. We will confirm it from the broadcast and the teams' photos after kickoff."
+      },
+      "why": "It is the most restrained Army-Navy uniform Navy has worn in years, and the restraint is the point.",
+      "whyPlaceholder": true,
+      "story": "Navy wears its Naval Special Warfare uniform against Army today in the 127th Army-Navy Game at MetLife Stadium, 3 p.m. Eastern on CBS. Made by Under Armour, it honors the Navy SEALs, the SWCC boat crews and the Frogmen of World War II: a white jersey with deep navy numbers and tonal blue camouflage on the shoulders, deep navy pants, and a hand-painted navy helmet carrying the SEAL Trident and a Bone Frog on top. Navy Athletics revealed it on November 12. Army answers in the Ivy Soldier, an ivy-green Nike set for the 4th Infantry Division. We grade Navy's an A- and Army's a B.",
+      "scheduleSlug": "navy-uniform-schedule-2026",
+      "scheduleLabel": "Navy 2026 uniform schedule",
+      "related": [
+        {
+          "slug": "army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded",
+          "label": "Army-Navy uniforms 2026: every detail and our grades"
+        },
+        {
+          "slug": "army-vs-navy-2026-uniforms-head-to-head-which-is-better",
+          "label": "Army vs. Navy uniforms, head to head"
+        }
+      ],
+      "shop": false,
+      "_editorNote": "Added by the Sat 12/12 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded; why-line is taken from that story, placeholder until Jake OKs it. Image is that story's cover (Navy Athletics reveal photo); tweet is Navy's Nov. 12 reveal post, read through X's embed feed 12/12. Status Announced until game photos confirm. shop false: no retail jersey link checked. Alternative for Jake: Army's green Ivy Soldier in the same game (grade B)."
     }
   }
 }

@@ -2,7 +2,7 @@
 title: "NBA Cup Championship 2026 Uniforms: Celtics Win In Black, Spurs Wore Silver, Plus The Court And Records"
 category: "NBA"
 date: "2026-12-09"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-12"
 excerpt: "The Celtics won the 2026 Emirates NBA Cup, beating the Spurs 94-84 on Friday, December 11, at Hinkle Fieldhouse in Indianapolis. Boston wore its black Statement Edition and San Antonio wore its silver Statement Edition, both with a gold Cup badge at the back of the neck. The NBA's uniform schedule now lists the jerseys: the Celtics, the designated home team, in their black Statement Edition and the Spurs in their silver Statement Edition. Boston is 2-1 in black this season and San Antonio is 3-0 in silver. Every Cup jersey both teams have worn, each record through December 8, and the brick court they will play on."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #007A33 55%, #C8A24A 130%)"
 coverImage: "/images/posts/nba-cup-championship-court-2026/celtics-tatum-nba-cup-final-black-statement.jpg"
@@ -170,9 +170,9 @@ Prime Video.
 
 Hinkle Fieldhouse in Indianapolis, on the Butler University campus.
 
-**What jerseys will the Celtics and Spurs wear in the NBA Cup final?**
+**What jerseys did the Celtics and Spurs wear in the NBA Cup final?**
 
-The NBA's uniform schedule lists the Celtics in their black Statement Edition and the Spurs in their silver Statement Edition, with Boston as the home team. Both teams wore their white Association Edition jerseys in the quarterfinals and semifinals.
+The Celtics wore their black Statement Edition and the Spurs wore their silver Statement Edition, as the NBA's uniform schedule listed, with Boston as the home team. The Celtics won 94-84. Both teams wore their white Association Edition jerseys in the quarterfinals and semifinals.
 
 **What is the Celtics' record in their black jersey?**
 

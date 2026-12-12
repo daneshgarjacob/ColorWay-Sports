@@ -2,7 +2,7 @@
 title: "NHL Hometown Remix Schedule 2026-27: Every Remix Night Left, By Date And Team"
 category: NHL
 date: "2026-11-02"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-12"
 excerpt: "The NHL Hometown Remix schedule for 2026-27, updated December 11: who wears the Remix this weekend, all 157 Remix games left from December 12 to April 10 by date, every team's nights left, the eight Remix-vs.-Remix games and every debut."
 gradient: "linear-gradient(135deg, #1b2733 0%, #111a24 55%, #5ec8f0 130%)"
 author: "jake-daneshgar"
@@ -14,7 +14,7 @@ coverImage: "/images/posts/nhl-hometown-remix-2026-27/hometown-remix-logo.jpg"
 coverImagePosition: "center 25%"
 ---
 
-**Hometown Remix this weekend:** no team has a Remix night on its schedule tonight, Friday, December 11. Saturday, December 12 has four: the [Bruins](/stories/bruins-uniform-schedule-2026-27) in brown against New Jersey, the [Lightning](/stories/lightning-uniform-schedule-2026-27) in black against Pittsburgh, the [Wild](/stories/minnesota-wild-uniform-schedule-2026-27) in black against Winnipeg and the [Avalanche](/stories/avalanche-uniform-schedule-2026-27) in white against Washington. On Sunday, December 13, the [Blues](/stories/blues-uniform-schedule-2026-27) wear black against Tampa Bay.
+**Hometown Remix this weekend:** today, Saturday, December 12, has four Remix nights on team schedules: the [Bruins](/stories/bruins-uniform-schedule-2026-27) in brown against New Jersey, the [Lightning](/stories/lightning-uniform-schedule-2026-27) in black against Pittsburgh, the [Wild](/stories/minnesota-wild-uniform-schedule-2026-27) in black against Winnipeg and the [Avalanche](/stories/avalanche-uniform-schedule-2026-27) in white against Washington. On Sunday, December 13, the [Blues](/stories/blues-uniform-schedule-2026-27) wear black against Tampa Bay.
 
 **Updated December 11, 2026.** There are **157 Hometown Remix games left** in the 2026-27 NHL regular season, from Saturday, December 12 through Saturday, April 10. This page lists every one by date, with the team wearing the Remix and its color, so you can see who is in a Remix sweater on any night. Each team's link goes to its full 2026-27 uniform schedule.
 
@@ -355,7 +355,7 @@ The NHL and Fanatics revealed all 32 sweaters on Monday, November 2, and the fir
 Each team picks its own Remix nights, mostly home games, between November 2 and the end of the regular season. From December 12 on there are 157 games with at least one team in a Remix sweater, listed by date above.
 
 **Who wears the Hometown Remix tonight?**
-Find today's date in the tables above. No team has a Remix night on Friday, December 11. On Saturday, December 12, it is the Bruins, Lightning, Wild and Avalanche; on Sunday, December 13, the Blues.
+Find today's date in the tables above. On Saturday, December 12, it is the Bruins, Lightning, Wild and Avalanche; on Sunday, December 13, the Blues.
 
 **When do the Red Wings wear their Hometown Remix jersey?**
 Seven times: December 20 vs. Tampa Bay, January 2 vs. Edmonton, January 4 at Dallas, March 18 vs. Columbus, March 24 vs. Washington, March 27 at the Islanders and March 28 at Montreal, per the Red Wings' Hometown Remix page.

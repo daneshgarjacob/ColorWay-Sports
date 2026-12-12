@@ -2,7 +2,7 @@
 title: "NBA Cup Championship Court At Hinkle Fieldhouse: First Look At The Floor Installed For Celtics Vs. Spurs"
 category: "NBA"
 date: "2026-12-09"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-12"
 excerpt: "The 2026 Emirates NBA Cup Championship court is down at Hinkle Fieldhouse. The NBA posted a time-lapse of the install on December 9, and Butler's own team practiced on it the same day. Here is what the floor looks like inside a 1928 college fieldhouse that seats 9,100, before the Celtics and Spurs play for the Cup on Friday, December 11, at 8 p.m. ET on Prime Video."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a2620 55%, #C8A24A 130%)"
 coverImage: "/images/posts/nba-cup-championship-court-2026/hinkle-fieldhouse-cup-court-butler-practice.jpg"
@@ -83,7 +83,7 @@ It is the first NBA Cup final outside Las Vegas. The first three were at T-Mobil
 - **TV:** Prime Video.
 - **Where:** Hinkle Fieldhouse, Indianapolis.
 - **How they got here:** both teams won their quarterfinal and semifinal on the road, in their white Association Edition jerseys.
-- **Jerseys for the final:** the NBA had not listed them as of Wednesday. Every Cup jersey both teams have worn, and their records in each, is in our [Celtics vs. Spurs NBA Cup final uniform story](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court).
+- **Jerseys for the final:** the Celtics wore their black Statement jersey and the Spurs wore their silver Statement jersey on Friday, December 11. Boston won 94-84. Every Cup jersey both teams have worn, and their records in each, is in our [Celtics vs. Spurs NBA Cup final uniform story](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court).
 
 ## Frequently Asked Questions
 
@@ -123,9 +123,9 @@ Yes. Butler's men's basketball team practiced on it on December 9 and posted 10 
 
 Yes. The trophy at center court, the trophy graphics in the lanes and the black surround all match the NBA's December 4 rendering.
 
-**What jerseys will the Celtics and Spurs wear?**
+**What jerseys did the Celtics and Spurs wear?**
 
-The NBA had not listed them as of December 9. Both teams wore white in the quarterfinals and semifinals.
+The Celtics wore black and the Spurs wore silver, both Statement jerseys, in the final on December 11, which Boston won 94-84. Both teams wore white in the quarterfinals and semifinals.
 
 ## More NBA Cup Uniforms
 

@@ -2,7 +2,7 @@
 title: "How Many Times Have The Red Wings Worn The Centennial Sweater? Three, And They Are 1-2 After The Islanders"
 category: "NHL"
 date: "2026-11-22"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-12"
 excerpt: "The Detroit Red Wings wore their solid red Centennial sweater for the third time this season on Saturday, November 21, and lost 3-2 to the New York Islanders. Every Centennial game this season, the 1-2 record in it, how it differs from the regular home red and what we know about the dates left."
 gradient: "linear-gradient(135deg, #CE1126 0%, #8a0b1c 60%, #f3ead7 130%)"
 author: "colorway-sports-staff"
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nhl-detroit-red-wings.png"
 league: "nhl"
 teams: ["detroit-red-wings", "new-york-islanders"]
 ---
+
+**Update, December 12:** Detroit wore the Centennial sweater a fourth time on Friday, December 11, against the New York Rangers and lost 5-4 in overtime, confirmed from the game broadcast. That makes the Red Wings 1-2-1 in it this season. The rest of this story is as written after the Islanders game on November 21.
 
 **The Red Wings have worn the Centennial sweater three times this season, and they are 1-2 in it.** Detroit put the solid red sweater with the cream 1930s Winged Wheel on again Saturday, November 21, against the New York Islanders at Little Caesars Arena, three nights after wearing it for the 100th anniversary game against Boston. The team posted the warmup photos with "Back in the Centennials." The Islanders won **3-2**.
 
@@ -39,6 +41,7 @@ From our game-by-game log, each one confirmed from game photos or broadcast fram
 <tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Thu, Oct 29</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Blackhawks</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Road white</td><td style="padding: 8px; border-bottom: 1px solid #eee;">W 4-1</td></tr>
 <tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Wed, Nov 18</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Bruins</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Home black, on the road</td><td style="padding: 8px; border-bottom: 1px solid #eee;">L 4-1</td></tr>
 <tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Sat, Nov 21</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Islanders</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Road white</td><td style="padding: 8px; border-bottom: 1px solid #eee;">L 3-2</td></tr>
+<tr><td style="padding: 8px; border-bottom: 1px solid #eee;">Fri, Dec 11</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Rangers</td><td style="padding: 8px; border-bottom: 1px solid #eee;">Road white</td><td style="padding: 8px; border-bottom: 1px solid #eee;">OTL 5-4</td></tr>
 </tbody>
 </table>
 </div>
