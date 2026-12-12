@@ -26,6 +26,10 @@ teams: ["boston-celtics", "san-antonio-spurs"]
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics in black and the Spurs in silver during the Cup final, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
 
+## Our Take: We Would Have Dressed This Final Differently
+
+Black against silver was the league's call, and it was not ours. We wish the Spurs had worn their black and the Celtics their white, the way a home-and-road game is supposed to look. If the league wanted color on both sides, black against Celtics green, or silver against green, would have been better.
+
 Here is how the matchup was set up before the game.
 
 **The 2026 Emirates NBA Cup Championship was the Boston Celtics against the San Antonio Spurs, Friday, December 11, at 8 p.m. ET on Prime Video.** It is played at **Hinkle Fieldhouse** in Indianapolis, on a brick-patterned court built for the final. It is the first NBA Cup final outside Las Vegas.
