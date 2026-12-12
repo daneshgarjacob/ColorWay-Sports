@@ -1,13 +1,13 @@
 {
  "league": "nfl",
  "season": 2026,
- "throughWeek": 13,
- "built": "2026-12-11",
+ "throughWeek": 14,
+ "built": "2026-12-12",
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 193,
-  "teamGamesCounted": 386,
+  "gamesPlayed": 194,
+  "teamGamesCounted": 388,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -4785,9 +4785,9 @@
    "key": "vikings",
    "name": "Minnesota Vikings",
    "nickname": "Vikings",
-   "gamesPlayed": 12,
-   "gamesCounted": 12,
-   "w": 9,
+   "gamesPlayed": 13,
+   "gamesCounted": 13,
+   "w": 10,
    "l": 3,
    "t": 0,
    "missing": [],
@@ -4874,7 +4874,7 @@
       "#4F2683"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/vikings-white-road.jpg",
-     "w": 3,
+     "w": 4,
      "l": 0,
      "t": 0,
      "games": [
@@ -4905,6 +4905,16 @@
        "home": false,
        "teamScore": 30,
        "oppScore": 10,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-10",
+       "opponent": "New England Patriots",
+       "home": false,
+       "teamScore": 10,
+       "oppScore": 9,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -5013,10 +5023,10 @@
    "key": "patriots",
    "name": "New England Patriots",
    "nickname": "Patriots",
-   "gamesPlayed": 12,
-   "gamesCounted": 12,
+   "gamesPlayed": 13,
+   "gamesCounted": 13,
    "w": 7,
-   "l": 5,
+   "l": 6,
    "t": 0,
    "missing": [],
    "combos": [
@@ -5093,6 +5103,45 @@
        "home": true,
        "teamScore": 27,
        "oppScore": 45,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "pat-patriot-red-throwback-white-white",
+     "helmet": "White",
+     "jersey": "Red",
+     "jerseyName": "Pat Patriot Red Throwback",
+     "jerseyKey": "patriots-red-throwback",
+     "pants": "White",
+     "hexes": [
+      "#FFFFFF",
+      "#C60C30",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/patriots-red-throwback.jpg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 5,
+       "date": "2026-10-11",
+       "opponent": "Las Vegas Raiders",
+       "home": true,
+       "teamScore": 45,
+       "oppScore": 17,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-10",
+       "opponent": "Minnesota Vikings",
+       "home": true,
+       "teamScore": 9,
+       "oppScore": 10,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -5239,35 +5288,6 @@
        "home": true,
        "teamScore": 26,
        "oppScore": 24,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "pat-patriot-red-throwback-white-white",
-     "helmet": "White",
-     "jersey": "Red",
-     "jerseyName": "Pat Patriot Red Throwback",
-     "jerseyKey": "patriots-red-throwback",
-     "pants": "White",
-     "hexes": [
-      "#FFFFFF",
-      "#C60C30",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/patriots-red-throwback.jpg",
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "games": [
-      {
-       "week": 5,
-       "date": "2026-10-11",
-       "opponent": "Las Vegas Raiders",
-       "home": true,
-       "teamScore": 45,
-       "oppScore": 17,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

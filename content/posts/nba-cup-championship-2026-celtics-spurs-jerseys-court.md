@@ -1,16 +1,16 @@
 ---
-title: "NBA Cup Championship 2026 Uniforms: Celtics In Black Vs. Spurs In Silver, Court And Records"
+title: "NBA Cup Championship 2026 Uniforms: Celtics Win In Black, Spurs Wore Silver, Plus The Court And Records"
 category: "NBA"
 date: "2026-12-09"
 updatedDate: "2026-12-11"
-excerpt: "The 2026 Emirates NBA Cup Championship is Celtics vs. Spurs, Friday, December 11, at 8 p.m. ET on Prime Video at Hinkle Fieldhouse in Indianapolis. The NBA's uniform schedule now lists the jerseys: the Celtics, the designated home team, in their black Statement Edition and the Spurs in their silver Statement Edition. Boston is 2-1 in black this season and San Antonio is 3-0 in silver. Every Cup jersey both teams have worn, each record through December 8, and the brick court they will play on."
+excerpt: "The Celtics won the 2026 Emirates NBA Cup, beating the Spurs 94-84 on Friday, December 11, at Hinkle Fieldhouse in Indianapolis. Boston wore its black Statement Edition and San Antonio wore its silver Statement Edition, both with a gold Cup badge at the back of the neck. The NBA's uniform schedule now lists the jerseys: the Celtics, the designated home team, in their black Statement Edition and the Spurs in their silver Statement Edition. Boston is 2-1 in black this season and San Antonio is 3-0 in silver. Every Cup jersey both teams have worn, each record through December 8, and the brick court they will play on."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #007A33 55%, #C8A24A 130%)"
-coverImage: "/images/posts/nba-cup-championship-court-2026/nba-cup-championship-court-hinkle-fieldhouse.jpg"
-coverImageFit: "cover"
+coverImage: "/images/posts/nba-cup-championship-court-2026/celtics-tatum-nba-cup-final-black-statement.jpg"
+coverImageFit: "contain"
 coverCredit:
-  author: "NBA"
-  url: "https://x.com/NBA/status/2128897343663567222"
-  license: "via the league"
+  author: "Boston Celtics"
+  url: "https://x.com/celtics/status/2131569369578938709"
+  license: "via the team"
 homepageHero: "2026-12-11"
 kicker: "NBA Cup"
 author: "colorway-sports-staff"
@@ -19,13 +19,22 @@ league: "nba"
 teams: ["boston-celtics", "san-antonio-spurs"]
 ---
 
-**The 2026 Emirates NBA Cup Championship is the Boston Celtics against the San Antonio Spurs, Friday, December 11, at 8 p.m. ET on Prime Video.** It is played at **Hinkle Fieldhouse** in Indianapolis, on a brick-patterned court built for the final. It is the first NBA Cup final outside Las Vegas.
+**Final: Celtics 94, Spurs 84. Boston won its first NBA Cup in its black Statement Edition jersey, and San Antonio wore its silver Statement Edition.** Both jerseys carried a gold NBA Cup badge at the back of the neck. Attendance at Hinkle Fieldhouse was 9,223.
 
-## Tonight's Jersey Matchup
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2131584828940464264"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics in black and the Spurs in silver during the Cup final, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+Here is how the matchup was set up before the game.
+
+**The 2026 Emirates NBA Cup Championship was the Boston Celtics against the San Antonio Spurs, Friday, December 11, at 8 p.m. ET on Prime Video.** It is played at **Hinkle Fieldhouse** in Indianapolis, on a brick-patterned court built for the final. It is the first NBA Cup final outside Las Vegas.
+
+## The Jersey Matchup
 
 **Celtics in their black Statement Edition, Spurs in their silver Statement Edition.** That is the NBA's own call on its LockerVision uniform schedule, which lists the game as Spurs (Statement) at Celtics (Statement), Hinkle Fieldhouse, 8 p.m. ET.
 
-The Spurs' game-day post on Friday morning shows the silver jersey they will wear tonight:
+The Spurs' game-day post on Friday morning showed the silver jersey they wore in the final:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/spurs/status/2131389696982843548"></a></blockquote>
@@ -48,7 +57,12 @@ The Celtics' game-day posts on Friday used their green and white jerseys, so her
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' jersey for the Cup final, with the Cup badge at the back of the neck, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
 
-The Spurs had not posted their game jersey when this was written, so we will add their look, and the front of both jerseys, from the game photos.
+The Spurs wore the same badge. Their own game photo shows it on the back collar of Victor Wembanyama's and De'Aaron Fox's silver jerseys, and on the Celtics' Payton Pritchard. The front of the Celtics' jersey was unchanged: CELTICS in green across the chest, a green number, and the team's regular sponsor patch.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/spurs/status/2131563944011821121"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Spurs' silver Statement jersey in the final, with the Cup badge at the back of the neck, via <a href="https://x.com/spurs" target="_blank" rel="noopener">@spurs</a></p>
 
 Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 at the Hawks** and the **Spurs won 109-91 at the Grizzlies**, both in their white Association Edition jerseys. They wore white in the quarterfinals too.
 
@@ -56,7 +70,7 @@ Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 a
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/celtics-statement.jpg" alt="Boston Celtics black Statement Edition jersey, listed by the NBA for the 2026 NBA Cup final against the Spurs on December 11" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Celtics &middot; Black &middot; Final</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/spurs-statement.jpg" alt="San Antonio Spurs silver Statement Edition jersey, listed by the NBA for the 2026 NBA Cup final against the Celtics on December 11" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Spurs &middot; Silver &middot; Final</figcaption></figure></div>
 
-These are the league's listed calls. We confirm what was actually worn from the game photos after the final.
+Both teams wore exactly what the league listed, confirmed from the teams' own game photos.
 
 ## Quick Answers
 
