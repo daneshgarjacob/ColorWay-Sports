@@ -56,8 +56,10 @@ export const SPONSORS: Sponsor[] = [
     id: "trophysmack",
     name: "TrophySmack",
     label: "NFL Uniform Schedules presented by",
-    // Josh 11/25: Option A (badge), this line, and the fantasy trophies collection link.
-    line: "Fantasy Football Trophies and Belts",
+    // Josh 11/25: Option A (badge) and the fantasy trophies collection link.
+    // Josh 12/11: line changed from "Fantasy Football Trophies and Belts" for the
+    // fantasy playoffs, his wording.
+    line: "Shop Fantasy Football Championship Gear",
     logo: "/images/sponsors/trophysmack-badge.png",
     logoWidth: 353,
     logoHeight: 400,
