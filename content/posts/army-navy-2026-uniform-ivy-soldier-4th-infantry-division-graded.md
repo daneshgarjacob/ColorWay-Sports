@@ -22,13 +22,15 @@ teams: ["army-black-knights", "navy-midshipmen"]
 
 **Both Army-Navy uniforms for 2026 are out, and they could not look more different.** Army wears the **Ivy Soldier**, an ivy-green camouflage Nike set for the **4th Infantry Division**. Navy wears a **white Under Armour uniform honoring Naval Special Warfare**, the Navy SEALs and the boat crews who carry them, with a **Bone Frog** on top of the helmet. The 127th Army-Navy Game is **Saturday, December 12, 2026, at 3 p.m. Eastern on CBS from MetLife Stadium** in East Rutherford, New Jersey.
 
+**Update, December 12:** After seeing both uniforms on the field, we changed our grades. Army's Ivy Soldier moves up to an A-, Navy's goes to a B, and the matchup as a whole gets an A-.
+
 | | **Army** | **Navy** |
 |---|---|---|
 | **Uniform** | Ivy Soldier (4th Infantry Division) | Naval Special Warfare (SEALs, SWCC, WWII Frogmen) |
 | **Colors** | Olive camo jersey and pants, green helmet, lime facemask | White jersey, deep navy pants, dark navy helmet |
 | **Maker** | Nike | Under Armour |
 | **Revealed** | November 8 | November 12 |
-| **Our grade** | B | A- |
+| **Our grade** | A- | B |
 
 This page is the full breakdown of Army's set. Navy's is in [Navy's 2026 Army-Navy uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
 
@@ -80,7 +82,7 @@ The full histories, back to 2008, are in our [Army football uniform and logo his
 
 The set is ivy green from helmet to cleats: a green helmet with a lime facemask and a white **IV** on the front, an olive camouflage jersey and matching pants, and ivy leaves worked into almost every surface. Army posted the full breakdown on Sunday, November 8, a day after naming the 4th Infantry Division its "Division of the Game" for the Air Force game at Michie Stadium, a 24-21 loss.
 
-Our grade: **B**. The details are some of the best Army has ever done. The color is the problem.
+Our grade: **A-**, up from the B we gave it at the reveal. The details are some of the best Army has ever done. At the reveal we worried about the color. On the field it looked great.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ArmyWP_Football/status/2119570913737769356"></a></blockquote>
@@ -120,6 +122,8 @@ Here is every piece, from Army's uniform site and its posts.
 
 ## Our Grade, Piece By Piece
 
+These piece-by-piece grades are from the reveal, before we saw the uniforms on the field. The overall grade is our new one.
+
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Piece</th><th style="padding: 10px 12px; text-align: left;">Grade</th><th style="padding: 10px 12px; text-align: left;">Why</th></tr></thead>
@@ -130,12 +134,12 @@ Here is every piece, from Army's uniform site and its posts.
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Details</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ivy on the shield, the cleats, the helmet and the shoulder. The Roman numeral IV turned into ivy is the best single idea in this year's game.</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Story</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">A real division, a real motto, a specific mission (Atlantic Resolve), and the September 11 anniversary. This is what the Army-Navy uniform is for.</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Ivy Athena Shield (logo)</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B+</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wrapping the shield in ivy is simple and right. It works better as a patch than it will as a TV graphic.</td></tr>
-<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Overall</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"></td></tr>
+<tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Overall</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A-</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"></td></tr>
 </tbody>
 </table>
 </div>
 
-**The take.** Army's run of Army-Navy uniforms has been about telling a unit's story in the details, and the Ivy Soldier does that better than almost any of them. But a monochrome olive camo uniform under December stadium lights is going to read as a green blob on TV, on a green field, against Navy. The lime facemask and neon accents also pull it toward Oregon or the Seahawks' Action Green, which is the opposite of a uniform built on stone memorials and a 100-year-old patch. Last year's all-white 250th anniversary set had restraint. This one has better ideas and less restraint. If Army had paired the camo jersey with a solid dark green pant and a darker facemask, this is an A-.
+**The take.** Army's run of Army-Navy uniforms has been about telling a unit's story in the details, and the Ivy Soldier does that better than almost any of them. At the reveal we worried that a monochrome olive camo uniform under December stadium lights would read as a green blob on TV, on a green field, against Navy, and we said a solid dark green pant and a darker facemask would have made it an A-. On the field it looked great as it is, and it gets the A-.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ArmyWP_Football/status/2119877357557145811"></a></blockquote>
@@ -166,7 +170,7 @@ It is the first green-based Army-Navy uniform in this run. Nike says 2026 is the
 
 ## What About Navy?
 
-Navy revealed its uniform on Thursday, November 12: a **Naval Special Warfare** tribute to the Navy SEALs, the SWCC boat crews and the WWII Frogmen. It is a white jersey with BUD/S-style stencil numbers and tonal blue camo, deep navy pants, and a hand-painted navy helmet with the SEAL Trident and a Bone Frog on top. We graded it an **A-**, ahead of Army's B. Every detail is in [Navy's 2026 Army-Navy uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded). Navy's regular-season sets, including the 1926 centennial uniform it wore against Notre Dame, are in our [Navy 2026 uniform schedule](/stories/navy-uniform-schedule-2026).
+Navy revealed its uniform on Thursday, November 12: a **Naval Special Warfare** tribute to the Navy SEALs, the SWCC boat crews and the WWII Frogmen. It is a white jersey with BUD/S-style stencil numbers and tonal blue camo, deep navy pants, and a hand-painted navy helmet with the SEAL Trident and a Bone Frog on top. After seeing it on the field, we grade it a **B**, behind Army's A-. Every detail is in [Navy's 2026 Army-Navy uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded). Navy's regular-season sets, including the 1926 centennial uniform it wore against Notre Dame, are in our [Navy 2026 uniform schedule](/stories/navy-uniform-schedule-2026).
 
 The Army-Navy Game also announced on Monday that the 2027 game moves to **Saturday, December 4, 2027 at Lincoln Financial Field in Philadelphia**.
 
@@ -202,7 +206,7 @@ For this game, yes: the Ivy Athena Shield, Army's Athena shield wrapped in ivy. 
 
 **What grade did ColorWay Sports give Army's Army-Navy uniform?**
 
-A B overall. The helmet (A-), the details (A) and the story (A) are excellent. The olive camo jersey (B-) and matching pants (C+) make it one green block from a distance.
+An A- overall, up from a B at the reveal, after we saw it on the field. At the reveal we graded the helmet A-, the details A, the story A, the olive camo jersey B- and the matching pants C+, and worried it would look like one green block from a distance. On the field it looked great.
 
 **What operation does the uniform honor?**
 

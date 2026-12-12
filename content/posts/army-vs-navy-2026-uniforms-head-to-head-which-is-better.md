@@ -2,8 +2,8 @@
 title: "Army Vs. Navy 2026 Uniforms Head To Head: Ivy Soldier Green Or Navy SEALs White, And Who Wins The Uniform Game"
 category: "College"
 date: "2026-12-08"
-updatedDate: "2026-12-08"
-excerpt: "Army's ivy-green Ivy Soldier against Navy's white Naval Special Warfare tribute to the SEALs: helmet vs. helmet, jersey vs. jersey, pants vs. pants and details vs. details, with our grades side by side. Navy wins the uniform game, A- to B. Plus kickoff, TV and every Army-Navy uniform matchup since 2020 before the 127th game Saturday, December 12 at MetLife Stadium on CBS."
+updatedDate: "2026-12-12"
+excerpt: "Army's ivy-green Ivy Soldier against Navy's white Naval Special Warfare tribute to the SEALs: helmet vs. helmet, jersey vs. jersey, pants vs. pants and details vs. details, with our grades side by side. After seeing both on the field, Army wins the uniform game, an A- to Navy's B, and the matchup gets an A-. Plus kickoff, TV and every Army-Navy uniform matchup since 2020 before the 127th game Saturday, December 12 at MetLife Stadium on CBS."
 gradient: "linear-gradient(135deg, #2f3d1a 0%, #1a1f2b 50%, #0a1426 100%)"
 author: "colorway-sports-staff"
 cardStyle: words
@@ -14,13 +14,16 @@ league: "college"
 teams: ["army-black-knights", "navy-midshipmen"]
 ---
 
-**Which team has the better uniform for Army-Navy 2026? Navy, A- to B.** Army wears the **Ivy Soldier**, an ivy-green Nike camouflage set for the **4th Infantry Division**. Navy wears a **white Under Armour uniform honoring Naval Special Warfare**, the SEALs and the boat crews who carry them, with a **Bone Frog** on top of the helmet. We graded Army's set a **B** and Navy's an **A-** when each was revealed in November, and the head-to-head below follows those grades piece by piece.
+**Which team has the better uniform for Army-Navy 2026? Army, an A- to Navy's B.** Army wears the **Ivy Soldier**, an ivy-green Nike camouflage set for the **4th Infantry Division**. Navy wears a **white Under Armour uniform honoring Naval Special Warfare**, the SEALs and the boat crews who carry them, with a **Bone Frog** on top of the helmet. When each was revealed in November we graded Army's set a **B** and Navy's an **A-**, and the piece-by-piece grades below are from then.
+
+**Update, December 12:** After seeing both uniforms on the field, we changed our grades. Army's Ivy Soldier moves up to an A-, Navy's goes to a B, and the matchup as a whole gets an A-.
 
 The 127th Army-Navy Game is **Saturday, December 12, 2026, at 3 p.m. Eastern on CBS** (streaming on Paramount+) from **MetLife Stadium** in East Rutherford, New Jersey.
 
 ## Quick Answers
 
-- **Who has the better Army-Navy uniform in 2026?** Navy. We graded it an A-, Army's a B.
+- **Who has the better Army-Navy uniform in 2026?** Army. After seeing both on the field, we grade Army's an A- and Navy's a B.
+- **How good is the matchup?** We grade the two together an A-.
 - **What is Army wearing?** The Ivy Soldier: a green helmet with a white IV and a lime facemask, an olive camouflage jersey and matching olive pants.
 - **What is Navy wearing?** A white jersey with stencil-style numbers and tonal blue camo on the shoulders, deep navy pants and a hand-painted dark navy helmet with the SEAL Trident and a Bone Frog on top.
 - **Who makes them?** Army is Nike. Navy is Under Armour.
@@ -45,7 +48,7 @@ The 127th Army-Navy Game is **Saturday, December 12, 2026, at 3 p.m. Eastern on 
 
 ## Head To Head, Piece By Piece
 
-These are the grades from our two original breakdowns, side by side. Army's set also has a one-game logo, the Ivy Athena Shield, which we graded B+; Navy's has no separate logo grade.
+These piece-by-piece grades are from the reveal, before we saw the uniforms on the field, and so are the reasons under each piece. The overall row is our new grade. Army's set also has a one-game logo, the Ivy Athena Shield, which we graded B+; Navy's has no separate logo grade.
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
@@ -56,7 +59,7 @@ These are the grades from our two original breakdowns, side by side. Army's set 
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Pants</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>C+</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>B+</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;">Navy</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Details</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;">Tie</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Story</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;">Tie</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Overall</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>B</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A-</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>Navy</strong></td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Overall</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>A-</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>B</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec;"><strong>Army</strong></td></tr>
 </tbody>
 </table>
 </div>
@@ -87,11 +90,11 @@ This is the widest gap. Army's matching olive pants make the whole uniform one g
 
 Both teams earned straight A's here. Army put ivy on the shield, the cleats, the helmet and the shoulder, and turned the Roman numeral IV into ivy, the best single idea in this year's game. Navy put gold stars on the locker tag, "The Only Easy Day Was Yesterday" inside the collar, the UDT patch and the Marine Corps emblem on the hip. Both tell a real unit's story: Army a division, a motto and Operation Atlantic Resolve, Navy the SEALs, the boat crews and the Frogmen they came from.
 
-## The Verdict: Navy Wins The Uniform Game
+## The Verdict: Army Wins The Uniform Game
 
-**Navy, A- to B.** The ideas are close to even: both sets have A details and an A story. The difference is how they read from the stands and on a December broadcast. Navy's white over deep navy will be clear. Army's olive camo from helmet to pants is likely to read as one green block on a green field. As we wrote in our Army breakdown, with a solid dark green pant and a darker facemask, the Ivy Soldier would have been an A-, which would have made this a tie.
+**Army, an A- to Navy's B.** At the reveal we had Navy ahead. The ideas were close to even, with A details and an A story on both sides, and we worried Army's olive camo from helmet to pants would read as one green block on a green field. On the field it looked great, so Army moves up to an A- and Navy goes to a B. As a matchup, the two together get an A-.
 
-The full breakdowns: [Army's Ivy Soldier uniform, graded B](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded) and [Navy's Naval Special Warfare uniform, graded A-](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
+The full breakdowns: [Army's Ivy Soldier uniform, graded A-](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded) and [Navy's Naval Special Warfare uniform, graded B](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
 
 Tell us we're wrong.
 
@@ -125,11 +128,15 @@ This is Army's first green-based Army-Navy uniform in this run and Navy's first 
 
 ### Who has the better uniform for Army-Navy 2026?
 
-Navy. We graded Navy's Naval Special Warfare uniform an A- and Army's Ivy Soldier a B.
+Army. After seeing both uniforms on the field, we grade Army's Ivy Soldier an A- and Navy's Naval Special Warfare uniform a B.
 
-### Why does Navy's uniform grade higher than Army's?
+### What grade does the Army-Navy uniform matchup get?
 
-Navy wins the helmet (A to A-), the jersey (A- to B-) and the pants (B+ to C+). The two tie on details and story, both A. Army's matching olive camo jersey and pants read as one green block from a distance.
+An A-, for the two uniforms together.
+
+### Why did Army's uniform end up graded higher than Navy's?
+
+Army's uniform looked great on the field, so we raised it from a B to an A- and moved Navy from an A- to a B. At the reveal, before the game, Navy had the edge on the helmet (A against A-), the jersey (A- against B-) and the pants (B+ against C+), and the two tied on details and story, both A.
 
 ### What is Army wearing against Navy in 2026?
 

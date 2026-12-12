@@ -1,9 +1,9 @@
 ---
-title: "Navy's 2026 Army-Navy Uniform Honors The Navy SEALs: White, Tonal Blue Camo And A Bone Frog On The Helmet, Graded A-"
+title: "Navy's 2026 Army-Navy Uniform Honors The Navy SEALs: White, Tonal Blue Camo And A Bone Frog On The Helmet, Graded B"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-11-12"
-updatedDate: "2026-11-12"
+updatedDate: "2026-12-12"
 excerpt: "Navy and Under Armour revealed the Midshipmen's uniform for the 127th Army-Navy Game: a Naval Special Warfare tribute to the SEALs, SWCC boat crews and the WWII Frogmen, with a white jersey, BUD/S-style numbers, tonal blue camo, a hand-painted helmet with the SEAL Trident and a Bone Frog on top. Every detail, our grade, and how it stacks up against Army's Ivy Soldier."
 gradient: "linear-gradient(135deg, #0a1426 0%, #1f3a5f 55%, #8fb3d9 130%)"
 coverImage: "/images/posts/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded/cover.jpg"
@@ -22,9 +22,11 @@ homepageHero: "2026-11-12"
 
 **Navy is going to Army-Navy dressed for the teams that don't talk about what they do.** The Midshipmen's uniform for the 127th Army-Navy Game honors **Naval Special Warfare**: the **Navy SEALs**, the **Special Warfare Combatant-Craft Crewmen (SWCC)** who drive their boats, and the **Frogmen of World War II** who started it all. Navy wears it on **Saturday, December 12 at 3 p.m. Eastern on CBS at MetLife Stadium**.
 
+**Update, December 12:** After seeing both uniforms on the field, we changed our grades. Army's Ivy Soldier moves up to an A-, Navy's goes to a B, and the matchup as a whole gets an A-.
+
 It is a white jersey with deep navy numbers, tonal blue camouflage on the shoulders and a hand-painted helmet carrying the **SEAL Trident** and a **Bone Frog**. Navy Athletics revealed it at 8:15 a.m. Eastern on Thursday, November 12, with the line "On Time. On Target. Never Quit." Navy's uniform site sums it up as "One Force. One Mission. One Standard."
 
-Our grade: **A-**. It is the most restrained Army-Navy uniform Navy has worn in years, and the restraint is the point.
+Our grade: **B**, down from the A- we gave it at the reveal, after we saw both uniforms on the field. At the reveal we called it the most restrained Army-Navy uniform Navy has worn in years.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NavyAthletics/status/2120913432878723117"></a></blockquote>
@@ -63,6 +65,8 @@ Here is every piece, from Navy's uniform site (nswcuniform.com) and its posts.
 
 ## Our Grade, Piece By Piece
 
+These piece-by-piece grades are from the reveal, before we saw the uniforms on the field. The overall grade is our new one.
+
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.88em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Piece</th><th style="padding: 10px 12px; text-align: left;">Grade</th><th style="padding: 10px 12px; text-align: left;">Why</th></tr></thead>
@@ -72,12 +76,12 @@ Here is every piece, from Navy's uniform site (nswcuniform.com) and its posts.
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Pants</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B+</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Deep navy is the right call against a white top. The sea spray is a nice touch you will only see in photos.</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Details</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Gold stars on the locker tag, "The Only Easy Day Was Yesterday" inside the collar, the UDT patch, the Marine Corps emblem. Every piece has a reason.</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Story</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">The SEALs, the boat crews and the Frogmen they came from, told in a way that matches how those units carry themselves: no flash.</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Overall</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A-</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"></td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Overall</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"></td></tr>
 </tbody>
 </table>
 </div>
 
-**The take.** Navy's last few Army-Navy uniforms have been loud: the copper USS Constitution helmet in 2025, the Jolly Rogers color blocking in 2024. This one goes the other way. A white jersey, navy numbers, blue-on-blue camo you have to look for. That fits a community whose whole culture is not being seen, and it will look sharp on TV next to Army's all-green Ivy Soldier. The risk is the same thing in reverse: from the upper deck, it is a white jersey with navy pants, and most of the work lives in places only the players and the photographers will see.
+**Our take at the reveal.** Navy's last few Army-Navy uniforms have been loud: the copper USS Constitution helmet in 2025, the Jolly Rogers color blocking in 2024. This one goes the other way. A white jersey, navy numbers, blue-on-blue camo you have to look for. That fits a community whose whole culture is not being seen, and we expected it to look sharp on TV next to Army's all-green Ivy Soldier. The risk is the same thing in reverse: from the upper deck, it is a white jersey with navy pants, and most of the work lives in places only the players and the photographers will see.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NavyFB/status/2120909490492993848"></a></blockquote>
@@ -95,12 +99,12 @@ Here is every piece, from Navy's uniform site (nswcuniform.com) and its posts.
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Helmet</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Dark navy, hand-painted SEAL Trident, SWCC Warboat, Bone Frog on top</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Green, white IV with ivy leaves, Steadfast and Loyal</td></tr>
 <tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Signature detail</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">BUD/S-style numbers; "The Only Easy Day Was Yesterday" inside the collar</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ivy wrapped around the Athena shield; 9/11 decal</td></tr>
 <tr><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Maker</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Under Armour</td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Nike</td></tr>
-<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Our grade</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A-</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B</strong></td></tr>
+<tr style="background: #f7f8fa;"><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800; white-space: nowrap;"><strong>Our grade</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>B</strong></td><td style="padding: 9px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;"><strong>A-</strong></td></tr>
 </tbody>
 </table>
 </div>
 
-Navy wins the uniform game this year. Army's details are just as thoughtful, but a white-on-navy uniform will read clearly on a December broadcast, and an all-olive one may not. Our full breakdown of Army's set is in [Army's Ivy Soldier uniform, graded](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
+Army has the better uniform this year, an A- to Navy's B. At the reveal we had Navy ahead, because we expected the white-on-navy uniform to read more clearly on a December broadcast than the all-olive one. On the field, Army's looked great. Our full breakdown of Army's set is in [Army's Ivy Soldier uniform, graded](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
 
 ## How It Fits Navy's Recent Army-Navy Uniforms
 
@@ -152,11 +156,11 @@ Under Armour, Navy's outfitter since 2014. Army's uniform is made by Nike.
 
 **What grade did ColorWay Sports give Navy's Army-Navy uniform?**
 
-An A- overall. The helmet, the details and the story get an A. The tonal camo may vanish on TV, and from far away it is a plain white and navy uniform.
+A B overall, down from an A- at the reveal, after we saw both uniforms on the field. At the reveal we gave the helmet, the details and the story an A.
 
 **Which is better, Navy's or Army's 2026 Army-Navy uniform?**
 
-We have Navy ahead: an A- for Navy's Naval Special Warfare set against a B for Army's Ivy Soldier.
+Army's. After seeing both on the field, we grade Army's Ivy Soldier an A- and Navy's Naval Special Warfare set a B. The matchup of the two gets an A-.
 
 **When and where is the 2026 Army-Navy Game?**
 

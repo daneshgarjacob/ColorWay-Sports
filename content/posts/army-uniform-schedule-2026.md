@@ -102,7 +102,7 @@ Everything else about this season comes down to pants. Black jersey with gold pa
 
 ## What Army Wears Against Navy, and What We Know About 2026
 
-**Update, November 11: it's the Ivy Soldier.** Army and Nike revealed the 2026 uniform on November 8: an ivy-green camouflage set honoring the **4th Infantry Division**, with a green helmet carrying a white IV, STEADFAST and LOYAL on the shell, a lime facemask, an ivy-wrapped Athena shield and a September 11 decal for the 25th anniversary. We broke down every detail and graded it a B: [Army's Ivy Soldier Army-Navy uniform, graded](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded). Navy has not revealed its uniform yet. Before the reveal, Army's unveiling usually landed in mid-November; last year it came on November 13.
+**Update, November 11: it's the Ivy Soldier.** Army and Nike revealed the 2026 uniform on November 8: an ivy-green camouflage set honoring the **4th Infantry Division**, with a green helmet carrying a white IV, STEADFAST and LOYAL on the shell, a lime facemask, an ivy-wrapped Athena shield and a September 11 decal for the 25th anniversary. We broke down every detail and graded it a B at the reveal; after seeing it on the field on December 12, we grade it an A-: [Army's Ivy Soldier Army-Navy uniform, graded](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded). Navy has not revealed its uniform yet. Before the reveal, Army's unveiling usually landed in mid-November; last year it came on November 13.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/USArmy/status/1988924805089800578"></a></blockquote>
@@ -116,7 +116,7 @@ The 2025 uniform was the largest swing yet. Army and Nike marked 250 years of Ar
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ArmyWP_Football/status/1989016203541565668"></a></blockquote>
 </div>
 
-Navy lost none of that arms race, which is why the reveals have become events of their own. Navy answered the Ivy Soldier on November 12 with a white Naval Special Warfare uniform honoring the Navy SEALs, with a Bone Frog on the helmet. We graded it an A-, ahead of Army's B: [Navy's uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
+Navy lost none of that arms race, which is why the reveals have become events of their own. Navy answered the Ivy Soldier on November 12 with a white Naval Special Warfare uniform honoring the Navy SEALs, with a Bone Frog on the helmet. After seeing both on the field, we grade it a B, behind Army's A-: [Navy's uniform, graded](/stories/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded).
 
 ## The Bottom Line
 
@@ -134,7 +134,7 @@ A black home jersey with gold numerals and a gold ARMY wordmark, a white road je
 
 **Does Army have a new alternate uniform in 2026?**
 
-Yes, for one game. The alternate Army wears every season is the Army-Navy Game uniform, a one-off Nike build that changes every December. The 2026 version is the green Ivy Soldier set for the 4th Infantry Division, revealed November 8. [Every detail and our B grade](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
+Yes, for one game. The alternate Army wears every season is the Army-Navy Game uniform, a one-off Nike build that changes every December. The 2026 version is the green Ivy Soldier set for the 4th Infantry Division, revealed November 8. [Every detail and our A- grade](/stories/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded).
 
 **What is Army wearing for the Army-Navy Game in 2026?**
 
