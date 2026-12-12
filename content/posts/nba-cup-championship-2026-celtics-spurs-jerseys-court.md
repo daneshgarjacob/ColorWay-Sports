@@ -19,7 +19,7 @@ league: "nba"
 teams: ["boston-celtics", "san-antonio-spurs"]
 ---
 
-**Final: Celtics 94, Spurs 84. Boston won its first NBA Cup in its black Statement Edition jersey, and San Antonio wore its silver Statement Edition.** Both jerseys carried a gold NBA Cup badge at the back of the neck. Attendance at Hinkle Fieldhouse was 9,223.
+**Final: Celtics 94, Spurs 84. Boston won its first NBA Cup in its black Statement Edition jersey, and San Antonio wore its silver Statement Edition.** Both jerseys carried a gold NBA Cup badge at the back of the neck. Jayson Tatum was named the Cup's Most Valuable Player after 14 points, 18 rebounds and seven assists in the final. Attendance at Hinkle Fieldhouse was 9,223.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2131584828940464264"></a></blockquote>

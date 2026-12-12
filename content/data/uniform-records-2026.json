@@ -3913,7 +3913,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/raiders-white-road.jpg",
      "w": 4,
-     "l": 3,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -3934,16 +3934,6 @@
        "teamScore": 35,
        "oppScore": 27,
        "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      },
-      {
-       "week": 5,
-       "date": "2026-10-11",
-       "opponent": "New England Patriots",
-       "home": false,
-       "teamScore": 17,
-       "oppScore": 45,
-       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       },
       {
@@ -4052,6 +4042,35 @@
        "home": true,
        "teamScore": 13,
        "oppScore": 21,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "alternate-white-silver-silver",
+     "helmet": "Silver",
+     "jersey": "White",
+     "jerseyName": "Alternate White",
+     "jerseyKey": "raiders-white-alternate",
+     "pants": "Silver",
+     "hexes": [
+      "#A5ACAF",
+      "#FFFFFF",
+      "#A5ACAF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/raiders-white-alternate.jpg",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 5,
+       "date": "2026-10-11",
+       "opponent": "New England Patriots",
+       "home": false,
+       "teamScore": 17,
+       "oppScore": 45,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
