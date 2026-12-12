@@ -3,7 +3,7 @@ topViewsRank: 10
 title: "Jets Uniform Schedule 2026: What The Jets Wear This Week"
 category: NFL
 date: "2026-08-10"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-11"
 excerpt: "The Jets uniform this week and every 2026 game: the all-white White Out, the Classic throwback and the Gotham City Rivalries jersey."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 60%, #1f7a55 130%)"
 coverImage: "/images/posts/jets-uniform-schedule-2026/cover.jpg"
@@ -15,25 +15,27 @@ league: nfl
 teams: ["new-york-jets"]
 ---
 
-The Jets have confirmed three uniform games for 2026, and the first one is the most interesting thing they have done with their look in years. A brand-new all-white helmet comes out of the box in Week 2 for a full White Out against Green Bay. The Classic uniform gets a October date against Miami. And the Gotham City Football Rivalries jersey returns to close the home schedule against New England. Here is the full New York Jets 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the green home set and the white road set.
+The Jets have confirmed three uniform games for 2026, and the first one is the most interesting thing they have done with their look in years. A brand-new all-white helmet came out of the box in Week 2 for a full White Out against Green Bay. The Classic uniform got an October date against Miami. And the Gotham City Football Rivalries jersey returns to close the home schedule against New England. Here is the full New York Jets 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the green home set and the white road set.
+
+**Update, December 11: what the Jets are wearing in Week 14.** New York hosts the **Denver Broncos on Sunday, December 13, at 1:00 p.m. ET on CBS**, coming off its Week 13 bye. The Jets named uniforms for only three home games and this is not one of them, so we expect **Gotham Green with the green helmet**. Denver's published schedule has the Broncos in Summit White with the navy helmet. Week 15 is at the **Arizona Cardinals on Sunday, December 20, at 4:05 p.m. ET on FOX**, where we expect green on the road, since the Cardinals' published schedule has them in white at home. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, November 30: what the Jets wore in Week 12.** New York won at the **Miami Dolphins on Sunday, November 29**, **Jets 23, Dolphins 12**, in the **green helmet, green jersey and green pants** from the team's [Week 12 Threads post](https://x.com/nyjets/status/2126323230499578233) on November 27, "green on green Sunday." Miami wore the white helmet, white jersey and aqua pants, which is why the Jets were in color on the road. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Update, November 18:** New York confirmed its Week 11 look at the Los Angeles Chargers on Sunday, November 22 (4:05 p.m. ET, FOX): "White on Green" again, the **green helmet, white jersey and green pants**, the same combination it wore at Kansas City in Week 9. The team posted it with the caption "west coast threads." The Chargers confirmed powder blue over powder blue pants with white socks on November 19 ("powder on powder"), our least favorite Chargers combination; we give the matchup a provisional **B-**. Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
+**Update, November 18:** New York confirmed its Week 11 look at the Los Angeles Chargers on Sunday, November 22 (4:05 p.m. ET, FOX): "White on Green" again, the **green helmet, white jersey and green pants**, the same combination it wore at Kansas City in Week 9. The team posted it with the caption "west coast threads." The Chargers confirmed powder blue over powder blue pants with white socks on November 19 ("powder on powder"), our least favorite Chargers combination; we give the matchup a provisional **B-**. The Jets won 27-24. Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2123189639133512013"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Jets' Week 11 uniform combination: green helmet, white jersey, green pants, via @nyjets</p>
 
-**Update, November 5:** New York confirmed its Week 9 look at Kansas City on Sunday, November 8 (1:00 p.m. ET, CBS): "White on Green," the **green helmet, white jersey and green pants**, from the team's game-week uniform graphic.
+**Update, November 5:** New York confirmed its Week 9 look at Kansas City on Sunday, November 8 (1:00 p.m. ET, CBS): "White on Green," the **green helmet, white jersey and green pants**, from the team's game-week uniform graphic. Kansas City won 35-12.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2118068981160431827"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Jets' Week 9 uniform combination: green helmet, white jersey, green pants, via @nyjets</p>
 
-**Update, October 22: the Classic is all white.** Against Miami on Sunday, October 25 (1:00 p.m. ET, CBS), the Jets wear the Classic with the **white helmet, white jersey and white pants**, and the team's rendering shows a throwback field to match. Everything we know about the uniform and the field is in [our Jets Classic and throwback field story](/stories/jets-classic-throwback-uniform-field-week-7-2026). Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
+**Update, October 22: the Classic is all white.** Against Miami on Sunday, October 25, the Jets wore the Classic with the **white helmet, white jersey and white pants**, and the team's rendering showed a throwback field to match. Miami won 28-25. Everything we know about the uniform and the field is in [our Jets Classic and throwback field story](/stories/jets-classic-throwback-uniform-field-week-7-2026). Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2113254505445761199"></a></blockquote>
@@ -128,15 +130,15 @@ How does every one of these jerseys stack up? See our [Jets jerseys 2026 ranking
 
 **What jersey are the Jets wearing today?**
 
-Week 12 at Miami, November 29, worn: the green helmet, green jersey and green pants, as the team announced on November 27 and as its game photos show. The Dolphins wore the white helmet, white jersey and aqua pants. Final: Jets 23, Dolphins 12. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. This answer updates every week. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay is the White Out, Week 7 against Miami is the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo is the black alternate, and the Jets wear green on the road at Miami in Week 12 and Arizona in Week 15.
+Week 14 against Denver at home on Sunday, December 13, at 1:00 p.m. ET on CBS, where we expect Gotham Green with the green helmet; the Broncos are scheduled in Summit White. Week 15 is at Arizona on Sunday, December 20, at 4:05 p.m. ET on FOX. Last time out, before the Week 13 bye, Week 12 at Miami on November 29, worn: the green helmet, green jersey and green pants, as the team announced on November 27 and as its game photos show. The Dolphins wore the white helmet, white jersey and aqua pants. Final: Jets 23, Dolphins 12. We grade the matchup a B. This answer updates every week. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay was the White Out, Week 7 against Miami was the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo was the black alternate, and the Jets wore green on the road at Miami in Week 12 and we expect green again at Arizona in Week 15.
 
 **What jerseys are the Jets wearing this week?**
 
-Week 12 at Miami, November 29, worn: the green helmet, green jersey and green pants, as the team announced on November 27 and as its game photos show. The Dolphins wore the white helmet, white jersey and aqua pants. Final: Jets 23, Dolphins 12. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay is the White Out, Week 7 against Miami is the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo is the black alternate, and the Jets wear green on the road at Miami in Week 12 and Arizona in Week 15.
+Week 14 against Denver at home on Sunday, December 13, at 1:00 p.m. ET on CBS, where we expect Gotham Green with the green helmet; the Broncos are scheduled in Summit White. Week 15 is at Arizona on Sunday, December 20, at 4:05 p.m. ET on FOX. Last time out, before the Week 13 bye, Week 12 at Miami on November 29, worn: the green helmet, green jersey and green pants, as the team announced on November 27 and as its game photos show. The Dolphins wore the white helmet, white jersey and aqua pants. Final: Jets 23, Dolphins 12. We grade the matchup a B. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay was the White Out, Week 7 against Miami was the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo was the black alternate, and the Jets wore green on the road at Miami in Week 12 and we expect green again at Arizona in Week 15.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2115443769134678515"></a></blockquote>
 
-Week 7 against Miami, October 25, worn: the Classic set, white helmet, white jersey and white pants with green trim. The Dolphins wore aqua over white pants, and Miami won 28-25. We grade the matchup an A-. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay is the White Out, Week 7 against Miami is the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo is the black alternate, and the Jets wear green on the road at Miami in Week 12 and Arizona in Week 15.
+Week 7 against Miami, October 25, worn: the Classic set, white helmet, white jersey and white pants with green trim. The Dolphins wore aqua over white pants, and Miami won 28-25. We grade the matchup an A-. For the rest of the season: Gotham green at home and white on the road, with three confirmed exceptions, all at MetLife. Week 2 against Green Bay was the White Out, Week 7 against Miami was the Classic set, and Week 16 against New England is the Gotham City Rivalries jersey. Week 10 against Buffalo was the black alternate, and the Jets wore green on the road at Miami in Week 12 and we expect green again at Arizona in Week 15.
 
 **What uniform did the Jets wear last week?**
 
@@ -144,7 +146,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Jets wearing next week?**
 
-Week 12 at Miami, Sunday, November 29, in the green helmet, green jersey and green pants, confirmed by the Jets on November 27, since the Dolphins wear white at home. Week 11 at the Chargers was White on Green, the green helmet, white jersey and green pants, in a 27-24 win. After that, Gotham green at home and white away, unless the week is one of the three confirmed alternate dates above, the black alternate against Buffalo in Week 10, or a green road game at Miami in Week 12 or Arizona in Week 15.
+Week 15 at Arizona on Sunday, December 20, at 4:05 p.m. ET on FOX, where we expect green on the road, since the Cardinals' published schedule has them in white at home. Before that, Week 14 against Denver at home on Sunday, December 13, where we expect Gotham Green. In Week 12 the Jets won 23-12 at Miami in the green helmet, green jersey and green pants they posted on November 27. After that, Gotham green at home and white away, except the Gotham City Rivalries jersey against New England in Week 16.
 
 **What jerseys do the Jets have in 2026?**
 

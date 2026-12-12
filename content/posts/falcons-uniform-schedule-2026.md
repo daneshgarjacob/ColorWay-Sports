@@ -2,7 +2,7 @@
 title: "Falcons Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Falcons uniform this week and every 2026 game: the 1966 throwback (red helmet, black jersey) in Week 7 vs. the 49ers and Week 13 vs. the Lions."
 gradient: "linear-gradient(135deg, #A71930 0%, #6b0f1e 55%, #000000 130%)"
 coverImage: "/images/posts/falcons-uniform-schedule-2026/cover.jpg"
@@ -16,11 +16,11 @@ teams: ["atlanta-falcons"]
 
 **Final, December 6:** Week 13 against Detroit, December 6, worn: the 1966 throwback, the red helmet, black jersey and white pants, as the team's "Battle in the 404" graphic showed and as ESPN's game photos confirm. The Lions wore the silver helmet, white jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 at Cleveland on Sunday, December 13, at 1:00 p.m. ET on CBS.
 
-**Atlanta published its full 2026 jersey schedule on September 10, and every week below is the team's own assignment. Week 8 at Tampa Bay, which that graphic listed as white, is now confirmed in red by the team's game-week post.** Atlanta unveiled a new uniform set on April 2, 2026, and the headline change is that **red is the primary home jersey again**. That single decision reshapes what the Falcons look like this season, and the other alternate now has its dates: the **1966 throwback**, the red helmet with the black jersey and white pants, comes out twice, **Week 7 against the 49ers on Sunday, October 25** and **Week 13 against the Lions on Sunday, December 6**, both at Mercedes-Benz Stadium. Here is the full Atlanta Falcons 2026 uniform schedule, week by week.
+**Atlanta published its full 2026 jersey schedule on September 10, and every week below is the team's own assignment. Week 8 at Tampa Bay, which that graphic listed as white, is now confirmed in red by the team's game-week post.** Atlanta unveiled a new uniform set on April 2, 2026, and the headline change is that **red is the primary home jersey again**. That single decision reshapes what the Falcons look like this season, and the other alternate now has its dates: the **1966 throwback**, the red helmet with the black jersey and white pants, came out twice, **Week 7 against the 49ers on Sunday, October 25** and **Week 13 against the Lions on Sunday, December 6**, both at Mercedes-Benz Stadium. Here is the full Atlanta Falcons 2026 uniform schedule, week by week.
 
 **Update, November 30: what the Falcons wore in Week 12.** Atlanta lost at the **Minnesota Vikings on Sunday, November 29**, **Vikings 28, Falcons 14**, in the **black helmet, white jersey and white pants** from the team's ["Suited for the road" photo](https://x.com/AtlantaFalcons/status/2125696030914040240) on November 25. The Vikings wore the purple helmet, purple jersey and purple pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Week 13, confirmed December 3:** the Falcons host the Lions on Sunday, December 6, in the **1966 throwback**: the **red helmet, black jersey and white pants with tri-color socks**, the second and last date on the schedule Atlanta published September 10. The team's ["Battle in the 404" game-week graphic](https://x.com/AtlantaFalcons/status/2128512081649336617) on December 3 shows it. Detroit is confirmed in the silver helmet and white jersey, from the Lions' [Gameday Threads graphic](https://x.com/Lions/status/2129387606240579604) on December 5. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 3:** the Falcons hosted the Lions on Sunday, December 6, in the **1966 throwback**: the **red helmet, black jersey and white pants with tri-color socks**, the second and last date on the schedule Atlanta published September 10. The team's ["Battle in the 404" game-week graphic](https://x.com/AtlantaFalcons/status/2128512081649336617) on December 3 showed it. Detroit was confirmed in the silver helmet and white jersey, from the Lions' [Gameday Threads graphic](https://x.com/Lions/status/2129387606240579604) on December 5. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Atlanta Falcons jersey ranked](/stories/falcons-jerseys-2026-ranked), worst to best.
 
@@ -59,7 +59,7 @@ Nine home games including Madrid, eight on the road, and a Week 11 bye.
 
 **Every game on that grid is a confirmed uniform assignment.** Atlanta released the full jersey schedule on September 10, split into three graphics for red, white and throwback. The rotation is red at home, white on the road, the 1966 throwback in Weeks 7 and 13, and two road games in red: Week 4 in New Orleans and Week 8 in Tampa Bay, where the home team wears white.
 
-**Week 8 combination, announced:** at Tampa Bay, Sunday, November 1, 1:00 p.m. ET on FOX: **black helmet, red jersey, white pants** and red socks, from the team's game-week uniform post on October 30. The September 10 graphic had listed white for this trip, so this is a change from the published schedule. Tampa Bay has not posted its look yet, and we expect the Buccaneers in white at home.
+**Week 8 combination, announced:** at Tampa Bay, Sunday, November 1, 1:00 p.m. ET on FOX: **black helmet, red jersey, white pants** and red socks, from the team's game-week uniform post on October 30. The September 10 graphic had listed white for this trip, so this is a change from the published schedule. The Buccaneers wore the pewter helmet, white jersey and pewter pants at home and won 16-0.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AtlantaFalcons/status/2116232115713093644"></a></blockquote>

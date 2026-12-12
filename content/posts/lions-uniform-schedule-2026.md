@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -19,9 +19,9 @@ Honolulu blue and silver is one of the best color combos in sports, and the Lion
 
 **Update, December 6: what the Lions wore in Week 13.** Detroit won **20-12 at the Atlanta Falcons** in **the silver helmet, white jersey and white pants**, as the team's Gameday Threads graphic showed and as ESPN's game photos confirm. The Falcons wore the 1966 throwback, the red helmet, black jersey and white pants. Next up is Week 14 against Tennessee at home on Sunday, December 13, at 1:00 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
-**Update, November 26 (Thanksgiving): Bears 39, Lions 35.** Detroit wore **Honolulu blue with silver pants and the silver helmet**, not the 1934 throwback, as the team posted that morning in its ["Thanksgiving Threads" post](https://x.com/Lions/status/2125953219213824130) and as ESPN's game photos confirm. Chicago wore the navy helmet, white jersey and navy pants and won on a touchdown with 3 seconds left. The Lions added a black **"MFF" decal** on the back of the helmet for owner Martha Firestone Ford, who died this week, [per the team](https://x.com/Lions/status/2125992981895495707), and say a jersey patch for her debuts at Atlanta on December 6. Every detail: [what the Lions wore on Thanksgiving](/stories/lions-bears-thanksgiving-uniforms-2026).
+**Update, November 26 (Thanksgiving): Bears 39, Lions 35.** Detroit wore **Honolulu blue with silver pants and the silver helmet**, not the 1934 throwback, as the team posted that morning in its ["Thanksgiving Threads" post](https://x.com/Lions/status/2125953219213824130) and as ESPN's game photos confirm. Chicago wore the navy helmet, white jersey and navy pants and won on a touchdown with 3 seconds left. The Lions added a black **"MFF" decal** on the back of the helmet for owner Martha Firestone Ford, who died this week, [per the team](https://x.com/Lions/status/2125992981895495707), and said a jersey patch for her would debut at Atlanta on December 6. Every detail: [what the Lions wore on Thanksgiving](/stories/lions-bears-thanksgiving-uniforms-2026).
 
-**Week 13, confirmed December 5:** the Lions play at the Falcons on Sunday, December 6, in the **silver helmet and white jersey**, as the team's ["Gameday Threads" graphic](https://x.com/Lions/status/2129387606240579604) shows ("Dressed in white"). Atlanta wears its 1966 throwback: red helmet, black jersey and white pants. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 5:** the Lions played at the Falcons on Sunday, December 6, in the **silver helmet and white jersey**, as the team's ["Gameday Threads" graphic](https://x.com/Lions/status/2129387606240579604) showed ("Dressed in white"). Atlanta wore its 1966 throwback: red helmet, black jersey and white pants. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** the pants are in: the Lions' own photos from the Tampa Bay game show **black pants**, so Week 11 was the full black set, the **Honolulu blue helmet, black jersey and black pants**, as in Week 7 against Green Bay. The Buccaneers wore all white. **Final: Lions 31, Buccaneers 21.**
 
@@ -31,7 +31,7 @@ Honolulu blue and silver is one of the best color combos in sports, and the Lion
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Back in black," posted during Tampa Bay game week, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Update, October 22: Week 7 is confirmed.** The Lions wear the **black alternate** against Green Bay on Sunday, October 25 at 4:25 p.m. ET on FOX: **Honolulu blue helmet, black jersey, black pants**. Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
+**Update, October 22: Week 7 is confirmed.** The Lions wore the **black alternate** against Green Bay on Sunday, October 25: **Honolulu blue helmet, black jersey, black pants**, and won 20-17. Every Week 7 look is in our [NFL Week 7 uniform guide](/stories/nfl-week-7-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2113093733868789884"></a></blockquote>

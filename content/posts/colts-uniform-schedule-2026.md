@@ -2,7 +2,7 @@
 title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-11"
 excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -135,11 +135,11 @@ How does every one of these jerseys stack up? See our [Colts jerseys 2026 rankin
 
 **What jersey are the Colts wearing today?**
 
-Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. This answer updates every week. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wear royal blue on the road.
+Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up, after the Week 13 bye, is Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white; all three Colts alternates are home games. Week 15 is at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What jerseys are the Colts wearing this week?**
 
-Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wear royal blue on the road.
+Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up, after the Week 13 bye, is Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white; all three Colts alternates are home games. Week 15 is at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What uniform did the Colts wear last week?**
 
@@ -147,7 +147,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Colts wearing next week?**
 
-The standard royal blue at home or white on the road, unless the week is one of the three alternate dates above. The two exceptions on the road are Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wears royal blue.
+Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white, then Week 15 at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS, also expected in white. After that, Indiana Nights at home against Cincinnati in Week 16. The two road exceptions this season were Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wore royal blue.
 
 **What jerseys do the Colts have in 2026?**
 

@@ -3,7 +3,7 @@ title: "Raiders Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Raiders uniform this week and every 2026 game: black at home, white on the road and the classic white throwback at New England."
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-11"
 gradient: "linear-gradient(135deg, #101820 0%, #3a3a3a 55%, #A5ACAF 130%)"
 coverImage: "/images/posts/raiders-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,6 +15,8 @@ teams: ["las-vegas-raiders"]
 ---
 
 The Raiders published their 2026 home game themes and named a uniform for exactly none of them. That is not an oversight so much as a statement of philosophy: this is the least variable wardrobe in the NFL and the club likes it that way. Here is the full Las Vegas Raiders 2026 uniform schedule, week by week.
+
+**Update, December 11: what the Raiders are wearing in Week 14.** Las Vegas hosts the **Los Angeles Chargers on Sunday, December 13, at 4:05 p.m. ET on CBS**, coming off its Week 13 bye. The Raiders named no uniforms with their home themes, so we expect the home set, the **silver helmet, black jersey and silver pants**. The Chargers' September 1 schedule has them in the white helmet, white jersey and white pants. Week 15 is at home again against the **Denver Broncos on Sunday, December 20, at 4:25 p.m. ET on CBS**, where we expect black; Denver's published schedule has the Broncos in Summit White. The Raiders' last game was Week 12 at Cleveland on Sunday Night Football, November 29, a 16-13 win in the silver helmet, white jersey and silver pants, confirmed from ESPN's game photos. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 Want them graded instead? Here is [every Las Vegas Raiders jersey ranked](/stories/raiders-jerseys-2026-ranked), worst to best.
 
@@ -98,11 +100,11 @@ How does every one of these jerseys stack up? See our [Raiders jerseys 2026 rank
 
 **What jersey are the Raiders wearing today?**
 
-Week 12 at Cleveland on Sunday Night Football, November 29, worn: the silver helmet, white jersey and silver pants, confirmed from ESPN's game photos. The Browns wore the brown helmet with the orange center stripe, brown jersey and brown pants, their all-brown Alpha Dawg uniform, which they never announced ([why the Browns wore all brown](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026)). Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. This answer updates every week. For the rest of the season: Black if Las Vegas is at Allegiant Stadium, white if they are on the road. The one exception is Week 5 at New England, where the Raiders wear the classic white throwback.
+Week 14 against the Chargers at home on Sunday, December 13, at 4:05 p.m. ET on CBS, where we expect the silver helmet, black jersey and silver pants; the Chargers are scheduled in all white. Week 15 is at home against Denver on Sunday, December 20, at 4:25 p.m. ET on CBS. Last time out, before the Week 13 bye, Week 12 at Cleveland on Sunday Night Football, November 29, worn: the silver helmet, white jersey and silver pants, confirmed from ESPN's game photos. The Browns wore the brown helmet with the orange center stripe, brown jersey and brown pants, their all-brown Alpha Dawg uniform, which they never announced ([why the Browns wore all brown](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026)). Final: Raiders 16, Browns 13. We grade the matchup a B. This answer updates every week. For the rest of the season: Black if Las Vegas is at Allegiant Stadium, white if they are on the road. In Week 5 at New England on October 11, the date we had for the classic white throwback, our tracker logged the Raiders in their classic road look, the silver helmet, white jersey and silver pants, in a 45-17 loss to the Patriots in their red Pat Patriot throwback.
 
 **What jerseys are the Raiders wearing this week?**
 
-Week 12 at Cleveland on Sunday Night Football, November 29, worn: the silver helmet, white jersey and silver pants, confirmed from ESPN's game photos. The Browns wore the brown helmet with the orange center stripe, brown jersey and brown pants. Final: Raiders 16, Browns 13. We grade the matchup a B. Next up is Week 14, after the Week 13 bye. For the rest of the season: Black if Las Vegas is at Allegiant Stadium, white if they are on the road. The one exception is Week 5 at New England, where the Raiders wear the classic white throwback.
+Week 14 against the Chargers at home on Sunday, December 13, at 4:05 p.m. ET on CBS, where we expect the silver helmet, black jersey and silver pants; the Chargers are scheduled in all white. Week 15 is at home against Denver on Sunday, December 20, at 4:25 p.m. ET on CBS. Last time out, before the Week 13 bye, Week 12 at Cleveland on Sunday Night Football, November 29, worn: the silver helmet, white jersey and silver pants, confirmed from ESPN's game photos. The Browns wore the brown helmet with the orange center stripe, brown jersey and brown pants. Final: Raiders 16, Browns 13. We grade the matchup a B. For the rest of the season: Black if Las Vegas is at Allegiant Stadium, white if they are on the road. In Week 5 at New England on October 11, the date we had for the classic white throwback, our tracker logged the Raiders in their classic road look, the silver helmet, white jersey and silver pants, in a 45-17 loss to the Patriots in their red Pat Patriot throwback.
 
 **What uniform did the Raiders wear last week?**
 

@@ -2,7 +2,7 @@
 title: "Saints Uniform Schedule 2026: What The Saints Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Saints uniform this week and every 2026 game: the gold jersey once under the black helmet, white at home twice and the white helmet three times."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -20,7 +20,7 @@ The Saints published their full 2026 uniform schedule on September 7, and the pl
 
 **Update, November 30: what the Saints wore in Week 12.** New Orleans lost at the **Cincinnati Bengals on Sunday, November 29**, **Bengals 19, Saints 9**, in the all-white alternate from the team's [Week 12 uniform post](https://x.com/Saints/status/2126088666284245258) on November 26: **white helmet, white jersey with gold numbers and white pants**, the second of its three dates after Week 6 at the Giants. The Bengals wore the striped orange helmet, black jersey and orange pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Week 13, confirmed December 3:** the Saints host the Packers on Sunday, December 6, in the **gold helmet, black jersey and black pants**, from the team's [Week 13 game graphic](https://x.com/Saints/status/2128610240929161297) on December 3. Green Bay wears the gold helmet, white jersey and gold pants. We grade the Saints' look a D+, the same grade the black jersey has in our ranking, the Packers' look an A- and the matchup a B. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 3:** the Saints hosted the Packers on Sunday, December 6, in the **gold helmet, black jersey and black pants**, from the team's [Week 13 game graphic](https://x.com/Saints/status/2128610240929161297) on December 3. Green Bay wore the gold helmet, white jersey and gold pants. We grade the Saints' look a D+, the same grade the black jersey has in our ranking, the Packers' look an A- and the matchup a B. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 22:** Week 11 at Chicago was the standard road set, confirmed from the Saints' own photos from the game: **gold helmet, white jersey and white pants**. The Bears wore navy over white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
@@ -153,7 +153,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **Are the Saints the home team in Paris?**
 
-Yes. New Orleans is the designated home team for the Week 7 game against Pittsburgh at the Stade de France on October 25, so the Saints wear black and the Steelers wear white.
+Yes. New Orleans is the designated home team for the Week 7 game against Pittsburgh at the Stade de France on October 25, so the Saints wore black and the Steelers wore white. Pittsburgh won 16-10.
 
 **What jerseys do the Saints have in 2026?**
 

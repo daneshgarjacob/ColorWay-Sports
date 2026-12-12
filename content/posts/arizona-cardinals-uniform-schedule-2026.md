@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["arizona-cardinals"]
 ---
 
-Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey comes out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
+Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey came out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
 
 **Update, December 6: what the Cardinals wore in Week 13.** Arizona beat the **Philadelphia Eagles 39-38** in **the white helmet, Cardinal Red jersey and red pants**, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Next up is the Week 14 bye, then Week 15 against the Jets at home on Sunday, December 20, at 4:05 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 

@@ -3,7 +3,7 @@ topViewsRank: 1
 title: "Bears Uniform Schedule 2026: What The Bears Wear This Week"
 category: NFL
 date: "2026-08-12"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Bears uniform this week and every 2026 game: the 1936 Classic throwback and the navy and orange Rivalries uniform on Christmas Day vs. Green Bay."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
@@ -21,7 +21,7 @@ The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it
 
 **Update, November 22:** Week 11 against New Orleans was the standard home set, confirmed from the Bears' own photos from the game: **navy helmet, navy jersey and white pants**. The Saints wore the gold helmet, white jersey and white pants. **Final: Bears 21, Saints 13.** Every Week 11 look is in our [NFL Week 11 uniform guide](/stories/nfl-week-11-uniforms-2026).
 
-**Week 13, December 3 update:** the Bears host the Jaguars on Sunday, December 6, in the **1936 Classic throwback in white**, the game we had projected for it, now confirmed. On December 2 the Bears posted ["Bringing back the classics"](https://x.com/ChicagoBears/status/2128163127762325740) with four photos of it (navy helmet with three orange stripes, white jersey with navy and orange sleeve stripes, navy pants, striped socks), and on December 3 the Jaguars posted [their Week 13 uniform combination](https://x.com/Jaguars/status/2128591458341143038) for the game, the black helmet, teal jersey and teal pants, which puts Chicago in white. It is the Classic's first game since November 24, 2024, against Minnesota. We grade the Bears' look an A-, a really nice jersey, and the matchup a B-, because the Jaguars' jersey brings it down. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, December 3 update:** the Bears hosted the Jaguars on Sunday, December 6, in the **1936 Classic throwback in white**, the game we had projected for it, now confirmed. On December 2 the Bears posted ["Bringing back the classics"](https://x.com/ChicagoBears/status/2128163127762325740) with four photos of it (navy helmet with three orange stripes, white jersey with navy and orange sleeve stripes, navy pants, striped socks), and on December 3 the Jaguars posted [their Week 13 uniform combination](https://x.com/Jaguars/status/2128591458341143038) for the game, the black helmet, teal jersey and teal pants, which put Chicago in white. It was the Classic's first game since November 24, 2024, against Minnesota. We grade the Bears' look an A-, a really nice jersey, and the matchup a B-, because the Jaguars' jersey brings it down. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Chicago Bears jersey ranked](/stories/bears-jerseys-2026-ranked), worst to best.
 

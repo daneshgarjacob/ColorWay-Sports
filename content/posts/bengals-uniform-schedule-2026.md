@@ -3,7 +3,7 @@ topViewsRank: 2
 title: "Bengals Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-11"
 excerpt: "The Bengals uniform this week and every 2026 game: what Cincinnati wore, each result, its record by uniform, White Bengal Stripe night on New Year's Eve."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg"
@@ -20,9 +20,9 @@ teams: ["cincinnati-bengals"]
 
 **Final, December 6:** Week 13 at Cleveland, December 6, worn: the striped orange helmet, white jersey and black pants, as the team announced on December 1 and as ESPN's game photos show. The Browns wore the orange helmet, brown jersey and orange pants. Final: Browns 27, Bengals 10. We grade the matchup a B. Next up is Week 14 against Kansas City at home on Sunday, December 13, at 1:00 p.m. ET on FOX.
 
-**Week 13:** the Bengals play at the Browns on Sunday, December 6, in the **striped orange helmet, white jersey, black pants with orange stripes and white socks**, as they posted on December 1 ("Battle of Ohio threads"). Per the team, they are 7-7 in that combination since the 2021 redesign. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13:** the Bengals played at the Browns on Sunday, December 6, in the **striped orange helmet, white jersey, black pants with orange stripes and white socks**, as they posted on December 1 ("Battle of Ohio threads"). Per the team, they were 7-7 in that combination since the 2021 redesign going in. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
-**The Bengals wore the striped orange helmet, black jersey and orange pants against the New Orleans Saints on Sunday, November 29** (Paycor Stadium), as Cincinnati posted in its ["Week 12 Uni Combo"](https://x.com/Bengals/status/2125303475928183163) on November 24, captioned "Stripes set," and won 19-9. It was the first time this season the Bengals paired the black jersey with orange pants. The Saints wore all white, as announced: the white helmet, white jersey with gold numbers and white pants, from [New Orleans' Week 12 post](https://x.com/Saints/status/2126088666284245258) on November 26, so it was black and orange against white and gold. **Next: Week 13 at the Cleveland Browns, Sunday, December 6 at 1:00 p.m. ET on CBS.** The Bengals posted the combo on December 1 ("Battle of Ohio threads"): the striped orange helmet, **white jersey, black pants and white socks**. The week before, Week 11 at Washington on Monday night, the Bengals wore the orange helmet, white jersey and white pants and lost 22-20 on a walk-off field goal.
+**The Bengals wore the striped orange helmet, black jersey and orange pants against the New Orleans Saints on Sunday, November 29** (Paycor Stadium), as Cincinnati posted in its ["Week 12 Uni Combo"](https://x.com/Bengals/status/2125303475928183163) on November 24, captioned "Stripes set," and won 19-9. It was the first time this season the Bengals paired the black jersey with orange pants. The Saints wore all white, as announced: the white helmet, white jersey with gold numbers and white pants, from [New Orleans' Week 12 post](https://x.com/Saints/status/2126088666284245258) on November 26, so it was black and orange against white and gold. **Week 13 followed at the Cleveland Browns on Sunday, December 6.** The Bengals wore the combo they posted on December 1 ("Battle of Ohio threads"), the striped orange helmet, **white jersey, black pants and white socks**, and lost 27-10. The week before, Week 11 at Washington on Monday night, the Bengals wore the orange helmet, white jersey and white pants and lost 22-20 on a walk-off field goal.
 
 The Bengals do something almost nobody in the NFL does: they wear white at home, in primetime, on purpose. It's a fun look, but the orange is still their best jersey and they don't wear it enough. Every Bengals game is below, with what they wore and what's next.
 

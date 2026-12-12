@@ -3,7 +3,7 @@ topViewsRank: 12
 title: "Rams Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-07-24"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-11"
 excerpt: "The Rams uniform this week and every 2026 game: royal five times, white eight, plus Classic Sol, Fearsome White and Midnight Mode."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 coverImage: "/images/posts/rams-leaked-alternate-jerseys-2026/rams-five-uniforms-lineup.jpg"
@@ -18,16 +18,18 @@ homepageFeature: true
 
 The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every one of the 17 games has a jersey. The alternate dates were set in August: the gold **Classic Sol** twice, both in prime time, the royal-and-white **Fearsome White** once on the holiday slate, and the black **Midnight Mode** Rivalries jersey on Christmas Day at Seattle. The September 1 release filled in the other 13: primary royal five times, primary white eight times, and the white count includes one home game, Week 15 against Dallas, where the Rams are wearing white on purpose to make the Cowboys wear navy. Here is the full Rams 2026 uniform schedule, week by week, as the team announced it.
 
-**Update, November 30:** Los Angeles confirmed the gold **Classic Sol** throwback for Week 13 against Kansas City on Thursday, December 3 (8:15 p.m. ET, Prime Video), with a game-week video of players in the **gold jersey and the royal helmet with the yellow horns**, worn with white pants against the Giants in Week 2. It is the second and last Classic Sol date of 2026. [What both teams wear on Thursday night](/stories/chiefs-rams-thursday-night-football-uniforms-2026), and why [both Los Angeles teams wear gold in Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
+**Update, December 11: what the Rams are wearing in Week 14.** Los Angeles plays at the **San Francisco 49ers on Sunday, December 13, at 4:25 p.m. ET on FOX**, in **white with the royal helmet**, the jersey the team assigned to this game on its September 1 schedule. The 49ers wear their all-black Rivalries uniform, its one date on San Francisco's July schedule. Week 15 is at home against the **Dallas Cowboys on Sunday, December 20, at 4:25 p.m. ET on CBS**, also in white on the published schedule, which puts the Cowboys in navy. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 3:** Week 13 against Kansas City was the Classic Sol as announced, confirmed from ESPN's game photos: the **royal helmet with the yellow horns, gold jersey and white pants**. The Chiefs wore the red helmet, white jersey and red pants. **Final: Chiefs 17, Rams 10.** The Rams finish 1-1 in Classic Sol this season. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+
+**Update, November 30:** Los Angeles confirmed the gold **Classic Sol** throwback for Week 13 against Kansas City on Thursday, December 3, with a game-week video of players in the **gold jersey and the royal helmet with the yellow horns**, worn with white pants against the Giants in Week 2. It was the second and last Classic Sol date of 2026. [What both teams wore on Thursday night](/stories/chiefs-rams-thursday-night-football-uniforms-2026), and why [both Los Angeles teams wore gold in Week 13](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2127447576165453945"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rams' Classic Sol video for the Chiefs game, November 30, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
-**Update, November 5:** Los Angeles confirmed its Week 9 look at Washington on Sunday, November 8 (1:00 p.m. ET, FOX): the **royal helmet with the yellow horns, white jersey, royal pants** and royal socks, from the team's game-week uniform graphic.
+**Update, November 5:** Los Angeles confirmed its Week 9 look at Washington on Sunday, November 8 (1:00 p.m. ET, FOX): the **royal helmet with the yellow horns, white jersey, royal pants** and royal socks, from the team's game-week uniform graphic. The Rams won 20-13.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2118399481570099660"></a></blockquote>
@@ -150,11 +152,11 @@ How does every one of these jerseys stack up? See our [Rams jerseys 2026 ranking
 
 **What jersey are the Rams wearing today?**
 
-Week 13 against Kansas City, Thursday, December 3, worn: the gold Classic Sol throwback, the royal helmet with the yellow horns, gold jersey and white pants with stripes, as the team announced, confirmed from ESPN's game photos. The Chiefs wore the red helmet, white jersey and red pants and won 17-10 at SoFi Stadium. We grade the matchup a B+. Next up is Week 14 at San Francisco on Sunday, December 13, at 4:25 p.m. ET on FOX, in white. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
+Week 14 at San Francisco on Sunday, December 13, at 4:25 p.m. ET on FOX, in white with the royal helmet, as the team's September 1 schedule has it. The 49ers wear their all-black Rivalries uniform. Last time out, Week 13 against Kansas City, Thursday, December 3, worn: the gold Classic Sol throwback, the royal helmet with the yellow horns, gold jersey and white pants with stripes, as the team announced, confirmed from ESPN's game photos. The Chiefs wore the red helmet, white jersey and red pants and won 17-10 at SoFi Stadium. We grade the matchup a B+. Week 15 is at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, also in white. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
 
 **What jerseys are the Rams wearing this week?**
 
-Week 13 against Kansas City, Thursday, December 3, worn: the gold Classic Sol throwback, the royal helmet with the yellow horns, gold jersey and white pants with stripes, as the team announced, confirmed from ESPN's game photos. The Chiefs wore the red helmet, white jersey and red pants and won 17-10 at SoFi Stadium. We grade the matchup a B+. Next up is Week 14 at San Francisco on Sunday, December 13, at 4:25 p.m. ET on FOX, in white. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
+Week 14 at San Francisco on Sunday, December 13, at 4:25 p.m. ET on FOX, in white with the royal helmet, as the team's September 1 schedule has it. The 49ers wear their all-black Rivalries uniform. Last time out, Week 13 against Kansas City, Thursday, December 3, worn: the gold Classic Sol throwback, the royal helmet with the yellow horns, gold jersey and white pants with stripes, as the team announced, confirmed from ESPN's game photos. The Chiefs wore the red helmet, white jersey and red pants and won 17-10 at SoFi Stadium. We grade the matchup a B+. Week 15 is at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, also in white. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
 
 **What uniform did the Rams wear last week?**
 
@@ -162,7 +164,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Rams wearing next week?**
 
-Week 14 at San Francisco on Sunday, December 13, in white. The gold Classic Sol is done for 2026: the Rams wore it for the second and last time on December 3, a 17-10 loss to Kansas City, after a 28-6 win over the Giants in Week 2. After that, check the grid above; every game has a jersey. The one home game that is not royal or an alternate is Week 15 against Dallas, where the Rams wear white.
+Week 15 at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, in white, which puts the Cowboys in navy. Before that, Week 14 at San Francisco on Sunday, December 13, also in white. The gold Classic Sol is done for 2026: the Rams wore it for the second and last time on December 3, a 17-10 loss to Kansas City, after a 28-6 win over the Giants in Week 2. After that, check the grid above; every game has a jersey. The one home game that is not royal or an alternate is Week 15 against Dallas, where the Rams wear white.
 
 **What jerseys do the Rams have in 2026?**
 

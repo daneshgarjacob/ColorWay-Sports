@@ -2,7 +2,7 @@
 title: "Panthers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-11"
 excerpt: "The Panthers uniform this week and every 2026 game: black six times at home, Panther blue three and white on every road trip."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 coverImage: "/images/posts/panthers-uniform-schedule-2026/cover.jpg"
@@ -21,7 +21,7 @@ Carolina was the hardest team in the NFL to predict week to week, and now it is 
 
 **Update, November 30: what the Panthers wore on Monday night.** Carolina beat the **Tampa Bay Buccaneers 38-20 on Monday Night Football** in the **black helmet, white jersey and white pants**, the look in the team's [Game Threads graphic](https://x.com/Panthers/status/2126422955919868016) from November 27. Tampa Bay wore the pewter helmet, red jersey and pewter pants. Next is Week 13 at Minnesota on Sunday, December 6, in the silver helmet, white jersey and black pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
-**Week 13, confirmed December 4:** the Panthers play at the Vikings on Sunday, December 6, in the **silver helmet, white jersey, black pants and black socks**, the combination the team named in its [Fit Check Friday](https://www.panthers.com/news/fit-check-friday-week-13-minnesota-vikings). Carolina last wore it in Week 6, a 25-14 win over the Eagles. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Week 13, confirmed December 4:** the Panthers played at the Vikings on Sunday, December 6, in the **silver helmet, white jersey, black pants and black socks**, the combination the team named in its [Fit Check Friday](https://www.panthers.com/news/fit-check-friday-week-13-minnesota-vikings). Carolina last wore it in Week 6, a 25-14 win over the Eagles. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 Want them graded instead? Here is [every Carolina Panthers jersey ranked](/stories/panthers-jerseys-2026-ranked), worst to best.
 
