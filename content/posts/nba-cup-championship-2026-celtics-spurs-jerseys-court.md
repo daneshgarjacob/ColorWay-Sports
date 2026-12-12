@@ -39,6 +39,17 @@ The Celtics' game-day posts on Friday used their green and white jerseys, so her
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' black Statement jersey against the Bulls, October 30, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
 
+### The Cup Final Mark On The Jersey
+
+**Yes, the jerseys carry a special mark for the final.** The Celtics showed it in their locker room before the game: on the back of the neck, where the NBA logo normally sits, the logo is set inside a round black badge with a gold NBA Cup trophy shape across the top and a thin ring that is red on one side and blue on the other. It replaces the regular back-neck logo; it is not an extra patch on the chest. The same post shows Jayson Tatum's black Statement jersey hanging in his locker, with a green No. 0 outlined in white.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2131539424928575553"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Celtics' jersey for the Cup final, with the Cup badge at the back of the neck, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+The Spurs had not posted their game jersey when this was written, so we will add their look, and the front of both jerseys, from the game photos.
+
 Both teams got here in white. On Tuesday, December 8, the **Celtics won 111-97 at the Hawks** and the **Spurs won 109-91 at the Grizzlies**, both in their white Association Edition jerseys. They wore white in the quarterfinals too.
 
 **Update, December 10: the NBA has listed the jerseys for the final.** Its official uniform schedule, the league's LockerVision calls on NBA.com, now has an entry for Friday's game: **the Celtics in their black Statement Edition** and **the Spurs in their silver Statement Edition**. Boston is listed as the home team and San Antonio as the visitor. So after two rounds in white, both teams wear Statement for the title, the same jerseys each wore at home on its own painted Cup court in group play. Boston is **2-1** in black this season and San Antonio is **3-0** in silver.
