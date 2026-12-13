@@ -1831,36 +1831,36 @@
       "_editorNote": "Added by the Fri 12/11 scheduled morning run; NOT yet seen by Jake. Worn today per the NBA's official uniform schedule (cited in nba-cup-championship-2026-celtics-spurs-jerseys-court, update of Dec. 10). No colorwayGrade: the site has no letter grade for this jersey, so it is left out until Jake gives one. Why-line is a placeholder in our voice. Image is the product tile already on the site; Tweet is the Spurs' Dec. 11 game-day graphic (Stephon Castle, No. 5, in the silver SAN ANTONIO jersey), read through X's embed feed 12/11; a game-day graphic is not a uniform announcement, so status stays Announced. Alternative for Jake: the Celtics' black Statement in the same game (2-1 in black). Sat 12/12 morning run: story and why-line moved to past tense with the final (Celtics 94, Spurs 84)."
     },
     "2026-12-12": {
-      "team": "Navy Midshipmen",
-      "teamShort": "Navy",
+      "team": "Army Black Knights",
+      "teamShort": "Army",
       "league": "College Football",
       "season": "2026",
-      "edition": "Naval Special Warfare (127th Army-Navy Game)",
-      "jerseyName": "Naval Special Warfare Tribute (Navy Helmet, White Jersey, Navy Pants)",
-      "colorwayGrade": "B",
-      "image": "/images/posts/navy-army-navy-2026-uniform-navy-seals-naval-special-warfare-graded/cover.jpg",
-      "imageAlt": "Navy's 2026 Army-Navy uniform from the team's reveal: a dark navy helmet, a white NAVY 26 jersey with tonal blue camouflage on the shoulders and sleeves, and navy pants with the SEAL Trident, in front of an American flag on a beach",
-      "imagePosition": "center 25%",
+      "edition": "Ivy Soldier (127th Army-Navy Game)",
+      "jerseyName": "Ivy Soldier (Green Helmet, Olive Camo Jersey, Olive Camo Pants)",
+      "colorwayGrade": "A-",
+      "image": "/images/posts/army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded/cover.jpg",
+      "imageAlt": "Army's 2026 Army-Navy uniform from the team's reveal: the Ivy Soldier, an ivy-green camouflage jersey and pants with a green helmet for the 4th Infantry Division",
+      "imagePosition": "center 30%",
       "credit": {
-        "text": "Navy Athletics",
-        "url": "https://x.com/NavyAthletics/status/2120913432878723117",
+        "text": "Army Football",
+        "url": "https://x.com/ArmyWP_Football/status/2119877357557145811",
         "license": "via the team"
       },
       "tweet": {
-        "url": "https://x.com/NavyAthletics/status/2120913432878723117",
-        "label": "\"On Time. On Target. Never Quit.\" The reveal, from Navy Athletics"
+        "url": "https://x.com/ArmyWP_Football/status/2119877357557145811",
+        "label": "The Ivy Soldier, from Army Football"
       },
       "worn": {
         "date": "2026-12-12",
-        "matchup": "vs. Army, 3 p.m. ET on CBS (127th Army-Navy Game, MetLife Stadium, East Rutherford, New Jersey)",
-        "status": "Announced",
-        "note": "Navy revealed this uniform on November 12 for today's game. We will confirm it from the broadcast and the teams' photos after kickoff."
+        "matchup": "vs. Navy (127th Army-Navy Game, MetLife Stadium, East Rutherford, New Jersey)",
+        "status": "Confirmed",
+        "note": "Final: Army 27, Navy 24."
       },
-      "why": "It is the most restrained Army-Navy uniform Navy has worn in years, and the restraint is the point.",
+      "why": "We liked it at the reveal and loved it on the field. The green Ivy Soldier is our pick of the two Army-Navy uniforms.",
       "whyPlaceholder": true,
-      "story": "Navy wears its Naval Special Warfare uniform against Army today in the 127th Army-Navy Game at MetLife Stadium, 3 p.m. Eastern on CBS. Made by Under Armour, it honors the Navy SEALs, the SWCC boat crews and the Frogmen of World War II: a white jersey with deep navy numbers and tonal blue camouflage on the shoulders, deep navy pants, and a hand-painted navy helmet carrying the SEAL Trident and a Bone Frog on top. Navy Athletics revealed it on November 12. Army answers in the Ivy Soldier, an ivy-green Nike set for the 4th Infantry Division. After seeing both on the field, we grade Army's an A-, Navy's a B and the matchup an A-.",
-      "scheduleSlug": "navy-uniform-schedule-2026",
-      "scheduleLabel": "Navy 2026 uniform schedule",
+      "story": "Army wore the Ivy Soldier against Navy in the 127th Army-Navy Game at MetLife Stadium and won 27-24. Made by Nike, it honors the 4th Infantry Division: an ivy-green camouflage jersey and pants and a green helmet with the division's IV mark. Army Football revealed it in November. Navy wore its white Naval Special Warfare uniform, a tribute to the Navy SEALs. After seeing both on the field, we grade Army's an A-, Navy's a B and the matchup an A-.",
+      "scheduleSlug": "army-uniform-schedule-2026",
+      "scheduleLabel": "Army 2026 uniform schedule",
       "related": [
         {
           "slug": "army-navy-2026-uniform-ivy-soldier-4th-infantry-division-graded",
@@ -1872,7 +1872,7 @@
         }
       ],
       "shop": false,
-      "_editorNote": "Added by the Sat 12/12 scheduled morning run; NOT yet seen by Jake. Grade changed 12/12 by Jake after seeing it on the field: Navy B (was A-), Army A- (was B), matchup A-; why-line is taken from that story, placeholder until Jake OKs it. Image is that story's cover (Navy Athletics reveal photo); tweet is Navy's Nov. 12 reveal post, read through X's embed feed 12/12. Status Announced until game photos confirm. shop false: no retail jersey link checked. Alternative for Jake: Army's green Ivy Soldier in the same game (grade A-)."
+      "_editorNote": "Switched from Navy to Army 12/12 evening at Jake's request (he graded Army A-, Navy B, matchup A- after seeing them on the field). Final score Army 27, Navy 24 from ESPN's scoreboard feed 12/12. Image and tweet are Army's reveal post (same as the story cover). Why-line is in our voice from Jake's words; placeholder until he OKs it."
     }
   }
 }
