@@ -68,7 +68,7 @@ import { nflUniformLog, winterUniformLog } from "@/lib/uniformLog";
 import { getAuthor } from "@/lib/authors";
 import { articleAuthorSchema, imageObjects, PUBLISHER_SCHEMA, storyImages, storyModifiedIso, storyPublishedIso } from "@/lib/articleMeta";
 import CyberWeekLine from "@/components/CyberWeekLine";
-import { AFFILIATE_DISCLOSURE, addBreakingtLine, addHomageLine, addScheduleShopLinks, addShopListLinks, teamFromTitle } from "@/lib/affiliates";
+import { AFFILIATE_DISCLOSURE, addBreakingtLine, addHomageLine, addScheduleShopLinks, addShopListLinks, addTrackerCardLinks, teamFromTitle } from "@/lib/affiliates";
 import type { Metadata } from "next";
 
 export function generateStaticParams() {
@@ -220,8 +220,10 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   const giftShop = addShopListLinks(homage.html, slug);
   // BreakingT (BREAKINGT_POSTS): one line on matching news/history posts, never next to a HOMAGE line.
   const breakingt = homage.added ? { html: giftShop.html, added: 0 } : addBreakingtLine(giftShop.html, slug);
-  const articleHtml = breakingt.html;
-  const hasAffiliateLinks = shop.added + homage.added + giftShop.added + breakingt.added > 0;
+  // Main NFL tracker only (Jake 12/13 one-month test): the jersey name under each card side links to Fanatics.
+  const trackerCards = addTrackerCardLinks(breakingt.html, slug);
+  const articleHtml = trackerCards.html;
+  const hasAffiliateLinks = shop.added + homage.added + giftShop.added + breakingt.added + trackerCards.added > 0;
 
   // "Today" is the render date. Most posts render only on deploy; team schedule
   // posts also re-render around game days (see revalidatePageWithin below).

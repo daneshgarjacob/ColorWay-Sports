@@ -8,8 +8,16 @@
 //
 // Rules: at most one link per jersey, at most one HOMAGE line per post, never
 // inside the game tables, weekly "what are they wearing" boxes or trackers.
+// One exception: Jake 12/13/2026 allowed jersey-name links on the main NFL
+// tracker's game cards (/stories/nfl-uniform-tracker-2026 only) as a one-month
+// test, in the "Version 2" style he picked (review-screens/jersey-links-mockup-12-13/
+// card-name-2.jpg): the jersey's name, "Vikings White ↗", no "Shop" wording.
+// Review mid-January 2027 (Impact sub-id "nfl-tracker-card"). The 32
+// team tracker pages (/nfl-tracker/[team]) and every other tracker still have none.
 // Every link is rel="sponsored nofollow noopener" target="_blank", and every
 // page that carries one shows AFFILIATE_DISCLOSURE.
+
+import uniformRecords from "@/content/data/uniform-records-2026.json";
 
 export const AFFILIATES = {
   /** Master switch. false = no affiliate link anywhere on the site. */
@@ -24,6 +32,8 @@ export const AFFILIATES = {
   breakingt: true,
   /** One "Shop the ..." line per pick on the gift-guide posts in SHOP_LIST_POSTS. */
   giftGuides: true,
+  /** Jersey-name links on the main NFL tracker's game cards (Jake 12/13 one-month test). */
+  trackers: true,
 };
 
 export const on = (k: Exclude<keyof typeof AFFILIATES, "on">) => AFFILIATES.on && AFFILIATES[k];
@@ -362,4 +372,81 @@ export function cyberWeekActive(now = new Date()): boolean {
   if (!AFFILIATES.on) return false;
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(now);
   return today >= CYBER_WEEK.start && today <= CYBER_WEEK.end;
+}
+
+// ── NFL tracker game cards (Jake 12/13 one-month test) ──────────────────────
+// Under each side of a Direction 5 card on the main NFL tracker, the jersey's
+// name is the link: "Vikings White ↗". Names come from the Uniform Records
+// data (content/data/uniform-records-2026.json, built by
+// scripts/build-uniform-records.mjs from its JERSEY_NAMES table), keyed by the
+// card's jersey photo. A photo with no record yet (an unplayed new look) gets
+// no link, so does anything in NO_TRACKER_LINK. Added at render time; the
+// markdown never changes, and the card keeps its height before and after
+// hydration (plain server HTML, no script).
+const TRACKER_CARD_SLUG = "nfl-uniform-tracker-2026";
+const TRACKER_CARD_SUBID = "nfl-tracker-card";
+
+/** Jersey photos that get no link: patch or anniversary variants and newer
+ *  one-off specials we cannot be sure Fanatics sells. When unsure, list it. */
+export const NO_TRACKER_LINK = new Set([
+  "49ers-white-80th", // regular white with the 80th season patch
+  "49ers-scarlet-80th", // regular scarlet with the 80th season patch
+  "saints-gameday-gold",
+  "rams-classic-sol",
+  "ravens-purple-rising",
+  "browns-alpha-dawg",
+  "chargers-gold-charger-power",
+  "chargers-navy-super-chargers",
+]);
+
+type TrackerJersey = { team: string; nickname: string; name: string };
+let trackerJerseys: Map<string, TrackerJersey> | null = null;
+function trackerJersey(key: string): TrackerJersey | undefined {
+  if (!trackerJerseys) {
+    trackerJerseys = new Map();
+    for (const t of uniformRecords.teams) {
+      for (const c of t.combos) {
+        if (c.jerseyKey && c.jerseyName && !trackerJerseys.has(c.jerseyKey)) {
+          trackerJerseys.set(c.jerseyKey, { team: t.name, nickname: t.nickname, name: c.jerseyName });
+        }
+      }
+    }
+  }
+  return trackerJerseys.get(key);
+}
+
+/** "Pat Patriot red throwback" -> "Pat Patriot Red Throwback"; leaves "HOUSTON/US" and "Nor'easter" alone. */
+const titleCase = (s: string) =>
+  s.split(/\s+/).map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w)).join(" ");
+
+const escapeHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+// One side of a D5 card: the jersey photo, then the team label and the
+// helmet · jersey · pants line, then the icon row's wrapper. The tempered
+// [\s\S] never crosses into the next side's photo.
+const SIDE = /(nfl-tracker-jerseys\/([a-z0-9-]+?)(?:-cut)?\.(?:webp|jpe?g|png)"(?:(?!nfl-tracker-jerseys\/)[\s\S])*?<p data-uni[^>]*>(?:(?!nfl-tracker-jerseys\/)[\s\S])*?<\/p>\s*<div style="margin-top:\s*auto;\s*width:\s*100%;?">)/g;
+
+export function addTrackerCardLinks(html: string, slug: string): { html: string; added: number } {
+  if (!on("trackers") || slug !== TRACKER_CARD_SLUG) return { html, added: 0 };
+  let added = 0;
+  const out = html.replace(SIDE, (all, _m: string, key: string) => {
+    const j = NO_TRACKER_LINK.has(key) ? undefined : trackerJersey(key);
+    if (!j) return all;
+    const name = titleCase(j.name);
+    // Short label so it fits on one line: any throwback reads "Patriots Throwback"
+    // (Jake's wording); the Fanatics search below still uses the full name.
+    const label = /throwback/i.test(name)
+      ? `${j.nickname} Throwback`
+      : name.startsWith(`${j.nickname} `) ? name : `${j.nickname} ${name}`;
+    const href = fanaticsHref(TRACKER_CARD_SUBID, `${j.team} ${name} jersey`);
+    added++;
+    return (
+      all +
+      `<div style="text-align: center;"><a href="${href}" rel="${AFFILIATE_REL}" target="_blank"` +
+      ` aria-label="${escapeHtml(`Buy the ${label} jersey at Fanatics (opens in a new tab)`)}"` +
+      ` style="display: inline-block; margin: 7px 0 0; padding: 3px 2px; color: #ffffff; font-size: 12.5px; line-height: 1.2; font-weight: 700; letter-spacing: 0.2px; text-decoration: none;">` +
+      `${escapeHtml(label)}<span aria-hidden="true" style="margin-left: 3px; opacity: 0.6; font-weight: 600;">&#8599;</span></a></div>`
+    );
+  });
+  return { html: out, added };
 }
