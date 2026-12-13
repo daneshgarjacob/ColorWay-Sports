@@ -3,8 +3,8 @@ topViewsRank: 5
 title: "NFL Uniform Schedule 2026: Every Team's Uniforms This Week"
 category: "NFL"
 date: "2026-08-18"
-updatedDate: "2026-12-11"
-excerpt: "The 2026 NFL uniform schedule, updated December 11: uniforms for all 32 NFL teams, what every team wears in Week 15, each club's next game and every alternate, throwback and Rivalries date left."
+updatedDate: "2026-12-13"
+excerpt: "The 2026 NFL uniform schedule, updated December 13: uniforms for all 32 NFL teams, what every team wears in Week 15, each club's next game and every alternate, throwback and Rivalries date left."
 gradient: "linear-gradient(135deg, #13294B 0%, #0B1A2F 52%, #2f6bed 100%)"
 coverImage: "/images/posts/nfl-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "40% 30%"
@@ -21,7 +21,7 @@ teams: []
 ---
 
 <!-- nfl-hub-answer:start -->
-**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **33 of them still to come**. Week 14 is still being played with Chiefs at Bengals: the Chiefs in white and the Bengals in orange, Falcons at Browns: the Falcons in white and the Browns in brown, Titans at Lions: the Titans in white and the Lions in honolulu blue, Bears at Dolphins: the Bears in navy and the Dolphins in the throwback, Broncos at Jets: the Broncos in summit white and the Jets in green, Colts at Eagles: the Colts in white and the Eagles in midnight green, Texans at Commanders: the Texans in white and the Commanders in burgundy, Saints at Panthers: the Saints in white and the Panthers in the Panther Blue, Buccaneers at Ravens: the Buccaneers in white and the Ravens in purple, Chargers at Raiders: the Chargers in white and the Raiders in black, Rams at 49ers: the Rams in white and the 49ers in the black Rivalries uniform, Giants at Seahawks: the Giants in white and the Seahawks in navy, Bills at Packers: the Bills in all white and the Packers in the 1923 Classic and Steelers at Jaguars: the Steelers in white and the Jaguars in the throwback Teal. Week 15 has 16 games starting Thursday, December 17 with 49ers at Chargers, and six teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Friday, December 11.
+**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **33 of them still to come**. Week 14 is still being played with Chiefs at Bengals: the Chiefs in white and the Bengals in orange, Falcons at Browns: the Falcons in white and the Browns in brown, Titans at Lions: the Titans in white and the Lions in honolulu blue, Bears at Dolphins: the Bears in navy and the Dolphins in the throwback, Broncos at Jets: the Broncos in summit white and the Jets in green, Colts at Eagles: the Colts in white and the Eagles in midnight green, Texans at Commanders: the Texans in white and the Commanders in burgundy, Saints at Panthers: the Saints in white and the Panthers in the Panther Blue, Buccaneers at Ravens: the Buccaneers in white and the Ravens in purple, Chargers at Raiders: the Chargers in white and the Raiders in black, Rams at 49ers: the Rams in white and the 49ers in the black Rivalries uniform, Giants at Seahawks: the Giants in white and the Seahawks in navy, Bills at Packers: the Bills in all white and the Packers in the 1923 Classic and Steelers at Jaguars: the Steelers in white and the Jaguars in the throwback Teal. Week 15 has 16 games starting Thursday, December 17 with 49ers at Chargers, and six teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Sunday, December 13.
 <!-- nfl-hub-answer:end -->
 
 ## This Week's NFL Uniforms

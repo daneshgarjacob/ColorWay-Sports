@@ -1,7 +1,7 @@
 {
  "note": "NHL final scores and a standings snapshot from ESPN's public API, cached by scripts/build-uniform-records.mjs. The site build reads the records file built from this and never calls ESPN.",
  "season": "2026-27",
- "fetched": "2026-12-12T15:41:46.367Z",
+ "fetched": "2026-12-13T17:28:25.658Z",
  "standings": {
   "CAR": {
    "w": 24,
@@ -10,40 +10,40 @@
    "gp": 31
   },
   "NJD": {
-   "w": 24,
+   "w": 25,
    "l": 8,
    "otl": 0,
-   "gp": 32
+   "gp": 33
   },
   "OTT": {
    "w": 22,
    "l": 9,
-   "otl": 3,
-   "gp": 34
+   "otl": 4,
+   "gp": 35
   },
   "FLA": {
-   "w": 19,
+   "w": 20,
    "l": 10,
    "otl": 3,
-   "gp": 32
+   "gp": 33
   },
   "TBL": {
    "w": 17,
    "l": 10,
-   "otl": 3,
-   "gp": 30
+   "otl": 4,
+   "gp": 31
+  },
+  "MTL": {
+   "w": 16,
+   "l": 12,
+   "otl": 6,
+   "gp": 34
   },
   "BOS": {
    "w": 18,
-   "l": 11,
-   "otl": 1,
-   "gp": 30
-  },
-  "MTL": {
-   "w": 15,
    "l": 12,
-   "otl": 6,
-   "gp": 33
+   "otl": 1,
+   "gp": 31
   },
   "NYI": {
    "w": 14,
@@ -51,29 +51,41 @@
    "otl": 7,
    "gp": 32
   },
+  "WSH": {
+   "w": 17,
+   "l": 13,
+   "otl": 0,
+   "gp": 30
+  },
   "NYR": {
    "w": 16,
    "l": 14,
    "otl": 2,
    "gp": 32
   },
-  "WSH": {
-   "w": 16,
-   "l": 13,
-   "otl": 0,
-   "gp": 29
-  },
   "BUF": {
-   "w": 13,
+   "w": 14,
    "l": 13,
    "otl": 5,
-   "gp": 31
+   "gp": 32
   },
   "CBJ": {
    "w": 14,
-   "l": 14,
+   "l": 15,
    "otl": 1,
-   "gp": 29
+   "gp": 30
+  },
+  "TOR": {
+   "w": 12,
+   "l": 16,
+   "otl": 5,
+   "gp": 33
+  },
+  "PIT": {
+   "w": 13,
+   "l": 18,
+   "otl": 2,
+   "gp": 33
   },
   "PHI": {
    "w": 11,
@@ -81,67 +93,55 @@
    "otl": 6,
    "gp": 34
   },
-  "TOR": {
-   "w": 11,
-   "l": 16,
-   "otl": 5,
-   "gp": 32
-  },
-  "PIT": {
-   "w": 12,
-   "l": 18,
-   "otl": 2,
-   "gp": 32
-  },
   "DET": {
    "w": 10,
    "l": 17,
-   "otl": 4,
-   "gp": 31
+   "otl": 5,
+   "gp": 32
   },
   "EDM": {
-   "w": 23,
+   "w": 24,
    "l": 7,
    "otl": 4,
-   "gp": 34
+   "gp": 35
   },
   "MIN": {
-   "w": 21,
+   "w": 22,
    "l": 7,
    "otl": 6,
-   "gp": 34
+   "gp": 35
   },
   "VGK": {
    "w": 19,
    "l": 8,
-   "otl": 6,
-   "gp": 33
+   "otl": 7,
+   "gp": 34
   },
   "COL": {
    "w": 20,
-   "l": 8,
+   "l": 9,
    "otl": 3,
-   "gp": 31
+   "gp": 32
   },
   "DAL": {
-   "w": 19,
+   "w": 20,
    "l": 9,
    "otl": 2,
-   "gp": 30
+   "gp": 31
   },
   "NSH": {
-   "w": 16,
+   "w": 17,
    "l": 9,
    "otl": 7,
-   "gp": 32
-  },
-  "STL": {
-   "w": 17,
-   "l": 12,
-   "otl": 3,
-   "gp": 32
+   "gp": 33
   },
   "UTA": {
+   "w": 18,
+   "l": 13,
+   "otl": 3,
+   "gp": 34
+  },
+  "STL": {
    "w": 17,
    "l": 13,
    "otl": 3,
@@ -149,8 +149,14 @@
   },
   "WPG": {
    "w": 16,
-   "l": 13,
+   "l": 14,
    "otl": 5,
+   "gp": 35
+  },
+  "ANA": {
+   "w": 15,
+   "l": 16,
+   "otl": 3,
    "gp": 34
   },
   "SJS": {
@@ -159,17 +165,11 @@
    "otl": 3,
    "gp": 36
   },
-  "ANA": {
-   "w": 15,
-   "l": 16,
-   "otl": 2,
-   "gp": 33
-  },
   "SEA": {
    "w": 14,
    "l": 13,
-   "otl": 3,
-   "gp": 30
+   "otl": 4,
+   "gp": 31
   },
   "CGY": {
    "w": 14,
@@ -179,21 +179,21 @@
   },
   "LAK": {
    "w": 13,
-   "l": 14,
+   "l": 15,
    "otl": 2,
-   "gp": 29
+   "gp": 30
   },
   "CHI": {
    "w": 12,
-   "l": 19,
-   "otl": 2,
-   "gp": 33
-  },
-  "VAN": {
-   "w": 6,
-   "l": 26,
+   "l": 20,
    "otl": 2,
    "gp": 34
+  },
+  "VAN": {
+   "w": 7,
+   "l": 26,
+   "otl": 2,
+   "gp": 35
   }
  },
  "dates": {
@@ -7219,9 +7219,9 @@
     "seasonType": 2,
     "away": "NJD",
     "home": "BOS",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 5,
+    "homeScore": 3,
+    "final": true,
     "extra": null
    },
    {
@@ -7231,9 +7231,9 @@
     "seasonType": 2,
     "away": "MTL",
     "home": "CBJ",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 5,
+    "homeScore": 2,
+    "final": true,
     "extra": null
    },
    {
@@ -7243,10 +7243,10 @@
     "seasonType": 2,
     "away": "PIT",
     "home": "TBL",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
-    "extra": null
+    "awayScore": 2,
+    "homeScore": 1,
+    "final": true,
+    "extra": "SO"
    },
    {
     "id": "401892912",
@@ -7255,9 +7255,9 @@
     "seasonType": 2,
     "away": "WPG",
     "home": "MIN",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 1,
+    "homeScore": 3,
+    "final": true,
     "extra": null
    },
    {
@@ -7267,10 +7267,10 @@
     "seasonType": 2,
     "away": "ANA",
     "home": "BUF",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
-    "extra": null
+    "awayScore": 2,
+    "homeScore": 3,
+    "final": true,
+    "extra": "OT"
    },
    {
     "id": "401892914",
@@ -7279,10 +7279,10 @@
     "seasonType": 2,
     "away": "VGK",
     "home": "TOR",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
-    "extra": null
+    "awayScore": 3,
+    "homeScore": 4,
+    "final": true,
+    "extra": "OT"
    },
    {
     "id": "401892915",
@@ -7291,10 +7291,10 @@
     "seasonType": 2,
     "away": "EDM",
     "home": "OTT",
-    "awayScore": 0,
+    "awayScore": 1,
     "homeScore": 0,
-    "final": false,
-    "extra": null
+    "final": true,
+    "extra": "OT"
    },
    {
     "id": "401892916",
@@ -7303,10 +7303,10 @@
     "seasonType": 2,
     "away": "FLA",
     "home": "DET",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
-    "extra": null
+    "awayScore": 5,
+    "homeScore": 4,
+    "final": true,
+    "extra": "SO"
    },
    {
     "id": "401892917",
@@ -7315,9 +7315,9 @@
     "seasonType": 2,
     "away": "UTA",
     "home": "CHI",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 7,
+    "homeScore": 1,
+    "final": true,
     "extra": null
    },
    {
@@ -7327,9 +7327,9 @@
     "seasonType": 2,
     "away": "STL",
     "home": "DAL",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 4,
+    "homeScore": 8,
+    "final": true,
     "extra": null
    },
    {
@@ -7339,9 +7339,9 @@
     "seasonType": 2,
     "away": "WSH",
     "home": "COL",
-    "awayScore": 0,
+    "awayScore": 2,
     "homeScore": 0,
-    "final": false,
+    "final": true,
     "extra": null
    },
    {
@@ -7351,9 +7351,9 @@
     "seasonType": 2,
     "away": "VAN",
     "home": "LAK",
-    "awayScore": 0,
-    "homeScore": 0,
-    "final": false,
+    "awayScore": 3,
+    "homeScore": 2,
+    "final": true,
     "extra": null
    },
    {
@@ -7363,6 +7363,56 @@
     "seasonType": 2,
     "away": "NSH",
     "home": "SEA",
+    "awayScore": 3,
+    "homeScore": 2,
+    "final": true,
+    "extra": "OT"
+   }
+  ],
+  "2026-12-13": [
+   {
+    "id": "401892922",
+    "date": "2026-12-13",
+    "start": "2026-12-13T18:00Z",
+    "seasonType": 2,
+    "away": "BOS",
+    "home": "CAR",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892923",
+    "date": "2026-12-13",
+    "start": "2026-12-13T23:00Z",
+    "seasonType": 2,
+    "away": "CBJ",
+    "home": "NYR",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892924",
+    "date": "2026-12-13",
+    "start": "2026-12-14T00:00Z",
+    "seasonType": 2,
+    "away": "ANA",
+    "home": "TOR",
+    "awayScore": 0,
+    "homeScore": 0,
+    "final": false,
+    "extra": null
+   },
+   {
+    "id": "401892925",
+    "date": "2026-12-13",
+    "start": "2026-12-14T01:00Z",
+    "seasonType": 2,
+    "away": "TBL",
+    "home": "STL",
     "awayScore": 0,
     "homeScore": 0,
     "final": false,

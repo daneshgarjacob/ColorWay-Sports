@@ -2,8 +2,8 @@
 title: "Bulls Jersey Schedule 2026-27: What The Bulls Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-11"
-excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 11: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-13"
+excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 13: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["chicago-bulls"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 11.** The Bulls wore the red Icon Edition jersey in their last game, a 106-101 win at the Magic on Thursday, December 10. Next is Sunday, December 13 at home against the Rockets, in the white Association Edition jersey, with the Rockets in the black Statement Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Sunday, December 13.** The Bulls wore the red Icon Edition jersey in their last game, a 106-101 win at the Magic on Thursday, December 10. Next is Sunday, December 13 at home against the Rockets, in the white Association Edition jersey, with the Rockets in the black Statement Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

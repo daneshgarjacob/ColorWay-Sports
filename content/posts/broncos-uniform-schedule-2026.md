@@ -6,7 +6,7 @@ excerpt: "This week the Broncos wear Summit White at the Jets on Sunday, Decembe
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
 coverImage: "/images/posts/broncos-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 coverImageFit: "cover"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-denver-broncos.png"
@@ -16,7 +16,7 @@ teams: ["denver-broncos"]
 
 The Broncos did the thing more teams should do: they published the whole uniform schedule at once, all 17 games, jersey by jersey, before the season starts. No week-of guessing, no waiting for a Wednesday practice photo. Here is the complete Denver Broncos 2026 uniform schedule, and one honest complaint about how they spent their alternates.
 
-**Update, December 11: what the Broncos are wearing in Week 14.** Denver plays at the **New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS**, in **Summit White**, the jersey the team assigned to this game on its published season schedule. The helmet, pants and socks come with the team's game-week post. Week 15 is at the **Las Vegas Raiders on Sunday, December 20, at 4:25 p.m. ET on CBS**, also in Summit White on the published schedule. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+**Update, December 13: what the Broncos are wearing in Week 14.** Denver plays at the **New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS**, in the **navy helmet, Summit White jersey and white pants**, confirmed by the "Threads" graphic the team posted on December 12 ([@Broncos](https://x.com/Broncos/status/2131781931435978802)). Week 15 is at the **Las Vegas Raiders on Sunday, December 20, at 4:25 p.m. ET on CBS**, also in Summit White on the published schedule. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 6: what the Broncos wore in Week 13.** Denver beat the **Miami Dolphins 41-10** in **the navy helmet, Sunset Orange jersey and orange pants, with the Jamar Cain patch, a white circle with a navy JC**, confirmed from ESPN's game photos and the team's [patch video](https://x.com/Broncos/status/2129245828157977042). The Dolphins wore the white helmet, white jersey and white pants. We grade the matchup a B+. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026), with [more on the Jamar Cain tribute](/news/2026-12-03-broncos-jamar-cain-patch-dolphins).
 
@@ -223,11 +223,11 @@ How does every one of these jerseys stack up? See our [Broncos jerseys 2026 rank
 
 **What jersey are the Broncos wearing today?**
 
-The next game is Week 14 at the New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS, in the Summit White jersey, as the team assigned it on its published season schedule. The helmet, pants and socks are announced in game week. In Week 13 Denver beat the Miami Dolphins 41-10 in the navy helmet, Sunset Orange jersey and orange pants, confirmed from ESPN's game photos. This answer updates every week. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
+The next game is Week 14 at the New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS, in the navy helmet, Summit White jersey and white pants, as the team posted on December 12. In Week 13 Denver beat the Miami Dolphins 41-10 in the navy helmet, Sunset Orange jersey and orange pants, confirmed from ESPN's game photos. This answer updates every week. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
 
 **What jerseys are the Broncos wearing this week?**
 
-In Week 14 the Broncos wear the Summit White jersey at the New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS, as the team assigned it on its published season schedule. The helmet, pants and socks are announced in game week. Week 15 is Summit White again, at the Las Vegas Raiders on Sunday, December 20, at 4:25 p.m. ET on CBS. Last week Denver beat the Miami Dolphins 41-10 in the navy helmet, Sunset Orange jersey and orange pants. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
+In Week 14 the Broncos wear the Summit White jersey at the New York Jets on Sunday, December 13, at 1:00 p.m. ET on CBS, with the navy helmet and white pants, as the team posted on December 12. Week 15 is Summit White again, at the Las Vegas Raiders on Sunday, December 20, at 4:25 p.m. ET on CBS. Last week Denver beat the Miami Dolphins 41-10 in the navy helmet, Sunset Orange jersey and orange pants. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
 
 **What uniform did the Broncos wear last week?**
 

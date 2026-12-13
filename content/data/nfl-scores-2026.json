@@ -1,7 +1,7 @@
 {
  "note": "Final scores from ESPN's public scoreboard, cached by scripts/build-uniform-records.mjs. The site build reads this file and never calls ESPN.",
  "season": 2026,
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "weeks": {
   "1": [
    {
@@ -2154,17 +2154,6 @@
   ],
   "14": [
    {
-    "id": "401873109",
-    "week": 14,
-    "date": "2026-12-10",
-    "kickoff": "2026-12-11T01:15Z",
-    "home": "New England Patriots",
-    "away": "Minnesota Vikings",
-    "homeScore": 9,
-    "awayScore": 10,
-    "final": true
-   },
-   {
     "id": "401873119",
     "week": 14,
     "date": "2026-12-13",
@@ -2306,6 +2295,17 @@
     "homeScore": 0,
     "awayScore": 0,
     "final": false
+   },
+   {
+    "id": "401873109",
+    "week": 14,
+    "date": "2026-12-10",
+    "kickoff": "2026-12-11T01:15Z",
+    "home": "New England Patriots",
+    "away": "Minnesota Vikings",
+    "homeScore": 9,
+    "awayScore": 10,
+    "final": true
    },
    {
     "id": "401873123",

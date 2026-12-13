@@ -2,7 +2,7 @@
 title: "NBA Jerseys This Weekend (Dec. 11-13): The Cup Final In Black And Silver, The 76ers' Specter, The Pacers' ABA Throwback And Every Team's Record In Its Jersey"
 category: "NBA"
 date: "2026-12-10"
-updatedDate: "2026-12-12"
+updatedDate: "2026-12-13"
 excerpt: "What every NBA team wears this weekend, December 11-13, from the NBA's official uniform schedule: the Celtics in black and the Spurs in silver for Friday's NBA Cup final, the 76ers' black Specter jersey Saturday, the Pacers' blue ABA Classic Edition and court Sunday, and 12 more games. Every jersey by color with each team's record in it: the Spurs are 3-0 in silver, the Rockets 4-0 in black, the Bucks 0-5 in black."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #002D62 55%, #C4CED4 130%)"
 cardStyle: words
@@ -16,6 +16,8 @@ teams: ["boston-celtics", "san-antonio-spurs", "philadelphia-76ers", "orlando-ma
 **Here is what every NBA team wears this weekend, Friday, December 11 through Sunday, December 13, and how each team has done in that jersey this season.** Friday is the **NBA Cup final**, the only game of the night. Saturday has eight games and Sunday has six. Every jersey call comes from the NBA's official game-by-game uniform schedule on NBA.com, and every record comes from our own log of the jersey each team wore in every game, checked against game photos, through Tuesday, December 8.
 
 Three special looks are on the schedule: the **Celtics and Spurs both in Statement** for the Cup final, the **76ers in their black Specter Edition** on Saturday, and the **Pacers in their blue ABA Classic Edition**, on their Classic Edition court, on Sunday.
+
+*Updated Sunday, December 13: Saturday's eight games are final, and every team wore the jersey listed, checked against game footage. The Magic beat the 76ers 118-100, so Philadelphia is 1-1 in the black Specter. The Hawks won 121-114 at Portland, so Atlanta is 6-3 in black and the Trail Blazers are 7-3 in red. The Heat beat the Knicks 104-98. The Grizzlies beat the Bucks 136-103, so Milwaukee is 0-6 in black. Also final: Hornets 96, Wizards 90; Warriors 116, Cavaliers 106; Timberwolves 131, Suns 119; Nuggets 137, Jazz 123. The records in the sections below are the ones each team carried into Saturday.*
 
 *Updated Friday, December 11: the records below now count Thursday night's games. Nine teams played Thursday in the same jersey they wear this weekend. The Knicks (white), Wizards (red), Nets (black), Thunder (blue) and Jazz (white) won. The Trail Blazers (red), Suns (black), Timberwolves (white) and Clippers (blue) lost.*
 
@@ -137,7 +139,7 @@ The NBA's uniform schedule lists the Celtics in their black Statement Edition an
 
 **When do the 76ers wear their Specter jersey next?**
 
-Saturday, December 12, at home against the Orlando Magic. The 76ers won their first game in it.
+They wore it Saturday, December 12, at home against the Orlando Magic and lost 118-100, so the 76ers are 1-1 in it. The next date is on the [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27).
 
 **When do the Pacers wear their ABA throwback?**
 
@@ -149,7 +151,7 @@ The Rockets are 4-0 in their black Statement Edition, which they wear Sunday at 
 
 **Which team has the worst record in this weekend's jersey?**
 
-The Bucks are 0-5 in their black Statement Edition, which they wear Saturday at Memphis.
+The Bucks. They are 0-6 in their black Statement Edition after losing 136-103 at Memphis on Saturday.
 
 **What are the Knicks wearing against the Heat?**
 

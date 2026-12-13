@@ -1873,6 +1873,50 @@
       ],
       "shop": false,
       "_editorNote": "Switched from Navy to Army 12/12 evening at Jake's request (he graded Army A-, Navy B, matchup A- after seeing them on the field). Final score Army 27, Navy 24 from ESPN's scoreboard feed 12/12. Image and tweet are Army's reveal post (same as the story cover). Why-line is in our voice from Jake's words; placeholder until he OKs it."
+    },
+    "2026-12-13": {
+      "team": "Miami Dolphins",
+      "teamShort": "Dolphins",
+      "league": "NFL",
+      "season": "2026",
+      "edition": "White throwback (throwback week, its one game of 2026)",
+      "jerseyName": "White Throwback (White Leaping Dolphin Helmet, White Jersey, White Pants)",
+      "colorwayGrade": "A",
+      "image": "/images/jersey-of-the-day/dolphins-white-throwback-2026-12-13.jpg",
+      "imageAlt": "The Dolphins' game-day photo of the white throwback: a white helmet with the leaping dolphin in an orange sunburst, and a white No. 85 jersey with aqua numbers outlined in orange",
+      "imagePosition": "center 40%",
+      "credit": {
+        "text": "Miami Dolphins",
+        "url": "https://x.com/MiamiDolphins/status/2132141751070810237",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/MiamiDolphins/status/2132141751070810237",
+        "label": "\"The fit,\" from the Dolphins on game day"
+      },
+      "worn": {
+        "date": "2026-12-13",
+        "matchup": "vs. Chicago Bears, 1:00 p.m. ET on CBS, Week 14, Hard Rock Stadium",
+        "status": "Confirmed",
+        "note": "Confirmed by the team's game-day photo of the helmet and jersey."
+      },
+      "why": "Aqua and orange on white with the leaping dolphin. It is the best jersey Miami owns, and it only comes out once this year.",
+      "whyPlaceholder": true,
+      "story": "The Dolphins wear their white throwback against the Bears today at Hard Rock Stadium, the only game for it on Miami's 2026 schedule. It is a white helmet with the leaping dolphin, a white jersey with aqua numbers outlined in orange and aqua and orange sleeve stripes, and white pants, the look of the early 1970s championship teams. Because Miami is in white at home, Chicago wears navy on the road. We grade the throwback an A, the top grade in the Dolphins' closet.",
+      "scheduleSlug": "dolphins-uniform-schedule-2026",
+      "scheduleLabel": "Dolphins 2026 uniform schedule",
+      "related": [
+        {
+          "slug": "dolphins-throwback-uniform-bears-2026",
+          "label": "Dolphins throwback vs. Bears: everything to know"
+        },
+        {
+          "slug": "dolphins-jerseys-2026-ranked",
+          "label": "Every Dolphins jersey, ranked"
+        }
+      ],
+      "shopQuery": "Miami Dolphins throwback jersey",
+      "_editorNote": "Added by the Sun 12/13 scheduled morning run; NOT yet seen by Jake. Grade A is the existing grade in dolphins-jerseys-2026-ranked and dolphins-throwback-uniform-bears-2026. Image and tweet are the Dolphins' Dec. 13 game-day post (helmet and No. 85 jersey in a locker), opened and viewed 12/13. Why-line is a placeholder in our voice. Bears' navy is still our expectation, not a team post. Needs the final score added after the game."
     }
   }
 }

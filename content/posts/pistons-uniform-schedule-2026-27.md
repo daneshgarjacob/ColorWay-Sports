@@ -2,8 +2,8 @@
 title: "Pistons Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-11"
-excerpt: "What are the Pistons wearing tonight? Their 2026-27 jersey schedule, updated December 11: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-13"
+excerpt: "What are the Pistons wearing tonight? Their 2026-27 jersey schedule, updated December 13: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D42BA 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["detroit-pistons"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 11.** The Pistons wore the royal blue Icon Edition jersey in their last game, a 110-93 win at the 76ers on Thursday, December 10. Next is Sunday, December 13 at the Pacers, in the white Association Edition jersey, with the Pacers in the blue ABA road Classic Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Sunday, December 13.** The Pistons wore the royal blue Icon Edition jersey in their last game, a 110-93 win at the 76ers on Thursday, December 10. Next is Sunday, December 13 at the Pacers, in the white Association Edition jersey, with the Pacers in the blue ABA road Classic Edition jersey. This page has every jersey in the Pistons closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

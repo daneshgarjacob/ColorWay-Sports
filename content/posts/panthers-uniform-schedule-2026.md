@@ -2,7 +2,7 @@
 title: "Panthers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Panthers uniform this week and every 2026 game: black six times at home, Panther blue three and white on every road trip."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 coverImage: "/images/posts/panthers-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["carolina-panthers"]
 ---
 
 Carolina was the hardest team in the NFL to predict week to week, and now it is not. The Panthers spent years treating **black and Panther blue as co-primaries**, wearing both at home and announcing the choice a few days out, which made them the one club nobody could schedule around. On September 4 they [published the whole thing](https://www.panthers.com/news/carolina-panthers-release-the-2026-jersey-schedule-uniforms-alternates): every jersey, every week, all seventeen games.
+
+**Update, December 13: what the Panthers are wearing in Week 14.** Carolina hosts the **New Orleans Saints on Sunday, December 13, at 1:00 p.m. ET on CBS** in the **black helmet, Panther blue jersey, blue pants and black socks**, confirmed by the "Game Threads" graphic the team posted on December 11 ([@Panthers](https://x.com/Panthers/status/2131535057756275189)). The Saints wear white, from their published schedule. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 6: what the Panthers wore in Week 13.** Carolina lost **30-17 at the Minnesota Vikings** in **the silver helmet, white jersey and black pants**, as the team announced in Fit Check Friday and as ESPN's game photos show. The Vikings wore the purple helmet, purple jersey and white pants. Next up is Week 14 against New Orleans at home on Sunday, December 13, at 1:00 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 

@@ -4998,6 +4998,118 @@
       },
       "confirmed": true,
       "source": "ESPN game photos and highlights (Lakers purple Statement, Jazz white Association; https://www.espn.com/nba/game/_/gameId/401937115)"
+    },
+    "2026-12-12 ATL@POR": {
+      "score": {
+        "away": 121,
+        "home": 114
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Trail Blazers red Statement, Hawks black Statement; https://www.espn.com/nba/game/_/gameId/401910097)"
+    },
+    "2026-12-12 CHA@WAS": {
+      "score": {
+        "away": 96,
+        "home": 90
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Wizards red Icon, Hornets white CHARLOTTE Association with teal trim; https://www.espn.com/nba/game/_/gameId/401910091)"
+    },
+    "2026-12-12 DEN@UTA": {
+      "score": {
+        "away": 137,
+        "home": 123
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Nuggets navy Icon, Jazz white Association; https://www.espn.com/nba/game/_/gameId/401910096)"
+    },
+    "2026-12-12 GSW@CLE": {
+      "score": {
+        "away": 116,
+        "home": 106
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Cavaliers black Statement, Warriors white Association; https://www.espn.com/nba/game/_/gameId/401910093)"
+    },
+    "2026-12-12 MIL@MEM": {
+      "score": {
+        "away": 103,
+        "home": 136
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Bucks black Statement, Grizzlies white Association; https://www.espn.com/nba/game/_/gameId/401910090)"
+    },
+    "2026-12-12 MIN@PHX": {
+      "score": {
+        "away": 131,
+        "home": 119
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Suns dark Statement, Timberwolves white Association; https://www.espn.com/nba/game/_/gameId/401910095)"
+    },
+    "2026-12-12 NYK@MIA": {
+      "score": {
+        "away": 98,
+        "home": 104
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Heat black Icon, Knicks white Association; https://www.espn.com/nba/game/_/gameId/401910094)"
+    },
+    "2026-12-12 ORL@PHI": {
+      "score": {
+        "away": 118,
+        "home": 100
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (76ers black Specter, Magic white pinstriped Association; https://www.espn.com/nba/game/_/gameId/401910092)"
     }
   }
 }
