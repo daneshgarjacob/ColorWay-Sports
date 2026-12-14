@@ -408,6 +408,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
       }.`}
       body="Every Sunday morning: this week's looks, the new reveals and the throwback dates, in one free email."
       team={storyTeams[0]}
+      placement="schedule-inline"
     />
   );
 
@@ -853,6 +854,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
             eyebrow="Updated Every Morning"
             heading="Never check the site to find out."
             body="We log every uniform in every game, every day. Get the day's slate, the standouts, and the misses in one email."
+            placement="story-top"
           />
           </div>
         </div>
@@ -928,7 +930,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         <PreferredSourceCard />
 
         {/* Inline newsletter signup */}
-        {!signupMoved && !teamAlerts && (teamSignup || <InlineNewsletter />)}
+        {!signupMoved && !teamAlerts && (teamSignup || <InlineNewsletter placement="story-bottom" />)}
 
         {/* Related stories */}
         <RelatedStories posts={relatedPosts} />
@@ -945,7 +947,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         </div>
       </main>
       <div className="hidden lg:block py-12">
-        <StorySidebar posts={relatedPosts} />
+        <StorySidebar posts={relatedPosts} team={scheduleTeam ? storyTeams[0] : undefined} />
       </div>
       </div>
 

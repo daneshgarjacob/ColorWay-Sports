@@ -10,6 +10,8 @@ type Props = {
   stacked?: boolean;
   /** Team slug the reader signed up from; sent to beehiiv as utm_campaign. */
   team?: string;
+  /** Which form this is, sent to beehiiv (utm_content, and utm_medium when no team): "story-bottom", "sidebar", "jotd"... */
+  placement?: string;
 };
 
 export default function InlineNewsletter({
@@ -18,6 +20,7 @@ export default function InlineNewsletter({
   body = "New jerseys, playoff trackers, and uniform news the moment it lands. Free, no spam.",
   stacked = false,
   team,
+  placement = "inline",
 }: Props = {}) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -35,7 +38,7 @@ export default function InlineNewsletter({
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, team }),
+        body: JSON.stringify({ email, team, placement, path: window.location.pathname }),
       });
       const data = await res.json();
       if (res.ok) {

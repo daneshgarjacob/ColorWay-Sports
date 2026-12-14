@@ -323,7 +323,7 @@ export default async function NflTeamCalendarPage({
           {TEAM_ALERTS_LIVE ? (
             <TeamUniformAlerts pageTeam={{ id: `nfl:${entry.slug}`, name: entry.name, nickname: entry.nickname }} />
           ) : (
-            <InlineNewsletter />
+            <InlineNewsletter placement="tracker" />
           )}
         </div>
 

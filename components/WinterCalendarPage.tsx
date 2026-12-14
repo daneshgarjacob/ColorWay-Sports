@@ -228,7 +228,7 @@ export default function WinterCalendarPage({
           {TEAM_ALERTS_LIVE ? (
             <TeamUniformAlerts pageTeam={{ id: `${league}:${entry.slug}`, name: entry.name, nickname: entry.nickname }} />
           ) : (
-            <InlineNewsletter />
+            <InlineNewsletter placement="tracker" />
           )}
         </div>
 

@@ -6,6 +6,10 @@ import type { PostMeta } from "@/lib/posts";
 
 interface StorySidebarProps {
   posts: PostMeta[];
+  /** Newsletter form label for beehiiv ("sidebar" on stories, "tracker-sidebar" on tracker pages). */
+  placement?: string;
+  /** Team slug on team schedule posts, so the rail signup is tagged like the in-article one. */
+  team?: string;
 }
 
 // Desktop-only right rail beside the article body.
@@ -27,7 +31,7 @@ interface StorySidebarProps {
 // is deliberately small, about 330px, so the ad lands right under the fold
 // on a 900-1080px tall window and the sticky units start sooner. Keep it
 // short: a taller first block pushes every sidebar ad down with it.
-export default function StorySidebar({ posts }: StorySidebarProps) {
+export default function StorySidebar({ posts, placement = "sidebar", team }: StorySidebarProps) {
   const picks = (posts || []).slice(0, 3);
   return (
     <aside
@@ -85,7 +89,7 @@ export default function StorySidebar({ posts }: StorySidebarProps) {
           </ul>
         </section>
       )}
-      <InlineNewsletter stacked />
+      <InlineNewsletter stacked placement={placement} team={team} />
     </aside>
   );
 }

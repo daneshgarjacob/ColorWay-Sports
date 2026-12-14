@@ -108,7 +108,7 @@ export default function TeamUniformAlerts({ pageTeam, options, preview = false, 
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, teams: picked.map((c) => c.id) }),
+        body: JSON.stringify({ email, teams: picked.map((c) => c.id), placement: "team-alerts", path: window.location.pathname }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok) {

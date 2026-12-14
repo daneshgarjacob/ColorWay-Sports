@@ -149,6 +149,7 @@ export default async function NewsFeed() {
                 heading="Get the week's uniform news in one weekly email."
                 body="Every reveal, combination and mess-up from the week, all in one place."
                 stacked
+                placement="news"
               />
             </aside>
           </div>

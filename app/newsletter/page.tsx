@@ -60,6 +60,7 @@ export default function NewsletterPage() {
         eyebrow="Sign up"
         heading="Get Every Uniform Drop in Your Inbox."
         body="Enter your email and you are on the list. It takes one click."
+        placement="newsletter-page"
       />
 
       <section className="grid gap-5 sm:grid-cols-3 mt-2">

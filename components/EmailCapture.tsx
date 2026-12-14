@@ -169,7 +169,7 @@ export default function EmailCapture() {
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, placement: phone ? "popup-mobile" : "popup", path: window.location.pathname }),
       });
       const data = await res.json();
 

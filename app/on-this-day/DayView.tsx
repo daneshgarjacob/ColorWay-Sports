@@ -109,6 +109,7 @@ export default function DayView({ mmdd, isToday }: { mmdd: string; isToday: bool
               eyebrow="Every Sunday"
               heading="Get the week's best jerseys in one email."
               body="The week's uniform news, the looks worth seeing and what is coming next."
+              placement="on-this-day"
             />
           </section>
         </div>

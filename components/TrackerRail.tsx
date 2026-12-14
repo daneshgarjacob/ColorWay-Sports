@@ -21,7 +21,7 @@ export default function TrackerRail({ slugs, children }: { slugs: string[]; chil
     <div className={`${ARTICLE_ROW} lg:items-start`}>
       <div className="min-w-0 -mx-5">{children}</div>
       <div className="hidden lg:block pt-8">
-        <StorySidebar posts={posts} />
+        <StorySidebar posts={posts} placement="tracker-sidebar" />
       </div>
     </div>
   );

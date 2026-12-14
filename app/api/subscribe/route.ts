@@ -2,9 +2,22 @@ import { NextResponse } from "next/server";
 import { isTeamAlertId, MAX_ALERT_TEAMS } from "@/lib/teamAlerts";
 
 export async function POST(request: Request) {
-  const { email, team, teams } = await request.json();
+  const { email, team, teams, placement, path } = await request.json();
   // Team slug from a schedule-post signup ("chicago-bears"); anything else is dropped.
   const teamTag = typeof team === "string" && /^[a-z0-9-]{2,60}$/.test(team) ? team : undefined;
+  // Which form the signup came from ("popup", "story-bottom", "sidebar", ...),
+  // a fixed label set in code, never typed by the reader. Anything else is dropped.
+  const placementTag =
+    typeof placement === "string" && /^[a-z0-9-]{2,40}$/.test(placement) ? placement : undefined;
+  // The page the signup happened on (window.location.pathname). Query and hash
+  // are cut off so nothing a reader typed or carried in a link reaches beehiiv;
+  // only a plain site path is kept, otherwise the homepage is sent as before.
+  const pagePath = (() => {
+    if (typeof path !== "string") return undefined;
+    const p = path.split(/[?#]/)[0];
+    if (p.length > 200 || !p.startsWith("/") || p.startsWith("//")) return undefined;
+    return /^\/[A-Za-z0-9\-._~/%]*$/.test(p) ? p : undefined;
+  })();
   // Team Alerts signup (components/TeamUniformAlerts.tsx): My Teams ids such as
   // "nfl:detroit-lions", saved on the subscriber in a beehiiv custom field
   // (default name "Team Alerts", override with BEEHIIV_TEAM_FIELD). beehiiv
@@ -52,8 +65,12 @@ export async function POST(request: Request) {
                 }
               : teamTag
                 ? { utm_medium: "schedule-post", utm_campaign: teamTag }
-                : {}),
-            referring_site: "https://www.colorwaysports.com",
+                : placementTag
+                  ? { utm_medium: placementTag }
+                  : {}),
+            // The form, on every signup (team ones keep their medium above).
+            ...(placementTag ? { utm_content: placementTag } : {}),
+            referring_site: `https://www.colorwaysports.com${pagePath ?? ""}`,
           }),
         }
       );

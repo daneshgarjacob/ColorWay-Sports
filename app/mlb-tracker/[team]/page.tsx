@@ -374,7 +374,7 @@ export default async function TeamTrackerPage({
         </section>
 
         <section className="max-w-[860px] mx-auto px-5">
-          <InlineNewsletter />
+          <InlineNewsletter placement="tracker" />
         </section>
 
         <section className="max-w-[860px] mx-auto px-5 pt-4">

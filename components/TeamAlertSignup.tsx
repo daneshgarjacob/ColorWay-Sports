@@ -53,7 +53,7 @@ export default function TeamAlertSignup({
       const res = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, team }),
+        body: JSON.stringify({ email, team, placement: "schedule-bar", path: window.location.pathname }),
       });
       if (!res.ok) throw new Error();
       setStatus("success");
