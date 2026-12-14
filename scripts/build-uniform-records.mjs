@@ -98,6 +98,9 @@ const JERSEY_NAMES = {
   "steelers-gold-1933-throwback": "1933 Throwback", // worn Week 13 vs. Houston (Steelers.com announcement, Dec. 1)
   "patriots-blue-rivalries": "Nor'easter", // Patriots Rivalries uniform, worn Week 13 vs. Buffalo
   "chargers-gold-charger-power": "Charger Power Gold", // worn Week 13 at Tampa Bay
+  "dolphins-white-throwback": "White Throwback", // worn Week 14 vs. Chicago (team throwback-week posts, Dec. 9; ESPN game photos)
+  "packers-navy-1923-classic": "1923 Classic Throwback", // worn Week 14 vs. Buffalo (Packers "Way back Wednesday" post, Dec. 9; ESPN game photos)
+  "49ers-black-rivalries": "Rivalries Black", // all-black Rivalries uniform, worn Week 14 vs. the Rams (49ers uniform schedule; ESPN game photos)
 };
 // Photos that show the same jersey as another photo: count them as one jersey.
 const JERSEY_ALIASES = {

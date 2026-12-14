@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["detroit-lions"]
 ---
 
 Honolulu blue and silver is one of the best color combos in sports, and the Lions' blue home jersey is still their best. The silver Rivalries uniform already came and went, on November 1 against the Vikings. Every Lions game is below, with what they wore and what's next.
+
+**Update, December 13: what the Lions wore in Week 14.** Detroit beat the **Tennessee Titans 31-24** in **the silver helmet, Honolulu blue jersey and Honolulu blue pants**, as ESPN's game photos show. The Titans wore the white helmet, white jersey and white pants. Next up is Week 15 at Minnesota on Sunday, December 20, at 8:20 p.m. ET on NBC. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 6: what the Lions wore in Week 13.** Detroit won **20-12 at the Atlanta Falcons** in **the silver helmet, white jersey and white pants**, as the team's Gameday Threads graphic showed and as ESPN's game photos confirm. The Falcons wore the 1966 throwback, the red helmet, black jersey and white pants. Next up is Week 14 against Tennessee at home on Sunday, December 13, at 1:00 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -61,7 +63,7 @@ Nine home games, eight on the road, one Rivalries game on November 1, three blac
   <div style="background: #1A1A1A; color: #ffffff; border: 2px solid #0076B6; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Buccaneers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Black</div></div>
   <div style="background: #0076B6; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bears</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue · Silver Pants · Thanksgiving</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div></div>
-  <div style="background: #0076B6; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Titans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Honolulu Blue</div></div>
+  <div style="background: #0076B6; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Titans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue · Blue Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #1A1A1A; color: #ffffff; border: 2px solid #0076B6; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black · MNF</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bears</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
@@ -167,11 +169,11 @@ How does every one of these jerseys stack up? See our [Lions jerseys 2026 rankin
 
 **What jersey are the Lions wearing today?**
 
-Week 13 at Atlanta, December 6, worn: the silver helmet, white jersey and white pants, as the team's Gameday Threads graphic showed and as ESPN's game photos confirm. The Falcons wore the 1966 throwback, the red helmet, black jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 against Tennessee at home on Sunday, December 13, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 14 against Tennessee, December 13, worn: the silver helmet, Honolulu blue jersey and Honolulu blue pants, as ESPN's game photos show. The Titans wore the white helmet, white jersey and white pants. Final: Lions 31, Titans 24. We grade the matchup a C. Next up is Week 15 at Minnesota on Sunday, December 20, at 8:20 p.m. ET on NBC. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What jerseys are the Lions wearing this week?**
 
-Week 13 at Atlanta, December 6, worn: the silver helmet, white jersey and white pants, as the team's Gameday Threads graphic showed and as ESPN's game photos confirm. The Falcons wore the 1966 throwback, the red helmet, black jersey and white pants. Final: Lions 20, Falcons 12. We grade the matchup an A-. Next up is Week 14 against Tennessee at home on Sunday, December 13, at 1:00 p.m. ET on FOX. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 14 against Tennessee, December 13, worn: the silver helmet, Honolulu blue jersey and Honolulu blue pants, as ESPN's game photos show. The Titans wore the white helmet, white jersey and white pants. Final: Lions 31, Titans 24. We grade the matchup a C. Next up is Week 15 at Minnesota on Sunday, December 20, at 8:20 p.m. ET on NBC. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What uniform did the Lions wear last week?**
 
@@ -179,7 +181,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Lions wearing next week?**
 
-Honolulu blue at home against Tennessee in Week 14 on Sunday, December 13, at 1:00 p.m. ET on FOX. In Week 13 at Atlanta the Lions wore the silver helmet, white jersey and white pants, as their Gameday Threads graphic showed, and won 20-12. After that, the black alternate returns against the Giants in Week 16.
+White at Minnesota in Week 15 on Sunday, December 20, at 8:20 p.m. ET on NBC. In Week 14 against Tennessee the Lions wore the silver helmet, Honolulu blue jersey and Honolulu blue pants and won 31-24. After that, the black alternate returns against the Giants in Week 16.
 
 **What jerseys do the Lions have in 2026?**
 

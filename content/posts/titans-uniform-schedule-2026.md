@@ -2,7 +2,7 @@
 title: "Titans Uniform Schedule 2026: What The Titans Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Titans uniform this week and every 2026 game: the first season in the new jerseys and the Music City Rivalries uniform."
 gradient: "linear-gradient(135deg, #4B92DB 0%, #2b6ea8 55%, #0C2340 130%)"
 coverImage: "/images/posts/titans-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["tennessee-titans"]
 ---
 
 Tennessee's 2026 uniform schedule is different from everyone else's, because every single week is a debut. The Titans unveiled a full rebrand in March, their first uniform change since 2018, and the new light blue home set has not played a regular season snap yet. There is no throwback on the calendar. What there is instead is a clean two-uniform system plus one brand-new third look: the Music City Rivalries uniform, revealed August 25 and confirmed for Week 10 against Jacksonville. Here is the full Tennessee Titans 2026 uniform schedule, week by week.
+
+**Update, December 13: what the Titans wore in Week 14.** Tennessee lost at the **Detroit Lions 31-24** in **the white helmet, white jersey and white pants**, confirmed from ESPN's game photos. The Lions wore the silver helmet, Honolulu blue jersey and Honolulu blue pants. Next up is Week 15 against Indianapolis at home on Sunday, December 20, at 1:00 p.m. ET on CBS. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 6: what the Titans wore in Week 13.** Tennessee beat the **Washington Commanders 27-20** in **the white helmet, Titans Blue jersey and white pants**, confirmed from ESPN's game photos. The Commanders wore the burgundy helmet, white jersey and gold pants. Next up is Week 14 at Detroit on Sunday, December 13, at 1:00 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -54,7 +56,7 @@ Here is the whole season at a glance. Week 9 is the bye. One game is now starred
   <div style="background: #4B92DB; color: #0C2340; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">at Cowboys</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue &middot; Light Blue Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #4B92DB; color: #0C2340; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Commanders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Titans Blue · White Pants</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div></div>
   <div style="background: #4B92DB; color: #0C2340; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Colts</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Titans Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #4B92DB; color: #0C2340; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Steelers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Titans Blue</div></div>
@@ -82,7 +84,7 @@ Tennessee has now confirmed the Week 1 combination and it is the one we wanted: 
 
 The road jersey is the better of the two, and it is not especially close. White base, "TENNESSEE" written across the chest in light blue, light blue numbers outlined in red. Putting the state name rather than the team name on the road jersey is a small idea executed well, and the light blue numerals give it a warmth that most white road sets never get near.
 
-Paired with the light blue pants, this is the best combination Tennessee owns. It projects to eight of the nine road games, everything except the trip to Dallas, and the one we would circle is Week 14 at Detroit, where light blue against Honolulu blue should look terrific.
+Paired with the light blue pants, this is the best combination Tennessee owns. It projects to eight of the nine road games, everything except the trip to Dallas, and the one we circled was Week 14 at Detroit, where light blue against Honolulu blue should have looked terrific. Tennessee wore white pants at Detroit instead.
 
 
 ## The "Music City" Rivalries Uniform, Revealed (Week 10 vs. Jaguars)
@@ -141,11 +143,11 @@ How does every one of these jerseys stack up? See our [Titans jerseys 2026 ranki
 
 **What jersey are the Titans wearing today?**
 
-Week 13 against Washington, December 6, worn: the white helmet, Titans Blue jersey and white pants, confirmed from ESPN's game photos. The Commanders wore the burgundy helmet, white jersey and gold pants. Final: Titans 27, Commanders 20. We grade the matchup a B-. Next up is Week 14 at Detroit on Sunday, December 13, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas was the light blue set, because the Cowboys wear white at home.
+Week 14 at Detroit, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Lions wore the silver helmet, Honolulu blue jersey and Honolulu blue pants. Final: Lions 31, Titans 24. We grade the matchup a C. Next up is Week 15 against Indianapolis at home on Sunday, December 20, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas was the light blue set, because the Cowboys wear white at home.
 
 **What jerseys are the Titans wearing this week?**
 
-Week 13 against Washington, December 6, worn: the white helmet, Titans Blue jersey and white pants, confirmed from ESPN's game photos. The Commanders wore the burgundy helmet, white jersey and gold pants. Final: Titans 27, Commanders 20. We grade the matchup a B-. Next up is Week 14 at Detroit on Sunday, December 13, at 1:00 p.m. ET on FOX. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas was the light blue set, because the Cowboys wear white at home.
+Week 14 at Detroit, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Lions wore the silver helmet, Honolulu blue jersey and Honolulu blue pants. Final: Lions 31, Titans 24. We grade the matchup a C. Next up is Week 15 against Indianapolis at home on Sunday, December 20, at 1:00 p.m. ET on CBS. For the rest of the season: Titans Blue at home and white on the road in the new uniform set, with one confirmed exception: the Music City Rivalries uniform in Week 10 against Jacksonville. Week 11 at Dallas was the light blue set, because the Cowboys wear white at home.
 
 **What uniform did the Titans wear last week?**
 
@@ -153,7 +155,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Titans wearing next week?**
 
-Week 11 at Dallas on Sunday, November 22: Titans Blue jerseys, light blue pants and white socks, confirmed by the team on November 18. It is the first time the 2026 uniforms have paired the blue jersey with the light blue pants.
+Week 15 against the Indianapolis Colts at home on Sunday, December 20 (1:00 p.m. ET, CBS). Our projection is the Titans Blue home jersey; the team has not posted its combination yet. In Week 14 at Detroit, Tennessee wore the white helmet, white jersey and white pants and lost 31-24.
 
 **What jerseys do the Titans have in 2026?**
 

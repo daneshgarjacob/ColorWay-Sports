@@ -3,7 +3,7 @@ title: "Bills Vs. Packers Uniforms: All White Vs. The 1923 Throwback On Sunday N
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-09"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-13"
 excerpt: "Bills vs. Packers uniforms for Sunday Night Football, December 13, 2026: Buffalo in all white and Green Bay in its navy 1923 throwback with the brown leather-look helmet, both posted by the teams on December 9. Kickoff, TV, each team's record and the story of the 1923 look."
 gradient: "linear-gradient(135deg, #1c2841 0%, #0b1220 55%, #00338D 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ league: "nfl"
 teams: ["green-bay-packers", "buffalo-bills"]
 resurfaceOnUpdate: true
 ---
+
+**Final: Bills 40, Packers 37.** Both teams wore what they posted, confirmed from ESPN's game photos: Buffalo in the white helmet, white jersey and white pants, and Green Bay in the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants. Every game is logged in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
 **The Bills wear all white at Green Bay on Sunday night, and the Packers wear their 1923 throwback.** Both teams posted it on Wednesday, December 9. Buffalo's post says "All white everything." Green Bay's says "Way back Wednesday (1923 specifically)." The game is **Sunday, December 13, at 8:20 p.m. Eastern on NBC from Lambeau Field.** That makes it white against navy, gold and a brown leather-look helmet.
 

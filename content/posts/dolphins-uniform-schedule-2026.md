@@ -2,7 +2,7 @@
 title: "Dolphins Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-13"
 excerpt: "The Dolphins uniform this week and every 2026 game: the white throwback, the Dark Water Rivalries uniform and every aqua and white game."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 coverImage: "/images/posts/dolphins-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["miami-dolphins"]
 ---
 
 Miami has confirmed two uniform games for 2026, and they sit at opposite ends of the taste spectrum. The white throwback comes out in Week 14 against Chicago, and it is still the best thing the franchise owns. The Dark Water Rivalries uniform closes the home schedule against Buffalo on January 3, and we have already said our piece about that one. Here is the full Miami Dolphins 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the aqua and white sets.
+
+**Update, December 13: what the Dolphins wore in Week 14.** Miami lost to the **Chicago Bears 29-23** in **the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants**, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Next up is Week 15 at Green Bay on Sunday, December 20, at 1:00 p.m. ET on FOX. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 9: it's throwback week.** Miami posted the white throwback for Sunday's game against the Bears: "Taking it back to the classics," with six photos of players in the **white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange, white pants with an aqua and orange stripe, and aqua socks**. The first photo reads "It's throwback week." It is the throwback's first game of 2026. [What the Dolphins and Bears wear on Sunday](/stories/dolphins-throwback-uniform-bears-2026).
 
@@ -122,11 +124,11 @@ How does every one of these jerseys stack up? See our [Dolphins jerseys 2026 ran
 
 **What jersey are the Dolphins wearing today?**
 
-Week 13 at Denver, December 6, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Broncos wore the navy helmet, Sunset Orange jersey and orange pants, with a patch for defensive line coach Jamar Cain. Final: Broncos 41, Dolphins 10. We grade the matchup a B+. Next up is Week 14 against Chicago at home on Sunday, December 13, at 1:00 p.m. ET on CBS, in the white throwback, which the team posted for the game on December 9. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Next up is Week 15 at Green Bay on Sunday, December 20, at 1:00 p.m. ET on FOX. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What jerseys are the Dolphins wearing this week?**
 
-Week 13 at Denver, December 6, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Broncos wore the navy helmet, Sunset Orange jersey and orange pants, with a patch for defensive line coach Jamar Cain. Final: Broncos 41, Dolphins 10. We grade the matchup a B+. Next up is Week 14 against Chicago at home on Sunday, December 13, at 1:00 p.m. ET on CBS, in the white throwback, which the team posted for the game on December 9. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Next up is Week 15 at Green Bay on Sunday, December 20, at 1:00 p.m. ET on FOX. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What uniform did the Dolphins wear last week?**
 
@@ -142,7 +144,7 @@ Four looks, two of them confirmed for dates. The standard white jersey projects 
 
 **When do the Dolphins wear their throwback uniform in 2026?**
 
-Once, at home in Week 14 against the Chicago Bears on Sunday, December 13. It is the white 1966 set with the leaping dolphin helmet logo, the uniform Miami wore through the 1973 championship season.
+Once, at home in Week 14 against the Chicago Bears on Sunday, December 13, a 29-23 loss. It is the white 1966 set with the leaping dolphin helmet logo, the uniform Miami wore through the 1973 championship season.
 
 **When do the Dolphins wear the Dark Water Rivalries uniform in 2026?**
 

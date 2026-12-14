@@ -2,7 +2,7 @@
 title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -16,7 +16,7 @@ teams: ["indianapolis-colts"]
 <img src="/images/posts/colts-uniform-schedule-2026/cover.jpg" alt="Indianapolis Colts 2026 game themes and promotions graphic announcing the alternate uniform schedule" style="width: 100%; border-radius: 10px; margin-bottom: 2.5em;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -2em; margin-bottom: 2.5em;">via the Indianapolis Colts</p>
 
-**Next: Week 14 at the Philadelphia Eagles on Sunday, December 13, at 1:00 p.m. ET on FOX.** Indianapolis is **expected** in **white**: all three Colts alternates are home games. The Colts' own game graphic, posted December 9, shows Colts players in white jerseys and white pants and Eagles players in green helmets, green jerseys and white pants. It is a hype graphic, not a uniform announcement, so we keep it as expected until the team posts its game-day look. Every Week 14 game is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
+**Update, December 13: what the Colts wore in Week 14.** Indianapolis won at the **Philadelphia Eagles 27-0** in the **white helmet, white jersey and white pants**, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. We grade the matchup a B-. Next up is Week 15 at the **Tennessee Titans on Sunday, December 20, at 1:00 p.m. ET on CBS**, where we expect white. Every Week 14 game is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2130743412395548844"></a></blockquote>
@@ -135,11 +135,11 @@ How does every one of these jerseys stack up? See our [Colts jerseys 2026 rankin
 
 **What jersey are the Colts wearing today?**
 
-Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up, after the Week 13 bye, is Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white; all three Colts alternates are home games. Week 15 is at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
+Week 14 at Philadelphia, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Next up is Week 15 at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS, where we expect white. This answer updates every week. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What jerseys are the Colts wearing this week?**
 
-Week 12 against the Giants, November 29, worn: the white helmet, royal blue jersey and white pants, confirmed from the team's game photos. The Giants wore the blue helmet, white jersey and white pants. Final: Giants 34, Colts 30. We grade the matchup a B. Next up, after the Week 13 bye, is Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white; all three Colts alternates are home games. Week 15 is at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
+Week 14 at Philadelphia, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Next up is Week 15 at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS, where we expect white. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What uniform did the Colts wear last week?**
 
@@ -147,7 +147,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Colts wearing next week?**
 
-Week 14 at Philadelphia on Sunday, December 13, at 1:00 p.m. ET on FOX, where we expect white, then Week 15 at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS, also expected in white. After that, Indiana Nights at home against Cincinnati in Week 16. The two road exceptions this season were Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wore royal blue.
+Week 15 at Tennessee on Sunday, December 20, at 1:00 p.m. ET on CBS, where we expect white. In Week 14 the Colts won 27-0 at Philadelphia in the white helmet, white jersey and white pants. After that, Indiana Nights at home against Cincinnati in Week 16. The two road exceptions this season were Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wore royal blue.
 
 **What jerseys do the Colts have in 2026?**
 

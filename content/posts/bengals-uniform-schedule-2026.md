@@ -3,7 +3,7 @@ topViewsRank: 2
 title: "Bengals Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Bengals uniform this week and every 2026 game: what Cincinnati wore, each result, its record by uniform, White Bengal Stripe night on New Year's Eve."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg"
@@ -18,7 +18,7 @@ teams: ["cincinnati-bengals"]
 
 **Update, December 10: Week 14 is confirmed.** For Stripe The Jungle against Kansas City on Sunday, December 13, the Bengals wear the **striped orange helmet, orange jersey, black pants with orange stripes and orange socks**, the combination they call **Orange-Black-Orange**, as the team announced on [Bengals.com](https://www.bengals.com/news/bengals-uniform-combination-week-14-2026-chiefs-stripe-the-jungle) on December 7. Per the team, Cincinnati is **3-2** in that exact combination since the 2021 redesign, last worn in Week 13 of 2024 against Pittsburgh, and wore it against the Chiefs in 2021 and 2022. It is the first time this season the orange jersey goes with black pants; the two orange games so far, both wins, had white pants. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
-**Final, December 6:** Week 13 at Cleveland, December 6, worn: the striped orange helmet, white jersey and black pants, as the team announced on December 1 and as ESPN's game photos show. The Browns wore the orange helmet, brown jersey and orange pants. Final: Browns 27, Bengals 10. We grade the matchup a B. Next up is Week 14 against Kansas City at home on Sunday, December 13, at 1:00 p.m. ET on FOX.
+**Final, December 13:** Week 14 against Kansas City at home, December 13, worn: the striped orange helmet, orange jersey and black pants, the Orange-Black-Orange combination the team announced on December 7, as ESPN's game photos show. The Chiefs wore the red helmet, white jersey and red pants. Final: Bengals 30, Chiefs 20. We grade the matchup a B-. Next up is Week 15 at Carolina on Sunday, December 20, at 1:00 p.m. ET on FOX.
 
 **Week 13:** the Bengals played at the Browns on Sunday, December 6, in the **striped orange helmet, white jersey, black pants with orange stripes and white socks**, as they posted on December 1 ("Battle of Ohio threads"). Per the team, they were 7-7 in that combination since the 2021 redesign going in. Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -28,9 +28,9 @@ The Bengals do something almost nobody in the NFL does: they wear white at home,
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #FB4F14;">Bengals Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 13 at Browns, Sun., Dec. 6):</strong> Worn: striped orange helmet, white jersey, black pants, as the team posted on December 1. Final: Browns 27, Bengals 10. <strong>Next:</strong> Week 14 vs. Chiefs, Sun., Dec. 13.</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 12 vs. Saints, Nov. 29):</strong> Orange helmet, black jersey, orange pants. Won 19-9. The Saints wore the white helmet, white jersey and white pants.</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-3, Orange 2-0, Black 2-1. Full breakdown below.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 14 vs. Chiefs, Sun., Dec. 13):</strong> Worn: striped orange helmet, orange jersey, black pants, as the team announced on December 7. Final: Bengals 30, Chiefs 20. <strong>Next:</strong> Week 15 at Panthers, Sun., Dec. 20.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Previous Game (Week 13 at Browns, Dec. 6):</strong> Orange helmet, white jersey, black pants. Lost 27-10. The Browns wore the orange helmet, brown jersey and orange pants.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-3, Orange 3-0, Black 2-1. Full breakdown below.</p>
 </div>
 
 Want them graded instead? Here is [every Cincinnati Bengals jersey ranked](/stories/bengals-jerseys-2026-ranked), worst to best.
@@ -79,7 +79,7 @@ Here is the whole season at a glance. Confirmed games are marked with a star: Op
 
 ## Bengals Record by Uniform in 2026
 
-Every game the Bengals have played, logged on our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) from team posts and game photos. Through Week 13, Cincinnati is **8-4**, and it has not lost in orange.
+Every game the Bengals have played, logged on our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) from team posts and game photos. Through Week 14, Cincinnati is **9-4**, and it has not lost in orange.
 
 | Combination (Helmet / Jersey / Pants) | Record | Games |
 |---|---|---|
@@ -89,10 +89,11 @@ Every game the Bengals have played, logged on our [NFL uniform tracker](/stories
 | Orange / White / Orange | 1-0 | W 34-17 at Falcons in Madrid (Wk 9) |
 | Orange / Black / White | 1-0 | W 43-36 in overtime vs. Titans (Wk 8) |
 | Orange / Black / Orange | 1-0 | W 19-9 vs. Saints (Wk 12) |
+| Orange / Orange / Black (Orange-Black-Orange) | 1-0 | W 30-20 vs. Chiefs (Wk 14) |
 | Orange / White / Black | 0-2 | L 30-27 at Steelers (Wk 3), L 27-10 at Browns (Wk 13) |
 | Orange / Black / Black | 0-1 | L 22-17 vs. Jaguars (Wk 4) |
 
-By jersey color: **white 4-3** (including the White Bengal), **orange 2-0**, **black 2-1**. The black jersey with orange pants against the Saints was a combination Cincinnati had not worn before this season, and it won.
+By jersey color: **white 4-3** (including the White Bengal), **orange 3-0**, **black 2-1**. The black jersey with orange pants against the Saints was a combination Cincinnati had not worn before this season, and it won.
 
 ## Open In Orange (Week 1 vs. Buccaneers, Confirmed)
 
@@ -152,33 +153,33 @@ How does every one of these jerseys stack up? See our [Bengals jerseys 2026 rank
 
 ## The Bottom Line
 
-Cincinnati is 8-4 and has used eight different combinations in twelve games. The orange jersey is unbeaten, the White Bengal won its one game, and the black jersey with orange pants, new for 2026, won against New Orleans. The orange against Kansas City in Week 14 is still the one we want to see most.
+Cincinnati is 9-4 and has used nine different combinations in thirteen games. The orange jersey is unbeaten, the White Bengal won its one game, and the black jersey with orange pants, new for 2026, won against New Orleans. The orange against Kansas City in Week 14 was the one we wanted to see most, and Cincinnati won it 30-20.
 
 ## Frequently Asked Questions
 
 **What are the Bengals wearing today?**
 
-The Bengals' last game was Week 13 at the Cleveland Browns on Sunday, December 6: the striped orange helmet, white jersey and black pants, as the team posted on December 1 and as ESPN's game photos show, a 27-10 loss. Their next game is Week 14 against the Kansas City Chiefs at home on Sunday, December 13 (1:00 p.m. ET, FOX). This answer updates every week.
+The Bengals' last game was Week 14 against the Kansas City Chiefs at home on Sunday, December 13: the striped orange helmet, orange jersey and black pants, as the team announced on December 7 and as ESPN's game photos show, a 30-20 win. Their next game is Week 15 at the Carolina Panthers on Sunday, December 20 (1:00 p.m. ET, FOX). This answer updates every week.
 
 **What color jersey are the Bengals wearing this week?**
 
-Week 14 is against the Kansas City Chiefs at home on Sunday, December 13. Last game, Week 13 at Cleveland on Sunday, December 6, Cincinnati wore the striped orange helmet, white jersey and black pants, as the Bengals posted on December 1, and lost 27-10.
+Week 15 is at the Carolina Panthers on Sunday, December 20. Last game, Week 14 against Kansas City on Sunday, December 13, Cincinnati wore the striped orange helmet, orange jersey and black pants, as the Bengals announced on December 7, and won 30-20.
 
 **Bengals uniform schedule 2026: what do they wear every week?**
 
-Played so far: Week 1 orange (vs. Buccaneers, W), Week 2 white (at Texans, W), Week 3 white with black pants (at Steelers, L), Week 4 all black below the orange helmet (vs. Jaguars, L), Week 5 orange (at Dolphins, W), Week 7 white (at Ravens, W), Week 8 black with white pants (vs. Titans, W), Week 9 white with orange pants (at Falcons in Madrid, W), Week 10 the all-white White Bengal (vs. Steelers, W), Week 11 white (at Commanders, L), Week 12 black with orange pants (vs. Saints, W), Week 13 white with black pants (at Browns, L). Still to come: orange with black pants vs. Kansas City (Week 14, confirmed by the team), and our projections: white at Carolina (Week 15) and Indianapolis (Week 16), standard white at home vs. Baltimore on New Year's Eve (Week 17) and black vs. Cleveland (Week 18). The grid at the top of this page has every week.
+Played so far: Week 1 orange (vs. Buccaneers, W), Week 2 white (at Texans, W), Week 3 white with black pants (at Steelers, L), Week 4 all black below the orange helmet (vs. Jaguars, L), Week 5 orange (at Dolphins, W), Week 7 white (at Ravens, W), Week 8 black with white pants (vs. Titans, W), Week 9 white with orange pants (at Falcons in Madrid, W), Week 10 the all-white White Bengal (vs. Steelers, W), Week 11 white (at Commanders, L), Week 12 black with orange pants (vs. Saints, W), Week 13 white with black pants (at Browns, L), Week 14 orange with black pants (vs. Chiefs, W). Still to come, our projections: white at Carolina (Week 15) and Indianapolis (Week 16), standard white at home vs. Baltimore on New Year's Eve (Week 17) and black vs. Cleveland (Week 18). The grid at the top of this page has every week.
 
 **What uniform did the Bengals wear last week?**
 
-Week 13 at the Cleveland Browns on Sunday, December 6: the striped orange helmet, white jersey and black pants, as the team announced on December 1 and as ESPN's game photos show, in a 27-10 loss. The Browns wore the orange helmet, brown jersey and orange pants. The week before, Week 12 against the New Orleans Saints on Sunday, November 29: the striped orange helmet, black jersey and orange pants, as the team announced on November 24 and as its game photos show, in a 19-9 win. Every game is logged on the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+Week 14 against the Kansas City Chiefs on Sunday, December 13: the striped orange helmet, orange jersey and black pants, as the team announced on December 7 and as ESPN's game photos show, in a 30-20 win. The Chiefs wore the red helmet, white jersey and red pants. The week before, Week 13 at the Cleveland Browns on Sunday, December 6: the striped orange helmet, white jersey and black pants, as the team announced on December 1 and as ESPN's game photos show, in a 27-10 loss. Every game is logged on the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
 **What are the Bengals wearing next week?**
 
-Week 14 against the Kansas City Chiefs at home on Sunday, December 13 (1:00 p.m. ET, FOX). Confirmed by the team on December 7: the striped orange helmet, orange jersey, black pants with orange stripes and orange socks, which the Bengals call Orange-Black-Orange. In Week 13 at Cleveland, Cincinnati wore the striped orange helmet, white jersey and black pants it posted on December 1 and lost 27-10, which makes it 7-8 in that look since 2021.
+Week 15 at the Carolina Panthers on Sunday, December 20 (1:00 p.m. ET, FOX). Our projection is the white road jersey; the team has not posted its combination yet. In Week 14 against Kansas City, Cincinnati wore the striped orange helmet, orange jersey and black pants it announced on December 7, which it calls Orange-Black-Orange, and won 30-20.
 
 **What is the Bengals' record in each uniform in 2026?**
 
-Through Week 13, 8-4 overall: 4-3 in white (including 1-0 in the White Bengal), 2-0 in orange and 2-1 in black. The table above breaks it down by helmet, jersey and pants.
+Through Week 14, 9-4 overall: 4-3 in white (including 1-0 in the White Bengal), 3-0 in orange and 2-1 in black. The table above breaks it down by helmet, jersey and pants.
 
 **What are the Bengals wearing against the Saints?**
 

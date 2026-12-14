@@ -2,7 +2,7 @@
 title: "49ers Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-13"
 excerpt: "The 49ers uniform this week and every 2026 game: the 1994 throwbacks three times and the all-black Rivalries uniform in Week 14 vs. the Rams."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 coverImage: "/images/posts/49ers-uniform-schedule-2026/cover.jpg"
@@ -21,11 +21,12 @@ teams: ["san-francisco-49ers"]
 
 The 49ers released their 2026 uniform schedule in July. San Francisco wears four looks this season: the scarlet home jersey for most home games, the white road set for most away games, the 1994 throwbacks three times (the red version at Dallas in Week 10 and at home against the Eagles in Week 17, and the white version at the Chargers in Week 15), and the all-black Rivalries uniform once, in Week 14 at home against the Rams. Every game is in the week-by-week grid below.
 
+**Update, December 13: what the 49ers wore in Week 14.** San Francisco beat the **Los Angeles Rams 27-12** at home in **the all-black Rivalries uniform, the black helmet, black jersey and black pants**, its one date on the team's schedule, as ESPN's game photos show. The Rams wore the royal helmet, white jersey and royal pants. Next up is Week 15 at the Chargers on Thursday, December 17, at 8:15 p.m. ET on Prime Video, in the white 1994 throwback. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
+
 **Update, December 6: what the 49ers wore in Week 13.** San Francisco won **33-23 at the New York Giants** in **the gold helmet, white jersey and gold pants**, as the team scheduled and as ESPN's game photos show. The Giants wore Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants. Next up is Week 14 against the Rams at home on Sunday, December 13, at 4:25 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **49ers jersey schedule for the rest of 2026**, from the team's announced specials and its scarlet-at-home, white-on-the-road pattern (full grid and every past week below):
 
-- **Week 14, Sunday, December 13, vs. Rams:** black Rivalries (team-announced)
 - **Week 15, Thursday, December 17, at Chargers:** white 1994 throwback (team-announced)
 - **Week 16, Sunday, December 27, at Chiefs:** white
 - **Week 17, Sunday, January 3, vs. Eagles:** red 1994 throwback (team-announced)
@@ -106,7 +107,7 @@ Scarlet at Levi's, white on the road, and four dates that break the pattern. Wee
   <div style="background: #AA0000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Vikings (MEX)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Scarlet · Gold Pants</div></div>
   <div style="background: #AA0000; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Seahawks</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Scarlet</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Gold Pants</div></div>
-  <div style="background: #1d1d1d; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Rams</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black Rivalries</div></div>
+  <div style="background: #1d1d1d; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Rams</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black Rivalries · Black Pants</div></div>
   <div style="background: #ffffff; color: #AA0000; border: 2px solid #B3995D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Chargers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White 1994 Throwback</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Chiefs</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #B3995D; color: #7a0000; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Eagles</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red 1994 Throwback</div></div>
@@ -125,11 +126,11 @@ How does every one of these jerseys stack up? See our [49ers jerseys 2026 rankin
 
 **What jersey are the 49ers wearing today?**
 
-Week 13 at the Giants, December 6, worn: the gold helmet, white jersey and gold pants, as the team scheduled and as ESPN's game photos show. The Giants wore Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants. Final: 49ers 33, Giants 23. We grade the matchup a B+. Next up is Week 14 against the Rams at home on Sunday, December 13, at 4:25 p.m. ET on FOX. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 14 against the Rams, December 13, worn: the all-black Rivalries uniform, the black helmet, black jersey and black pants, as the team scheduled and as ESPN's game photos show. The Rams wore the royal helmet, white jersey and royal pants. Final: 49ers 27, Rams 12. We grade the matchup a B+. Next up is Week 15 at the Chargers on Thursday, December 17, at 8:15 p.m. ET on Prime Video, in the white 1994 throwback. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What jerseys are the 49ers wearing this week?**
 
-Week 13 at the Giants, December 6, worn: the gold helmet, white jersey and gold pants, as the team scheduled and as ESPN's game photos show. The Giants wore Legacy Blue, the navy GIANTS wordmark helmet, royal blue jersey and white pants. Final: 49ers 33, Giants 23. We grade the matchup a B+. Next up is Week 14 against the Rams at home on Sunday, December 13, at 4:25 p.m. ET on FOX. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 14 against the Rams, December 13, worn: the all-black Rivalries uniform, the black helmet, black jersey and black pants, as the team scheduled and as ESPN's game photos show. The Rams wore the royal helmet, white jersey and royal pants. Final: 49ers 27, Rams 12. We grade the matchup a B+. Next up is Week 15 at the Chargers on Thursday, December 17, at 8:15 p.m. ET on Prime Video, in the white 1994 throwback. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What uniform did the 49ers wear last week?**
 
@@ -149,7 +150,7 @@ Three times. The red 1994 throwback comes out on the road at Dallas in Week 10 a
 
 **When do the 49ers wear the black Rivalries uniform in 2026?**
 
-The all-black Rivalries uniform is scheduled for one game: Week 14 at home against the Los Angeles Rams at Levi's Stadium.
+The all-black Rivalries uniform was scheduled for one game: Week 14 at home against the Los Angeles Rams at Levi's Stadium on December 13. The 49ers wore it and won 27-12.
 
 **What does the 49ers' Rivalries uniform look like?**
 
@@ -161,7 +162,7 @@ Two reasons. San Francisco's scarlet-and-gold is one of the most iconic color sc
 
 **Why are the 49ers wearing black?**
 
-The all-black set is San Francisco's Nike Rivalries uniform, a black helmet, jersey and pants with red numbers outlined in gold. The 49ers wear it once in 2026, in Week 14 at home against the Los Angeles Rams on Sunday, December 13.
+The all-black set is San Francisco's Nike Rivalries uniform, a black helmet, jersey and pants with red numbers outlined in gold. The 49ers wore it once in 2026, in Week 14 at home against the Los Angeles Rams on Sunday, December 13, a 27-12 win.
 
 **Why do the 49ers wear white at home?**
 

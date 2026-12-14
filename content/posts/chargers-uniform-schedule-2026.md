@@ -2,7 +2,7 @@
 title: "Chargers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-13"
 excerpt: "The Chargers uniform this week and every 2026 game: powder blue at home, the navy Super Chargers nights and every jersey and pants combo."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["los-angeles-chargers"]
 ---
 
 The Chargers did the thing we wish every team would do: on September 1 they published the entire 2026 uniform schedule, jersey and pants, for all 17 games. No projections needed anymore. Powder blue gets five of the eight home dates, the white road set covers eight of the nine away games, and the four alternate games we already knew about hold their spots: three all-navy Super Chargers nights at SoFi and the gold Charger Power trip to Tampa. Even the pants are locked in, and the pants are where this schedule gets interesting, because Los Angeles runs three different pant colors under each of its base jerseys. Here is the full Los Angeles Chargers 2026 uniform schedule, week by week, combo by combo.
+
+**Update, December 13: what the Chargers wore in Week 14.** Los Angeles won **41-18 at the Las Vegas Raiders** in **the white helmet, white jersey and white pants**, as on the team's September 1 schedule and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Next up is Week 15 against the 49ers at home on Thursday, December 17, at 8:15 p.m. ET on Prime Video. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 6: what the Chargers wore in Week 13.** Los Angeles lost **20-12 at the Tampa Bay Buccaneers** in **the white helmet, gold Charger Power jersey, white pants and gold socks**, as the team announced and as ESPN's game photos show. The Buccaneers wore the white creamsicle throwback, the white helmet with Bucco Bruce, white jersey and white pants. Next up is Week 14 at Las Vegas on Sunday, December 13, at 4:05 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -141,11 +143,11 @@ How does every one of these jerseys stack up? See our [Chargers jerseys 2026 ran
 
 **What jersey are the Chargers wearing today?**
 
-Week 13 at Tampa Bay, December 6, worn: the white helmet, gold Charger Power jersey, white pants and gold socks, as the team announced and as ESPN's game photos show. The Buccaneers wore the white creamsicle throwback, the white helmet with Bucco Bruce, white jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Las Vegas on Sunday, December 13, at 4:05 p.m. ET on CBS. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 14 at Las Vegas, December 13, worn: the white helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Chargers 41, Raiders 18. We grade the matchup a C. Next up is Week 15 against the 49ers at home on Thursday, December 17, at 8:15 p.m. ET on Prime Video. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What jerseys are the Chargers wearing this week?**
 
-Week 13 at Tampa Bay, December 6, worn: the white helmet, gold Charger Power jersey, white pants and gold socks, as the team announced and as ESPN's game photos show. The Buccaneers wore the white creamsicle throwback, the white helmet with Bucco Bruce, white jersey and white pants. Final: Buccaneers 20, Chargers 12. We grade the matchup an A-. Next up is Week 14 at Las Vegas on Sunday, December 13, at 4:05 p.m. ET on CBS. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 14 at Las Vegas, December 13, worn: the white helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Chargers 41, Raiders 18. We grade the matchup a C. Next up is Week 15 against the 49ers at home on Thursday, December 17, at 8:15 p.m. ET on Prime Video. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What uniform did the Chargers wear last week?**
 

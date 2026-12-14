@@ -2,7 +2,7 @@
 title: "Commanders Uniform & Jersey Schedule 2026: This Week's Jersey"
 category: NFL
 date: "2026-07-16"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-13"
 excerpt: "The Commanders uniform this week and every 2026 game: white is the new primary, burgundy nine times and the black Hail Raiser alternate twice."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["washington-commanders"]
 ---
 
 The Washington Commanders just released their full 2026 uniform schedule, and it comes with a real headline: the white jersey is now the primary. After appearing only three times as an alternate in 2025, the whites take over as the team's most-worn look, the burgundy jersey settles in as the nine-game heritage set, and the all-black "Hail Raiser" alternate makes two appearances, both at home. Here is every Commanders jersey and uniform for 2026, mapped week by week, plus the one wrinkle the schedule leaves open on purpose.
+
+**Update, December 13: what the Commanders wore in Week 14.** Washington beat the **Houston Texans 22-19 in overtime** at home in **the burgundy helmet, burgundy jersey and burgundy pants**, the burgundy on the team's published schedule, confirmed from ESPN's game photos. The Texans wore the navy helmet, white jersey and navy pants. Next up is Week 15 against Atlanta at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the Hail Raiser. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 6: what the Commanders wore in Week 13.** Washington lost **27-20 at the Tennessee Titans** in **the burgundy helmet, white jersey and gold pants**, confirmed from ESPN's game photos. We love this combination: burgundy, white and gold together is one of Washington's best looks. The team posted it on December 4 ("hellooooo gold pants"); [every game Washington has worn it and the history of the gold pants](/stories/commanders-white-jersey-gold-pants-2026). The Titans wore the white helmet, Titans Blue jersey and white pants. Next up is Week 14 against Houston at home on Sunday, December 13, at 1:00 p.m. ET on CBS. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -48,7 +50,7 @@ Here is the entire season at a glance. Burgundy is the heritage jersey, white is
   <div style="background: #111111; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 11</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Bengals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Hail Raiser · Black Pants</div></div>
   <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Cardinals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Burgundy Pants</div></div>
   <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Titans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Gold Pants</div></div>
-  <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy</div></div>
+  <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy · Burgundy Pants</div></div>
   <div style="background: #111111; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Hail Raiser</div></div>
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">at Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy</div></div>
   <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
@@ -100,11 +102,11 @@ How does every one of these jerseys stack up? See our [Commanders jerseys 2026 r
 
 **What jersey are the Commanders wearing today?**
 
-Week 13 at Tennessee, December 6, worn: the burgundy helmet, white jersey and gold pants, confirmed from ESPN's game photos. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 27, Commanders 20. We grade the matchup a B-. Next up is Week 14 against Houston at home on Sunday, December 13, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 14 against Houston, December 13, worn: the burgundy helmet, burgundy jersey and burgundy pants, confirmed from ESPN's game photos. The Texans wore the navy helmet, white jersey and navy pants. Final: Commanders 22, Texans 19 (OT). We grade the matchup a C-. Next up is Week 15 against Atlanta at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the Hail Raiser. This answer updates every week. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What jerseys are the Commanders wearing this week?**
 
-Week 13 at Tennessee, December 6, worn: the burgundy helmet, white jersey and gold pants, confirmed from ESPN's game photos. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 27, Commanders 20. We grade the matchup a B-. Next up is Week 14 against Houston at home on Sunday, December 13, at 1:00 p.m. ET on CBS. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
+Week 14 against Houston, December 13, worn: the burgundy helmet, burgundy jersey and burgundy pants, confirmed from ESPN's game photos. The Texans wore the navy helmet, white jersey and navy pants. Final: Commanders 22, Texans 19 (OT). We grade the matchup a C-. Next up is Week 15 against Atlanta at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the Hail Raiser. For the rest of the season: Burgundy is the most likely answer, since Washington wears it nine times including three road games. The white jersey is the new primary and gets six weeks, and the Hail Raiser black alternate has two confirmed home dates, Week 11 against Cincinnati and Week 15 against Atlanta.
 
 **What uniform did the Commanders wear last week?**
 
@@ -112,7 +114,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Commanders wearing next week?**
 
-Week 14 is against Houston at home on Sunday, December 13, at 1:00 p.m. ET on CBS, in burgundy on the team's schedule, after Washington wore the burgundy helmet, white jersey and gold pants in a 27-20 loss at Tennessee in Week 13. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
+Week 15 is against Atlanta at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the Hail Raiser, after Washington wore the burgundy helmet, burgundy jersey and burgundy pants in a 22-19 overtime win over Houston in Week 14. After that, burgundy more often than not. Check the grid above, because Washington wears burgundy on a few road trips too, which is where most guesses go wrong.
 
 **What jerseys do the Commanders have in 2026?**
 

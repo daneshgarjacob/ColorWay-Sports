@@ -2,7 +2,7 @@
 title: "Chiefs Uniform Schedule 2026: What The Chiefs Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Chiefs uniform this week and every 2026 game: red at home, white on the road except red at Miami, and no new alternate."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["kansas-city-chiefs"]
 
 While Buffalo was unveiling a gray alternate and a new blue helmet, and the Bears and Packers were being fitted for brand-new Rivalries uniforms, the Kansas City Chiefs announced nothing at all. That is not an oversight. The Chiefs are the most conservative uniform team in the league, and going into 2026 they have no new alternate, no throwback, and no announced plans for either. What they have is red for home, white for the road, and one combination that passes for variety. Here is the full Chiefs 2026 uniform schedule week by week.
 
-**Update, December 11: what the Chiefs are wearing in Week 14.** Kansas City plays at the **Cincinnati Bengals on Sunday, December 13, at 1:00 p.m. ET on FOX**, expected in the road set, the **red helmet, white jersey and red pants**. The Chiefs have no alternate and have announced nothing for 2026, and they have paired the white jersey with red pants in five road games this season. The Bengals posted their look on December 7: the striped orange helmet, orange jersey and black pants for Stripe The Jungle. Week 15 is at home against the **New England Patriots on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC**, expected in red. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+**Update, December 13:** Week 14 at Cincinnati was the road set, confirmed from ESPN's game photos: **red helmet, white jersey and red pants**, against the Bengals' striped orange helmet, orange jersey and black pants for Stripe The Jungle. **Final: Bengals 30, Chiefs 20.** Week 15 is at home against the **New England Patriots on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC**, expected in red. Every Week 14 game and uniform is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 3:** Week 13 at the Rams was the road set, confirmed from ESPN's game photos: **red helmet, white jersey and red pants**, against the Rams' gold Classic Sol throwback. **Final: Chiefs 17, Rams 10.** Every Week 13 game and uniform is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -64,7 +64,7 @@ There is a strong argument that the Chiefs simply got it right the first time. T
 
 ## The White Road Set (8 Games)
 
-White jersey, red pants, red helmet. The one change so far was **white on white at Seattle** on Sunday night in Week 7: the red helmet, white jersey and white pants, posted by the team as "White on white on Sunday night" and confirmed from its game photos. Eight of the nine road games, everything but Week 3 at Miami, where Kansas City wears red because the Dolphins are in white, including the two Thursday dates that bookend the back half of the season: Thanksgiving at Buffalo on November 26 and the following Thursday at the Rams on December 3. Both of those are worth circling for a different reason, because in each one the Chiefs are the plain half of the frame. Buffalo had its blue primary that night and the Rams were in the gold Classic Sol, so Kansas City in road whites was the neutral backdrop twice in eight days. At Buffalo it was the red helmet, white jersey and red pants, a 13-10 loss on a 57-yard field goal as time expired ([what both teams wore](/stories/bills-chiefs-thanksgiving-what-they-wore-2026)). At the Rams it was the same look, and a 17-10 win.
+White jersey, red pants, red helmet. The one change so far was **white on white at Seattle** on Sunday night in Week 7: the red helmet, white jersey and white pants, posted by the team as "White on white on Sunday night" and confirmed from its game photos. Eight of the nine road games, everything but Week 3 at Miami, where Kansas City wears red because the Dolphins are in white, including the two Thursday dates that bookend the back half of the season: Thanksgiving at Buffalo on November 26 and the following Thursday at the Rams on December 3. Both of those are worth circling for a different reason, because in each one the Chiefs are the plain half of the frame. Buffalo had its blue primary that night and the Rams were in the gold Classic Sol, so Kansas City in road whites was the neutral backdrop twice in eight days. At Buffalo it was the red helmet, white jersey and red pants, a 13-10 loss on a 57-yard field goal as time expired ([what both teams wore](/stories/bills-chiefs-thanksgiving-what-they-wore-2026)). At the Rams it was the same look, and a 17-10 win. At Cincinnati in Week 14 it was the same look again, and a 30-20 loss.
 
 
 ## The Red-on-Red Wrinkle
@@ -87,11 +87,11 @@ How does every one of these jerseys stack up? See our [Chiefs jerseys 2026 ranki
 
 **What jersey are the Chiefs wearing today?**
 
-Week 14 at Cincinnati on Sunday, December 13, at 1:00 p.m. ET on FOX, expected in the red helmet, white jersey and red pants. The Bengals wear orange over black pants, as they posted on December 7. Last time out, Week 13 at the Rams on Thursday night, December 3, Kansas City wore the red helmet, white jersey and red pants, confirmed from ESPN's game photos. Los Angeles wore its gold Classic Sol throwback, and Kansas City won 17-10 on Kenneth Walker III's fourth-quarter touchdown run. We grade the matchup a B+. Week 15 is at home against New England on Monday night, December 21, expected in red. This answer updates every week. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
+Week 14 at Cincinnati on Sunday, December 13, worn: red helmet, white jersey and red pants, confirmed from ESPN's game photos. The Bengals wore the striped orange helmet, orange jersey and black pants and won 30-20. We grade the matchup a B-. Next up is Week 15 at home against New England on Monday night, December 21, at 8:15 p.m. ET on ESPN and ABC, expected in red. This answer updates every week. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
 
 **What jerseys are the Chiefs wearing this week?**
 
-Week 14 at Cincinnati on Sunday, December 13, at 1:00 p.m. ET on FOX, expected in the red helmet, white jersey and red pants. The Bengals wear orange over black pants, as they posted on December 7. Last time out, Week 13 at the Rams on Thursday night, December 3, Kansas City wore the red helmet, white jersey and red pants, confirmed from ESPN's game photos. Los Angeles wore its gold Classic Sol throwback, and Kansas City won 17-10 on Kenneth Walker III's fourth-quarter touchdown run. We grade the matchup a B+. Week 15 is at home against New England on Monday night, December 21, expected in red. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
+Week 14 at Cincinnati on Sunday, December 13, worn: red helmet, white jersey and red pants, confirmed from ESPN's game photos. The Bengals wore the striped orange helmet, orange jersey and black pants and won 30-20. We grade the matchup a B-. Next up is Week 15 at home against New England on Monday night, December 21, at 8:15 p.m. ET on ESPN and ABC, expected in red. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
 
 **What uniform did the Chiefs wear last week?**
 
@@ -99,7 +99,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Chiefs wearing next week?**
 
-Red at home against New England in Week 15, Monday, December 21, at 8:15 p.m. ET on ESPN and ABC, after the trip to Cincinnati in white on Sunday, December 13. Kansas City wore white over red pants in the 17-10 win at the Rams on December 3. Red at home, white on the road, except Week 3 at Miami in red. Nine games in red, eight in white, and no alternates to complicate it.
+Red at home against New England in Week 15, Monday, December 21, at 8:15 p.m. ET on ESPN and ABC. Kansas City wore white over red pants in the 30-20 loss at Cincinnati on December 13. Red at home, white on the road, except Week 3 at Miami in red. Nine games in red, eight in white, and no alternates to complicate it.
 
 **What jerseys do the Chiefs have in 2026?**
 
@@ -115,7 +115,7 @@ None has been announced. Kansas City has not revealed an alternate or throwback 
 
 **When do the Chiefs wear white in 2026?**
 
-For eight of the nine road games, usually paired with red pants; at Seattle in Week 7 the Chiefs went white on white, with white pants. The exception is Week 3 at Miami, where the Dolphins wear white and Kansas City wears red. That included Thanksgiving at Buffalo on November 26 and the Thursday game at the Rams on December 3, both with red pants.
+For eight of the nine road games, usually paired with red pants; at Seattle in Week 7 the Chiefs went white on white, with white pants. The exception is Week 3 at Miami, where the Dolphins wear white and Kansas City wears red. That included Thanksgiving at Buffalo on November 26, the Thursday game at the Rams on December 3 and Week 14 at Cincinnati on December 13, all with red pants.
 
 **Do the Chiefs ever wear all red?**
 

@@ -2,7 +2,7 @@
 title: "Packers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-13"
 excerpt: "The Packers uniform this week and every 2026 game: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/packers-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["green-bay-packers"]
 ---
 
 Green Bay is getting a new uniform this year, and now we have seen all of it. The Packers are part of the 2026 Rivalries wave alongside the rest of the NFC North, and their set arrived at the league-wide reveal on August 25: a vintage 1919-inspired look with a cream matte helmet, the old interlocking GB logo, and a debut confirmed for **Week 5 against the Bears on October 11**. Here is the Packers 2026 uniform schedule week by week, with the new uniform where it lands.
+
+**Update, December 13: what the Packers wore in Week 14.** Green Bay lost **40-37 to the Buffalo Bills** on Sunday Night Football in **the 1923 Classic throwback: the brown leather-look helmet, navy jersey with gold numbers and tan pants**, as the team posted on December 9 and as ESPN's game photos show. The Bills wore the white helmet, white jersey and white pants. Next up is Week 15 at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 **Update, December 11: what the Packers are wearing in Week 14.** Green Bay hosts the **Buffalo Bills on Sunday Night Football, Sunday, December 13, at 8:20 p.m. ET on NBC**, in the **1923 Classic throwback: the brown leather-look helmet, navy jersey with gold numbers and tan pants**, confirmed by the team's December 9 post below. It is the throwback's first game of 2026. The Bills wear all white, from their own December 9 post. Week 15 is at home against the **Miami Dolphins on Sunday, December 20, at 1:00 p.m. ET on FOX**, where we expect the gold helmet and green jersey; Green Bay has not published a game-by-game schedule. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -136,11 +138,11 @@ How does every one of these jerseys stack up? See our [Packers jerseys 2026 rank
 
 **What jersey are the Packers wearing today?**
 
-Week 14 against Buffalo at home on Sunday Night Football, Sunday, December 13, at 8:20 p.m. ET on NBC, in the 1923 Classic throwback: the brown leather-look helmet, navy jersey and tan pants, confirmed by the team's December 9 post. The Bills wear all white. Last time out, Week 13 at New Orleans on December 6, Green Bay wore the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect green. This answer updates every week. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
+Week 14 against Buffalo at home on Sunday Night Football, December 13, worn: the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants, as the team posted on December 9 and as ESPN's game photos show. The Bills wore the white helmet, white jersey and white pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect green. This answer updates every week. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
 
 **What jerseys are the Packers wearing this week?**
 
-Week 14 against Buffalo at home on Sunday Night Football, Sunday, December 13, at 8:20 p.m. ET on NBC, in the 1923 Classic throwback: the brown leather-look helmet, navy jersey and tan pants, confirmed by the team's December 9 post. The Bills wear all white. Last time out, Week 13 at New Orleans on December 6, Green Bay wore the gold helmet, white jersey and gold pants, as the team posted on December 3 and as ESPN's game photos show. The Saints wore the gold helmet, black jersey and black pants. Final: Packers 33, Saints 20. We grade the matchup a B. Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect green. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
+Week 14 against Buffalo at home on Sunday Night Football, December 13, worn: the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants, as the team posted on December 9 and as ESPN's game photos show. The Bills wore the white helmet, white jersey and white pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect green. For the rest of the season: Vintage Green at Lambeau and Classic White on the road, with one confirmed exception: the new Rivalries uniform in Week 5 against the Bears. We have the 1923 throwback in Week 14 against Buffalo and the green jersey on the road at the Jets, Tampa Bay and the Rams. The all-white alternate the Packers ran the last two seasons is not in the lineup at all.
 
 **What uniform did the Packers wear last week?**
 
@@ -148,7 +150,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Packers wearing next week?**
 
-Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect the gold helmet and green jersey; Green Bay has not published a game-by-game schedule. Before that, the 1923 throwback at home against Buffalo in Week 14 on Sunday Night Football, December 13, from the team's December 9 game-week post, with the Bills in all white. In Week 13 at New Orleans, Green Bay wore the gold helmet, white jersey and gold pants it posted on December 3 and won 33-20. Otherwise green at home and white on the road.
+Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect the gold helmet and green jersey; Green Bay has not published a game-by-game schedule. In Week 14 against Buffalo on Sunday Night Football, Green Bay wore the 1923 throwback it posted on December 9 and lost 40-37, with the Bills in all white. Otherwise green at home and white on the road.
 
 **What jerseys do the Packers have in 2026?**
 
