@@ -441,6 +441,8 @@ Game page: [Music City Bowl](/bowl-games/music-city-bowl-2026).
 
 **Utah: red helmet, red jersey, red pants (Expected).** Not posted yet. As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
 
+**Utah's Fiesta Bowl helmet:** not shown yet, as of December 14. The charcoal helmet with the circle and feather and a desert sunset scene that the Fiesta Bowl's account quoted on X on December 10 is a fan's design, not a Utah reveal. Every special helmet Utah has worn in big games, and what is confirmed so far: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
+
 The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Utah picks a white jersey.
 
 Game page: [Fiesta Bowl](/bowl-games/fiesta-bowl-2026).
