@@ -2,8 +2,8 @@
 title: "Grizzlies Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-13"
-excerpt: "What are the Grizzlies wearing tonight? Their 2026-27 jersey schedule, updated December 13: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-14"
+excerpt: "What are the Grizzlies wearing tonight? Their 2026-27 jersey schedule, updated December 14: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #5D76A9 0%, #12173F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["memphis-grizzlies"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 13.** The Grizzlies wore the white Association Edition jersey in their last game, a 136-103 win over the Bucks on Saturday, December 12. Next is Monday, December 14 at home against the Warriors, in the navy Icon Edition jersey, with the Warriors in the white Association Edition jersey. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 14.** The Grizzlies wore the white Association Edition jersey in their last game, a 136-103 win over the Bucks on Saturday, December 12. Next is Monday, December 14 at home against the Warriors, in the navy Icon Edition jersey, with the Warriors in the white Association Edition jersey. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

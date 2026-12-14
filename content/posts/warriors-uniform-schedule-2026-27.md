@@ -2,8 +2,8 @@
 title: "Warriors Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-13"
-excerpt: "What are the Warriors wearing tonight? Their 2026-27 jersey schedule, updated December 13: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-14"
+excerpt: "What are the Warriors wearing tonight? Their 2026-27 jersey schedule, updated December 14: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D428A 0%, #FFC72C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["golden-state-warriors"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 13.** The Warriors wore the white Association Edition jersey in their last game, a 116-106 win at the Cavaliers on Saturday, December 12. Next is Monday, December 14 at the Grizzlies, in the white Association Edition jersey, with the Grizzlies in the navy Icon Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 14.** The Warriors wore the white Association Edition jersey in their last game, a 116-106 win at the Cavaliers on Saturday, December 12. Next is Monday, December 14 at the Grizzlies, in the white Association Edition jersey, with the Grizzlies in the navy Icon Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

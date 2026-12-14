@@ -3,7 +3,7 @@ title: "NFL Week 14 Uniforms 2026: What Every Team Is Wearing, Including The Pat
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-08"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-14"
 excerpt: "NFL Week 14 uniforms (Dec. 10-14): the Patriots wear the red Pat Patriot throwback against the Vikings on Thursday night, the 49ers wear their all-black Rivalries uniform against the Rams, the Dolphins bring out the white throwback against the Bears, plus the Bills in all white against the Packers' 1923 throwback on Sunday night, the Jaguars' Prowler throwback on Monday night and every other game, with grades."
 gradient: "linear-gradient(135deg, #C60C30 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/49ers-uniform-schedule-2026/cover.jpg"
@@ -139,11 +139,11 @@ Navy, gold and a leather-look helmet against royal, red and white under the ligh
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"So nice we're doing it twice," the Prowler throwback week before the Patriots game, September 23, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN.** Jacksonville wore the **Prowler throwback** for the first time this season in Week 3 against New England, confirmed by the team: the **throwback black helmet, throwback teal jersey and throwback white pants**. Our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) has it back for this Monday night game, **expected**; the Jaguars have not published a game-by-game uniform schedule, so we will mark it confirmed when the team posts its game-week combination.
+**Monday, 8:15 p.m. ET, ESPN.** Jacksonville wore the **Prowler throwback** for the first time this season in Week 3 against New England, confirmed by the team: the **throwback black helmet, throwback teal jersey and throwback white pants**. Our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) has it back for this Monday night game, and it is now **confirmed**: the team's game-week graphic on December 9 reads ["Prowlers are back,"](https://x.com/Jaguars/status/2130776526480371744) and its [game-day graphic](https://x.com/Jaguars/status/2132486371369730198) on Monday morning shows the teal throwback jersey with white pants.
 
 Pittsburgh is **expected** in **white** with the black helmet. The Steelers have published game themes but no jerseys, and white on the road is their rule apart from the color games at Tampa Bay and Cincinnati.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-white-road.jpg" alt="Pittsburgh Steelers white road jersey, expected at Jacksonville on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-prowler-throwback.jpg" alt="Jacksonville Jaguars teal Prowler throwback jersey, expected against the Steelers on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-white-road.jpg" alt="Pittsburgh Steelers white road jersey, expected at Jacksonville on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-prowler-throwback.jpg" alt="Jacksonville Jaguars teal Prowler throwback jersey, confirmed against the Steelers on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Confirmed</figcaption></figure></div>
 
 Teal and black against black and gold, a week after the Steelers won in their own 1933 throwback. There are a lot of throwbacks this week, and we really like that Jaguars throwback. Our matchup grade: **B**. See the [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026).
 
@@ -277,7 +277,7 @@ Purple over white against white over pewter is a plain one. Our matchup grade: *
 
 ### Monday, December 14
 
-- **Pittsburgh Steelers at Jacksonville Jaguars**, 8:15 p.m. ET, ESPN. Steelers: black helmet, white jersey (expected). Jaguars: Prowler throwback, black helmet, teal jersey, white pants (expected). Matchup grade: B.
+- **Pittsburgh Steelers at Jacksonville Jaguars**, 8:15 p.m. ET, ESPN. Steelers: black helmet, white jersey (expected). Jaguars: Prowler throwback, black helmet, teal jersey, white pants (confirmed by the team). Matchup grade: B.
 
 ### Byes
 

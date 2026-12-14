@@ -2,8 +2,8 @@
 title: "Cavaliers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-13"
-excerpt: "What are the Cavaliers wearing tonight? Their 2026-27 jersey schedule, updated December 13: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-14"
+excerpt: "What are the Cavaliers wearing tonight? Their 2026-27 jersey schedule, updated December 14: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #860038 0%, #FDBB30 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["cleveland-cavaliers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 13.** The Cavaliers wore the black Statement Edition jersey with gold C in their last game, a 116-106 loss to the Warriors on Saturday, December 12. Next is Tuesday, December 15 at home against the Spurs, in the black Statement Edition jersey with gold C, with the Spurs in the white Association Edition jersey. This page has every jersey in the Cavaliers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 14.** The Cavaliers wore the black Statement Edition jersey with gold C in their last game, a 116-106 loss to the Warriors on Saturday, December 12. Next is Tuesday, December 15 at home against the Spurs, in the black Statement Edition jersey with gold C, with the Spurs in the white Association Edition jersey. This page has every jersey in the Cavaliers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

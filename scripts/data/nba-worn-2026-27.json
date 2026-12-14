@@ -5110,6 +5110,91 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (76ers black Specter, Magic white pinstriped Association; https://www.espn.com/nba/game/_/gameId/401910092)"
+    },
+    "2026-12-13 BOS@BKN": {
+      "score": {
+        "away": 115,
+        "home": 105
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Nets black Icon, Celtics green Icon; https://www.espn.com/nba/game/_/gameId/401910098)"
+    },
+    "2026-12-13 DET@IND": {
+      "score": {
+        "away": 108,
+        "home": 122
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Classic Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pacers blue and gold Classic, Pistons white Association; https://www.espn.com/nba/game/_/gameId/401910100)"
+    },
+    "2026-12-13 HOU@CHI": {
+      "score": {
+        "away": 107,
+        "home": 115
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Bulls white Association, Rockets black Statement; https://www.espn.com/nba/game/_/gameId/401910101)"
+    },
+    "2026-12-13 LAC@SAS": {
+      "score": {
+        "away": 106,
+        "home": 111
+      },
+      "ot": true,
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Spurs silver Statement, Clippers navy Icon; https://www.espn.com/nba/game/_/gameId/401910102)"
+    },
+    "2026-12-13 NOP@SAC": {
+      "score": {
+        "away": 122,
+        "home": 110
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Kings white Association, Pelicans navy Icon; https://www.espn.com/nba/game/_/gameId/401910103)"
+    },
+    "2026-12-13 TOR@OKC": {
+      "score": {
+        "away": 110,
+        "home": 116
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Thunder blue Icon, Raptors white Association; https://www.espn.com/nba/game/_/gameId/401910099)"
     }
   }
 }

@@ -2,12 +2,17 @@
 title: "Jaguars Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-14"
 excerpt: "The Jaguars uniform this week and every 2026 game: the Bold City Rivalries jersey vs. the Colts, two London home games and every teal and white game."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
-coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover.jpg"
-coverImagePosition: "center center"
+coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover-prowler-gameday.jpg"
+coverImagePosition: "center 42%"
 coverImageFit: "cover"
+coverCredit:
+  author: "Jacksonville Jaguars"
+  url: "https://x.com/Jaguars/status/2132486371369730198"
+  license: "via the team"
+homepageHero: "2026-12-14"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-jacksonville-jaguars.png"
 league: nfl
@@ -16,7 +21,9 @@ teams: ["jacksonville-jaguars"]
 
 Jacksonville has named a uniform for exactly one game in 2026, and it is the right one: the brand-new Bold City Rivalries jersey, revealed August 25, against Indianapolis in Week 8. The rest of the schedule is teal at home and white on the road, with the Prowler throwback back for Week 14 against Pittsburgh, the black alternate at Dallas in Week 16, and one genuine oddity in the middle, back-to-back home games played in London. Here is the full Jacksonville Jaguars 2026 uniform schedule: the confirmed date first, then a week-by-week outlook for the teal home set and the white road set.
 
-**Update, December 6: what the Jaguars wore in Week 13.** Jacksonville lost **27-9 at the Chicago Bears** in **the black helmet, teal jersey and teal pants**, as the team posted on December 3 and as ESPN's game photos show. The Bears wore the white 1936 Classic throwback, the navy helmet with orange stripes, white jersey and navy pants. Next up is Week 14 against Pittsburgh at home on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
+**Update, December 14: the Prowler throwback is confirmed for tonight.** The Jaguars wear the **Prowler throwback against the Pittsburgh Steelers on Monday Night Football**, 8:15 p.m. ET on ESPN: the **throwback black helmet, throwback teal jersey and white pants**. The team's game-week graphic on December 9 reads ["Prowlers are back,"](https://x.com/Jaguars/status/2130776526480371744) and its [game-day graphic](https://x.com/Jaguars/status/2132486371369730198) this morning shows the teal throwback jersey with white pants. It is the second and last Prowler date of 2026; Jacksonville is 1-0 in it this season. The Steelers are expected in white.
+
+**December 6: what the Jaguars wore in Week 13.** Jacksonville lost **27-9 at the Chicago Bears** in **the black helmet, teal jersey and teal pants**, as the team posted on December 3 and as ESPN's game photos show. The Bears wore the white 1936 Classic throwback, the navy helmet with orange stripes, white jersey and navy pants. Next up is Week 14 against Pittsburgh at home on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
 **Update, November 30: what the Jaguars wore in Week 12.** Jacksonville beat the **Tennessee Titans on Sunday, November 29**, **Jaguars 37, Titans 20**, in the **black helmet, teal jersey and black pants**, the look from the team's [Week 12 Uni Combo post](https://x.com/Jaguars/status/2126347655425171600) on November 27, with the helmet confirmed from the game photos. Tennessee wore the white helmet, white jersey and light blue pants. Every Week 12 look is in our [NFL Week 12 uniform guide](/stories/nfl-week-12-uniforms-2026).
 
@@ -66,7 +73,7 @@ Here is the whole season at a glance. The confirmed jersey game is marked with a
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colts</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
-<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">The honest caveat the grid cannot show: only the <strong>Week 8 Rivalries game and the Week 13 teal at Chicago are confirmed</strong> by the Jaguars. The other home themes are promotional, such as Crucial Catch and Salute to Service, so the teal-home and white-road assignments are our projection based on the standard NFL convention and on what Jacksonville actually wore at home last season, which was overwhelmingly teal. The Prowler throwback, worn in Week 3 against New England, returns for the Week 14 Monday night game against Pittsburgh. Two road games break from white: Week 13 at Chicago is teal with teal pants, confirmed, with the Bears in their white 1936 Classic throwback, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.</p>
+<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">The honest caveat the grid cannot show: only the <strong>Week 8 Rivalries game, the Week 13 teal at Chicago and the two Prowler throwback games are confirmed</strong> by the Jaguars. The other home themes are promotional, such as Crucial Catch and Salute to Service, so the teal-home and white-road assignments are our projection based on the standard NFL convention and on what Jacksonville actually wore at home last season, which was overwhelmingly teal. The Prowler throwback, worn in Week 3 against New England, returns for the Week 14 Monday night game against Pittsburgh, confirmed by the team's "Prowlers are back" graphic on December 9. Two road games break from white: Week 13 at Chicago is teal with teal pants, confirmed, with the Bears in their white 1936 Classic throwback, and Week 16 at Dallas is the black alternate, with the Cowboys in their Arctic White alternate.</p>
 
 ## The "Bold City" Rivalries Uniform, Revealed (Week 8 vs. Colts)
 
@@ -155,7 +162,7 @@ Five looks with games. Teal is the base at home, black helmet over the teal jers
 Once, at home in Week 8 against the Indianapolis Colts on Sunday, November 1. The design was revealed on August 25 as Bold City: an alabaster jersey with a cursive Jaguars script, jaguar-spot numbers and black spotted pants, and a gloss teal helmet with a gold face mask and a 904 bumper. It stays in the rotation for three seasons.
 
 **Will the Jaguars wear the Prowler throwbacks in 2026?**
-Yes. Jacksonville wore the Prowler throwback in Week 3 against New England and brings it back for Week 14 against Pittsburgh on Monday Night Football.
+Yes. Jacksonville wore the Prowler throwback in Week 3 against New England and wears it again in Week 14 against Pittsburgh on Monday Night Football, December 14, confirmed by the team's game-week and game-day graphics.
 
 **What is the Jaguars' primary uniform for 2026?**
 Teal at home and white on the road. Teal projects to the seven home games not claimed by the Rivalries jersey, including both London games. The black alternate gets one game, Week 16 at Dallas.
