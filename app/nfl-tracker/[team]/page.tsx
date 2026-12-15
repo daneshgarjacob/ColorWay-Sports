@@ -63,18 +63,48 @@ export async function generateMetadata({
   };
 }
 
-function WeekCard({ game }: { game: NflGame }) {
+// Each week's league-wide guide ("nfl-week-14-uniforms-2026"), when one has been
+// written. Clarity (12/14) showed ~40% of phone taps on these pages landing on a
+// card's jersey photo or label, which went nowhere; the card now opens that
+// week's guide, at this club's own game section when the guide has one.
+// Parsed once per build and shared by all 32 team pages.
+const weekGuideCache = new Map<number, Promise<{ slug: string; headings: { id: string; text: string }[] } | null>>();
+
+function loadWeekGuide(week: number) {
+  let hit = weekGuideCache.get(week);
+  if (!hit) {
+    const slug = `nfl-week-${week}-uniforms-2026`;
+    hit = getPostBySlug(slug).then((p) =>
+      p ? { slug, headings: p.headings.filter((h) => h.level === 3).map(({ id, text }) => ({ id, text })) } : null,
+    );
+    weekGuideCache.set(week, hit);
+  }
+  return hit;
+}
+
+/** Link to the week's guide, deep-linked to the game when the guide has a section
+ *  heading naming both this club (full name) and the opponent. Null when no guide. */
+async function weekGuideHref(game: NflGame, teamName: string): Promise<string | null> {
+  if (game.bye) return null;
+  const guide = await loadWeekGuide(game.week);
+  if (!guide) return null;
+  const section = guide.headings.find((h) => h.text.includes(teamName) && h.text.includes(game.opponent));
+  return `/stories/${guide.slug}${section ? `#${section.id}` : ""}`;
+}
+
+function WeekCard({ game, guideHref }: { game: NflGame; guideHref?: string | null }) {
   const isPale = game.background.toLowerCase().startsWith("#f") || game.background.toLowerCase().startsWith("#e");
-  return (
-    <div
-      className="rounded-xl px-3 py-3 text-center min-h-[104px] flex flex-col justify-center"
-      style={{
-        background: game.background,
-        color: game.textColor,
-        border: isPale ? "1px solid #dfe3ea" : "none",
-        opacity: game.bye ? 0.55 : 1,
-      }}
-    >
+  const className =
+    "rounded-xl px-3 py-3 text-center min-h-[104px] flex flex-col justify-center" +
+    (guideHref ? " transition-[filter] hover:brightness-95 active:brightness-90" : "");
+  const style = {
+    background: game.background,
+    color: game.textColor,
+    border: isPale ? "1px solid #dfe3ea" : "none",
+    opacity: game.bye ? 0.55 : 1,
+  };
+  const body = (
+    <>
       {game.img && (
         <div className="mx-auto mb-2 h-[72px] w-[72px] rounded-lg bg-white/90 flex items-center justify-center overflow-hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -96,7 +126,33 @@ function WeekCard({ game }: { game: NflGame }) {
       <div className="text-[10px] font-semibold opacity-70 mt-1.5 leading-tight">
         {game.date ?? game.window}
       </div>
-    </div>
+      {guideHref && (
+        <div
+          aria-hidden
+          className="text-[10px] font-extrabold uppercase tracking-[0.06em] mt-1.5 leading-tight underline underline-offset-2 decoration-current/50"
+        >
+          {`Week ${game.week} Guide →`}
+        </div>
+      )}
+    </>
+  );
+  if (!guideHref) {
+    return (
+      <div className={className} style={style}>
+        {body}
+      </div>
+    );
+  }
+  return (
+    <Link
+      prefetch={false}
+      href={guideHref}
+      className={className}
+      style={style}
+      aria-label={`Week ${game.week}, ${game.matchup}: ${game.uniform}${game.confirmed ? " (confirmed)" : ""}. See every team's Week ${game.week} uniforms`}
+    >
+      {body}
+    </Link>
   );
 }
 
@@ -115,6 +171,9 @@ export default async function NflTeamCalendarPage({
   const homeGames = played.filter((g) => g.home).length;
   const roadGames = played.length - homeGames;
   const confirmed = played.filter((g) => g.confirmed).length;
+  const guideHrefs = new Map(
+    await Promise.all(entry.games.map(async (g) => [g.week, await weekGuideHref(g, entry.name)] as const)),
+  );
 
   // This week's game, from the same week grid the calendar below is built from,
   // plus the club's last played game out of the NFL tracker. Without these the
@@ -275,7 +334,7 @@ export default async function NflTeamCalendarPage({
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-2.5">
                 {games.map((g) => (
-                  <WeekCard key={g.week} game={g} />
+                  <WeekCard key={g.week} game={g} guideHref={guideHrefs.get(g.week)} />
                 ))}
               </div>
             </div>

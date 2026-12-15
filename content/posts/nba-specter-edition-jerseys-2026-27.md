@@ -16,6 +16,8 @@ Nike and the NBA confirmed a new uniform line on September 10, 2026, and it answ
 
 **Update, November 23:** the teams posted their official Specter photos on Monday, and they are collected below in [Official Team Photos](#official-team-photos-november-23). The 76ers posted theirs on November 30. How the first four looked in their November 29 debuts: [NBA Specter Edition Jerseys On The Court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026). The jerseys go on sale **November 30**: the Hawks' official page says online at the Hawks Shop that day and in their arena from December 3. Nike has not announced a price, so we have left it out.
 
+**Jake's Take:** Every Specter jersey really underwhelmed me in person and on camera compared to what I thought it was going to look like.
+
 **Why only these eight teams?** They are the NBA's oldest franchises: the Kings (1923), the Pistons (1937) and six teams from 1946. Together they are every team still around from the first NBA season, 1949-50, and the next-oldest team, the Wizards, started in 1961. The full answer, team by team: [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys)
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">

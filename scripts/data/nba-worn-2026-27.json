@@ -5196,6 +5196,20 @@
       "confirmed": true,
       "source": "ESPN game highlights (Thunder blue Icon, Raptors white Association; https://www.espn.com/nba/game/_/gameId/401910099)"
     },
+    "2026-12-14 BKN@DET": {
+      "score": {
+        "away": 108,
+        "home": 106
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pistons black Specter with flames, second time worn; Nets white BROOKLYN Association; https://www.espn.com/nba/game/_/gameId/401910105)"
+    },
     "2026-12-14 NOP@LAL": {
       "score": {
         "away": 103,
@@ -5209,6 +5223,20 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Lakers black Specter Edition with purple streaks, first time worn; Pelicans red Statement; https://www.espn.com/nba/game/_/gameId/401910114) and the Lakers' postgame photo, https://x.com/Lakers/status/2132709972391940471"
+    },
+    "2026-12-14 WAS@BOS": {
+      "score": {
+        "away": 103,
+        "home": 134
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Celtics dark green Specter, second time worn; Wizards red Icon; https://www.espn.com/nba/game/_/gameId/401910107)"
     }
   }
 }
