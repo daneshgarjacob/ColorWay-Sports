@@ -6,14 +6,13 @@ date: "2026-12-14"
 updatedDate: "2026-12-14"
 excerpt: "Is Spectrum SportsNet shutting down? Spectrum SportsNet says it will stop paying the Lakers' roughly $200 million a year rights fee and wind down, and the Lakers say they will fight it. Games stay on through this regular season, according to the first report by Puck's John Ourand. What was reported, what the 2011 Time Warner Cable deal was, how other NBA teams replaced their networks, where Lakers games could go in 2027-28, and what we still don't know."
 gradient: "linear-gradient(135deg, #552583 0%, #552583 60%, #FDB927 61%, #FDB927 100%)"
-coverImage: "/images/posts/spectrum-sportsnet-shutting-down-lakers-tv-2026/cover.jpg"
-coverImagePosition: "center 60%"
+coverImage: "/images/posts/lakers-home-jerseys-2026-27/lakers-purple-vs-hornets-from-the-stands.jpg"
+coverImagePosition: "center 50%"
 coverImageFit: "cover"
 coverCredit:
-  author: "Troutfarm27 / Wikimedia Commons"
-  url: "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg"
-  license: "CC BY 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  author: "Jake Daneshgar / ColorWay Sports"
+  url: "https://colorwaysports.com"
+  license: "our photo"
 kicker: "Explained"
 logoSrc: "/logos/leagues/nba.png"
 logoSrc2: "/logos/teams/nba-los-angeles-lakers.png"
@@ -135,6 +134,8 @@ Sources: [Awful Announcing on the Suns](https://awfulannouncing.com/nba/phoenix-
 ## A Small Thing Only We Track: The Spectrum Look
 
 If the channel goes away, so does the Spectrum SportsNet broadcast package Lakers fans have watched since 2012. When we [ranked every NBA local TV scorebug in 2026](/stories/every-nba-local-tv-scorebug-2026-ranked), Spectrum SportsNet's Lakers scorebug came in **seventh with a B**: clean, functional and short on personality. Whoever carries the Lakers next will design a new one, and we will grade it. For what the Lakers are wearing every night in the meantime, see the [Lakers uniform schedule](/stories/lakers-uniform-schedule-2026-27).
+
+**Jake's Take:** We are Lakers fans and we love Spectrum SportsNet. Whoever ends up carrying the games, my hope is simple: make it look good. The broadcast should be at least as nice to look at as the current Lakers scorebug, and ideally better.
 
 ## What We Don't Know Yet
 
