@@ -95,7 +95,7 @@ No. Buffalo's red helmet is confirmed for the Christmas Day game at Denver, with
 
 **Do the Bills have an alternate uniform in 2026?**
 
-Three: the red alternate (Week 18 against the Jets), the gray Nickel City set (Weeks 3 and 15) and the all-white Cold Front Rivalries uniform (Week 11 against Miami).
+Three: the red alternate (Week 18 against the Jets), the gray Nickel City set (Week 3; the Week 15 Bears game was changed to the red helmet with the blue jersey and white pants) and the all-white Cold Front Rivalries uniform (Week 11 against Miami).
 
 **Is this the first Thanksgiving game at the new Highmark Stadium?**
 

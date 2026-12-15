@@ -58,11 +58,11 @@ const FRESH_DAYS = 2;
 // team-photo cover. Sunday 12/6 is pinned to the NFL Week 13 guide by its
 // homepageHero; on unpinned days the lead rotates through these.
 const HERO_ROTATION = [
-  "nfl-week-13-uniforms-2026",
+  "nfl-week-15-uniforms-2026",
+  "college-football-playoff-first-round-uniforms-2026",
+  "lakers-worth-spectrum-sportsnet-money-2026",
   "nhl-hometown-remix-jerseys-ranked",
-  "knicks-specter-edition-jersey-2026-27",
-  "college-football-conference-championship-uniforms-2026",
-  "florida-basketball-throwback-uniforms-2026",
+  "nba-specter-edition-jerseys-on-court-first-games-2026",
 ];
 
 export default async function Home() {

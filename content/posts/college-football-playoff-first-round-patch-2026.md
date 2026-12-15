@@ -3,7 +3,7 @@ title: "The New College Football Playoff First Round Patch: What It Looks Like, 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-14"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-15"
 excerpt: "The College Football Playoff first round has a new jersey patch for 2026: a black rectangle with big white CFP letters, First Round, Presented By Allstate and the gold CFP logo. Indiana and Boise State showed it being sewn onto their jerseys. What it looks like, where it sits on the chest, how it differs from the stacked 2024 patch, and which teams wear it on December 18 and 19."
 gradient: "linear-gradient(135deg, #111111 0%, #111111 60%, #C9A646 61%, #E3C76A 100%)"
 cardStyle: words
@@ -66,6 +66,13 @@ BYU showed the patch being sewn onto its **royal jersey** in a video posted Dece
 
 That is the opposite side of the chest from where Indiana wore the 2024 patch, which sat above the Big Ten logo on the other side.
 
+**Update, December 15:** Three more teams showed the patch on December 14 and 15. **Tennessee** stitched it onto its **orange jerseys** directly above the First Horizon sponsor patch. **Texas** sewed it onto its **burnt orange jerseys** high on the chest by the collar. **Texas Tech** showed it on its **white jersey**, above the Big 12 logo. BYU, Tennessee and Texas also added **CFP logo decals to their helmets**: on the back of the helmet for all three, and on the front beside the "HORNS" bumper for Texas.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vol_Football/status/2132636231288635673"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The first round patch going onto Tennessee's orange jerseys, posted December 14, via <a href="https://x.com/Vol_Football" target="_blank" rel="noopener">@Vol_Football</a></p>
+
 ## How It Changed From 2024
 
 A comparison post on December 11 put Indiana's new patch next to the one Indiana wore in the 2024 first round at Notre Dame:
@@ -97,12 +104,12 @@ The patch is for the first round, the four campus games played by seeds 5 throug
 <thead><tr style="background: #111111; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">When</th><th style="padding: 10px 12px; text-align: left;">Patch shown so far</th></tr></thead>
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, December 18, 8 p.m. ET, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana, on white jerseys; BYU, on its royal jersey</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, noon ET, ABC/ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Not yet</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 3:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, on a white jersey</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 7:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Not yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, noon ET, ABC/ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, on its orange jersey</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 3:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, on a white jersey; Texas, on its burnt orange jersey</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 7:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, on its white jersey</td></tr>
 </tbody></table></div>
 
-BYU posted its full uniform for Friday on December 14: the white helmet, royal jersey and white pants ([BYU's classic look for its playoff debut](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026)). Every team's look, posted or expected, is in our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
+BYU posted its full uniform for Friday on December 14: the white helmet, royal jersey and white pants ([BYU's classic look for its playoff debut](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026)). Tennessee showed its white helmet and orange jersey on December 14 and 15 ([Tennessee's playoff look](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026)). Every team's look, posted or expected, is in our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
 
 ## Frequently Asked Questions
 

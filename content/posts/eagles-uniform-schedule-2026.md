@@ -2,7 +2,7 @@
 title: "Eagles Uniform Schedule 2026: What The Eagles Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-15"
 excerpt: "The Eagles uniform this week and every 2026 game: Kelly Green in Week 9 vs. the Giants and Week 16 vs. the Texans, all-black in Week 15 vs. Seattle."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
 coverImage: "/images/posts/eagles-uniform-schedule-2026/cover.jpg"
@@ -91,7 +91,7 @@ Worth saying plainly: Kelly Green is a better uniform than the midnight green pr
 
 ## The Black Alternate (Week 15, Confirmed)
 
-Philadelphia wears the all-black set, black jersey with the **black helmet**, for **Week 15 against the Seattle Seahawks on Saturday, December 19**. That is the club's one black game of 2026, confirmed alongside the Kelly Green dates on September 4.
+Philadelphia wears the all-black set, the **black helmet, black jersey and black pants**, for **Week 15 against the Seattle Seahawks on Saturday, December 19**, at 5:00 p.m. ET on FOX. That is the club's one black game of 2026, confirmed alongside the Kelly Green dates on September 4, and the team's graphic shows the full black-on-black look. [More on the Eagles' black game](/stories/eagles-all-black-seahawks-week-15-2026).
 
 We had this one wrong. Our read was that the black set would land on Christmas Eve against Houston, since a Thursday night in late December is exactly the stage a club picks for it. The Eagles went the other way: Kelly Green on Christmas Eve, black the week before against Seattle.
 
@@ -148,7 +148,7 @@ Week 15 is the black alternate at home against the Seahawks on Saturday, Decembe
 
 **What jerseys do the Eagles have in 2026?**
 
-Four uniforms. The midnight green primary carries the home schedule, and the only 2026 change to it is an updated wordmark rather than a redesign; the Week 1 opener against Washington was the green helmet, green jersey and white pants. The white road set covers all eight away games, and Week 2 at Tennessee is confirmed as white on white under the midnight green helmet. Kelly Green, the 1990s throwback that returned in 2023, has two confirmed dates, both at home: Week 9 against the Giants on Sunday, November 8, with New York in its Vintage White throwback, and Week 16 against the Texans on Thursday, December 24. The all-black set, worn with the black helmet, gets one game, Week 15 against the Seahawks on Saturday, December 19. Nothing in the closet is new for 2026.
+Four uniforms. The midnight green primary carries the home schedule, and the only 2026 change to it is an updated wordmark rather than a redesign; the Week 1 opener against Washington was the green helmet, green jersey and white pants. The white road set covers all eight away games, and Week 2 at Tennessee is confirmed as white on white under the midnight green helmet. Kelly Green, the 1990s throwback that returned in 2023, has two confirmed dates, both at home: Week 9 against the Giants on Sunday, November 8, with New York in its Vintage White throwback, and Week 16 against the Texans on Thursday, December 24. The all-black set, the black helmet, black jersey and black pants, gets one game, Week 15 against the Seahawks on Saturday, December 19. Nothing in the closet is new for 2026.
 
 **When do the Eagles wear Kelly Green in 2026?**
 
@@ -156,7 +156,7 @@ Two dates, both confirmed and both at Lincoln Financial Field: Week 9 against th
 
 **When do the Eagles wear the black alternate in 2026?**
 
-Week 15 against the Seattle Seahawks on Saturday, December 19, confirmed by the club on September 4. It is worn with the black helmet, and it is the only black game on the 2026 schedule.
+Week 15 against the Seattle Seahawks on Saturday, December 19, confirmed by the club on September 4. It is the full black set, the black helmet, black jersey and black pants, and it is the only black game on the 2026 schedule.
 
 **What is the Eagles' primary uniform for 2026?**
 
@@ -172,7 +172,7 @@ The alternates are. The Eagles confirmed all three alternate games by September 
 
 **Why are the Eagles wearing black?**
 
-The all-black set is Philadelphia's alternate, worn with the black helmet, and the club uses it for one game a year. In 2026 that game is Week 15 at home against the Seattle Seahawks on Saturday, December 19.
+The all-black set, the black helmet, black jersey and black pants, is Philadelphia's alternate, and the club uses it for one game a year. In 2026 that game is Week 15 at home against the Seattle Seahawks on Saturday, December 19.
 
 **Why do the Eagles wear Kelly Green?**
 

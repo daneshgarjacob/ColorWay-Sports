@@ -11,8 +11,8 @@
 // drops anything already shown above it and shows the first six left, so
 // keep more than six here. Re-rank from GA4 at the Monday diagnostic.
 export const MOST_READ: string[] = [
-  "nfl-week-13-uniforms-2026",
-  "college-football-conference-championship-uniforms-2026",
+  "nfl-week-15-uniforms-2026",
+  "college-football-playoff-first-round-uniforms-2026",
   "lions-uniform-schedule-2026",
   "bears-uniform-schedule-2026",
   "bengals-uniform-schedule-2026",

@@ -29,7 +29,7 @@ Here are all five Buffalo Bills jerseys for 2026, ranked worst to first and grad
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2081736362315624503"></a></blockquote>
 </div>
 
-Nickel City is the new alternate for 2026, a gray jersey worn with gray pants. The striping comes in shifting shades of gray, and the chest wordmark is replaced by a logo patch on the left side. It is worn under "The Charge," a new royal blue helmet with a metallic flake finish and a single red stripe. Buffalo has confirmed two home dates: the Los Angeles Chargers on Sunday, September 27, for the Huddle for Hunger and Hispanic Heritage game, and the Chicago Bears on Saturday, December 19.
+Nickel City is the new alternate for 2026, a gray jersey worn with gray pants. The striping comes in shifting shades of gray, and the chest wordmark is replaced by a logo patch on the left side. It is worn under "The Charge," a new royal blue helmet with a metallic flake finish and a single red stripe. It was worn once, against the Los Angeles Chargers on Sunday, September 27, for the Huddle for Hunger and Hispanic Heritage game. It had also been scheduled against the Chicago Bears on Saturday, December 19, but on December 15 [the Bills changed that game](/stories/bills-red-helmets-bears-week-15-2026) to the red helmet with the blue jersey and white pants.
 
 The helmet is the best new piece Buffalo has made in years. The jersey is the problem. Gray on gray takes the brightest palette in the AFC and turns it down to nothing, and without a second color below the waist, the blue socks and the blue shell do all the work of keeping it from reading as one gray block. A December Saturday in Buffalo with snow on the field is the best case for it, and the team picked that date for a reason.
 
@@ -108,7 +108,7 @@ It grades an A, the top mark in the closet. Nothing Buffalo has added since, fro
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. White Road</strong> · A- · eight road games, including the red-helmet Christmas game</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. Red Alternate</strong> · B+ · Week 18 vs. Jets</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>4. Cold Front</strong> · B- · Week 11 vs. Dolphins</p>
-  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>5. Nickel City</strong> · C+ · Week 3 vs. Chargers, Week 15 vs. Bears</p>
+  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>5. Nickel City</strong> · C+ · Week 3 vs. Chargers</p>
 </div>
 
 For the week-by-week plan, the [Buffalo Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026) marks which games the team has confirmed, and the [Bills uniform calendar](/nfl-tracker/bills) lays all 18 weeks out at a glance. Once a game is played, our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) logs what Buffalo actually wore and grades the matchup.
@@ -143,4 +143,4 @@ Once, at home against the New York Jets in Week 18. The NFL has not set the date
 
 **When do the Bills wear the Nickel City and Cold Front uniforms in 2026?**
 
-Nickel City is worn twice, both at home: Sunday, September 27 against the Chargers and Saturday, December 19 against the Bears. Cold Front is worn once, at home against the Dolphins on Sunday, November 22, the Salute to Service game.
+Nickel City is worn once, at home on Sunday, September 27 against the Chargers; the Bills changed the December 19 game against the Bears, where it had been scheduled, to the red helmet with the blue jersey and white pants. Cold Front is worn once, at home against the Dolphins on Sunday, November 22, the Salute to Service game.

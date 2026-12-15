@@ -154,7 +154,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Bears wearing next week?**
 
-White at Buffalo in Week 15 on Saturday, December 19, at 8:20 p.m. ET, then the Rivalries uniform against Green Bay on Christmas Day in Week 16. In Week 14 at Miami the Bears wore navy over white pants, because the Dolphins wore their white throwback, and won 29-23. Otherwise navy at home and white on the road.
+White at Buffalo in Week 15 on Saturday, December 19, at 8:20 p.m. ET, where the Bills wear the red helmet, blue jersey and white pants, then the Rivalries uniform against Green Bay on Christmas Day in Week 16. In Week 14 at Miami the Bears wore navy over white pants, because the Dolphins wore their white throwback, and won 29-23. Otherwise navy at home and white on the road.
 
 **What jerseys do the Bears have in 2026?**
 

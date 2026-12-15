@@ -157,6 +157,7 @@ export const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["texans", /^blue alternate/, "texans-navy-2nd-alternate.jpg"], // the H-Town Blue alternate
   ["dolphins", /dark water/, "dolphins-navy-rivalries.jpg"], // Dark Water Rivalries
   ["broncos", /^(orange )?throwback/, "broncos-mile-high-orange.jpg"], // Orange Crush, Wk 6 card
+  ["bills", /^red helmet · blue/, "bills-royal-home.jpg"], // Wk 15 vs Bears: red helmet with the blue jersey, white pants (Bills post 12/15)
   ["bills", /^red helmet/, "bills-white-road.jpg"], // Christmas: red helmet with the white set
   // 12/3 store photos (Fanatics/NFL Shop front laydowns) for the last four gaps.
   ["bears", /1936/, "bears-white-1936-classic.jpg"], // white 1936 Classic alternate

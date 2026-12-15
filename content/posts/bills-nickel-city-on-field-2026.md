@@ -96,7 +96,7 @@ Any one of those probably moves this back to a B−. All three and Buffalo has s
 
 ## When Will the Bills Wear the Nickel City Uniform?
 
-Twice at home in 2026: **Week 3 against the Chargers on Sunday, September 27** (the debut, a 24-16 Bills win), and next **Week 15 against the Bears on Saturday, December 19**. The December date is a standalone national window, which is the one that worries us most, because a muted gray under stadium lights in a Buffalo December is the least flattering possible showcase for this jersey. Full breakdown in our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
+Once in 2026: **Week 3 against the Chargers on Sunday, September 27** (the debut, a 24-16 Bills win). It was also scheduled for **Week 15 against the Bears on Saturday, December 19**, but on December 15 [the Bills changed that game](/stories/bills-red-helmets-bears-week-15-2026) to the red helmet with the blue jersey and white pants. Full breakdown in our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
 
 ## The Bottom Line on the Bills Nickel City Uniform On the Field
 
@@ -122,7 +122,7 @@ Nickel Gray sits at a similar value to concrete, shadowed seating, and an overca
 
 **When do the Bills wear the Nickel City uniforms in 2026?**
 
-Week 3 against the Los Angeles Chargers on Sunday, September 27, and Week 15 against the Chicago Bears on Saturday, December 19. Both are home games at Highmark Stadium.
+Once in 2026: Week 3 against the Los Angeles Chargers on Sunday, September 27, at Highmark Stadium. It was also scheduled for Week 15 against the Chicago Bears on Saturday, December 19, but on December 15 the Bills changed that game to the red helmet with the blue jersey and white pants.
 
 **Is the Charge helmet new for 2026?**
 

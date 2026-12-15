@@ -3,7 +3,7 @@ title: "What Are The Lakers Worth, And What Could Losing The Spectrum SportsNet 
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-14"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-15"
 excerpt: "How much are the Lakers worth? Forbes, Sportico and CNBC all put the team at about $12.5 billion, the price Josh Kushner and Bob Iger agreed to pay in August. Now Spectrum SportsNet says it will stop paying the Lakers' roughly $200 million a year local TV fee. Here are the reported numbers, what happened to other teams when their local TV money vanished, and what nobody knows yet."
 gradient: "linear-gradient(135deg, #552583 0%, #552583 60%, #FDB927 61%, #FDB927 100%)"
 cardStyle: words
@@ -23,7 +23,7 @@ This is the first story in a new ColorWay series on what teams are worth and how
 - **What are the Lakers worth?** About $12.5 billion. [Forbes](https://www.forbes.com/teams/los-angeles-lakers/) (October 2026) and [Sportico](https://www.sportico.com/valuations/teams/2026/nba-team-values-2026-warriors-knicks-lakers-1234947015/) both rank them third in the NBA at that number, behind the Warriors and Knicks.
 - **Who owns the Lakers?** Mark Walter is the majority owner. His sale to Kushner and Iger still needs a vote of the NBA's board of governors, according to [Front Office Sports](https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/) on December 8.
 - **How much does Spectrum pay the Lakers?** About $200 million a year, according to [Deadline](https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/).
-- **How much is still owed?** More than $1 billion over the 6½ seasons left on the deal, which runs through 2031-32, according to [ESPN](https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season).
+- **How much is still owed?** More than $1 billion over the 6½ seasons left on the deal, which runs through 2031-32, according to [ESPN](https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season). The Lakers say they can also extend it through 2037, which would add five more seasons.
 - **Does this lower the sale price?** Nobody has reported that. It is an open question.
 
 ## The Numbers
@@ -50,7 +50,7 @@ This is the first story in a new ColorWay series on what teams are worth and how
 
 - $200 million in local TV is about 32% of the $626 million revenue Forbes lists ($200M ÷ $626M). This is rough: Forbes counts revenue after revenue sharing and arena debt payments, so it is not a perfect match.
 - The local fee ($200 million) has been larger than each team's projected national TV share ($143 million).
-- 6½ seasons at about $200 million is about $1.3 billion, which lines up with ESPN's "more than $1 billion" still owed.
+- 6½ seasons at about $200 million is about $1.3 billion, which lines up with ESPN's "more than $1 billion" still owed. That counts only the term through 2031-32, not the Lakers' option to extend to 2037.
 
 ## What Happened To Other Teams
 
@@ -60,10 +60,14 @@ This is the first story in a new ColorWay series on what teams are worth and how
 
 One difference: the Lakers' deal is with Charter, a large company, not a bankrupt channel operator. Puck's John Ourand, who first reported the news, suggested the letter could be an attempt to negotiate a lower fee.
 
+## The Lakers' Answer
+
+**Updated December 15.** The Lakers sent Charter a three-page letter on Tuesday, signed by team president Lon Rosen and posted in full on X by Dan Woike of The Athletic. The team says Charter itself, not just its Spectrum SportsNet subsidiary, must keep paying; that the deal runs through 2032, and through 2037 if the Lakers choose to extend it; and that any attempt to force a mid-season renegotiation will not work. It calls the plan to keep airing games without paying "theft" and says a lawsuit is reasonably anticipated. The letter does not mention the size of the rights fee or the team sale. Read the full breakdown in [The Letter, Explained](/stories/lakers-letter-charter-spectrum-sportsnet-2026) and our [Spectrum SportsNet explainer](/stories/spectrum-sportsnet-shutting-down-lakers-tv-2026#the-lakers-letter-to-charter).
+
 ## What We Don't Know
 
 - Whether Charter actually stops paying, or whether this ends in a new, lower deal.
-- Whether the Lakers sue, and what a court would say about the remaining contract.
+- Whether the Lakers actually sue, as their December 15 letter says is likely, and what a court would say about the remaining contract.
 - Whether the Kushner and Iger price changes, or whether the NBA vote timing changes.
 - Where Lakers games air in 2027-28. Spectrum says it will keep airing games through this regular season, or until the Lakers sign a new partner.
 - Whether the NBA's planned league-wide local streaming package includes the Lakers.

@@ -117,7 +117,7 @@ A deep "Purple Dynasty" jersey with ivory and gold, chiseled rune-style numbers 
 
 A gray jersey with gray pants and shifting shades of gray striping, under the new royal blue Charge helmet. The helmet is the best new thing Buffalo has made in years. The rest takes the brightest colors in the AFC, royal blue and red, and turns them into one gray block. The Bills have one of the best looks in football and traded it for gray.
 
-**Worn:** September 27 vs. the Chargers. Next: December 19 vs. the Bears. [Every Bills jersey, ranked](/stories/bills-jerseys-2026-ranked).
+**Worn:** September 27 vs. the Chargers, its only game of 2026 after the Bills moved the December 19 Bears game to the red helmet. [Every Bills jersey, ranked](/stories/bills-jerseys-2026-ranked).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2086271059175616848"></a></blockquote>
@@ -135,7 +135,7 @@ The Buffalo Bills' Nickel City alternate, in our ranking: a gray jersey and gray
 
 **When do the Bills wear Nickel City?**
 
-They wore it on September 27 against the Chargers, and it is scheduled again for Saturday, December 19, against the Bears.
+They wore it on September 27 against the Chargers. It had been scheduled again for Saturday, December 19, against the Bears, but the Bills changed that game to the red helmet with the blue jersey and white pants.
 
 **Did the Jaguars wear their Rivalries uniforms against the Colts?**
 
