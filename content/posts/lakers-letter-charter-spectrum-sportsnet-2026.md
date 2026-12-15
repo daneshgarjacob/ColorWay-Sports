@@ -61,6 +61,8 @@ It is the team's answer to Monday's letter from Spectrum SportsNet, which said t
 - **Who is on the hook.** The Lakers' case rests on Charter, the parent company, still being liable even though a subsidiary now holds the rights.
 - **The bargaining question.** Puck's John Ourand, who broke the story, raised the possibility that Charter's letter was a push for a lower fee. The Lakers' letter says a forced mid-season renegotiation will not work.
 
+**Jake's Take:** I just want what is best for the fans. I want as many people as possible to be able to watch Lakers games. I understand that owning an NBA franchise is a business, but hopefully the Lakers and Spectrum can figure it out, because I really like how Spectrum formats its broadcasts. It is part of the reason I switched from DirecTV to Spectrum: to watch Lakers and Dodgers games, although this does not affect the Dodgers at all, just the Lakers. If the games do move, it could be a good time to update the score bug and the presentation, because it has been pretty outdated and a bit dark. I could see them lightening it up a little.
+
 ## What The Letter Does Not Say
 
 - **No dollar figures.** The letter never states the rights fee. The roughly $200 million a year figure comes from news reports such as [ESPN](https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract) and [Front Office Sports](https://frontofficesports.com/article/lakers-say-spectrum-sportsnet-must-pay-200m-tv-rights-fee/).

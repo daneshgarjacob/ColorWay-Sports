@@ -64,6 +64,8 @@ One difference: the Lakers' deal is with Charter, a large company, not a bankrup
 
 **Updated December 15.** The Lakers sent Charter a three-page letter on Tuesday, signed by team president Lon Rosen and posted in full on X by Dan Woike of The Athletic. The team says Charter itself, not just its Spectrum SportsNet subsidiary, must keep paying; that the deal runs through 2032, and through 2037 if the Lakers choose to extend it; and that any attempt to force a mid-season renegotiation will not work. It calls the plan to keep airing games without paying "theft" and says a lawsuit is reasonably anticipated. The letter does not mention the size of the rights fee or the team sale. Read the full breakdown in [The Letter, Explained](/stories/lakers-letter-charter-spectrum-sportsnet-2026) and our [Spectrum SportsNet explainer](/stories/spectrum-sportsnet-shutting-down-lakers-tv-2026#the-lakers-letter-to-charter).
 
+**Jake's Take:** I just want what is best for the fans. I want as many people as possible to be able to watch Lakers games. I understand that owning an NBA franchise is a business, but hopefully the Lakers and Spectrum can figure it out, because I really like how Spectrum formats its broadcasts. It is part of the reason I switched from DirecTV to Spectrum: to watch Lakers and Dodgers games, although this does not affect the Dodgers at all, just the Lakers. If the games do move, it could be a good time to update the score bug and the presentation, because it has been pretty outdated and a bit dark. I could see them lightening it up a little.
+
 ## What We Don't Know
 
 - Whether Charter actually stops paying, or whether this ends in a new, lower deal.

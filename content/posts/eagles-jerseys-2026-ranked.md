@@ -43,7 +43,7 @@ The black alternate is a black body with white numbers, the EAGLES wordmark on t
 
 It ranks last because it has nothing to do with Philadelphia. Black is not an Eagles color in any meaningful way, and on this jersey the one color that is, midnight green, is reduced to thin trim. It also takes an alternate date that could go to Kelly Green, which is a much better uniform. It does pair with the black helmet, which at least commits to the idea rather than putting a green shell on a black jersey. That gets it to a C+.
 
-When it is worn in 2026: once, in Week 15 at home against the Seattle Seahawks on Saturday, December 19, with the black helmet. The team has not announced pants.
+When it is worn in 2026: once, in Week 15 at home against the Seattle Seahawks on Saturday, December 19, with the black helmet and black pants, as the team's schedule graphic shows.
 
 ## 3. White Road Uniform
 

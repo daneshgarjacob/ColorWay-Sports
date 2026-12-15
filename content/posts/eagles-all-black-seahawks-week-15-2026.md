@@ -31,6 +31,8 @@ The Eagles' announcement on philadelphiaeagles.com lists the game the same way: 
 - **Jersey:** black.
 - **Pants:** black.
 
+**Jake's Take:** I love the Eagles' all black. The black is so similar to the dark green helmet, but it is the all-black helmet. It is one of the few that I really like. It gets an A- from me.
+
 ## Philadelphia's Three Alternate Games In 2026
 
 - **Week 9, Sunday, November 8:** Kelly Green against the Giants.
