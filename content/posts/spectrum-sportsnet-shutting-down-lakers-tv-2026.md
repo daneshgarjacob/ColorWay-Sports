@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-14"
 updatedDate: "2026-12-14"
-excerpt: "Is Spectrum SportsNet shutting down? Charter has told the Lakers it will close the channel and stop paying its roughly $200 million a year rights fee, Puck's John Ourand reported December 14. Games stay on through this regular season. What was reported, what the 2011 Time Warner Cable deal was, how other NBA teams replaced their networks, where Lakers games could go in 2027-28, and what we still don't know."
+excerpt: "Is Spectrum SportsNet shutting down? Spectrum SportsNet says it will stop paying the Lakers' roughly $200 million a year rights fee and wind down, and the Lakers say they will fight it. Games stay on through this regular season, according to the first report by Puck's John Ourand. What was reported, what the 2011 Time Warner Cable deal was, how other NBA teams replaced their networks, where Lakers games could go in 2027-28, and what we still don't know."
 gradient: "linear-gradient(135deg, #552583 0%, #552583 60%, #FDB927 61%, #FDB927 100%)"
 cardStyle: words
 kicker: "Explained"
@@ -14,7 +14,7 @@ league: "nba"
 teams: ["los-angeles-lakers"]
 ---
 
-**Charter has told the Lakers it is shutting down Spectrum SportsNet, the channel that airs most Lakers games, and that it will not pay the roughly $200 million a year it owes the team.** That is the report from **John Ourand of Puck**, posted on Monday afternoon, December 14. It is a report, not an announcement: as of this writing, **neither Charter nor the Lakers has said anything publicly**, and every follow-up story we could read credits Puck rather than its own sources.
+**Charter has told the Lakers it is shutting down Spectrum SportsNet, the channel that airs most Lakers games, and that it will not pay the roughly $200 million a year it owes the team.** That is the report from **John Ourand of Puck**, posted on Monday afternoon, December 14. **Both sides have now confirmed the basics.** A Spectrum SportsNet spokesperson told the Orange County Register that the channel sent the letter, does not expect to make its payments starting with the one due December 31, and intends to wind down. The Lakers answered on X that Charter is "threatening to walk away" from its commitment and that the team will fight to keep games on the air.
 
 The short version for fans: according to the reporting, **Lakers games stay on Spectrum SportsNet through the end of this regular season**, unless the team finds a new TV partner sooner. After that, nobody knows yet where the games go.
 
@@ -23,9 +23,32 @@ The short version for fans: according to the reporting, **Lakers games stay on S
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The first report, posted December 14, via <a href="https://x.com/Ourand_Puck" target="_blank" rel="noopener">@Ourand_Puck</a></p>
 
+## The Lakers And Spectrum Respond
+
+**Updated Monday evening, December 14.** About two hours after the first report, the Lakers posted a statement on X. The team says Charter, the owner of Spectrum SportsNet, is threatening to walk away from a commitment to broadcast Lakers games "for the next decade," and that the Lakers will always fight to keep games on the air.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2132637476422557816"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Lakers' statement, posted December 14, via <a href="https://x.com/Lakers" target="_blank" rel="noopener">@Lakers</a></p>
+
+Spectrum SportsNet has not posted anything itself, but a spokesperson gave a statement to the Orange County Register, shared by reporter Khobi Price. It says the channel sent a letter Monday stating that it does not expect to make the rights fee payments due under the agreement, beginning with the payment due December 31, 2026, and that it intends to wind down its operations.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/khobi_price/status/2132621147493769556"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Spectrum SportsNet's statement to the Orange County Register, via <a href="https://x.com/khobi_price" target="_blank" rel="noopener">@khobi_price</a></p>
+
+Two more details came from other reporters on Monday evening:
+
+- **More than $1 billion is still owed.** ESPN's Dave McMenamin [reported](https://x.com/mcten/status/2132656574141542597) that Spectrum SportsNet still owes the Lakers more than $1 billion on the 20-year contract, which he says runs through 2031-32.
+- **Why the Lakers and not the Dodgers.** Bill Shaikin of the Los Angeles Times [pointed out](https://x.com/BillShaikin/status/2132618033130873278) that Charter can do this because it owns Spectrum SportsNet outright, while the Dodgers own their channel, SportsNet LA.
+
+Notice the difference in wording. Spectrum says it "intends to wind down." The Lakers call it a threat. That gap is the fight to watch.
+
 ## Quick Answers
 
-- **Is Spectrum SportsNet shutting down?** That is what Charter told the Lakers in a letter, according to Puck's John Ourand. Neither Charter nor the Lakers has commented publicly.
+- **Is Spectrum SportsNet shutting down?** Spectrum SportsNet says it intends to wind down its operations, according to a spokesperson's statement to the Orange County Register. The Lakers call it a threat and say they will fight it.
 - **Can I still watch the Lakers on Spectrum SportsNet this season?** Yes, according to the reporting. The letter says the channel will keep producing and airing games through the end of this regular season, or until the Lakers sign with a new local partner, whichever comes first.
 - **How much money is involved?** About $200 million a year, the richest local TV deal in the NBA.
 - **When does Charter stop paying?** Right away, according to the reporting. The first missed payment would be the one due December 31.
@@ -43,7 +66,7 @@ Ourand posted the news on X just before 3 p.m. Pacific on Monday, with a link to
 - **It may be a negotiating move.** Ourand noted that Charter has not filed for bankruptcy, so the letter could be read as a push for a lower fee. Sports Media Watch wrote that he sounded doubtful of that reading.
 - **The Dodgers are not affected.** Spectrum SportsNet LA, which pays the Dodgers $334 million a season, is not part of the shutdown. Ourand has reported before that getting out of that deal would likely take a bankruptcy filing ([Sports Media Watch](https://www.sportsmediawatch.com/2026/12/spectrum-sportsnet-shudown-lakers-rsn-charter/)).
 
-**What we could not find:** any statement from Charter, Spectrum, the Lakers or the NBA. None of the follow-up stories we read included a comment from either side, or a "declined to comment." Heavy reported that Thrive Capital, the investment firm of incoming Lakers owner Josh Kushner, declined to comment. We will update this story if anyone speaks on the record.
+**Who has spoken:** Spectrum SportsNet, through a spokesperson, and the Lakers, on X (both above). We have not seen a statement from the NBA or from Charter's corporate accounts. Heavy reported that Thrive Capital, the investment firm of incoming Lakers owner Josh Kushner, declined to comment. We will keep updating this story.
 
 ## How The Lakers Got A $3 Billion TV Deal
 
@@ -108,7 +131,7 @@ If the channel goes away, so does the Spectrum SportsNet broadcast package Laker
 
 ## What We Don't Know Yet
 
-- **Whether Charter or the Lakers will confirm it.** Everything above traces back to one report, Ourand's in Puck.
+- **What the NBA says.** Both the Lakers and Spectrum SportsNet have now spoken. The league has not.
 - **Whether this is final or a bargaining move.** Charter has not filed for bankruptcy, and a lower fee could change the picture.
 - **Whether the Lakers can sue or collect.** No reporting yet on what the contract says about missed payments.
 - **Where games go after this regular season**, and whether the playoffs are covered. The letter, as reported, mentions the regular season only. National playoff games air on ESPN/ABC, NBC and Prime Video either way.
@@ -119,7 +142,7 @@ If the channel goes away, so does the Spectrum SportsNet broadcast package Laker
 
 ### Is Spectrum SportsNet shutting down?
 
-According to Puck's John Ourand, Charter told the Lakers in a letter on December 14, 2026, that it is closing Spectrum SportsNet. Neither Charter nor the Lakers has confirmed it publicly yet.
+Spectrum SportsNet sent the Lakers a letter on December 14, 2026, saying it does not expect to make its rights fee payments and intends to wind down its operations, a spokesperson told the Orange County Register. The Lakers responded that Charter is threatening to walk away from its commitment and that the team will fight to keep games on the air. The news was first reported by Puck's John Ourand.
 
 ### When is Spectrum SportsNet shutting down?
 
@@ -143,7 +166,7 @@ The Lakers and Time Warner Cable announced the deal on February 14, 2011. It was
 
 ### When does the Lakers TV deal end?
 
-Today's reports say it runs through the 2031-32 season. A December 2025 report said 2037. Neither number has been confirmed by the team or Charter.
+ESPN and today's other reports say it runs through the 2031-32 season. A December 2025 report said 2037, and the Lakers' own statement refers to "the next decade." The contract itself has not been made public.
 
 ### Does this affect Dodgers games on SportsNet LA?
 
@@ -167,4 +190,4 @@ Similar, not the same. The Clippers' channel, FanDuel Sports Network SoCal, belo
 
 ---
 
-*Sources: [Puck](https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout) (paywalled; we relied on the X post and the public write-ups linked above), [Awful Announcing](https://awfulannouncing.com/nba/spectrum-sportsnet-informs-lakers-shutdown.html), [Sports Media Watch](https://www.sportsmediawatch.com/2026/12/spectrum-sportsnet-shudown-lakers-rsn-charter/), [Heavy](https://heavy.com/sports/nba/los-angeles-lakers/lakers-200-million-setback-new-ownership/), [ESPN](https://www.espn.com/nba/story/_/id/49590362), [Fortune](https://fortune.com/2026/12/10/adam-silver-bob-iger-josh-kushner-las-vegas-lakers-12-5-billion/), [Clippers.com](https://www.nba.com/clippers/news/la-clippers-announce-2026-27-television-broadcast-plan). Last checked December 14, 2026, at 4:30 p.m. Pacific.*
+*Sources: [Puck](https://puck.news/sports/2026/12/the-lakers-200m-tv-headache-world-cup-netflix-fallout) (paywalled; we relied on the X post and the public write-ups linked above), [Awful Announcing](https://awfulannouncing.com/nba/spectrum-sportsnet-informs-lakers-shutdown.html), [Sports Media Watch](https://www.sportsmediawatch.com/2026/12/spectrum-sportsnet-shudown-lakers-rsn-charter/), [Heavy](https://heavy.com/sports/nba/los-angeles-lakers/lakers-200-million-setback-new-ownership/), [ESPN](https://www.espn.com/nba/story/_/id/49590362), [Fortune](https://fortune.com/2026/12/10/adam-silver-bob-iger-josh-kushner-las-vegas-lakers-12-5-billion/), [Clippers.com](https://www.nba.com/clippers/news/la-clippers-announce-2026-27-television-broadcast-plan). Statements from the Lakers and Spectrum SportsNet added December 14, 2026, at 7 p.m. Pacific.*
