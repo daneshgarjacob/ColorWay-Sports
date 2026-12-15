@@ -2,7 +2,7 @@
 title: "Pacers Jersey Schedule 2026-27: What The Pacers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-15"
 excerpt: "What are the Pacers wearing tonight? Every 2026-27 game's jersey, last game and next: 31 gold Statement, 15 ABA Classic and 11 City nights."
 gradient: "linear-gradient(135deg, #002D62 0%, #FDBB30 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["indiana-pacers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 14.** The Pacers wore the blue ABA road Classic Edition jersey in their last game, a 122-108 win over the Pistons on Sunday, December 13. Next is Wednesday, December 16 at home against the Warriors, in the white Association Edition jersey, with the Warriors in the black Statement Edition jersey with GOLDEN STATE.
+**Updated Tuesday, December 15.** The Pacers wore the blue ABA road Classic Edition jersey in their last game, a 122-108 win over the Pistons on Sunday, December 13. Next is Wednesday, December 16 at home against the Warriors, in the white Association Edition jersey, with the Warriors in the black Statement Edition jersey with GOLDEN STATE.
 
 **Season so far:** 25 games played, 10-15. They have worn the Statement Edition 11 times, the Classic Edition seven times, the Association Edition five times and the Icon Edition twice, every game as scheduled. For the full season the Statement Edition is scheduled most, 32 games. The next special night is **Sunday, December 27 at the Nuggets**: the blue ABA road Classic Edition jersey, the first of eight Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->

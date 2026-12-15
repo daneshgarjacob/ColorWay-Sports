@@ -1960,6 +1960,49 @@
       ],
       "shopQuery": "Jacksonville Jaguars throwback jersey",
       "_editorNote": "Added by the Mon 12/14 scheduled morning run; NOT yet seen by Jake. No colorwayGrade: the site has no letter grade for the Prowler throwback itself (only the matchup grade B and its No. 5 place on the throwback list), so it is left out until Jake gives one. Image is from the Jaguars' Dec. 14 'counting down the hours' post (No. 39 in the full throwback); tweet is the team's Dec. 14 game-day graphic; both read through X's embed feed 12/14. Why-line is a placeholder in our voice. Needs the final score after the game."
+    },
+    "2026-12-15": {
+      "team": "New Jersey Devils",
+      "teamShort": "Devils",
+      "league": "NHL",
+      "season": "2026-27",
+      "edition": "Hometown Remix",
+      "jerseyName": "Black Hometown Remix (Black With A Red NJ And Red Sleeve Stripes)",
+      "colorwayGrade": "C+",
+      "image": "/images/jersey-of-the-day/devils-hometown-remix-2026-12-15.jpg",
+      "imageAlt": "The Devils' game-day graphic for the Rangers game: a player in the black Hometown Remix sweater with a large red NJ crest and two red stripes on each sleeve",
+      "imagePosition": "center 20%",
+      "credit": {
+        "text": "New Jersey Devils",
+        "url": "https://x.com/NJDevils/status/2132838114821599243",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/NJDevils/status/2132838114821599243",
+        "label": "The Devils' game-day graphic, with the black Remix sweater"
+      },
+      "worn": {
+        "date": "2026-12-15",
+        "matchup": "vs. New York Rangers, 7:00 p.m. ET, Prudential Center",
+        "status": "Confirmed",
+        "note": "On the team's schedule for tonight, and the Devils' own game-day graphic shows the black Hometown Remix sweater."
+      },
+      "why": "Red on black is the Devils' best color combination, and the NJ is big enough to read from the upper deck. It still plays it safe.",
+      "whyPlaceholder": true,
+      "story": "The Devils wear their black Hometown Remix sweater tonight at home against the Rangers, the fourth of 10 nights on the team's schedule for it this season. It is black with a large red NJ on the chest, taken out of its usual circle, and two red stripes on each sleeve. New Jersey is 2-1 in it so far: a 3-2 loss to Montreal in its debut on November 18, then wins over Calgary and Winnipeg. We grade it a C+ and ranked it No. 23 of the 32 Remix jerseys, the best of the dark sweaters with one color.",
+      "scheduleSlug": "devils-uniform-schedule-2026-27",
+      "scheduleLabel": "Devils 2026-27 uniform schedule",
+      "related": [
+        {
+          "slug": "devils-hometown-remix-jersey-debut-canadiens-2026",
+          "label": "Devils Hometown Remix: every detail and our grade"
+        },
+        {
+          "slug": "nhl-hometown-remix-jerseys-ranked",
+          "label": "Every Hometown Remix jersey, ranked"
+        }
+      ],
+      "_editorNote": "Added by the Tue 12/15 scheduled morning run; NOT yet seen by Jake. Grade C+ is the existing grade in devils-hometown-remix-jersey-debut-canadiens-2026 and wild-blues-jets-devils-hometown-remix-debuts-this-week-2026. Image and tweet are the Devils' Dec. 15 game-day graphic, read through X's embed feed and viewed 12/15. Record 2-1 from content/data/nhl-uniform-records-2026-27.json. Why-line is a placeholder built from our debut story's words. Needs the final score after the game."
     }
   }
 }

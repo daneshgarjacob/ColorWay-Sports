@@ -2,7 +2,7 @@
 title: "Minnesota Wild Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-15"
 excerpt: "What the Wild wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #154734 0%, #A6192E 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["minnesota-wild"]
 ---
 
 <!-- nhl-top:start -->
-The Minnesota Wild wore the black Hometown Remix sweater in their last game, a 3-1 win over the Winnipeg Jets at Grand Casino Arena on Saturday, December 12. Next up is Tuesday, December 15, at home against the Toronto Maple Leafs at Grand Casino Arena, and the Wild are expected in the forest green home sweater.
+The Minnesota Wild wore the black Hometown Remix sweater in their last game, a 3-1 win over the Winnipeg Jets at Grand Casino Arena on Saturday, December 12. Next up is tonight, Tuesday, December 15, at home against the Toronto Maple Leafs at Grand Casino Arena, and the Wild are expected in the forest green home sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Wild Sweater Check, Updated Monday, December 14, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>21</strong>, the forest green home sweater <strong>9</strong>, the black Hometown Remix sweater <strong>4</strong>, the 78s Alternate <strong>1</strong> <span style="color: #8892a0;">(35 of 35 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, December 26 vs. the Winnipeg Jets: the black Hometown Remix sweater, its 5th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Wild Sweater Check, Updated Tuesday, December 15, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>21</strong>, the forest green home sweater <strong>9</strong>, the black Hometown Remix sweater <strong>4</strong>, the 78s Alternate <strong>1</strong> <span style="color: #8892a0;">(35 of 35 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, December 26 vs. the Winnipeg Jets: the black Hometown Remix sweater, its 5th night this season.</span></div></div>
 
 This is the full Minnesota Wild uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -75,7 +75,7 @@ The home dark, the road white, and The 78s, the kelly green and yellow alternate
 
 **What are the Minnesota Wild wearing tonight?**
 
-Next game, Tuesday, December 15, at home against the Toronto Maple Leafs: expected to wear the forest green home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Wild have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Toronto Maple Leafs: expected to wear the forest green home sweater. Expected calls follow the league default (dark at home, white on the road) unless the Wild have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Minnesota Wild Hometown Remix jersey look like?**
 

@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-15"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills bring back gray Nickel City against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/vikings-uniform-schedule-2026/rivalries-group.jpg"
@@ -15,6 +15,7 @@ coverCredit:
   license: "via the team"
 logoSrc: "/logos/leagues/nfl.png"
 kicker: "This Week"
+homepageHero: "2026-12-15"
 league: nfl
 teams: []
 resurfaceOnUpdate: true
@@ -117,7 +118,7 @@ Navy and silver against white, royal and yellow. See the [Cowboys 2026 uniform s
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Vikings' July 29 post, via <a href="https://x.com/Vikings" target="_blank" rel="noopener">@Vikings</a></p>
 
-**Sunday, 8:20 p.m. ET, NBC.** Minnesota listed the uniform for every 2026 home game in July, and this is the date for the new **Rivalries** uniform, **scheduled**, its first game. Revealed on August 25, it is a **deep "Purple Dynasty" jersey with ivory and metallic gold, two-tone numbers cut to look like runes and Nordic knot trim drawn from the Gjallarhorn**, under a **matte purple helmet with the ivory horn, a gold knot stripe, a gold facemask and SKOL in Viking Age runes on the front bumper**. The reveal photos show it with purple pants. It is also the Vikings' Walter Payton NFL Man of the Year game.
+**Sunday, 8:20 p.m. ET, NBC.** Minnesota listed the uniform for every 2026 home game in July, and this is the date for the new **Rivalries** uniform, **confirmed**, its first game: the Vikings posted a "Rivalries, MIN vs. DET, Week 15" graphic on December 13 with the words ["Rocking the Rivalries a week from tonight."](https://x.com/Vikings/status/2132284436230127762) Revealed on August 25, it is a **deep "Purple Dynasty" jersey with ivory and metallic gold, two-tone numbers cut to look like runes and Nordic knot trim drawn from the Gjallarhorn**, under a **matte purple helmet with the ivory horn, a gold knot stripe, a gold facemask and SKOL in Viking Age runes on the front bumper**. The reveal photos show it with purple pants. It is also the Vikings' Walter Payton NFL Man of the Year game.
 
 Detroit is **expected** in **white** with the silver helmet, the road set our Lions page has for this trip. The pants come with the team's game-week post.
 
@@ -213,7 +214,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **New York Jets at Arizona Cardinals**, 4:05 p.m. ET, FOX. Jets: green helmet, Gotham Green jersey (expected). Cardinals: white jersey (scheduled).
 - **Denver Broncos at Las Vegas Raiders**, 4:25 p.m. ET, CBS. Broncos: Summit White jersey (scheduled). Raiders: silver helmet, black jersey (expected).
 - **Dallas Cowboys at Los Angeles Rams**, 4:25 p.m. ET, CBS. Cowboys: silver helmet, navy jersey (scheduled). Rams: royal helmet, white jersey (scheduled).
-- **Detroit Lions at Minnesota Vikings**, 8:20 p.m. ET, NBC. Lions: silver helmet, white jersey (expected). Vikings: Rivalries, matte purple helmet with a gold facemask, purple jersey (scheduled).
+- **Detroit Lions at Minnesota Vikings**, 8:20 p.m. ET, NBC. Lions: silver helmet, white jersey (expected). Vikings: Rivalries, matte purple helmet with a gold facemask, purple jersey (confirmed).
 
 ### Monday, December 21
 
