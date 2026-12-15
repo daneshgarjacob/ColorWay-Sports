@@ -20,6 +20,10 @@ league: nfl
 teams: ["jacksonville-jaguars", "pittsburgh-steelers"]
 ---
 
+## What Happened
+
+**Update, December 14: Final: Jaguars 27, Steelers 9.** Jacksonville wore the Prowler throwback as announced, the black helmet with the original jaguar head, teal jersey and white pants, and Pittsburgh wore the black helmet, white jersey and gold pants, both confirmed from ESPN's game photos. The Jaguars are now **2-0 in the Prowler throwback this season**, after a 35-6 win over New England in Week 3. Every game is logged in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+
 **The Jaguars wear the Prowler throwback tonight against the Pittsburgh Steelers on Monday Night Football.** That is the **black helmet with the original jaguar-head logo, the teal jersey with a prowling jaguar on the sleeve, and white pants**, the look Jacksonville wore when it entered the NFL in 1995. Kickoff is **8:15 p.m. ET on ESPN** at EverBank Stadium, Monday, December 14, 2026.
 
 The team confirmed it in its **Week 14 uniform combo post** on December 10, a graphic titled "Monday Night Prowlers." with two players in the full throwback and the caption "You want 'em? You got 'em."
@@ -54,7 +58,7 @@ Tonight is the second of two Prowler dates on Jacksonville's 2026 schedule. The 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"So nice we're doing it twice," both 2026 Prowler dates, September 23, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
-**Record in it this season: 1-0.** The Jaguars beat New England **35-6** in the Prowler throwback on Sunday, September 27. It is **No. 5** on our list of [the best NFL throwback uniforms of 2026](/stories/best-nfl-throwback-uniforms-2026-ranked).
+**Record in it this season: 2-0.** The Jaguars beat New England **35-6** in the Prowler throwback on Sunday, September 27, and beat Pittsburgh **27-9** in it on Monday night. It is **No. 5** on our list of [the best NFL throwback uniforms of 2026](/stories/best-nfl-throwback-uniforms-2026-ranked).
 
 ## EverBank Stadium's Last Night Game In Its Current Form
 
@@ -64,7 +68,7 @@ The same preview notes that the Steelers and Jaguars were AFC Central rivals fro
 
 ## What The Steelers Are Wearing
 
-**Pittsburgh: expected in white, with the black helmet.** The Steelers have not posted a uniform combo for this game. Their game-day graphic this morning shows players in the white road jersey, and white on the road is Pittsburgh's rule this season apart from its color games at Tampa Bay and Cincinnati. We will confirm it from the game photos tonight. The Steelers wore their gold 1933 throwback last week, a 13-10 win over Houston.
+**Pittsburgh: expected in white, with the black helmet.** The Steelers have not posted a uniform combo for this game. Their game-day graphic this morning shows players in the white road jersey, and white on the road is Pittsburgh's rule this season apart from its color games at Tampa Bay and Cincinnati. ESPN's game photos confirmed it: the black helmet, white jersey and gold pants. The Steelers wore their gold 1933 throwback last week, a 13-10 win over Houston.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/steelers/status/2132484504778690632"></a></blockquote>
@@ -75,9 +79,9 @@ Teal and black against black and gold, under the lights. We like that Jaguars th
 
 ## Frequently Asked Questions
 
-**What are the Jaguars wearing tonight against the Steelers?**
+**What did the Jaguars wear against the Steelers?**
 
-The Prowler throwback: the black helmet with the original jaguar-head logo, the teal jersey with a prowling jaguar on the sleeve, and white pants. The team confirmed it in its Week 14 uniform combo post on December 10.
+The Prowler throwback: the black helmet with the original jaguar-head logo, the teal jersey with a prowling jaguar on the sleeve, and white pants. The team confirmed it in its Week 14 uniform combo post on December 10, and ESPN's game photos show it was worn. Jacksonville won 27-9.
 
 **What is the Jaguars' Prowler throwback?**
 
@@ -89,19 +93,19 @@ The team scheduled the Prowler throwback for two games in 2026, Week 3 against N
 
 **How many times have the Jaguars worn the Prowler throwback in 2026?**
 
-Once before tonight, a 35-6 win over the Patriots on September 27. Tonight is the second and last scheduled game in it this season.
+Twice, and they won both: 35-6 over the Patriots on September 27 and 27-9 over the Steelers on December 14. Monday night was the second and last scheduled game in it this season, so the Prowler throwback finishes 2026 at 2-0.
 
 **What helmet do the Jaguars wear with the throwback?**
 
 A black helmet with the original jaguar-head logo, not the current one.
 
-**What are the Steelers wearing against the Jaguars?**
+**What did the Steelers wear against the Jaguars?**
 
-White, with the black helmet, is expected. Pittsburgh's game-day graphic shows the white road jersey, but the team has not posted a separate uniform announcement.
+The black helmet, white jersey and gold pants, confirmed from ESPN's game photos. Pittsburgh's game-day graphic showed the white road jersey; the team did not post a separate uniform announcement.
 
-**What time is Steelers vs. Jaguars on Monday Night Football?**
+**What time was Steelers vs. Jaguars on Monday Night Football?**
 
-8:15 p.m. ET on ESPN, Monday, December 14, 2026, at EverBank Stadium in Jacksonville.
+8:15 p.m. ET on ESPN, Monday, December 14, 2026, at EverBank Stadium in Jacksonville. Final: Jaguars 27, Steelers 9.
 
 **Is this the last night game at EverBank Stadium?**
 
@@ -123,4 +127,4 @@ A B. Teal and black against black and gold.
 - [NFL Week 14 Uniforms 2026](/stories/nfl-week-14-uniforms-2026)
 - [Steelers 2026 Uniform Schedule](/stories/steelers-uniform-schedule-2026)
 
-*Sources: Jacksonville Jaguars on X, September 23 and December 9, 10 and 14, 2026; Pittsburgh Steelers on X, December 14, 2026; Jaguars.com, "Fitting Primetime Finale for EverBank Stadium," December 11, 2026; game results from our NFL uniform tracker.*
+*Sources: Jacksonville Jaguars on X, September 23 and December 9, 10 and 14, 2026; Pittsburgh Steelers on X, December 14, 2026; ESPN game photos and final score, December 14, 2026; Jaguars.com, "Fitting Primetime Finale for EverBank Stadium," December 11, 2026; game results from our NFL uniform tracker.*

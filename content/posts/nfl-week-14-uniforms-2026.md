@@ -28,6 +28,8 @@ Week 14 of the 2026 NFL season runs from Thursday, December 10 to Monday, Decemb
 
 **Update, Sunday, December 13:** all twelve Sunday afternoon games are final and logged, each look checked against ESPN's game photos. Every combination a team posted was worn as posted. **Bears 29, Dolphins 23**, Chicago in the navy helmet, navy jersey and white pants against Miami's white throwback. **49ers 27, Rams 12**, San Francisco in the all-black Rivalries uniform. **Bengals 30, Chiefs 20**, Cincinnati in Stripe The Jungle orange over black pants. **Colts 27, Eagles 0**, Indianapolis in all white against midnight green over white pants. **Commanders 22, Texans 19** in overtime, Washington in all burgundy and Houston in white over navy pants. **Panthers 52, Saints 35**, **Buccaneers 33, Ravens 32**, **Browns 27, Falcons 13**, **Lions 31, Titans 24**, **Broncos 24, Jets 22**, **Chargers 41, Raiders 18** and **Seahawks 38, Giants 10**. The one look that differed from our expectation: Tennessee wore white pants at Detroit, not light blue. Where we had not listed pants, Atlanta and New Orleans wore black and Houston wore navy. On Sunday night, **Bills 40, Packers 37**, Buffalo in all white and Green Bay in the 1923 Classic throwback, both as posted. Monday night (Steelers at Jaguars) is still to come.
 
+**Update, Monday, December 14:** Monday night is final and logged, and all 15 Week 14 games are done. **Final: Jaguars 27, Steelers 9.** Jacksonville wore the **Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants**, as the team posted, and Pittsburgh wore the **black helmet, white jersey and gold pants**, both checked against ESPN's game photos. The Jaguars are 2-0 in the Prowler throwback this season.
+
 Below is every Week 14 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look.
 
 ## The Week 14 Alternates And Throwbacks
@@ -132,7 +134,7 @@ Navy, gold and a leather-look helmet against royal, red and white under the ligh
 
 **Worn, confirmed from ESPN's game photos:** the Packers in the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants, and the Bills in the white helmet, white jersey and white pants, both as posted. Final: Bills 40, Packers 37.
 
-### Pittsburgh Steelers At Jacksonville Jaguars: The Prowler Throwback On Monday Night
+### Pittsburgh Steelers At Jacksonville Jaguars: The Prowler Throwback On Monday Night (Final: Jaguars 27, Steelers 9)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2102853536350671035"></a></blockquote>
@@ -141,17 +143,19 @@ Navy, gold and a leather-look helmet against royal, red and white under the ligh
 
 **Monday, 8:15 p.m. ET, ESPN.** Jacksonville wore the **Prowler throwback** for the first time this season in Week 3 against New England, confirmed by the team: the **throwback black helmet, throwback teal jersey and throwback white pants**. Our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) has it back for this Monday night game, and it is now **confirmed**: the team's game-week graphic on December 9 reads ["Prowlers are back,"](https://x.com/Jaguars/status/2130776526480371744) and its [game-day graphic](https://x.com/Jaguars/status/2132486371369730198) on Monday morning shows the teal throwback jersey with white pants.
 
-Pittsburgh is **expected** in **white** with the black helmet. The Steelers have published game themes but no jerseys, and white on the road is their rule apart from the color games at Tampa Bay and Cincinnati.
+Pittsburgh was **expected** in **white** with the black helmet. The Steelers had published game themes but no jerseys, and white on the road is their rule apart from the color games at Tampa Bay and Cincinnati. They wore the black helmet, white jersey and gold pants.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-white-road.jpg" alt="Pittsburgh Steelers white road jersey, expected at Jacksonville on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-prowler-throwback.jpg" alt="Jacksonville Jaguars teal Prowler throwback jersey, confirmed against the Steelers on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-white-road.jpg" alt="Pittsburgh Steelers white road jersey, worn with gold pants at Jacksonville on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-prowler-throwback.jpg" alt="Jacksonville Jaguars teal Prowler throwback jersey, worn with white pants against the Steelers on Monday Night Football in Week 14 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Worn</figcaption></figure></div>
 
 Teal and black against black and gold, a week after the Steelers won in their own 1933 throwback. There are a lot of throwbacks this week, and we really like that Jaguars throwback. Our matchup grade: **B**. See the [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026).
+
+**Worn, confirmed from ESPN's game photos:** the Jaguars in the Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants, as posted, and the Steelers in the black helmet, white jersey and gold pants. Final: Jaguars 27, Steelers 9. The Prowler throwback is 2-0 this season.
 
 ## The Prime-Time Games
 
 - **Thursday, 8:15 p.m. ET, Prime Video:** Vikings at Patriots, white against the red Pat Patriot throwback. Both worn as listed. Final: Vikings 10, Patriots 9.
 - **Sunday, 8:20 p.m. ET, NBC:** Bills at Packers, white against the 1923 throwback. Both worn as listed. Final: Bills 40, Packers 37.
-- **Monday, 8:15 p.m. ET, ESPN:** Steelers at Jaguars, white against the Prowler throwback.
+- **Monday, 8:15 p.m. ET, ESPN:** Steelers at Jaguars, white against the Prowler throwback. Both worn as listed. Final: Jaguars 27, Steelers 9.
 
 ## The Rest Of Week 14
 
@@ -277,7 +281,7 @@ Purple over white against white over pewter is a plain one. Our matchup grade: *
 
 ### Monday, December 14
 
-- **Pittsburgh Steelers at Jacksonville Jaguars**, 8:15 p.m. ET, ESPN. Steelers: black helmet, white jersey (expected). Jaguars: Prowler throwback, black helmet, teal jersey, white pants (confirmed by the team). Matchup grade: B.
+- **Pittsburgh Steelers at Jacksonville Jaguars**, 8:15 p.m. ET, ESPN. Steelers: black helmet, white jersey, gold pants (worn). Jaguars: Prowler throwback, black helmet, teal jersey, white pants (worn). Matchup grade: B. Final: Jaguars 27, Steelers 9.
 
 ### Byes
 
@@ -285,7 +289,7 @@ Two teams are off in Week 14: the Arizona Cardinals and Dallas Cowboys.
 
 ## The Bottom Line
 
-Week 14 has four throwbacks and a Rivalries uniform: Pat Patriot on Thursday night, the Dolphins' white throwback and the 49ers in all black on Sunday afternoon, the Packers' 1923 set on Sunday night and the Jaguars' Prowlers on Monday night, with the Bengals in orange. Our top matchup grade of the week is the **A-** for Thursday night's Vikings at Patriots, the red Pat Patriot throwback against purple and white. On Sunday, Rams at 49ers and Bears at Dolphins both got a B+. The Patriots, Dolphins, 49ers, Packers, Bills, Bengals, Ravens, Buccaneers and Seahawks looks are set by the teams; the Ravens posted purple over white, not the black we had, for Tampa Bay. The Jaguars call is ours until the team posts its game-week look, and we update this page as teams do. The Bucs at Ravens grade is coming soon, since the Ravens are no longer in black. If you missed last week, our [Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026) has every look and final, including the Seahawks' royal blue throwback win on Monday night. We log what every team actually wears, and grade every matchup, in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+Week 14 has four throwbacks and a Rivalries uniform: Pat Patriot on Thursday night, the Dolphins' white throwback and the 49ers in all black on Sunday afternoon, the Packers' 1923 set on Sunday night and the Jaguars' Prowlers on Monday night, with the Bengals in orange. Our top matchup grade of the week is the **A-** for Thursday night's Vikings at Patriots, the red Pat Patriot throwback against purple and white. On Sunday, Rams at 49ers and Bears at Dolphins both got a B+. The Patriots, Dolphins, 49ers, Packers, Bills, Bengals, Ravens, Buccaneers and Seahawks looks are set by the teams; the Ravens posted purple over white, not the black we had, for Tampa Bay. The Jaguars confirmed the Prowler throwback on December 9 and wore it in a 27-9 win over Pittsburgh on Monday night. The Bucs at Ravens grade is coming soon, since the Ravens are no longer in black. If you missed last week, our [Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026) has every look and final, including the Seahawks' royal blue throwback win on Monday night. We log what every team actually wears, and grade every matchup, in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
 Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
 
@@ -295,7 +299,7 @@ Every unbeaten and winless uniform going into the week is in [the NFL uniforms t
 
 **What uniforms are NFL teams wearing in Week 14 of 2026?**
 
-The Patriots wear the red Pat Patriot throwback against the Vikings on Thursday night. On Sunday the 49ers wear their all-black Rivalries uniform against the Rams, the Dolphins wear their white throwback against the Bears, who go to navy, the Bengals wear orange against Kansas City and the Ravens wear purple over white against Tampa Bay. On Sunday night the Packers wear the 1923 throwback and the Bills wear all white. On Monday night we have the Jaguars in the Prowler throwback against Pittsburgh. Most other teams wear their standard sets, home in color and visitors in white.
+The Patriots wear the red Pat Patriot throwback against the Vikings on Thursday night. On Sunday the 49ers wear their all-black Rivalries uniform against the Rams, the Dolphins wear their white throwback against the Bears, who go to navy, the Bengals wear orange against Kansas City and the Ravens wear purple over white against Tampa Bay. On Sunday night the Packers wear the 1923 throwback and the Bills wear all white. On Monday night the Jaguars wore the Prowler throwback and beat Pittsburgh 27-9, with the Steelers in white over gold pants. Most other teams wear their standard sets, home in color and visitors in white.
 
 **What are the Patriots wearing against the Vikings?**
 
@@ -319,7 +323,7 @@ Yes. Green Bay posted "Way back Wednesday (1923 specifically)" on December 9, ga
 
 **Are the Jaguars wearing throwbacks on Monday Night Football?**
 
-We expect the Prowler throwback, the black helmet, teal jersey and white pants Jacksonville wore against New England in Week 3, against Pittsburgh on Monday, December 14. The Steelers are expected in white. We grade the expected matchup a B.
+Yes. Jacksonville wore the Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants it first wore against New England in Week 3, against Pittsburgh on Monday, December 14, as the team posted on December 9. The Steelers wore the black helmet, white jersey and gold pants. The Jaguars won 27-9, so the Prowler throwback is 2-0 this season. We grade the matchup a B.
 
 **What are the Bengals wearing against the Chiefs?**
 

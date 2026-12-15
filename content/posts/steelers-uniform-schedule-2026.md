@@ -3,7 +3,7 @@ topViewsRank: 11
 title: "Steelers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-14"
 excerpt: "The Steelers uniform this week and every 2026 game: the 1933 throwback with the gold helmet, the all-black Color Rush and every Pittsburgh combo."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 coverImage: "/images/posts/steelers-uniform-schedule-2026/cover.jpg"
@@ -14,6 +14,8 @@ logoSrc2: "/logos/teams/nfl-pittsburgh-steelers.png"
 league: nfl
 teams: ["pittsburgh-steelers"]
 ---
+
+**Update, December 14: what the Steelers wore in Week 14.** Pittsburgh lost **27-9 at the Jacksonville Jaguars** on Monday Night Football in **the black helmet, white jersey and gold pants**, as ESPN's game photos show. The Jaguars wore the Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants. Next up is Week 15 against the Ravens at home on Sunday, December 20, at 1:00 p.m. ET on CBS. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026) and [what the Jaguars wore on Monday night](/stories/jaguars-prowler-throwback-steelers-monday-night-football-2026).
 
 **Update, December 6: what the Steelers wore in Week 13.** Pittsburgh beat the **Houston Texans 13-10** on Chris Boswell's field goal as time expired in **the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants**, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -128,11 +130,11 @@ How does every one of these jerseys stack up? See our [Steelers jerseys 2026 ran
 
 **What jersey are the Steelers wearing today?**
 
-Week 13 against Houston on Sunday Night Football, December 6, worn: the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Final: Steelers 13, Texans 10. We grade the matchup a B+. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 14 at Jacksonville on Monday Night Football, December 14, worn: the black helmet, white jersey and gold pants, confirmed from ESPN's game photos. The Jaguars wore the Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants. Final: Jaguars 27, Steelers 9. We grade the matchup a B. Next up is Week 15 against the Ravens at home on Sunday, December 20, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What jerseys are the Steelers wearing this week?**
 
-Week 13 against Houston on Sunday Night Football, December 6, worn: the 1933 throwback, the matte gold helmet, gold jersey with black stripes and beige pants, as the team announced on December 1 and as ESPN's game photos show. The Texans wore the navy helmet, white jersey and white pants. Final: Steelers 13, Texans 10. We grade the matchup a B+. Next up is Week 14 at Jacksonville on Monday Night Football, December 14, at 8:15 p.m. ET on ESPN. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
+Week 14 at Jacksonville on Monday Night Football, December 14, worn: the black helmet, white jersey and gold pants, confirmed from ESPN's game photos. The Jaguars wore the Prowler throwback, the black helmet with the original jaguar head, teal jersey and white pants. Final: Jaguars 27, Steelers 9. We grade the matchup a B. Next up is Week 15 against the Ravens at home on Sunday, December 20, at 1:00 p.m. ET on CBS. For the rest of the season: Black if Pittsburgh is at Acrisure Stadium, white if they are on the road, with a few exceptions: black on the road at Tampa Bay in Week 6 and at Cincinnati in Week 10, the all-black Color Rush against Denver on Black Friday in Week 12, confirmed, and the 1933 throwback against Houston in Week 13.
 
 **What uniform did the Steelers wear last week?**
 
