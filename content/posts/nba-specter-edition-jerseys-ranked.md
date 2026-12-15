@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys Ranked: All 8 From Worst To Best (The Lakers Are Last)"
 category: "NBA"
 date: "2026-11-04"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-14"
 excerpt: "Jake Daneshgar ranks all eight Nike NBA Specter Edition jerseys, worst to best, with a letter grade for each, final after seeing them on court. The Pistons' flames are No. 1 (B), ahead of the Hawks and the Celtics (both B), the Knicks fell to No. 4 (B-), the 76ers are No. 5 (B-), the Kings No. 6 (C+), the Warriors No. 7 (C), and the Lakers' too-dark purple is last (C). Plus every team's Specter dates."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "jake-daneshgar"
@@ -34,9 +34,11 @@ Same template, very different results. A few are great, a couple are fun, and a 
 <img src="/images/posts/nba-xmas-2026-lakers/lakers-specter-nba.jpg" alt="Los Angeles Lakers Specter Edition jersey: black with a dark purple satin-like sheen and black numbers outlined in gold" style="display:block;width:100%;max-width:420px;margin:0.5em auto;border-radius:10px;" loading="lazy" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.5em;">Image via NBA</p>
 
-Dark purple with a satin-like sheen over black, plus black numbers outlined in gold and a gold wordmark. The purple is so dark it reads almost black on TV, and the gold barely shows up. For a team whose whole identity is purple and gold, it's too quiet, and that is why it is last. The Lakers have not worn it in a game yet. Their first Specter night is December 14.
+Dark purple with a satin-like sheen over black, plus black numbers outlined in gold and a gold wordmark. The purple is so dark it reads almost black on TV, and the gold barely shows up. For a team whose whole identity is purple and gold, it's too quiet, and that is why it is last. The Lakers wore it for the first time on December 14, a 111-103 win over the Pelicans.
 
 **Our grade: C.**
+
+**Jake's Take, on the court (December 14):** Jake watched the Lakers play in it on TV and hated it. It is way too dark with no contrast, and the Lakers wordmark in the center of the chest is way too small, the same problem on all the Specter jerseys. **Reveal grade: C. On-court grade: F.**
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2124946654470226085"></a></blockquote>
@@ -194,7 +196,7 @@ The Detroit Pistons'. Black with red, orange and yellow hot-rod flames and teal 
 
 **What is the final NBA Specter Edition ranking?**
 
-From No. 1: Pistons (B), Hawks (B), Celtics (B), Knicks (B-), 76ers (B-), Kings (C+), Warriors (C), Lakers (C). Jake set it on December 3, after seeing seven of the eight on court. The Lakers have not worn theirs yet.
+From No. 1: Pistons (B), Hawks (B), Celtics (B), Knicks (B-), 76ers (B-), Kings (C+), Warriors (C), Lakers (C). Jake set it on December 3, after seeing seven of the eight on court. The Lakers wore theirs for the first time on December 14, and Jake's on-court grade for it is an F.
 
 **Why did the Hawks drop from No. 1?**
 

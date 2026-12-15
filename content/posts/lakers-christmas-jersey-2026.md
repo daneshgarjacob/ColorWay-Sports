@@ -2,7 +2,7 @@
 title: "Los Angeles Lakers Specter Edition Jersey 2026-27: Too Dark for the Purple and Gold"
 category: "NBA"
 date: "2026-04-09"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-14"
 excerpt: "The Lakers' Specter Edition jersey features a dark purple satin texture on black. It needs way more color to live up to the Lakers' Christmas Day tradition."
 gradient: "linear-gradient(135deg, #552583 0%, #FDB927 100%)"
 coverImage: "/images/posts/nba-xmas-2026-lakers/lakers-specter-nba.jpg"
@@ -11,6 +11,8 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["los-angeles-lakers"]
 ---
+
+**Update, December 14: on the court, it gets an F.** The Lakers wore the Specter Edition for the first time on Monday, December 14, and beat the Pelicans 111-103 at Crypto.com Arena. **Jake's Take:** I watched the Lakers play in the Specter jersey on TV and absolutely hated it. It is way too dark, with no contrast, and the Lakers wordmark in the center of the chest is way too small, which is the same problem on all the Specter jerseys. On the court it gets an F. **Reveal grade: C. On-court grade: F.** The game, the photos and every date: [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27).
 
 <div style="margin: 1.75em 0; border: 2px solid #C8102E; border-radius: 16px; overflow: hidden;">
   <div style="background: #C8102E; padding: 9px 16px;">

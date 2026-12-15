@@ -5195,6 +5195,20 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Thunder blue Icon, Raptors white Association; https://www.espn.com/nba/game/_/gameId/401910099)"
+    },
+    "2026-12-14 NOP@LAL": {
+      "score": {
+        "away": 103,
+        "home": 111
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Lakers black Specter Edition with purple streaks, first time worn; Pelicans red Statement; https://www.espn.com/nba/game/_/gameId/401910114) and the Lakers' postgame photo, https://x.com/Lakers/status/2132709972391940471"
     }
   }
 }

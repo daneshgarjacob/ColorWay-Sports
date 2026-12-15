@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys 2026-27: All 8 Teams, Graded"
 category: "NBA"
 date: "2026-09-10"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-14"
 excerpt: "Nike's Specter Edition is a fifth uniform for the NBA's eight oldest franchises. All eight teams' official photos, every date from the November 29 debut to December 29, the November 30 on-sale date, why only eight teams got one, and a grade for each design."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 logoSrc: "/logos/leagues/nba.png"
@@ -140,7 +140,7 @@ We reviewed all eight when they leaked in April, when the world thought they wer
 <p style="margin: 8px 0;"><strong>5. Philadelphia 76ers, B-.</strong> The glowing stars are a nice touch that needed more color around them. A B from the photos, lowered to a B- after seeing it on court on December 1. <a href="/stories/sixers-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>6. Sacramento Kings, C+.</strong> A Light the Beam gradient on black, simple and inoffensive, and nothing more. A B- from the photos, lowered to a C+ after seeing it on court (December 3). <a href="/stories/kings-christmas-jersey-2026">Full review</a>.</p>
 <p style="margin: 8px 0;"><strong>7. Golden State Warriors, C.</strong> Gold on black is fine, and the Bay Bridge idea deserved a bolder execution. A B from the photos, lowered to a C after seeing it on court (December 3). <a href="/stories/warriors-specter-edition-jersey-2026-27">Full review</a>.</p>
-<p style="margin: 8px 0;"><strong>8. Los Angeles Lakers, C.</strong> Far too dark for the purple and gold, and the Minneapolis stripe cannot rescue it. <a href="/stories/lakers-christmas-jersey-2026">Full review</a>.</p>
+<p style="margin: 8px 0;"><strong>8. Los Angeles Lakers, C.</strong> Far too dark for the purple and gold, and the Minneapolis stripe cannot rescue it. A C from the photos. On court on December 14, Jake's Take: way too dark with no contrast, and the wordmark in the center of the chest is way too small, so the on-court grade is an F. <a href="/stories/lakers-christmas-jersey-2026">Full review</a>.</p>
 </div>
 </div>
 
