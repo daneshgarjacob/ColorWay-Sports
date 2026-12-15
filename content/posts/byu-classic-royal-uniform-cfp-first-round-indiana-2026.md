@@ -41,6 +41,15 @@ BYU's Gameday Threads graphic is labeled "CFP First Round" and "Vs Indiana In CF
 
 BYU calls it "classic," the same word it used for this combination before the Cincinnati game. It is the plainest version of the home uniform: one royal piece in the middle, white above and below.
 
+The royal jersey also carries the new **College Football Playoff first round patch**, a black patch on the **left chest just below the Nike swoosh**, with the Big 12 logo and the Entrata patch on the other side. BYU showed it being sewn on in a video on December 14:
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2132613666721906781"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"A new stitch in history," the first round patch going onto BYU's royal jerseys, posted December 14, via <a href="https://x.com/BYUfootball" target="_blank" rel="noopener">@BYUfootball</a></p>
+
+**Jake's Take:** I don't like the new first round patch as much as last year's, but it looks kind of nice on the blue jersey.
+
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/byu-cougars-royal.jpg" alt="BYU royal home jersey, the jersey BYU will wear against Indiana" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">BYU · Royal, Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/byu-cougars-navy.jpg" alt="BYU navy jersey, worn twice at home this season and not chosen for the playoff" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">BYU · Navy, Not This Week</figcaption></figure></div>
 
 ## The Same Look As The Notre Dame Win
@@ -124,7 +133,7 @@ No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on Jan
 
 **Will BYU wear a College Football Playoff patch?**
 
-The first round has its own patch, which Indiana and Boise State have shown being sewn onto their jerseys. BYU's Gameday Threads graphic shows the Entrata sponsor patch on the chest. We add the playoff patch to BYU's look once a photo shows it.
+Yes. BYU's December 14 video shows the new first round patch being sewn onto its royal jerseys, on the left chest just below the Nike swoosh. The Big 12 logo and the Entrata sponsor patch are on the other side of the chest.
 
 ## More College Football Playoff Uniforms
 
@@ -136,5 +145,3 @@ The first round has its own patch, which Indiana and Boise State have shown bein
 - **Indiana's full season:** [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
 We update this page when Indiana posts its uniform, and with the result.
-
-<!-- JAKE'S TAKE: -->

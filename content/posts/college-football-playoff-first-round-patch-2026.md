@@ -27,7 +27,7 @@ The patch replaces the stacked design from the 2024 first round, which put the C
 - **What does the new CFP first round patch look like?** A black rectangle with rounded corners: "CFP" in large white letters, "First Round" below it, "Presented By Allstate" in small type, and the gold CFP football logo on the right.
 - **Where does it go on the jersey?** On the upper chest near the collar, above the maker's logo, in both Indiana's and Boise State's videos: above the adidas logo on Indiana's jersey and above the Nike swoosh on Boise State's.
 - **How is it different from 2024?** The 2024 patch was stacked: the gold-outlined CFP logo on top of a black panel that read "Playoff First Round." The 2026 patch is a single wide rectangle with "CFP" spelled out in big letters and the logo to the side.
-- **Who wears it?** The eight first round teams: Indiana, BYU, Iowa, Tennessee, Boise State, Texas, Texas Tech and Miami. Indiana and Boise State have shown it on their jerseys so far.
+- **Who wears it?** The eight first round teams: Indiana, BYU, Iowa, Tennessee, Boise State, Texas, Texas Tech and Miami. Indiana, Boise State and BYU have shown it on their jerseys so far.
 - **When?** In the four first round games on December 18 and 19.
 
 ## What The 2026 Patch Looks Like
@@ -50,10 +50,19 @@ Boise State's video shows two more pieces of playoff branding: **CFP helmet deca
 
 ## Where It Sits On The Jersey
 
-In both team videos the patch is on the **upper chest, just off the collar**, with the maker's logo below it:
+In Indiana's and Boise State's videos the patch is on the **upper chest, just off the collar**, with the maker's logo below it:
 
 - **Indiana (adidas):** the patch sits above the adidas logo, on the same side of the chest, with "HOOSIERS" across the front below.
 - **Boise State (Nike):** the patch sits at the top of the chest beside the collar, above the Nike swoosh, with "BOISE STATE" across the front below.
+
+BYU showed the patch being sewn onto its **royal jersey** in a video posted December 14. On BYU's jersey it sits on the **left chest, just below the Nike swoosh**, a black patch on the royal. The **Big 12 logo** and the **Entrata** sponsor patch are on the other side of the chest, with the oval "Y" at the collar between them.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2132613666721906781"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"A new stitch in history," the first round patch going onto BYU's royal jerseys, posted December 14, via <a href="https://x.com/BYUfootball" target="_blank" rel="noopener">@BYUfootball</a></p>
+
+**Jake's Take:** I personally don't like the new first round patch as much as last year's, but it's not as bad as I thought. It looks kind of nice on the blue jersey.
 
 That is the opposite side of the chest from where Indiana wore the 2024 patch, which sat above the Big Ten logo on the other side.
 
@@ -87,7 +96,7 @@ The patch is for the first round, the four campus games played by seeds 5 throug
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #111111; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">When</th><th style="padding: 10px 12px; text-align: left;">Patch shown so far</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, December 18, 8 p.m. ET, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana, on white jerseys</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, December 18, 8 p.m. ET, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana, on white jerseys; BYU, on its royal jersey</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, noon ET, ABC/ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Not yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 3:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, on a white jersey</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, December 19, 7:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Not yet</td></tr>
@@ -103,7 +112,7 @@ A black rectangle with rounded corners. "CFP" is in large white letters, "First 
 
 **Where is the CFP patch on the jersey?**
 
-On the upper chest near the collar, above the maker's logo. Indiana's sits above the adidas logo and Boise State's above the Nike swoosh.
+On the upper chest near the collar, above the maker's logo. Indiana's sits above the adidas logo and Boise State's above the Nike swoosh. BYU's sits on the left chest just below the Nike swoosh.
 
 **Is the CFP first round patch new this year?**
 
@@ -115,7 +124,7 @@ Allstate is the round's presenting sponsor. Last season's first round patch also
 
 **Which teams wear the College Football Playoff first round patch?**
 
-The eight first round teams: Indiana, BYU, Iowa, Tennessee, Boise State, Texas, Texas Tech and Miami. Indiana and Boise State have shown it on their jerseys so far.
+The eight first round teams: Indiana, BYU, Iowa, Tennessee, Boise State, Texas, Texas Tech and Miami. Indiana, Boise State and BYU have shown it on their jerseys so far.
 
 **When will teams wear the CFP first round patch?**
 
@@ -146,5 +155,3 @@ In Indiana's and Boise State's videos it is on the same side as the maker's logo
 - **Boise State at Texas:** [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
 
 We add each team's patch as it shows up in team posts and game photos.
-
-<!-- JAKE'S TAKE: -->
