@@ -62,7 +62,7 @@ In 1967 the Cowboys made the last change to the star. According to Helmet Hut, t
 
 That is the star the team still uses: a navy blue center, a white border and a thin blue outline. Helmet Hut adds that the move toward darker blue finished in the early 1980s, when the blue jerseys turned navy. The team's equipment director, Mike McCord, later said navy took over because it sold better, as we covered in [why the Cowboys uniform colors do not match](/stories/why-cowboys-uniform-colors-do-not-match).
 
-Since 1967, nearly 60 years, the star itself has not changed. That is the longest run of any current NFL logo by our count, and it is the top entry in our list of [the NFL logos that have gone the longest without changing](/stories/nfl-logo-longest-without-changing).
+Since 1967, nearly 60 years, the star itself has not changed. That is the second-longest run of any current NFL logo by our count, behind only the Raiders' shield, and it is the No. 2 entry in our list of [the NFL logos that have gone the longest without changing](/stories/nfl-logo-longest-without-changing).
 
 ## Alternate Logos, Wordmarks And Anniversary Marks
 
@@ -150,7 +150,7 @@ They already wear it on the white throwback helmet, which returned for Thanksgiv
 
 **What NFL logo has gone the longest without changing?**
 
-The Cowboys star, unchanged since 1967. Our full list is in [the 10 oldest unchanged NFL logos](/stories/nfl-logo-longest-without-changing).
+The Raiders' pirate and shield, which the team says has been on the helmet unchanged since 1964. The Cowboys star, unchanged since 1967, is second. Our full list is in [the 10 oldest unchanged NFL logos](/stories/nfl-logo-longest-without-changing).
 
 ## More Cowboys Coverage
 
