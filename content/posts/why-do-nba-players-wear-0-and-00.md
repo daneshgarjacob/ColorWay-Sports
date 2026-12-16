@@ -66,7 +66,7 @@ The reasons players give vary. Meyers Leonard called it "a fresh start." Kyle Ku
 
 Double zero is the rarer of the two. Its most famous owner is Robert Parish, the Hall of Fame center who wore it through 14 seasons in Boston. The Celtics retired 00 for him on January 18, 1998, at halftime of a home game against the Indiana Pacers. He is the only Celtic ever to wear it.
 
-Because the NBA treats 0 and 00 as separate numbers, a team can carry both. Uni Watch noted that the 2019 Trail Blazers had Damian Lillard in 0 and Enes Kanter in 00 on the same roster, and that they were not the first to do it.
+Because the NBA treats 0 and 00 as separate numbers, a team can carry both. The 2019 Trail Blazers had Damian Lillard in 0 and Enes Kanter in 00 on the same roster.
 
 ## 0 And 00 This Season
 
@@ -129,4 +129,4 @@ Yes. Since the 2023-24 season, NCAA rules permit numbers 0 or 00 through 99, end
 - [Why Can't Anyone Wear 42, 99 Or 6?](/stories/why-cant-anyone-wear-42-99-or-6)
 - [All Explainers](/explained)
 
-*Sources: NBA Official Playing Rules, Rule 3, Section VI (official.nba.com); Nick Faris, "'You can only go up from there': How jersey No. 0 took over the NBA," theScore, 2019; Uni Watch, May 14, 2019; NBA.com and NESN on the Celtics' retired numbers; CBC, Sports Illustrated and Al Jazeera on the league-wide retirement of No. 6, August 11, 2022; NHL Official Rules 2024-25, Rule 9.2; NCAA and NSGA on the 2023-24 basketball numbering change; Wikipedia, "Basketball uniform" (FIBA numbering rules); our own NBA new numbers list, September 28, 2026.*
+*Sources: NBA Official Playing Rules, Rule 3, Section VI (official.nba.com); Nick Faris, "'You can only go up from there': How jersey No. 0 took over the NBA," theScore, 2019; NBA.com and NESN on the Celtics' retired numbers; CBC, Sports Illustrated and Al Jazeera on the league-wide retirement of No. 6, August 11, 2022; NHL Official Rules 2024-25, Rule 9.2; NCAA and NSGA on the 2023-24 basketball numbering change; Wikipedia, "Basketball uniform" (FIBA numbering rules); our own NBA new numbers list, September 28, 2026.*
