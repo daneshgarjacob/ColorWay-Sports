@@ -2,7 +2,8 @@
 title: "How the NBA Should Realign With 32 Teams: Our Breakdown"
 category: "NBA"
 date: "2026-04-02"
-excerpt: "The NBA is expanding to 32 teams with Seattle and Las Vegas. Here's how we think the league should realign its conferences and divisions to create the best rivalries possible."
+updatedDate: "2026-12-16"
+excerpt: "The NBA is moving toward 32 teams with Seattle and Las Vegas, with play expected to start in 2029-30 if the owners approve. Here's how we think the league should realign its conferences and divisions to create the best rivalries possible."
 gradient: "linear-gradient(135deg, #17408B 0%, #C9082A 50%, #17408B 100%)"
 logoSrc: "/logos/nba.svg"
 overlayText: "Realignment"
@@ -10,7 +11,9 @@ league: "nba"
 teams: []
 ---
 
-The NBA is officially moving toward 32 teams. The Board of Governors unanimously approved exploring expansion bids for Seattle and Las Vegas, with Commissioner Adam Silver saying the goal is to finalize everything within 2026. Both cities are expected to pay somewhere between $7 billion and $10 billion per franchise.
+**Updated December 16, 2026.** The NBA is expected to award Las Vegas to Nancy Walton Laurie and Bill Laurie in a deal of about $13 billion, including a new arena, and Seattle to Kraken owner Samantha Holloway at a valuation of about $8 billion, ESPN and the AP reported. Owners vote on Las Vegas next week and on Seattle likely in early 2027, and the teams would start play in 2029-30 if the votes pass. Nothing is final yet. The full rundown, including what the teams could be called, is in [NBA expansion: what we know](/stories/nba-expansion-las-vegas-seattle-what-we-know).
+
+The NBA is officially moving toward 32 teams. In March 2026 the Board of Governors [voted to authorize the league to formally explore expansion](https://www.nba.com/news/nba-board-of-governors-exploration-seattle-las-vegas-expansion) to Seattle and Las Vegas. Commissioner Adam Silver has since said the league is [looking at the 2029-30 season](https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe) for the new teams. The reported prices are about $13 billion for Las Vegas, arena included, and about $8 billion for Seattle.
 
 That means conference realignment is coming. And we have a lot of thoughts.
 
