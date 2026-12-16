@@ -14,7 +14,7 @@ teams: ["boise-state-broncos", "texas-longhorns"]
 
 **No. 12 Boise State plays at No. 5 Texas on Saturday, December 19, at 3:30 p.m. Eastern on TNT**, in the College Football Playoff first round at Darrell K Royal-Texas Memorial Stadium in Austin. It is the bracket's most predictable uniform game. Texas has one home look, the **white helmet, burnt orange jersey and white pants**, and has worn it in every home game. That leaves Boise State, the team known for its blue field, in **white**, away from its blue field. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1.
 
-**Update, December 15:** **Texas showed its look** on Monday night, December 14: the white helmet with new CFP logo decals on the front and back, and the burnt orange jersey with the first round patch. The pants were not shown. Boise State has shown the patch on a white jersey and CFP decals on a blue helmet, but not its full combination.
+**Update, December 15:** **Texas showed its look** on Monday night, December 14: the white helmet with new CFP logo decals on the front and back, and the burnt orange jersey with the first round patch. The pants were not shown. Boise State has shown the patch on a white jersey and CFP decals on a blue helmet, but not its full combination. On Tuesday, Texas also showed its field, with black and gold CFP First Round logos painted on both 25-yard lines ([every detail of the playoff field](/stories/texas-cfp-first-round-field-logo-dkr-boise-state-2026)).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2132654397482037392"></a></blockquote>

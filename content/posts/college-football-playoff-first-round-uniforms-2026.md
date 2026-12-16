@@ -131,6 +131,8 @@ Iowa's black is its home jersey and is not expected here. Every visitor to Neyla
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas's CFP helmet decals and the first round patch on its burnt orange jerseys, posted December 14, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
 
+Texas is also the first host to show its playoff field: on December 15 it posted a video of black and gold CFP First Round logos being painted on both 25-yard lines at Darrell K Royal-Texas Memorial Stadium ([Texas's playoff field, up close](/stories/texas-cfp-first-round-field-logo-dkr-boise-state-2026)).
+
 Texas's standard home set is the white helmet, burnt orange jersey and white pants. Texas wore it in all seven home games, going **6-1**, and once more at LSU. It owns one home look and no alternates ([Texas uniform schedule](/stories/texas-uniform-schedule-2026)). This is that look in Texas's own post from its last home game, against Arkansas:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
