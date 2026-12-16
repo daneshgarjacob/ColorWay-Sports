@@ -58,6 +58,8 @@ What both teams are expected to wear, and their records in every uniform this se
 Texas is the first of the four first round hosts to show its painted field. As of Tuesday evening, December 15, BYU (LaVell Edwards Stadium), Tennessee (Neyland Stadium) and Miami (Hard Rock Stadium) have posted game week art, uniform and patch videos, but no video or photo of a playoff field. All four games and every team's uniform: [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
 
 
+**Jake's Take:** I think the field looks very nice, and I think it will look good on TV as well. I like how the logo on the field is similar to the patch on the jersey. I do wish it were a little more unique, but it gets the job done. At least they are putting something on the field, on the jersey and, hopefully, on the score bug to make it feel special. There are little icons on the helmets as well. I am excited to see what every field looks like.
+
 ## Frequently Asked Questions
 
 **What logo is painted on Texas's field for the College Football Playoff?**
