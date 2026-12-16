@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { isClosed, isMulti, optionName, optionPercents, pollFor, type OptionTally, type Poll, type PollOption } from "@/lib/votes/polls";
-import { TALLY_KEY, VOTES_KEY, anonId, easternDayTime, readJSON, votesWord, writeJSON } from "@/lib/votes/browser";
+import { TALLY_KEY, VOTES_KEY, announceVote, anonId, easternDayTime, readJSON, votesWord, writeJSON } from "@/lib/votes/browser";
 
 // Pick-one-of-many fan vote ("Vote For Your Favorite Thanksgiving Uniform"),
 // filled into a placeholder the markdown writes:
@@ -128,6 +128,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
           writeJSON(TALLY_KEY, item, t.counts);
           setMine(key);
           setStatus({ kind: "saved", t, fresh });
+          announceVote({ item, choice: key, fresh });
           return;
         }
         const body = (await r.json().catch(() => ({}))) as { code?: string };
@@ -136,6 +137,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
           writeJSON(VOTES_KEY, item, key);
           setMine(key);
           setStatus({ kind: "off" });
+          announceVote({ item, choice: key, fresh });
           return;
         }
         const message =

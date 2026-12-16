@@ -23,6 +23,16 @@ export function writeJSON(key: string, item: string, value: unknown) {
   } catch {}
 }
 
+/** Fired on window after a vote is stored, so other parts of the page (the share bar) can update. */
+export const VOTE_EVENT = "cw-vote";
+export type VoteEventDetail = { item: string; choice: string; fresh: boolean };
+
+export function announceVote(detail: VoteEventDetail) {
+  try {
+    window.dispatchEvent(new CustomEvent<VoteEventDetail>(VOTE_EVENT, { detail }));
+  } catch {}
+}
+
 export function anonId(): string {
   try {
     const have = localStorage.getItem(ANON_KEY);

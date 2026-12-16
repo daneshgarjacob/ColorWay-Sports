@@ -6,6 +6,7 @@ import MvSlot from "@/components/MvSlot";
 import { PollBallot } from "@/components/FavoriteVote";
 import { NBAEXP_LV_COLORS, NBAEXP_LV_NAME, NBAEXP_SEA_COLORS, NBAEXP_SEA_LOGO, NBAEXP_SEA_NAME } from "@/lib/votes/polls";
 import IdeaForm from "./IdeaForm";
+import SharePicks from "./SharePicks";
 
 // Fan vote on names, colors and logos for the reported NBA expansion teams in
 // Las Vegas and Seattle. Fully static: no searchParams, no request data. The
@@ -21,12 +22,16 @@ const DESC =
 // Turn on when the expansion draft game at /nba-expansion-draft is live.
 const SHOW_DRAFT_LINK = true;
 
+const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "ColorWay Sports" };
+
 export const metadata: Metadata = {
   title: `${TITLE} | ColorWay Sports`,
   description: DESC,
   alternates: { canonical: CANONICAL },
-  openGraph: { title: TITLE, description: DESC, url: CANONICAL, type: "website" },
-  twitter: { card: "summary", title: TITLE, description: DESC },
+  // Setting openGraph here replaces the root layout's, which drops the site's
+  // default share image (app/opengraph-image.tsx), so name it again.
+  openGraph: { title: TITLE, description: DESC, url: CANONICAL, type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: [SHARE_IMAGE] },
 };
 
 export const dynamic = "force-static";
@@ -129,6 +134,7 @@ export default function NbaExpansionVotePage() {
                 Play The Expansion Draft: Protect 8 Players →
               </Link>
             )}
+            <SharePicks placement="top" />
           </header>
 
           <Section id="las-vegas" kicker="Expansion Team · Las Vegas" title="Las Vegas">
@@ -153,6 +159,8 @@ export default function NbaExpansionVotePage() {
             <PollBallot poll={NBAEXP_SEA_COLORS} />
             <PollBallot poll={NBAEXP_SEA_LOGO} />
           </Section>
+
+          <SharePicks placement="bottom" />
 
           <section id="send-an-idea" aria-labelledby="send-an-idea-h" className="mt-10 scroll-mt-20 rounded-[16px] border border-[#e3e7ec] p-5 sm:p-7">
             <h2 id="send-an-idea-h" className="m-0 font-display text-[26px] font-black leading-tight tracking-[-0.02em] text-blue-dark">

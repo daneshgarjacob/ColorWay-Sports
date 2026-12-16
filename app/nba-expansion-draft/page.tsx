@@ -13,13 +13,16 @@ const TITLE = "NBA Expansion Draft Simulator: Protect 8 Players, Then See Who La
 const DESCRIPTION =
   "Pick your NBA team, protect eight players, and run a mock expansion draft for Las Vegas and Seattle. Uses the 2004 Charlotte expansion rules as a stand-in, since the NBA has not set rules for a new draft.";
 const PATH = "/nba-expansion-draft";
+const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "ColorWay Sports" };
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: "NBA Expansion Draft Simulator", description: DESCRIPTION, url: PATH, type: "website" },
-  twitter: { card: "summary_large_image", title: "NBA Expansion Draft Simulator", description: DESCRIPTION },
+  // Setting openGraph here replaces the root layout's, which drops the site's
+  // default share image (app/opengraph-image.tsx), so name it again.
+  openGraph: { title: "NBA Expansion Draft Simulator", description: DESCRIPTION, url: PATH, type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "NBA Expansion Draft Simulator", description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 const RULES_URL = "https://www.nba.com/hornets/news/draft_central_expansion_rules_summary.html";

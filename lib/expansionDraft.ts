@@ -231,23 +231,66 @@ export function checkRules(ctx: DraftContext, s: DraftState): string[] {
 
 // ---------- share text ----------
 
+export const DRAFT_SHARE_URL = "https://www.colorwaysports.com/nba-expansion-draft";
+/** Longest summary before the link, so the whole post fits on X (a link counts as 23). */
+export const SHARE_MAX = 259;
+
+const SUFFIX = /^(Jr\.?|Sr\.?|II|III|IV|V)$/i;
+
+/** "Shai Gilgeous-Alexander" -> "Gilgeous-Alexander"; "Jaren Jackson Jr." -> "Jackson Jr." */
+export function lastName(full: string): string {
+  const w = full.trim().split(/\s+/);
+  if (w.length <= 1) return full.trim();
+  return w.length > 2 && SUFFIX.test(w[w.length - 1]) ? w.slice(-2).join(" ") : w[w.length - 1];
+}
+
+/**
+ * The share message: who you protected, who you lost, and each new team's
+ * first picks, then the link. Tries the fullest version first and drops
+ * detail until the part before the link is at most SHARE_MAX characters.
+ */
 export function shareText(ctx: DraftContext, s: DraftState, yourSlug: string, yourProtected: string[]): string {
   const team = ctx.teams.find((t) => t.slug === yourSlug);
   const name = (id: string) => ctx.playerById.get(id)?.n ?? "";
   const prot = yourProtected.map(name).filter(Boolean);
   const lost = s.picks.find((p) => p.from === yourSlug);
   const nick = team ? team.name.split(" ").slice(-1)[0] : "";
-  const lines = [
-    `I protected ${prot.length ? listJoin(prot) : "nobody"} on the ${nick}.`,
-    lost ? `${NEW_TEAM_NAME[lost.team]} took ${name(lost.playerId)}.` : `Neither new team took anyone from us.`,
-  ];
-  for (const t of NEW_TEAMS) {
-    const top = s.picks.filter((p) => p.team === t).slice(0, 3).map((p) => name(p.playerId));
-    if (top.length) lines.push(`${NEW_TEAM_NAME[t]}'s first picks: ${listJoin(top)}.`);
+  const tail = "Run your own NBA expansion draft:";
+  // Two players in the message with the same last name (Jalen and Jaylin Williams) keep their full names.
+  const mentioned = [...prot, ...(lost ? [name(lost.playerId)] : []), ...NEW_TEAMS.flatMap((t) => s.picks.filter((p) => p.team === t).slice(0, 3).map((p) => name(p.playerId)))];
+  const seen = new Map<string, Set<string>>();
+  for (const n of mentioned) seen.set(lastName(n), (seen.get(lastName(n)) ?? new Set()).add(n));
+  const sharedLast = new Set([...seen].filter(([, full]) => full.size > 1).map(([l]) => l));
+
+  const build = (protNames: string[], extra: number, firstPicks: number, lastOnly: boolean, withTail: boolean) => {
+    const nm = (n: string) => (lastOnly && !sharedLast.has(lastName(n)) ? lastName(n) : n);
+    const list = protNames.map(nm);
+    const protPart = !list.length ? "nobody" : extra > 0 ? `${list.join(", ")} and ${extra} more` : listJoin(list);
+    const lines = [
+      `I protected ${protPart} on the ${nick}.`,
+      lost ? `${NEW_TEAM_NAME[lost.team]} took ${nm(name(lost.playerId))}.` : `Neither new team took anyone from us.`,
+    ];
+    if (firstPicks > 0) {
+      for (const t of NEW_TEAMS) {
+        const top = s.picks.filter((p) => p.team === t).slice(0, firstPicks).map((p) => nm(name(p.playerId)));
+        if (top.length) lines.push(`${NEW_TEAM_NAME[t]} opened with ${listJoin(top)}.`);
+      }
+    }
+    if (withTail) lines.push(tail);
+    // A name ending in "Jr." already closes the sentence.
+    return lines.map((l) => l.replace(/\.\.$/, ".")).join(" ");
+  };
+
+  // Fullest first: full names, then last names, then fewer first picks, then "and N more".
+  const levels = [[3, false], [3, true], [2, true], [1, true], [0, true]] as const;
+  const tries: string[] = [];
+  for (const withTail of [true, false]) {
+    for (const [firstPicks, lastOnly] of levels) tries.push(build(prot, 0, firstPicks, lastOnly, withTail));
+    for (let keep = prot.length - 1; keep >= 2; keep--)
+      for (const [firstPicks] of levels.slice(1)) tries.push(build(prot.slice(0, keep), prot.length - keep, firstPicks, true, withTail));
   }
-  lines.push("NBA expansion draft simulator (2004 rules as a stand-in):");
-  // A name ending in "Jr." already closes the sentence.
-  return lines.map((l) => l.replace(/\.\.$/, ".")).join(" ");
+  const summary = tries.find((t) => t.length <= SHARE_MAX) ?? tries[tries.length - 1].slice(0, SHARE_MAX);
+  return `${summary} ${DRAFT_SHARE_URL}`;
 }
 
 function listJoin(a: string[]): string {

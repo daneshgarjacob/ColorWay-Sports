@@ -13,6 +13,7 @@ import {
   onTheClock,
   runUntilYou,
   shareText,
+  DRAFT_SHARE_URL,
   stopAt14,
   NEW_TEAMS,
   NEW_TEAM_NAME,
@@ -25,6 +26,7 @@ import {
   type XTeam,
 } from "@/lib/expansionDraft";
 import { nbaAccent } from "@/lib/nbaTeamColors";
+import ShareLinks from "@/components/ShareLinks";
 
 const STORE_KEY = "cw-nba-expansion-draft-v1";
 const BRAND = "#0025CC";
@@ -65,7 +67,6 @@ export default function ExpansionDraftSimulator({ teams }: { teams: XTeam[] }) {
   const [gm, setGm] = useState<NewTeam | null>(null);
   const [draft, setDraft] = useState<DraftState | null>(null);
   const [mounted, setMounted] = useState(false);
-  const [copied, setCopied] = useState(false);
   const [query, setQuery] = useState("");
   const [showAll, setShowAll] = useState(false);
 
@@ -200,20 +201,7 @@ export default function ExpansionDraftSimulator({ teams }: { teams: XTeam[] }) {
   const filteredPool = q ? pool.filter((p) => p.n.toLowerCase().includes(q) || (teamBySlug.get(ctx.playerTeam.get(p.id) ?? "")?.name ?? "").toLowerCase().includes(q)) : pool;
   const shownPool = showAll || q ? filteredPool : filteredPool.slice(0, 25);
 
-  const share = async () => {
-    if (!draft || !team) return;
-    const url = `${window.location.origin}/nba-expansion-draft`;
-    const text = shareText(ctx, draft, team, prot);
-    const nav = navigator as Navigator & { share?: (d: ShareData) => Promise<void> };
-    if (nav.share) {
-      try { await nav.share({ title: "NBA Expansion Draft Simulator", text, url }); return; } catch {}
-    }
-    try {
-      await navigator.clipboard.writeText(`${text} ${url}`);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
-    } catch {}
-  };
+  const shareMsg = draft && team && over ? shareText(ctx, draft, team, prot) : null;
 
   const accent = team ? nbaAccent(team) : NAVY;
 
@@ -450,8 +438,13 @@ export default function ExpansionDraftSimulator({ teams }: { teams: XTeam[] }) {
                   ? `Rule check passed: no club lost more than one player, no protected player was taken, and each new team has ${MIN_PICKS} or ${MAX_PICKS}.`
                   : `Rule check found a problem: ${ruleErrors.join("; ")}`}
               </div>
+              {shareMsg && (
+                <div className="mt-3">
+                  <p className="m-0 mb-2.5 rounded-lg bg-white px-3 py-2 text-[13px] leading-relaxed text-gray-700">{shareMsg}</p>
+                  <ShareLinks text={shareMsg} url={DRAFT_SHARE_URL} title="My NBA expansion draft" label="Share My Draft" compact />
+                </div>
+              )}
               <div className="flex flex-wrap gap-2 mt-3">
-                <button type="button" onClick={share} className="px-4 py-2 rounded-lg text-[13px] font-bold text-white" style={{ background: BRAND }}>{copied ? "Copied!" : "Share my draft"}</button>
                 <button type="button" onClick={() => { setStep("protect"); scrollTop(); }} className="px-4 py-2 rounded-lg text-[13px] font-bold text-gray-700 bg-white border border-gray-200">Change my 8</button>
                 <button type="button" onClick={startOver} className="px-4 py-2 rounded-lg text-[13px] font-bold text-gray-700 bg-white border border-gray-200">Pick another team</button>
               </div>
