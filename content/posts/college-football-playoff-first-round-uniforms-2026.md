@@ -109,7 +109,7 @@ The pants were not in either video. Tennessee wore white pants with the orange j
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Tennessee's white helmet, orange jersey and white pants for LSU, posted November 19, via <a href="https://x.com/Vol_Football" target="_blank" rel="noopener">@Vol_Football</a></p>
 
-**Iowa, shown: black helmet, white jersey.** Iowa's "finishing touches" post on Tuesday, December 15, shows the black and gold first round patch sewn onto the **white jersey**, directly above the Big Ten logo, and a **CFP decal on the black helmet** beside the gold center stripe, plus a game ball stamped "CFP 2026-27".
+**Iowa, shown: black helmet, white jersey.** Iowa's "finishing touches" post on Tuesday, December 15, shows the black and gold first round patch sewn onto the **white jersey** and a **CFP decal on the black helmet** beside the gold center stripe, plus a game ball stamped "CFP 2026-27".
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2133004267963478036"></a></blockquote>

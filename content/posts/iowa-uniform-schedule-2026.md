@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jersey with gold pants on the road, under the same black Tigerhawk helmet every week. That is the Iowa football uniform in one sentence, and it covers almost every Saturday. The exceptions in the 2026 games we have logged were the all-black nights: the Cy-Hawk game, where the Hawkeyes beat Iowa State 16-13, and the October 3 loss to Ohio State. This is the full Iowa 2026 uniform schedule: every jersey, every game week by week, and what the Hawkeyes are expected to wear next. We update this page as each combination is confirmed.
 
-**Update, December 15:** Iowa showed its playoff details for Saturday at Tennessee: the **CFP First Round patch on the white jersey**, directly above the Big Ten logo, and a **CFP decal on the black helmet** beside the gold center stripe. The pants were not in the post; gold is expected. Every first round look: our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
+**Update, December 15:** Iowa showed its playoff details for Saturday at Tennessee: the **CFP First Round patch on the white jersey** and a **CFP decal on the black helmet** beside the gold center stripe. The pants were not in the post; gold is expected. Every first round look: our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2133004267963478036"></a></blockquote>
