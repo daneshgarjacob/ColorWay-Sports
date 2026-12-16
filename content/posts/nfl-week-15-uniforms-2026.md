@@ -81,11 +81,16 @@ Red, royal blue and white against navy, orange and white in a December night gam
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The lineup for our new looks," July 16, via <a href="https://x.com/Commanders" target="_blank" rel="noopener">@Commanders</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** Washington released its full 2026 uniform schedule, and the **Hail Raiser** black alternate has two home dates on it: the Bengals in Week 11 and this game, **scheduled**. It is the **black helmet with the spear-W alternate logo, a black jersey with burgundy numbers outlined in gold and black pants with burgundy and gold striping**. The Commanders debuted it against Cincinnati on Monday Night Football on November 23 and won 22-20.
+**Sunday, 1:00 p.m. ET, FOX.** Washington released its full 2026 uniform schedule, and the **Hail Raiser** black alternate has two home dates on it: the Bengals in Week 11 and this game, now **confirmed**: the team posted "Back in black this weekend" on December 16 with video of the uniform. It is the **black helmet with the spear-W alternate logo, a black jersey with burgundy numbers outlined in gold and black pants with burgundy and gold striping**. The Commanders debuted it against Cincinnati on Monday Night Football on November 23 and won 22-20.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2133226641253912583"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Back in black this weekend," December 16, via @Commanders</p>
 
 Atlanta is **scheduled** in **white**: the Falcons published the jersey for all 17 games on September 10, and this trip is one of their six white road dates. The helmet and pants come with the team's game-week post.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-white-road.jpg" alt="Atlanta Falcons white road jersey, scheduled at Washington in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/commanders-black-alternate.jpg" alt="Washington Commanders Hail Raiser black alternate jersey with burgundy numbers outlined in gold, scheduled against the Falcons in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Commanders &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-white-road.jpg" alt="Atlanta Falcons white road jersey, scheduled at Washington in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/commanders-black-alternate.jpg" alt="Washington Commanders Hail Raiser black alternate jersey with burgundy numbers outlined in gold, confirmed against the Falcons in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Commanders &middot; Confirmed</figcaption></figure></div>
 
 Black, burgundy and gold against white, black and red. See the [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026), the [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026) and the Hail Raiser's first game in [the Commanders' Hail Raiser against the Bengals](/stories/commanders-hail-raiser-uniform-bengals-monday-night-football-2026).
 
@@ -213,7 +218,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **Cleveland Browns at New York Giants**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Giants: blue helmet, royal blue jersey, white pants (scheduled).
 - **Baltimore Ravens at Pittsburgh Steelers**, 1:00 p.m. ET, CBS. Ravens: black helmet, white jersey (expected). Steelers: black helmet, black jersey (expected).
 - **New Orleans Saints at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Saints: gold helmet, white jersey (scheduled). Buccaneers: all pewter, pewter jersey, pewter pants (confirmed).
-- **Atlanta Falcons at Washington Commanders**, 1:00 p.m. ET, FOX. Falcons: white jersey (scheduled). Commanders: Hail Raiser, black helmet, black jersey, black pants (scheduled).
+- **Atlanta Falcons at Washington Commanders**, 1:00 p.m. ET, FOX. Falcons: white jersey (scheduled). Commanders: Hail Raiser, black helmet, black jersey, black pants (confirmed).
 - **Cincinnati Bengals at Carolina Panthers**, 1:00 p.m. ET, FOX. Bengals: orange helmet, white jersey, white pants (confirmed December 15). Panthers: black jersey (scheduled).
 - **Jacksonville Jaguars at Houston Texans**, 1:00 p.m. ET, CBS. Jaguars: black helmet, white jersey (expected). Texans: Deep Steel Blue jersey (expected).
 - **New York Jets at Arizona Cardinals**, 4:05 p.m. ET, FOX. Jets: green helmet, Gotham Green jersey (expected). Cardinals: white jersey (scheduled).
@@ -269,7 +274,7 @@ It debuts in Week 15 against the Detroit Lions on Sunday Night Football, Sunday,
 
 **Are the Commanders wearing the Hail Raiser against the Falcons?**
 
-Yes, on Washington's published schedule. The all-black Hail Raiser, a black helmet with the spear-W logo, black jersey and black pants, has two home dates in 2026: the Bengals in Week 11, a 22-20 win, and the Falcons on Sunday, December 20.
+Yes. The team confirmed it on December 16 with a post that reads "Back in black this weekend." The all-black Hail Raiser, a black helmet with the spear-W logo, black jersey and black pants, has two home dates in 2026: the Bengals in Week 11, a 22-20 win, and the Falcons on Sunday, December 20.
 
 **What are the Buccaneers wearing against the Saints?**
 
