@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-16"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -15,7 +15,7 @@ teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-stat
 
 This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
 
-**Update, Monday, December 7:** every matchup is set. Selection Day finished on Sunday, and ESPN's postseason schedule now has both teams in all 37 bowls. We have not found a bowl uniform post from any school yet. Most schools post in the last few days before kickoff, the way they did for [conference championship week](/stories/college-football-conference-championship-uniforms-2026). The first bowls to watch are the Celebration Bowl on Saturday and the Salute to Veterans Bowl and Frisco Football Classic on Tuesday, December 15.
+**Update, Wednesday, December 16:** three bowls are in the books. Prairie View A&M beat South Carolina State 51-34 in the Celebration Bowl on Saturday. On Tuesday, Tulsa beat Kennesaw State 29-23 in the Salute to Veterans Bowl, in its gold helmet, royal blue jersey and gold pants, and North Texas beat Buffalo 44-35 in the Frisco Football Classic in the white helmet, green jersey and white pants it posted that morning. Next is the San Juan Bowl tonight, Fresno State vs. South Alabama, then the playoff first round on Friday and Saturday. Most schools post their bowl uniform in the last few days before kickoff, the way they did for [conference championship week](/stories/college-football-conference-championship-uniforms-2026).
 
 Every look carries one of three labels:
 
@@ -39,8 +39,8 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Date</th><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Matchup</th><th style="padding: 10px 12px; text-align: left;">Time (ET), TV</th><th style="padding: 10px 12px; text-align: left;">Uniforms</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/salute-to-veterans-bowl-2026">Salute to Veterans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Kennesaw State vs. Tulsa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Prairie View A&M 51, South Carolina State 34</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/salute-to-veterans-bowl-2026">Salute to Veterans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Kennesaw State vs. Tulsa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Tulsa 29, Kennesaw State 23. Worn: Tulsa royal blue, Kennesaw State white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-football-classic-2026">Frisco Football Classic</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: North Texas 44, Buffalo 35. Worn: North Texas green, Buffalo white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 16</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/san-juan-bowl-2026">San Juan Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">South Alabama vs. Fresno State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., CBS Sports Network</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/boca-raton-bowl-2026">Boca Raton Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn vs. Florida Atlantic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
@@ -101,6 +101,8 @@ Bowl season opens with the Celebration Bowl, then four bowls in the middle of th
 
 The HBCU national championship game, the MEAC champion against the SWAC champion, and the first game of bowl season.
 
+**Final: Prairie View A&M 51, South Carolina State 34.** We have not confirmed what either team wore yet.
+
 **Prairie View A&M: white jersey (Expected).** Not posted yet. Prairie View A&M is the visiting team in ESPN's listing.
 
 **South Carolina State: not posted yet.** South Carolina State is the home team in ESPN's listing, so it gets first choice of jersey color.
@@ -111,9 +113,11 @@ Game page: [Celebration Bowl](/bowl-games/celebration-bowl-2026).
 
 *IS4S Salute to Veterans Bowl. Tuesday, December 15, 5:30 p.m. ET on ESPN, Cramton Bowl, Montgomery, Ala.*
 
-**Kennesaw State: white jersey (Expected).** Not posted yet. Kennesaw State is the visiting team in ESPN's listing.
+**Final: Tulsa 29, Kennesaw State 23.**
 
-**Tulsa: royal blue jersey (Expected).** Not posted yet. Tulsa is the home team in ESPN's listing, and royal blue is its home jersey this season. [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026).
+**Kennesaw State: black helmet, white jersey, white pants (Worn).** Confirmed from ESPN's game highlights: the black helmet with the gold KS logo, the white jersey with black numbers outlined in gold and black and gold wings on the shoulders, and white pants.
+
+**Tulsa: gold helmet, royal blue jersey, gold pants (Worn).** Confirmed from ESPN's game highlights: the gold helmet, the royal blue jersey with white numbers and the Tulsa script on the chest, and gold pants. [Tulsa 2026 uniform schedule](/stories/tulsa-uniform-schedule-2026).
 
 Game page: [Salute to Veterans Bowl](/bowl-games/salute-to-veterans-bowl-2026).
 

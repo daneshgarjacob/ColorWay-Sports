@@ -2003,6 +2003,45 @@
         }
       ],
       "_editorNote": "Added by the Tue 12/15 scheduled morning run; NOT yet seen by Jake. Grade C+ is the existing grade in devils-hometown-remix-jersey-debut-canadiens-2026 and wild-blues-jets-devils-hometown-remix-debuts-this-week-2026. Image and tweet are the Devils' Dec. 15 game-day graphic, read through X's embed feed and viewed 12/15. Record 2-1 from content/data/nhl-uniform-records-2026-27.json. Why-line is a placeholder built from our debut story's words. Final score Rangers 3, Devils 2 (regulation) added 12/15 night from ESPN and NHL.com; sweater confirmed from game highlight frames."
+    },
+    "2026-12-16": {
+      "team": "Minnesota Timberwolves",
+      "teamShort": "Timberwolves",
+      "league": "NBA",
+      "season": "2026-27",
+      "edition": "Statement Edition",
+      "jerseyName": "Black Statement Edition (Black With Green Pine Tree Trim, WOLVES Across The Chest)",
+      "colorwayGrade": "A",
+      "image": "/images/posts/official-wolves-rebrand-2026/HKPA3ycXsAApN9d.jpg",
+      "imageAlt": "Jaden McDaniels in the Timberwolves' black Statement Edition jersey, No. 3, with a white WOLVES wordmark outlined in blue and green and a row of green pine trees around the collar, armholes and waistband",
+      "imagePosition": "center 25%",
+      "credit": {
+        "text": "Minnesota Timberwolves",
+        "license": "via the team"
+      },
+      "worn": {
+        "date": "2026-12-16",
+        "matchup": "vs. Los Angeles Lakers, 9:30 p.m. ET on ESPN, Target Center",
+        "status": "Announced",
+        "note": "On the Timberwolves' announced jersey schedule for tonight. The Lakers are listed in the gold Icon Edition jersey."
+      },
+      "why": "We are not usually fans of black jerseys, but the pine trees around the collar and waistband make this one of the best in the league.",
+      "whyPlaceholder": true,
+      "story": "The Timberwolves are scheduled to wear their black Statement Edition jersey at home against the Lakers tonight on ESPN. It is new this season, part of the rebrand that brought back the team's original blue and green: black with a white WOLVES wordmark outlined in blue and green, and a row of green pine trees around the collar, the armholes and the waistband of the shorts, a pattern taken from the team's older uniforms. Minnesota is 5-1 in it this season, all at home, with the one loss 114-109 to the Grizzlies on November 27. The Lakers are listed in gold. We graded the black jersey an A when the team revealed it.",
+      "scheduleSlug": "timberwolves-uniform-schedule-2026-27",
+      "scheduleLabel": "Timberwolves 2026-27 uniform schedule",
+      "related": [
+        {
+          "slug": "timberwolves-officially-release-new-uniforms-2026-27",
+          "label": "The Timberwolves' new uniforms: every detail and our grades"
+        },
+        {
+          "slug": "timberwolves-record-in-every-jersey-2026-27",
+          "label": "The Timberwolves' record in every jersey"
+        }
+      ],
+      "shopQuery": "Minnesota Timberwolves Statement Edition jersey",
+      "_editorNote": "Added by the Wed 12/16 scheduled morning run; NOT yet seen by Jake. No special jersey is on tonight's NBA or NHL schedule, so this is the ESPN late game. Grade A is the existing grade in timberwolves-officially-release-new-uniforms-2026-27. Status Announced = the team's jersey schedule in scripts/data/nba-announced-uniforms-2026-27.json; no game-day post found yet. Record 5-1 counted from scripts/data/nba-worn-2026-27.json (six home games in black, all confirmed). Image is the team's own reveal photo already on the site (no post link saved with it, so the credit has no link). Why-line is a placeholder built from our reveal story's words. Needs the final score after the game."
     }
   }
 }

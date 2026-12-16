@@ -5361,8 +5361,8 @@
       "home": {
         "call": "Icon Edition"
       },
-      "confirmed": false,
-      "source": "ESPN scoreboard final; jerseys pre-filled from announced schedule (https://www.espn.com/nba/game/_/gameId/401910116)"
+      "confirmed": true,
+      "source": "ESPN game highlights (Trail Blazers black Icon with the red and white sash, Nuggets white Association; https://www.espn.com/nba/game/_/gameId/401910116)"
     },
     "2026-12-15 SAS@CLE": {
       "score": {

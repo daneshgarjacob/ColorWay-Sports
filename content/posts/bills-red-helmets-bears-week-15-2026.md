@@ -9,6 +9,7 @@ gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 coverImage: "/images/posts/bills-red-helmets-bears-week-15-2026/cover.jpg"
 coverImagePosition: "center 25%"
 coverImageFit: "cover"
+homepageHero: "2026-12-16"
 coverCredit:
   author: "Buffalo Bills"
   url: "https://x.com/BuffaloBills/status/2132898496835674381"

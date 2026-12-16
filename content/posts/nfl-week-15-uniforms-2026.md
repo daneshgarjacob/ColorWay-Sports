@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-16"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills switch from Nickel City to the red helmet with blue jerseys and white pants against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/nfl-week-15-uniforms-2026/vikings-rivalries-reveal.jpg"
@@ -169,7 +169,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white road jersey, expected at Carolina in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/panthers-black-home.jpg" alt="Carolina Panthers black home jersey, scheduled against the Bengals in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Panthers &middot; Scheduled</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, FOX.** Carolina published the jersey for all 17 games on September 4, and this home game is **black**, **scheduled**; the helmet is not part of the published schedule and comes with the team's game-week post. Cincinnati is **expected** in **white** on our [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026). See the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
+**Sunday, 1:00 p.m. ET, FOX.** Carolina published the jersey for all 17 games on September 4, and this home game is **black**, **scheduled**; the helmet is not part of the published schedule and comes with the team's game-week post. Cincinnati is **confirmed** in the **striped orange helmet, white jersey and white pants, with black socks**: the Bengals posted their ["Week 15 Uni Combo"](https://x.com/Bengals/status/2132936490669752621) graphic on December 15. The full list is on our [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026). See the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
 
 ### Jacksonville Jaguars At Houston Texans
 
@@ -214,7 +214,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **Baltimore Ravens at Pittsburgh Steelers**, 1:00 p.m. ET, CBS. Ravens: black helmet, white jersey (expected). Steelers: black helmet, black jersey (expected).
 - **New Orleans Saints at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Saints: gold helmet, white jersey (scheduled). Buccaneers: all pewter, pewter jersey, pewter pants (confirmed).
 - **Atlanta Falcons at Washington Commanders**, 1:00 p.m. ET, FOX. Falcons: white jersey (scheduled). Commanders: Hail Raiser, black helmet, black jersey, black pants (scheduled).
-- **Cincinnati Bengals at Carolina Panthers**, 1:00 p.m. ET, FOX. Bengals: white jersey (expected). Panthers: black jersey (scheduled).
+- **Cincinnati Bengals at Carolina Panthers**, 1:00 p.m. ET, FOX. Bengals: orange helmet, white jersey, white pants (confirmed December 15). Panthers: black jersey (scheduled).
 - **Jacksonville Jaguars at Houston Texans**, 1:00 p.m. ET, CBS. Jaguars: black helmet, white jersey (expected). Texans: Deep Steel Blue jersey (expected).
 - **New York Jets at Arizona Cardinals**, 4:05 p.m. ET, FOX. Jets: green helmet, Gotham Green jersey (expected). Cardinals: white jersey (scheduled).
 - **Denver Broncos at Las Vegas Raiders**, 4:25 p.m. ET, CBS. Broncos: Summit White jersey (scheduled). Raiders: silver helmet, black jersey (expected).

@@ -2,8 +2,8 @@
 title: "NHL Jersey Schedule 2026-27: Every Team's Uniform Tonight And All Season"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-15"
-excerpt: "The NHL jersey schedule and uniform schedule for 2026-27, updated Dec 15: what every NHL team is wearing tonight, all 32 teams' sweaters for every game and this week's special nights."
+updatedDate: "2026-12-16"
+excerpt: "The NHL jersey schedule and uniform schedule for 2026-27, updated Dec 16: what every NHL team is wearing tonight, all 32 teams' sweaters for every game and this week's special nights."
 gradient: "linear-gradient(135deg, #0038A8 0%, #14284b 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -13,9 +13,9 @@ teams: []
 ---
 
 <!-- nhl-hub-top:start -->
-**The 2026-27 NHL uniform schedule, in short:** NHL teams wear their dark sweater at home and white on the road unless a club announces a special night, such as a third jersey, a Hometown Remix sweater or an outdoor game. On Wednesday, December 16 there are 4 games, every club in its usual dark or white. Every team's sweater for every game is on its page below, updated the morning after each game day.
+**The 2026-27 NHL uniform schedule, in short:** NHL teams wear their dark sweater at home and white on the road unless a club announces a special night, such as a third jersey, a Hometown Remix sweater or an outdoor game. Tonight there are 4 games, every club in its usual dark or white. Every team's sweater for every game is on its page below, updated the morning after each game day.
 
-### What NHL Teams Wear Next: Wednesday, December 16
+### What NHL Teams Are Wearing Tonight (Wednesday, December 16)
 
 | Game | Road Team Wears | Home Team Wears |
 |---|---|---|
@@ -26,7 +26,7 @@ teams: []
 
 "Announced" means the club has announced a special sweater for that game. Every other call is the league default, dark at home and white on the road, and every game is confirmed from game photos the morning after on the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
 
-Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, December 15, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 546 games so far, each from game photos.
+Every NHL club's 2026-27 uniform schedule, in one place, updated Wednesday, December 16, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 546 games so far, each from game photos.
 
 **Last game day, Tuesday, December 15:** 11 games logged. The special looks: [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Rangers; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Hurricanes. Everyone else wore the usual dark at home and white on the road.
 
@@ -37,6 +37,7 @@ Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, Decemb
 - **Saturday, December 19:** [Florida Panthers](/stories/florida-panthers-uniform-schedule-2026-27) in the coral sunset Hometown Remix sweater vs. the Flames; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Kings; [Toronto Maple Leafs](/stories/maple-leafs-uniform-schedule-2026-27) in the cream Hometown Remix sweater vs. the Lightning.
 - **Sunday, December 20:** [New York Islanders](/stories/islanders-uniform-schedule-2026-27) in the white Hometown Remix Fisherman sweater vs. the Rangers; [Detroit Red Wings](/stories/red-wings-uniform-schedule-2026-27) in the red and white Hometown Remix sweater vs. the Lightning.
 - **Monday, December 21:** [Vegas Golden Knights](/stories/golden-knights-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Hurricanes.
+- **Tuesday, December 22:** [Boston Bruins](/stories/bruins-uniform-schedule-2026-27) in the brown Hometown Remix Varsity Sweater at the Islanders; [New York Islanders](/stories/islanders-uniform-schedule-2026-27) in the white Hometown Remix Fisherman sweater vs. the Bruins; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Canadiens; [Anaheim Ducks](/stories/ducks-uniform-schedule-2026-27) in the green Hometown Remix sweater vs. the Golden Knights.
 
 **Outdoor games:**
 
@@ -56,7 +57,7 @@ Every new sweater, throwback and alternate announced so far is rounded up in [Ne
 ## The 2026-27 NHL Uniform Schedule For All 32 Teams
 
 <!-- nhl-hub-teams:start -->
-Updated Tuesday, December 15, 2026. **Special nights** counts every third jersey, Hometown Remix, throwback and outdoor game a club has worn so far (confirmed from game photos) or announced for later.
+Updated Wednesday, December 16, 2026. **Special nights** counts every third jersey, Hometown Remix, throwback and outdoor game a club has worn so far (confirmed from game photos) or announced for later.
 
 | Team (Uniform Schedule) | Home Sweater | Special Nights | Last Game | Next Game: Sweater |
 |---|---|---|---|---|
@@ -105,11 +106,11 @@ It is the same format as our [NFL Uniform Schedule](/stories/nfl-uniform-schedul
 <!-- nhl-hub-faq:start -->
 **What jersey are NHL teams wearing tonight?**
 
-The next game day is Wednesday, December 16, and 4 games are on the schedule, every club in its usual dark at home or white on the road. Both sweaters for every game are in the table at the top of this page.
+Tonight 4 games are on the schedule, every club in its usual dark at home or white on the road. Both sweaters for every game are in the table at the top of this page.
 
 **What special NHL jerseys are being worn this week?**
 
-Special sweaters are announced on 5 of the next seven days, listed by date at the top of this page, from Hometown Remix nights to third jerseys.
+Special sweaters are announced on 6 of the next seven days, listed by date at the top of this page, from Hometown Remix nights to third jerseys.
 
 **How many NHL special jersey nights have been worn or announced in 2026-27?**
 
