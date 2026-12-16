@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
 updatedDate: "2026-12-15"
-excerpt: "Every College Football Playoff first round game by uniform: Indiana at BYU on Friday, December 18, then Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19. Who is home, what BYU, Tennessee, Texas and Texas Tech have shown, what the rest are expected to wear, and each team's record in that look this season."
+excerpt: "Every College Football Playoff first round game by uniform: Indiana at BYU on Friday, December 18, then Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19. Who is home, what BYU, Tennessee, Texas, Texas Tech, Iowa and Boise State have shown, what the rest are expected to wear, and each team's record in that look this season."
 gradient: "linear-gradient(135deg, #0062B8 0%, #FF8200 35%, #BF5700 65%, #005030 100%)"
 cardStyle: words
 kicker: "CFP First Round"
@@ -14,7 +14,7 @@ teams: ["byu-cougars", "indiana-hoosiers", "tennessee-volunteers", "iowa-hawkeye
 
 The College Football Playoff first round is four games on campus: **Indiana at BYU on Friday night, December 18**, then **Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19**. The higher seed hosts, and as the home team it gets first choice of jersey color, so all four home teams are expected in color and all four visitors in white. Here is what each team is expected to wear, its record in that look this season, and what is still open in each game.
 
-**Update, December 15:** **Tennessee and Texas showed their home looks.** Tennessee posted a video of its **white helmet with a gold CFP logo on the back** and a video of the first round patch being stitched onto its **orange jerseys** ([full story](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026)). Texas posted 10 photos of its **white helmet with CFP decals** and the patch going onto its **burnt orange jerseys**. Texas Tech posted its **white jersey** with the patch. BYU added photos of a CFP decal on the back of its white helmet. **Iowa** posted the patch on its **white jersey** and a CFP decal on its **black helmet** on Tuesday evening. Neither Tennessee nor Texas has shown its pants, and Miami, Indiana and Boise State have not posted anything new about their uniforms since December 13.
+**Update, December 15:** **Tennessee and Texas showed their home looks.** Tennessee posted a video of its **white helmet with a gold CFP logo on the back** and a video of the first round patch being stitched onto its **orange jerseys** ([full story](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026)). Texas posted 10 photos of its **white helmet with CFP decals** and the patch going onto its **burnt orange jerseys**. Texas Tech posted its **white jersey** with the patch. BYU added photos of a CFP decal on the back of its white helmet. **Iowa** posted the patch on its **white jersey** and a CFP decal on its **black helmet** on Tuesday evening. **Boise State** then posted its full uniform on Tuesday evening: **blue helmet, white jersey, blue pants**, and is now **Confirmed**. Neither Tennessee nor Texas has shown its pants, and Miami and Indiana have not posted anything new about their uniforms since December 13.
 
 **Update, December 14:** **BYU posted its uniform**: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants, the same combination it wore in wins over Notre Dame and Cincinnati ([full story](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026)). BYU is now **Confirmed**; the other seven looks are still expected. Indiana and Boise State have posted game week videos showing the new first round patch being sewn onto their white jerseys, which matches the white we expect for both, but neither has posted its full combination. [What the new patch looks like](/stories/college-football-playoff-first-round-patch-2026).
 
@@ -29,7 +29,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 - **When is the College Football Playoff first round?** Friday, December 18 (Indiana at BYU, 8 p.m. Eastern on ESPN) and Saturday, December 19 (Iowa at Tennessee at noon on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
 - **Who is the home team?** The higher seed in every game: BYU, Tennessee, Texas and Miami.
 - **What are the home teams wearing?** BYU posted its look: white helmet, royal jersey, white pants. Tennessee showed its white helmet and orange jersey, and Texas its white helmet and burnt orange jersey, each with new CFP helmet decals and the first round patch. Miami is expected in orange.
-- **What are the road teams expected to wear?** White, all four: Indiana, Iowa, Boise State and Texas Tech. Texas Tech posted its white jersey with the patch on December 14, and Iowa did the same on December 15.
+- **What are the road teams expected to wear?** White, all four: Indiana, Iowa, Boise State and Texas Tech. Texas Tech posted its white jersey with the patch on December 14, Iowa did the same on December 15, and Boise State posted its full uniform on December 15: blue helmet, white jersey, blue pants.
 - **Has any team posted its playoff uniform?** BYU posted its full look on December 14. Tennessee and Texas showed their helmets and jerseys on December 14 and 15, Texas Tech its white jersey, and Iowa its white jersey and black helmet. Miami has posted nothing on its uniform yet, and we update this page as each team posts.
 - **Which game has the most certain uniforms?** Boise State at Texas. Texas has worn burnt orange at every home game and owns no alternates.
 - **Where does each winner go?** The Indiana-BYU winner plays Georgia in the Peach Bowl, Iowa-Tennessee plays Notre Dame in the Cotton Bowl, Boise State-Texas plays Wake Forest in the Rose Bowl, and Texas Tech-Miami plays Utah in the Fiesta Bowl.
@@ -42,7 +42,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU<br>Friday, December 18, 8 p.m. ET, ESPN<br>LaVell Edwards Stadium, Provo, Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">BYU, posted: white helmet, royal jersey, white pants. 2-0 in that look, 5-0 in royal at home</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana: crimson helmet, white jersey, white pants. 2-1 in that look</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia, Peach Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee<br>Saturday, December 19, noon ET, ABC/ESPN<br>Neyland Stadium, Knoxville, Tenn.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, shown: white helmet with CFP logo, orange jersey. 4-1 in orange with white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa, shown: black helmet with CFP decal, white jersey with the patch. 4-1 with gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame, Cotton Bowl, January 1</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas<br>Saturday, December 19, 3:30 p.m. ET, TNT<br>Darrell K Royal-Texas Memorial Stadium, Austin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas, shown: white helmet with CFP decals, burnt orange jersey. 7-1 in that set with white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State: white jersey. 4-1 in white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest, Rose Bowl, January 1</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas<br>Saturday, December 19, 3:30 p.m. ET, TNT<br>Darrell K Royal-Texas Memorial Stadium, Austin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas, shown: white helmet with CFP decals, burnt orange jersey. 7-1 in that set with white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, confirmed: blue helmet, white jersey, blue pants. 0-1 in that set, 4-1 in white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest, Rose Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami<br>Saturday, December 19, 7:30 p.m. ET, TNT<br>Hard Rock Stadium, Miami Gardens, Fla.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Miami: white helmet, orange jersey, white pants. 5-0 in orange</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, shown: white jersey with the patch. 4-1 in white on the road</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah, Fiesta Bowl, December 30</td></tr>
 </tbody></table></div>
 
@@ -129,7 +129,7 @@ Iowa's black is its home jersey and is not expected here. Every visitor to Neyla
 
 ## No. 12 Boise State At No. 5 Texas: Saturday, December 19
 
-**Texas confirmed: white helmet with CFP decals, burnt orange jersey with the first round patch, shown December 14. Boise State in white on the road: expected, with the patch shown on a white jersey.**
+**Texas confirmed: white helmet with CFP decals, burnt orange jersey with the first round patch, shown December 14. Boise State confirmed: blue helmet, white jersey, blue pants, posted December 15.**
 
 **Texas, shown: white helmet, burnt orange jersey.** Texas posted 10 photos on Monday night, December 14, captioned "Shined up for the playoffs." They show the white helmet with a **gold CFP logo on the front, beside the "HORNS" bumper**, and a **CFP logo with "CFP" lettering on the back**, above the number, next to the American flag, SEC and Texas state decals. The first round patch is sewn onto **burnt orange jerseys** high on the chest, by the collar, and the CFP logo also appears on a white towel. The pants were not shown.
 
@@ -147,14 +147,21 @@ Texas's standard home set is the white helmet, burnt orange jersey and white pan
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas in the white helmet, burnt orange jersey and white pants against Arkansas, November 21, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
 
-**Boise State, expected: white jersey.** Boise State is **4-1 in white** on the road, with the blue helmet twice and the white helmet three times, so the helmet and pants are open ([Boise State uniform schedule](/stories/boise-state-uniform-schedule-2026)). One of those road combinations, as Boise State posted it:
+**Boise State, confirmed: blue helmet, white jersey, blue pants.** Boise State posted "The fit for round 1" on Tuesday evening, December 15. The six photos show the blue helmet with a blue facemask, the white jersey with "Boise State" and the numbers in blue, the numbers outlined in orange, blue and orange shoulder stripes, and blue pants with "Broncos" in white lettering. The first round patch is on the left chest, across from the Pac-12 logo, and the back of the helmet has a CFP logo decal next to the Pac-12 logo, under the American flag.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2133013064324939871"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Boise State's uniform for the playoff first round at Texas: blue helmet, white jersey, blue pants, posted December 15, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
+
+Boise State wore this combination once this season, in the opener at Oregon on September 5, a 34-27 loss. Boise State is **4-1 in white** on the road, with the blue helmet twice and the white helmet three times ([Boise State uniform schedule](/stories/boise-state-uniform-schedule-2026)). Another of those road combinations, as Boise State posted it:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2113345946792681665"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Boise State's white helmet, white jersey and blue pants for Washington State, posted October 22, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
 
-Boise State's game week video, posted December 13, shows the first round patch being sewn onto a **white jersey** and CFP decals going onto a **blue helmet**. It is not a full uniform post, so the pants are still open:
+Boise State's game week video, posted December 13, shows the first round patch being sewn onto a **white jersey** and CFP decals going onto a **blue helmet**. The full uniform followed two days later:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2132295065573974275"></a></blockquote>
@@ -198,7 +205,7 @@ All four first round games are on the higher seed's campus under the CFP's [12-t
 
 **What will Texas wear against Boise State in the playoff?**
 
-Texas showed the white helmet, now with CFP decals on the front and back, and the burnt orange jersey with the first round patch on December 14. The pants were not shown; Texas wore white pants with burnt orange in all seven home games this season, going 6-1, and has no alternates. Boise State is expected in white.
+Texas showed the white helmet, now with CFP decals on the front and back, and the burnt orange jersey with the first round patch on December 14. The pants were not shown; Texas wore white pants with burnt orange in all seven home games this season, going 6-1, and has no alternates. Boise State posted a blue helmet, white jersey and blue pants on December 15.
 
 **What will BYU wear against Indiana?**
 
@@ -226,7 +233,7 @@ A white jersey: Texas Tech posted it with the first round patch on December 14. 
 
 **Is Texas wearing home or away colors against Boise State?**
 
-Home colors. Texas is the higher seed and hosts the game in Austin, so it is expected in burnt orange, the white helmet, burnt orange jersey and white pants. Boise State, the visitor, is expected in white.
+Home colors. Texas is the higher seed and hosts the game in Austin, so it is expected in burnt orange, the white helmet, burnt orange jersey and white pants. Boise State, the visitor, posted a blue helmet, white jersey and blue pants on December 15.
 
 **Is Miami wearing orange or white against Texas Tech?**
 

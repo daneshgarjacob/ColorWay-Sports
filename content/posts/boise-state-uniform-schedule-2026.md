@@ -3,7 +3,7 @@ title: "Boise State Uniform Schedule 2026: Every Jersey and When the Broncos Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-15"
 excerpt: "Every Boise State jersey and uniform in 2026: blue on The Blue, white on the road, the 40th anniversary helmet, and the full Broncos schedule week by week."
 gradient: "linear-gradient(135deg, #0033A0 0%, #10275C 55%, #D64309 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Boise State wears blue at home and white on the road, and the blue at home is the whole point: a blue jersey over blue pants on a blue field is the most recognizable look in college football. This is the full Boise State 2026 uniform schedule, with every combination confirmed so far. **The Broncos wore a blue helmet, white jersey and blue pants at Oregon on September 5**, then **debuted the hand-painted 40th anniversary helmet with blue jerseys and blue pants against Memphis on September 12**. Below is every date of the first Pac-12 season, including the bye and the flex game that closes the regular season. We update this page as each combination is confirmed.
+
+**Update, December 15:** Boise State posted its uniform for the College Football Playoff first round at Texas on Saturday, December 19: **blue helmet, white jersey, blue pants**, captioned "The fit for round 1." The six photos show the blue helmet with a blue facemask, the white jersey with "Boise State" and the numbers in blue, the numbers outlined in orange, blue and orange shoulder stripes, and blue pants with "Broncos" in white lettering. The first round patch is on the left chest, across from the Pac-12 logo, and the back of the helmet has a CFP logo decal next to the Pac-12 logo, under the American flag. Boise State wore this combination once this season, in the opener at Oregon on September 5, a 34-27 loss.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2133013064324939871"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Boise State's uniform for the playoff first round at Texas: blue helmet, white jersey, blue pants, posted December 15, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
 
 **Update, December 6:** Boise State is the **No. 12 seed** in the College Football Playoff, the fifth automatic bid, and plays at **No. 5 Texas** in the first round on Saturday, December 19, at 3:30 p.m. Eastern on TNT. Texas wears burnt orange at home, so white is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
@@ -64,7 +71,7 @@ The base sets come from Nike and date to the refresh Boise State previewed in th
   <div style="background: #0033A0; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs San Diego State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / Blue / Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colorado State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #0033A0; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 4</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs San Diego State (Pac-12 title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; All Blue</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Texas (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 19</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Texas (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / White / Blue</div></div>
 </div>
 
 **September 5 at Oregon.** ★ Confirmed from the broadcast: **blue helmet, white jersey, blue pants.** Oregon won 34-27 at Autzen Stadium. White over blue pants is the Broncos' standard road look, and against the Ducks in yellow helmets, green jerseys and yellow pants it made for one of the loudest color matchups of opening weekend. The Oregon side of the day is on our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
@@ -107,7 +114,7 @@ The base sets come from Nike and date to the refresh Boise State previewed in th
 
 **December 4 vs. San Diego State, Pac-12 Championship Game**, Albertsons Stadium. A rematch of the November 21 loss, this time with the title on the line. Boise State posted all blue on December 3. **Worn: blue helmet, blue jersey, blue pants**, as posted, confirmed from ESPN's game highlights. San Diego State wore a red helmet, a red jersey with black numbers and red pants, also confirmed from ESPN's game highlights. **Final: Boise State 28, San Diego State 17.**
 
-**December 19 at Texas, College Football Playoff first round**, Darrell K Royal-Texas Memorial Stadium, Austin, 3:30 p.m. Eastern on TNT. Boise State is the No. 12 seed, in as the fifth automatic bid. Texas wears burnt orange at every home game, so white is expected: Boise State is 4-1 in the white jersey on the road this season, with both the blue and white helmets, so the helmet is the open question. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 19 at Texas, College Football Playoff first round**, Darrell K Royal-Texas Memorial Stadium, Austin, 3:30 p.m. Eastern on TNT. Boise State is the No. 12 seed, in as the fifth automatic bid. ★ Confirmed by Boise State on December 15: **blue helmet, white jersey, blue pants**, posted as "The fit for round 1," with the first round patch on the jersey and a CFP decal on the back of the helmet. Texas wears burnt orange at every home game. Boise State is 4-1 in the white jersey on the road this season, and wore this exact combination once, in the 34-27 loss at Oregon on September 5. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 

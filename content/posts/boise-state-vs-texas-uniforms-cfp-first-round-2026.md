@@ -14,14 +14,21 @@ teams: ["boise-state-broncos", "texas-longhorns"]
 
 **No. 12 Boise State plays at No. 5 Texas on Saturday, December 19, at 3:30 p.m. Eastern on TNT**, in the College Football Playoff first round at Darrell K Royal-Texas Memorial Stadium in Austin. It is the bracket's most predictable uniform game. Texas has one home look, the **white helmet, burnt orange jersey and white pants**, and has worn it in every home game. That leaves Boise State, the team known for its blue field, in **white**, away from its blue field. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1.
 
-**Update, December 15:** **Texas showed its look** on Monday night, December 14: the white helmet with new CFP logo decals on the front and back, and the burnt orange jersey with the first round patch. The pants were not shown. Boise State has shown the patch on a white jersey and CFP decals on a blue helmet, but not its full combination. On Tuesday, Texas also showed its field, with black and gold CFP First Round logos painted on both 25-yard lines ([every detail of the playoff field](/stories/texas-cfp-first-round-field-logo-dkr-boise-state-2026)).
+**Update, December 15:** **Texas showed its look** on Monday night, December 14: the white helmet with new CFP logo decals on the front and back, and the burnt orange jersey with the first round patch. The pants were not shown. On Tuesday, Texas also showed its field, with black and gold CFP First Round logos painted on both 25-yard lines ([every detail of the playoff field](/stories/texas-cfp-first-round-field-logo-dkr-boise-state-2026)).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2132654397482037392"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas's CFP helmet decals and first round patch, posted December 14, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
 
-Boise State's look is **Expected** until it posts its uniform. Records come from our [Texas](/stories/texas-uniform-schedule-2026) and [Boise State](/stories/boise-state-uniform-schedule-2026) uniform schedule pages, with scores checked against ESPN. The full bracket is on our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**Boise State posted its uniform** on Tuesday evening, December 15, captioned "The fit for round 1": **blue helmet, white jersey, blue pants**. The six photos show the blue helmet with a blue facemask, the white jersey with "Boise State" and the numbers in blue, the numbers outlined in orange, blue and orange shoulder stripes, and blue pants with "Broncos" in white lettering. The first round patch is on the left chest, across from the Pac-12 logo, and the back of the helmet has a CFP logo decal next to the Pac-12 logo, under the American flag. Boise State wore this combination once this season, in the opener at Oregon on September 5, a 34-27 loss.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BroncoSportsFB/status/2133013064324939871"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Boise State's uniform for the playoff first round at Texas: blue helmet, white jersey, blue pants, posted December 15, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
+
+Records come from our [Texas](/stories/texas-uniform-schedule-2026) and [Boise State](/stories/boise-state-uniform-schedule-2026) uniform schedule pages, with scores checked against ESPN. The full bracket is on our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-burnt-orange.jpg" alt="Texas burnt orange home jersey, confirmed against Boise State" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/boise-state-broncos-blue.jpg" alt="Boise State blue home jersey, worn on its blue turf, not expected in Austin" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Boise State · Blue (home)</figcaption></figure></div>
 
@@ -29,7 +36,7 @@ Boise State's look is **Expected** until it posts its uniform. Records come from
 
 - **When is Boise State vs. Texas?** Saturday, December 19, 3:30 p.m. Eastern on TNT, at Darrell K Royal-Texas Memorial Stadium in Austin.
 - **What will Texas wear?** The white helmet, now with CFP decals, and the burnt orange jersey with the first round patch, shown December 14. Texas wears white pants with it and is 6-1 at home in that set this season.
-- **What will Boise State wear?** Expected: a white jersey. Boise State is 4-1 in white on the road this season. The helmet could be blue or white.
+- **What will Boise State wear?** A blue helmet, white jersey and blue pants, posted by the team on December 15. Boise State is 4-1 in white on the road this season, and 0-1 in this exact combination, the opener at Oregon.
 - **Why white for Boise State?** Texas has worn burnt orange at every home game and has no alternates, so the visitor wears white.
 - **Who plays the winner?** No. 4 Wake Forest in the Rose Bowl, Friday, January 1, at 8 p.m. Eastern on ESPN.
 
@@ -65,7 +72,7 @@ On the road it is a different team by uniform. Boise State played six road games
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">at Colorado State, November 28</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">White helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Won 49-28</td></tr>
 </tbody></table></div>
 
-That is **4-1 in white**, with the blue helmet twice (1-1) and the white helmet three times (3-0). The only time it wore its color on the road was the color rush game at Colorado State, when the home team wore white. Texas will not wear white at home, so the helmet and pants are the open questions for Boise State. We do not have a photo of Boise State's white jersey.
+That is **4-1 in white**, with the blue helmet twice (1-1) and the white helmet three times (3-0). The only time it wore its color on the road was the color rush game at Colorado State, when the home team wore white. Texas will not wear white at home, and on December 15 Boise State answered the helmet and pants questions: the blue helmet and blue pants, the same combination as the Oregon game.
 
 ## Boise State's Record In Every Uniform In 2026
 
@@ -79,7 +86,7 @@ Every combination, game by game, is in our [Pac-12 Championship uniform story](/
 
 ## Color Against White
 
-If both teams wear what is expected, it is burnt orange and white against white with blue trim, with Texas's white helmet on one side and Boise State's blue or white helmet on the other.
+It is burnt orange and white against white and blue, with Texas's white helmet on one side and Boise State's blue helmet and blue pants on the other. Texas has not shown its pants; white is expected.
 
 ## Frequently Asked Questions
 
@@ -89,7 +96,7 @@ Expected: the white helmet, burnt orange jersey and white pants, the only home u
 
 **What will Boise State wear against Texas?**
 
-Expected: a white jersey. Boise State is 4-1 in white on the road this season, with the blue helmet in two of those games and the white helmet in three.
+A blue helmet, white jersey and blue pants, which Boise State posted on December 15. It is 4-1 in white on the road this season, with the blue helmet in two of those games and the white helmet in three, and wore this exact combination in the 34-27 loss at Oregon.
 
 **Does Texas have alternate uniforms?**
 
