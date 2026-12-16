@@ -97,7 +97,7 @@ The franchise played its first season, 1933, as the **Pittsburgh Pirates**, shar
 
 ### 1934: The Bumblebee Stripes
 
-In 1934 the Pirates wore **black and gold horizontal stripes**, the look the Steelers recreated in 2012 as the "bumblebee" throwback. Uni Watch has pointed out that most of what is known about it comes from one surviving team photo.
+In 1934 the Pirates wore **black and gold horizontal stripes**, the look the Steelers recreated in 2012 as the "bumblebee" throwback.
 
 ### 1936-1961: Black And Gold, Pirates To Steelers
 
@@ -117,7 +117,7 @@ It did not go well. Black dye bled into the gold during washing before a 1966 pr
 
 ### 1968-1996: The Modern Design And Block Numbers
 
-The design the Steelers still wear arrived in **1968**: black or white jerseys with **sleeve stripes** and **block numbers**, over **gold pants**, under the black helmet. That is the uniform of the Steel Curtain teams that won **four Super Bowls** after the 1974, 1975, 1978 and 1979 seasons. Uni Watch dates the block-number version to 1968 through 1996.
+The design the Steelers still wear arrived in **1968**: black or white jerseys with **sleeve stripes** and **block numbers**, over **gold pants**, under the black helmet. That is the uniform of the Steel Curtain teams that won **four Super Bowls** after the 1974, 1975, 1978 and 1979 seasons.
 
 Names went on the backs of jerseys in 1970, as they did across the merged NFL.
 
@@ -258,4 +258,4 @@ Gold with the regular black and white jerseys, black with the Color Rush, and be
 - [NFL uniform mysteries, explained](/stories/nfl-uniform-mysteries-explained)
 - [NFL uniform tracker: what every team wore](/stories/nfl-uniform-tracker-2026)
 
-*Sources: Pro Football Hall of Fame team history (1933 founding, Pirates name, 1943 and 1944 mergers); Steelers.com, "The History of the Steelers Logo" (1940 plaque logo, Man on the Beam, 1962 Steelmark test, black helmet for the Playoff Bowl, "Steelers" and red hypocycloid change, Steelmark colors); Steelers.com, Bob Labriola on the Golden Triangle uniforms; Steelers.com, "1933 jersey showed Rooney's love for his city" (1933 crest, 1994 throwback, bumblebee details) and "Steelers unveil 1933 throwback uniforms" (July 21, 2025); Steelers.com, "Steelers to wear throwback uniforms" (July 30, 2008); NFL.com (2007 throwback games, bumblebee debut and retirement, 2016 Color Rush); ESPN (Batman uniforms; 2018 throwback, block numbers until 1997, chest patch); Uni Watch (1934 photo, block numbers 1968-1996); CBS Pittsburgh (1933 leather helmets); the Associated Press (2025 Packers game, throwback record under Tomlin); the American Iron and Steel Institute (right side of the helmet); Wikipedia's uniform history as a cross-check only (1943 colors, 1970 names, 2000 sleeve stripes, 1997 season details); @steelers on X; our own 2026 game log. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
+*Sources: Pro Football Hall of Fame team history (1933 founding, Pirates name, 1943 and 1944 mergers); Steelers.com, "The History of the Steelers Logo" (1940 plaque logo, Man on the Beam, 1962 Steelmark test, black helmet for the Playoff Bowl, "Steelers" and red hypocycloid change, Steelmark colors); Steelers.com, Bob Labriola on the Golden Triangle uniforms; Steelers.com, "1933 jersey showed Rooney's love for his city" (1933 crest, 1994 throwback, bumblebee details) and "Steelers unveil 1933 throwback uniforms" (July 21, 2025); Steelers.com, "Steelers to wear throwback uniforms" (July 30, 2008); NFL.com (2007 throwback games, bumblebee debut and retirement, 2016 Color Rush); ESPN (Batman uniforms; 2018 throwback, block numbers until 1997, chest patch); CBS Pittsburgh (1933 leather helmets); the Associated Press (2025 Packers game, throwback record under Tomlin); the American Iron and Steel Institute (right side of the helmet); Wikipedia's uniform history as a cross-check only (1943 colors, 1970 names, 2000 sleeve stripes, 1997 season details); @steelers on X; our own 2026 game log. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*

@@ -65,7 +65,7 @@ Mike McCord, the Cowboys' longtime equipment director, told Fox Sports in 2017 t
 
 ## Blue At Home, Then White: When It Started
 
-Dallas joined the NFL in 1960 and wore blue at home for its first four seasons. Most accounts, including the Cowboys' own history and the Uni Watch coverage cited by Wikipedia, put the switch to white at home in **1964**, when the NFL began letting home teams choose white. A few accounts say Dallas wore white at home as early as 1960, and some describe the old dark-at-home rule as an unwritten custom rather than a written rule. Either way, the Cowboys have been a white-at-home team for six decades.
+Dallas joined the NFL in 1960 and wore blue at home for its first four seasons. Most accounts, including the Cowboys' own history, put the switch to white at home in **1964**, when the NFL began letting home teams choose white. A few accounts say Dallas wore white at home as early as 1960, and some describe the old dark-at-home rule as an unwritten custom rather than a written rule. Either way, the Cowboys have been a white-at-home team for six decades.
 
 ## Super Bowl V And The Blue Jersey Jinx
 
@@ -163,4 +163,4 @@ In 2026, 15 teams wear white for at least one home game. The Cowboys lead with e
 - [Why do the Dolphins wear white at home?](/stories/why-do-the-dolphins-wear-white-at-home)
 - [The 2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026)
 
-*Sources: Nick Eatman, DallasCowboys.com (November 26, 2013); Paul Lukas, Uni Watch on ESPN Page 2 (2007); Richie Whitt, NBC 5 Dallas (2013); Fox Sports (June 13, 2017), quoting equipment director Mike McCord; DenverBroncos.com (2016) on Super Bowl V; NBC Sports/Pro Football Talk on Super Bowl XIII; The Philadelphia Inquirer (2024) and PhiladelphiaEagles.com on the 1980 NFC Championship Game; Sports Illustrated (September 24, 2022), citing Schramm's 1981 New York Times interview. 2026 assignments from the Cowboys' uniform schedule (September 2, 2026) and the 49ers' schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Dallas Cowboys or the National Football League.*
+*Sources: Nick Eatman, DallasCowboys.com (November 26, 2013); Richie Whitt, NBC 5 Dallas (2013); Fox Sports (June 13, 2017), quoting equipment director Mike McCord; DenverBroncos.com (2016) on Super Bowl V; NBC Sports/Pro Football Talk on Super Bowl XIII; The Philadelphia Inquirer (2024) and PhiladelphiaEagles.com on the 1980 NFC Championship Game; Sports Illustrated (September 24, 2022), citing Schramm's 1981 New York Times interview. 2026 assignments from the Cowboys' uniform schedule (September 2, 2026) and the 49ers' schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Dallas Cowboys or the National Football League.*

@@ -62,7 +62,7 @@ Whatever the name, it is not the helmet's silver. Stand a player in the home whi
 
 The second mismatch is blue. On the white home uniform, the sleeve stripes, numbers, pants stripes and socks are **royal blue (PMS 661)**. The star on the helmet is a dark navy, which the team lists as **Blue (PMS 282)**, the same blue as the navy road jersey.
 
-Uni Watch's Paul Lukas pointed this out in a 2007 ESPN column: the royal on the uniform and the navy on the helmet, he wrote, "clash." The Cowboys' explanation for why navy took over the dark jersey is a business one. McCord told FOX Sports in 2017 that the team's blue was originally royal, and that navy "has been more popular in retail."
+The Cowboys' explanation for why navy took over the dark jersey is a business one. McCord told FOX Sports in 2017 that the team's blue was originally royal, and that navy "has been more popular in retail."
 
 ## The Team's Own Media Guide Lists Two Color Sets
 
@@ -80,7 +80,7 @@ Read that way, the mismatch is not an accident in a single palette. It is two co
 
 The road pants are the third silver in the story. "On the road, the Cowboys wear a different color silver," FOX Sports wrote in 2017, a silver that matches the helmet and the navy jersey "far better." The media guide backs that up by putting the helmet and the navy jersey in the same Silver group.
 
-Some color references list the road pants as their own shade, a pearl-like metallic silver with a separate Pantone number, which would make three silvers. Lukas counted three in 2007 too: the helmet, the home pants and the road pants, and he wrote that the helmet matched neither. The team's current guide lists two. We go with the team's list and note that the count depends on who you ask.
+Some color references list the road pants as their own shade, a pearl-like metallic silver with a separate Pantone number, which would make three silvers. The team's current guide lists two. We go with the team's list and note that the count depends on who you ask.
 
 You can see the navy set three times in 2026, all on the road: at Houston in Week 4, at Indianapolis in Week 9 and at the Rams on December 20. Every date is on our [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026).
 
@@ -93,7 +93,7 @@ Two more pieces of the history are documented:
 - **The color changed over time.** McCord said the pants looked closer to a plain gray in the team's early years and through most of the 1970s, and that the current shade was matched in the late '70s and early '80s, when Russell made the uniforms. A summary of the team's uniform history on Wikipedia says silver-blue pants arrived with the silver helmet in 1964. The accounts do not fully agree on when the pants became today's color.
 - **Television.** A 2010 NBC 5 Dallas report, based on a Dallas Observer story by Richie Whitt, said Schramm's color mix was designed to come across on television as silver. Schramm knew TV: before joining Dallas he spent three years as an assistant sports director at CBS in the late 1950s, according to the Pro Football Hall of Fame, which inducted him in 1991. We could not find Schramm or the team saying the TV reason in their own words, so treat it as a reported explanation, not a confirmed one.
 
-Why the helmet and pants were never made to match is not documented anywhere we could find. Lukas wrote in 2007 that no reasonable explanation had ever been offered for the two sets of silver pants. That is still true.
+Why the helmet and pants were never made to match is not documented anywhere we could find.
 
 ## What The Cowboys Have Said
 
@@ -143,7 +143,7 @@ Yes. With navy, Dallas wears a different silver pant that matches the helmet. Th
 
 **How many silvers do the Cowboys use?**
 
-The team's current media guide lists two, Silver and Silver-Green. Some color references and Uni Watch's Paul Lukas (2007) count three, treating the road pants as a separate shade from the helmet.
+The team's current media guide lists two, Silver and Silver-Green. Some color references count three, treating the road pants as a separate shade from the helmet.
 
 **Have the Cowboys ever tried to change the pants color?**
 
@@ -174,4 +174,4 @@ Our opinion: no. One silver and one blue would make the uniform look like many o
 - [Every Cowboys jersey, ranked](/stories/cowboys-jerseys-2026-ranked)
 - [How every NFL team got its colors](/stories/how-every-nfl-team-got-its-colors)
 
-*Sources: 2026 Dallas Cowboys Media Guide, "Fingertip Information" (team colors and Pantone numbers); Cameron DaSilva, FOX Sports (June 13, 2017), quoting equipment director Mike McCord; NBC 5 Dallas-Fort Worth (June 25, 2010), citing Richie Whitt of the Dallas Observer and quoting Bill Priakos; Andrew Greenstein, KRLD/Audacy (September 14, 2023); Paul Lukas, Uni Watch on ESPN Page 2 (October 2007); Pro Football Hall of Fame, Tex Schramm biography; Wikipedia, Dallas Cowboys "Logos and uniforms" (helmet and uniform history); 2026 assignments from the Cowboys' uniform schedule (September 2, 2026). Color swatches sampled by ColorWay Sports from Library of Congress photo LCCN 2015630558 (Carol M. Highsmith, public domain). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Dallas Cowboys or the National Football League.*
+*Sources: 2026 Dallas Cowboys Media Guide, "Fingertip Information" (team colors and Pantone numbers); Cameron DaSilva, FOX Sports (June 13, 2017), quoting equipment director Mike McCord; NBC 5 Dallas-Fort Worth (June 25, 2010), citing Richie Whitt of the Dallas Observer and quoting Bill Priakos; Andrew Greenstein, KRLD/Audacy (September 14, 2023); Pro Football Hall of Fame, Tex Schramm biography; Wikipedia, Dallas Cowboys "Logos and uniforms" (helmet and uniform history); 2026 assignments from the Cowboys' uniform schedule (September 2, 2026). Color swatches sampled by ColorWay Sports from Library of Congress photo LCCN 2015630558 (Carol M. Highsmith, public domain). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Dallas Cowboys or the National Football League.*

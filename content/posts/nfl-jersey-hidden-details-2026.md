@@ -225,7 +225,7 @@ The best hidden details aren't decoration. They're the reason the uniform exists
 - [How every NFL team got its colors](/stories/how-every-nfl-team-got-its-colors)
 - [How every NFL team got its name](/stories/how-every-nfl-team-got-its-name)
 
-*Uniform details via each team's official site and uniform releases (BaltimoreRavens.com, the Buffalo Bills, HoustonTexans.com, Packers.com, Jaguars.com, Vikings.com, the Los Angeles Rams, TennesseeTitans.com, the Atlanta Falcons, the Chicago Bears, Giants.com), plus ESPN, NBC Chicago, FOX 2 Detroit and SportsLogos.net. Images are the property of their teams.*
+*Uniform details via each team's official site and uniform releases (BaltimoreRavens.com, the Buffalo Bills, HoustonTexans.com, Packers.com, Jaguars.com, Vikings.com, the Los Angeles Rams, TennesseeTitans.com, the Atlanta Falcons, the Chicago Bears, Giants.com), plus ESPN, NBC Chicago and FOX 2 Detroit. Images are the property of their teams.*
 
 <!-- SOURCES
 Ravens collar phrases, talon stripes, Calvert crest: https://www.baltimoreravens.com/news/ravens-new-uniforms-jerseys-helmets-next-flight-collection-midnight-purple-matte-black-wings-talon-stripes (+ team details graphic)

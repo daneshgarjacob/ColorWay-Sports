@@ -40,7 +40,7 @@ The purple raven head with the gold B replaced the original Flying B logo after 
 
 <img src="/logos/teams/nfl-las-vegas-raiders.png" alt="Las Vegas Raiders logo" style="display:block;width:100%;max-width:150px;margin:0.6em auto;" loading="lazy" />
 
-Most people say the Raiders' shield is unchanged since 1964. Not quite. The shine on the pirate's helmet was removed in 1997, so under a strict rule, that's the date. *Source: [ESPN Uni Watch](https://www.espn.com/espn/print?id=18412612).*
+Most people say the Raiders' shield is unchanged since 1964. Not quite. The shine on the pirate's helmet was removed in 1997, so under a strict rule, that's the date.
 
 ### 6. Denver Broncos: unchanged since 1997
 

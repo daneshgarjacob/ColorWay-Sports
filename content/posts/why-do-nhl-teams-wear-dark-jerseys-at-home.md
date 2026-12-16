@@ -42,7 +42,7 @@ It was not always that tidy. Some histories say the league briefly did the oppos
 
 Starting with the 1970-71 season, the NHL reversed it: home teams in white, visitors in dark. (The Los Angeles Kings and California Golden Seals wore yellow at home instead of white.)
 
-The reason was practical. Brian Jennings, the NHL's chief branding officer, told ESPN's Greg Wyshynski in December 2025 that road teams moved to color in the 1970s because "white jerseys would show a lot of stains and puck marks." Paul Lukas, writing in The Village Voice in 2003, said the same thing: teams had trouble keeping white sweaters clean on road trips, so the league put the whites at home where the laundry was. Some accounts also credit Hockey Night in Canada, which wanted color broadcasts to show off the visitors' dark sweaters, but we have not found that in a primary source.
+The reason was practical. Brian Jennings, the NHL's chief branding officer, told ESPN's Greg Wyshynski in December 2025 that road teams moved to color in the 1970s because "white jerseys would show a lot of stains and puck marks." Some accounts also credit Hockey Night in Canada, which wanted color broadcasts to show off the visitors' dark sweaters, but we have not found that in a primary source.
 
 For 33 seasons, the white jersey was the home jersey. A generation of fans grew up seeing the Bruins in white at the Garden and every visiting team in its own color.
 
@@ -60,7 +60,7 @@ The NHL started its third jersey program in 1995-96. Within a few years many tea
 1. **The home look was white.** A team's best-selling colors were on its road jersey, worn in someone else's building most nights.
 2. **The visitors had to pack twice.** When a home team wore a dark third, the visitor could not wear its dark road sweater, so it had to carry a white set too.
 
-Flipping the rule fixed both. ESPN's 2025 report says the 2003-04 change was made "in part, so home teams could wear their third jerseys in front of their fans." At the time, the league put it more gently: Lukas quoted the NHL as saying it wanted "to give a new generation of fans the opportunity to see dark jerseys on home ice." Lukas, and plenty of fans since, read it as a merchandise move. The fans sitting in the arena are the ones most likely to buy the jersey, so you want them looking at the jersey you are selling.
+Flipping the rule fixed both. ESPN's 2025 report says the 2003-04 change was made "in part, so home teams could wear their third jerseys in front of their fans." The fans sitting in the arena are the ones most likely to buy the jersey, so you want them looking at the jersey you are selling.
 
 ## What Fans Lost
 
@@ -164,4 +164,4 @@ Yes. MLB home teams wear white and road teams wear gray, with alternates and Cit
 - [Canadiens 2026-27 uniform schedule](/stories/canadiens-uniform-schedule-2026-27)
 - [Who decides which jersey teams wear each game](/stories/who-decides-which-uniforms-teams-wear-each-game)
 
-*Sources: Greg Wyshynski, ESPN, "NHL board of governors wants more 'color vs. color' games" (December 13, 2025), quoting NHL chief branding officer Brian Jennings; Paul Lukas, "Retro Grades," The Village Voice (October 28, 2003); NHL Official Rules, Rule 9.1; Canadian Press report on the board of governors' vote (December 12, 2002); NHLUniforms.com season pages for 1955-56, 1970-71 and 2003-04; Clark Rasmussen, DetroitHockey.Net (November 17, 2025); NHL uniform and third jersey histories on Wikipedia; Bleacher Report; Sports Business Daily and CBS Sports (July 2017) on the NBA dropping home and road jerseys. 2026-27 white-at-home games from the ColorWay Sports NHL uniform tracker, confirmed from game photos, and the teams' posted Hometown Remix schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the National Hockey League or any of its teams.*
+*Sources: Greg Wyshynski, ESPN, "NHL board of governors wants more 'color vs. color' games" (December 13, 2025), quoting NHL chief branding officer Brian Jennings; NHL Official Rules, Rule 9.1; Canadian Press report on the board of governors' vote (December 12, 2002); NHLUniforms.com season pages for 1955-56, 1970-71 and 2003-04; Clark Rasmussen, DetroitHockey.Net (November 17, 2025); NHL uniform and third jersey histories on Wikipedia; Bleacher Report; Sports Business Daily and CBS Sports (July 2017) on the NBA dropping home and road jerseys. 2026-27 white-at-home games from the ColorWay Sports NHL uniform tracker, confirmed from game photos, and the teams' posted Hometown Remix schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the National Hockey League or any of its teams.*

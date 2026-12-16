@@ -50,14 +50,14 @@ The Christmas Day games of 2013 put every team playing that day in sleeved jerse
 No player did more to sink the sleeved jersey than LeBron James.
 
 - **2014, with the Heat:** after a 6-for-18 shooting night against the Spurs in a sleeved jersey, he suggested the sleeves had been part of the problem, Sports Illustrated reported.
-- **November 2015, with the Cavaliers:** in a home game against the Knicks, after a 4-for-11 start, he tore the sleeves on his jersey in the second quarter. Uni Watch's Paul Lukas wrote the next day that the moment showed sleeved jerseys had no future in the NBA.
+- **November 2015, with the Cavaliers:** in a home game against the Knicks, after a 4-for-11 start, he tore the sleeves on his jersey in the second quarter.
 - **June 2016, the Finals:** then he flipped. Down 3-1 to the Warriors, the Cavaliers wore their black sleeved alternates for Game 5 on June 13, and cleveland.com's Chris Haynes reported it was LeBron's call. Cleveland won 112-97, and James was 6-0 that season in sleeved jerseys, Sports Illustrated noted. The Cavs wore them again in Game 7 on June 19 and won the championship.
 
 So the most famous sleeved jersey in NBA history is one that won a title for the player who hated sleeves the most.
 
 ## 2017: Nike Takes Over And The Sleeves Disappear
 
-Adidas's NBA deal ended after the 2016-17 season, and Nike became the league's uniform maker in 2017-18. Lukas predicted in 2015 that the sleeves would be dropped when Nike arrived, and they were. Nike's new uniform system replaced home and away with the four editions every team wears now: Association, Icon, Statement and City. All of them are sleeveless. Our [NBA jersey editions explainer](/stories/nba-jersey-editions-explained) covers how they work.
+Adidas's NBA deal ended after the 2016-17 season, and Nike became the league's uniform maker in 2017-18. Nike's new uniform system replaced home and away with the four editions every team wears now: Association, Icon, Statement and City. All of them are sleeveless. Our [NBA jersey editions explainer](/stories/nba-jersey-editions-explained) covers how they work.
 
 Sponsors got their space anyway. The 2017-18 season was also when the NBA started allowing a small sponsor patch on the front of the jersey, which we covered in [why jerseys have sponsor patches now](/stories/why-do-jerseys-have-sponsor-patches). You can see every edition each team wears this season on the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27) and the [Warriors uniform schedule](/stories/warriors-uniform-schedule-2026-27), or start at the [NBA hub](/nba).
 
@@ -107,4 +107,4 @@ All four of Nike's current editions, Association, Icon, Statement and City, are 
 - [Why Do Jerseys Have Sponsor Patches?](/stories/why-do-jerseys-have-sponsor-patches)
 - [All Explainers](/explained)
 
-*Sources: Wikipedia, "Basketball uniform" (citing the 1901 Spalding catalog and the 2013 Adidas sleeved jerseys); Sports Illustrated, February 11 and 23, 2013, and CBS News on the Warriors' sleeved debut; Paul Lukas, Uni Watch, ESPN, November 5, 2015; Sports Illustrated, June 14 and June 19, 2016; NBC Sports, June 2016.*
+*Sources: Wikipedia, "Basketball uniform" (citing the 1901 Spalding catalog and the 2013 Adidas sleeved jerseys); Sports Illustrated, February 11 and 23, 2013, and CBS News on the Warriors' sleeved debut; Sports Illustrated, June 14 and June 19, 2016; NBC Sports, June 2016.*

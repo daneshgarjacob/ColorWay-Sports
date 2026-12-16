@@ -75,7 +75,7 @@ Halas played football, baseball and basketball at the University of Illinois, an
 
 The orange C on the navy helmet came later, after Halas had been running the team for 40 years. The Bears put the wishbone C on the helmet in 1962. It was white at first and turned orange in the 1970s; the Bears' own history and the Chicago Tribune say 1973, and many logo histories say 1974.
 
-The shape is not a Bears invention. Uni Watch traced the wishbone-style C to the University of Chicago around 1898, and the Cincinnati Reds were the first pro team to wear one, in 1905.
+The shape is not a Bears invention. The University of Chicago's teams adopted their wishbone-style C in 1898, according to the school's athletics department.
 
 ## What The Bears Wear On Thanksgiving
 
@@ -169,4 +169,4 @@ Yes. The Bears beat the Lions 19-16 on Thanksgiving 1934 at the University of De
 - [Every Bears jersey, ranked](/stories/bears-jerseys-2026-ranked)
 - [More uniform questions, explained](/explained)
 
-*Sources: Pro Football Hall of Fame, George Halas biography and "Thanksgiving and the NFL"; NBC Chicago, "Here's what the GSH on the Bears uniforms stands for"; Britannica and contemporary UPI reporting (Nov. 1, 1983) on Halas's death; Jonathon Berlin, Chicago Tribune (Aug. 30, 2019), on a century of Bears uniforms; ChicagoBears.com, "Bears unveil Rivalries uniform" (2026); Chicago Sun-Times (Aug. 25, 2026) on the Rivalries chest patch and the 2025 announcement of the Virginia Halas McCaskey patch; Yardbarker (May 2024) on the throwback update; Paul Lukas, Uni Watch on ESPN (Oct. 10, 2012), on the wishbone C; Wikipedia, "Logos and uniforms of the Chicago Bears," for the 2012 Nike change and the orange C. Thanksgiving assignments from our Bears and Lions 2026 uniform schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears or the National Football League.*
+*Sources: Pro Football Hall of Fame, George Halas biography and "Thanksgiving and the NFL"; NBC Chicago, "Here's what the GSH on the Bears uniforms stands for"; Britannica and contemporary UPI reporting (Nov. 1, 1983) on Halas's death; Jonathon Berlin, Chicago Tribune (Aug. 30, 2019), on a century of Bears uniforms; ChicagoBears.com, "Bears unveil Rivalries uniform" (2026); Chicago Sun-Times (Aug. 25, 2026) on the Rivalries chest patch and the 2025 announcement of the Virginia Halas McCaskey patch; Yardbarker (May 2024) on the throwback update; University of Chicago Athletics, "C Logo," on the wishbone C; Wikipedia, "Logos and uniforms of the Chicago Bears," for the 2012 Nike change and the orange C. Thanksgiving assignments from our Bears and Lions 2026 uniform schedules. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears or the National Football League.*

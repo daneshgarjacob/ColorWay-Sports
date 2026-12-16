@@ -87,4 +87,4 @@ The White Out was Week 2 against Green Bay, the Classic throwback was Week 7 aga
 - [NFL Week 10 uniforms: every game](/stories/nfl-week-10-uniforms-2026)
 - [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
 
-*Sources: @nyjets on X (November 11, 2026); New York Jets 2026 game themes (newyorkjets.com); ESPN game photos, highlights and box score (November 15, 2026); ESPN scores for the October 31, 2024 Texans game; Fox Sports and SportsLogos.net on the 2024 Jets rebrand.*
+*Sources: @nyjets on X (November 11, 2026); New York Jets 2026 game themes (newyorkjets.com); ESPN game photos, highlights and box score (November 15, 2026); ESPN scores for the October 31, 2024 Texans game; Fox Sports on the 2024 Jets rebrand.*

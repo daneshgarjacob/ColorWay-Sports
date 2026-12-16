@@ -63,7 +63,7 @@ The pants are only half of it. Look at a Cowboys player in the home whites and c
 - **The home jersey trim:** royal blue.
 - **The road jersey:** navy.
 
-That's two blues and three silvers on one team. Uni Watch's Paul Lukas made the case against it [in a 2007 ESPN column](https://www.espn.com/espn/page2/story?page=lukas/071025), saying the helmet's navy and the home set's royal "clash," and that Dallas should "pick one silver and stick with it."
+That's two blues and three silvers on one team.
 
 The blue split has a business reason. McCord told FOX Sports that "navy has been more popular in retail," which is why the dark jersey and most of the merchandise moved to navy, while the white home set kept its royal trim. The Cowboys wear white at home because Schramm wanted Dallas fans to see opponents' colors. We explain that one in [NFL uniform mysteries, explained](/stories/nfl-uniform-mysteries-explained).
 

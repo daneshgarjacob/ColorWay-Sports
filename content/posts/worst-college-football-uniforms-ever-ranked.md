@@ -123,7 +123,7 @@ My pick is Texas Tech's red-to-black fade from 2014. Florida's 2017 swamp green 
 
 **Why did Iowa State's pants look like skin?**
 
-Iowa State's 2023 Jack Trice Legacy Game uniform used pale tan pants, which Uni Watch suggested were meant to evoke the canvas pants of the 1920s. On TV the color read as bare legs.
+Iowa State's 2023 Jack Trice Legacy Game uniform used pale tan pants. On TV the color read as bare legs.
 
 **Did Florida ever wear the swamp green uniforms again?**
 

@@ -25,7 +25,7 @@ So we did the thing nobody else does with them: we graded all 30. This is every 
 
 <img src="/images/posts/mlb-hall-of-fame-throwback-caps-2026-ranked/rangers-hof-cap.jpg" alt="Texas Rangers throwback cap, a royal blue crown with a black brim and a white block T outlined in red, Hall of Fame side patch" style="width:100%;max-width:330px;display:block;margin:1.2em auto;border-radius:12px;border:1px solid #ececec;" />
 
-Texas dug up its brief early-2000s flirtation with black, a royal-blue crown with a black brim and a white T. Even Chris Creamer called the choice head-scratching, and it is easy to see why: there is nothing wrong with it, but there is nothing especially Texan about it either. Of everything on this board, this is the cap that most reads like a forgettable in-between era rather than a piece of history worth reviving.
+Texas dug up its brief early-2000s flirtation with black, a royal-blue crown with a black brim and a white T. There is nothing wrong with it, but there is nothing especially Texan about it either. Of everything on this board, this is the cap that most reads like a forgettable in-between era rather than a piece of history worth reviving.
 
 ## 29. Baltimore Orioles
 
@@ -236,7 +236,7 @@ The boldest throwback of the weekend: a 1912 Brooklyn cap, white with navy pinst
 
 <img src="/images/posts/mlb-hall-of-fame-throwback-caps-2026-ranked/blue-jays-hof-cap.jpg" alt="Toronto Blue Jays 1989-96 throwback cap, all royal blue with the split-color Blue Jays bird in a circle, Hall of Fame side patch" style="width:100%;max-width:330px;display:block;margin:1.2em auto;border-radius:12px;border:1px solid #ececec;" />
 
-The classic split-color Blue Jays bird set in a circle, on an all-royal crown from the back-to-back title years. Per Chris Creamer, it may be the first Jays throwback cap that does not use a white front panel, and it is cleaner for it. The bird logo is one of the best in the sport, and it shines here.
+The classic split-color Blue Jays bird set in a circle, on an all-royal crown from the back-to-back title years. The bird logo is one of the best in the sport, and it shines here.
 
 ## 10. Tampa Bay Rays
 
@@ -385,5 +385,5 @@ The 2026 Hall of Fame Weekend and Cooperstown Collection caps are sold for all 3
 - [2026 MLB Uniform Tracker](/stories/mlb-uniform-tracker-2026) — what every team wore, every night, updated daily
 - [Why the Mets and Dodgers Skipped City Connect Night](/stories/mets-dodgers-standard-uniforms-emma-stone-movie) — the one classic-uniform game on cap night, and the movie behind it
 
-*ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by Major League Baseball or the National Baseball Hall of Fame. Cap product images courtesy of New Era. Additional reporting from SportsLogos.net.*
+*ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by Major League Baseball or the National Baseball Hall of Fame. Cap product images courtesy of New Era.*
 </content>
