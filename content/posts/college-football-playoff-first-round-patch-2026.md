@@ -66,7 +66,7 @@ BYU showed the patch being sewn onto its **royal jersey** in a video posted Dece
 
 That is the opposite side of the chest from where Indiana wore the 2024 patch, which sat above the Big Ten logo on the other side.
 
-**Update, December 15:** Three more teams showed the patch on December 14 and 15. **Tennessee** stitched it onto its **orange jerseys** directly above the First Horizon sponsor patch. **Texas** sewed it onto its **burnt orange jerseys** high on the chest by the collar. **Texas Tech** showed it on its **white jersey**, above the Big 12 logo. BYU, Tennessee and Texas also added **CFP logo decals to their helmets**: on the back of the helmet for all three, and on the front beside the "HORNS" bumper for Texas.
+**Update, December 15:** Three more teams showed the patch on December 14 and 15. **Tennessee** stitched it onto its **orange jerseys** directly above the First Horizon sponsor patch. **Texas** sewed it onto its **burnt orange jerseys** high on the chest by the collar. **Texas Tech** showed it on its **white jersey**, above the Big 12 logo. **Iowa** followed on Tuesday evening, with the patch on its **white jersey** directly above the Big Ten logo and a CFP decal on its black helmet. BYU, Tennessee and Texas also added **CFP logo decals to their helmets**: on the back of the helmet for all three, and on the front beside the "HORNS" bumper for Texas.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vol_Football/status/2132636231288635673"></a></blockquote>

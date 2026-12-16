@@ -3,7 +3,7 @@ title: "Iowa Uniform Schedule 2026: Every Jersey and When the Hawkeyes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-15"
 excerpt: "Iowa uniform schedule 2026: every Hawkeyes jersey by game, the black home uniform, white road jersey, the all-black Cy-Hawk alternate, and what Iowa wears this week."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #FFCD00 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jersey with gold pants on the road, under the same black Tigerhawk helmet every week. That is the Iowa football uniform in one sentence, and it covers almost every Saturday. The exceptions in the 2026 games we have logged were the all-black nights: the Cy-Hawk game, where the Hawkeyes beat Iowa State 16-13, and the October 3 loss to Ohio State. This is the full Iowa 2026 uniform schedule: every jersey, every game week by week, and what the Hawkeyes are expected to wear next. We update this page as each combination is confirmed.
+
+**Update, December 15:** Iowa showed its playoff details for Saturday at Tennessee: the **CFP First Round patch on the white jersey**, directly above the Big Ten logo, and a **CFP decal on the black helmet** beside the gold center stripe. The pants were not in the post; gold is expected. Every first round look: our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2133004267963478036"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Iowa's first round patch, helmet decal and game ball, posted December 15, via <a href="https://x.com/HawkeyeFootball" target="_blank" rel="noopener">@HawkeyeFootball</a></p>
 
 **Update, December 6:** Iowa is the **No. 11 seed** in the College Football Playoff and plays at **No. 6 Tennessee** in the first round on Saturday, December 19, at noon Eastern on ABC and ESPN. Iowa closed the regular season with a **31-7** win over Nebraska. The black helmet, white jersey and gold pants are expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 

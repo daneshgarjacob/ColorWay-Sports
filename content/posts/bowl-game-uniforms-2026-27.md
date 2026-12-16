@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-15"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -41,7 +41,7 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/salute-to-veterans-bowl-2026">Salute to Veterans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Kennesaw State vs. Tulsa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-football-classic-2026">Frisco Football Classic</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-football-classic-2026">Frisco Football Classic</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas confirmed: green jersey</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 16</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/san-juan-bowl-2026">San Juan Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">South Alabama vs. Fresno State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., CBS Sports Network</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/boca-raton-bowl-2026">Boca Raton Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn vs. Florida Atlantic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/gasparilla-bowl-2026">Gasparilla Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cincinnati vs. Alabama</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
@@ -121,9 +121,14 @@ Game page: [Salute to Veterans Bowl](/bowl-games/salute-to-veterans-bowl-2026).
 
 *Frisco Football Classic. Tuesday, December 15, 9 p.m. ET on ESPN, Ford Center at The Star, Frisco, Texas.*
 
-**North Texas: white jersey (Expected).** Not posted yet. North Texas is the visiting team in ESPN's listing. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
+**North Texas: white helmet, green jersey, white pants (Confirmed).** North Texas posted "Today's uniform" on game day, December 15: the white helmet, the kelly green jersey with white numbers and the Frisco Football Classic patch on the chest, and white pants with the green Texas-shaped logo. It wore the same combination in its 44-6 win over UNLV on September 12. North Texas is the visiting team in ESPN's listing and is in green anyway. [North Texas 2026 uniform schedule](/stories/north-texas-uniform-schedule-2026).
 
-**Buffalo: blue jersey (Expected).** Not posted yet. Buffalo is the home team in ESPN's listing, and blue is its home jersey this season. [Buffalo 2026 uniform schedule](/stories/buffalo-uniform-schedule-2026).
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MeanGreenFB/status/2133003508110749708"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">North Texas's uniform for the Frisco Football Classic, posted December 15, via <a href="https://x.com/MeanGreenFB" target="_blank" rel="noopener">@MeanGreenFB</a></p>
+
+**Buffalo: not posted yet.** Buffalo is the home team in ESPN's listing, and blue is its home jersey this season, but North Texas is wearing green, so we are not projecting a Buffalo jersey. [Buffalo 2026 uniform schedule](/stories/buffalo-uniform-schedule-2026).
 
 Game page: [Frisco Football Classic](/bowl-games/frisco-football-classic-2026).
 
@@ -171,7 +176,7 @@ Game page: [CFP First Round, Game 1](/bowl-games/cfp-first-round-game-1-2026).
 
 *No. 11 Iowa at No. 6 Tennessee, on campus. Saturday, December 19, noon ET on ABC and ESPN, Neyland Stadium, Knoxville, Tenn.*
 
-**Iowa: black helmet, white jersey, gold pants (Expected).** Not posted yet. Iowa is the visiting team, so it is expected in white. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
+**Iowa: black helmet, white jersey, gold pants (white jersey shown, pants expected).** On December 15 Iowa posted the first round patch on its white jersey and a CFP decal on its black helmet. It has not shown the pants. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Tennessee: white helmet, orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Tennessee is the home team and gets first choice of jersey color. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
 

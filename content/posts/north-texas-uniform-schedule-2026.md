@@ -3,7 +3,7 @@ title: "North Texas Uniform Schedule 2026: Every Jersey and When the Mean Green 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-15"
 excerpt: "North Texas 2026 uniform schedule: the green home set, white road set, Icy Whites at Texas State, both helmets, and what the Mean Green wear every game."
 gradient: "linear-gradient(135deg, #00853E 0%, #0aa152 55%, #0b3d24 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 North Texas has played six games under Neal Brown and worn five different combinations, including the all-white Icy Whites at Texas State and all green against Charlotte. This is the full North Texas 2026 uniform schedule: the green home set, the white road set, the green and white helmets, the Icy Whites, and a week-by-week outlook for all twelve games, including two Thursday night games in October. We update this page as each combination is confirmed.
+
+**Update, December 15:** North Texas posted its uniform for the **Frisco Football Classic** against Buffalo tonight, 9 p.m. Eastern on ESPN: **white helmet, green jersey, white pants**, with the bowl patch on the chest. It is the combination from the 44-6 win over UNLV on September 12. Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MeanGreenFB/status/2133003508110749708"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">North Texas's uniform for the Frisco Football Classic, posted December 15, via <a href="https://x.com/MeanGreenFB" target="_blank" rel="noopener">@MeanGreenFB</a></p>
 
 **Update, December 5:** North Texas lost the **American Championship Game** at UTSA, **39-38 in overtime**, in the **all green** it posted: green helmet, green jersey, green pants, confirmed from ESPN's game highlights. North Texas scored first in overtime, and UTSA answered with a touchdown and a two-point conversion, per ESPN's play-by-play. UTSA wore all navy.
 
