@@ -2,8 +2,8 @@
 title: "Bulls Jersey Schedule 2026-27: What The Bulls Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-15"
-excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 15: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-16"
+excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["chicago-bulls"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 15.** The Bulls wore the black pinstriped Statement Edition jersey in their last game, a 125-120 loss to the Heat on Monday, December 14. Next is Wednesday, December 16 at home against the Jazz, in the white Association Edition jersey, with the Jazz in the purple mountains Icon Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 16.** The Bulls wore the black pinstriped Statement Edition jersey in their last game, a 125-120 loss to the Heat on Monday, December 14. Next is Wednesday, December 16 at home against the Jazz, in the white Association Edition jersey, with the Jazz in the purple mountains Icon Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

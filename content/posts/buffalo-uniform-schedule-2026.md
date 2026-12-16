@@ -3,7 +3,7 @@ title: "Buffalo Uniform Schedule 2026: Every Jersey and When the Bulls Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-15"
 excerpt: "What Buffalo wears every game in 2026: the blue home jersey, the white road set, the black alternate, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #005BBB 0%, #1a7ad8 55%, #101820 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Buffalo has three helmets, four jersey colors and no fear of mixing them, which makes the Bulls one of the harder MAC programs to predict week to week. This is the full Buffalo 2026 uniform schedule: the blue home jersey, the white road set, the black alternate, the graphite jersey sitting in the back of the closet, and a week-by-week outlook for all twelve games, including three weeknight kickoffs in November. We update this page as each combination is confirmed.
+
+**Update, December 15:** Buffalo lost the **Frisco Football Classic** to **North Texas**, **44-35**, at the Ford Center at The Star in Frisco, Texas. Buffalo wore a **blue helmet, white jersey and blue pants**, confirmed from ESPN's game highlights. North Texas wore the white helmet, green jersey and white pants it posted. Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 5:** Buffalo lost the **MAC Championship Game** to **Toledo**, **17-16**, at Ford Field. Buffalo wore the **white helmet, blue jersey and white pants** it posted, confirmed from ESPN's game highlights. Toledo wore a midnight blue helmet, white jersey and gold pants.
 
@@ -62,6 +64,7 @@ Buffalo announces the combination each week with a post the program calls Thread
   <div style="background: #005BBB; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 18 (WED)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Central Michigan</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 27 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Akron</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #005BBB; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Toledo (MAC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Blue / White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 2px solid #005BBB; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 15 (TUE)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs North Texas (Frisco Football Classic)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Blue / White / Blue</div></div>
 </div>
 
 **September 3 vs. UAlbany.** ★ Confirmed from team photography: **black helmet, blue jersey, black pants**, a genuinely sharp opener look for 716 Night at Broadview Stadium. The game was delayed more than two and a half hours by lightning and did not kick off until 9:43 p.m., and Buffalo held on 21-17 after a goal line stand in the final minutes.
@@ -92,6 +95,8 @@ Buffalo announces the combination each week with a post the program calls Thread
 
 **December 5 vs. Toledo, MAC Championship Game**, Ford Field, Detroit, noon Eastern on ESPN. Buffalo is the designated home team in ESPN's listing. **Confirmed December 3: white helmet, blue jersey, white pants**, from the team's "Built for the Motor City" photo set, with the MAC Championship patch. **Worn: white helmet, blue jersey, white pants**, as posted, confirmed from ESPN's game highlights. Toledo wore a midnight blue helmet, white jersey and gold pants. **Final: Toledo 17, Buffalo 16.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
+**December 15 vs. North Texas, Frisco Football Classic**, Ford Center at The Star, Frisco, Texas, 9 p.m. Eastern on ESPN. **Worn: blue helmet, white jersey, blue pants**, confirmed from ESPN's game highlights. North Texas wore the white helmet, green jersey and white pants it posted that day. **Final: North Texas 44, Buffalo 35.** Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
 Buffalo put the whole thing out in March, and the six weeknight and Friday dates were baked in from the start.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
@@ -110,7 +115,7 @@ In the games we have logged, Buffalo has used at least three helmets, three jers
 
 **What jersey is Buffalo wearing this week?**
 
-Buffalo wore a white helmet with the blue bull, a blue jersey and white pants against Toledo in the MAC Championship Game on Saturday, December 5, at Ford Field, confirmed from ESPN's game highlights, and lost 17-16. Toledo wore a midnight blue helmet, white jersey and gold pants. Buffalo had beaten Akron 17-9 on November 27 to reach its first MAC title game since 2020.
+Buffalo wore a blue helmet, white jersey and blue pants against North Texas in the Frisco Football Classic on Tuesday, December 15, confirmed from ESPN's game highlights, and lost 44-35. North Texas wore a white helmet, green jersey and white pants. Before that, Buffalo wore a white helmet with the blue bull, a blue jersey and white pants against Toledo in the MAC Championship Game on December 5 at Ford Field and lost 17-16.
 
 **What are Buffalo's football uniforms for 2026?**
 

@@ -2,8 +2,8 @@
 title: "Knicks Jersey Schedule 2026-27: What The Knicks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-15"
-excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 15: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-16"
+excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #F58426 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["new-york-knicks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 15.** The Knicks wore the royal blue Icon Edition jersey in their last game, a 113-107 win at the Rockets on Monday, December 14. Next is Wednesday, December 16 at the Pelicans, in the royal blue Icon Edition jersey, with the Pelicans in the white Association Edition jersey. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 16.** The Knicks wore the royal blue Icon Edition jersey in their last game, a 113-107 win at the Rockets on Monday, December 14. Next is Wednesday, December 16 at the Pelicans, in the royal blue Icon Edition jersey, with the Pelicans in the white Association Edition jersey. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

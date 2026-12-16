@@ -5349,6 +5349,34 @@
       },
       "confirmed": true,
       "source": "ESPN game highlights (Celtics dark green Specter, second time worn; Wizards red Icon; https://www.espn.com/nba/game/_/gameId/401910107)"
+    },
+    "2026-12-15 DEN@POR": {
+      "score": {
+        "away": 120,
+        "home": 111
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": false,
+      "source": "ESPN scoreboard final; jerseys pre-filled from announced schedule (https://www.espn.com/nba/game/_/gameId/401910116)"
+    },
+    "2026-12-15 SAS@CLE": {
+      "score": {
+        "away": 117,
+        "home": 113
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Cavaliers black Statement, Spurs white Association; https://www.espn.com/nba/game/_/gameId/401910115)"
     }
   }
 }

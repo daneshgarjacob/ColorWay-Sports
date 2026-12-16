@@ -1985,11 +1985,11 @@
         "date": "2026-12-15",
         "matchup": "vs. New York Rangers, 7:00 p.m. ET, Prudential Center",
         "status": "Confirmed",
-        "note": "On the team's schedule for tonight, and the Devils' own game-day graphic shows the black Hometown Remix sweater."
+        "note": "Worn as scheduled, confirmed from the Devils' game-day graphic and the game highlights: the black Hometown Remix sweater with the red NJ. The Rangers wore their road white. Final: Rangers 3, Devils 2."
       },
       "why": "Red on black is the Devils' best color combination, and the NJ is big enough to read from the upper deck. It still plays it safe.",
       "whyPlaceholder": true,
-      "story": "The Devils wear their black Hometown Remix sweater tonight at home against the Rangers, the fourth of 10 nights on the team's schedule for it this season. It is black with a large red NJ on the chest, taken out of its usual circle, and two red stripes on each sleeve. New Jersey is 2-1 in it so far: a 3-2 loss to Montreal in its debut on November 18, then wins over Calgary and Winnipeg. We grade it a C+ and ranked it No. 23 of the 32 Remix jerseys, the best of the dark sweaters with one color.",
+      "story": "The Devils wore their black Hometown Remix sweater at home against the Rangers, the fourth of 10 nights on the team's schedule for it this season. It is black with a large red NJ on the chest, taken out of its usual circle, and two red stripes on each sleeve. The Rangers won 3-2, so New Jersey is 2-2 in it: a 3-2 loss to Montreal in its debut on November 18, wins over Calgary and Winnipeg, and this loss to New York. We grade it a C+ and ranked it No. 23 of the 32 Remix jerseys, the best of the dark sweaters with one color.",
       "scheduleSlug": "devils-uniform-schedule-2026-27",
       "scheduleLabel": "Devils 2026-27 uniform schedule",
       "related": [
@@ -2002,7 +2002,7 @@
           "label": "Every Hometown Remix jersey, ranked"
         }
       ],
-      "_editorNote": "Added by the Tue 12/15 scheduled morning run; NOT yet seen by Jake. Grade C+ is the existing grade in devils-hometown-remix-jersey-debut-canadiens-2026 and wild-blues-jets-devils-hometown-remix-debuts-this-week-2026. Image and tweet are the Devils' Dec. 15 game-day graphic, read through X's embed feed and viewed 12/15. Record 2-1 from content/data/nhl-uniform-records-2026-27.json. Why-line is a placeholder built from our debut story's words. Needs the final score after the game."
+      "_editorNote": "Added by the Tue 12/15 scheduled morning run; NOT yet seen by Jake. Grade C+ is the existing grade in devils-hometown-remix-jersey-debut-canadiens-2026 and wild-blues-jets-devils-hometown-remix-debuts-this-week-2026. Image and tweet are the Devils' Dec. 15 game-day graphic, read through X's embed feed and viewed 12/15. Record 2-1 from content/data/nhl-uniform-records-2026-27.json. Why-line is a placeholder built from our debut story's words. Final score Rangers 3, Devils 2 (regulation) added 12/15 night from ESPN and NHL.com; sweater confirmed from game highlight frames."
     }
   }
 }

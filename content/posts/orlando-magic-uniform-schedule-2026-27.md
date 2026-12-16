@@ -2,8 +2,8 @@
 title: "Orlando Magic Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-15"
-excerpt: "What are the Magic wearing tonight? Their 2026-27 jersey schedule, updated December 15: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-16"
+excerpt: "What are the Magic wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0077C0 0%, #C4CED4 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["orlando-magic"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 15.** The Magic wore the white pinstriped Association Edition jersey in their last game, a 133-101 win over the 76ers on Monday, December 14. Next is Wednesday, December 16 at home against the Cavaliers, in the blue pinstriped Icon Edition jersey, with the Cavaliers in the white Association Edition jersey. This page has every jersey in the Magic closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 16.** The Magic wore the white pinstriped Association Edition jersey in their last game, a 133-101 win over the 76ers on Monday, December 14. Next is Wednesday, December 16 at home against the Cavaliers, in the blue pinstriped Icon Edition jersey, with the Cavaliers in the white Association Edition jersey. This page has every jersey in the Magic closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

@@ -13,33 +13,25 @@ teams: []
 ---
 
 <!-- nhl-hub-top:start -->
-**The 2026-27 NHL uniform schedule, in short:** NHL teams wear their dark sweater at home and white on the road unless a club announces a special night, such as a third jersey, a Hometown Remix sweater or an outdoor game. Tonight there are 11 games, and the special sweaters are the Blue Jackets in the gray Hometown Remix sweater and the Devils in the black Hometown Remix sweater. Every team's sweater for every game is on its page below, updated the morning after each game day.
+**The 2026-27 NHL uniform schedule, in short:** NHL teams wear their dark sweater at home and white on the road unless a club announces a special night, such as a third jersey, a Hometown Remix sweater or an outdoor game. On Wednesday, December 16 there are 4 games, every club in its usual dark or white. Every team's sweater for every game is on its page below, updated the morning after each game day.
 
-### What NHL Teams Are Wearing Tonight (Tuesday, December 15)
+### What NHL Teams Wear Next: Wednesday, December 16
 
 | Game | Road Team Wears | Home Team Wears |
 |---|---|---|
-| [Florida Panthers](/stories/florida-panthers-uniform-schedule-2026-27) at [Boston Bruins](/stories/bruins-uniform-schedule-2026-27) | white road sweater | black home sweater |
-| [Calgary Flames](/stories/flames-uniform-schedule-2026-27) at [Buffalo Sabres](/stories/sabres-uniform-schedule-2026-27) | white road sweater | royal blue home sweater |
-| [Carolina Hurricanes](/stories/hurricanes-uniform-schedule-2026-27) at [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) | white road sweater | gray Hometown Remix sweater (announced) |
-| [Washington Capitals](/stories/capitals-uniform-schedule-2026-27) at [Dallas Stars](/stories/stars-uniform-schedule-2026-27) | white road sweater | Victory Green home sweater |
-| [Los Angeles Kings](/stories/los-angeles-kings-uniform-schedule-2026-27) at [Detroit Red Wings](/stories/red-wings-uniform-schedule-2026-27) | white road sweater | red home sweater |
-| [Toronto Maple Leafs](/stories/maple-leafs-uniform-schedule-2026-27) at [Minnesota Wild](/stories/minnesota-wild-uniform-schedule-2026-27) | white road sweater | forest green home sweater |
-| [Seattle Kraken](/stories/seattle-kraken-uniform-schedule-2026-27) at [Nashville Predators](/stories/predators-uniform-schedule-2026-27) | white road sweater | gold home sweater |
-| [New York Rangers](/stories/new-york-rangers-uniform-schedule-2026-27) at [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) | white road sweater | black Hometown Remix sweater (announced) |
-| [Tampa Bay Lightning](/stories/lightning-uniform-schedule-2026-27) at [Pittsburgh Penguins](/stories/penguins-uniform-schedule-2026-27) | white road sweater | black home sweater |
-| [Winnipeg Jets](/stories/winnipeg-jets-uniform-schedule-2026-27) at [St. Louis Blues](/stories/blues-uniform-schedule-2026-27) | white road sweater | blue home sweater |
-| [New York Islanders](/stories/islanders-uniform-schedule-2026-27) at [Utah Mammoth](/stories/utah-mammoth-uniform-schedule-2026-27) | white road sweater | black home sweater |
+| [Vancouver Canucks](/stories/canucks-uniform-schedule-2026-27) at [Anaheim Ducks](/stories/ducks-uniform-schedule-2026-27) | white road sweater | orange home sweater |
+| [New York Islanders](/stories/islanders-uniform-schedule-2026-27) at [Colorado Avalanche](/stories/avalanche-uniform-schedule-2026-27) | white road sweater | burgundy home sweater |
+| [New York Rangers](/stories/new-york-rangers-uniform-schedule-2026-27) at [Philadelphia Flyers](/stories/flyers-uniform-schedule-2026-27) | white road sweater | orange home sweater |
+| [San Jose Sharks](/stories/sharks-uniform-schedule-2026-27) at [Vegas Golden Knights](/stories/golden-knights-uniform-schedule-2026-27) | white road sweater | gold home sweater |
 
 "Announced" means the club has announced a special sweater for that game. Every other call is the league default, dark at home and white on the road, and every game is confirmed from game photos the morning after on the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
 
-Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, December 15, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 535 games so far, each from game photos.
+Every NHL club's 2026-27 uniform schedule, in one place, updated Tuesday, December 15, 2026. Each team page below opens with what that team wore in its last game and what it wears next, then the full closet and all 84 games with the sweater worn and the final score. We have confirmed 546 games so far, each from game photos.
 
-**Last game day, Monday, December 14:** 5 games logged. The special looks: [Ottawa Senators](/stories/senators-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Sabres; [Philadelphia Flyers](/stories/flyers-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Panthers; [Colorado Avalanche](/stories/avalanche-uniform-schedule-2026-27) in the navy alternate sweater vs. the Mammoth; [San Jose Sharks](/stories/sharks-uniform-schedule-2026-27) in the teal Hometown Remix sweater vs. the Canucks. Everyone else wore the usual dark at home and white on the road.
+**Last game day, Tuesday, December 15:** 11 games logged. The special looks: [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Rangers; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Hurricanes. Everyone else wore the usual dark at home and white on the road.
 
 **Special sweater nights this week:**
 
-- **Tuesday, December 15:** [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Hurricanes; [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Rangers.
 - **Thursday, December 17:** [Edmonton Oilers](/stories/oilers-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Stars; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Kraken; [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) in the black Hometown Remix sweater vs. the Maple Leafs.
 - **Friday, December 18:** [Philadelphia Flyers](/stories/flyers-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Red Wings; [Buffalo Sabres](/stories/sabres-uniform-schedule-2026-27) in the royal blue Hometown Remix sweater vs. the Canadiens; [Pittsburgh Penguins](/stories/penguins-uniform-schedule-2026-27) in the blue pop-art Hometown Remix sweater vs. the Kraken.
 - **Saturday, December 19:** [Florida Panthers](/stories/florida-panthers-uniform-schedule-2026-27) in the coral sunset Hometown Remix sweater vs. the Flames; [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) in the gray Hometown Remix sweater vs. the Kings; [Toronto Maple Leafs](/stories/maple-leafs-uniform-schedule-2026-27) in the cream Hometown Remix sweater vs. the Lightning.
@@ -69,37 +61,37 @@ Updated Tuesday, December 15, 2026. **Special nights** counts every third jersey
 | Team (Uniform Schedule) | Home Sweater | Special Nights | Last Game | Next Game: Sweater |
 |---|---|---|---|---|
 | [Anaheim Ducks](/stories/ducks-uniform-schedule-2026-27) | orange home sweater | 10 (6 announced ahead) | white road sweater | Dec 16 vs Canucks: orange home sweater |
-| [Boston Bruins](/stories/bruins-uniform-schedule-2026-27) | black home sweater | 12 (7 announced ahead) | white road sweater | Dec 15 vs Panthers: black home sweater |
-| [Buffalo Sabres](/stories/sabres-uniform-schedule-2026-27) | royal blue home sweater | 18 (13 announced ahead) | white road sweater | Dec 15 vs Flames: royal blue home sweater |
-| [Calgary Flames](/stories/flames-uniform-schedule-2026-27) | red home sweater | 13 (6 announced ahead) | white road sweater | Dec 15 at Sabres: white road sweater |
-| [Carolina Hurricanes](/stories/hurricanes-uniform-schedule-2026-27) | black home sweater | 16 (7 announced ahead) | red alternate sweater | Dec 15 at Blue Jackets: white road sweater |
+| [Boston Bruins](/stories/bruins-uniform-schedule-2026-27) | black home sweater | 12 (7 announced ahead) | black home sweater | Dec 17 vs Blues: black home sweater |
+| [Buffalo Sabres](/stories/sabres-uniform-schedule-2026-27) | royal blue home sweater | 18 (13 announced ahead) | royal blue home sweater | Dec 18 vs Canadiens: royal blue Hometown Remix sweater (announced) |
+| [Calgary Flames](/stories/flames-uniform-schedule-2026-27) | red home sweater | 13 (6 announced ahead) | white road sweater | Dec 17 at Lightning: white road sweater |
+| [Carolina Hurricanes](/stories/hurricanes-uniform-schedule-2026-27) | black home sweater | 16 (7 announced ahead) | white road sweater | Dec 17 at Mammoth: white road sweater |
 | [Chicago Blackhawks](/stories/blackhawks-uniform-schedule-2026-27) | red home sweater | 10 (5 announced ahead) | red home sweater | Dec 18 at Senators: white road sweater |
 | [Colorado Avalanche](/stories/avalanche-uniform-schedule-2026-27) | burgundy home sweater | 11 (4 announced ahead) | navy alternate sweater | Dec 16 vs Islanders: burgundy home sweater |
-| [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) | navy home sweater | 14 (6 announced ahead) | white road sweater | Dec 15 vs Hurricanes: gray Hometown Remix sweater (announced) |
-| [Dallas Stars](/stories/stars-uniform-schedule-2026-27) | Victory Green home sweater | 9 (3 announced ahead) | black The 99 alternate | Dec 15 vs Capitals: Victory Green home sweater |
-| [Detroit Red Wings](/stories/red-wings-uniform-schedule-2026-27) | red home sweater | 11 (7 announced ahead) | red home sweater | Dec 15 vs Kings: red home sweater |
+| [Columbus Blue Jackets](/stories/blue-jackets-uniform-schedule-2026-27) | navy home sweater | 14 (5 announced ahead) | gray Hometown Remix sweater | Dec 17 vs Kraken: gray Hometown Remix sweater (announced) |
+| [Dallas Stars](/stories/stars-uniform-schedule-2026-27) | Victory Green home sweater | 9 (3 announced ahead) | Victory Green home sweater | Dec 17 at Oilers: white road sweater |
+| [Detroit Red Wings](/stories/red-wings-uniform-schedule-2026-27) | red home sweater | 11 (7 announced ahead) | red home sweater | Dec 17 at Capitals: white road sweater |
 | [Edmonton Oilers](/stories/oilers-uniform-schedule-2026-27) | royal blue home sweater | 12 (5 announced ahead) | white road sweater | Dec 17 vs Stars: black Hometown Remix sweater (announced) |
-| [Florida Panthers](/stories/florida-panthers-uniform-schedule-2026-27) | red home sweater | 10 (7 announced ahead) | white road sweater | Dec 15 at Bruins: white road sweater |
-| [Los Angeles Kings](/stories/los-angeles-kings-uniform-schedule-2026-27) | black home sweater | 7 (5 announced ahead) | black home sweater | Dec 15 at Red Wings: white road sweater |
-| [Minnesota Wild](/stories/minnesota-wild-uniform-schedule-2026-27) | forest green home sweater | 11 (6 announced ahead) | black Hometown Remix sweater | Dec 15 vs Maple Leafs: forest green home sweater |
+| [Florida Panthers](/stories/florida-panthers-uniform-schedule-2026-27) | red home sweater | 10 (7 announced ahead) | white road sweater | Dec 19 vs Flames: coral sunset Hometown Remix sweater (announced) |
+| [Los Angeles Kings](/stories/los-angeles-kings-uniform-schedule-2026-27) | black home sweater | 7 (5 announced ahead) | white road sweater | Dec 17 at Penguins: white road sweater |
+| [Minnesota Wild](/stories/minnesota-wild-uniform-schedule-2026-27) | forest green home sweater | 11 (6 announced ahead) | forest green home sweater | Dec 18 vs Ducks: forest green home sweater |
 | [Montreal Canadiens](/stories/canadiens-uniform-schedule-2026-27) | red home sweater | 11 (4 announced ahead) | red home sweater | Dec 18 at Sabres: white road sweater |
-| [Nashville Predators](/stories/predators-uniform-schedule-2026-27) | gold home sweater | 10 (6 announced ahead) | white road sweater | Dec 15 vs Kraken: gold home sweater |
-| [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) | red home sweater | 10 (7 announced ahead) | white road sweater | Dec 15 vs Rangers: black Hometown Remix sweater (announced) |
-| [New York Islanders](/stories/islanders-uniform-schedule-2026-27) | royal blue home sweater | 11 (9 announced ahead) | white road sweater | Dec 15 at Mammoth: white road sweater |
-| [New York Rangers](/stories/new-york-rangers-uniform-schedule-2026-27) | blue home sweater | 5 (all worn) | blue home sweater | Dec 15 at Devils: white road sweater |
+| [Nashville Predators](/stories/predators-uniform-schedule-2026-27) | gold home sweater | 10 (6 announced ahead) | gold home sweater | Dec 18 at Rangers: white road sweater |
+| [New Jersey Devils](/stories/devils-uniform-schedule-2026-27) | red home sweater | 10 (6 announced ahead) | black Hometown Remix sweater | Dec 17 vs Maple Leafs: black Hometown Remix sweater (announced) |
+| [New York Islanders](/stories/islanders-uniform-schedule-2026-27) | royal blue home sweater | 11 (9 announced ahead) | white road sweater | Dec 16 at Avalanche: white road sweater |
+| [New York Rangers](/stories/new-york-rangers-uniform-schedule-2026-27) | blue home sweater | 5 (all worn) | white road sweater | Dec 16 at Flyers: white road sweater |
 | [Ottawa Senators](/stories/senators-uniform-schedule-2026-27) | black home sweater | 7 (all worn) | black Hometown Remix sweater | Dec 18 vs Blackhawks: black home sweater |
 | [Philadelphia Flyers](/stories/flyers-uniform-schedule-2026-27) | orange home sweater | 13 (8 announced ahead) | gray Hometown Remix sweater | Dec 16 vs Rangers: orange home sweater |
-| [Pittsburgh Penguins](/stories/penguins-uniform-schedule-2026-27) | black home sweater | 14 (7 announced ahead) | white road sweater | Dec 15 vs Lightning: black home sweater |
+| [Pittsburgh Penguins](/stories/penguins-uniform-schedule-2026-27) | black home sweater | 14 (7 announced ahead) | black home sweater | Dec 17 vs Kings: black home sweater |
 | [San Jose Sharks](/stories/sharks-uniform-schedule-2026-27) | teal home sweater | 11 (3 announced ahead) | teal Hometown Remix sweater | Dec 16 at Golden Knights: white road sweater |
-| [Seattle Kraken](/stories/seattle-kraken-uniform-schedule-2026-27) | deep sea blue home sweater | 9 (4 announced ahead) | deep sea blue home sweater | Dec 15 at Predators: white road sweater |
-| [St. Louis Blues](/stories/blues-uniform-schedule-2026-27) | blue home sweater | 10 (4 announced ahead) | black Hometown Remix sweater | Dec 15 vs Jets: blue home sweater |
-| [Tampa Bay Lightning](/stories/lightning-uniform-schedule-2026-27) | blue home sweater | 10 (8 announced ahead) | white road sweater | Dec 15 at Penguins: white road sweater |
-| [Toronto Maple Leafs](/stories/maple-leafs-uniform-schedule-2026-27) | blue home sweater | 6 (2 announced ahead) | blue home sweater | Dec 15 at Wild: white road sweater |
-| [Utah Mammoth](/stories/utah-mammoth-uniform-schedule-2026-27) | black home sweater | 6 (3 announced ahead) | white road sweater | Dec 15 vs Islanders: black home sweater |
+| [Seattle Kraken](/stories/seattle-kraken-uniform-schedule-2026-27) | deep sea blue home sweater | 9 (4 announced ahead) | white road sweater | Dec 17 at Blue Jackets: white road sweater |
+| [St. Louis Blues](/stories/blues-uniform-schedule-2026-27) | blue home sweater | 10 (4 announced ahead) | blue home sweater | Dec 17 at Bruins: white road sweater |
+| [Tampa Bay Lightning](/stories/lightning-uniform-schedule-2026-27) | blue home sweater | 10 (8 announced ahead) | white road sweater | Dec 17 vs Flames: blue home sweater |
+| [Toronto Maple Leafs](/stories/maple-leafs-uniform-schedule-2026-27) | blue home sweater | 6 (2 announced ahead) | white road sweater | Dec 17 at Devils: white road sweater |
+| [Utah Mammoth](/stories/utah-mammoth-uniform-schedule-2026-27) | black home sweater | 6 (3 announced ahead) | black home sweater | Dec 17 vs Hurricanes: black home sweater |
 | [Vancouver Canucks](/stories/canucks-uniform-schedule-2026-27) | blue home sweater | 11 (3 announced ahead) | white road sweater | Dec 16 at Ducks: white road sweater |
 | [Vegas Golden Knights](/stories/golden-knights-uniform-schedule-2026-27) | gold home sweater | 7 (4 announced ahead) | white road sweater | Dec 16 vs Sharks: gold home sweater |
-| [Washington Capitals](/stories/capitals-uniform-schedule-2026-27) | red home sweater | 22 (14 announced ahead) | Red on the Road | Dec 15 at Stars: white road sweater |
-| [Winnipeg Jets](/stories/winnipeg-jets-uniform-schedule-2026-27) | navy home sweater | 12 (4 announced ahead) | white road sweater | Dec 15 at Blues: white road sweater |
+| [Washington Capitals](/stories/capitals-uniform-schedule-2026-27) | red home sweater | 22 (14 announced ahead) | white road sweater | Dec 17 vs Red Wings: red home sweater |
+| [Winnipeg Jets](/stories/winnipeg-jets-uniform-schedule-2026-27) | navy home sweater | 12 (4 announced ahead) | white road sweater | Dec 19 vs Stars: navy home sweater |
 <!-- nhl-hub-teams:end -->
 
 ## How These Pages Work
@@ -113,15 +105,15 @@ It is the same format as our [NFL Uniform Schedule](/stories/nfl-uniform-schedul
 <!-- nhl-hub-faq:start -->
 **What jersey are NHL teams wearing tonight?**
 
-Tonight 11 games are on the schedule, with special sweaters for the Blue Jackets and the Devils. Both sweaters for every game are in the table at the top of this page.
+The next game day is Wednesday, December 16, and 4 games are on the schedule, every club in its usual dark at home or white on the road. Both sweaters for every game are in the table at the top of this page.
 
 **What special NHL jerseys are being worn this week?**
 
-Special sweaters are announced on 6 of the next seven days, listed by date at the top of this page, from Hometown Remix nights to third jerseys.
+Special sweaters are announced on 5 of the next seven days, listed by date at the top of this page, from Hometown Remix nights to third jerseys.
 
 **How many NHL special jersey nights have been worn or announced in 2026-27?**
 
-349 so far across the 32 clubs, 177 of them still to come. Each club's count is in the 32-team table on this page.
+349 so far across the 32 clubs, 175 of them still to come. Each club's count is in the 32-team table on this page.
 
 **Which NHL team has the most special sweater nights in 2026-27?**
 

@@ -143,7 +143,9 @@ function teamTop(tri, rows) {
   // sentence 1: last game
   let s1;
   if (last) {
-    const res = last.won ? `a ${last.us}-${last.them}${last.extra} win over the ${last.opp}` : `a ${last.them}-${last.us}${last.extra} loss to the ${last.opp}`;
+    // "an 8-2 win", "an 11-3 loss": the article follows how the first number sounds.
+    const art = (n) => (/^(8|11|18)$/.test(String(n)) ? "an" : "a");
+    const res = last.won ? `${art(last.us)} ${last.us}-${last.them}${last.extra} win over the ${last.opp}` : `${art(last.them)} ${last.them}-${last.us}${last.extra} loss to the ${last.opp}`;
     s1 = `The ${t.name} wore ${wornPhrase(last.sw, last.home)} in their last game, ${res} at ${last.venue} on ${longDate(last.date)}.`;
     if (lastFinal && lastFinal !== last) s1 += ` (The sweater from ${longDate(lastFinal.date)} against the ${lastFinal.opp} is being checked against game photos and goes up the morning after.)`;
   } else {

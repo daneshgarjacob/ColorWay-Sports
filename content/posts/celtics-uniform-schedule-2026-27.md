@@ -2,8 +2,8 @@
 title: "Celtics Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-15"
-excerpt: "What are the Celtics wearing tonight? Their 2026-27 jersey schedule, updated December 15: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-16"
+excerpt: "What are the Celtics wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #007A33 0%, #BA9653 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["boston-celtics"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 15.** The Celtics wore the black and neon green spray Specter Edition jersey in their last game, a 134-103 win over the Wizards on Monday, December 14. Next is Wednesday, December 16 at home against the Wizards, in the white Association Edition jersey, with the Wizards in the navy Statement Edition jersey with the District. This page has every jersey in the Celtics closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 16.** The Celtics wore the black and neon green spray Specter Edition jersey in their last game, a 134-103 win over the Wizards on Monday, December 14. Next is Wednesday, December 16 at home against the Wizards, in the white Association Edition jersey, with the Wizards in the navy Statement Edition jersey with the District. This page has every jersey in the Celtics closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
