@@ -199,6 +199,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     },
+    {
+      url: "https://www.colorwaysports.com/nba-expansion-vote",
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: "https://www.colorwaysports.com/nba-expansion-draft",
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
     // Logo quizzes (11/16): the hub plus one page per quiz.
     {
       url: "https://www.colorwaysports.com/quiz",

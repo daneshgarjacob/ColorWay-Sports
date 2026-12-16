@@ -19,16 +19,37 @@ export const CHOICES = ["A", "B"] as const;
 export type Choice = (typeof CHOICES)[number];
 export const isChoice = (c: unknown): c is Choice => c === "A" || c === "B";
 
-export type PollOption = {
+// An option is one of three kinds. The kind only changes how the ballot draws
+// it; every kind stores just its `key`, so the API and the tables never care.
+//
+// - image (the default, no `kind`): a uniform photo with team + look, as in the
+//   Thanksgiving vote.
+// - text: a name or a written description, no picture.
+// - swatch: a set of colors (hex), drawn as color chips next to the label.
+
+type OptionBase = {
   /** Stored in the database; never rename once votes exist. */
   key: string;
-  team: string;
-  look: string;
-  img: string;
-  alt: string;
+  /** Optional short line under the label (text and swatch options). */
+  note?: string;
 };
 
-export type Poll = { id: string; closesAt: string; options?: PollOption[] };
+export type ImageOption = OptionBase & { kind?: "image"; team: string; look: string; img: string; alt: string };
+export type TextOption = OptionBase & { kind: "text"; label: string };
+export type SwatchOption = OptionBase & { kind: "swatch"; label: string; colors: string[] };
+
+export type PollOption = ImageOption | TextOption | SwatchOption;
+
+export type Poll = {
+  id: string;
+  closesAt: string;
+  options?: PollOption[];
+  /** The question, shown as the ballot heading and used as its accessible name. */
+  question?: string;
+};
+
+/** The name a ballot shows for an option ("Cowboys 1960s Classic Throwback", "Jacks"). */
+export const optionName = (o: PollOption) => (o.kind === "text" || o.kind === "swatch" ? o.label : `${o.team} ${o.look}`);
 
 // Best NFL Thanksgiving Uniforms, 2026. The four Round 1 head-to-head polls
 // closed Saturday night, November 21 (04:59 UTC Sunday). Their rows stay in the
@@ -101,12 +122,104 @@ export const TG26_FAVORITE: Poll = {
   ],
 };
 
+// NBA expansion fan vote (app/nba-expansion-vote). Las Vegas and Seattle are
+// reported (12/16/2026), not awarded, so every option here is a fan idea.
+// Open until Wednesday, March 31, 2027, 11:59 p.m. Eastern (EDT = 03:59 UTC April 1).
+const NBAEXP_CLOSE = "2027-04-01T03:59:00Z";
+const text = (key: string, label: string, note?: string): TextOption => ({ kind: "text", key, label, ...(note ? { note } : {}) });
+const swatch = (key: string, label: string, colors: string[], note?: string): SwatchOption => ({
+  kind: "swatch",
+  key,
+  label,
+  colors,
+  ...(note ? { note } : {}),
+});
+
+export const NBAEXP_LV_NAME: Poll = {
+  id: "nbaexp:lv-name",
+  closesAt: NBAEXP_CLOSE,
+  question: "What should the Las Vegas team be called?",
+  options: [
+    text("jacks", "Jacks", "A group that bid for the team filed this trademark in 2025"),
+    text("vipers", "Vipers"),
+    text("scorpions", "Scorpions"),
+    text("outlaws", "Outlaws"),
+    text("neon", "Neon"),
+    text("high-rollers", "High Rollers"),
+    text("nighthawks", "Nighthawks"),
+    text("silver-kings", "Silver Kings"),
+    text("wild-cards", "Wild Cards"),
+    text("something-else", "Something Else"),
+  ],
+};
+
+export const NBAEXP_LV_COLORS: Poll = {
+  id: "nbaexp:lv-colors",
+  closesAt: NBAEXP_CLOSE,
+  question: "What colors should Las Vegas wear?",
+  options: [
+    swatch("black-gold", "Black And Gold", ["#111111", "#C9A227"]),
+    swatch("neon-pink-teal", "Neon Pink And Teal", ["#FF2E93", "#00A6A6"]),
+    swatch("red-black", "Red And Black", ["#C8102E", "#111111"]),
+    swatch("sand-turquoise", "Desert Sand And Turquoise", ["#D8B98A", "#30B5B0"]),
+    swatch("silver-black", "Silver And Black", ["#A5ACAF", "#111111"]),
+    text("something-else", "Something Else"),
+  ],
+};
+
+export const NBAEXP_SEA_NAME: Poll = {
+  id: "nbaexp:sea-name",
+  closesAt: NBAEXP_CLOSE,
+  question: "What should the Seattle team be called?",
+  options: [text("supersonics", "SuperSonics"), text("sonics", "Sonics"), text("new-name", "A Brand-New Name")],
+};
+
+// Palettes checked 12/16 against the Seattle Times (July 6, 1995: red and bronze
+// added, green darkened), ESPN Page 2 and the Everett Herald (2001: back to the
+// green and gold of the founding seasons) and Wikipedia (1995 change; 2001-02
+// through 2007-08 green and gold). Hex values are close matches for display,
+// not official codes.
+export const NBAEXP_SEA_COLORS: Poll = {
+  id: "nbaexp:sea-colors",
+  closesAt: NBAEXP_CLOSE,
+  question: "Which colors should Seattle wear?",
+  options: [
+    swatch("green-gold", "Green And Gold (1967-1995, 2001-2008)", ["#00653A", "#FFC200"]),
+    swatch("green-red-bronze", "Dark Green, Red And Bronze (1995-2001)", ["#00472B", "#B32D2E", "#A87B4F"]),
+    text("something-new", "Something New"),
+  ],
+};
+
+// Text, not pictures: the repo has a legitimate copy of only the 1995 logo
+// (public/images/posts/best-90s-nba-logos-ranked/sonics-1995.png). Eras and
+// details from the Seattle Times, July 6, 1995 ("three logos during its first
+// seven years", the jet gone since 1970, the 1995 logo the first change in 20
+// years, the Space Needle on the 1967 logo) and ESPN Page 2 (2001 logo back to
+// green and gold).
+export const NBAEXP_SEA_LOGO: Poll = {
+  id: "nbaexp:sea-logo",
+  closesAt: NBAEXP_CLOSE,
+  question: "Which SuperSonics logo should come back?",
+  options: [
+    text("logo-1967", "The First Logos (1967-1975)", "Three logos in seven years; the 1967 original had the Space Needle and the jet the team was named for"),
+    text("logo-1975", "The Sonics Classic (1975-1995)", "Green and gold, the team's logo for 20 years, with a smaller Space Needle"),
+    text("logo-1995", "The Space Needle Logo (1995-2001)", "The Space Needle as the I in SONICS, an orbiting basketball, dark green, red and bronze"),
+    text("logo-2001", "The Last Seattle Logo (2001-2008)", "Back to green and gold, used until the team moved to Oklahoma City in 2008"),
+    text("new-logo", "A Brand-New Logo"),
+  ],
+};
+
 export const POLLS: Poll[] = [
   { id: "tg26:r1-m1", closesAt: TG26_R1_CLOSE },
   { id: "tg26:r1-m2", closesAt: TG26_R1_CLOSE },
   { id: "tg26:r1-m3", closesAt: TG26_R1_CLOSE },
   { id: "tg26:r1-m4", closesAt: TG26_R1_CLOSE },
   TG26_FAVORITE,
+  NBAEXP_LV_NAME,
+  NBAEXP_LV_COLORS,
+  NBAEXP_SEA_NAME,
+  NBAEXP_SEA_COLORS,
+  NBAEXP_SEA_LOGO,
 ];
 
 export const pollFor = (id: unknown): Poll | null =>

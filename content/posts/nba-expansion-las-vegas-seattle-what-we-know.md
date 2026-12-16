@@ -17,7 +17,7 @@ teams: ["oklahoma-city-thunder"]
 
 Nothing is final. The owners have not voted on either team. The league has scheduled a vote on Las Vegas for **next week**, and the Seattle vote is likely in **early 2027**, the AP reported. If both pass, the teams would start play in the **2029-30 season**. No name, logo or colors have been announced for either team.
 
-<!-- EXPANSION-VOTE-LINK -->
+**Have your say:** [vote on the Las Vegas and Seattle names, colors and logos](/nba-expansion-vote), then [play the expansion draft: protect 8 players and see who Las Vegas and Seattle take](/nba-expansion-draft).
 
 ## Quick Answers
 

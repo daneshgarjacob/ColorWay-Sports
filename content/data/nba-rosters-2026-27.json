@@ -1,0 +1,9533 @@
+{
+ "season": "2026-27",
+ "fetched": "2026-12-16",
+ "source": "ESPN",
+ "teams": [
+  {
+   "slug": "atlanta-hawks",
+   "name": "Atlanta Hawks",
+   "espnId": 1,
+   "players": [
+    {
+     "id": "4278039",
+     "name": "Nickeil Alexander-Walker",
+     "position": "G",
+     "age": 28,
+     "jersey": "7",
+     "gp": 25,
+     "min": 31.7,
+     "pts": 20.3,
+     "reb": 3.3,
+     "ast": 2.8,
+     "last": {
+      "gp": 78,
+      "min": 33.4,
+      "pts": 20.8,
+      "reb": 3.4,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4684443",
+     "name": "Rafael Castro",
+     "position": "F",
+     "age": 23,
+     "jersey": null,
+     "gp": 0
+    },
+    {
+     "id": "4869342",
+     "name": "Dyson Daniels",
+     "position": "G",
+     "age": 23,
+     "jersey": "5",
+     "gp": 25,
+     "min": 32.3,
+     "pts": 9.4,
+     "reb": 8.2,
+     "ast": 5.7,
+     "last": {
+      "gp": 76,
+      "min": 33.2,
+      "pts": 11.9,
+      "reb": 6.8,
+      "ast": 5.9
+     }
+    },
+    {
+     "id": "4431941",
+     "name": "RayJ Dennis",
+     "position": "G",
+     "age": 25,
+     "jersey": "10",
+     "gp": 6,
+     "min": 7.8,
+     "pts": 4.2,
+     "reb": 1.8,
+     "ast": 2,
+     "last": {
+      "gp": 17,
+      "min": 12.1,
+      "pts": 4.4,
+      "reb": 1.5,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4397020",
+     "name": "Luguentz Dort",
+     "position": "G",
+     "age": 27,
+     "jersey": "0",
+     "gp": 23,
+     "min": 24.6,
+     "pts": 9.6,
+     "reb": 3,
+     "ast": 1.3,
+     "last": {
+      "gp": 69,
+      "min": 26.8,
+      "pts": 8.3,
+      "reb": 3.6,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "5106262",
+     "name": "Zuby Ejiofor",
+     "position": "F",
+     "age": 22,
+     "jersey": "20",
+     "gp": 19,
+     "min": 14.6,
+     "pts": 5.2,
+     "reb": 3.5,
+     "ast": 1.2
+    },
+    {
+     "id": "2578185",
+     "name": "Dorian Finney-Smith",
+     "position": "F",
+     "age": 33,
+     "jersey": "8",
+     "gp": 7,
+     "min": 4,
+     "pts": 0.7,
+     "reb": 0.7,
+     "ast": 0.3,
+     "last": {
+      "gp": 37,
+      "min": 16.8,
+      "pts": 3.3,
+      "reb": 2.5,
+      "ast": 1
+     }
+    },
+    {
+     "id": "5149077",
+     "name": "Kingston Flemings",
+     "position": "G",
+     "age": 19,
+     "jersey": "4",
+     "gp": 21,
+     "min": 24.5,
+     "pts": 7.9,
+     "reb": 2.9,
+     "ast": 5
+    },
+    {
+     "id": "4712863",
+     "name": "Mouhamed Gueye",
+     "position": "F",
+     "age": 24,
+     "jersey": "18",
+     "gp": 0,
+     "last": {
+      "gp": 77,
+      "min": 15.3,
+      "pts": 4.4,
+      "reb": 3.6,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4701230",
+     "name": "Jalen Johnson",
+     "position": "F",
+     "age": 24,
+     "jersey": "1",
+     "gp": 21,
+     "min": 33,
+     "pts": 19.7,
+     "reb": 8.9,
+     "ast": 6.2,
+     "last": {
+      "gp": 72,
+      "min": 35.2,
+      "pts": 22.5,
+      "reb": 10.3,
+      "ast": 7.9
+     }
+    },
+    {
+     "id": "4280151",
+     "name": "Corey Kispert",
+     "position": "F",
+     "age": 27,
+     "jersey": "24",
+     "gp": 18,
+     "min": 14.8,
+     "pts": 9.1,
+     "reb": 2.8,
+     "ast": 1,
+     "last": {
+      "gp": 58,
+      "min": 18.6,
+      "pts": 9.2,
+      "reb": 2.3,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "3146557",
+     "name": "Jock Landale",
+     "position": "C",
+     "age": 31,
+     "jersey": "31",
+     "gp": 12,
+     "min": 14.8,
+     "pts": 7.4,
+     "reb": 4.6,
+     "ast": 1.4,
+     "last": {
+      "gp": 68,
+      "min": 22.1,
+      "pts": 10.6,
+      "reb": 5.7,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "2490149",
+     "name": "CJ McCollum",
+     "position": "G",
+     "age": 35,
+     "jersey": "3",
+     "gp": 14,
+     "min": 26.4,
+     "pts": 14.5,
+     "reb": 3.1,
+     "ast": 3.9,
+     "last": {
+      "gp": 76,
+      "min": 29.8,
+      "pts": 18.7,
+      "reb": 3.3,
+      "ast": 3.9
+     }
+    },
+    {
+     "id": "4873201",
+     "name": "Asa Newell",
+     "position": "F",
+     "age": 21,
+     "jersey": "14",
+     "gp": 5,
+     "min": 11,
+     "pts": 3.6,
+     "reb": 2.6,
+     "ast": 1,
+     "last": {
+      "gp": 44,
+      "min": 11.4,
+      "pts": 5.2,
+      "reb": 2.2,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4431680",
+     "name": "Onyeka Okongwu",
+     "position": "F",
+     "age": 26,
+     "jersey": "17",
+     "gp": 25,
+     "min": 30.8,
+     "pts": 14.3,
+     "reb": 7.9,
+     "ast": 2.6,
+     "last": {
+      "gp": 74,
+      "min": 31,
+      "pts": 15.2,
+      "reb": 7.6,
+      "ast": 3.1
+     }
+    },
+    {
+     "id": "5105571",
+     "name": "Henri Veesaar",
+     "position": "C",
+     "age": 22,
+     "jersey": "13",
+     "gp": 0
+    },
+    {
+     "id": "4397183",
+     "name": "Aaron Wiggins",
+     "position": "G",
+     "age": 27,
+     "jersey": "2",
+     "gp": 25,
+     "min": 26.2,
+     "pts": 14.2,
+     "reb": 3.4,
+     "ast": 2.2,
+     "last": {
+      "gp": 65,
+      "min": 21.8,
+      "pts": 9.4,
+      "reb": 3.1,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4431714",
+     "name": "Jalen Wilson",
+     "position": "F",
+     "age": 26,
+     "jersey": "22",
+     "gp": 1,
+     "min": 3,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 54,
+      "min": 15.9,
+      "pts": 6.4,
+      "reb": 2.1,
+      "ast": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "slug": "boston-celtics",
+   "name": "Boston Celtics",
+   "espnId": 2,
+   "players": [
+    {
+     "id": "4433188",
+     "name": "Devin Carter",
+     "position": "G",
+     "age": 24,
+     "jersey": "99",
+     "gp": 3,
+     "min": 6.7,
+     "pts": 0,
+     "reb": 2,
+     "ast": 1.3,
+     "last": {
+      "gp": 38,
+      "min": 18.4,
+      "pts": 8.9,
+      "reb": 3.3,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "5142621",
+     "name": "Chris Cenac Jr.",
+     "position": "F",
+     "age": 19,
+     "jersey": "12",
+     "gp": 10,
+     "min": 8.1,
+     "pts": 2.6,
+     "reb": 2.6,
+     "ast": 0.4
+    },
+    {
+     "id": "3195",
+     "name": "Mike Conley",
+     "position": "G",
+     "age": 39,
+     "jersey": "45",
+     "gp": 11,
+     "min": 10.4,
+     "pts": 5.2,
+     "reb": 1.2,
+     "ast": 2.2,
+     "last": {
+      "gp": 54,
+      "min": 18.4,
+      "pts": 4.5,
+      "reb": 1.7,
+      "ast": 2.9
+     }
+    },
+    {
+     "id": "4277951",
+     "name": "Luka Garza",
+     "position": "C",
+     "age": 27,
+     "jersey": "52",
+     "gp": 25,
+     "min": 12.8,
+     "pts": 5.6,
+     "reb": 2.6,
+     "ast": 1.2,
+     "last": {
+      "gp": 69,
+      "min": 16.2,
+      "pts": 8.1,
+      "reb": 4.1,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4251",
+     "name": "Paul George",
+     "position": "F",
+     "age": 36,
+     "jersey": "13",
+     "gp": 21,
+     "min": 30.2,
+     "pts": 18.2,
+     "reb": 5.1,
+     "ast": 4,
+     "last": {
+      "gp": 37,
+      "min": 30.7,
+      "pts": 17.3,
+      "reb": 5.3,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "5175647",
+     "name": "Hugo Gonzalez",
+     "position": "G",
+     "age": 20,
+     "jersey": "28",
+     "gp": 26,
+     "min": 14.5,
+     "pts": 4.2,
+     "reb": 2.9,
+     "ast": 0.8,
+     "last": {
+      "gp": 74,
+      "min": 14.6,
+      "pts": 3.9,
+      "reb": 3.3,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "4397251",
+     "name": "Ron Harper Jr.",
+     "position": "G",
+     "age": 26,
+     "jersey": "8",
+     "gp": 16,
+     "min": 8.5,
+     "pts": 2.9,
+     "reb": 0.6,
+     "ast": 0.3,
+     "last": {
+      "gp": 29,
+      "min": 11,
+      "pts": 4.2,
+      "reb": 1.7,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4065804",
+     "name": "Sam Hauser",
+     "position": "F",
+     "age": 29,
+     "jersey": "30",
+     "gp": 26,
+     "min": 21,
+     "pts": 8.2,
+     "reb": 2.9,
+     "ast": 1.3,
+     "last": {
+      "gp": 78,
+      "min": 24.8,
+      "pts": 9.2,
+      "reb": 3.8,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5106283",
+     "name": "Dillon Mitchell",
+     "position": "F",
+     "age": 23,
+     "jersey": "20",
+     "gp": 2,
+     "min": 4.5,
+     "pts": 1,
+     "reb": 0,
+     "ast": 0.5
+    },
+    {
+     "id": "4066354",
+     "name": "Payton Pritchard",
+     "position": "G",
+     "age": 28,
+     "jersey": "11",
+     "gp": 24,
+     "min": 28.3,
+     "pts": 13.7,
+     "reb": 2.9,
+     "ast": 4.2,
+     "last": {
+      "gp": 79,
+      "min": 32.4,
+      "pts": 17,
+      "reb": 3.9,
+      "ast": 5.2
+     }
+    },
+    {
+     "id": "4397424",
+     "name": "Neemias Queta",
+     "position": "C",
+     "age": 27,
+     "jersey": "88",
+     "gp": 24,
+     "min": 23.7,
+     "pts": 10.8,
+     "reb": 7.3,
+     "ast": 2,
+     "last": {
+      "gp": 76,
+      "min": 25.3,
+      "pts": 10.2,
+      "reb": 8.4,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4351852",
+     "name": "Mitchell Robinson",
+     "position": "C",
+     "age": 28,
+     "jersey": "4",
+     "gp": 19,
+     "min": 18.7,
+     "pts": 5.1,
+     "reb": 6.1,
+     "ast": 0.7,
+     "last": {
+      "gp": 60,
+      "min": 19.6,
+      "pts": 5.7,
+      "reb": 8.8,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4593841",
+     "name": "Baylor Scheierman",
+     "position": "G",
+     "age": 26,
+     "jersey": "55",
+     "gp": 26,
+     "min": 19.3,
+     "pts": 6.8,
+     "reb": 4.1,
+     "ast": 1.6,
+     "last": {
+      "gp": 77,
+      "min": 18.6,
+      "pts": 5.5,
+      "reb": 3.5,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4065648",
+     "name": "Jayson Tatum",
+     "position": "F",
+     "age": 28,
+     "jersey": "0",
+     "gp": 23,
+     "min": 35,
+     "pts": 26.7,
+     "reb": 7.2,
+     "ast": 6.9,
+     "last": {
+      "gp": 16,
+      "min": 32.6,
+      "pts": 21.8,
+      "reb": 10,
+      "ast": 5.3
+     }
+    },
+    {
+     "id": "4683689",
+     "name": "Jordan Walsh",
+     "position": "G",
+     "age": 22,
+     "jersey": "27",
+     "gp": 24,
+     "min": 14.8,
+     "pts": 5.3,
+     "reb": 3,
+     "ast": 0.4,
+     "last": {
+      "gp": 68,
+      "min": 17.8,
+      "pts": 5.4,
+      "reb": 4,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "3078576",
+     "name": "Derrick White",
+     "position": "G",
+     "age": 32,
+     "jersey": "9",
+     "gp": 25,
+     "min": 30.3,
+     "pts": 13.6,
+     "reb": 3.1,
+     "ast": 5.1,
+     "last": {
+      "gp": 77,
+      "min": 34.1,
+      "pts": 16.5,
+      "reb": 4.4,
+      "ast": 5.4
+     }
+    },
+    {
+     "id": "4702745",
+     "name": "Amari Williams",
+     "position": "F",
+     "age": 24,
+     "jersey": "77",
+     "gp": 1,
+     "min": 3,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 22,
+      "min": 6.6,
+      "pts": 1.4,
+      "reb": 1.8,
+      "ast": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "brooklyn-nets",
+   "name": "Brooklyn Nets",
+   "espnId": 17,
+   "players": [
+    {
+     "id": "5105626",
+     "name": "Tyler Bilodeau",
+     "position": "F",
+     "age": 22,
+     "jersey": "34",
+     "gp": 3,
+     "min": 3.7,
+     "pts": 1,
+     "reb": 1.3,
+     "ast": 0
+    },
+    {
+     "id": "5101761",
+     "name": "Mikel Brown Jr.",
+     "position": "G",
+     "age": 20,
+     "jersey": "0",
+     "gp": 21,
+     "min": 25.6,
+     "pts": 14.2,
+     "reb": 2.1,
+     "ast": 4
+    },
+    {
+     "id": "4712896",
+     "name": "Noah Clowney",
+     "position": "F",
+     "age": 22,
+     "jersey": "21",
+     "gp": 25,
+     "min": 23.4,
+     "pts": 8.6,
+     "reb": 4,
+     "ast": 1.3,
+     "last": {
+      "gp": 66,
+      "min": 27,
+      "pts": 12.3,
+      "reb": 4.1,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "5175643",
+     "name": "Egor Demin",
+     "position": "G",
+     "age": 20,
+     "jersey": "8",
+     "gp": 19,
+     "min": 22.3,
+     "pts": 10.6,
+     "reb": 2.1,
+     "ast": 3,
+     "last": {
+      "gp": 52,
+      "min": 25.2,
+      "pts": 10.3,
+      "reb": 3.2,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4702177",
+     "name": "Keon Ellis",
+     "position": "G",
+     "age": 26,
+     "jersey": "1",
+     "gp": 24,
+     "min": 19.3,
+     "pts": 4.2,
+     "reb": 1.8,
+     "ast": 1.5,
+     "last": {
+      "gp": 72,
+      "min": 20.5,
+      "pts": 6.7,
+      "reb": 1.9,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4870564",
+     "name": "Joshua Jefferson",
+     "position": "F",
+     "age": 23,
+     "jersey": "9",
+     "gp": 1,
+     "min": 4,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "id": "5174655",
+     "name": "Chaney Johnson",
+     "position": "F",
+     "age": 24,
+     "jersey": "31",
+     "gp": 17,
+     "min": 14.6,
+     "pts": 3.8,
+     "reb": 2.2,
+     "ast": 0.8,
+     "last": {
+      "gp": 17,
+      "min": 20.5,
+      "pts": 8.2,
+      "reb": 4.6,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "4687718",
+     "name": "Josh Minott",
+     "position": "F",
+     "age": 24,
+     "jersey": "00",
+     "gp": 15,
+     "min": 5.9,
+     "pts": 2.5,
+     "reb": 1.1,
+     "ast": 0.3,
+     "last": {
+      "gp": 49,
+      "min": 17,
+      "pts": 7.4,
+      "reb": 3.2,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4397688",
+     "name": "Trey Murphy III",
+     "position": "F",
+     "age": 26,
+     "jersey": "7",
+     "gp": 17,
+     "min": 32.9,
+     "pts": 16.9,
+     "reb": 4.7,
+     "ast": 2.8,
+     "last": {
+      "gp": 66,
+      "min": 35.5,
+      "pts": 21.5,
+      "reb": 5.7,
+      "ast": 3.8
+     }
+    },
+    {
+     "id": "4702670",
+     "name": "Grant Nelson",
+     "position": "F",
+     "age": 24,
+     "jersey": "16",
+     "gp": 9,
+     "min": 16,
+     "pts": 2.8,
+     "reb": 3.3,
+     "ast": 2,
+     "last": {
+      "gp": 4,
+      "min": 8.8,
+      "pts": 4.3,
+      "reb": 1.5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4277956",
+     "name": "Jordan Poole",
+     "position": "G",
+     "age": 27,
+     "jersey": "12",
+     "gp": 21,
+     "min": 21.3,
+     "pts": 12,
+     "reb": 1.7,
+     "ast": 2.8,
+     "last": {
+      "gp": 39,
+      "min": 23.9,
+      "pts": 13.4,
+      "reb": 2,
+      "ast": 3.1
+     }
+    },
+    {
+     "id": "5037873",
+     "name": "Drake Powell",
+     "position": "G",
+     "age": 21,
+     "jersey": "4",
+     "gp": 5,
+     "min": 7.2,
+     "pts": 2,
+     "reb": 0.8,
+     "ast": 1.2,
+     "last": {
+      "gp": 63,
+      "min": 21,
+      "pts": 6.5,
+      "reb": 1.8,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "3064514",
+     "name": "Julius Randle",
+     "position": "F",
+     "age": 32,
+     "jersey": "30",
+     "gp": 25,
+     "min": 33.9,
+     "pts": 22.7,
+     "reb": 6.3,
+     "ast": 4.4,
+     "last": {
+      "gp": 79,
+      "min": 33,
+      "pts": 21.1,
+      "reb": 6.7,
+      "ast": 5
+     }
+    },
+    {
+     "id": "5242502",
+     "name": "Ben Saraf",
+     "position": "G",
+     "age": 20,
+     "jersey": "77",
+     "gp": 2,
+     "min": 6,
+     "pts": 3,
+     "reb": 1.5,
+     "ast": 1,
+     "last": {
+      "gp": 44,
+      "min": 20.8,
+      "pts": 7.5,
+      "reb": 2.1,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4432194",
+     "name": "Day'Ron Sharpe",
+     "position": "C",
+     "age": 25,
+     "jersey": "20",
+     "gp": 25,
+     "min": 25.4,
+     "pts": 9,
+     "reb": 7.8,
+     "ast": 3.9,
+     "last": {
+      "gp": 62,
+      "min": 18.7,
+      "pts": 8.7,
+      "reb": 6.7,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "5279130",
+     "name": "Nolan Traore",
+     "position": "G",
+     "age": 20,
+     "jersey": "10",
+     "gp": 14,
+     "min": 22.3,
+     "pts": 12.9,
+     "reb": 1.6,
+     "ast": 2.7,
+     "last": {
+      "gp": 56,
+      "min": 22.2,
+      "pts": 8.9,
+      "reb": 1.8,
+      "ast": 3.8
+     }
+    },
+    {
+     "id": "3150844",
+     "name": "Moritz Wagner",
+     "position": "C",
+     "age": 29,
+     "jersey": "13",
+     "gp": 17,
+     "min": 17.1,
+     "pts": 9.5,
+     "reb": 3.1,
+     "ast": 1.5,
+     "last": {
+      "gp": 36,
+      "min": 11.9,
+      "pts": 6.9,
+      "reb": 3.2,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "5107173",
+     "name": "Danny Wolf",
+     "position": "F",
+     "age": 22,
+     "jersey": "2",
+     "gp": 20,
+     "min": 23.9,
+     "pts": 9.6,
+     "reb": 5.7,
+     "ast": 2.2,
+     "last": {
+      "gp": 57,
+      "min": 20.8,
+      "pts": 8.9,
+      "reb": 4.9,
+      "ast": 2.2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "charlotte-hornets",
+   "name": "Charlotte Hornets",
+   "espnId": 30,
+   "players": [
+    {
+     "id": "5176517",
+     "name": "Michael Ajayi",
+     "position": "F",
+     "age": 23,
+     "jersey": "10",
+     "gp": 0
+    },
+    {
+     "id": "3135045",
+     "name": "Grayson Allen",
+     "position": "G",
+     "age": 31,
+     "jersey": "8",
+     "gp": 20,
+     "min": 27.9,
+     "pts": 14.3,
+     "reb": 3.2,
+     "ast": 3,
+     "last": {
+      "gp": 51,
+      "min": 28.8,
+      "pts": 16.5,
+      "reb": 3,
+      "ast": 3.8
+     }
+    },
+    {
+     "id": "5060701",
+     "name": "Christian Anderson",
+     "position": "G",
+     "age": 20,
+     "jersey": "5",
+     "gp": 23,
+     "min": 15.7,
+     "pts": 6.7,
+     "reb": 1.8,
+     "ast": 2.3
+    },
+    {
+     "id": "4684269",
+     "name": "Kylan Boswell",
+     "position": "G",
+     "age": 21,
+     "jersey": "18",
+     "gp": 0
+    },
+    {
+     "id": "4433249",
+     "name": "Moussa Diabate",
+     "position": "F",
+     "age": 24,
+     "jersey": "14",
+     "gp": 21,
+     "min": 30.6,
+     "pts": 10.5,
+     "reb": 10.7,
+     "ast": 2.3,
+     "last": {
+      "gp": 73,
+      "min": 26,
+      "pts": 7.9,
+      "reb": 8.7,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4701225",
+     "name": "PJ Hall",
+     "position": "C",
+     "age": 24,
+     "jersey": "16",
+     "gp": 2,
+     "min": 5.5,
+     "pts": 0,
+     "reb": 1,
+     "ast": 1.5,
+     "last": {
+      "gp": 19,
+      "min": 11.2,
+      "pts": 4.5,
+      "reb": 3.9,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "4602025",
+     "name": "Sion James",
+     "position": "G",
+     "age": 24,
+     "jersey": "4",
+     "gp": 24,
+     "min": 23.2,
+     "pts": 4.7,
+     "reb": 3.5,
+     "ast": 2.4,
+     "last": {
+      "gp": 82,
+      "min": 22.5,
+      "pts": 5.4,
+      "reb": 3.5,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4576060",
+     "name": "Ryan Kalkbrenner",
+     "position": "C",
+     "age": 24,
+     "jersey": "11",
+     "gp": 23,
+     "min": 17.2,
+     "pts": 4.3,
+     "reb": 4.7,
+     "ast": 1.4,
+     "last": {
+      "gp": 69,
+      "min": 21.4,
+      "pts": 7.6,
+      "reb": 5.5,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "5061575",
+     "name": "Kon Knueppel",
+     "position": "G",
+     "age": 21,
+     "jersey": "7",
+     "gp": 1,
+     "min": 6,
+     "pts": 3,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 81,
+      "min": 31.5,
+      "pts": 18.5,
+      "reb": 5.3,
+      "ast": 3.4
+     }
+    },
+    {
+     "id": "5239590",
+     "name": "Liam McNeeley",
+     "position": "G",
+     "age": 21,
+     "jersey": "33",
+     "gp": 10,
+     "min": 8,
+     "pts": 2.8,
+     "reb": 1.3,
+     "ast": 0.5,
+     "last": {
+      "gp": 31,
+      "min": 11.9,
+      "pts": 4.3,
+      "reb": 2.4,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4433287",
+     "name": "Brandon Miller",
+     "position": "F",
+     "age": 24,
+     "jersey": "24",
+     "gp": 22,
+     "min": 31.8,
+     "pts": 19.5,
+     "reb": 4.4,
+     "ast": 2.8,
+     "last": {
+      "gp": 65,
+      "min": 30.3,
+      "pts": 20.2,
+      "reb": 4.9,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "2583632",
+     "name": "Royce O'Neale",
+     "position": "F",
+     "age": 33,
+     "jersey": "00",
+     "gp": 18,
+     "min": 19.4,
+     "pts": 4.9,
+     "reb": 3.1,
+     "ast": 0.7,
+     "last": {
+      "gp": 78,
+      "min": 28.4,
+      "pts": 9.8,
+      "reb": 4.8,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "4396971",
+     "name": "Naz Reid",
+     "position": "C",
+     "age": 27,
+     "jersey": "0",
+     "gp": 24,
+     "min": 32.5,
+     "pts": 17.1,
+     "reb": 8.5,
+     "ast": 2.3,
+     "last": {
+      "gp": 77,
+      "min": 26.1,
+      "pts": 13.6,
+      "reb": 6.2,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "5211176",
+     "name": "Tidjane Salaun",
+     "position": "F",
+     "age": 21,
+     "jersey": "31",
+     "gp": 20,
+     "min": 12.9,
+     "pts": 4.9,
+     "reb": 3,
+     "ast": 0.2,
+     "last": {
+      "gp": 37,
+      "min": 15.5,
+      "pts": 6,
+      "reb": 4,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "3032979",
+     "name": "Dennis Schroder",
+     "position": "G",
+     "age": 33,
+     "jersey": "17",
+     "gp": 13,
+     "min": 25.7,
+     "pts": 8.8,
+     "reb": 2.8,
+     "ast": 4.1,
+     "last": {
+      "gp": 70,
+      "min": 24.2,
+      "pts": 10.8,
+      "reb": 2.7,
+      "ast": 4.9
+     }
+    },
+    {
+     "id": "5281370",
+     "name": "Hannes Steinbach",
+     "position": "F",
+     "age": 20,
+     "jersey": "22",
+     "gp": 8,
+     "min": 11.6,
+     "pts": 3.8,
+     "reb": 4.4,
+     "ast": 0.6
+    },
+    {
+     "id": "4395651",
+     "name": "Coby White",
+     "position": "G",
+     "age": 26,
+     "jersey": "3",
+     "gp": 17,
+     "min": 25.6,
+     "pts": 17.9,
+     "reb": 2.6,
+     "ast": 4.5,
+     "last": {
+      "gp": 50,
+      "min": 25,
+      "pts": 17.4,
+      "reb": 3.4,
+      "ast": 4
+     }
+    },
+    {
+     "id": "4066218",
+     "name": "Grant Williams",
+     "position": "F",
+     "age": 28,
+     "jersey": "2",
+     "gp": 11,
+     "min": 20.8,
+     "pts": 7.6,
+     "reb": 2.6,
+     "ast": 0.8,
+     "last": {
+      "gp": 36,
+      "min": 19.8,
+      "pts": 7,
+      "reb": 3.9,
+      "ast": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "slug": "chicago-bulls",
+   "name": "Chicago Bulls",
+   "espnId": 4,
+   "players": [
+    {
+     "id": "5105555",
+     "name": "Tobe Awaka",
+     "position": "F",
+     "age": 22,
+     "jersey": "19",
+     "gp": 4,
+     "min": 10.3,
+     "pts": 2,
+     "reb": 5.3,
+     "ast": 0.8
+    },
+    {
+     "id": "4711294",
+     "name": "Matas Buzelis",
+     "position": "F",
+     "age": 22,
+     "jersey": "14",
+     "gp": 25,
+     "min": 28.4,
+     "pts": 15.7,
+     "reb": 4.9,
+     "ast": 1.9,
+     "last": {
+      "gp": 77,
+      "min": 29.2,
+      "pts": 16.3,
+      "reb": 5.8,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "4278067",
+     "name": "Nic Claxton",
+     "position": "C",
+     "age": 27,
+     "jersey": "9",
+     "gp": 15,
+     "min": 21,
+     "pts": 8.3,
+     "reb": 4.4,
+     "ast": 1.3,
+     "last": {
+      "gp": 69,
+      "min": 27.8,
+      "pts": 11.7,
+      "reb": 6.9,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4066650",
+     "name": "Zach Collins",
+     "position": "F",
+     "age": 29,
+     "jersey": "12",
+     "gp": 14,
+     "min": 11.5,
+     "pts": 3.6,
+     "reb": 2.3,
+     "ast": 1.1,
+     "last": {
+      "gp": 10,
+      "min": 18.4,
+      "pts": 9.7,
+      "reb": 5.6,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5242496",
+     "name": "Noa Essengue",
+     "position": "F",
+     "age": 19,
+     "jersey": "2",
+     "gp": 24,
+     "min": 13.8,
+     "pts": 6,
+     "reb": 3,
+     "ast": 0.7,
+     "last": {
+      "gp": 2,
+      "min": 3,
+      "pts": 0,
+      "reb": 0,
+      "ast": 0
+     }
+    },
+    {
+     "id": "4871145",
+     "name": "Josh Giddey",
+     "position": "G",
+     "age": 24,
+     "jersey": "3",
+     "gp": 23,
+     "min": 28.7,
+     "pts": 10.7,
+     "reb": 6.3,
+     "ast": 8.9,
+     "last": {
+      "gp": 54,
+      "min": 32.1,
+      "pts": 17,
+      "reb": 8.3,
+      "ast": 9.1
+     }
+    },
+    {
+     "id": "4683750",
+     "name": "Jordan Hawkins",
+     "position": "G",
+     "age": 24,
+     "jersey": "15",
+     "gp": 15,
+     "min": 15.2,
+     "pts": 7.3,
+     "reb": 1.4,
+     "ast": 1.1,
+     "last": {
+      "gp": 51,
+      "min": 13.6,
+      "pts": 5.1,
+      "reb": 1.7,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "2990984",
+     "name": "Buddy Hield",
+     "position": "G",
+     "age": 33,
+     "jersey": "7",
+     "gp": 23,
+     "min": 19.7,
+     "pts": 10.7,
+     "reb": 3.1,
+     "ast": 1.9,
+     "last": {
+      "gp": 51,
+      "min": 16.1,
+      "pts": 7.6,
+      "reb": 2.3,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4395626",
+     "name": "Tre Jones",
+     "position": "G",
+     "age": 26,
+     "jersey": "30",
+     "gp": 25,
+     "min": 20.5,
+     "pts": 11.9,
+     "reb": 2.4,
+     "ast": 4.3,
+     "last": {
+      "gp": 65,
+      "min": 27,
+      "pts": 14.1,
+      "reb": 3.1,
+      "ast": 5.4
+     }
+    },
+    {
+     "id": "5044385",
+     "name": "Leonard Miller",
+     "position": "F",
+     "age": 23,
+     "jersey": "11",
+     "gp": 14,
+     "min": 13.5,
+     "pts": 5.1,
+     "reb": 3.1,
+     "ast": 1.1,
+     "last": {
+      "gp": 46,
+      "min": 15.6,
+      "pts": 7.8,
+      "reb": 3.9,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4432822",
+     "name": "Isaac Okoro",
+     "position": "F",
+     "age": 25,
+     "jersey": "35",
+     "gp": 25,
+     "min": 25,
+     "pts": 7.8,
+     "reb": 2.9,
+     "ast": 1.8,
+     "last": {
+      "gp": 63,
+      "min": 26.9,
+      "pts": 9.3,
+      "reb": 2.7,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4397689",
+     "name": "Drew Peterson",
+     "position": "F",
+     "age": 27,
+     "jersey": "13",
+     "gp": 0,
+     "last": {
+      "gp": 6,
+      "min": 10.7,
+      "pts": 0.8,
+      "reb": 1.5,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "2595516",
+     "name": "Norman Powell",
+     "position": "G",
+     "age": 33,
+     "jersey": "24",
+     "gp": 15,
+     "min": 29.6,
+     "pts": 21.3,
+     "reb": 2.7,
+     "ast": 2.3,
+     "last": {
+      "gp": 58,
+      "min": 29.6,
+      "pts": 21.7,
+      "reb": 3.5,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4593049",
+     "name": "Orlando Robinson",
+     "position": "C",
+     "age": 26,
+     "jersey": "00",
+     "gp": 0,
+     "last": {
+      "gp": 4,
+      "min": 6.3,
+      "pts": 1.8,
+      "reb": 1,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4898010",
+     "name": "Jaylin Sellers",
+     "position": "G",
+     "age": 23,
+     "jersey": "22",
+     "gp": 8,
+     "min": 12,
+     "pts": 6,
+     "reb": 0.8,
+     "ast": 1.9
+    },
+    {
+     "id": "4397189",
+     "name": "Jalen Smith",
+     "position": "F",
+     "age": 26,
+     "jersey": "25",
+     "gp": 22,
+     "min": 25.5,
+     "pts": 12.9,
+     "reb": 7.6,
+     "ast": 2.4,
+     "last": {
+      "gp": 53,
+      "min": 20.7,
+      "pts": 10.2,
+      "reb": 6.7,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "4848625",
+     "name": "Dailyn Swain",
+     "position": "G",
+     "age": 21,
+     "jersey": "5",
+     "gp": 7,
+     "min": 9.6,
+     "pts": 3.7,
+     "reb": 1.1,
+     "ast": 1.1
+    },
+    {
+     "id": "4431687",
+     "name": "Patrick Williams",
+     "position": "F",
+     "age": 25,
+     "jersey": "44",
+     "gp": 18,
+     "min": 19.4,
+     "pts": 6.2,
+     "reb": 2.7,
+     "ast": 1.4,
+     "last": {
+      "gp": 72,
+      "min": 20.5,
+      "pts": 7,
+      "reb": 3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5095151",
+     "name": "Caleb Wilson",
+     "position": "F",
+     "age": 20,
+     "jersey": "8",
+     "gp": 10,
+     "min": 30.8,
+     "pts": 18.9,
+     "reb": 6.2,
+     "ast": 1.9
+    }
+   ]
+  },
+  {
+   "slug": "cleveland-cavaliers",
+   "name": "Cleveland Cavaliers",
+   "espnId": 5,
+   "players": [
+    {
+     "id": "4066328",
+     "name": "Jarrett Allen",
+     "position": "C",
+     "age": 28,
+     "jersey": "31",
+     "gp": 23,
+     "min": 28.1,
+     "pts": 12.8,
+     "reb": 8.4,
+     "ast": 1.7,
+     "last": {
+      "gp": 56,
+      "min": 27.1,
+      "pts": 15.4,
+      "reb": 8.5,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4702099",
+     "name": "Zack Austin",
+     "position": "G",
+     "age": 25,
+     "jersey": "55",
+     "gp": 4,
+     "min": 5.3,
+     "pts": 2.8,
+     "reb": 0,
+     "ast": 0.3
+    },
+    {
+     "id": "3934723",
+     "name": "Thomas Bryant",
+     "position": "C",
+     "age": 29,
+     "jersey": "3",
+     "gp": 17,
+     "min": 14.6,
+     "pts": 7.5,
+     "reb": 4.1,
+     "ast": 0.6,
+     "last": {
+      "gp": 60,
+      "min": 12.2,
+      "pts": 6.2,
+      "reb": 3.4,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4997530",
+     "name": "Khalifa Diop",
+     "position": "C",
+     "age": 24,
+     "jersey": "18",
+     "gp": 2,
+     "min": 2,
+     "pts": 0.5,
+     "reb": 0.5,
+     "ast": 0
+    },
+    {
+     "id": "3992",
+     "name": "James Harden",
+     "position": "G",
+     "age": 37,
+     "jersey": "1",
+     "gp": 24,
+     "min": 33.7,
+     "pts": 18.9,
+     "reb": 4.6,
+     "ast": 6.5,
+     "last": {
+      "gp": 70,
+      "min": 34.8,
+      "pts": 23.6,
+      "reb": 4.8,
+      "ast": 8
+     }
+    },
+    {
+     "id": "2995706",
+     "name": "Mario Hezonja",
+     "position": "F",
+     "age": 31,
+     "jersey": "33",
+     "gp": 23,
+     "min": 17.7,
+     "pts": 7.8,
+     "reb": 5.1,
+     "ast": 1.6
+    },
+    {
+     "id": "4066757",
+     "name": "Sam Merrill",
+     "position": "G",
+     "age": 30,
+     "jersey": "5",
+     "gp": 20,
+     "min": 24,
+     "pts": 8.2,
+     "reb": 2.7,
+     "ast": 2,
+     "last": {
+      "gp": 52,
+      "min": 26.5,
+      "pts": 12.8,
+      "reb": 2.6,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "3908809",
+     "name": "Donovan Mitchell",
+     "position": "G",
+     "age": 30,
+     "jersey": "45",
+     "gp": 25,
+     "min": 33.9,
+     "pts": 25.5,
+     "reb": 4.5,
+     "ast": 5.2,
+     "last": {
+      "gp": 70,
+      "min": 33.5,
+      "pts": 27.9,
+      "reb": 4.5,
+      "ast": 5.7
+     }
+    },
+    {
+     "id": "4432158",
+     "name": "Evan Mobley",
+     "position": "C",
+     "age": 25,
+     "jersey": "4",
+     "gp": 15,
+     "min": 31.9,
+     "pts": 16.1,
+     "reb": 7.5,
+     "ast": 3.5,
+     "last": {
+      "gp": 65,
+      "min": 31.9,
+      "pts": 18.2,
+      "reb": 9,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "4702134",
+     "name": "Norchad Omier",
+     "position": "C",
+     "age": 25,
+     "jersey": "77",
+     "gp": 10,
+     "min": 13.3,
+     "pts": 3.7,
+     "reb": 5,
+     "ast": 1.2,
+     "last": {
+      "gp": 6,
+      "min": 4,
+      "pts": 2.8,
+      "reb": 1.2,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4701233",
+     "name": "Craig Porter Jr.",
+     "position": "G",
+     "age": 26,
+     "jersey": "9",
+     "gp": 16,
+     "min": 10.3,
+     "pts": 1.7,
+     "reb": 2.1,
+     "ast": 1.6,
+     "last": {
+      "gp": 64,
+      "min": 17.9,
+      "pts": 4.5,
+      "reb": 3.4,
+      "ast": 3.2
+     }
+    },
+    {
+     "id": "5023693",
+     "name": "Tyrese Proctor",
+     "position": "G",
+     "age": 22,
+     "jersey": "24",
+     "gp": 25,
+     "min": 19.2,
+     "pts": 7.4,
+     "reb": 2.6,
+     "ast": 2.1,
+     "last": {
+      "gp": 50,
+      "min": 10.9,
+      "pts": 5.4,
+      "reb": 1.3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5041951",
+     "name": "Meleek Thomas",
+     "position": "G",
+     "age": 20,
+     "jersey": "15",
+     "gp": 21,
+     "min": 22.5,
+     "pts": 12,
+     "reb": 2.6,
+     "ast": 1.8
+    },
+    {
+     "id": "5106268",
+     "name": "Nae'Qwan Tomlin",
+     "position": "F",
+     "age": 25,
+     "jersey": "35",
+     "gp": 0,
+     "last": {
+      "gp": 64,
+      "min": 15.7,
+      "pts": 5.8,
+      "reb": 2.9,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4683747",
+     "name": "Jaylon Tyson",
+     "position": "G",
+     "age": 24,
+     "jersey": "20",
+     "gp": 16,
+     "min": 23.9,
+     "pts": 7.1,
+     "reb": 3.3,
+     "ast": 2.1,
+     "last": {
+      "gp": 66,
+      "min": 26.9,
+      "pts": 13.2,
+      "reb": 5.1,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "5106261",
+     "name": "Ernest Udeh Jr.",
+     "position": "C",
+     "age": 22,
+     "jersey": "88",
+     "gp": 1,
+     "min": 1,
+     "pts": 0,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "id": "4576087",
+     "name": "Peyton Watson",
+     "position": "G",
+     "age": 24,
+     "jersey": "8",
+     "gp": 22,
+     "min": 27.5,
+     "pts": 11,
+     "reb": 4.3,
+     "ast": 2.2,
+     "last": {
+      "gp": 54,
+      "min": 29.6,
+      "pts": 14.6,
+      "reb": 4.9,
+      "ast": 2.1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dallas-mavericks",
+   "name": "Dallas Mavericks",
+   "espnId": 6,
+   "players": [
+    {
+     "id": "4593125",
+     "name": "Santi Aldama",
+     "position": "F",
+     "age": 25,
+     "jersey": "34",
+     "gp": 15,
+     "min": 14.5,
+     "pts": 6.2,
+     "reb": 3.1,
+     "ast": 0.9,
+     "last": {
+      "gp": 43,
+      "min": 27.9,
+      "pts": 14,
+      "reb": 6.7,
+      "ast": 2.9
+     }
+    },
+    {
+     "id": "5148538",
+     "name": "Tarik Biberovic",
+     "position": "F",
+     "age": 25,
+     "jersey": "13",
+     "gp": 0
+    },
+    {
+     "id": "4432582",
+     "name": "Max Christie",
+     "position": "G",
+     "age": 23,
+     "jersey": "0",
+     "gp": 21,
+     "min": 17,
+     "pts": 6.3,
+     "reb": 2.4,
+     "ast": 0.9,
+     "last": {
+      "gp": 77,
+      "min": 29.1,
+      "pts": 12.3,
+      "reb": 3.2,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4701208",
+     "name": "Moussa Cisse",
+     "position": "C",
+     "age": 24,
+     "jersey": "30",
+     "gp": 14,
+     "min": 3.3,
+     "pts": 1.1,
+     "reb": 0.6,
+     "ast": 0.1,
+     "last": {
+      "gp": 38,
+      "min": 13.9,
+      "pts": 4.5,
+      "reb": 5.7,
+      "ast": 0.2
+     }
+    },
+    {
+     "id": "4896372",
+     "name": "Walter Clayton Jr.",
+     "position": "G",
+     "age": 23,
+     "jersey": "1",
+     "gp": 23,
+     "min": 16.8,
+     "pts": 7.3,
+     "reb": 2.3,
+     "ast": 2.8,
+     "last": {
+      "gp": 69,
+      "min": 20.4,
+      "pts": 7.8,
+      "reb": 2,
+      "ast": 4
+     }
+    },
+    {
+     "id": "5279129",
+     "name": "Sergio de Larrea",
+     "position": "F",
+     "age": 21,
+     "jersey": "55",
+     "gp": 4,
+     "min": 11.5,
+     "pts": 5.3,
+     "reb": 2,
+     "ast": 1.3
+    },
+    {
+     "id": "5041939",
+     "name": "Cooper Flagg",
+     "position": "F",
+     "age": 19,
+     "jersey": "32",
+     "gp": 23,
+     "min": 34.6,
+     "pts": 25.7,
+     "reb": 6.6,
+     "ast": 7.2,
+     "last": {
+      "gp": 70,
+      "min": 33.5,
+      "pts": 21,
+      "reb": 6.7,
+      "ast": 4.5
+     }
+    },
+    {
+     "id": "4278049",
+     "name": "Daniel Gafford",
+     "position": "F",
+     "age": 28,
+     "jersey": "21",
+     "gp": 24,
+     "min": 23.7,
+     "pts": 10.3,
+     "reb": 6,
+     "ast": 2,
+     "last": {
+      "gp": 55,
+      "min": 21.7,
+      "pts": 9.5,
+      "reb": 6.9,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "5105806",
+     "name": "Jett Howard",
+     "position": "G",
+     "age": 23,
+     "jersey": "9",
+     "gp": 8,
+     "min": 3.6,
+     "pts": 1.9,
+     "reb": 0.1,
+     "ast": 0.1,
+     "last": {
+      "gp": 55,
+      "min": 12.6,
+      "pts": 5.5,
+      "reb": 1.6,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "6442",
+     "name": "Kyrie Irving",
+     "position": "G",
+     "age": 34,
+     "jersey": "11",
+     "gp": 19,
+     "min": 31.4,
+     "pts": 20.2,
+     "reb": 3.7,
+     "ast": 5
+    },
+    {
+     "id": "4873153",
+     "name": "Morez Johnson Jr.",
+     "position": "F",
+     "age": 20,
+     "jersey": "14",
+     "gp": 23,
+     "min": 18,
+     "pts": 6.4,
+     "reb": 4.7,
+     "ast": 1.5
+    },
+    {
+     "id": "5106040",
+     "name": "Tobi Lawal",
+     "position": "F",
+     "age": 23,
+     "jersey": "33",
+     "gp": 8,
+     "min": 4.5,
+     "pts": 1.4,
+     "reb": 1.1,
+     "ast": 0.4
+    },
+    {
+     "id": "4683688",
+     "name": "Dereck Lively II",
+     "position": "C",
+     "age": 22,
+     "jersey": "2",
+     "gp": 0,
+     "last": {
+      "gp": 7,
+      "min": 16.4,
+      "pts": 4.3,
+      "reb": 5.3,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4278594",
+     "name": "Naji Marshall",
+     "position": "F",
+     "age": 28,
+     "jersey": "3",
+     "gp": 21,
+     "min": 22.6,
+     "pts": 9.6,
+     "reb": 2.5,
+     "ast": 3.1,
+     "last": {
+      "gp": 74,
+      "min": 29.5,
+      "pts": 15.2,
+      "reb": 4.7,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "3138160",
+     "name": "Caleb Martin",
+     "position": "F",
+     "age": 31,
+     "jersey": "16",
+     "gp": 17,
+     "min": 21.9,
+     "pts": 6.4,
+     "reb": 3.4,
+     "ast": 2.8,
+     "last": {
+      "gp": 58,
+      "min": 14.8,
+      "pts": 3.9,
+      "reb": 2.5,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "5211175",
+     "name": "Zaccharie Risacher",
+     "position": "F",
+     "age": 21,
+     "jersey": "10",
+     "gp": 24,
+     "min": 23.8,
+     "pts": 8.8,
+     "reb": 4.5,
+     "ast": 1.1,
+     "last": {
+      "gp": 67,
+      "min": 22.4,
+      "pts": 9.6,
+      "reb": 3.8,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "4432107",
+     "name": "Marcus Sasser",
+     "position": "G",
+     "age": 26,
+     "jersey": "8",
+     "gp": 14,
+     "min": 12.9,
+     "pts": 4.4,
+     "reb": 1,
+     "ast": 1.4,
+     "last": {
+      "gp": 38,
+      "min": 12,
+      "pts": 5.2,
+      "reb": 1,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4278078",
+     "name": "P.J. Washington",
+     "position": "F",
+     "age": 28,
+     "jersey": "25",
+     "gp": 22,
+     "min": 30.5,
+     "pts": 14,
+     "reb": 6.7,
+     "ast": 1.2,
+     "last": {
+      "gp": 56,
+      "min": 31,
+      "pts": 14.2,
+      "reb": 7,
+      "ast": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "slug": "denver-nuggets",
+   "name": "Denver Nuggets",
+   "espnId": 7,
+   "players": [
+    {
+     "id": "4277848",
+     "name": "Marvin Bagley III",
+     "position": "F",
+     "age": 27,
+     "jersey": "3",
+     "gp": 24,
+     "min": 12.5,
+     "pts": 6.1,
+     "reb": 3.5,
+     "ast": 0.5,
+     "last": {
+      "gp": 60,
+      "min": 20,
+      "pts": 10.5,
+      "reb": 6.1,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4431767",
+     "name": "Christian Braun",
+     "position": "G",
+     "age": 25,
+     "jersey": "0",
+     "gp": 23,
+     "min": 33,
+     "pts": 13.2,
+     "reb": 4.5,
+     "ast": 2.6,
+     "last": {
+      "gp": 44,
+      "min": 31.8,
+      "pts": 12,
+      "reb": 4.8,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "4698719",
+     "name": "Trevon Brazile",
+     "position": "F",
+     "age": 23,
+     "jersey": "7",
+     "gp": 24,
+     "min": 17.5,
+     "pts": 5.9,
+     "reb": 4.4,
+     "ast": 0.3
+    },
+    {
+     "id": "3978",
+     "name": "DeMar DeRozan",
+     "position": "G",
+     "age": 37,
+     "jersey": "10",
+     "gp": 22,
+     "min": 21.9,
+     "pts": 10.4,
+     "reb": 2.1,
+     "ast": 2.2,
+     "last": {
+      "gp": 77,
+      "min": 31.2,
+      "pts": 18.4,
+      "reb": 2.9,
+      "ast": 4.1
+     }
+    },
+    {
+     "id": "4065813",
+     "name": "Alpha Diallo",
+     "position": "F",
+     "age": 29,
+     "jersey": "11",
+     "gp": 9,
+     "min": 6.8,
+     "pts": 1.3,
+     "reb": 0.9,
+     "ast": 0.4
+    },
+    {
+     "id": "3064290",
+     "name": "Aaron Gordon",
+     "position": "F",
+     "age": 31,
+     "jersey": "32",
+     "gp": 23,
+     "min": 28.2,
+     "pts": 10,
+     "reb": 4.9,
+     "ast": 2.4,
+     "last": {
+      "gp": 36,
+      "min": 27.9,
+      "pts": 16.2,
+      "reb": 5.8,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "4433607",
+     "name": "DaRon Holmes II",
+     "position": "F",
+     "age": 24,
+     "jersey": "14",
+     "gp": 6,
+     "min": 2.5,
+     "pts": 0.5,
+     "reb": 0.2,
+     "ast": 0.3,
+     "last": {
+      "gp": 25,
+      "min": 8.4,
+      "pts": 3.7,
+      "reb": 1.4,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4565698",
+     "name": "Bryce Hopkins",
+     "position": "F",
+     "age": 24,
+     "jersey": "13",
+     "gp": 9,
+     "min": 13.3,
+     "pts": 4.4,
+     "reb": 2,
+     "ast": 0.3
+    },
+    {
+     "id": "3138196",
+     "name": "Cameron Johnson",
+     "position": "F",
+     "age": 30,
+     "jersey": "23",
+     "gp": 21,
+     "min": 28.1,
+     "pts": 12.2,
+     "reb": 3.3,
+     "ast": 2.5,
+     "last": {
+      "gp": 54,
+      "min": 30.5,
+      "pts": 12.2,
+      "reb": 3.8,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "3112335",
+     "name": "Nikola Jokic",
+     "position": "C",
+     "age": 31,
+     "jersey": "15",
+     "gp": 24,
+     "min": 36.3,
+     "pts": 24.1,
+     "reb": 10.4,
+     "ast": 8.8,
+     "last": {
+      "gp": 65,
+      "min": 34.8,
+      "pts": 27.7,
+      "reb": 12.9,
+      "ast": 10.7
+     }
+    },
+    {
+     "id": "4592427",
+     "name": "Spencer Jones",
+     "position": "F",
+     "age": 25,
+     "jersey": "21",
+     "gp": 11,
+     "min": 17.7,
+     "pts": 3.5,
+     "reb": 2.3,
+     "ast": 0.6,
+     "last": {
+      "gp": 64,
+      "min": 22.1,
+      "pts": 5.5,
+      "reb": 3.3,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "3135046",
+     "name": "Tyus Jones",
+     "position": "G",
+     "age": 30,
+     "jersey": "5",
+     "gp": 19,
+     "min": 9.8,
+     "pts": 1.9,
+     "reb": 0.6,
+     "ast": 1.8,
+     "last": {
+      "gp": 67,
+      "min": 14.6,
+      "pts": 3,
+      "reb": 1.1,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "3936299",
+     "name": "Jamal Murray",
+     "position": "G",
+     "age": 29,
+     "jersey": "27",
+     "gp": 23,
+     "min": 36.1,
+     "pts": 25.6,
+     "reb": 4.3,
+     "ast": 5.1,
+     "last": {
+      "gp": 75,
+      "min": 35.4,
+      "pts": 25.4,
+      "reb": 4.4,
+      "ast": 7.1
+     }
+    },
+    {
+     "id": "4433629",
+     "name": "Ryan Nembhard",
+     "position": "G",
+     "age": 23,
+     "jersey": "9",
+     "gp": 11,
+     "min": 12.7,
+     "pts": 4.3,
+     "reb": 1,
+     "ast": 2.5,
+     "last": {
+      "gp": 60,
+      "min": 19.5,
+      "pts": 6.6,
+      "reb": 2.2,
+      "ast": 5.3
+     }
+    },
+    {
+     "id": "4431690",
+     "name": "Zeke Nnaji",
+     "position": "F",
+     "age": 25,
+     "jersey": "22",
+     "gp": 7,
+     "min": 3.6,
+     "pts": 2.1,
+     "reb": 0.4,
+     "ast": 0.1,
+     "last": {
+      "gp": 52,
+      "min": 12,
+      "pts": 3.7,
+      "reb": 2.6,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4432181",
+     "name": "Julian Strawther",
+     "position": "G",
+     "age": 24,
+     "jersey": "1",
+     "gp": 8,
+     "min": 18,
+     "pts": 11,
+     "reb": 3.3,
+     "ast": 2.3,
+     "last": {
+      "gp": 57,
+      "min": 15.1,
+      "pts": 7.2,
+      "reb": 2,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "5105592",
+     "name": "Cam Whitmore",
+     "position": "F",
+     "age": 22,
+     "jersey": "00",
+     "gp": 3,
+     "min": 8,
+     "pts": 6,
+     "reb": 1.3,
+     "ast": 0.3,
+     "last": {
+      "gp": 21,
+      "min": 16.9,
+      "pts": 9.2,
+      "reb": 2.8,
+      "ast": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "slug": "detroit-pistons",
+   "name": "Detroit Pistons",
+   "espnId": 8,
+   "players": [
+    {
+     "id": "3908845",
+     "name": "John Collins",
+     "position": "F",
+     "age": 29,
+     "jersey": "20",
+     "gp": 25,
+     "min": 25.6,
+     "pts": 12.2,
+     "reb": 5.2,
+     "ast": 0.8,
+     "last": {
+      "gp": 69,
+      "min": 27.1,
+      "pts": 13.6,
+      "reb": 5.3,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4432166",
+     "name": "Cade Cunningham",
+     "position": "G",
+     "age": 25,
+     "jersey": "2",
+     "gp": 15,
+     "min": 34.8,
+     "pts": 24.2,
+     "reb": 5.1,
+     "ast": 8.3,
+     "last": {
+      "gp": 64,
+      "min": 33.9,
+      "pts": 23.9,
+      "reb": 5.5,
+      "ast": 9.9
+     }
+    },
+    {
+     "id": "4433621",
+     "name": "Jalen Duren",
+     "position": "C",
+     "age": 23,
+     "jersey": "0",
+     "gp": 2,
+     "min": 19,
+     "pts": 13,
+     "reb": 7.5,
+     "ast": 2,
+     "last": {
+      "gp": 70,
+      "min": 28.2,
+      "pts": 19.5,
+      "reb": 10.5,
+      "ast": 2
+     }
+    },
+    {
+     "id": "2596112",
+     "name": "Javonte Green",
+     "position": "G",
+     "age": 33,
+     "jersey": "31",
+     "gp": 22,
+     "min": 18.4,
+     "pts": 7,
+     "reb": 2.9,
+     "ast": 0.4,
+     "last": {
+      "gp": 82,
+      "min": 17.6,
+      "pts": 6.9,
+      "reb": 2.8,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "4397449",
+     "name": "Elijah Harkless",
+     "position": "G",
+     "age": 26,
+     "jersey": "94",
+     "gp": 11,
+     "min": 10.6,
+     "pts": 3.5,
+     "reb": 1.4,
+     "ast": 2.7,
+     "last": {
+      "gp": 26,
+      "min": 21,
+      "pts": 6.8,
+      "reb": 2,
+      "ast": 2.9
+     }
+    },
+    {
+     "id": "4683771",
+     "name": "Ronald Holland II",
+     "position": "F",
+     "age": 21,
+     "jersey": "5",
+     "gp": 22,
+     "min": 16.4,
+     "pts": 6.1,
+     "reb": 3.6,
+     "ast": 1.7,
+     "last": {
+      "gp": 78,
+      "min": 19.9,
+      "pts": 8.2,
+      "reb": 4,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "4066372",
+     "name": "Kevin Huerter",
+     "position": "G",
+     "age": 28,
+     "jersey": "27",
+     "gp": 24,
+     "min": 26.9,
+     "pts": 9.8,
+     "reb": 3.1,
+     "ast": 3,
+     "last": {
+      "gp": 69,
+      "min": 22.4,
+      "pts": 10,
+      "reb": 3.5,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "5107199",
+     "name": "Daniss Jenkins",
+     "position": "G",
+     "age": 25,
+     "jersey": "24",
+     "gp": 25,
+     "min": 31.5,
+     "pts": 15,
+     "reb": 3.4,
+     "ast": 4.4,
+     "last": {
+      "gp": 72,
+      "min": 20.2,
+      "pts": 9.3,
+      "reb": 2.3,
+      "ast": 3.9
+     }
+    },
+    {
+     "id": "4395702",
+     "name": "Isaiah Joe",
+     "position": "G",
+     "age": 27,
+     "jersey": "17",
+     "gp": 15,
+     "min": 25.9,
+     "pts": 14.2,
+     "reb": 2.5,
+     "ast": 3,
+     "last": {
+      "gp": 71,
+      "min": 21.2,
+      "pts": 11.1,
+      "reb": 2.5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "5107818",
+     "name": "Isaac Jones",
+     "position": "C",
+     "age": 26,
+     "jersey": "13",
+     "gp": 8,
+     "min": 2.6,
+     "pts": 0.8,
+     "reb": 0.9,
+     "ast": 0.1,
+     "last": {
+      "gp": 7,
+      "min": 5.1,
+      "pts": 1.3,
+      "reb": 0.7,
+      "ast": 0.1
+     }
+    },
+    {
+     "id": "4700852",
+     "name": "Chaz Lanier",
+     "position": "G",
+     "age": 24,
+     "jersey": "8",
+     "gp": 14,
+     "min": 8.2,
+     "pts": 3.3,
+     "reb": 0.6,
+     "ast": 0.2,
+     "last": {
+      "gp": 34,
+      "min": 7.7,
+      "pts": 2.4,
+      "reb": 0.7,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "5258459",
+     "name": "Ebuka Okorie",
+     "position": "G",
+     "age": 19,
+     "jersey": "23",
+     "gp": 8,
+     "min": 8.8,
+     "pts": 4.9,
+     "reb": 0.5,
+     "ast": 0.8
+    },
+    {
+     "id": "5037878",
+     "name": "Ugonna Onyenso",
+     "position": "C",
+     "age": 22,
+     "jersey": "34",
+     "gp": 0
+    },
+    {
+     "id": "2990962",
+     "name": "Taurean Prince",
+     "position": "F",
+     "age": 32,
+     "jersey": "12",
+     "gp": 3,
+     "min": 7.3,
+     "pts": 2,
+     "reb": 0.7,
+     "ast": 0.3,
+     "last": {
+      "gp": 26,
+      "min": 23.5,
+      "pts": 9.2,
+      "reb": 3.1,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4278562",
+     "name": "Paul Reed",
+     "position": "F",
+     "age": 27,
+     "jersey": "7",
+     "gp": 21,
+     "min": 25.2,
+     "pts": 11.3,
+     "reb": 6.9,
+     "ast": 2.1,
+     "last": {
+      "gp": 65,
+      "min": 13.9,
+      "pts": 7.8,
+      "reb": 4.5,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "3157465",
+     "name": "Duncan Robinson",
+     "position": "F",
+     "age": 32,
+     "jersey": "55",
+     "gp": 18,
+     "min": 29.9,
+     "pts": 15.6,
+     "reb": 1.9,
+     "ast": 2.1,
+     "last": {
+      "gp": 77,
+      "min": 27.4,
+      "pts": 12.2,
+      "reb": 2.7,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "4397882",
+     "name": "Tolu Smith",
+     "position": "F",
+     "age": 26,
+     "jersey": "35",
+     "gp": 15,
+     "min": 8.7,
+     "pts": 2.9,
+     "reb": 3.5,
+     "ast": 0.6,
+     "last": {
+      "gp": 15,
+      "min": 9.1,
+      "pts": 3.7,
+      "reb": 3.3,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4684742",
+     "name": "Ausar Thompson",
+     "position": "G",
+     "age": 23,
+     "jersey": "9",
+     "gp": 24,
+     "min": 30,
+     "pts": 11.1,
+     "reb": 8.3,
+     "ast": 5.6,
+     "last": {
+      "gp": 73,
+      "min": 26,
+      "pts": 9.9,
+      "reb": 5.7,
+      "ast": 3.1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "golden-state-warriors",
+   "name": "Golden State Warriors",
+   "espnId": 9,
+   "players": [
+    {
+     "id": "4397886",
+     "name": "Charles Bassey",
+     "position": "C",
+     "age": 26,
+     "jersey": "28",
+     "gp": 23,
+     "min": 17.4,
+     "pts": 9.6,
+     "reb": 6.6,
+     "ast": 1,
+     "last": {
+      "gp": 13,
+      "min": 11.8,
+      "pts": 5.8,
+      "reb": 4.4,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "6430",
+     "name": "Jimmy Butler III",
+     "position": "F",
+     "age": 37,
+     "jersey": "10",
+     "gp": 0,
+     "last": {
+      "gp": 38,
+      "min": 31.1,
+      "pts": 20,
+      "reb": 5.6,
+      "ast": 4.9
+     }
+    },
+    {
+     "id": "4433149",
+     "name": "LJ Cryer",
+     "position": "G",
+     "age": 25,
+     "jersey": "18",
+     "gp": 16,
+     "min": 10.2,
+     "pts": 6.1,
+     "reb": 0.4,
+     "ast": 1.6,
+     "last": {
+      "gp": 18,
+      "min": 16.2,
+      "pts": 8.2,
+      "reb": 1.6,
+      "ast": 1
+     }
+    },
+    {
+     "id": "3975",
+     "name": "Stephen Curry",
+     "position": "G",
+     "age": 38,
+     "jersey": "30",
+     "gp": 14,
+     "min": 27.4,
+     "pts": 29.4,
+     "reb": 3.4,
+     "ast": 3.8,
+     "last": {
+      "gp": 43,
+      "min": 30.9,
+      "pts": 26.6,
+      "reb": 3.6,
+      "ast": 4.7
+     }
+    },
+    {
+     "id": "6589",
+     "name": "Draymond Green",
+     "position": "F",
+     "age": 36,
+     "jersey": "23",
+     "gp": 20,
+     "min": 26,
+     "pts": 4.4,
+     "reb": 4.8,
+     "ast": 6,
+     "last": {
+      "gp": 68,
+      "min": 27.5,
+      "pts": 8.4,
+      "reb": 5.5,
+      "ast": 5.5
+     }
+    },
+    {
+     "id": "3213",
+     "name": "Al Horford",
+     "position": "C",
+     "age": 40,
+     "jersey": "20",
+     "gp": 22,
+     "min": 16.3,
+     "pts": 4,
+     "reb": 3.8,
+     "ast": 1.9,
+     "last": {
+      "gp": 45,
+      "min": 21.5,
+      "pts": 8.3,
+      "reb": 4.9,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4703396",
+     "name": "Graham Ike",
+     "position": "F",
+     "age": 24,
+     "jersey": "45",
+     "gp": 15,
+     "min": 8.5,
+     "pts": 3.9,
+     "reb": 2.1,
+     "ast": 0.9
+    },
+    {
+     "id": "5175737",
+     "name": "Yaxel Lendeborg",
+     "position": "F",
+     "age": 24,
+     "jersey": "1",
+     "gp": 25,
+     "min": 32.1,
+     "pts": 19.2,
+     "reb": 7.6,
+     "ast": 4
+    },
+    {
+     "id": "4897449",
+     "name": "Malevy Leons",
+     "position": "F",
+     "age": 27,
+     "jersey": "33",
+     "gp": 13,
+     "min": 5.3,
+     "pts": 0.8,
+     "reb": 1.2,
+     "ast": 0.2,
+     "last": {
+      "gp": 25,
+      "min": 11,
+      "pts": 3.3,
+      "reb": 2.1,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4066436",
+     "name": "De'Anthony Melton",
+     "position": "G",
+     "age": 28,
+     "jersey": "8",
+     "gp": 24,
+     "min": 23.3,
+     "pts": 10,
+     "reb": 3.8,
+     "ast": 3.2,
+     "last": {
+      "gp": 49,
+      "min": 23,
+      "pts": 12.3,
+      "reb": 3.2,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4432171",
+     "name": "Moses Moody",
+     "position": "G",
+     "age": 24,
+     "jersey": "4",
+     "gp": 0,
+     "last": {
+      "gp": 60,
+      "min": 25.7,
+      "pts": 12.1,
+      "reb": 3.3,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "2990969",
+     "name": "Georges Niang",
+     "position": "F",
+     "age": 33,
+     "jersey": "32",
+     "gp": 25,
+     "min": 18.4,
+     "pts": 6.6,
+     "reb": 2.6,
+     "ast": 1.3
+    },
+    {
+     "id": "3134903",
+     "name": "Gary Payton II",
+     "position": "G",
+     "age": 34,
+     "jersey": "0",
+     "gp": 22,
+     "min": 13.8,
+     "pts": 4.5,
+     "reb": 2,
+     "ast": 0.8,
+     "last": {
+      "gp": 73,
+      "min": 15.6,
+      "pts": 7.5,
+      "reb": 3.6,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4709138",
+     "name": "Brandin Podziemski",
+     "position": "G",
+     "age": 23,
+     "jersey": "2",
+     "gp": 23,
+     "min": 33,
+     "pts": 16.3,
+     "reb": 4.9,
+     "ast": 3.9,
+     "last": {
+      "gp": 82,
+      "min": 28.5,
+      "pts": 13.8,
+      "reb": 5.1,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "3102531",
+     "name": "Kristaps Porzingis",
+     "position": "C",
+     "age": 31,
+     "jersey": "7",
+     "gp": 0,
+     "last": {
+      "gp": 32,
+      "min": 24,
+      "pts": 16.7,
+      "reb": 5.2,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4897262",
+     "name": "Will Richard",
+     "position": "G",
+     "age": 23,
+     "jersey": "3",
+     "gp": 22,
+     "min": 18.3,
+     "pts": 5.7,
+     "reb": 2.3,
+     "ast": 1.2,
+     "last": {
+      "gp": 69,
+      "min": 20,
+      "pts": 6.4,
+      "reb": 2.5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4997536",
+     "name": "Gui Santos",
+     "position": "F",
+     "age": 24,
+     "jersey": "15",
+     "gp": 22,
+     "min": 19.8,
+     "pts": 8,
+     "reb": 3.7,
+     "ast": 2,
+     "last": {
+      "gp": 68,
+      "min": 20.5,
+      "pts": 9.2,
+      "reb": 3.9,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "4397040",
+     "name": "Brandon Williams",
+     "position": "G",
+     "age": 27,
+     "jersey": "12",
+     "gp": 18,
+     "min": 15.6,
+     "pts": 10.9,
+     "reb": 2.1,
+     "ast": 2.1,
+     "last": {
+      "gp": 66,
+      "min": 22.2,
+      "pts": 13,
+      "reb": 2.9,
+      "ast": 3.9
+     }
+    }
+   ]
+  },
+  {
+   "slug": "houston-rockets",
+   "name": "Houston Rockets",
+   "espnId": 10,
+   "players": [
+    {
+     "id": "2991235",
+     "name": "Steven Adams",
+     "position": "C",
+     "age": 33,
+     "jersey": "12",
+     "gp": 10,
+     "min": 13.8,
+     "pts": 4.2,
+     "reb": 5.3,
+     "ast": 1,
+     "last": {
+      "gp": 32,
+      "min": 22.8,
+      "pts": 5.8,
+      "reb": 8.6,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "3037789",
+     "name": "Bogdan Bogdanovic",
+     "position": "G",
+     "age": 34,
+     "jersey": "31",
+     "gp": 23,
+     "min": 12,
+     "pts": 4.9,
+     "reb": 1.3,
+     "ast": 1.1,
+     "last": {
+      "gp": 23,
+      "min": 19.7,
+      "pts": 7.4,
+      "reb": 2.6,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "3102529",
+     "name": "Clint Capela",
+     "position": "C",
+     "age": 32,
+     "jersey": "30",
+     "gp": 10,
+     "min": 11,
+     "pts": 2.3,
+     "reb": 3.8,
+     "ast": 1.3,
+     "last": {
+      "gp": 75,
+      "min": 12.3,
+      "pts": 3.8,
+      "reb": 4.6,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "4683860",
+     "name": "Quadir Copeland",
+     "position": "G",
+     "age": 23,
+     "jersey": "25",
+     "gp": 0
+    },
+    {
+     "id": "4592857",
+     "name": "Isaiah Crawford",
+     "position": "F",
+     "age": 25,
+     "jersey": "27",
+     "gp": 16,
+     "min": 4.9,
+     "pts": 1.9,
+     "reb": 0.9,
+     "ast": 0.3,
+     "last": {
+      "gp": 14,
+      "min": 6.6,
+      "pts": 2,
+      "reb": 1.1,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "3202",
+     "name": "Kevin Durant",
+     "position": "F",
+     "age": 38,
+     "jersey": "7",
+     "gp": 26,
+     "min": 33.5,
+     "pts": 21.7,
+     "reb": 5.2,
+     "ast": 4,
+     "last": {
+      "gp": 78,
+      "min": 36.4,
+      "pts": 26,
+      "reb": 5.5,
+      "ast": 4.8
+     }
+    },
+    {
+     "id": "4433192",
+     "name": "Tari Eason",
+     "position": "F",
+     "age": 25,
+     "jersey": "17",
+     "gp": 26,
+     "min": 24,
+     "pts": 10.3,
+     "reb": 5.8,
+     "ast": 1.6,
+     "last": {
+      "gp": 60,
+      "min": 25.8,
+      "pts": 10.5,
+      "reb": 6.3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5105553",
+     "name": "Julian Phillips",
+     "position": "F",
+     "age": 23,
+     "jersey": "3",
+     "gp": 0,
+     "last": {
+      "gp": 48,
+      "min": 8.9,
+      "pts": 2.9,
+      "reb": 1,
+      "ast": 0.2
+     }
+    },
+    {
+     "id": "4871144",
+     "name": "Alperen Sengun",
+     "position": "C",
+     "age": 24,
+     "jersey": "28",
+     "gp": 23,
+     "min": 33.3,
+     "pts": 22.4,
+     "reb": 9,
+     "ast": 7.5,
+     "last": {
+      "gp": 72,
+      "min": 33.3,
+      "pts": 20.4,
+      "reb": 8.9,
+      "ast": 6.2
+     }
+    },
+    {
+     "id": "4711272",
+     "name": "Reed Sheppard",
+     "position": "G",
+     "age": 22,
+     "jersey": "15",
+     "gp": 23,
+     "min": 19.3,
+     "pts": 8.9,
+     "reb": 1.7,
+     "ast": 2.4,
+     "last": {
+      "gp": 82,
+      "min": 26.2,
+      "pts": 13.5,
+      "reb": 2.9,
+      "ast": 3.4
+     }
+    },
+    {
+     "id": "2990992",
+     "name": "Marcus Smart",
+     "position": "G",
+     "age": 32,
+     "jersey": "36",
+     "gp": 20,
+     "min": 22.6,
+     "pts": 6.7,
+     "reb": 2.7,
+     "ast": 2.9,
+     "last": {
+      "gp": 62,
+      "min": 28.5,
+      "pts": 9.3,
+      "reb": 2.8,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4432639",
+     "name": "Jabari Smith Jr.",
+     "position": "F",
+     "age": 23,
+     "jersey": "10",
+     "gp": 26,
+     "min": 32.7,
+     "pts": 15.5,
+     "reb": 6.3,
+     "ast": 2,
+     "last": {
+      "gp": 77,
+      "min": 35.1,
+      "pts": 15.8,
+      "reb": 6.9,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "3136777",
+     "name": "Jae'Sean Tate",
+     "position": "F",
+     "age": 31,
+     "jersey": "8",
+     "gp": 13,
+     "min": 3.5,
+     "pts": 0.7,
+     "reb": 0.8,
+     "ast": 0.3,
+     "last": {
+      "gp": 46,
+      "min": 8.8,
+      "pts": 2.8,
+      "reb": 1.6,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "4684740",
+     "name": "Amen Thompson",
+     "position": "G",
+     "age": 23,
+     "jersey": "1",
+     "gp": 25,
+     "min": 33.1,
+     "pts": 17.4,
+     "reb": 7.2,
+     "ast": 3.2,
+     "last": {
+      "gp": 79,
+      "min": 37.4,
+      "pts": 18.3,
+      "reb": 7.8,
+      "ast": 5.3
+     }
+    },
+    {
+     "id": "5105837",
+     "name": "Bruce Thornton",
+     "position": "G",
+     "age": 23,
+     "jersey": "2",
+     "gp": 14,
+     "min": 3.5,
+     "pts": 1.9,
+     "reb": 0.1,
+     "ast": 0
+    },
+    {
+     "id": "4432827",
+     "name": "Oscar Tshiebwe",
+     "position": "C",
+     "age": 27,
+     "jersey": "9",
+     "gp": 12,
+     "min": 7.2,
+     "pts": 2.6,
+     "reb": 3,
+     "ast": 0.8,
+     "last": {
+      "gp": 27,
+      "min": 16.6,
+      "pts": 7.8,
+      "reb": 6.6,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "2991230",
+     "name": "Fred VanVleet",
+     "position": "G",
+     "age": 32,
+     "jersey": "5",
+     "gp": 21,
+     "min": 29.8,
+     "pts": 12.5,
+     "reb": 2.6,
+     "ast": 5.9
+    }
+   ]
+  },
+  {
+   "slug": "indiana-pacers",
+   "name": "Indiana Pacers",
+   "espnId": 11,
+   "players": [
+    {
+     "id": "4431752",
+     "name": "Kobe Brown",
+     "position": "G",
+     "age": 26,
+     "jersey": "24",
+     "gp": 9,
+     "min": 10.4,
+     "pts": 3.6,
+     "reb": 1.6,
+     "ast": 0.8,
+     "last": {
+      "gp": 61,
+      "min": 15.8,
+      "pts": 5.8,
+      "reb": 3,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "5157066",
+     "name": "Johnny Furphy",
+     "position": "G",
+     "age": 22,
+     "jersey": "12",
+     "gp": 0,
+     "last": {
+      "gp": 35,
+      "min": 18.4,
+      "pts": 5.1,
+      "reb": 4.4,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "4396993",
+     "name": "Tyrese Haliburton",
+     "position": "G",
+     "age": 26,
+     "jersey": "0",
+     "gp": 7,
+     "min": 27.9,
+     "pts": 20.9,
+     "reb": 3.6,
+     "ast": 8
+    },
+    {
+     "id": "4065731",
+     "name": "Jay Huff",
+     "position": "C",
+     "age": 29,
+     "jersey": "32",
+     "gp": 20,
+     "min": 14.2,
+     "pts": 7,
+     "reb": 2.7,
+     "ast": 0.7,
+     "last": {
+      "gp": 82,
+      "min": 21,
+      "pts": 9.5,
+      "reb": 4,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4592829",
+     "name": "Quenton Jackson",
+     "position": "G",
+     "age": 28,
+     "jersey": "29",
+     "gp": 21,
+     "min": 21,
+     "pts": 9.1,
+     "reb": 3.2,
+     "ast": 2.6,
+     "last": {
+      "gp": 49,
+      "min": 18.3,
+      "pts": 9.1,
+      "reb": 2.3,
+      "ast": 2.9
+     }
+    },
+    {
+     "id": "2530530",
+     "name": "T.J. McConnell",
+     "position": "G",
+     "age": 34,
+     "jersey": "9",
+     "gp": 12,
+     "min": 14.8,
+     "pts": 7.3,
+     "reb": 2.1,
+     "ast": 4.2,
+     "last": {
+      "gp": 56,
+      "min": 17.2,
+      "pts": 9.4,
+      "reb": 2.2,
+      "ast": 5.1
+     }
+    },
+    {
+     "id": "2580365",
+     "name": "Larry Nance Jr.",
+     "position": "F",
+     "age": 33,
+     "jersey": "22",
+     "gp": 23,
+     "min": 12.5,
+     "pts": 4.4,
+     "reb": 2.5,
+     "ast": 0.6,
+     "last": {
+      "gp": 35,
+      "min": 12.8,
+      "pts": 3.7,
+      "reb": 2.7,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4395712",
+     "name": "Andrew Nembhard",
+     "position": "G",
+     "age": 26,
+     "jersey": "2",
+     "gp": 21,
+     "min": 32.5,
+     "pts": 13.5,
+     "reb": 2.4,
+     "ast": 7.4,
+     "last": {
+      "gp": 57,
+      "min": 31.3,
+      "pts": 16.9,
+      "reb": 2.8,
+      "ast": 7.7
+     }
+    },
+    {
+     "id": "4396909",
+     "name": "Aaron Nesmith",
+     "position": "G",
+     "age": 27,
+     "jersey": "23",
+     "gp": 22,
+     "min": 28.8,
+     "pts": 12.1,
+     "reb": 3.7,
+     "ast": 2.4,
+     "last": {
+      "gp": 45,
+      "min": 29.7,
+      "pts": 13.8,
+      "reb": 4.2,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "3133603",
+     "name": "Kelly Oubre Jr.",
+     "position": "G",
+     "age": 31,
+     "jersey": "10",
+     "gp": 23,
+     "min": 26,
+     "pts": 12.7,
+     "reb": 3.7,
+     "ast": 1.1,
+     "last": {
+      "gp": 50,
+      "min": 31.5,
+      "pts": 14.1,
+      "reb": 5,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4433076",
+     "name": "Ben Sheppard",
+     "position": "G",
+     "age": 25,
+     "jersey": "26",
+     "gp": 1,
+     "min": 12,
+     "pts": 3,
+     "reb": 1,
+     "ast": 0,
+     "last": {
+      "gp": 65,
+      "min": 21.4,
+      "pts": 7.1,
+      "reb": 3,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "3149673",
+     "name": "Pascal Siakam",
+     "position": "F",
+     "age": 32,
+     "jersey": "43",
+     "gp": 24,
+     "min": 31.5,
+     "pts": 22.4,
+     "reb": 5.6,
+     "ast": 3.5,
+     "last": {
+      "gp": 62,
+      "min": 33.2,
+      "pts": 24,
+      "reb": 6.6,
+      "ast": 3.8
+     }
+    },
+    {
+     "id": "4398207",
+     "name": "Jalen Slawson",
+     "position": "F",
+     "age": 27,
+     "jersey": "18",
+     "gp": 22,
+     "min": 13.9,
+     "pts": 4.5,
+     "reb": 3.3,
+     "ast": 1.3,
+     "last": {
+      "gp": 13,
+      "min": 23.9,
+      "pts": 7.3,
+      "reb": 4.4,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "5105854",
+     "name": "Braden Smith",
+     "position": "G",
+     "age": 23,
+     "jersey": "3",
+     "gp": 16,
+     "min": 14.8,
+     "pts": 4.2,
+     "reb": 1.5,
+     "ast": 3.1
+    },
+    {
+     "id": "4278355",
+     "name": "Obi Toppin",
+     "position": "F",
+     "age": 28,
+     "jersey": "1",
+     "gp": 22,
+     "min": 20.1,
+     "pts": 11,
+     "reb": 4,
+     "ast": 1.5,
+     "last": {
+      "gp": 24,
+      "min": 17.7,
+      "pts": 11.6,
+      "reb": 4.4,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "5106060",
+     "name": "Jarace Walker",
+     "position": "F",
+     "age": 23,
+     "jersey": "5",
+     "gp": 20,
+     "min": 17,
+     "pts": 5.4,
+     "reb": 4.5,
+     "ast": 1.7,
+     "last": {
+      "gp": 76,
+      "min": 25.7,
+      "pts": 11.6,
+      "reb": 5.1,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4017837",
+     "name": "Ivica Zubac",
+     "position": "C",
+     "age": 29,
+     "jersey": "40",
+     "gp": 20,
+     "min": 25.8,
+     "pts": 11.9,
+     "reb": 10.3,
+     "ast": 2,
+     "last": {
+      "gp": 48,
+      "min": 30.1,
+      "pts": 14.1,
+      "reb": 10.6,
+      "ast": 2.2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "la-clippers",
+   "name": "LA Clippers",
+   "espnId": 12,
+   "players": [
+    {
+     "id": "6580",
+     "name": "Bradley Beal",
+     "position": "G",
+     "age": 33,
+     "jersey": "3",
+     "gp": 0,
+     "last": {
+      "gp": 6,
+      "min": 20.2,
+      "pts": 8.2,
+      "reb": 0.8,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4845363",
+     "name": "Cam Christie",
+     "position": "G",
+     "age": 21,
+     "jersey": "24",
+     "gp": 9,
+     "min": 4.8,
+     "pts": 1.4,
+     "reb": 0.3,
+     "ast": 0.2,
+     "last": {
+      "gp": 55,
+      "min": 8.7,
+      "pts": 2.8,
+      "reb": 1.4,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "5106258",
+     "name": "Gradey Dick",
+     "position": "G",
+     "age": 23,
+     "jersey": "9",
+     "gp": 17,
+     "min": 14.8,
+     "pts": 6.5,
+     "reb": 2.7,
+     "ast": 0.7,
+     "last": {
+      "gp": 76,
+      "min": 14,
+      "pts": 6,
+      "reb": 1.9,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "2991139",
+     "name": "Kris Dunn",
+     "position": "G",
+     "age": 32,
+     "jersey": "8",
+     "gp": 24,
+     "min": 24,
+     "pts": 6.4,
+     "reb": 3.9,
+     "ast": 3.7,
+     "last": {
+      "gp": 82,
+      "min": 27.2,
+      "pts": 7.3,
+      "reb": 3.3,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "4396907",
+     "name": "Darius Garland",
+     "position": "G",
+     "age": 26,
+     "jersey": "10",
+     "gp": 24,
+     "min": 32.6,
+     "pts": 20.1,
+     "reb": 2.1,
+     "ast": 6.8,
+     "last": {
+      "gp": 45,
+      "min": 29.9,
+      "pts": 18.8,
+      "reb": 2.4,
+      "ast": 6.7
+     }
+    },
+    {
+     "id": "4066648",
+     "name": "Rui Hachimura",
+     "position": "F",
+     "age": 28,
+     "jersey": "28",
+     "gp": 21,
+     "min": 30.2,
+     "pts": 14.4,
+     "reb": 6.3,
+     "ast": 1.7,
+     "last": {
+      "gp": 68,
+      "min": 28.3,
+      "pts": 11.5,
+      "reb": 3.3,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "3913176",
+     "name": "Brandon Ingram",
+     "position": "F",
+     "age": 29,
+     "jersey": "7",
+     "gp": 8,
+     "min": 32.8,
+     "pts": 18.8,
+     "reb": 5.5,
+     "ast": 5.3,
+     "last": {
+      "gp": 77,
+      "min": 33.8,
+      "pts": 21.5,
+      "reb": 5.6,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4432170",
+     "name": "Isaiah Jackson",
+     "position": "F",
+     "age": 24,
+     "jersey": "23",
+     "gp": 23,
+     "min": 17,
+     "pts": 7.8,
+     "reb": 4.7,
+     "ast": 1.5,
+     "last": {
+      "gp": 55,
+      "min": 16.5,
+      "pts": 6.7,
+      "reb": 5.3,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "3936099",
+     "name": "Derrick Jones Jr.",
+     "position": "F",
+     "age": 29,
+     "jersey": "5",
+     "gp": 23,
+     "min": 28.1,
+     "pts": 11,
+     "reb": 4.5,
+     "ast": 1.2,
+     "last": {
+      "gp": 50,
+      "min": 27,
+      "pts": 10.1,
+      "reb": 3.5,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "3448",
+     "name": "Brook Lopez",
+     "position": "C",
+     "age": 38,
+     "jersey": "11",
+     "gp": 24,
+     "min": 24.3,
+     "pts": 13.2,
+     "reb": 5.2,
+     "ast": 1.8,
+     "last": {
+      "gp": 75,
+      "min": 21.8,
+      "pts": 8.5,
+      "reb": 3.6,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "5105832",
+     "name": "Nick Martinelli",
+     "position": "F",
+     "age": 22,
+     "jersey": "12",
+     "gp": 6,
+     "min": 4.3,
+     "pts": 2.8,
+     "reb": 1.3,
+     "ast": 0.3
+    },
+    {
+     "id": "5075626",
+     "name": "Baba Miller",
+     "position": "F",
+     "age": 22,
+     "jersey": "18",
+     "gp": 19,
+     "min": 8.3,
+     "pts": 4,
+     "reb": 1.8,
+     "ast": 0.7
+    },
+    {
+     "id": "4396818",
+     "name": "Jordan Miller",
+     "position": "G",
+     "age": 26,
+     "jersey": "22",
+     "gp": 0,
+     "last": {
+      "gp": 60,
+      "min": 22.1,
+      "pts": 10,
+      "reb": 3,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "5108024",
+     "name": "Yanic Konan Niederhauser",
+     "position": "C",
+     "age": 23,
+     "jersey": "14",
+     "gp": 5,
+     "min": 12.4,
+     "pts": 3.2,
+     "reb": 2.8,
+     "ast": 0.4,
+     "last": {
+      "gp": 41,
+      "min": 10.3,
+      "pts": 4.3,
+      "reb": 2.9,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4398390",
+     "name": "Jalen Pickett",
+     "position": "G",
+     "age": 27,
+     "jersey": "21",
+     "gp": 6,
+     "min": 4.5,
+     "pts": 1.7,
+     "reb": 0.7,
+     "ast": 0.8,
+     "last": {
+      "gp": 50,
+      "min": 16.1,
+      "pts": 5.2,
+      "reb": 2.3,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "4702352",
+     "name": "Kobe Sanders",
+     "position": "G",
+     "age": 24,
+     "jersey": "4",
+     "gp": 23,
+     "min": 18.2,
+     "pts": 6.3,
+     "reb": 2.3,
+     "ast": 1.7,
+     "last": {
+      "gp": 68,
+      "min": 19.9,
+      "pts": 7.3,
+      "reb": 2.3,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4065778",
+     "name": "Max Strus",
+     "position": "G",
+     "age": 30,
+     "jersey": "31",
+     "gp": 18,
+     "min": 24.3,
+     "pts": 7.5,
+     "reb": 4.2,
+     "ast": 3,
+     "last": {
+      "gp": 12,
+      "min": 24,
+      "pts": 11.2,
+      "reb": 5.4,
+      "ast": 2
+     }
+    },
+    {
+     "id": "5254165",
+     "name": "Keaton Wagler",
+     "position": "G",
+     "age": 19,
+     "jersey": "1",
+     "gp": 24,
+     "min": 20.7,
+     "pts": 11,
+     "reb": 3.3,
+     "ast": 2.5
+    },
+    {
+     "id": "4683935",
+     "name": "Blake Wesley",
+     "position": "G",
+     "age": 23,
+     "jersey": "20",
+     "gp": 2,
+     "min": 4.5,
+     "pts": 1,
+     "reb": 2,
+     "ast": 0,
+     "last": {
+      "gp": 31,
+      "min": 11.6,
+      "pts": 4.8,
+      "reb": 1.3,
+      "ast": 2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "los-angeles-lakers",
+   "name": "Los Angeles Lakers",
+   "espnId": 13,
+   "players": [
+    {
+     "id": "5113969",
+     "name": "Cameron Carr",
+     "position": "G",
+     "age": 22,
+     "jersey": "43",
+     "gp": 8,
+     "min": 6,
+     "pts": 2.6,
+     "reb": 0.8,
+     "ast": 0.1
+    },
+    {
+     "id": "5105817",
+     "name": "Carson Cooper",
+     "position": "C",
+     "age": 22,
+     "jersey": null,
+     "gp": 4,
+     "min": 9,
+     "pts": 2.5,
+     "reb": 2.8,
+     "ast": 1.8
+    },
+    {
+     "id": "3945274",
+     "name": "Luka Doncic",
+     "position": "G",
+     "age": 27,
+     "jersey": "77",
+     "gp": 21,
+     "min": 36.5,
+     "pts": 35.9,
+     "reb": 6.8,
+     "ast": 7.9,
+     "last": {
+      "gp": 64,
+      "min": 35.8,
+      "pts": 33.5,
+      "reb": 7.7,
+      "ast": 8.3
+     }
+    },
+    {
+     "id": "4397014",
+     "name": "Quentin Grimes",
+     "position": "G",
+     "age": 26,
+     "jersey": "5",
+     "gp": 23,
+     "min": 29.1,
+     "pts": 12.7,
+     "reb": 3,
+     "ast": 3,
+     "last": {
+      "gp": 75,
+      "min": 29.4,
+      "pts": 13.4,
+      "reb": 3.6,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4868423",
+     "name": "Jaden Hardy",
+     "position": "G",
+     "age": 24,
+     "jersey": "7",
+     "gp": 8,
+     "min": 3.4,
+     "pts": 1.4,
+     "reb": 0.5,
+     "ast": 0.5,
+     "last": {
+      "gp": 57,
+      "min": 15.8,
+      "pts": 9.2,
+      "reb": 1.5,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4683774",
+     "name": "Bronny James",
+     "position": "G",
+     "age": 22,
+     "jersey": "9",
+     "gp": 7,
+     "min": 2.7,
+     "pts": 1.1,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 42,
+      "min": 8.9,
+      "pts": 2.9,
+      "reb": 0.5,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "4433599",
+     "name": "Arthur Kaluma",
+     "position": "F",
+     "age": 24,
+     "jersey": "47",
+     "gp": 0
+    },
+    {
+     "id": "4433136",
+     "name": "Walker Kessler",
+     "position": "C",
+     "age": 25,
+     "jersey": "14",
+     "gp": 24,
+     "min": 31.9,
+     "pts": 12.8,
+     "reb": 11.1,
+     "ast": 2,
+     "last": {
+      "gp": 5,
+      "min": 30.8,
+      "pts": 14.4,
+      "reb": 10.8,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4592691",
+     "name": "Jake LaRavia",
+     "position": "F",
+     "age": 25,
+     "jersey": "12",
+     "gp": 24,
+     "min": 25.7,
+     "pts": 6.6,
+     "reb": 4.5,
+     "ast": 2,
+     "last": {
+      "gp": 82,
+      "min": 25.1,
+      "pts": 8.2,
+      "reb": 4,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "3155535",
+     "name": "Kevon Looney",
+     "position": "F",
+     "age": 30,
+     "jersey": "55",
+     "gp": 7,
+     "min": 7.3,
+     "pts": 1.7,
+     "reb": 2.6,
+     "ast": 0.1,
+     "last": {
+      "gp": 21,
+      "min": 14.6,
+      "pts": 2.8,
+      "reb": 5.6,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4278580",
+     "name": "Sandro Mamukelashvili",
+     "position": "F",
+     "age": 27,
+     "jersey": "54",
+     "gp": 25,
+     "min": 21.4,
+     "pts": 8.7,
+     "reb": 4.1,
+     "ast": 1.4,
+     "last": {
+      "gp": 80,
+      "min": 21.9,
+      "pts": 11.2,
+      "reb": 4.9,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4702972",
+     "name": "Chris Manon",
+     "position": "G",
+     "age": 25,
+     "jersey": "30",
+     "gp": 2,
+     "min": 3.5,
+     "pts": 1,
+     "reb": 0.5,
+     "ast": 0,
+     "last": {
+      "gp": 9,
+      "min": 5.1,
+      "pts": 0.8,
+      "reb": 1.1,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "5114350",
+     "name": "AK Okereke",
+     "position": "F",
+     "age": 23,
+     "jersey": "31",
+     "gp": 0
+    },
+    {
+     "id": "4066457",
+     "name": "Austin Reaves",
+     "position": "G",
+     "age": 28,
+     "jersey": "15",
+     "gp": 19,
+     "min": 36.1,
+     "pts": 24.8,
+     "reb": 3.7,
+     "ast": 4.9,
+     "last": {
+      "gp": 51,
+      "min": 34.5,
+      "pts": 23.3,
+      "reb": 4.7,
+      "ast": 5.5
+     }
+    },
+    {
+     "id": "4277811",
+     "name": "Collin Sexton",
+     "position": "G",
+     "age": 27,
+     "jersey": "10",
+     "gp": 24,
+     "min": 17.6,
+     "pts": 10.2,
+     "reb": 1.9,
+     "ast": 2.3,
+     "last": {
+      "gp": 68,
+      "min": 23.7,
+      "pts": 15.4,
+      "reb": 2.3,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "5060631",
+     "name": "Adou Thiero",
+     "position": "F",
+     "age": 22,
+     "jersey": "1",
+     "gp": 10,
+     "min": 8,
+     "pts": 1.5,
+     "reb": 1.5,
+     "ast": 0.7,
+     "last": {
+      "gp": 25,
+      "min": 6,
+      "pts": 1.9,
+      "reb": 1.1,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "3907498",
+     "name": "Matisse Thybulle",
+     "position": "G",
+     "age": 29,
+     "jersey": "4",
+     "gp": 25,
+     "min": 24.2,
+     "pts": 7.3,
+     "reb": 2.5,
+     "ast": 1,
+     "last": {
+      "gp": 30,
+      "min": 16,
+      "pts": 5.8,
+      "reb": 2,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4278077",
+     "name": "Jarred Vanderbilt",
+     "position": "F",
+     "age": 27,
+     "jersey": "2",
+     "gp": 19,
+     "min": 10.5,
+     "pts": 1.5,
+     "reb": 3.3,
+     "ast": 0.8,
+     "last": {
+      "gp": 65,
+      "min": 17.4,
+      "pts": 4.4,
+      "reb": 4.5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4433137",
+     "name": "Ziaire Williams",
+     "position": "F",
+     "age": 25,
+     "jersey": "11",
+     "gp": 22,
+     "min": 22.4,
+     "pts": 8.9,
+     "reb": 2.6,
+     "ast": 1.5,
+     "last": {
+      "gp": 56,
+      "min": 22.9,
+      "pts": 10.2,
+      "reb": 2.4,
+      "ast": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "memphis-grizzlies",
+   "name": "Memphis Grizzlies",
+   "espnId": 29,
+   "players": [
+    {
+     "id": "5041935",
+     "name": "Cameron Boozer",
+     "position": "F",
+     "age": 19,
+     "jersey": "27",
+     "gp": 16,
+     "min": 30.9,
+     "pts": 16.6,
+     "reb": 9.2,
+     "ast": 5.3
+    },
+    {
+     "id": "4903027",
+     "name": "Cedric Coward",
+     "position": "F",
+     "age": 23,
+     "jersey": "23",
+     "gp": 26,
+     "min": 29.4,
+     "pts": 17.1,
+     "reb": 8,
+     "ast": 3.5,
+     "last": {
+      "gp": 62,
+      "min": 25.8,
+      "pts": 13.6,
+      "reb": 5.9,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "4600663",
+     "name": "Zach Edey",
+     "position": "C",
+     "age": 24,
+     "jersey": "14",
+     "gp": 21,
+     "min": 20.4,
+     "pts": 9,
+     "reb": 7.1,
+     "ast": 1,
+     "last": {
+      "gp": 11,
+      "min": 25.8,
+      "pts": 13.6,
+      "reb": 11.1,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "2991070",
+     "name": "Jerami Grant",
+     "position": "F",
+     "age": 32,
+     "jersey": "3",
+     "gp": 17,
+     "min": 22.2,
+     "pts": 10.8,
+     "reb": 1.8,
+     "ast": 1.8,
+     "last": {
+      "gp": 57,
+      "min": 29.7,
+      "pts": 18.6,
+      "reb": 3.5,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "4684806",
+     "name": "Taylor Hendricks",
+     "position": "F",
+     "age": 23,
+     "jersey": "22",
+     "gp": 22,
+     "min": 18,
+     "pts": 8.4,
+     "reb": 3.6,
+     "ast": 0.8,
+     "last": {
+      "gp": 59,
+      "min": 18.9,
+      "pts": 7.4,
+      "reb": 3.7,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "5105550",
+     "name": "GG Jackson",
+     "position": "F",
+     "age": 21,
+     "jersey": "45",
+     "gp": 12,
+     "min": 15,
+     "pts": 6.7,
+     "reb": 3,
+     "ast": 1,
+     "last": {
+      "gp": 55,
+      "min": 21.4,
+      "pts": 12.5,
+      "reb": 4.3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4065733",
+     "name": "Ty Jerome",
+     "position": "G",
+     "age": 29,
+     "jersey": "2",
+     "gp": 19,
+     "min": 29.2,
+     "pts": 21.9,
+     "reb": 3.4,
+     "ast": 4.8,
+     "last": {
+      "gp": 15,
+      "min": 22.6,
+      "pts": 19.7,
+      "reb": 2.8,
+      "ast": 5.7
+     }
+    },
+    {
+     "id": "5231919",
+     "name": "Karim Lopez",
+     "position": "F",
+     "age": 19,
+     "jersey": "35",
+     "gp": 7,
+     "min": 3,
+     "pts": 1.3,
+     "reb": 0.9,
+     "ast": 0
+    },
+    {
+     "id": "4596528",
+     "name": "Lawson Lovering",
+     "position": "C",
+     "age": 23,
+     "jersey": "34",
+     "gp": 7,
+     "min": 7.9,
+     "pts": 1,
+     "reb": 1.4,
+     "ast": 0.3,
+     "last": {
+      "gp": 2,
+      "min": 24.5,
+      "pts": 7,
+      "reb": 7.5,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4683934",
+     "name": "Jahmai Mashack",
+     "position": "G",
+     "age": 24,
+     "jersey": "21",
+     "gp": 16,
+     "min": 11.2,
+     "pts": 0.9,
+     "reb": 1.6,
+     "ast": 1.2,
+     "last": {
+      "gp": 31,
+      "min": 21.7,
+      "pts": 6.2,
+      "reb": 2.6,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "4594326",
+     "name": "Kris Murray",
+     "position": "F",
+     "age": 26,
+     "jersey": "17",
+     "gp": 23,
+     "min": 18.5,
+     "pts": 4.3,
+     "reb": 2.9,
+     "ast": 1.4,
+     "last": {
+      "gp": 57,
+      "min": 23.4,
+      "pts": 5.8,
+      "reb": 3.6,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4431785",
+     "name": "Scotty Pippen Jr.",
+     "position": "G",
+     "age": 26,
+     "jersey": "1",
+     "gp": 8,
+     "min": 15.4,
+     "pts": 6.9,
+     "reb": 1.9,
+     "ast": 2,
+     "last": {
+      "gp": 10,
+      "min": 21.2,
+      "pts": 11.4,
+      "reb": 2.2,
+      "ast": 4.7
+     }
+    },
+    {
+     "id": "4593016",
+     "name": "Quinten Post",
+     "position": "C",
+     "age": 26,
+     "jersey": "41",
+     "gp": 17,
+     "min": 9.8,
+     "pts": 3.5,
+     "reb": 2.1,
+     "ast": 0.3,
+     "last": {
+      "gp": 67,
+      "min": 17.3,
+      "pts": 7.7,
+      "reb": 4,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4595400",
+     "name": "Olivier-Maxence Prosper",
+     "position": "F",
+     "age": 24,
+     "jersey": "18",
+     "gp": 19,
+     "min": 11.7,
+     "pts": 5.3,
+     "reb": 2.2,
+     "ast": 0.5,
+     "last": {
+      "gp": 53,
+      "min": 18.6,
+      "pts": 10,
+      "reb": 3.5,
+      "ast": 1
+     }
+    },
+    {
+     "id": "5105462",
+     "name": "Richie Saunders",
+     "position": "G",
+     "age": 25,
+     "jersey": "5",
+     "gp": 0
+    },
+    {
+     "id": "4781746",
+     "name": "Javon Small",
+     "position": "G",
+     "age": 23,
+     "jersey": "10",
+     "gp": 19,
+     "min": 18.4,
+     "pts": 8.8,
+     "reb": 2.9,
+     "ast": 4.5,
+     "last": {
+      "gp": 41,
+      "min": 20.2,
+      "pts": 9.7,
+      "reb": 3.1,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4433083",
+     "name": "Cam Spencer",
+     "position": "G",
+     "age": 26,
+     "jersey": "24",
+     "gp": 27,
+     "min": 25.1,
+     "pts": 13.3,
+     "reb": 3.2,
+     "ast": 5.8,
+     "last": {
+      "gp": 72,
+      "min": 23.8,
+      "pts": 11.1,
+      "reb": 2.5,
+      "ast": 5.6
+     }
+    },
+    {
+     "id": "4432810",
+     "name": "Isaiah Stewart",
+     "position": "C",
+     "age": 25,
+     "jersey": "28",
+     "gp": 21,
+     "min": 18.8,
+     "pts": 10.6,
+     "reb": 4.3,
+     "ast": 0.7,
+     "last": {
+      "gp": 58,
+      "min": 22.7,
+      "pts": 10,
+      "reb": 5,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "5112087",
+     "name": "Jaylen Wells",
+     "position": "F",
+     "age": 23,
+     "jersey": "0",
+     "gp": 27,
+     "min": 25.8,
+     "pts": 10.6,
+     "reb": 3.3,
+     "ast": 1.3,
+     "last": {
+      "gp": 69,
+      "min": 26.4,
+      "pts": 12.5,
+      "reb": 3.2,
+      "ast": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "slug": "miami-heat",
+   "name": "Miami Heat",
+   "espnId": 14,
+   "players": [
+    {
+     "id": "4066261",
+     "name": "Bam Adebayo",
+     "position": "C",
+     "age": 29,
+     "jersey": "13",
+     "gp": 25,
+     "min": 33.1,
+     "pts": 19.2,
+     "reb": 8.6,
+     "ast": 3.6,
+     "last": {
+      "gp": 73,
+      "min": 32.4,
+      "pts": 20.1,
+      "reb": 10,
+      "ast": 3.2
+     }
+    },
+    {
+     "id": "3032977",
+     "name": "Giannis Antetokounmpo",
+     "position": "F",
+     "age": 32,
+     "jersey": "7",
+     "gp": 23,
+     "min": 32.2,
+     "pts": 27.9,
+     "reb": 12.7,
+     "ast": 5.4,
+     "last": {
+      "gp": 36,
+      "min": 28.9,
+      "pts": 27.6,
+      "reb": 9.8,
+      "ast": 5.4
+     }
+    },
+    {
+     "id": "5107157",
+     "name": "Ryan Conwell",
+     "position": "G",
+     "age": 22,
+     "jersey": "4",
+     "gp": 23,
+     "min": 19.8,
+     "pts": 8.5,
+     "reb": 2,
+     "ast": 1.4
+    },
+    {
+     "id": "4837356",
+     "name": "Tre Donaldson",
+     "position": "G",
+     "age": 23,
+     "jersey": "24",
+     "gp": 3,
+     "min": 2,
+     "pts": 0.7,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "id": "3899664",
+     "name": "Simone Fontecchio",
+     "position": "F",
+     "age": 31,
+     "jersey": "0",
+     "gp": 13,
+     "min": 9.5,
+     "pts": 4.3,
+     "reb": 1.7,
+     "ast": 0.6,
+     "last": {
+      "gp": 70,
+      "min": 16.7,
+      "pts": 8.5,
+      "reb": 3,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4431772",
+     "name": "Myron Gardner",
+     "position": "F",
+     "age": 25,
+     "jersey": "15",
+     "gp": 18,
+     "min": 10.9,
+     "pts": 3.2,
+     "reb": 2.2,
+     "ast": 0.7,
+     "last": {
+      "gp": 45,
+      "min": 9.1,
+      "pts": 3.6,
+      "reb": 2.7,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4700818",
+     "name": "Vladislav Goldin",
+     "position": "C",
+     "age": 25,
+     "jersey": "50",
+     "gp": 0,
+     "last": {
+      "gp": 9,
+      "min": 2.7,
+      "pts": 0.8,
+      "reb": 1,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "2528210",
+     "name": "Tim Hardaway Jr.",
+     "position": "G",
+     "age": 34,
+     "jersey": "10",
+     "gp": 13,
+     "min": 13.8,
+     "pts": 4.1,
+     "reb": 1.2,
+     "ast": 0.7,
+     "last": {
+      "gp": 80,
+      "min": 26.6,
+      "pts": 13.5,
+      "reb": 2.6,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4431786",
+     "name": "Keshad Johnson",
+     "position": "F",
+     "age": 25,
+     "jersey": "16",
+     "gp": 3,
+     "min": 3.3,
+     "pts": 0,
+     "reb": 1.3,
+     "ast": 0,
+     "last": {
+      "gp": 32,
+      "min": 8.8,
+      "pts": 4.3,
+      "reb": 1.9,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4997528",
+     "name": "Nikola Jovic",
+     "position": "F",
+     "age": 23,
+     "jersey": "5",
+     "gp": 16,
+     "min": 13.8,
+     "pts": 5,
+     "reb": 2.8,
+     "ast": 2,
+     "last": {
+      "gp": 47,
+      "min": 17.2,
+      "pts": 7.3,
+      "reb": 3.3,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "4601025",
+     "name": "Pelle Larsson",
+     "position": "G",
+     "age": 25,
+     "jersey": "9",
+     "gp": 21,
+     "min": 27.8,
+     "pts": 10.7,
+     "reb": 3,
+     "ast": 3.1,
+     "last": {
+      "gp": 70,
+      "min": 26.4,
+      "pts": 11.4,
+      "reb": 3.5,
+      "ast": 3.4
+     }
+    },
+    {
+     "id": "4278053",
+     "name": "Davion Mitchell",
+     "position": "G",
+     "age": 28,
+     "jersey": "2",
+     "gp": 25,
+     "min": 35.4,
+     "pts": 15.7,
+     "reb": 2.4,
+     "ast": 8.8,
+     "last": {
+      "gp": 70,
+      "min": 28.6,
+      "pts": 9.3,
+      "reb": 2.7,
+      "ast": 6.5
+     }
+    },
+    {
+     "id": "3064482",
+     "name": "Bobby Portis",
+     "position": "F",
+     "age": 31,
+     "jersey": "95",
+     "gp": 25,
+     "min": 18.6,
+     "pts": 7.6,
+     "reb": 5.6,
+     "ast": 1.1,
+     "last": {
+      "gp": 67,
+      "min": 24.2,
+      "pts": 13.7,
+      "reb": 6.4,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4278076",
+     "name": "Nick Richards",
+     "position": "C",
+     "age": 29,
+     "jersey": "8",
+     "gp": 9,
+     "min": 2.8,
+     "pts": 1.9,
+     "reb": 0.8,
+     "ast": 0.2,
+     "last": {
+      "gp": 48,
+      "min": 14.6,
+      "pts": 5.8,
+      "reb": 5.1,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4066993",
+     "name": "Dru Smith",
+     "position": "G",
+     "age": 28,
+     "jersey": "12",
+     "gp": 11,
+     "min": 9.5,
+     "pts": 2.2,
+     "reb": 1.2,
+     "ast": 1.4,
+     "last": {
+      "gp": 70,
+      "min": 16.3,
+      "pts": 5.6,
+      "reb": 2.5,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "6475",
+     "name": "Klay Thompson",
+     "position": "G",
+     "age": 36,
+     "jersey": "11",
+     "gp": 24,
+     "min": 24.6,
+     "pts": 14.4,
+     "reb": 1.9,
+     "ast": 2.3,
+     "last": {
+      "gp": 69,
+      "min": 21.7,
+      "pts": 11.7,
+      "reb": 2.1,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "3059319",
+     "name": "Andrew Wiggins",
+     "position": "F",
+     "age": 31,
+     "jersey": "22",
+     "gp": 25,
+     "min": 24.4,
+     "pts": 8.7,
+     "reb": 2.8,
+     "ast": 1.5,
+     "last": {
+      "gp": 68,
+      "min": 30.3,
+      "pts": 15.4,
+      "reb": 4.8,
+      "ast": 2.7
+     }
+    }
+   ]
+  },
+  {
+   "slug": "milwaukee-bucks",
+   "name": "Milwaukee Bucks",
+   "espnId": 15,
+   "players": [
+    {
+     "id": "5164559",
+     "name": "Nate Ament",
+     "position": "F",
+     "age": 20,
+     "jersey": "15",
+     "gp": 25,
+     "min": 19.1,
+     "pts": 7,
+     "reb": 3.2,
+     "ast": 0.6
+    },
+    {
+     "id": "5082206",
+     "name": "Brayden Burries",
+     "position": "G",
+     "age": 21,
+     "jersey": "0",
+     "gp": 27,
+     "min": 23.5,
+     "pts": 12,
+     "reb": 5.6,
+     "ast": 2.7
+    },
+    {
+     "id": "4997526",
+     "name": "Ousmane Dieng",
+     "position": "F",
+     "age": 23,
+     "jersey": "21",
+     "gp": 17,
+     "min": 16.1,
+     "pts": 5.6,
+     "reb": 2.4,
+     "ast": 2.7,
+     "last": {
+      "gp": 57,
+      "min": 19.3,
+      "pts": 7.6,
+      "reb": 3.2,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "4397475",
+     "name": "AJ Green",
+     "position": "G",
+     "age": 27,
+     "jersey": "20",
+     "gp": 26,
+     "min": 15.5,
+     "pts": 6.4,
+     "reb": 1.4,
+     "ast": 1.2,
+     "last": {
+      "gp": 78,
+      "min": 29.1,
+      "pts": 10.4,
+      "reb": 2.7,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4395725",
+     "name": "Tyler Herro",
+     "position": "G",
+     "age": 26,
+     "jersey": "11",
+     "gp": 25,
+     "min": 31.8,
+     "pts": 21.2,
+     "reb": 4.1,
+     "ast": 4.7,
+     "last": {
+      "gp": 33,
+      "min": 31.3,
+      "pts": 20.5,
+      "reb": 4.8,
+      "ast": 4.1
+     }
+    },
+    {
+     "id": "5214640",
+     "name": "Kasparas Jakucionis",
+     "position": "G",
+     "age": 20,
+     "jersey": "25",
+     "gp": 19,
+     "min": 16.8,
+     "pts": 8.3,
+     "reb": 2.4,
+     "ast": 3.1,
+     "last": {
+      "gp": 53,
+      "min": 17.8,
+      "pts": 6.2,
+      "reb": 2.6,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4432848",
+     "name": "Jaime Jaquez Jr.",
+     "position": "F",
+     "age": 25,
+     "jersey": "24",
+     "gp": 24,
+     "min": 27.7,
+     "pts": 14.8,
+     "reb": 5,
+     "ast": 3,
+     "last": {
+      "gp": 75,
+      "min": 28.3,
+      "pts": 15.4,
+      "reb": 5,
+      "ast": 4.7
+     }
+    },
+    {
+     "id": "4697268",
+     "name": "Kam Jones",
+     "position": "G",
+     "age": 24,
+     "jersey": "19",
+     "gp": 0,
+     "last": {
+      "gp": 37,
+      "min": 16.6,
+      "pts": 4.4,
+      "reb": 1.6,
+      "ast": 3.2
+     }
+    },
+    {
+     "id": "3134907",
+     "name": "Kyle Kuzma",
+     "position": "F",
+     "age": 31,
+     "jersey": "18",
+     "gp": 23,
+     "min": 27.4,
+     "pts": 12.7,
+     "reb": 5,
+     "ast": 2.3,
+     "last": {
+      "gp": 69,
+      "min": 26.2,
+      "pts": 13,
+      "reb": 4.5,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "2991043",
+     "name": "Caris LeVert",
+     "position": "G",
+     "age": 32,
+     "jersey": "12",
+     "gp": 10,
+     "min": 9.9,
+     "pts": 2.4,
+     "reb": 1.3,
+     "ast": 0.9,
+     "last": {
+      "gp": 60,
+      "min": 19.2,
+      "pts": 7.4,
+      "reb": 2,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "5214989",
+     "name": "Bogoljub Markovic",
+     "position": "F",
+     "age": 21,
+     "jersey": "23",
+     "gp": 3,
+     "min": 4.3,
+     "pts": 0.7,
+     "reb": 1,
+     "ast": 0.3
+    },
+    {
+     "id": "4397233",
+     "name": "Pete Nance",
+     "position": "F",
+     "age": 26,
+     "jersey": "35",
+     "gp": 10,
+     "min": 19.6,
+     "pts": 6.4,
+     "reb": 2.7,
+     "ast": 1.8,
+     "last": {
+      "gp": 47,
+      "min": 15.7,
+      "pts": 5.4,
+      "reb": 2.7,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4591725",
+     "name": "Ryan Rollins",
+     "position": "G",
+     "age": 24,
+     "jersey": "13",
+     "gp": 25,
+     "min": 25.2,
+     "pts": 11.5,
+     "reb": 4.2,
+     "ast": 4.1,
+     "last": {
+      "gp": 74,
+      "min": 32.1,
+      "pts": 17.3,
+      "reb": 4.6,
+      "ast": 5.6
+     }
+    },
+    {
+     "id": "4397114",
+     "name": "Cormac Ryan",
+     "position": "G",
+     "age": 28,
+     "jersey": "30",
+     "gp": 1,
+     "min": 5,
+     "pts": 6,
+     "reb": 2,
+     "ast": 1,
+     "last": {
+      "gp": 11,
+      "min": 24.6,
+      "pts": 14.3,
+      "reb": 2.5,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4277922",
+     "name": "Jericho Sims",
+     "position": "C",
+     "age": 28,
+     "jersey": "00",
+     "gp": 15,
+     "min": 8.9,
+     "pts": 1,
+     "reb": 1.6,
+     "ast": 0.4,
+     "last": {
+      "gp": 67,
+      "min": 19.7,
+      "pts": 5,
+      "reb": 5.5,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4277843",
+     "name": "Gary Trent Jr.",
+     "position": "G",
+     "age": 27,
+     "jersey": "5",
+     "gp": 10,
+     "min": 11.7,
+     "pts": 4.1,
+     "reb": 0.8,
+     "ast": 0.3,
+     "last": {
+      "gp": 65,
+      "min": 21.2,
+      "pts": 8.1,
+      "reb": 1,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "3133628",
+     "name": "Myles Turner",
+     "position": "C",
+     "age": 30,
+     "jersey": "3",
+     "gp": 19,
+     "min": 26.2,
+     "pts": 7.9,
+     "reb": 6.4,
+     "ast": 2.5,
+     "last": {
+      "gp": 71,
+      "min": 26.9,
+      "pts": 11.9,
+      "reb": 5.3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5105623",
+     "name": "Kel'el Ware",
+     "position": "C",
+     "age": 22,
+     "jersey": "9",
+     "gp": 27,
+     "min": 21.9,
+     "pts": 10.6,
+     "reb": 7.7,
+     "ast": 1.2,
+     "last": {
+      "gp": 77,
+      "min": 22.1,
+      "pts": 11.1,
+      "reb": 9,
+      "ast": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "slug": "minnesota-timberwolves",
+   "name": "Minnesota Timberwolves",
+   "espnId": 16,
+   "players": [
+    {
+     "id": "4432816",
+     "name": "LaMelo Ball",
+     "position": "G",
+     "age": 25,
+     "jersey": "1",
+     "gp": 20,
+     "min": 28.5,
+     "pts": 17.9,
+     "reb": 4.4,
+     "ast": 5.8,
+     "last": {
+      "gp": 72,
+      "min": 28,
+      "pts": 20.1,
+      "reb": 4.8,
+      "ast": 7.1
+     }
+    },
+    {
+     "id": "5279133",
+     "name": "Joan Beringer",
+     "position": "F",
+     "age": 20,
+     "jersey": "19",
+     "gp": 25,
+     "min": 17.5,
+     "pts": 5.3,
+     "reb": 6.2,
+     "ast": 0.6,
+     "last": {
+      "gp": 40,
+      "min": 7.9,
+      "pts": 3.9,
+      "reb": 2.3,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4433569",
+     "name": "Johni Broome",
+     "position": "F",
+     "age": 24,
+     "jersey": "22",
+     "gp": 4,
+     "min": 7.8,
+     "pts": 1.8,
+     "reb": 2.3,
+     "ast": 0,
+     "last": {
+      "gp": 11,
+      "min": 5,
+      "pts": 0.9,
+      "reb": 1.5,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "4432247",
+     "name": "Jaylen Clark",
+     "position": "G",
+     "age": 25,
+     "jersey": "7",
+     "gp": 12,
+     "min": 13.6,
+     "pts": 4.5,
+     "reb": 2.1,
+     "ast": 0.8,
+     "last": {
+      "gp": 68,
+      "min": 13.1,
+      "pts": 4,
+      "reb": 1.8,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "3934673",
+     "name": "Donte DiVincenzo",
+     "position": "G",
+     "age": 29,
+     "jersey": "0",
+     "gp": 0,
+     "last": {
+      "gp": 82,
+      "min": 30.4,
+      "pts": 12.2,
+      "reb": 4.1,
+      "ast": 3.8
+     }
+    },
+    {
+     "id": "4397002",
+     "name": "Ayo Dosunmu",
+     "position": "G",
+     "age": 26,
+     "jersey": "13",
+     "gp": 27,
+     "min": 32.8,
+     "pts": 18.2,
+     "reb": 4.1,
+     "ast": 3.6,
+     "last": {
+      "gp": 69,
+      "min": 27.3,
+      "pts": 14.8,
+      "reb": 3.4,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "4594268",
+     "name": "Anthony Edwards",
+     "position": "G",
+     "age": 25,
+     "jersey": "5",
+     "gp": 4,
+     "min": 33.8,
+     "pts": 33.3,
+     "reb": 4.8,
+     "ast": 3.5,
+     "last": {
+      "gp": 61,
+      "min": 35,
+      "pts": 28.8,
+      "reb": 5,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "5061585",
+     "name": "Isaiah Evans",
+     "position": "F",
+     "age": 21,
+     "jersey": "33",
+     "gp": 9,
+     "min": 3,
+     "pts": 0.4,
+     "reb": 0.2,
+     "ast": 0.2
+    },
+    {
+     "id": "3032976",
+     "name": "Rudy Gobert",
+     "position": "C",
+     "age": 34,
+     "jersey": "27",
+     "gp": 25,
+     "min": 30.4,
+     "pts": 8.8,
+     "reb": 10.2,
+     "ast": 2,
+     "last": {
+      "gp": 76,
+      "min": 31.3,
+      "pts": 10.9,
+      "reb": 11.5,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4592492",
+     "name": "Bones Hyland",
+     "position": "G",
+     "age": 26,
+     "jersey": "8",
+     "gp": 27,
+     "min": 17.9,
+     "pts": 12.9,
+     "reb": 2.3,
+     "ast": 3.4,
+     "last": {
+      "gp": 71,
+      "min": 16.6,
+      "pts": 8.5,
+      "reb": 1.8,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4433247",
+     "name": "Jonathan Kuminga",
+     "position": "F",
+     "age": 24,
+     "jersey": "24",
+     "gp": 26,
+     "min": 31.9,
+     "pts": 14,
+     "reb": 5.5,
+     "ast": 2.7,
+     "last": {
+      "gp": 36,
+      "min": 23.1,
+      "pts": 12.2,
+      "reb": 5.6,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "3136196",
+     "name": "Trey Lyles",
+     "position": "F",
+     "age": 31,
+     "jersey": "41",
+     "gp": 27,
+     "min": 20.6,
+     "pts": 7.1,
+     "reb": 4.7,
+     "ast": 1.1
+    },
+    {
+     "id": "4431671",
+     "name": "Jaden McDaniels",
+     "position": "F",
+     "age": 26,
+     "jersey": "3",
+     "gp": 26,
+     "min": 33.9,
+     "pts": 17.3,
+     "reb": 6.7,
+     "ast": 4,
+     "last": {
+      "gp": 73,
+      "min": 31.7,
+      "pts": 14.8,
+      "reb": 4.2,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "4592979",
+     "name": "Zyon Pullin",
+     "position": "G",
+     "age": 25,
+     "jersey": "15",
+     "gp": 12,
+     "min": 10.9,
+     "pts": 6,
+     "reb": 1.4,
+     "ast": 1.4,
+     "last": {
+      "gp": 5,
+      "min": 8.6,
+      "pts": 4.6,
+      "reb": 0.6,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4432847",
+     "name": "Terrence Shannon Jr.",
+     "position": "G",
+     "age": 26,
+     "jersey": "4",
+     "gp": 22,
+     "min": 24.8,
+     "pts": 13.6,
+     "reb": 3,
+     "ast": 3,
+     "last": {
+      "gp": 43,
+      "min": 12.5,
+      "pts": 5.6,
+      "reb": 1.1,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4895758",
+     "name": "Cody Williams",
+     "position": "F",
+     "age": 22,
+     "jersey": "9",
+     "gp": 14,
+     "min": 5.1,
+     "pts": 0.1,
+     "reb": 0.4,
+     "ast": 0.1,
+     "last": {
+      "gp": 67,
+      "min": 24.3,
+      "pts": 8.8,
+      "reb": 3,
+      "ast": 2
+     }
+    },
+    {
+     "id": "5157587",
+     "name": "Rocco Zikarsky",
+     "position": "C",
+     "age": 20,
+     "jersey": "44",
+     "gp": 1,
+     "min": 2,
+     "pts": 0,
+     "reb": 1,
+     "ast": 0,
+     "last": {
+      "gp": 5,
+      "min": 7.2,
+      "pts": 2.8,
+      "reb": 2.8,
+      "ast": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "slug": "new-orleans-pelicans",
+   "name": "New Orleans Pelicans",
+   "espnId": 3,
+   "players": [
+    {
+     "id": "4397136",
+     "name": "Saddiq Bey",
+     "position": "F",
+     "age": 27,
+     "jersey": "41",
+     "gp": 27,
+     "min": 29.5,
+     "pts": 14.2,
+     "reb": 4.4,
+     "ast": 2.6,
+     "last": {
+      "gp": 72,
+      "min": 31.2,
+      "pts": 17.7,
+      "reb": 5.6,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4712862",
+     "name": "Malik Dia",
+     "position": "F",
+     "age": 22,
+     "jersey": "8",
+     "gp": 2,
+     "min": 4.5,
+     "pts": 2,
+     "reb": 0.5,
+     "ast": 0.5
+    },
+    {
+     "id": "5144091",
+     "name": "Jeremiah Fears",
+     "position": "G",
+     "age": 20,
+     "jersey": "0",
+     "gp": 27,
+     "min": 30.5,
+     "pts": 15.3,
+     "reb": 4.5,
+     "ast": 5.4,
+     "last": {
+      "gp": 82,
+      "min": 25.8,
+      "pts": 14.3,
+      "reb": 3.7,
+      "ast": 3.4
+     }
+    },
+    {
+     "id": "4437244",
+     "name": "Jalen Green",
+     "position": "G",
+     "age": 24,
+     "jersey": "4",
+     "gp": 24,
+     "min": 27.5,
+     "pts": 13.2,
+     "reb": 3.6,
+     "ast": 3,
+     "last": {
+      "gp": 32,
+      "min": 25.9,
+      "pts": 17.8,
+      "reb": 3.6,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "5170947",
+     "name": "AJ Johnson",
+     "position": "G",
+     "age": 22,
+     "jersey": "14",
+     "gp": 7,
+     "min": 6.1,
+     "pts": 1,
+     "reb": 0.4,
+     "ast": 0.6,
+     "last": {
+      "gp": 48,
+      "min": 9.4,
+      "pts": 3.3,
+      "reb": 1.1,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4277813",
+     "name": "Herbert Jones",
+     "position": "F",
+     "age": 28,
+     "jersey": "2",
+     "gp": 25,
+     "min": 24.9,
+     "pts": 6,
+     "reb": 2.9,
+     "ast": 1.6,
+     "last": {
+      "gp": 56,
+      "min": 28.4,
+      "pts": 8.9,
+      "reb": 3.4,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "3442",
+     "name": "DeAndre Jordan",
+     "position": "C",
+     "age": 38,
+     "jersey": "6",
+     "gp": 7,
+     "min": 13.9,
+     "pts": 4.1,
+     "reb": 5.3,
+     "ast": 0.7,
+     "last": {
+      "gp": 12,
+      "min": 16.6,
+      "pts": 4.4,
+      "reb": 6.3,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "3907823",
+     "name": "Terance Mann",
+     "position": "G",
+     "age": 30,
+     "jersey": "3",
+     "gp": 12,
+     "min": 10.6,
+     "pts": 1.2,
+     "reb": 0.8,
+     "ast": 0.8,
+     "last": {
+      "gp": 63,
+      "min": 24.3,
+      "pts": 7.2,
+      "reb": 3.2,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4683634",
+     "name": "Bennedict Mathurin",
+     "position": "G",
+     "age": 24,
+     "jersey": "24",
+     "gp": 13,
+     "min": 14.5,
+     "pts": 5.1,
+     "reb": 1.6,
+     "ast": 1.1,
+     "last": {
+      "gp": 54,
+      "min": 30,
+      "pts": 17.6,
+      "reb": 5.4,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "4997538",
+     "name": "Karlo Matkovic",
+     "position": "F",
+     "age": 25,
+     "jersey": "17",
+     "gp": 20,
+     "min": 16,
+     "pts": 5.6,
+     "reb": 3.5,
+     "ast": 0.8,
+     "last": {
+      "gp": 62,
+      "min": 14.7,
+      "pts": 5.7,
+      "reb": 3.7,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4576086",
+     "name": "Bryce McGowens",
+     "position": "G",
+     "age": 24,
+     "jersey": "11",
+     "gp": 14,
+     "min": 15,
+     "pts": 6.9,
+     "reb": 1.5,
+     "ast": 1,
+     "last": {
+      "gp": 42,
+      "min": 21,
+      "pts": 8.1,
+      "reb": 2.1,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5061589",
+     "name": "Yves Missi",
+     "position": "C",
+     "age": 22,
+     "jersey": "21",
+     "gp": 15,
+     "min": 20.7,
+     "pts": 5.2,
+     "reb": 8.4,
+     "ast": 1.2,
+     "last": {
+      "gp": 66,
+      "min": 19.7,
+      "pts": 5.7,
+      "reb": 5.8,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4703115",
+     "name": "Jaron Pierre Jr.",
+     "position": "G",
+     "age": 24,
+     "jersey": "10",
+     "gp": 7,
+     "min": 14.1,
+     "pts": 6.1,
+     "reb": 2.4,
+     "ast": 0.1
+    },
+    {
+     "id": "4278104",
+     "name": "Michael Porter Jr.",
+     "position": "F",
+     "age": 28,
+     "jersey": "5",
+     "gp": 24,
+     "min": 33.8,
+     "pts": 20.3,
+     "reb": 6.8,
+     "ast": 1.8,
+     "last": {
+      "gp": 52,
+      "min": 32.5,
+      "pts": 24.2,
+      "reb": 7.1,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4869780",
+     "name": "Derik Queen",
+     "position": "C",
+     "age": 21,
+     "jersey": "22",
+     "gp": 27,
+     "min": 22.1,
+     "pts": 12.2,
+     "reb": 7.1,
+     "ast": 2.1,
+     "last": {
+      "gp": 81,
+      "min": 25,
+      "pts": 11.7,
+      "reb": 7.1,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4683742",
+     "name": "Julian Reese",
+     "position": "F",
+     "age": 23,
+     "jersey": "13",
+     "gp": 6,
+     "min": 5.3,
+     "pts": 1,
+     "reb": 1,
+     "ast": 0.2,
+     "last": {
+      "gp": 13,
+      "min": 30.9,
+      "pts": 11.8,
+      "reb": 10.5,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4431675",
+     "name": "Trendon Watford",
+     "position": "F",
+     "age": 26,
+     "jersey": "9",
+     "gp": 14,
+     "min": 17.6,
+     "pts": 5.6,
+     "reb": 3.7,
+     "ast": 1.3,
+     "last": {
+      "gp": 53,
+      "min": 16.3,
+      "pts": 6.5,
+      "reb": 3.3,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4395628",
+     "name": "Zion Williamson",
+     "position": "F",
+     "age": 26,
+     "jersey": "1",
+     "gp": 24,
+     "min": 33.4,
+     "pts": 23.2,
+     "reb": 5.7,
+     "ast": 3.1,
+     "last": {
+      "gp": 62,
+      "min": 29.7,
+      "pts": 21,
+      "reb": 5.7,
+      "ast": 3.2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "new-york-knicks",
+   "name": "New York Knicks",
+   "espnId": 18,
+   "players": [
+    {
+     "id": "4683730",
+     "name": "Jaden Akins",
+     "position": "G",
+     "age": 23,
+     "jersey": "14",
+     "gp": 2,
+     "min": 1,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "id": "4277869",
+     "name": "Jose Alvarado",
+     "position": "G",
+     "age": 28,
+     "jersey": "5",
+     "gp": 18,
+     "min": 11.6,
+     "pts": 4.2,
+     "reb": 1.1,
+     "ast": 1.8,
+     "last": {
+      "gp": 69,
+      "min": 19.9,
+      "pts": 7.4,
+      "reb": 2.5,
+      "ast": 3.4
+     }
+    },
+    {
+     "id": "3934719",
+     "name": "OG Anunoby",
+     "position": "F",
+     "age": 29,
+     "jersey": "8",
+     "gp": 20,
+     "min": 33.5,
+     "pts": 16.5,
+     "reb": 5.6,
+     "ast": 2.2,
+     "last": {
+      "gp": 67,
+      "min": 33.2,
+      "pts": 16.7,
+      "reb": 5.2,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "3147657",
+     "name": "Mikal Bridges",
+     "position": "G",
+     "age": 30,
+     "jersey": "25",
+     "gp": 26,
+     "min": 29.3,
+     "pts": 11.1,
+     "reb": 3.7,
+     "ast": 2.8,
+     "last": {
+      "gp": 82,
+      "min": 32.8,
+      "pts": 14.4,
+      "reb": 3.8,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "3934672",
+     "name": "Jalen Brunson",
+     "position": "G",
+     "age": 30,
+     "jersey": "11",
+     "gp": 26,
+     "min": 35.1,
+     "pts": 25.3,
+     "reb": 3,
+     "ast": 5.9,
+     "last": {
+      "gp": 74,
+      "min": 35,
+      "pts": 26,
+      "reb": 3.3,
+      "ast": 6.8
+     }
+    },
+    {
+     "id": "2528426",
+     "name": "Jordan Clarkson",
+     "position": "G",
+     "age": 34,
+     "jersey": "00",
+     "gp": 13,
+     "min": 9.6,
+     "pts": 4.9,
+     "reb": 1.5,
+     "ast": 0.4,
+     "last": {
+      "gp": 72,
+      "min": 17.8,
+      "pts": 8.6,
+      "reb": 1.8,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "5211983",
+     "name": "Pacome Dadiet",
+     "position": "F",
+     "age": 21,
+     "jersey": "4",
+     "gp": 12,
+     "min": 9.2,
+     "pts": 3.4,
+     "reb": 0.9,
+     "ast": 0.7,
+     "last": {
+      "gp": 29,
+      "min": 4.7,
+      "pts": 1.7,
+      "reb": 0.9,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "5289900",
+     "name": "Mohamed Diawara",
+     "position": "F",
+     "age": 21,
+     "jersey": "51",
+     "gp": 16,
+     "min": 11.2,
+     "pts": 3.1,
+     "reb": 1.9,
+     "ast": 1.1,
+     "last": {
+      "gp": 69,
+      "min": 9.2,
+      "pts": 3.6,
+      "reb": 1.4,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "6585",
+     "name": "Andre Drummond",
+     "position": "C",
+     "age": 33,
+     "jersey": "0",
+     "gp": 21,
+     "min": 13.4,
+     "pts": 3.6,
+     "reb": 6.9,
+     "ast": 0.9,
+     "last": {
+      "gp": 63,
+      "min": 19.5,
+      "pts": 6.4,
+      "reb": 8.4,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "3062679",
+     "name": "Josh Hart",
+     "position": "G",
+     "age": 31,
+     "jersey": "3",
+     "gp": 21,
+     "min": 31.1,
+     "pts": 7.7,
+     "reb": 6.5,
+     "ast": 4.6,
+     "last": {
+      "gp": 66,
+      "min": 30.2,
+      "pts": 12,
+      "reb": 7.4,
+      "ast": 4.8
+     }
+    },
+    {
+     "id": "4897943",
+     "name": "Dalton Knecht",
+     "position": "F",
+     "age": 25,
+     "jersey": "1",
+     "gp": 6,
+     "min": 6.5,
+     "pts": 2.2,
+     "reb": 1.2,
+     "ast": 0.3,
+     "last": {
+      "gp": 54,
+      "min": 10.2,
+      "pts": 4.2,
+      "reb": 1.4,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "4433225",
+     "name": "Tyler Kolek",
+     "position": "G",
+     "age": 25,
+     "jersey": "13",
+     "gp": 21,
+     "min": 12.5,
+     "pts": 3.9,
+     "reb": 1.8,
+     "ast": 3.7,
+     "last": {
+      "gp": 62,
+      "min": 11.7,
+      "pts": 4.4,
+      "reb": 1.6,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "4431823",
+     "name": "Miles McBride",
+     "position": "G",
+     "age": 26,
+     "jersey": "2",
+     "gp": 21,
+     "min": 18,
+     "pts": 6.7,
+     "reb": 1.8,
+     "ast": 1,
+     "last": {
+      "gp": 41,
+      "min": 26.3,
+      "pts": 12,
+      "reb": 2.4,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4838721",
+     "name": "Tyler Nickel",
+     "position": "F",
+     "age": 23,
+     "jersey": "55",
+     "gp": 3,
+     "min": 5.3,
+     "pts": 1.7,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "id": "3914044",
+     "name": "Landry Shamet",
+     "position": "G",
+     "age": 29,
+     "jersey": "44",
+     "gp": 26,
+     "min": 28.4,
+     "pts": 11.4,
+     "reb": 2.3,
+     "ast": 1.9,
+     "last": {
+      "gp": 51,
+      "min": 23,
+      "pts": 9.3,
+      "reb": 1.8,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "3136195",
+     "name": "Karl-Anthony Towns",
+     "position": "C",
+     "age": 31,
+     "jersey": "32",
+     "gp": 24,
+     "min": 32.6,
+     "pts": 21.5,
+     "reb": 13.2,
+     "ast": 4,
+     "last": {
+      "gp": 75,
+      "min": 31,
+      "pts": 20.1,
+      "reb": 11.9,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4432808",
+     "name": "James Wiseman",
+     "position": "C",
+     "age": 25,
+     "jersey": "35",
+     "gp": 15,
+     "min": 9.7,
+     "pts": 3.3,
+     "reb": 3.6,
+     "ast": 0.3,
+     "last": {
+      "gp": 4,
+      "min": 14.5,
+      "pts": 3.3,
+      "reb": 2,
+      "ast": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oklahoma-city-thunder",
+   "name": "Oklahoma City Thunder",
+   "espnId": 25,
+   "players": [
+    {
+     "id": "4684208",
+     "name": "Brooks Barnhizer",
+     "position": "F",
+     "age": 24,
+     "jersey": "23",
+     "gp": 15,
+     "min": 5.6,
+     "pts": 1.8,
+     "reb": 1.4,
+     "ast": 0.6,
+     "last": {
+      "gp": 40,
+      "min": 8.7,
+      "pts": 1.7,
+      "reb": 2,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "2991350",
+     "name": "Alex Caruso",
+     "position": "G",
+     "age": 32,
+     "jersey": "9",
+     "gp": 19,
+     "min": 22.3,
+     "pts": 9.1,
+     "reb": 3.6,
+     "ast": 2.9,
+     "last": {
+      "gp": 56,
+      "min": 18.2,
+      "pts": 6.2,
+      "reb": 2.8,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4702384",
+     "name": "Nique Clifford",
+     "position": "G",
+     "age": 24,
+     "jersey": "18",
+     "gp": 22,
+     "min": 11.3,
+     "pts": 3,
+     "reb": 1.9,
+     "ast": 0.6,
+     "last": {
+      "gp": 75,
+      "min": 25.1,
+      "pts": 8.6,
+      "reb": 3.8,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "5105800",
+     "name": "Josh Dix",
+     "position": "G",
+     "age": 22,
+     "jersey": "21",
+     "gp": 11,
+     "min": 15.7,
+     "pts": 2.9,
+     "reb": 1.6,
+     "ast": 0.9
+    },
+    {
+     "id": "4278073",
+     "name": "Shai Gilgeous-Alexander",
+     "position": "G",
+     "age": 28,
+     "jersey": "2",
+     "gp": 24,
+     "min": 34.4,
+     "pts": 31.3,
+     "reb": 4.2,
+     "ast": 5.2,
+     "last": {
+      "gp": 68,
+      "min": 33.2,
+      "pts": 31.1,
+      "reb": 4.3,
+      "ast": 6.6
+     }
+    },
+    {
+     "id": "4222252",
+     "name": "Isaiah Hartenstein",
+     "position": "C",
+     "age": 28,
+     "jersey": "55",
+     "gp": 24,
+     "min": 26.5,
+     "pts": 7.8,
+     "reb": 11.1,
+     "ast": 3.5,
+     "last": {
+      "gp": 47,
+      "min": 24.2,
+      "pts": 9.2,
+      "reb": 9.4,
+      "ast": 3.5
+     }
+    },
+    {
+     "id": "4433255",
+     "name": "Chet Holmgren",
+     "position": "C",
+     "age": 24,
+     "jersey": "7",
+     "gp": 3,
+     "min": 30,
+     "pts": 12,
+     "reb": 9.3,
+     "ast": 1.3,
+     "last": {
+      "gp": 69,
+      "min": 28.9,
+      "pts": 17.1,
+      "reb": 8.9,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "5174983",
+     "name": "Aday Mara",
+     "position": "C",
+     "age": 21,
+     "jersey": "15",
+     "gp": 20,
+     "min": 23.1,
+     "pts": 10.7,
+     "reb": 8,
+     "ast": 2
+    },
+    {
+     "id": "4683778",
+     "name": "Jared McCain",
+     "position": "G",
+     "age": 22,
+     "jersey": "3",
+     "gp": 25,
+     "min": 28.4,
+     "pts": 14.6,
+     "reb": 3,
+     "ast": 1.6,
+     "last": {
+      "gp": 67,
+      "min": 17.3,
+      "pts": 8.3,
+      "reb": 2,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4900671",
+     "name": "Ajay Mitchell",
+     "position": "G",
+     "age": 24,
+     "jersey": "25",
+     "gp": 23,
+     "min": 29.7,
+     "pts": 17.4,
+     "reb": 3.6,
+     "ast": 3.9,
+     "last": {
+      "gp": 57,
+      "min": 25.8,
+      "pts": 13.6,
+      "reb": 3.3,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "4432185",
+     "name": "Micah Peavy",
+     "position": "G",
+     "age": 25,
+     "jersey": null,
+     "gp": 18,
+     "min": 17,
+     "pts": 3.2,
+     "reb": 3.6,
+     "ast": 0.5,
+     "last": {
+      "gp": 61,
+      "min": 15,
+      "pts": 4.3,
+      "reb": 1.9,
+      "ast": 1
+     }
+    },
+    {
+     "id": "5061603",
+     "name": "Thomas Sorber",
+     "position": "C",
+     "age": 20,
+     "jersey": "12",
+     "gp": 0
+    },
+    {
+     "id": "5241364",
+     "name": "Bennett Stirtz",
+     "position": "G",
+     "age": 23,
+     "jersey": "14",
+     "gp": 25,
+     "min": 19.6,
+     "pts": 8.8,
+     "reb": 1.7,
+     "ast": 1.4
+    },
+    {
+     "id": "5159925",
+     "name": "Nikola Topic",
+     "position": "G",
+     "age": 21,
+     "jersey": "44",
+     "gp": 5,
+     "min": 9,
+     "pts": 2.4,
+     "reb": 1,
+     "ast": 1,
+     "last": {
+      "gp": 10,
+      "min": 16,
+      "pts": 5.2,
+      "reb": 1.9,
+      "ast": 4.4
+     }
+    },
+    {
+     "id": "4683692",
+     "name": "Cason Wallace",
+     "position": "G",
+     "age": 23,
+     "jersey": "22",
+     "gp": 3,
+     "min": 16.3,
+     "pts": 6.3,
+     "reb": 2.7,
+     "ast": 1.3,
+     "last": {
+      "gp": 77,
+      "min": 26.6,
+      "pts": 8.6,
+      "reb": 3.1,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4593803",
+     "name": "Jalen Williams",
+     "position": "G",
+     "age": 25,
+     "jersey": "8",
+     "gp": 3,
+     "min": 31.7,
+     "pts": 13.7,
+     "reb": 4.7,
+     "ast": 3.3,
+     "last": {
+      "gp": 33,
+      "min": 28.4,
+      "pts": 17.1,
+      "reb": 4.6,
+      "ast": 5.5
+     }
+    },
+    {
+     "id": "4432823",
+     "name": "Jaylin Williams",
+     "position": "F",
+     "age": 24,
+     "jersey": "6",
+     "gp": 10,
+     "min": 16.9,
+     "pts": 3,
+     "reb": 3.5,
+     "ast": 1.4,
+     "last": {
+      "gp": 65,
+      "min": 19.6,
+      "pts": 7.2,
+      "reb": 5.5,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "3133626",
+     "name": "Kenrich Williams",
+     "position": "G",
+     "age": 32,
+     "jersey": "34",
+     "gp": 25,
+     "min": 22.1,
+     "pts": 8.4,
+     "reb": 4.2,
+     "ast": 1.4,
+     "last": {
+      "gp": 56,
+      "min": 15.3,
+      "pts": 6.5,
+      "reb": 3.3,
+      "ast": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "slug": "orlando-magic",
+   "name": "Orlando Magic",
+   "espnId": 19,
+   "players": [
+    {
+     "id": "4432573",
+     "name": "Paolo Banchero",
+     "position": "F",
+     "age": 24,
+     "jersey": "5",
+     "gp": 2,
+     "min": 34,
+     "pts": 24.5,
+     "reb": 6.5,
+     "ast": 7.5,
+     "last": {
+      "gp": 72,
+      "min": 34.8,
+      "pts": 22.2,
+      "reb": 8.4,
+      "ast": 5.2
+     }
+    },
+    {
+     "id": "4066320",
+     "name": "Desmond Bane",
+     "position": "G",
+     "age": 28,
+     "jersey": "3",
+     "gp": 23,
+     "min": 34.3,
+     "pts": 18.8,
+     "reb": 3.6,
+     "ast": 3,
+     "last": {
+      "gp": 82,
+      "min": 33.6,
+      "pts": 20.1,
+      "reb": 4.1,
+      "ast": 4.1
+     }
+    },
+    {
+     "id": "4348700",
+     "name": "Goga Bitadze",
+     "position": "C",
+     "age": 27,
+     "jersey": "35",
+     "gp": 22,
+     "min": 17.4,
+     "pts": 5.4,
+     "reb": 5.4,
+     "ast": 1,
+     "last": {
+      "gp": 64,
+      "min": 15.2,
+      "pts": 5.9,
+      "reb": 5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4712849",
+     "name": "Anthony Black",
+     "position": "G",
+     "age": 22,
+     "jersey": "0",
+     "gp": 20,
+     "min": 31.3,
+     "pts": 14.1,
+     "reb": 5.2,
+     "ast": 5.4,
+     "last": {
+      "gp": 64,
+      "min": 29.8,
+      "pts": 15,
+      "reb": 3.8,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "4278572",
+     "name": "Jamal Cain",
+     "position": "F",
+     "age": 27,
+     "jersey": "8",
+     "gp": 19,
+     "min": 12.7,
+     "pts": 4.1,
+     "reb": 2.3,
+     "ast": 0.3,
+     "last": {
+      "gp": 40,
+      "min": 12.2,
+      "pts": 5.4,
+      "reb": 2,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "3133635",
+     "name": "Jevon Carter",
+     "position": "G",
+     "age": 31,
+     "jersey": "2",
+     "gp": 19,
+     "min": 13.1,
+     "pts": 4.6,
+     "reb": 1.1,
+     "ast": 1.5,
+     "last": {
+      "gp": 53,
+      "min": 16.4,
+      "pts": 6.4,
+      "reb": 1.7,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4277847",
+     "name": "Wendell Carter Jr.",
+     "position": "C",
+     "age": 27,
+     "jersey": "34",
+     "gp": 24,
+     "min": 31.9,
+     "pts": 12.2,
+     "reb": 8.8,
+     "ast": 1.5,
+     "last": {
+      "gp": 78,
+      "min": 29.3,
+      "pts": 11.8,
+      "reb": 7.4,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4397204",
+     "name": "Colin Castleton",
+     "position": "C",
+     "age": 26,
+     "jersey": "14",
+     "gp": 5,
+     "min": 3.4,
+     "pts": 1.8,
+     "reb": 1,
+     "ast": 0.4,
+     "last": {
+      "gp": 4,
+      "min": 5.3,
+      "pts": 1.3,
+      "reb": 2,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4702382",
+     "name": "Tristan da Silva",
+     "position": "F",
+     "age": 25,
+     "jersey": "23",
+     "gp": 22,
+     "min": 29.9,
+     "pts": 14.5,
+     "reb": 3.7,
+     "ast": 1.6,
+     "last": {
+      "gp": 77,
+      "min": 24.7,
+      "pts": 9.9,
+      "reb": 3.7,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "4065654",
+     "name": "Jonathan Isaac",
+     "position": "F",
+     "age": 29,
+     "jersey": "1",
+     "gp": 0,
+     "last": {
+      "gp": 52,
+      "min": 10,
+      "pts": 2.6,
+      "reb": 2.5,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "4593034",
+     "name": "Alex Morales",
+     "position": "G",
+     "age": 29,
+     "jersey": "30",
+     "gp": 12,
+     "min": 9.5,
+     "pts": 1.4,
+     "reb": 1.8,
+     "ast": 0.6,
+     "last": {
+      "gp": 4,
+      "min": 6,
+      "pts": 2,
+      "reb": 0.8,
+      "ast": 1
+     }
+    },
+    {
+     "id": "5107251",
+     "name": "Izaiyah Nelson",
+     "position": "F",
+     "age": 23,
+     "jersey": "25",
+     "gp": 0
+    },
+    {
+     "id": "5214637",
+     "name": "Noah Penda",
+     "position": "F",
+     "age": 21,
+     "jersey": "93",
+     "gp": 0,
+     "last": {
+      "gp": 59,
+      "min": 12.8,
+      "pts": 3.8,
+      "reb": 3.2,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "4397140",
+     "name": "Kevin Porter Jr.",
+     "position": "G",
+     "age": 26,
+     "jersey": "7",
+     "gp": 5,
+     "min": 17.2,
+     "pts": 10.6,
+     "reb": 4,
+     "ast": 2,
+     "last": {
+      "gp": 38,
+      "min": 33.2,
+      "pts": 17.4,
+      "reb": 5.2,
+      "ast": 7.4
+     }
+    },
+    {
+     "id": "5239561",
+     "name": "Jase Richardson",
+     "position": "G",
+     "age": 21,
+     "jersey": "11",
+     "gp": 17,
+     "min": 15.2,
+     "pts": 4.4,
+     "reb": 1.3,
+     "ast": 1.6,
+     "last": {
+      "gp": 54,
+      "min": 10.9,
+      "pts": 4.4,
+      "reb": 1.2,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "4432165",
+     "name": "Jalen Suggs",
+     "position": "G",
+     "age": 25,
+     "jersey": "4",
+     "gp": 16,
+     "min": 28.3,
+     "pts": 10.5,
+     "reb": 5.6,
+     "ast": 4.6,
+     "last": {
+      "gp": 57,
+      "min": 27.6,
+      "pts": 13.8,
+      "reb": 3.9,
+      "ast": 5.5
+     }
+    },
+    {
+     "id": "6478",
+     "name": "Nikola Vucevic",
+     "position": "C",
+     "age": 36,
+     "jersey": "9",
+     "gp": 21,
+     "min": 12.5,
+     "pts": 3.8,
+     "reb": 3.6,
+     "ast": 1.1,
+     "last": {
+      "gp": 64,
+      "min": 28.4,
+      "pts": 15.1,
+      "reb": 8.4,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4566434",
+     "name": "Franz Wagner",
+     "position": "F",
+     "age": 25,
+     "jersey": "22",
+     "gp": 23,
+     "min": 35.6,
+     "pts": 24.7,
+     "reb": 6.7,
+     "ast": 7.7,
+     "last": {
+      "gp": 34,
+      "min": 30,
+      "pts": 20.6,
+      "reb": 5.2,
+      "ast": 3.3
+     }
+    }
+   ]
+  },
+  {
+   "slug": "philadelphia-76ers",
+   "name": "Philadelphia 76ers",
+   "espnId": 20,
+   "players": [
+    {
+     "id": "4870562",
+     "name": "Dominick Barlow",
+     "position": "F",
+     "age": 23,
+     "jersey": "25",
+     "gp": 9,
+     "min": 18.7,
+     "pts": 9.7,
+     "reb": 5,
+     "ast": 0.7,
+     "last": {
+      "gp": 71,
+      "min": 23.8,
+      "pts": 7.7,
+      "reb": 4.8,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "5105637",
+     "name": "Adem Bona",
+     "position": "C",
+     "age": 23,
+     "jersey": "30",
+     "gp": 19,
+     "min": 14.3,
+     "pts": 2.9,
+     "reb": 4.5,
+     "ast": 0.7,
+     "last": {
+      "gp": 71,
+      "min": 17.4,
+      "pts": 4.8,
+      "reb": 4.3,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "3917376",
+     "name": "Jaylen Brown",
+     "position": "G",
+     "age": 30,
+     "jersey": "7",
+     "gp": 16,
+     "min": 33.2,
+     "pts": 21.4,
+     "reb": 6,
+     "ast": 3.4,
+     "last": {
+      "gp": 71,
+      "min": 34.4,
+      "pts": 28.7,
+      "reb": 6.9,
+      "ast": 5.1
+     }
+    },
+    {
+     "id": "2581018",
+     "name": "Kentavious Caldwell-Pope",
+     "position": "G",
+     "age": 33,
+     "jersey": "1",
+     "gp": 27,
+     "min": 24.3,
+     "pts": 6.3,
+     "reb": 2.5,
+     "ast": 1.5,
+     "last": {
+      "gp": 51,
+      "min": 21.3,
+      "pts": 8.4,
+      "reb": 2.5,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "5124612",
+     "name": "VJ Edgecombe",
+     "position": "G",
+     "age": 21,
+     "jersey": "77",
+     "gp": 26,
+     "min": 34.1,
+     "pts": 13.3,
+     "reb": 5.7,
+     "ast": 4.6,
+     "last": {
+      "gp": 75,
+      "min": 35,
+      "pts": 16,
+      "reb": 5.6,
+      "ast": 4.2
+     }
+    },
+    {
+     "id": "4711297",
+     "name": "Justin Edwards",
+     "position": "F",
+     "age": 23,
+     "jersey": "11",
+     "gp": 14,
+     "min": 7.6,
+     "pts": 2.9,
+     "reb": 1,
+     "ast": 0.1,
+     "last": {
+      "gp": 64,
+      "min": 15.3,
+      "pts": 6,
+      "reb": 1.5,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "3059318",
+     "name": "Joel Embiid",
+     "position": "C",
+     "age": 32,
+     "jersey": "21",
+     "gp": 20,
+     "min": 31.9,
+     "pts": 19.6,
+     "reb": 9.1,
+     "ast": 4.5,
+     "last": {
+      "gp": 38,
+      "min": 31.6,
+      "pts": 26.9,
+      "reb": 7.7,
+      "ast": 3.9
+     }
+    },
+    {
+     "id": "3904625",
+     "name": "Tacko Fall",
+     "position": "C",
+     "age": 31,
+     "jersey": "99",
+     "gp": 11,
+     "min": 6,
+     "pts": 1.8,
+     "reb": 1.7,
+     "ast": 0.1
+    },
+    {
+     "id": "4871141",
+     "name": "Ariel Hukporti",
+     "position": "C",
+     "age": 24,
+     "jersey": "55",
+     "gp": 0,
+     "last": {
+      "gp": 54,
+      "min": 9.2,
+      "pts": 2.2,
+      "reb": 2.9,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "1966",
+     "name": "LeBron James",
+     "position": "F",
+     "age": 41,
+     "jersey": "23",
+     "gp": 21,
+     "min": 32.6,
+     "pts": 17.5,
+     "reb": 6.4,
+     "ast": 6.4,
+     "last": {
+      "gp": 60,
+      "min": 33.2,
+      "pts": 20.9,
+      "reb": 6.1,
+      "ast": 7.2
+     }
+    },
+    {
+     "id": "4433144",
+     "name": "Caleb Love",
+     "position": "G",
+     "age": 25,
+     "jersey": "8",
+     "gp": 6,
+     "min": 5.8,
+     "pts": 1.3,
+     "reb": 0.5,
+     "ast": 0.3,
+     "last": {
+      "gp": 49,
+      "min": 20.7,
+      "pts": 10.4,
+      "reb": 2.3,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4431678",
+     "name": "Tyrese Maxey",
+     "position": "G",
+     "age": 26,
+     "jersey": "0",
+     "gp": 26,
+     "min": 35.1,
+     "pts": 24.3,
+     "reb": 3.3,
+     "ast": 5.3,
+     "last": {
+      "gp": 70,
+      "min": 38,
+      "pts": 28.3,
+      "reb": 4.1,
+      "ast": 6.6
+     }
+    },
+    {
+     "id": "4873090",
+     "name": "Labaron Philon Jr.",
+     "position": "G",
+     "age": 21,
+     "jersey": "00",
+     "gp": 20,
+     "min": 7.8,
+     "pts": 3.5,
+     "reb": 0.8,
+     "ast": 0.9
+    },
+    {
+     "id": "5099752",
+     "name": "Rayan Rupert",
+     "position": "G",
+     "age": 22,
+     "jersey": "12",
+     "gp": 5,
+     "min": 7.6,
+     "pts": 2.4,
+     "reb": 2.6,
+     "ast": 0.6,
+     "last": {
+      "gp": 64,
+      "min": 16.8,
+      "pts": 5.2,
+      "reb": 2.9,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "4351851",
+     "name": "Anfernee Simons",
+     "position": "G",
+     "age": 27,
+     "jersey": "5",
+     "gp": 27,
+     "min": 22.2,
+     "pts": 9.7,
+     "reb": 1.6,
+     "ast": 1.1,
+     "last": {
+      "gp": 55,
+      "min": 24.9,
+      "pts": 14.3,
+      "reb": 2.5,
+      "ast": 2.4
+     }
+    },
+    {
+     "id": "3912848",
+     "name": "Dean Wade",
+     "position": "F",
+     "age": 30,
+     "jersey": "45",
+     "gp": 15,
+     "min": 26.6,
+     "pts": 4.7,
+     "reb": 4.4,
+     "ast": 1.7,
+     "last": {
+      "gp": 59,
+      "min": 22.3,
+      "pts": 5.8,
+      "reb": 4.2,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4432446",
+     "name": "Jabari Walker",
+     "position": "F",
+     "age": 24,
+     "jersey": "33",
+     "gp": 23,
+     "min": 14.5,
+     "pts": 5.7,
+     "reb": 4.3,
+     "ast": 0.8,
+     "last": {
+      "gp": 64,
+      "min": 11.9,
+      "pts": 4.3,
+      "reb": 3,
+      "ast": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "phoenix-suns",
+   "name": "Phoenix Suns",
+   "espnId": 21,
+   "players": [
+    {
+     "id": "3136193",
+     "name": "Devin Booker",
+     "position": "G",
+     "age": 30,
+     "jersey": "15",
+     "gp": 25,
+     "min": 35,
+     "pts": 24.8,
+     "reb": 2.6,
+     "ast": 5,
+     "last": {
+      "gp": 64,
+      "min": 33.5,
+      "pts": 26.1,
+      "reb": 3.9,
+      "ast": 6
+     }
+    },
+    {
+     "id": "4280245",
+     "name": "Jamaree Bouyea",
+     "position": "G",
+     "age": 27,
+     "jersey": "17",
+     "gp": 12,
+     "min": 4.8,
+     "pts": 2.2,
+     "reb": 0.4,
+     "ast": 1.2,
+     "last": {
+      "gp": 46,
+      "min": 14,
+      "pts": 5.7,
+      "reb": 1.8,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4066383",
+     "name": "Miles Bridges",
+     "position": "F",
+     "age": 28,
+     "jersey": "22",
+     "gp": 25,
+     "min": 29.1,
+     "pts": 14.6,
+     "reb": 6.9,
+     "ast": 3,
+     "last": {
+      "gp": 77,
+      "min": 31,
+      "pts": 17.1,
+      "reb": 5.8,
+      "ast": 3.2
+     }
+    },
+    {
+     "id": "3155526",
+     "name": "Dillon Brooks",
+     "position": "F",
+     "age": 30,
+     "jersey": "3",
+     "gp": 25,
+     "min": 29.8,
+     "pts": 17.4,
+     "reb": 3.5,
+     "ast": 2.4,
+     "last": {
+      "gp": 56,
+      "min": 30.4,
+      "pts": 20.2,
+      "reb": 3.6,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4888725",
+     "name": "Ryan Dunn",
+     "position": "F",
+     "age": 23,
+     "jersey": "0",
+     "gp": 25,
+     "min": 15.7,
+     "pts": 4.2,
+     "reb": 3.8,
+     "ast": 1.1,
+     "last": {
+      "gp": 70,
+      "min": 19.4,
+      "pts": 5.8,
+      "reb": 4.2,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5105977",
+     "name": "Rasheer Fleming",
+     "position": "F",
+     "age": 22,
+     "jersey": "20",
+     "gp": 10,
+     "min": 5.1,
+     "pts": 1.1,
+     "reb": 0.8,
+     "ast": 0.1,
+     "last": {
+      "gp": 55,
+      "min": 12.2,
+      "pts": 4.3,
+      "reb": 2.3,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4278585",
+     "name": "Collin Gillespie",
+     "position": "G",
+     "age": 27,
+     "jersey": "12",
+     "gp": 25,
+     "min": 25.6,
+     "pts": 10.4,
+     "reb": 3.3,
+     "ast": 3.9,
+     "last": {
+      "gp": 80,
+      "min": 28.5,
+      "pts": 12.7,
+      "reb": 4.1,
+      "ast": 4.6
+     }
+    },
+    {
+     "id": "4278402",
+     "name": "Jordan Goodwin",
+     "position": "G",
+     "age": 28,
+     "jersey": "23",
+     "gp": 21,
+     "min": 20.6,
+     "pts": 7.7,
+     "reb": 4.4,
+     "ast": 2.6,
+     "last": {
+      "gp": 70,
+      "min": 22.5,
+      "pts": 8.7,
+      "reb": 4.9,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "4601023",
+     "name": "Oso Ighodaro",
+     "position": "F",
+     "age": 24,
+     "jersey": "11",
+     "gp": 23,
+     "min": 22.8,
+     "pts": 5.8,
+     "reb": 4.9,
+     "ast": 3,
+     "last": {
+      "gp": 82,
+      "min": 22,
+      "pts": 6.5,
+      "reb": 5.1,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "3913174",
+     "name": "Luke Kennard",
+     "position": "G",
+     "age": 30,
+     "jersey": "8",
+     "gp": 21,
+     "min": 17.2,
+     "pts": 7.3,
+     "reb": 1.7,
+     "ast": 1.5,
+     "last": {
+      "gp": 78,
+      "min": 21.5,
+      "pts": 8.4,
+      "reb": 2.3,
+      "ast": 2.2
+     }
+    },
+    {
+     "id": "5203685",
+     "name": "Khaman Maluach",
+     "position": "C",
+     "age": 20,
+     "jersey": "10",
+     "gp": 25,
+     "min": 19.5,
+     "pts": 7.6,
+     "reb": 6.3,
+     "ast": 0.9,
+     "last": {
+      "gp": 46,
+      "min": 8.9,
+      "pts": 3,
+      "reb": 2.9,
+      "ast": 0.1
+     }
+    },
+    {
+     "id": "3907497",
+     "name": "Dejounte Murray",
+     "position": "G",
+     "age": 30,
+     "jersey": "5",
+     "gp": 12,
+     "min": 28.1,
+     "pts": 12.7,
+     "reb": 4.3,
+     "ast": 3.9,
+     "last": {
+      "gp": 14,
+      "min": 27.8,
+      "pts": 16.7,
+      "reb": 5.4,
+      "ast": 6.4
+     }
+    },
+    {
+     "id": "5041953",
+     "name": "Koa Peat",
+     "position": "F",
+     "age": 19,
+     "jersey": "18",
+     "gp": 14,
+     "min": 4.4,
+     "pts": 2.6,
+     "reb": 0.7,
+     "ast": 0.1
+    },
+    {
+     "id": "4066268",
+     "name": "Duop Reath",
+     "position": "C",
+     "age": 30,
+     "jersey": "26",
+     "gp": 8,
+     "min": 4.6,
+     "pts": 2.6,
+     "reb": 1.3,
+     "ast": 0,
+     "last": {
+      "gp": 32,
+      "min": 8.1,
+      "pts": 2.9,
+      "reb": 1.2,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4592714",
+     "name": "Pat Spencer",
+     "position": "G",
+     "age": 30,
+     "jersey": "61",
+     "gp": 7,
+     "min": 3.4,
+     "pts": 0.7,
+     "reb": 0.7,
+     "ast": 0.7,
+     "last": {
+      "gp": 66,
+      "min": 18.6,
+      "pts": 7.2,
+      "reb": 2.4,
+      "ast": 3.5
+     }
+    },
+    {
+     "id": "4431695",
+     "name": "Drew Timme",
+     "position": "F",
+     "age": 26,
+     "jersey": "2",
+     "gp": 1,
+     "min": 3,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 27,
+      "min": 8.7,
+      "pts": 3.4,
+      "reb": 1.2,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4701232",
+     "name": "Mark Williams",
+     "position": "C",
+     "age": 24,
+     "jersey": "25",
+     "gp": 0,
+     "last": {
+      "gp": 60,
+      "min": 23.6,
+      "pts": 11.7,
+      "reb": 8,
+      "ast": 1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "portland-trail-blazers",
+   "name": "Portland Trail Blazers",
+   "espnId": 22,
+   "players": [
+    {
+     "id": "4683021",
+     "name": "Deni Avdija",
+     "position": "F",
+     "age": 25,
+     "jersey": "8",
+     "gp": 24,
+     "min": 32.8,
+     "pts": 24.1,
+     "reb": 7.1,
+     "ast": 6.2,
+     "last": {
+      "gp": 66,
+      "min": 33.3,
+      "pts": 24.2,
+      "reb": 6.9,
+      "ast": 6.7
+     }
+    },
+    {
+     "id": "4431736",
+     "name": "Toumani Camara",
+     "position": "F",
+     "age": 26,
+     "jersey": "33",
+     "gp": 26,
+     "min": 31.4,
+     "pts": 12.8,
+     "reb": 4.3,
+     "ast": 1.6,
+     "last": {
+      "gp": 82,
+      "min": 33.3,
+      "pts": 13.4,
+      "reb": 5.1,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4592435",
+     "name": "Branden Carlson",
+     "position": "C",
+     "age": 27,
+     "jersey": "10",
+     "gp": 18,
+     "min": 7.9,
+     "pts": 1.9,
+     "reb": 2,
+     "ast": 0.3,
+     "last": {
+      "gp": 42,
+      "min": 11.6,
+      "pts": 5.8,
+      "reb": 3,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "5081727",
+     "name": "Sidy Cissoko",
+     "position": "G",
+     "age": 22,
+     "jersey": "91",
+     "gp": 26,
+     "min": 25.7,
+     "pts": 7.9,
+     "reb": 3.9,
+     "ast": 1.9,
+     "last": {
+      "gp": 75,
+      "min": 19.1,
+      "pts": 5.1,
+      "reb": 2.2,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "5105565",
+     "name": "Donovan Clingan",
+     "position": "C",
+     "age": 22,
+     "jersey": "23",
+     "gp": 26,
+     "min": 27.4,
+     "pts": 11.3,
+     "reb": 11.1,
+     "ast": 2.2,
+     "last": {
+      "gp": 77,
+      "min": 27.2,
+      "pts": 12.1,
+      "reb": 11.6,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "5217746",
+     "name": "Yang Hansen",
+     "position": "C",
+     "age": 21,
+     "jersey": "16",
+     "gp": 11,
+     "min": 8.4,
+     "pts": 2.9,
+     "reb": 2.3,
+     "ast": 0.8,
+     "last": {
+      "gp": 43,
+      "min": 7,
+      "pts": 2.2,
+      "reb": 1.5,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "4683678",
+     "name": "Scoot Henderson",
+     "position": "G",
+     "age": 22,
+     "jersey": "00",
+     "gp": 26,
+     "min": 25.1,
+     "pts": 11.8,
+     "reb": 2.7,
+     "ast": 2,
+     "last": {
+      "gp": 30,
+      "min": 24.9,
+      "pts": 14.2,
+      "reb": 2.7,
+      "ast": 3.7
+     }
+    },
+    {
+     "id": "3995",
+     "name": "Jrue Holiday",
+     "position": "G",
+     "age": 36,
+     "jersey": "5",
+     "gp": 22,
+     "min": 28,
+     "pts": 13.8,
+     "reb": 3.8,
+     "ast": 4.5,
+     "last": {
+      "gp": 53,
+      "min": 29.4,
+      "pts": 16.3,
+      "reb": 4.6,
+      "ast": 6.1
+     }
+    },
+    {
+     "id": "4703889",
+     "name": "Jayson Kent",
+     "position": "G",
+     "age": 24,
+     "jersey": "29",
+     "gp": 15,
+     "min": 13.1,
+     "pts": 4.5,
+     "reb": 1.8,
+     "ast": 0.3,
+     "last": {
+      "gp": 5,
+      "min": 4.4,
+      "pts": 2,
+      "reb": 1,
+      "ast": 0
+     }
+    },
+    {
+     "id": "4578893",
+     "name": "Vit Krejci",
+     "position": "G",
+     "age": 26,
+     "jersey": "27",
+     "gp": 7,
+     "min": 10.3,
+     "pts": 2.7,
+     "reb": 1.6,
+     "ast": 1.1,
+     "last": {
+      "gp": 65,
+      "min": 21.4,
+      "pts": 8.5,
+      "reb": 2.3,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "6606",
+     "name": "Damian Lillard",
+     "position": "G",
+     "age": 36,
+     "jersey": "0",
+     "gp": 18,
+     "min": 29.9,
+     "pts": 20.9,
+     "reb": 3.2,
+     "ast": 4.2
+    },
+    {
+     "id": "4279888",
+     "name": "Ja Morant",
+     "position": "G",
+     "age": 27,
+     "jersey": "1",
+     "gp": 11,
+     "min": 29.5,
+     "pts": 17.5,
+     "reb": 2.9,
+     "ast": 4.6,
+     "last": {
+      "gp": 20,
+      "min": 28.5,
+      "pts": 19.5,
+      "reb": 3.3,
+      "ast": 8.1
+     }
+    },
+    {
+     "id": "4066399",
+     "name": "Micah Potter",
+     "position": "C",
+     "age": 28,
+     "jersey": "9",
+     "gp": 17,
+     "min": 8.6,
+     "pts": 2.6,
+     "reb": 2.5,
+     "ast": 0.6,
+     "last": {
+      "gp": 47,
+      "min": 19.3,
+      "pts": 9.7,
+      "reb": 5,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4914336",
+     "name": "Shaedon Sharpe",
+     "position": "G",
+     "age": 23,
+     "jersey": "17",
+     "gp": 0,
+     "last": {
+      "gp": 50,
+      "min": 29.4,
+      "pts": 20.8,
+      "reb": 4.3,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4593043",
+     "name": "John Tonje",
+     "position": "F",
+     "age": 25,
+     "jersey": "2",
+     "gp": 8,
+     "min": 3.9,
+     "pts": 2.4,
+     "reb": 1.1,
+     "ast": 0.5,
+     "last": {
+      "gp": 6,
+      "min": 7,
+      "pts": 2.5,
+      "reb": 1,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4066211",
+     "name": "Robert Williams III",
+     "position": "C",
+     "age": 29,
+     "jersey": "35",
+     "gp": 20,
+     "min": 16.5,
+     "pts": 5.4,
+     "reb": 6.4,
+     "ast": 0.9,
+     "last": {
+      "gp": 59,
+      "min": 17.1,
+      "pts": 6.7,
+      "reb": 7,
+      "ast": 1
+     }
+    },
+    {
+     "id": "4706557",
+     "name": "Chris Youngblood",
+     "position": "G",
+     "age": 24,
+     "jersey": "11",
+     "gp": 10,
+     "min": 11.1,
+     "pts": 4.4,
+     "reb": 1.2,
+     "ast": 0.7,
+     "last": {
+      "gp": 34,
+      "min": 5.4,
+      "pts": 2.1,
+      "reb": 0.8,
+      "ast": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sacramento-kings",
+   "name": "Sacramento Kings",
+   "espnId": 23,
+   "players": [
+    {
+     "id": "4431679",
+     "name": "Precious Achiuwa",
+     "position": "F",
+     "age": 27,
+     "jersey": "9",
+     "gp": 21,
+     "min": 23,
+     "pts": 9.5,
+     "reb": 5.5,
+     "ast": 1.1,
+     "last": {
+      "gp": 73,
+      "min": 23.9,
+      "pts": 10.1,
+      "reb": 6.7,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "5142620",
+     "name": "Darius Acuff Jr.",
+     "position": "G",
+     "age": 20,
+     "jersey": "5",
+     "gp": 24,
+     "min": 37,
+     "pts": 25.5,
+     "reb": 3.7,
+     "ast": 6.8
+    },
+    {
+     "id": "4395650",
+     "name": "Leaky Black",
+     "position": "F",
+     "age": 27,
+     "jersey": "19",
+     "gp": 20,
+     "min": 17.4,
+     "pts": 3.8,
+     "reb": 2.9,
+     "ast": 1.5,
+     "last": {
+      "gp": 15,
+      "min": 28.9,
+      "pts": 7.1,
+      "reb": 5,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4433174",
+     "name": "Dylan Cardwell",
+     "position": "C",
+     "age": 24,
+     "jersey": "32",
+     "gp": 16,
+     "min": 13.5,
+     "pts": 3.4,
+     "reb": 4.5,
+     "ast": 0.8,
+     "last": {
+      "gp": 44,
+      "min": 20.6,
+      "pts": 5.4,
+      "reb": 7.5,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4065732",
+     "name": "De'Andre Hunter",
+     "position": "F",
+     "age": 29,
+     "jersey": "15",
+     "gp": 22,
+     "min": 34.4,
+     "pts": 15,
+     "reb": 4.5,
+     "ast": 2.1,
+     "last": {
+      "gp": 45,
+      "min": 26.1,
+      "pts": 13.7,
+      "reb": 4.1,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4917149",
+     "name": "Alex Karaban",
+     "position": "F",
+     "age": 24,
+     "jersey": "33",
+     "gp": 9,
+     "min": 9.6,
+     "pts": 0.8,
+     "reb": 1.2,
+     "ast": 0.3
+    },
+    {
+     "id": "3064440",
+     "name": "Zach LaVine",
+     "position": "G",
+     "age": 31,
+     "jersey": "8",
+     "gp": 17,
+     "min": 32.9,
+     "pts": 20.3,
+     "reb": 4,
+     "ast": 2.6,
+     "last": {
+      "gp": 39,
+      "min": 31.4,
+      "pts": 19.2,
+      "reb": 2.8,
+      "ast": 2.3
+     }
+    },
+    {
+     "id": "5107897",
+     "name": "Jonathan Mogbo",
+     "position": "F",
+     "age": 25,
+     "jersey": "22",
+     "gp": 5,
+     "min": 14.4,
+     "pts": 3,
+     "reb": 2.2,
+     "ast": 0.8,
+     "last": {
+      "gp": 40,
+      "min": 6.2,
+      "pts": 1.5,
+      "reb": 1.7,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4066262",
+     "name": "Malik Monk",
+     "position": "G",
+     "age": 28,
+     "jersey": "0",
+     "gp": 20,
+     "min": 16,
+     "pts": 7.6,
+     "reb": 1.2,
+     "ast": 3.2,
+     "last": {
+      "gp": 62,
+      "min": 22,
+      "pts": 12.5,
+      "reb": 1.9,
+      "ast": 3
+     }
+    },
+    {
+     "id": "4594327",
+     "name": "Keegan Murray",
+     "position": "F",
+     "age": 26,
+     "jersey": "13",
+     "gp": 16,
+     "min": 31.8,
+     "pts": 11.4,
+     "reb": 4.9,
+     "ast": 1.6,
+     "last": {
+      "gp": 23,
+      "min": 34.5,
+      "pts": 14,
+      "reb": 5.7,
+      "ast": 1.7
+     }
+    },
+    {
+     "id": "4709131",
+     "name": "Sean Pedulla",
+     "position": "G",
+     "age": 24,
+     "jersey": "3",
+     "gp": 0,
+     "last": {
+      "gp": 7,
+      "min": 4.4,
+      "pts": 1.9,
+      "reb": 0.4,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "4279318",
+     "name": "Daeqwon Plowden",
+     "position": "G",
+     "age": 28,
+     "jersey": "29",
+     "gp": 16,
+     "min": 10.4,
+     "pts": 3.1,
+     "reb": 1,
+     "ast": 0.3,
+     "last": {
+      "gp": 32,
+      "min": 26.4,
+      "pts": 10.8,
+      "reb": 3,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4898371",
+     "name": "Maxime Raynaud",
+     "position": "C",
+     "age": 23,
+     "jersey": "42",
+     "gp": 4,
+     "min": 17.3,
+     "pts": 9.3,
+     "reb": 3.3,
+     "ast": 3.5,
+     "last": {
+      "gp": 74,
+      "min": 26.5,
+      "pts": 12.5,
+      "reb": 7.5,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "3155942",
+     "name": "Domantas Sabonis",
+     "position": "F",
+     "age": 30,
+     "jersey": "11",
+     "gp": 23,
+     "min": 31.6,
+     "pts": 13.9,
+     "reb": 12.9,
+     "ast": 4.8,
+     "last": {
+      "gp": 19,
+      "min": 29.7,
+      "pts": 15.8,
+      "reb": 11.4,
+      "ast": 4.1
+     }
+    },
+    {
+     "id": "5106058",
+     "name": "Emanuel Sharp",
+     "position": "G",
+     "age": 22,
+     "jersey": "34",
+     "gp": 24,
+     "min": 17.2,
+     "pts": 5.3,
+     "reb": 1.3,
+     "ast": 0.8
+    },
+    {
+     "id": "3907387",
+     "name": "Ben Simmons",
+     "position": "G",
+     "age": 30,
+     "jersey": "25",
+     "gp": 0
+    },
+    {
+     "id": "3137259",
+     "name": "Gabe Vincent",
+     "position": "G",
+     "age": 30,
+     "jersey": null,
+     "gp": 7,
+     "min": 13,
+     "pts": 4.3,
+     "reb": 0.9,
+     "ast": 1.4,
+     "last": {
+      "gp": 53,
+      "min": 16.6,
+      "pts": 4.4,
+      "reb": 1,
+      "ast": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "slug": "san-antonio-spurs",
+   "name": "San Antonio Spurs",
+   "espnId": 24,
+   "players": [
+    {
+     "id": "6578",
+     "name": "Harrison Barnes",
+     "position": "F",
+     "age": 34,
+     "jersey": "40",
+     "gp": 24,
+     "min": 14,
+     "pts": 4.8,
+     "reb": 1.3,
+     "ast": 0.9,
+     "last": {
+      "gp": 77,
+      "min": 25.8,
+      "pts": 9.9,
+      "reb": 2.8,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "5105337",
+     "name": "Maliq Brown",
+     "position": "F",
+     "age": 23,
+     "jersey": "15",
+     "gp": 2,
+     "min": 1,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0.5
+    },
+    {
+     "id": "5061568",
+     "name": "Carter Bryant",
+     "position": "F",
+     "age": 21,
+     "jersey": "11",
+     "gp": 26,
+     "min": 14.5,
+     "pts": 3.9,
+     "reb": 2.2,
+     "ast": 0.9,
+     "last": {
+      "gp": 71,
+      "min": 11.5,
+      "pts": 4.2,
+      "reb": 2.5,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "4845367",
+     "name": "Stephon Castle",
+     "position": "G",
+     "age": 22,
+     "jersey": "5",
+     "gp": 26,
+     "min": 31.5,
+     "pts": 17.8,
+     "reb": 5.6,
+     "ast": 6.7,
+     "last": {
+      "gp": 68,
+      "min": 30,
+      "pts": 16.7,
+      "reb": 5.3,
+      "ast": 7.4
+     }
+    },
+    {
+     "id": "4592479",
+     "name": "Julian Champagnie",
+     "position": "F",
+     "age": 25,
+     "jersey": "30",
+     "gp": 27,
+     "min": 28,
+     "pts": 10.3,
+     "reb": 4.5,
+     "ast": 1.6,
+     "last": {
+      "gp": 82,
+      "min": 27.6,
+      "pts": 11.1,
+      "reb": 5.8,
+      "ast": 1.5
+     }
+    },
+    {
+     "id": "4066259",
+     "name": "De'Aaron Fox",
+     "position": "G",
+     "age": 28,
+     "jersey": "4",
+     "gp": 22,
+     "min": 29.6,
+     "pts": 12.7,
+     "reb": 4,
+     "ast": 5.8,
+     "last": {
+      "gp": 72,
+      "min": 31,
+      "pts": 18.6,
+      "reb": 3.8,
+      "ast": 6.2
+     }
+    },
+    {
+     "id": "5107968",
+     "name": "Ja'Kobi Gillespie",
+     "position": "G",
+     "age": 22,
+     "jersey": "17",
+     "gp": 7,
+     "min": 9,
+     "pts": 3.6,
+     "reb": 0.7,
+     "ast": 1.1
+    },
+    {
+     "id": "5037871",
+     "name": "Dylan Harper",
+     "position": "G",
+     "age": 20,
+     "jersey": "2",
+     "gp": 20,
+     "min": 30,
+     "pts": 18.9,
+     "reb": 4.9,
+     "ast": 4.3,
+     "last": {
+      "gp": 69,
+      "min": 22.6,
+      "pts": 11.8,
+      "reb": 3.4,
+      "ast": 3.9
+     }
+    },
+    {
+     "id": "6440",
+     "name": "Tobias Harris",
+     "position": "F",
+     "age": 34,
+     "jersey": "23",
+     "gp": 2,
+     "min": 18.5,
+     "pts": 8.5,
+     "reb": 5,
+     "ast": 1.5,
+     "last": {
+      "gp": 63,
+      "min": 27.7,
+      "pts": 13.3,
+      "reb": 5.1,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "4395723",
+     "name": "Keldon Johnson",
+     "position": "F",
+     "age": 27,
+     "jersey": "3",
+     "gp": 25,
+     "min": 23.3,
+     "pts": 8.3,
+     "reb": 5.2,
+     "ast": 2.2,
+     "last": {
+      "gp": 82,
+      "min": 23.3,
+      "pts": 13.2,
+      "reb": 5.4,
+      "ast": 1.4
+     }
+    },
+    {
+     "id": "4713010",
+     "name": "David Jones Garcia",
+     "position": "F",
+     "age": 25,
+     "jersey": "25",
+     "gp": 7,
+     "min": 3,
+     "pts": 0.9,
+     "reb": 0.4,
+     "ast": 0,
+     "last": {
+      "gp": 11,
+      "min": 6.2,
+      "pts": 2.9,
+      "reb": 1.2,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "3064560",
+     "name": "Luke Kornet",
+     "position": "C",
+     "age": 31,
+     "jersey": "7",
+     "gp": 25,
+     "min": 14.9,
+     "pts": 3.8,
+     "reb": 3.6,
+     "ast": 1.2,
+     "last": {
+      "gp": 68,
+      "min": 21,
+      "pts": 6.5,
+      "reb": 6.1,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "3134916",
+     "name": "Jordan McLaughlin",
+     "position": "G",
+     "age": 30,
+     "jersey": "0",
+     "gp": 19,
+     "min": 11.1,
+     "pts": 2.9,
+     "reb": 1.5,
+     "ast": 1.5,
+     "last": {
+      "gp": 44,
+      "min": 6.4,
+      "pts": 2,
+      "reb": 0.7,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "5101845",
+     "name": "Jayden Quaintance",
+     "position": "F",
+     "age": 19,
+     "jersey": "22",
+     "gp": 0
+    },
+    {
+     "id": "5105809",
+     "name": "Tarris Reed Jr.",
+     "position": "C",
+     "age": 23,
+     "jersey": "10",
+     "gp": 16,
+     "min": 7.6,
+     "pts": 2.1,
+     "reb": 3.3,
+     "ast": 0.3
+    },
+    {
+     "id": "4395630",
+     "name": "Devin Vassell",
+     "position": "G",
+     "age": 26,
+     "jersey": "24",
+     "gp": 25,
+     "min": 31.4,
+     "pts": 12,
+     "reb": 3.8,
+     "ast": 2.9,
+     "last": {
+      "gp": 67,
+      "min": 30.5,
+      "pts": 13.9,
+      "reb": 4,
+      "ast": 2.5
+     }
+    },
+    {
+     "id": "5104157",
+     "name": "Victor Wembanyama",
+     "position": "F",
+     "age": 22,
+     "jersey": "1",
+     "gp": 25,
+     "min": 31.6,
+     "pts": 32.4,
+     "reb": 12.4,
+     "ast": 3.2,
+     "last": {
+      "gp": 64,
+      "min": 29.2,
+      "pts": 25,
+      "reb": 11.5,
+      "ast": 3.1
+     }
+    }
+   ]
+  },
+  {
+   "slug": "toronto-raptors",
+   "name": "Toronto Raptors",
+   "espnId": 28,
+   "players": [
+    {
+     "id": "2993874",
+     "name": "Kyle Anderson",
+     "position": "F",
+     "age": 33,
+     "jersey": "12",
+     "gp": 12,
+     "min": 7.3,
+     "pts": 1.5,
+     "reb": 1.3,
+     "ast": 1.5,
+     "last": {
+      "gp": 43,
+      "min": 19.8,
+      "pts": 6.2,
+      "reb": 3.5,
+      "ast": 2.9
+     }
+    },
+    {
+     "id": "4433134",
+     "name": "Scottie Barnes",
+     "position": "F",
+     "age": 25,
+     "jersey": "4",
+     "gp": 19,
+     "min": 35.4,
+     "pts": 28.7,
+     "reb": 6.9,
+     "ast": 5.7,
+     "last": {
+      "gp": 80,
+      "min": 33.5,
+      "pts": 18.1,
+      "reb": 7.5,
+      "ast": 5.9
+     }
+    },
+    {
+     "id": "4395625",
+     "name": "RJ Barrett",
+     "position": "F",
+     "age": 26,
+     "jersey": "9",
+     "gp": 16,
+     "min": 33.1,
+     "pts": 20.3,
+     "reb": 5.9,
+     "ast": 4.3,
+     "last": {
+      "gp": 57,
+      "min": 30.3,
+      "pts": 19.3,
+      "reb": 5.3,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4431893",
+     "name": "Jamison Battle",
+     "position": "F",
+     "age": 25,
+     "jersey": "77",
+     "gp": 25,
+     "min": 20.2,
+     "pts": 9.8,
+     "reb": 3,
+     "ast": 0.5,
+     "last": {
+      "gp": 61,
+      "min": 8.5,
+      "pts": 3.1,
+      "reb": 1.5,
+      "ast": 0.4
+     }
+    },
+    {
+     "id": "4432586",
+     "name": "Nate Bittle",
+     "position": "C",
+     "age": 23,
+     "jersey": "12",
+     "gp": 3,
+     "min": 9,
+     "pts": 1.7,
+     "reb": 0.3,
+     "ast": 0.3
+    },
+    {
+     "id": "4432737",
+     "name": "Jaden Bradley",
+     "position": "G",
+     "age": 23,
+     "jersey": "8",
+     "gp": 11,
+     "min": 5.2,
+     "pts": 1.6,
+     "reb": 0.5,
+     "ast": 0.8
+    },
+    {
+     "id": "5149115",
+     "name": "Allen Graves",
+     "position": "F",
+     "age": 20,
+     "jersey": "22",
+     "gp": 25,
+     "min": 19,
+     "pts": 6.3,
+     "reb": 3.7,
+     "ast": 0.8
+    },
+    {
+     "id": "4431684",
+     "name": "Trayce Jackson-Davis",
+     "position": "F",
+     "age": 26,
+     "jersey": "32",
+     "gp": 15,
+     "min": 8.7,
+     "pts": 3.3,
+     "reb": 2.9,
+     "ast": 0.5,
+     "last": {
+      "gp": 53,
+      "min": 9.4,
+      "pts": 3.4,
+      "reb": 2.7,
+      "ast": 0.7
+     }
+    },
+    {
+     "id": "6450",
+     "name": "Kawhi Leonard",
+     "position": "F",
+     "age": 35,
+     "jersey": "2",
+     "gp": 2,
+     "min": 26,
+     "pts": 19.5,
+     "reb": 7.5,
+     "ast": 1.5,
+     "last": {
+      "gp": 65,
+      "min": 32.1,
+      "pts": 27.9,
+      "reb": 6.4,
+      "ast": 3.6
+     }
+    },
+    {
+     "id": "4702656",
+     "name": "Alijah Martin",
+     "position": "G",
+     "age": 24,
+     "jersey": "55",
+     "gp": 23,
+     "min": 12.9,
+     "pts": 5,
+     "reb": 1.9,
+     "ast": 0.8,
+     "last": {
+      "gp": 23,
+      "min": 6.3,
+      "pts": 2.2,
+      "reb": 0.9,
+      "ast": 0.5
+     }
+    },
+    {
+     "id": "4411057",
+     "name": "Kevin McCullar Jr.",
+     "position": "G",
+     "age": 25,
+     "jersey": "9",
+     "gp": 0,
+     "last": {
+      "gp": 21,
+      "min": 7.4,
+      "pts": 2.4,
+      "reb": 1.3,
+      "ast": 1
+     }
+    },
+    {
+     "id": "5093267",
+     "name": "Collin Murray-Boyles",
+     "position": "F",
+     "age": 21,
+     "jersey": "30",
+     "gp": 20,
+     "min": 23.5,
+     "pts": 10,
+     "reb": 5.1,
+     "ast": 1.6,
+     "last": {
+      "gp": 57,
+      "min": 21.9,
+      "pts": 8.5,
+      "reb": 5,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "3134908",
+     "name": "Jakob Poeltl",
+     "position": "C",
+     "age": 31,
+     "jersey": "19",
+     "gp": 23,
+     "min": 26.2,
+     "pts": 10.1,
+     "reb": 7.5,
+     "ast": 1.8,
+     "last": {
+      "gp": 46,
+      "min": 25,
+      "pts": 10.7,
+      "reb": 7,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4395724",
+     "name": "Immanuel Quickley",
+     "position": "G",
+     "age": 27,
+     "jersey": "5",
+     "gp": 22,
+     "min": 32.5,
+     "pts": 16.9,
+     "reb": 4,
+     "ast": 7.3,
+     "last": {
+      "gp": 70,
+      "min": 31.9,
+      "pts": 16.4,
+      "reb": 4,
+      "ast": 5.9
+     }
+    },
+    {
+     "id": "4432241",
+     "name": "Jamal Shead",
+     "position": "G",
+     "age": 24,
+     "jersey": "23",
+     "gp": 25,
+     "min": 23.1,
+     "pts": 8,
+     "reb": 1.8,
+     "ast": 5.9,
+     "last": {
+      "gp": 82,
+      "min": 22.6,
+      "pts": 6.6,
+      "reb": 1.7,
+      "ast": 5.4
+     }
+    },
+    {
+     "id": "4397784",
+     "name": "Malachi Smith",
+     "position": "G",
+     "age": 27,
+     "jersey": "18",
+     "gp": 6,
+     "min": 7.8,
+     "pts": 3.3,
+     "reb": 1,
+     "ast": 0.8,
+     "last": {
+      "gp": 15,
+      "min": 23.9,
+      "pts": 8.3,
+      "reb": 3.4,
+      "ast": 3.3
+     }
+    },
+    {
+     "id": "4684272",
+     "name": "Ja'Kobe Walter",
+     "position": "G",
+     "age": 22,
+     "jersey": "14",
+     "gp": 25,
+     "min": 31.2,
+     "pts": 11.1,
+     "reb": 3.8,
+     "ast": 2,
+     "last": {
+      "gp": 72,
+      "min": 20.5,
+      "pts": 7.5,
+      "reb": 2.6,
+      "ast": 1.2
+     }
+    }
+   ]
+  },
+  {
+   "slug": "utah-jazz",
+   "name": "Utah Jazz",
+   "espnId": 26,
+   "players": [
+    {
+     "id": "4684682",
+     "name": "Jonas Aidoo",
+     "position": "C",
+     "age": 24,
+     "jersey": "13",
+     "gp": 1,
+     "min": 1,
+     "pts": 0,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "id": "4873138",
+     "name": "Ace Bailey",
+     "position": "G",
+     "age": 20,
+     "jersey": "19",
+     "gp": 27,
+     "min": 30.6,
+     "pts": 14.1,
+     "reb": 5.7,
+     "ast": 1.9,
+     "last": {
+      "gp": 72,
+      "min": 27.6,
+      "pts": 13.8,
+      "reb": 4.2,
+      "ast": 1.8
+     }
+    },
+    {
+     "id": "4277919",
+     "name": "Mo Bamba",
+     "position": "C",
+     "age": 28,
+     "jersey": "44",
+     "gp": 18,
+     "min": 18.4,
+     "pts": 7.3,
+     "reb": 5.9,
+     "ast": 0.9,
+     "last": {
+      "gp": 4,
+      "min": 11,
+      "pts": 2.5,
+      "reb": 5.5,
+      "ast": 0.3
+     }
+    },
+    {
+     "id": "4683736",
+     "name": "Kobe Bufkin",
+     "position": "G",
+     "age": 23,
+     "jersey": "0",
+     "gp": 1,
+     "min": 1,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 16,
+      "min": 7.4,
+      "pts": 2.9,
+      "reb": 0.8,
+      "ast": 0.6
+     }
+    },
+    {
+     "id": "4683766",
+     "name": "Isaiah Collier",
+     "position": "G",
+     "age": 22,
+     "jersey": "8",
+     "gp": 18,
+     "min": 15.4,
+     "pts": 6.5,
+     "reb": 3,
+     "ast": 4.1,
+     "last": {
+      "gp": 59,
+      "min": 25.7,
+      "pts": 11.7,
+      "reb": 2.5,
+      "ast": 7.2
+     }
+    },
+    {
+     "id": "4684793",
+     "name": "Kyle Filipowski",
+     "position": "F",
+     "age": 23,
+     "jersey": "2",
+     "gp": 19,
+     "min": 10.3,
+     "pts": 4.6,
+     "reb": 3.4,
+     "ast": 0.9,
+     "last": {
+      "gp": 77,
+      "min": 23.4,
+      "pts": 11.4,
+      "reb": 7.2,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "4433627",
+     "name": "Keyonte George",
+     "position": "G",
+     "age": 23,
+     "jersey": "3",
+     "gp": 26,
+     "min": 34.3,
+     "pts": 21,
+     "reb": 3.8,
+     "ast": 6.7,
+     "last": {
+      "gp": 54,
+      "min": 33.1,
+      "pts": 23.6,
+      "reb": 3.7,
+      "ast": 6.1
+     }
+    },
+    {
+     "id": "4432811",
+     "name": "Josh Green",
+     "position": "G",
+     "age": 26,
+     "jersey": "5",
+     "gp": 20,
+     "min": 19.9,
+     "pts": 4.4,
+     "reb": 1.8,
+     "ast": 1,
+     "last": {
+      "gp": 58,
+      "min": 15.7,
+      "pts": 4.3,
+      "reb": 1.8,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4397077",
+     "name": "Jaxson Hayes",
+     "position": "C",
+     "age": 26,
+     "jersey": "11",
+     "gp": 23,
+     "min": 23.6,
+     "pts": 10,
+     "reb": 6.5,
+     "ast": 1.7,
+     "last": {
+      "gp": 66,
+      "min": 18.3,
+      "pts": 7.5,
+      "reb": 4.1,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "4433618",
+     "name": "Harrison Ingram",
+     "position": "F",
+     "age": 24,
+     "jersey": "00",
+     "gp": 1,
+     "min": 1,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "last": {
+      "gp": 7,
+      "min": 3.7,
+      "pts": 1.6,
+      "reb": 0.4,
+      "ast": 0.1
+     }
+    },
+    {
+     "id": "4277961",
+     "name": "Jaren Jackson Jr.",
+     "position": "F",
+     "age": 27,
+     "jersey": "20",
+     "gp": 5,
+     "min": 24.2,
+     "pts": 15.6,
+     "reb": 4.8,
+     "ast": 2,
+     "last": {
+      "gp": 48,
+      "min": 30.3,
+      "pts": 19.4,
+      "reb": 5.7,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4066336",
+     "name": "Lauri Markkanen",
+     "position": "F",
+     "age": 29,
+     "jersey": "23",
+     "gp": 11,
+     "min": 30.4,
+     "pts": 17.8,
+     "reb": 6.2,
+     "ast": 1.6,
+     "last": {
+      "gp": 42,
+      "min": 34.4,
+      "pts": 26.7,
+      "reb": 6.9,
+      "ast": 2.1
+     }
+    },
+    {
+     "id": "3133602",
+     "name": "Svi Mykhailiuk",
+     "position": "G",
+     "age": 29,
+     "jersey": "10",
+     "gp": 22,
+     "min": 20.2,
+     "pts": 7.2,
+     "reb": 2.3,
+     "ast": 1.6,
+     "last": {
+      "gp": 50,
+      "min": 23.1,
+      "pts": 9.4,
+      "reb": 2.5,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "3102530",
+     "name": "Jusuf Nurkic",
+     "position": "C",
+     "age": 32,
+     "jersey": "30",
+     "gp": 8,
+     "min": 21,
+     "pts": 7.5,
+     "reb": 8.6,
+     "ast": 7.5,
+     "last": {
+      "gp": 41,
+      "min": 26.4,
+      "pts": 10.9,
+      "reb": 10.4,
+      "ast": 4.8
+     }
+    },
+    {
+     "id": "4065663",
+     "name": "Josh Okogie",
+     "position": "G",
+     "age": 28,
+     "jersey": "21",
+     "gp": 26,
+     "min": 16.7,
+     "pts": 3.6,
+     "reb": 2.4,
+     "ast": 1.1,
+     "last": {
+      "gp": 78,
+      "min": 17.4,
+      "pts": 4.5,
+      "reb": 2.6,
+      "ast": 0.9
+     }
+    },
+    {
+     "id": "5041955",
+     "name": "Darryn Peterson",
+     "position": "G",
+     "age": 19,
+     "jersey": "22",
+     "gp": 27,
+     "min": 30.6,
+     "pts": 15.6,
+     "reb": 4,
+     "ast": 3.9
+    },
+    {
+     "id": "5105839",
+     "name": "Brice Sensabaugh",
+     "position": "F",
+     "age": 23,
+     "jersey": "28",
+     "gp": 27,
+     "min": 20.8,
+     "pts": 12.1,
+     "reb": 3.7,
+     "ast": 1.8,
+     "last": {
+      "gp": 75,
+      "min": 23.5,
+      "pts": 14.9,
+      "reb": 3.1,
+      "ast": 1.9
+     }
+    },
+    {
+     "id": "4432174",
+     "name": "Cam Thomas",
+     "position": "G",
+     "age": 25,
+     "jersey": "24",
+     "gp": 6,
+     "min": 14.7,
+     "pts": 8.5,
+     "reb": 1.7,
+     "ast": 2.2,
+     "last": {
+      "gp": 42,
+      "min": 21,
+      "pts": 13.5,
+      "reb": 1.7,
+      "ast": 2.6
+     }
+    }
+   ]
+  },
+  {
+   "slug": "washington-wizards",
+   "name": "Washington Wizards",
+   "espnId": 27,
+   "players": [
+    {
+     "id": "4278129",
+     "name": "Deandre Ayton",
+     "position": "C",
+     "age": 28,
+     "jersey": "8",
+     "gp": 22,
+     "min": 12.4,
+     "pts": 3.5,
+     "reb": 3.9,
+     "ast": 0.6,
+     "last": {
+      "gp": 72,
+      "min": 27.2,
+      "pts": 12.5,
+      "reb": 8,
+      "ast": 0.8
+     }
+    },
+    {
+     "id": "4845374",
+     "name": "Bub Carrington",
+     "position": "G",
+     "age": 21,
+     "jersey": "7",
+     "gp": 20,
+     "min": 15.5,
+     "pts": 4.1,
+     "reb": 1.3,
+     "ast": 1.6,
+     "last": {
+      "gp": 82,
+      "min": 27.7,
+      "pts": 10.7,
+      "reb": 3.4,
+      "ast": 4.6
+     }
+    },
+    {
+     "id": "4432907",
+     "name": "Justin Champagnie",
+     "position": "F",
+     "age": 25,
+     "jersey": "9",
+     "gp": 4,
+     "min": 18.3,
+     "pts": 7.3,
+     "reb": 7.5,
+     "ast": 1.3,
+     "last": {
+      "gp": 69,
+      "min": 20,
+      "pts": 8.7,
+      "reb": 5.6,
+      "ast": 1.2
+     }
+    },
+    {
+     "id": "5104155",
+     "name": "Bilal Coulibaly",
+     "position": "G",
+     "age": 22,
+     "jersey": "0",
+     "gp": 25,
+     "min": 23.9,
+     "pts": 6.5,
+     "reb": 3.7,
+     "ast": 0.8,
+     "last": {
+      "gp": 56,
+      "min": 26.2,
+      "pts": 11.7,
+      "reb": 4.3,
+      "ast": 2.6
+     }
+    },
+    {
+     "id": "6583",
+     "name": "Anthony Davis",
+     "position": "F",
+     "age": 33,
+     "jersey": "23",
+     "gp": 23,
+     "min": 34.4,
+     "pts": 24.5,
+     "reb": 10.9,
+     "ast": 2.5,
+     "last": {
+      "gp": 20,
+      "min": 31.3,
+      "pts": 20.4,
+      "reb": 11.1,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "5142718",
+     "name": "AJ Dybantsa",
+     "position": "F",
+     "age": 19,
+     "jersey": "4",
+     "gp": 22,
+     "min": 34.5,
+     "pts": 17,
+     "reb": 7.5,
+     "ast": 3
+    },
+    {
+     "id": "5174563",
+     "name": "Kyshawn George",
+     "position": "F",
+     "age": 23,
+     "jersey": "18",
+     "gp": 26,
+     "min": 33.7,
+     "pts": 17.3,
+     "reb": 5,
+     "ast": 4.5,
+     "last": {
+      "gp": 48,
+      "min": 29,
+      "pts": 14.8,
+      "reb": 5.1,
+      "ast": 4.5
+     }
+    },
+    {
+     "id": "2581184",
+     "name": "Anthony Gill",
+     "position": "F",
+     "age": 34,
+     "jersey": "16",
+     "gp": 8,
+     "min": 3.4,
+     "pts": 1,
+     "reb": 0.8,
+     "ast": 0.1,
+     "last": {
+      "gp": 55,
+      "min": 17.3,
+      "pts": 5.8,
+      "reb": 2.9,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "5238230",
+     "name": "Tre Johnson",
+     "position": "G",
+     "age": 20,
+     "jersey": "12",
+     "gp": 24,
+     "min": 19.3,
+     "pts": 8.4,
+     "reb": 1.7,
+     "ast": 0.8,
+     "last": {
+      "gp": 60,
+      "min": 24.1,
+      "pts": 12.2,
+      "reb": 2.8,
+      "ast": 2
+     }
+    },
+    {
+     "id": "4432819",
+     "name": "Tre Mann",
+     "position": "G",
+     "age": 25,
+     "jersey": "1",
+     "gp": 13,
+     "min": 4.3,
+     "pts": 0.9,
+     "reb": 0.3,
+     "ast": 0.5,
+     "last": {
+      "gp": 53,
+      "min": 12.6,
+      "pts": 5.5,
+      "reb": 1.7,
+      "ast": 1.6
+     }
+    },
+    {
+     "id": "6609",
+     "name": "Khris Middleton",
+     "position": "F",
+     "age": 35,
+     "jersey": "22",
+     "gp": 18,
+     "min": 14.7,
+     "pts": 3.6,
+     "reb": 2.1,
+     "ast": 1.1,
+     "last": {
+      "gp": 63,
+      "min": 22.8,
+      "pts": 10.2,
+      "reb": 3.7,
+      "ast": 2.8
+     }
+    },
+    {
+     "id": "5105841",
+     "name": "Felix Okpara",
+     "position": "F",
+     "age": 22,
+     "jersey": "34",
+     "gp": 4,
+     "min": 2,
+     "pts": 1.8,
+     "reb": 0.5,
+     "ast": 0
+    },
+    {
+     "id": "5144126",
+     "name": "Will Riley",
+     "position": "G",
+     "age": 20,
+     "jersey": "27",
+     "gp": 23,
+     "min": 10.5,
+     "pts": 3.7,
+     "reb": 1.1,
+     "ast": 0.5,
+     "last": {
+      "gp": 74,
+      "min": 22.1,
+      "pts": 10.3,
+      "reb": 2.9,
+      "ast": 2
+     }
+    },
+    {
+     "id": "5160992",
+     "name": "Alex Sarr",
+     "position": "C",
+     "age": 21,
+     "jersey": "20",
+     "gp": 25,
+     "min": 26.4,
+     "pts": 10.3,
+     "reb": 6,
+     "ast": 1.6,
+     "last": {
+      "gp": 48,
+      "min": 27.2,
+      "pts": 16.3,
+      "reb": 7.4,
+      "ast": 2.7
+     }
+    },
+    {
+     "id": "5106708",
+     "name": "John Ukomadu",
+     "position": "F",
+     "age": 25,
+     "jersey": "14",
+     "gp": 1,
+     "min": 3,
+     "pts": 1,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "id": "4997537",
+     "name": "Tristan Vukcevic",
+     "position": "F",
+     "age": 23,
+     "jersey": "00",
+     "gp": 0,
+     "last": {
+      "gp": 49,
+      "min": 13.7,
+      "pts": 9,
+      "reb": 3,
+      "ast": 1.1
+     }
+    },
+    {
+     "id": "4606840",
+     "name": "Jamir Watkins",
+     "position": "G",
+     "age": 25,
+     "jersey": "5",
+     "gp": 0,
+     "last": {
+      "gp": 50,
+      "min": 20.6,
+      "pts": 7.4,
+      "reb": 3.9,
+      "ast": 1.3
+     }
+    },
+    {
+     "id": "4277905",
+     "name": "Trae Young",
+     "position": "G",
+     "age": 28,
+     "jersey": "3",
+     "gp": 26,
+     "min": 34,
+     "pts": 17.5,
+     "reb": 2.6,
+     "ast": 8.8,
+     "last": {
+      "gp": 15,
+      "min": 25.6,
+      "pts": 17.9,
+      "reb": 2,
+      "ast": 8
+     }
+    }
+   ]
+  }
+ ]
+}

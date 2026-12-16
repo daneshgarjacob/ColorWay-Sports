@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { isClosed, isMulti, optionPercents, pollFor, type OptionTally, type Poll, type PollOption } from "@/lib/votes/polls";
+import { isClosed, isMulti, optionName, optionPercents, pollFor, type OptionTally, type Poll, type PollOption } from "@/lib/votes/polls";
 import { TALLY_KEY, VOTES_KEY, anonId, easternDayTime, readJSON, votesWord, writeJSON } from "@/lib/votes/browser";
 
 // Pick-one-of-many fan vote ("Vote For Your Favorite Thanksgiving Uniform"),
@@ -85,7 +85,18 @@ function SavedIcon() {
 
 const keysOf = (p: Poll) => (p.options ?? []).map((o) => o.key);
 
-const fullName = (o: PollOption) => `${o.team} ${o.look}`;
+const fullName = optionName;
+
+/**
+ * One ballot. FavoriteVote portals it into a story's placeholder; a page can
+ * also render it directly (app/nba-expansion-vote), which server-renders the
+ * idle ballot so nothing shifts when it hydrates. A poll whose options are all
+ * uniform photos gets the photo grid; any text or color-swatch option switches
+ * the poll to a list of rows.
+ */
+export function PollBallot({ poll }: { poll: Poll }) {
+  return <PollBox poll={poll} options={poll.options ?? []} />;
+}
 
 function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
   const item = poll.id;
@@ -200,6 +211,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
   };
 
   const { day, date, time } = easternDayTime(poll.closesAt);
+  const rows = options.some((o) => o.kind === "text" || o.kind === "swatch");
 
   let statusEl: React.ReactNode = null;
   if (saving) {
@@ -208,7 +220,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
     statusEl = (
       <div className="m-0 flex items-center gap-2 text-[16px] font-bold leading-snug text-[#15803d]">
         <SavedIcon />
-        You voted {nameOf(mine)}. Your vote is saved.
+        {rows ? "Your vote is saved." : `You voted ${nameOf(mine)}. Your vote is saved.`}
       </div>
     );
   } else if (status.kind === "saved" && mine) {
@@ -216,7 +228,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
       <div>
         <div className="m-0 flex items-center gap-2 text-[16px] font-bold leading-snug text-[#15803d]">
           <SavedIcon />
-          {status.fresh ? `Your vote is saved: ${nameOf(mine)}` : `You voted ${nameOf(mine)}. Your vote is saved.`}
+          {rows ? "Your vote is saved." : status.fresh ? `Your vote is saved: ${nameOf(mine)}` : `You voted ${nameOf(mine)}. Your vote is saved.`}
         </div>
         <div className="m-0 mt-1 text-[16px] leading-snug text-[#4b5563]">
           {status.t.closed ? "Voting is closed." : `${votesWord(status.t.count)} so far.`}
@@ -256,20 +268,99 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
     <div className="not-prose my-6 rounded-[16px] border border-[#e3e7ec] bg-[#f7f8fa] p-3 font-sans leading-snug sm:p-4">
       <style>{CSS}</style>
       <div className="m-0 text-[11px] font-bold uppercase tracking-[0.12em] text-[#6b7380]">Fan Vote</div>
+      {poll.question && <h3 className="m-0 mt-1 font-display text-[21px] font-black leading-tight tracking-[-0.01em] text-navy-deep">{poll.question}</h3>}
       <div className="m-0 mt-1 mb-3 text-[16px] leading-snug text-navy-deep">
         {locked && !saving
           ? closed
             ? "Final results."
             : "Results so far."
-          : "Tap your favorite, then tap Vote. One vote per visitor."}
+          : rows
+            ? "Tap your pick, then tap Vote."
+            : "Tap your favorite, then tap Vote. One vote per visitor."}
       </div>
 
+      {rows ? (
+        <div
+          role={locked ? "list" : "radiogroup"}
+          aria-label={poll.question ?? "Vote"}
+          className="grid grid-cols-1 gap-2 sm:grid-cols-2"
+        >
+          {options.map((o) => {
+            const isChosen = chosen === o.key;
+            const isMine = mine === o.key;
+            const share = pct ? pct[o.key] : null;
+            const n = t ? t.counts[o.key] ?? 0 : 0;
+            const leader = t && t.count > 0 && Math.max(...keys.map((k) => t.counts[k] ?? 0)) === n && n > 0;
+            return (
+              <div key={o.key} role={locked ? "listitem" : undefined} className="relative min-w-0">
+                <button
+                  type="button"
+                  role={locked ? undefined : "radio"}
+                  aria-checked={locked ? undefined : isChosen}
+                  aria-label={`${fullName(o)}${isMine ? ", your pick" : ""}${share !== null ? `, ${share}%` : ""}`}
+                  disabled={locked}
+                  onClick={() => setPicked(o.key)}
+                  className={`relative flex h-full min-h-[60px] w-full items-center gap-3 overflow-hidden rounded-[12px] border-2 bg-white py-2 pl-3 pr-2 text-left transition-[border-color,box-shadow] duration-150 [-webkit-tap-highlight-color:transparent] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange ${
+                    isChosen ? "border-orange shadow-[0_0_0_3px_rgba(0,37,204,.15)]" : "border-[#dfe3e9]"
+                  } ${locked ? "cursor-default" : "cursor-pointer hover:border-orange"}`}
+                >
+                  {share !== null && (
+                    <span
+                      aria-hidden="true"
+                      className={`tgv-bar absolute inset-y-0 left-0 ${isMine ? "bg-[#0025CC]/[.13]" : leader ? "bg-[#d5dae2]" : "bg-[#eceff3]"}`}
+                      style={{ width: `${share}%` }}
+                    />
+                  )}
+                  {o.kind === "swatch" && (
+                    <span aria-hidden="true" className="relative flex flex-none overflow-hidden rounded-[6px] border border-black/15">
+                      {o.colors.map((c) => (
+                        <span key={c} className="block h-9 w-5" style={{ background: c }} />
+                      ))}
+                    </span>
+                  )}
+                  <span className="relative min-w-0 flex-1">
+                    <span className="block text-[17px] font-extrabold leading-tight text-navy-deep">
+                      {fullName(o)}
+                    </span>
+                    {o.note && <span className="mt-0.5 block text-[14px] leading-snug text-[#4b5563]">{o.note}</span>}
+                  </span>
+                  <span className="relative flex w-[78px] flex-none flex-col items-end justify-center text-right">
+                    {share !== null ? (
+                      <>
+                        <span className="text-[19px] font-extrabold leading-none tabular-nums text-navy-deep">{share}%</span>
+                        {!(closed || t?.closed) && <span className="mt-1 text-[13px] font-medium leading-none tabular-nums text-[#4b5563]">{votesWord(n)}</span>}
+                      </>
+                    ) : isChosen ? (
+                      <CheckBadge />
+                    ) : (
+                      <span aria-hidden="true" className="block h-6 w-6 rounded-full border-2 border-[#c3c9d2] bg-white" />
+                    )}
+                  </span>
+                </button>
+                {!locked && picked === o.key && (
+                  <span className="pointer-events-none absolute inset-y-0 right-2 flex items-center">
+                    <button
+                      type="button"
+                      onClick={() => vote(o.key)}
+                      aria-label={`Vote for ${fullName(o)}`}
+                      className="tgv-rise pointer-events-auto min-h-[44px] w-[78px] rounded-full bg-orange text-[16px] font-extrabold text-white shadow-[0_4px_12px_rgba(0,0,0,.22)] hover:bg-[#001a99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange"
+                    >
+                      Vote
+                    </button>
+                  </span>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      ) : (
       <div
         role={locked ? "list" : "radiogroup"}
         aria-label="Vote for your favorite Thanksgiving uniform"
         className="grid grid-cols-2 gap-2.5 sm:grid-cols-4"
       >
         {options.map((o) => {
+          if (o.kind === "text" || o.kind === "swatch") return null;
           const isChosen = chosen === o.key;
           const isMine = mine === o.key;
           const share = pct ? pct[o.key] : null;
@@ -343,13 +434,14 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
           );
         })}
       </div>
+      )}
 
-      <div aria-live="polite" className="mt-3 min-h-[22px]">
+      <div aria-live="polite" className={`mt-3 ${rows ? "min-h-[48px]" : "min-h-[22px]"}`}>
         {statusEl}
       </div>
       {!closed && !(t && t.closed) && (
         <div className="m-0 mt-1.5 text-[16px] leading-snug text-[#4b5563]">
-          Voting closes {day}, {date} at {time} ET.
+          {rows && "One vote per visitor. "}Voting closes {day}, {date} at {time} ET.
         </div>
       )}
     </div>

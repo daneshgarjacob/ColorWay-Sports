@@ -21,10 +21,10 @@ function Side({ label, call, image, swatch, alt }: { label: string; call?: strin
           style={{ background: swatch ?? "#e3e7ec" }}
         />
       )}
-      <div className="text-[10px] font-extrabold uppercase tracking-[0.04em] leading-tight text-blue-dark mt-1 truncate max-w-full">
+      <div className="text-[10px] font-extrabold uppercase tracking-[0.02em] leading-tight text-blue-dark mt-1 max-w-full [overflow-wrap:anywhere]">
         {label}
       </div>
-      <div className="text-[9px] font-bold uppercase tracking-[0.04em] leading-tight text-[#5b6474]">
+      <div className="text-[8.5px] font-bold uppercase tracking-normal leading-tight text-[#5b6474] max-w-full [overflow-wrap:anywhere]">
         {call ? short(call) : "TBD"}
       </div>
     </div>
