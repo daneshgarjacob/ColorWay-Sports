@@ -9,7 +9,10 @@ teams: []
 coverImage: "/images/posts/nba-national-scorebugs-2026/PRIME-SB.jpg"
 coverImagePosition: "center 50%"
 coverImageFit: "contain"
+updatedDate: "2026-12-15"
 ---
+
+**Update (December 15):** Prime Video has a new NBA scorebug for the 2026-27 season, with the game clock moved to the center between the two scores. This review and grade cover last season's scorebug. See the new one in [our 2026-27 national NBA scorebug rankings](/stories/nba-national-broadcast-scorebugs-2026-ranked#prime-video-new-scorebug).
 
 <img src="/images/posts/nba-national-scorebugs-2026/PRIME-SB.jpg" alt="Amazon Prime Video NBA scorebug 2026 national broadcast" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Screenshot via YouTube</p>

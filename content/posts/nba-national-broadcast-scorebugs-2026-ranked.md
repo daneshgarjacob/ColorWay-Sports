@@ -1,8 +1,9 @@
 ---
-title: "Every NBA National Broadcast Score Bug for 2026 Ranked"
+title: "Every NBA National Scorebug Ranked For 2026-27: ESPN, NBC Peacock And Prime Video's New Look"
 category: "NBA"
 date: "2026-04-11"
-excerpt: "ESPN, Amazon Prime, and NBC Peacock each have their own NBA scorebug for the 2026 season. We ranked all three national broadcast scorebugs from best to worst."
+updatedDate: "2026-12-15"
+excerpt: "Every NBA national scorebug for the 2026-27 season, ranked. ESPN and NBC Peacock kept last season's scorebugs, and Prime Video brought a new one. ESPN stays No. 1 at an A, NBC Peacock keeps its B-, and Prime Video's new scorebug gets a B."
 gradient: "linear-gradient(135deg, #17408B 0%, #C9082A 100%)"
 league: "nba"
 teams: []
@@ -11,49 +12,81 @@ coverImagePosition: "center 50%"
 coverImageFit: "contain"
 ---
 
-<img src="/images/posts/nba-national-scorebugs-2026/ESPN-SB.jpg" alt="ESPN NBA scorebug 2026 showing team colors and score" style="width: 100%; border-radius: 10px;" />
+**Update (December 15):** This ranking now covers the 2026-27 season. ESPN and NBC Peacock are using the same scorebugs as last season. Prime Video has a new scorebug, and it has its own new grade below. [Jump to Prime Video's new scorebug](#prime-video-new-scorebug).
+
+<img src="/images/posts/nba-national-scorebugs-2026/ESPN-SB.jpg" alt="ESPN NBA scorebug showing team colors, score, quarter and game clock" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Screenshot via YouTube</p>
 
-The NBA has three national broadcast partners for the 2026 season: ESPN/ABC, Amazon Prime Video, and NBC Peacock. Unlike the local broadcasts where half the league shares the same FanDuel Sports Network scorebug template, the national networks each bring their own unique design to the table. We ranked [every local NBA scorebug for 2026](/stories/every-nba-local-tv-scorebug-2026-ranked) already, so now it is time to look at the national side.
+The NBA has three national broadcast partners again in 2026-27: ESPN/ABC, NBC and Peacock, and Amazon Prime Video. Each one brings its own NBA scorebug, and unlike the local broadcasts, where half the league shares one FanDuel Sports Network template, no two national scorebugs look alike. We ranked [every local NBA scorebug](/stories/every-nba-local-tv-scorebug-2026-ranked) already, so this is the national side.
 
-Here are all three NBA national broadcast scorebugs ranked from best to worst.
+Here is where each network stands this season:
+
+- **ESPN/ABC:** same scorebug as last season. Sports Video Group reported in October that the NBA on ESPN is bringing back "the same overall graphics package as last season."
+- **NBC/Peacock:** same scorebug as last season, still with "NBA Monday" and the Peacock logo on Monday games. Peacock's Monday games also air on NBCSN this season.
+- **Prime Video:** a new scorebug, first seen on Prime's international feed on October 20 and on its U.S. broadcast when Prime opened its season with Knicks at Celtics on Friday, October 23.
+
+NBA TV also carries 60 national games this season, starting October 24. This ranking sticks to the three main national partners.
+
+Here are all three NBA national broadcast scorebugs, ranked from best to worst.
 
 ## 1. ESPN/ABC: A
 
-<img src="/images/posts/nba-national-scorebugs-2026/ESPN-SB.jpg" alt="ESPN ABC NBA scorebug 2026 with team color integration" style="width: 100%; border-radius: 10px;" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Screenshot via YouTube</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 1.5em 0 0.5em;">
+<iframe src="https://www.youtube-nocookie.com/embed/fQHjfFp3A9Q?start=30" title="ESPN NBA scorebug 2026-27, Timberwolves at Heat, October 21" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">ESPN's 2026-27 scorebug on opening night, Timberwolves at Heat, October 21. Video via NBA on ESPN on YouTube; the scorebug is on screen at 0:30.</p>
 
-ESPN made a change to their NBA scorebug a few years ago and it was absolutely the right move. The design is simple but it feels important. When you turn on an ESPN or ABC game, the scorebug immediately tells you that you are watching a big-time broadcast. That is exactly what a national scorebug should do.
+ESPN's scorebug is the same one it used last season, and it is still the best on national TV. ESPN changed its NBA scorebug a few years ago and it was absolutely the right move. The design is simple but it feels important. When you turn on an ESPN or ABC game, the scorebug immediately tells you that you are watching a big-time broadcast. That is exactly what a national scorebug should do.
 
 The biggest thing that sets ESPN apart is the color work. The colors on the scorebug typically match the actual uniforms on the court. The base color matches the uniform and the lettering matches the lettering on the jersey. That level of attention to detail is rare and it makes a real difference. It would be cool if they incorporated team logos into the design, but even without them the scorebug works because the colors do all the heavy lifting.
 
-We will do a separate review when ESPN changes their scorebug for the NBA Playoffs and Finals, since they typically roll out a different look for the postseason. But for the regular season, this is the best scorebug on national TV and it is not particularly close.
+Enjoy it while it lasts. Sports Video Group reported that ESPN plans to move the NBA to its new company-wide look next season, the look that debuted on Monday Night Football in September. We will review the playoff and Finals versions separately, as always, since ESPN rolls out a different look for the postseason.
 
 **Grade: A**
 
+<span id="prime-video-new-scorebug"></span>
+
 ## 2. Amazon Prime Video: B
 
-<img src="/images/posts/nba-national-scorebugs-2026/PRIME-SB.jpg" alt="Amazon Prime Video NBA scorebug 2026 with team graphics" style="width: 100%; border-radius: 10px;" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Screenshot via YouTube</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 1.5em 0 0.5em;">
+<iframe src="https://www.youtube-nocookie.com/embed/nBXzYKK1F04?start=35" title="Prime Video NBA scorebug 2026-27, Knicks at Celtics, October 23" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Prime Video's new scorebug, Knicks at Celtics, October 23. Video via Sports On Prime on YouTube; the scorebug is on screen at 0:35.</p>
 
-This one has grown on us throughout the year. When you turn on a Prime game, you immediately know you are watching Prime. The design is similar to their NFL Thursday Night Football scorebug, which is a good thing because that one works well too. It is simple and very clean without feeling like it is missing anything.
+Prime Video is the only national network with a new NBA scorebug this season. Last season's version put the quarter, game clock and shot clock in a strip across the top, with big team logos and scores underneath. The new one is flatter and wider, and it sits at the bottom center of the screen:
 
-Prime uses team graphics instead of abbreviations, which is the right call. The logos already tell you who is playing, so there is no need to spell it out. One small detail we like: when the shot clock hits 10 seconds and under, it turns blue instead of the red or yellow that other networks use. That is a subtle on-brand move for Prime and the kind of design choice that shows someone is thinking about every element on the screen.
+- **Team logos on the outside,** each on its own panel, with the team abbreviation (NYK, BOS) underneath.
+- **Scores in team-colored panels** next to each logo.
+- **The game clock in a white box in the middle,** with the quarter and the shot clock right below it.
+- **Timeouts as small dashes** under each score, with team fouls and the bonus arrow in a strip along the bottom.
+- **A tab on top for the occasion.** It read "American Express Tip-Off" in opening week and "Emirates NBA Cup | Championship" in the Cup final on December 11.
 
-The overall package is strong. It does not try to do too much and it lets the game be the focus. A clean, modern scorebug that does its job well.
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 1.5em 0 0.5em;">
+<iframe src="https://www.youtube-nocookie.com/embed/Ln_AMOyvHS8?start=20" title="Prime Video NBA scorebug, Emirates NBA Cup Championship, Spurs vs. Celtics, December 11" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">The NBA Cup version of Prime's scorebug, Spurs vs. Celtics in the Emirates NBA Cup Championship, December 11. Video via Sports On Prime on YouTube; the scorebug is on screen at 0:20.</p>
+
+**Jake's Take:** This year's Prime Video scorebug also gets a B from me.
 
 **Grade: B**
 
+Here is last season's Prime scorebug for comparison. We gave it a B in April, and liked that the shot clock turned Prime blue at 10 seconds and under instead of red.
+
+<img src="/images/posts/nba-national-scorebugs-2026/PRIME-SB.jpg" alt="Amazon Prime Video NBA scorebug from the 2025-26 season with large team logos and the clock across the top" style="width: 100%; border-radius: 10px;" />
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Prime Video's 2025-26 scorebug. Screenshot via YouTube</p>
+
 ## 3. NBC Peacock: B-
 
-<img src="/images/posts/nba-national-scorebugs-2026/NBC-Peacock-SB.jpg" alt="NBC Peacock NBA scorebug 2026 with team logos and abbreviations" style="width: 100%; border-radius: 10px;" />
-<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Screenshot via YouTube</p>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 1.5em 0 0.5em;">
+<iframe src="https://www.youtube-nocookie.com/embed/mjQ44va23rw?start=62" title="NBC Peacock NBA scorebug 2026-27, Lakers at Rockets, November 30" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">NBC Peacock's 2026-27 scorebug, Lakers at Rockets on Peacock NBA Monday, November 30. Video via NBA on NBC on YouTube; the scorebug is on screen at 1:02.</p>
 
-This is NBC's debut NBA season and the scorebug is fine but underwhelming. We love the NBC Sunday Night Football scorebug so much that the NBA version feels like a step down. It does not carry the same weight or polish that NBC brings to its NFL broadcasts.
+NBC kept its scorebug for year two, and it is fine but underwhelming. We love the NBC Sunday Night Football scorebug so much that the NBA version feels like a step down. It does not carry the same weight or polish that NBC brings to its NFL broadcasts.
 
-The design has a paint-like quality to it, which is a nice basketball touch and shows that someone thought about making this feel like an NBA product. They use team logos, which is good, but they also include the team abbreviations like NYK and ATL right next to them. That feels redundant. If the logo is there, you do not need the abbreviation. The brackets between the score numbers and the logos are an odd design choice that adds visual clutter without adding clarity.
+The design has a paint-like quality to it, which is a nice basketball touch and shows that someone thought about making this feel like an NBA product. They use team logos, which is good, but they also include the team abbreviations like LAL and HOU right next to them. That feels redundant. If the logo is there, you do not need the abbreviation. The brackets between the score numbers and the logos are an odd design choice that adds visual clutter without adding clarity.
 
-At the bottom of the scorebug it says "NBA Monday" with the Peacock branding. It does not feel grand enough for a national broadcast. NBC has the design talent to make something special here and we hope they refine this heading into next season. For now, it gets the job done but it does not make you feel like you are watching must-see TV.
+At the bottom of the scorebug it still says "NBA Monday" with the Peacock logo above the clock. It does not feel grand enough for a national broadcast. NBC has the design talent to make something special here, and we still hope they refine it. For now, it gets the job done, but it does not make you feel like you are watching must-see TV.
 
 **Grade: B-**
 
