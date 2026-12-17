@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Fresno State keeps it simple. Red helmet, red jersey, red pants at home, and the same red helmet over a white jersey on the road. This is the full Fresno State 2026 uniform schedule: the all red home look the Bulldogs wore in their first Pac-12 win, the white road set from the trip to USC, the black alternate sitting in the closet, and a week-by-week outlook for all twelve games plus the Pac-12 flex date. We update this page as each combination is confirmed.
 
-**Update, December 16:** Fresno State posted its uniform for tonight's **San Juan Bowl** against South Alabama: **white helmet with the red Bulldog, red jersey, white pants**. It is the combination the Bulldogs wore once this season, in the 49-42 win over Colorado State on November 21. South Alabama is in a white helmet, white jersey and red pants. Every bowl: [bowl game uniforms tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 16, final:** Fresno State beat **South Alabama 38-7** in the **San Juan Bowl** at Hiram Bithorn Stadium in the **white helmet with the red Bulldog, red jersey and white pants** it posted, confirmed from ESPN's game highlights. South Alabama wore a **white helmet, white jersey and red pants**, also confirmed from ESPN's game highlights.
+
+**Update, December 16:** Fresno State posted its uniform for Wednesday night's **San Juan Bowl** against South Alabama: **white helmet with the red Bulldog, red jersey, white pants**. It is the combination the Bulldogs wore once this season, in the 49-42 win over Colorado State on November 21. South Alabama is in a white helmet, white jersey and red pants. Every bowl: [bowl game uniforms tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/FresnoStateFB/status/2133262247636107668"></a></blockquote>
@@ -96,7 +98,7 @@ adidas outfits the Bulldogs, and the wardrobe is narrower than most programs its
 
 **November 28 vs. Oregon State, flex game.** Red expected. The Pac-12 built its first schedule around a Week 13 flex date that does not count in the conference standings and is not set until six days before kickoff at the latest. Fresno State holds the home game for it, which means color. The Pac-12 Championship follows on December 4. The flex opponent was Oregon State, in a rematch of the October 31 game. **Worn: red helmet with a green V decal, red jersey, red pants**, confirmed from ESPN's game highlights and Fresno State's game photography. Oregon State wore a black helmet, white jersey and black pants. **Final: Oregon State 38, Fresno State 10.**
 
-**December 16 vs. South Alabama, San Juan Bowl.** ★ Confirmed from the team's "Bowl game threads" post on game day: **white helmet with the red Bulldog, red jersey, white pants**. The TransPerfect San Juan Bowl kicks off at 7:30 p.m. ET on CBS Sports Network at Hiram Bithorn Stadium in San Juan, Puerto Rico. South Alabama posted a white helmet, white jersey and red pants.
+**December 16 vs. South Alabama, San Juan Bowl.** ★ Confirmed from the team's "Bowl game threads" post on game day: **white helmet with the red Bulldog, red jersey, white pants**. The TransPerfect San Juan Bowl kicked off at 7:30 p.m. ET on CBS Sports Network at Hiram Bithorn Stadium in San Juan, Puerto Rico. **Worn: white helmet, red jersey, white pants**, as posted, confirmed from ESPN's game highlights. South Alabama wore a white helmet, white jersey and red pants. **Final: Fresno State 38, South Alabama 7.**
 
 ## The Bottom Line
 
@@ -110,7 +112,7 @@ In every game we have logged, Fresno State has shown two combinations and one he
 
 **What is Fresno State wearing this week?**
 
-For the San Juan Bowl against South Alabama on Wednesday, December 16, Fresno State posted a white helmet with the red Bulldog, a red jersey and white pants. Fresno State wore a white helmet with the red Bulldog, a red jersey and white pants against Colorado State at home on Saturday, November 21, confirmed from the game broadcast, and won 49-42. In the November 28 flex game at home, Fresno State wore a red helmet with a green V decal, a red jersey and red pants against Oregon State, confirmed from ESPN's game highlights, and lost 38-10. The week-by-week grid above lists every game.
+Fresno State wore the white helmet with the red Bulldog, a red jersey and white pants against South Alabama in the San Juan Bowl on Wednesday, December 16, as posted that day and confirmed from ESPN's game highlights, and won 38-7. South Alabama wore a white helmet, white jersey and red pants. Fresno State also wore that combination against Colorado State at home on Saturday, November 21, confirmed from the game broadcast, and won 49-42. In the November 28 flex game at home, Fresno State wore a red helmet with a green V decal, a red jersey and red pants against Oregon State, confirmed from ESPN's game highlights, and lost 38-10. The week-by-week grid above lists every game.
 
 **What are Fresno State's football uniforms for 2026?**
 

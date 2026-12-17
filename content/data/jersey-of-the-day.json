@@ -2022,12 +2022,12 @@
       "worn": {
         "date": "2026-12-16",
         "matchup": "vs. Los Angeles Lakers, 9:30 p.m. ET on ESPN, Target Center",
-        "status": "Announced",
-        "note": "On the Timberwolves' announced jersey schedule for tonight. The Lakers are listed in the gold Icon Edition jersey."
+        "status": "Confirmed",
+        "note": "Worn as scheduled, confirmed from the ESPN game highlights: the black Statement Edition with the green pine tree trim. The Lakers wore the gold Icon Edition. Final: Lakers 121, Timberwolves 118."
       },
       "why": "We are not usually fans of black jerseys, but the pine trees around the collar and waistband make this one of the best in the league.",
       "whyPlaceholder": true,
-      "story": "The Timberwolves are scheduled to wear their black Statement Edition jersey at home against the Lakers tonight on ESPN. It is new this season, part of the rebrand that brought back the team's original blue and green: black with a white WOLVES wordmark outlined in blue and green, and a row of green pine trees around the collar, the armholes and the waistband of the shorts, a pattern taken from the team's older uniforms. Minnesota is 5-1 in it this season, all at home, with the one loss 114-109 to the Grizzlies on November 27. The Lakers are listed in gold. We graded the black jersey an A when the team revealed it.",
+      "story": "The Timberwolves wore their black Statement Edition jersey at home against the Lakers on ESPN. It is new this season, part of the rebrand that brought back the team's original blue and green: black with a white WOLVES wordmark outlined in blue and green, and a row of green pine trees around the collar, the armholes and the waistband of the shorts, a pattern taken from the team's older uniforms. The Lakers, in gold, won 121-118, so Minnesota is 5-2 in it this season, all at home: the losses are 114-109 to the Grizzlies on November 27 and this one to Los Angeles. We graded the black jersey an A when the team revealed it.",
       "scheduleSlug": "timberwolves-uniform-schedule-2026-27",
       "scheduleLabel": "Timberwolves 2026-27 uniform schedule",
       "related": [
@@ -2041,7 +2041,7 @@
         }
       ],
       "shopQuery": "Minnesota Timberwolves Statement Edition jersey",
-      "_editorNote": "Added by the Wed 12/16 scheduled morning run; NOT yet seen by Jake. No special jersey is on tonight's NBA or NHL schedule, so this is the ESPN late game. Grade A is the existing grade in timberwolves-officially-release-new-uniforms-2026-27. Status Announced = the team's jersey schedule in scripts/data/nba-announced-uniforms-2026-27.json; no game-day post found yet. Record 5-1 counted from scripts/data/nba-worn-2026-27.json (six home games in black, all confirmed). Image is the team's own reveal photo already on the site (no post link saved with it, so the credit has no link). Why-line is a placeholder built from our reveal story's words. Needs the final score after the game."
+      "_editorNote": "Added by the Wed 12/16 scheduled morning run; NOT yet seen by Jake. No special jersey is on tonight's NBA or NHL schedule, so this is the ESPN late game. Grade A is the existing grade in timberwolves-officially-release-new-uniforms-2026-27. Status Announced = the team's jersey schedule in scripts/data/nba-announced-uniforms-2026-27.json; no game-day post found yet. Record 5-1 counted from scripts/data/nba-worn-2026-27.json (six home games in black, all confirmed). Image is the team's own reveal photo already on the site (no post link saved with it, so the credit has no link). Why-line is a placeholder built from our reveal story's words. Final score Lakers 121, Timberwolves 118 added 12/16 night from ESPN; both jerseys confirmed from ESPN game highlight frames (https://www.espn.com/nba/game/_/gameId/401910129); record 5-2 from content/data/nba-uniform-records-2026-27.json."
     }
   }
 }

@@ -2,8 +2,8 @@
 title: "Hawks Jersey Schedule 2026-27: What The Hawks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-16"
-excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-17"
+excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 17: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #C1D32F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["atlanta-hawks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 16.** The Hawks wore the white Association Edition jersey in their last game, a 124-106 loss at the Suns on Monday, December 14. Next is Thursday, December 17 at the Nuggets, in the black Statement Edition jersey, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 17.** The Hawks wore the white Association Edition jersey in their last game, a 124-106 loss at the Suns on Monday, December 14. Next is Thursday, December 17 at the Nuggets, in the black Statement Edition jersey, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

@@ -2,8 +2,8 @@
 title: "Nuggets Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-16"
-excerpt: "What are the Nuggets wearing tonight? Their 2026-27 jersey schedule, updated December 16: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-17"
+excerpt: "What are the Nuggets wearing tonight? Their 2026-27 jersey schedule, updated December 17: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0E2240 0%, #FEC524 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["denver-nuggets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 16.** The Nuggets wore the white Association Edition jersey in their last game, a 120-111 win at the Trail Blazers on Tuesday, December 15. Next is Thursday, December 17 at home against the Hawks, in the white Association Edition jersey, with the Hawks in the black Statement Edition jersey. This page has every jersey in the Nuggets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Thursday, December 17.** The Nuggets wore the white Association Edition jersey in their last game, a 120-111 win at the Trail Blazers on Tuesday, December 15. Next is Thursday, December 17 at home against the Hawks, in the white Association Edition jersey, with the Hawks in the black Statement Edition jersey. This page has every jersey in the Nuggets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
