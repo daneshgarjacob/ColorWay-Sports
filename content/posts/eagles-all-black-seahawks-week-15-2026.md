@@ -3,7 +3,7 @@ title: "Eagles Go All Black Against The Seahawks On Saturday: Black Helmet, Blac
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-15"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-16"
 excerpt: "The Eagles wear all black against the Seahawks on Saturday, December 19, at 5:00 p.m. ET on FOX: the black helmet, black jersey and black pants. It is Philadelphia's one black game of 2026, set by the team on September 4, and the week before Kelly Green on Christmas Eve."
 gradient: "linear-gradient(135deg, #0a0a0a 0%, #1b1b1b 55%, #004C54 130%)"
 cardStyle: words
@@ -43,7 +43,14 @@ Every other game is midnight green at home and white on the road. The full seaso
 
 ## What Do The Seahawks Wear?
 
-Seattle is **expected** in **white** with the navy helmet, its road set, until the Seahawks post their game-week look. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+Seattle is **confirmed** in the **navy helmet, white jersey and navy pants**. The Seahawks posted their "Saturday fit check" on December 16, a graphic that reads "Week Fifteen, White, Navy."
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2133329351131476218"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Saturday fit check," December 16, via @Seahawks</p>
+
+Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 ## Frequently Asked Questions
 
