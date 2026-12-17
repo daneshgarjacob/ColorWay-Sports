@@ -34,13 +34,25 @@ Below is every Week 15 look we know, special ones first and then the rest of the
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 49ers unveil their 2026 jersey schedule, July 22, via <a href="https://x.com/NBCS49ers" target="_blank" rel="noopener">@NBCS49ers</a></p>
 
-**Thursday, 8:15 p.m. ET, Prime Video.** San Francisco released its 2026 uniform schedule in July, and Week 15 at the Chargers is the one date for the **white 1994 throwback**, **scheduled**: the white road jersey from the Super Bowl XXIX season, with **red numbers in a black drop shadow and red sleeve stripes**. The 49ers wore the red version of the set in Week 10 at Dallas, with the gold helmet, white pants with a red and black stripe and red socks, and the red version returns at home against the Eagles in Week 17. The helmet and pants for the white version come with the team's game-week post.
+**Thursday, 8:15 p.m. ET, Prime Video.** San Francisco released its 2026 uniform schedule in July, and Week 15 at the Chargers is the one date for the **white 1994 throwback**, now **confirmed**: the white road jersey from the Super Bowl XXIX season, with **red numbers in a black drop shadow and red sleeve stripes**. The 49ers wore the red version of the set in Week 10 at Dallas, with the gold helmet, white pants with a red and black stripe and red socks, and the red version returns at home against the Eagles in Week 17. The 49ers' game-week post on December 15, "TNF on the horizon," shows the white throwback jersey with the **gold helmet with a red and white center stripe**. The pants come with the game.
 
-The Chargers are **scheduled** in **powder blue with gold pants**. Los Angeles published the jersey and the pants for all 17 games on September 1, and this is the second of two powder-blue-and-gold-pants dates, after the Raiders in Week 2.
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/49ers/status/2132973990767640828"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"TNF on the horizon," December 15, via @49ers</p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-throwback.jpg" alt="San Francisco 49ers white 1994 throwback jersey with red numbers in a black drop shadow, scheduled at the Chargers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-powder-blue-home.jpg" alt="Los Angeles Chargers powder blue home jersey, scheduled with gold pants against the 49ers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Scheduled</figcaption></figure></div>
+The Chargers are **confirmed** in **powder blue with gold pants**. Los Angeles published the jersey and the pants for all 17 games on September 1, and on December 16 the team's "Threads" post, captioned "classic combo," spelled it out: **powder jersey, gold pants, powder socks**, with the white helmet and gold facemask. This is the second of two powder-blue-and-gold-pants dates, after the Raiders in Week 2.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/chargers/status/2133367070536724863"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"classic combo," December 16, via @chargers</p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-throwback.jpg" alt="San Francisco 49ers white 1994 throwback jersey with red numbers in a black drop shadow, confirmed at the Chargers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-powder-blue-home.jpg" alt="Los Angeles Chargers powder blue home jersey, confirmed with gold pants against the 49ers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Confirmed</figcaption></figure></div>
 
 White, red and black against powder blue and gold on a Thursday night at SoFi Stadium. See the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026), the [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026) and the red version's game in [the 49ers' 1994 throwback against the Cowboys](/stories/49ers-1994-throwback-uniform-cowboys-2026).
+
+**Jake's Take:** I like the Niners' throwbacks. The Chargers' powder blue top with yellow pants is by far my least favorite of their powder blue looks, and probably my least favorite combination they have.
 
 ### Seattle Seahawks At Philadelphia Eagles: All Black On Saturday
 
@@ -204,7 +216,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Thursday, December 17
 
-- **San Francisco 49ers at Los Angeles Chargers**, 8:15 p.m. ET, Prime Video. 49ers: white 1994 throwback, white jersey with red numbers (scheduled). Chargers: powder blue jersey, gold pants (scheduled).
+- **San Francisco 49ers at Los Angeles Chargers**, 8:15 p.m. ET, Prime Video. 49ers: gold helmet, white 1994 throwback, white jersey with red numbers (confirmed). Chargers: white helmet, powder blue jersey, gold pants, powder blue socks (confirmed).
 
 ### Saturday, December 19
 
@@ -250,11 +262,11 @@ The 49ers wear the white 1994 throwback at the Chargers on Thursday night. On Sa
 
 **Are the 49ers wearing throwbacks on Thursday Night Football?**
 
-Yes. San Francisco's 2026 uniform schedule puts the white 1994 throwback on Week 15 at the Chargers on Thursday, December 17, its one game this season. The red version was worn at Dallas in Week 10 and returns against the Eagles in Week 17.
+Yes. San Francisco's 2026 uniform schedule puts the white 1994 throwback on Week 15 at the Chargers on Thursday, December 17, its one game this season, and the team's December 15 game-week post shows it with the gold helmet. The red version was worn at Dallas in Week 10 and returns against the Eagles in Week 17.
 
 **What are the Chargers wearing against the 49ers?**
 
-The powder blue jersey with gold pants, from the full jersey-and-pants schedule the Chargers published on September 1.
+The powder blue jersey with gold pants and powder blue socks, with the white helmet. It was on the full jersey-and-pants schedule the Chargers published on September 1, and the team confirmed it on December 16 with a "Threads" post that reads "Powder Jersey, Gold Pants, Powder Socks."
 
 **What are the Eagles wearing against the Seahawks?**
 
@@ -308,4 +320,4 @@ The Detroit Lions at the Minnesota Vikings, 8:20 p.m. ET on NBC on Sunday, Decem
 
 The New England Patriots at the Kansas City Chiefs, 8:15 p.m. ET on Monday, December 21, on ESPN and ABC.
 
-*Sources: each team's published uniform schedule and posts, including the 49ers' July uniform schedule, the Vikings' July home uniform schedule, the Commanders' July uniform schedule, the Buccaneers' August 13 pewter announcement, the Rams', Chargers' and Cardinals' September 1 schedules, the Cowboys', Giants' and Broncos' published schedules, the Eagles' September 4 alternate dates, the Panthers', Saints' and Falcons' published schedules, and the Bills' home uniform schedule and their December 15 Bears game post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
+*Sources: each team's published uniform schedule and posts, including the 49ers' July uniform schedule, the Vikings' July home uniform schedule, the Commanders' July uniform schedule, the Buccaneers' August 13 pewter announcement, the Rams', Chargers' and Cardinals' September 1 schedules, the Cowboys', Giants' and Broncos' published schedules, the Eagles' September 4 alternate dates, the Panthers', Saints' and Falcons' published schedules, and the Bills' home uniform schedule and their December 15 Bears game post, the 49ers' December 15 game-week post and the Chargers' December 16 Threads post; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
