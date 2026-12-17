@@ -4,7 +4,7 @@ author: "jake-daneshgar"
 category: NFL
 date: "2026-11-20"
 updatedDate: "2026-11-20"
-excerpt: "What are the Chargers wearing against the Jets? Powder blue jerseys, powder blue pants and white socks, confirmed by the team: 'powder on powder.' The Jets wear White on Green. Sunday, November 22, 4:05 p.m. ET on FOX at SoFi Stadium. Our take: it is our least favorite Chargers combination."
+excerpt: "What are the Chargers wearing against the Jets? Powder blue jerseys, powder blue pants and white socks, confirmed by the team: 'powder on powder.' The Jets wear White on Green. Sunday, November 22, 4:05 p.m. ET on FOX at SoFi Stadium."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #125740 130%)"
 cardStyle: words
 kicker: "Uniform News"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["los-angeles-chargers", "new-york-jets"]
 ---
 
-**The Chargers are going powder on powder against the Jets.** Los Angeles hosts the **New York Jets** at **SoFi Stadium** on **Sunday, November 22, at 4:05 p.m. Eastern (1:05 p.m. Pacific) on FOX**, and the team's own game-week post confirms the **powder blue jersey, powder blue pants and white socks**. The Jets wear **White on Green**: the green helmet, white jersey and green pants. Powder blue from the shoulders to the shins is a bold look, and it is also our least favorite Chargers combination.
+**The Chargers are going powder on powder against the Jets.** Los Angeles hosts the **New York Jets** at **SoFi Stadium** on **Sunday, November 22, at 4:05 p.m. Eastern (1:05 p.m. Pacific) on FOX**, and the team's own game-week post confirms the **powder blue jersey, powder blue pants and white socks**. The Jets wear **White on Green**: the green helmet, white jersey and green pants. Powder blue from the shoulders to the shins is a bold look.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1.5em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jets-white-road.jpg" alt="New York Jets white road jersey, confirmed with the green helmet and green pants at the Chargers in Week 11 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jets &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-powder-blue-home.jpg" alt="Los Angeles Chargers powder blue jersey, confirmed with powder blue pants against the Jets in Week 11 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Confirmed</figcaption></figure></div>
 
@@ -52,9 +52,9 @@ New York confirmed **White on Green** on Wednesday with the caption "west coast 
 
 Every Jets date is on the [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026).
 
-## Our Take: Our Least Favorite Chargers Combination
+## Our Take
 
-Powder on powder is the Chargers combination I like least. The powder blue jersey is the best thing the Chargers own, and it looks its best over white pants, the way they wore it on opening day against Arizona. White pants give the powder blue something to stand out against. With powder blue pants, the whole uniform runs together into one block of color, and the numbers and stripes have to do all the work.
+The powder blue jersey is the best thing the Chargers own, and it looks its best over white pants, the way they wore it on opening day against Arizona. White pants give the powder blue something to stand out against. With powder blue pants, the whole uniform runs together into one block of color, and the numbers and stripes have to do all the work.
 
 The matchup itself is fine. Powder blue against the Jets' white jersey and green pants is bright, and the two teams look nothing alike, so it will be easy to follow on TV. That is what keeps the grade up.
 

@@ -255,7 +255,7 @@ Five teams wore their Hometown Remix sweaters on Saturday, each on the Remix sch
 
 ### Los Angeles Chargers: Powder Blue Over Powder Blue Vs. Jets
 
-**Sunday, 4:05 p.m. ET, FOX. Confirmed.** The Chargers published every jersey and pants call before the season, and this is the second and last date for the **powder blue jersey over powder blue pants**. The first was Week 5 against Denver, under the white helmet. The helmet was the white one, from the team's game-day photos. The Jets confirmed a green helmet, white jersey and green pants. Our matchup grade: **B-**, because powder on powder is our least favorite Chargers combination. [Chargers uniform schedule](/stories/chargers-uniform-schedule-2026). **Final: Jets 27, Chargers 24.** Los Angeles wore the powder blue jersey and powder blue pants under the white helmet, confirmed from ESPN's game photos and the FOX broadcast, and the Jets wore White on Green.
+**Sunday, 4:05 p.m. ET, FOX. Confirmed.** The Chargers published every jersey and pants call before the season, and this is the second and last date for the **powder blue jersey over powder blue pants**. The first was Week 5 against Denver, under the white helmet. The helmet was the white one, from the team's game-day photos. The Jets confirmed a green helmet, white jersey and green pants. Our matchup grade: **B-**. [Chargers uniform schedule](/stories/chargers-uniform-schedule-2026). **Final: Jets 27, Chargers 24.** Los Angeles wore the powder blue jersey and powder blue pants under the white helmet, confirmed from ESPN's game photos and the FOX broadcast, and the Jets wore White on Green.
 
 ### Indiana Pacers: Classic Threads At The Knicks
 
