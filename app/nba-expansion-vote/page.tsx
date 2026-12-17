@@ -66,18 +66,13 @@ const FAQ = [
 const SONICS_HISTORY = "/stories/seattle-supersonics-logo-and-uniform-history";
 
 // One line per era, all from the Sonics logo history story (Seattle Times, July
-// 6, 1995; Seattle Post-Intelligencer, July 6, 1995; 99% Invisible). No
-// free-to-use picture of the 1975-1995 skyline logo was found, so it is words only.
+// 6, 1995; Seattle Post-Intelligencer, July 6, 1995; 99% Invisible).
+// Only eras we can show with a real picture are listed.
 const SONICS_ERAS: { years: string; line: string; pic: (typeof SONICS_LOGO_PICS)[keyof typeof SONICS_LOGO_PICS] | null }[] = [
   {
     years: "1967-1975",
     line: "Three logos in the first seven years. The Space Needle was part of the first one, in 1967.",
     pic: SONICS_LOGO_PICS["logo-1967"],
-  },
-  {
-    years: "1975-1995",
-    line: "The Seattle skyline against a basketball. It lasted 20 years, through the 1979 title.",
-    pic: null,
   },
   {
     years: "1995-2001",
@@ -95,11 +90,11 @@ function SonicsLogoStrip() {
   return (
     <section aria-labelledby="sonics-logos-h" className="mt-8">
       <h3 id="sonics-logos-h" className="m-0 font-display text-[22px] font-black leading-tight tracking-[-0.01em] text-blue-dark">
-        Every SuperSonics Logo, 1967 To 2008
+        SuperSonics Logos Through The Years
       </h3>
-      <ol className="m-0 mt-3 grid list-none grid-cols-2 gap-2.5 p-0 sm:grid-cols-4">
+      <ol className="m-0 mt-3 grid list-none grid-cols-2 gap-2.5 p-0 sm:grid-cols-3">
         {SONICS_ERAS.map((e) => (
-          <li key={e.years} className="m-0 flex flex-col rounded-[12px] border border-[#e3e7ec] bg-[#f7f8fa] p-2.5">
+          <li key={e.years} className="m-0 flex flex-col rounded-[12px] border border-[#e3e7ec] bg-[#f7f8fa] p-2.5 last:col-span-2 sm:last:col-span-1">
             <div className="flex h-[96px] items-center justify-center overflow-hidden rounded-[8px] bg-white p-1.5">
               {e.pic ? (
                 // eslint-disable-next-line @next/next/no-img-element -- site serves public/ images raw

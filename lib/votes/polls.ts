@@ -274,7 +274,6 @@ export const NBAEXP_SEA_LOGO: Poll = {
   question: "Which SuperSonics logo should come back?",
   options: [
     logo("logo-1967", "The First Logos (1967-1975)"),
-    text("logo-1975", "The Sonics Classic (1975-1995)", "The Seattle skyline against a basketball"),
     logo("logo-1995", "The Space Needle Logo (1995-2001)"),
     logo("logo-2001", "The Last Seattle Logo (2001-2008)"),
     text("new-logo", "A Brand-New Logo"),
