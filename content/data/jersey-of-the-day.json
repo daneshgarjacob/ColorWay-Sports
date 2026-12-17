@@ -2042,6 +2042,49 @@
       ],
       "shopQuery": "Minnesota Timberwolves Statement Edition jersey",
       "_editorNote": "Added by the Wed 12/16 scheduled morning run; NOT yet seen by Jake. No special jersey is on tonight's NBA or NHL schedule, so this is the ESPN late game. Grade A is the existing grade in timberwolves-officially-release-new-uniforms-2026-27. Status Announced = the team's jersey schedule in scripts/data/nba-announced-uniforms-2026-27.json; no game-day post found yet. Record 5-1 counted from scripts/data/nba-worn-2026-27.json (six home games in black, all confirmed). Image is the team's own reveal photo already on the site (no post link saved with it, so the credit has no link). Why-line is a placeholder built from our reveal story's words. Final score Lakers 121, Timberwolves 118 added 12/16 night from ESPN; both jerseys confirmed from ESPN game highlight frames (https://www.espn.com/nba/game/_/gameId/401910129); record 5-2 from content/data/nba-uniform-records-2026-27.json."
+    },
+    "2026-12-17": {
+      "team": "San Francisco 49ers",
+      "teamShort": "49ers",
+      "league": "NFL",
+      "season": "2026",
+      "edition": "White 1994 throwback (its one game of 2026)",
+      "jerseyName": "White 1994 Throwback (Gold Helmet, White Jersey With Red Shadow Numbers)",
+      "colorwayGrade": "A-",
+      "image": "/images/jersey-of-the-day/49ers-white-1994-throwback-2026-12-17.jpg",
+      "imageAlt": "The 49ers' Week 15 game graphic: a player in the white 1994 throwback jersey, No. 33, with red numbers in a black drop shadow and red sleeve stripes, and the gold helmet",
+      "imagePosition": "center 45%",
+      "credit": {
+        "text": "San Francisco 49ers",
+        "url": "https://x.com/49ers/status/2132973990767640828",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/49ers/status/2132973990767640828",
+        "label": "\"TNF on the horizon,\" from the 49ers on December 15"
+      },
+      "worn": {
+        "date": "2026-12-17",
+        "matchup": "at Los Angeles Chargers, 8:15 p.m. ET on Prime Video, Thursday Night Football, Week 15, SoFi Stadium",
+        "status": "Confirmed",
+        "note": "On the team's July uniform schedule and shown in the 49ers' December 15 game-week post: the white 1994 throwback jersey with the gold helmet. The Chargers confirmed the white helmet, powder blue jersey, gold pants and powder blue socks."
+      },
+      "why": "The road half of the best throwback in the NFL: Super Bowl XXIX white, with the red shadow numbers and the sleeve stripes, on a Thursday night.",
+      "whyPlaceholder": true,
+      "story": "The 49ers wear the white 1994 throwback at the Chargers on Thursday Night Football, the only game for it on San Francisco's 2026 schedule. It is the road jersey from the Super Bowl XXIX season: white with red numbers in a black drop shadow and red stripes on the sleeves, under the gold helmet. The red version came out at Dallas in Week 10 and returns at home against the Eagles in Week 17. The Chargers are in the powder blue jersey with gold pants and powder blue socks, a pairing the team called a classic combo. We grade the 1994 throwback set an A-.",
+      "scheduleSlug": "49ers-uniform-schedule-2026",
+      "scheduleLabel": "49ers 2026 uniform schedule",
+      "related": [
+        {
+          "slug": "nfl-week-15-uniforms-2026",
+          "label": "NFL Week 15 uniforms: every game"
+        },
+        {
+          "slug": "why-do-the-chargers-wear-gold-pants-with-powder-blue",
+          "label": "Why the Chargers wear gold pants with powder blue"
+        }
+      ],
+      "shopQuery": "49ers 1994 throwback jersey"
     }
   }
 }

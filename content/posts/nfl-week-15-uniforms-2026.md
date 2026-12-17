@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-17"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills switch from Nickel City to the red helmet with blue jerseys and white pants against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/nfl-week-15-uniforms-2026/vikings-rivalries-reveal.jpg"
@@ -253,7 +253,7 @@ None. All 32 teams play in Week 15.
 
 ## The Bottom Line
 
-Week 15 has a throwback, a Rivalries debut, three more alternates and a throwback helmet: the 49ers' white 1994 set on Thursday night, the Eagles in black and the Bills' red helmet on Saturday, the Commanders' Hail Raiser, the Buccaneers' all-pewter set and the Vikings' new purple Rivalries uniform on Sunday, plus the Cowboys in navy because the Rams chose white at home. Every one of those looks is set by the teams; the calls marked expected are ours until the teams post their game-week looks, and we update this page as they do. This weekend's games are in our [Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), including the Packers' 1923 throwback on Sunday night and the Jaguars' Prowler throwback on Monday night. We log what every team actually wears, and grade every matchup, in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+Week 15 has a throwback, a Rivalries debut, three more alternates and a throwback helmet: the 49ers' white 1994 set on Thursday night, the Eagles in black and the Bills' red helmet on Saturday, the Commanders' Hail Raiser, the Buccaneers' all-pewter set and the Vikings' new purple Rivalries uniform on Sunday, plus the Cowboys in navy because the Rams chose white at home. Every one of those looks is set by the teams; the calls marked expected are ours until the teams post their game-week looks, and we update this page as they do. Last week's games are in our [Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), including the Packers' 1923 throwback on Sunday night and the Jaguars' Prowler throwback on Monday night. We log what every team actually wears, and grade every matchup, in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
 Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
 
