@@ -18,6 +18,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { srcSetFor } from "@/lib/imageVariants";
 import DailyLogoCard from "@/components/quiz/daily/DailyLogoCard";
+import NbaExpansionPromo from "@/components/home/NbaExpansionPromo";
 import { DAILY_EPOCH, dailyKeys } from "@/lib/dailyLogo";
 import { pickFor } from "@/lib/jerseyOfTheDay";
 import { OnThisDayCard } from "@/components/OnThisDay";
@@ -479,10 +480,12 @@ export default async function Home() {
           </section>
         )}
 
-        {/* Daily Logo (11/16): the once-a-day game, a reason to come back. */}
+        {/* Daily Logo (11/16): the once-a-day game, a reason to come back.
+            12/17: the NBA expansion vote and draft game sit beside it. */}
         <section className="max-w-[1200px] mx-auto px-5 pt-10">
-          <div className="max-w-[640px]">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <DailyLogoCard epoch={DAILY_EPOCH} keys={dailyKeys()} variant="home" />
+            <NbaExpansionPromo />
           </div>
         </section>
 

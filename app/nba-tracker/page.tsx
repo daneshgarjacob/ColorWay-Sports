@@ -189,6 +189,20 @@ export default function NbaTrackerHub() {
             >
               Every NBA uniform for 2026-27 &rarr;
             </Link>
+            <Link
+              prefetch={false}
+              href="/nba-expansion-draft"
+              className="text-[13px] font-bold text-[#0025CC] hover:underline"
+            >
+              NBA expansion draft simulator &rarr;
+            </Link>
+            <Link
+              prefetch={false}
+              href="/nba-expansion-vote"
+              className="text-[13px] font-bold text-[#0025CC] hover:underline"
+            >
+              Name the reported Las Vegas and Seattle teams &rarr;
+            </Link>
           </div>
         </section>
       </main>

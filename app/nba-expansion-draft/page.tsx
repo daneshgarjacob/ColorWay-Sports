@@ -11,7 +11,7 @@ import { FIFTEENTH_PICK_MIN, W_AST, W_REB, GAMES_FULL } from "@/lib/expansionDra
 
 const TITLE = "NBA Expansion Draft Simulator: Protect 8 Players, Then See Who Las Vegas And Seattle Take";
 const DESCRIPTION =
-  "Pick your NBA team, protect eight players, and run a mock expansion draft for Las Vegas and Seattle. Uses the 2004 Charlotte expansion rules as a stand-in, since the NBA has not set rules for a new draft.";
+  "NBA Expansion Draft Simulator: pick your team, protect eight players and see who the reported Las Vegas and Seattle expansion teams take. Uses the 2004 Charlotte rules as a stand-in.";
 const PATH = "/nba-expansion-draft";
 const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "ColorWay Sports" };
 

@@ -175,6 +175,11 @@ Nike's new fifth uniform for 2026-27: dark, neon-streaked designs for the NBA's 
 
 On the [NBA uniform tracker](/stories/nba-uniform-tracker-2026-27), which logs both jerseys from every game the morning after, confirmed from game photos, with a grade for each matchup. Each team's [uniform calendar](/nba-tracker) shows its whole season.
 
+## More NBA From ColorWay Sports
+
+- [NBA Expansion Draft Simulator](/nba-expansion-draft): protect eight players on your team, then see who the reported Las Vegas and Seattle expansion teams take.
+- [Name The NBA's New Teams](/nba-expansion-vote): vote on names, colors and logos for the expected Las Vegas and Seattle clubs. NBA owners have not voted on expansion.
+
 ## The Bottom Line
 
 30 clubs, one format, updated the morning after every game. Start with your team above.

@@ -33,6 +33,8 @@ export interface LeagueHub {
   tracker?: { label: string; href: string };
   calendars?: { label: string; href: string };
   records?: { label: string; href: string };
+  /** Extra league links shown after the standard ones (games, votes). */
+  extras?: { label: string; href: string }[];
 }
 
 export const LEAGUE_HUBS: LeagueHub[] = [
@@ -53,6 +55,10 @@ export const LEAGUE_HUBS: LeagueHub[] = [
     tracker: { label: "NBA Uniform Tracker", href: "/stories/nba-uniform-tracker-2026-27" },
     calendars: { label: "Team Calendars", href: "/nba-tracker" },
     records: { label: "Uniform Records", href: "/uniform-records" },
+    extras: [
+      { label: "NBA Expansion Draft Simulator", href: "/nba-expansion-draft" },
+      { label: "Name The New Teams", href: "/nba-expansion-vote" },
+    ],
   },
   {
     key: "nhl", code: "NHL", navLabel: "NHL", name: "NHL", path: "/nhl", storiesLeague: "nhl", wireTag: "NHL",

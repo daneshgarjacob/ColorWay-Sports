@@ -57,7 +57,7 @@ export default function LeaguePage({ league }: { league: HubLeague }) {
   const stories = leagueStories(hub, 12);
   const wire = wireForLeague(hub, coversOf(stories), 8);
   const groupWordPlural = hub.groupWord === "Division" ? "Divisions" : "Conferences";
-  const links = [hub.tracker, hub.calendars, hub.records, { label: `All ${hub.name} Stories`, href: `/stories?league=${hub.storiesLeague}` }].filter(
+  const links = [hub.tracker, hub.calendars, hub.records, ...(hub.extras ?? []), { label: `All ${hub.name} Stories`, href: `/stories?league=${hub.storiesLeague}` }].filter(
     (l): l is { label: string; href: string } => Boolean(l),
   );
 

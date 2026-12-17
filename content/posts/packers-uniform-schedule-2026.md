@@ -2,7 +2,7 @@
 title: "Packers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-17"
 excerpt: "The Packers uniform this week and every 2026 game: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/packers-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["green-bay-packers"]
 ---
 
 Green Bay is getting a new uniform this year, and now we have seen all of it. The Packers are part of the 2026 Rivalries wave alongside the rest of the NFC North, and their set arrived at the league-wide reveal on August 25: a vintage 1919-inspired look with a cream matte helmet, the old interlocking GB logo, and a debut confirmed for **Week 5 against the Bears on October 11**. Here is the Packers 2026 uniform schedule week by week, with the new uniform where it lands.
+
+**Update, December 17: what the Packers wear in Week 15.** Green Bay hosts the **Miami Dolphins on Sunday, December 20, at 1:00 p.m. ET on FOX** at Lambeau Field. We expect **Vintage Green: the gold helmet, green jersey and gold pants**, the standard home look, a week after the 1923 throwback; we will mark it confirmed here when the team posts its game-week look. Miami is expected in white. After that comes **Week 16 at Chicago on Christmas Day, Friday, December 25, at 1:00 p.m. ET on Netflix**, where Green Bay is expected in white opposite the Bears' Rivalries debut. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Packers wore in Week 14.** Green Bay lost **40-37 to the Buffalo Bills** on Sunday Night Football in **the 1923 Classic throwback: the brown leather-look helmet, navy jersey with gold numbers and tan pants**, as the team posted on December 9 and as ESPN's game photos show. The Bills wore the white helmet, white jersey and white pants. Next up is Week 15 at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -150,7 +152,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Packers wearing next week?**
 
-Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect the gold helmet and green jersey; Green Bay has not published a game-by-game schedule. In Week 14 against Buffalo on Sunday Night Football, Green Bay wore the 1923 throwback it posted on December 9 and lost 40-37, with the Bills in all white. Otherwise green at home and white on the road.
+Week 15 is at home against Miami on Sunday, December 20, at 1:00 p.m. ET on FOX, where we expect the gold helmet, green jersey and gold pants; Green Bay has not published a game-by-game schedule. Week 16 is at Chicago on Christmas Day, Friday, December 25, at 1:00 p.m. ET on Netflix, where we expect white opposite the Bears' new Rivalries uniform. In Week 14 against Buffalo on Sunday Night Football, Green Bay wore the 1923 throwback it posted on December 9 and lost 40-37, with the Bills in all white. Otherwise green at home and white on the road.
 
 **What jerseys do the Packers have in 2026?**
 
