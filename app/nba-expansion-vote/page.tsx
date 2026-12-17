@@ -3,8 +3,8 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MvSlot from "@/components/MvSlot";
-import { PollBallot } from "@/components/FavoriteVote";
-import { NBAEXP_LV_COLORS, NBAEXP_LV_NAME, NBAEXP_SEA_COLORS, NBAEXP_SEA_LOGO, NBAEXP_SEA_NAME } from "@/lib/votes/polls";
+import { CreditText, PollBallot } from "@/components/FavoriteVote";
+import { NBAEXP_LV_COLORS, NBAEXP_LV_NAME, NBAEXP_SEA_COLORS, NBAEXP_SEA_LOGO, NBAEXP_SEA_NAME, SONICS_LOGO_PICS } from "@/lib/votes/polls";
 import IdeaForm from "./IdeaForm";
 import SharePicks from "./SharePicks";
 
@@ -63,6 +63,80 @@ const FAQ = [
   },
 ];
 
+const SONICS_HISTORY = "/stories/seattle-supersonics-logo-and-uniform-history";
+
+// One line per era, all from the Sonics logo history story (Seattle Times, July
+// 6, 1995; Seattle Post-Intelligencer, July 6, 1995; 99% Invisible). No
+// free-to-use picture of the 1975-1995 skyline logo was found, so it is words only.
+const SONICS_ERAS: { years: string; line: string; pic: (typeof SONICS_LOGO_PICS)[keyof typeof SONICS_LOGO_PICS] | null }[] = [
+  {
+    years: "1967-1975",
+    line: "Three logos in the first seven years. The Space Needle was part of the first one, in 1967.",
+    pic: SONICS_LOGO_PICS["logo-1967"],
+  },
+  {
+    years: "1975-1995",
+    line: "The Seattle skyline against a basketball. It lasted 20 years, through the 1979 title.",
+    pic: null,
+  },
+  {
+    years: "1995-2001",
+    line: "The Space Needle in the SONICS wordmark, with red and bronze added. Designed by Tom O'Grady.",
+    pic: SONICS_LOGO_PICS["logo-1995"],
+  },
+  {
+    years: "2001-2008",
+    line: "Back to green and gold under owner Howard Schultz, until the move to Oklahoma City.",
+    pic: SONICS_LOGO_PICS["logo-2001"],
+  },
+];
+
+function SonicsLogoStrip() {
+  return (
+    <section aria-labelledby="sonics-logos-h" className="mt-8">
+      <h3 id="sonics-logos-h" className="m-0 font-display text-[22px] font-black leading-tight tracking-[-0.01em] text-blue-dark">
+        Every SuperSonics Logo, 1967 To 2008
+      </h3>
+      <ol className="m-0 mt-3 grid list-none grid-cols-2 gap-2.5 p-0 sm:grid-cols-4">
+        {SONICS_ERAS.map((e) => (
+          <li key={e.years} className="m-0 flex flex-col rounded-[12px] border border-[#e3e7ec] bg-[#f7f8fa] p-2.5">
+            <div className="flex h-[96px] items-center justify-center overflow-hidden rounded-[8px] bg-white p-1.5">
+              {e.pic ? (
+                // eslint-disable-next-line @next/next/no-img-element -- site serves public/ images raw
+                <img
+                  src={e.pic.img}
+                  alt={e.pic.alt}
+                  width={e.pic.width}
+                  height={e.pic.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="block h-auto max-h-full w-auto max-w-full object-contain"
+                />
+              ) : (
+                <p className="m-0 px-1 text-center text-[13px] leading-snug text-[#6b7380]">No free-to-use image of this logo</p>
+              )}
+            </div>
+            <p className="m-0 mt-2 font-display text-[16px] font-black tabular-nums text-blue-dark">{e.years}</p>
+            <p className="m-0 mt-1 text-[14px] leading-snug text-[#444]">{e.line}</p>
+            {e.pic && (
+              <p className="m-0 mt-auto pt-1.5 text-[11px] leading-snug text-[#6b7380]">
+                <CreditText credit={e.pic.credit} />
+              </p>
+            )}
+          </li>
+        ))}
+      </ol>
+      <p className="m-0 mt-3 text-[16px] leading-[1.5] text-[#444]">
+        The full story, with photos of every uniform:{" "}
+        <Link prefetch={false} href={SONICS_HISTORY} className={linkCls}>
+          SuperSonics logo and uniform history
+        </Link>
+        .
+      </p>
+    </section>
+  );
+}
+
 const linkCls = "font-bold text-orange underline underline-offset-2 hover:no-underline";
 
 function Section({ id, kicker, title, children }: { id: string; kicker: string; title: string; children: React.ReactNode }) {
@@ -109,7 +183,7 @@ export default function NbaExpansionVotePage() {
                 what we know about NBA expansion
               </Link>{" "}
               and{" "}
-              <Link prefetch={false} href="/stories/seattle-supersonics-logo-and-uniform-history" className={linkCls}>
+              <Link prefetch={false} href={SONICS_HISTORY} className={linkCls}>
                 every SuperSonics logo and uniform
               </Link>
               .
@@ -157,6 +231,7 @@ export default function NbaExpansionVotePage() {
             </p>
             <PollBallot poll={NBAEXP_SEA_NAME} />
             <PollBallot poll={NBAEXP_SEA_COLORS} />
+            <SonicsLogoStrip />
             <PollBallot poll={NBAEXP_SEA_LOGO} />
           </Section>
 

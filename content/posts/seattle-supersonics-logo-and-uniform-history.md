@@ -49,6 +49,13 @@ We could not find a photo of the 1967 logo or the first uniforms under a free li
   <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">A Sonics game program, February 10, 1972, Seattle Center Coliseum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Supersonics_program,_1972_(31494288986).jpg" rel="nofollow noopener" target="_blank">Seattle Municipal Archives</a> / <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></p>
 </div>
 
+The same wordmark ran on the cover of the program for the Boston Celtics game that season.
+
+<div style="margin: 0 0 2em;">
+  <img src="/images/posts/seattle-supersonics-logo-and-uniform-history/sonics-wordmark-program-1972.jpg" alt="The SEATTLE SUPER SONICS wordmark from a 1972 Sonics game program: SONICS in tall, swooping white letters with SEATTLE SUPER stacked at the left" style="width: 100%; max-width: 420px; margin: 0 auto; display: block; border-radius: 12px;" loading="lazy" decoding="async" />
+  <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">The wordmark on the cover of a 1972 Sonics program against the Celtics. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sonics_program,_1972_(38824601622).jpg" rel="nofollow noopener" target="_blank">Seattle Municipal Archives</a> / <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></p>
+</div>
+
 ## The Skyline Logo And The Championship Years (1975-1995)
 
 In 1975 the Sonics got the logo they would keep for 20 years. The Seattle Post-Intelligencer described it as [the Seattle skyline against a basketball](https://www.spokesman.com/stories/1995/jul/06/logo-motion-steams-ahead-supersonics-join-rockets), and both the P-I and the Seattle Times said it lasted from 1975 until the 1995 change, the first new logo in 20 years.
@@ -91,6 +98,13 @@ The new uniforms debuted on opening night of the 2001-02 season, a loss to Sacra
 - The Everett Herald's wire report called them [a variation of the green-and-gold outfits worn during the franchise's founding seasons](https://www.heraldnet.com/2001/10/30/sonics-fall-in-opener/).
 - ESPN's Page 2 said they [harkened back to the green-and-gold glory days of the 1970s](https://assets.espn.com/page2/s/newlook/sonicsunis.html).
 - 99% Invisible said they looked like an update of the ones the team started wearing in the late '70s.
+
+A sign over KeyArena's courtside entrance carried a green and gold Sonics logo of the era: SEATTLE over SONICS in gold block letters, "EST. 1967," and a white S wrapped around a gold basketball.
+
+<div style="margin: 0 0 2em;">
+  <img src="/images/posts/seattle-supersonics-logo-and-uniform-history/sonics-logo-2001-sign-2004.jpg" alt="A green and gold Seattle Sonics sign at KeyArena, 2004: SEATTLE over SONICS in gold block letters, EST. 1967, and a white S wrapped around a gold basketball" style="width: 100%; max-width: 300px; margin: 0 auto; display: block; border-radius: 12px;" loading="lazy" decoding="async" />
+  <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">A Sonics sign over KeyArena's courtside entrance, 2004. Photo: <a href="https://commons.wikimedia.org/wiki/File:Seattle_Sonics_Entrance.jpg" rel="nofollow noopener" target="_blank">mikecpeck</a> / <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></p>
+</div>
 
 A 2006 photo shows the road version: a **green jersey with "SEATTLE" across the chest in gold**, **gold trim** at the collar and arms, and **green shorts with white side panels**.
 

@@ -26,6 +26,9 @@ export const isChoice = (c: unknown): c is Choice => c === "A" || c === "B";
 //   Thanksgiving vote.
 // - text: a name or a written description, no picture.
 // - swatch: a set of colors (hex), drawn as color chips next to the label.
+// - logo: a label with a small picture (a logo file, or a crop of a real,
+//   freely licensed photo) drawn as a thumbnail at the start of the row. Any
+//   `credit` is listed under the ballot.
 
 type OptionBase = {
   /** Stored in the database; never rename once votes exist. */
@@ -38,7 +41,25 @@ export type ImageOption = OptionBase & { kind?: "image"; team: string; look: str
 export type TextOption = OptionBase & { kind: "text"; label: string };
 export type SwatchOption = OptionBase & { kind: "swatch"; label: string; colors: string[] };
 
-export type PollOption = ImageOption | TextOption | SwatchOption;
+/** Credit for a picture: a licensed photo ("Photo: author / license") or a logo shown for commentary. */
+export type ImageCredit =
+  | { author: string; url: string; license: string; licenseUrl: string; what?: string }
+  | { commentary: string };
+export type LogoOption = OptionBase & {
+  kind: "logo";
+  label: string;
+  img: string;
+  alt: string;
+  width: number;
+  height: number;
+  credit?: ImageCredit;
+};
+
+export type PollOption = ImageOption | TextOption | SwatchOption | LogoOption;
+
+/** Options drawn as list rows (anything but the uniform photo grid). */
+export const isRowOption = (o: PollOption): o is TextOption | SwatchOption | LogoOption =>
+  o.kind === "text" || o.kind === "swatch" || o.kind === "logo";
 
 export type Poll = {
   id: string;
@@ -49,7 +70,7 @@ export type Poll = {
 };
 
 /** The name a ballot shows for an option ("Cowboys 1960s Classic Throwback", "Jacks"). */
-export const optionName = (o: PollOption) => (o.kind === "text" || o.kind === "swatch" ? o.label : `${o.team} ${o.look}`);
+export const optionName = (o: PollOption) => (isRowOption(o) ? o.label : `${o.team} ${o.look}`);
 
 // Best NFL Thanksgiving Uniforms, 2026. The four Round 1 head-to-head polls
 // closed Saturday night, November 21 (04:59 UTC Sunday). Their rows stay in the
@@ -190,21 +211,72 @@ export const NBAEXP_SEA_COLORS: Poll = {
   ],
 };
 
-// Text, not pictures: the repo has a legitimate copy of only the 1995 logo
-// (public/images/posts/best-90s-nba-logos-ranked/sonics-1995.png). Eras and
-// details from the Seattle Times, July 6, 1995 ("three logos during its first
-// seven years", the jet gone since 1970, the 1995 logo the first change in 20
-// years, the Space Needle on the 1967 logo) and ESPN Page 2 (2001 logo back to
-// green and gold).
+// SuperSonics logo pictures, shared by the logo ballot and the "Every
+// SuperSonics Logo" strip on /nba-expansion-vote. Sourced the way the site's
+// logo stories already do it: Wikimedia Commons files with the license checked
+// on the file page and credited, plus the 1995 logo file the '90s logo ranking
+// already uses ("shown for commentary"). No free-to-use picture of the
+// 1975-1995 skyline logo was found, so that era stays words only.
+const SONICS_IMG = "/images/posts/seattle-supersonics-logo-and-uniform-history";
+export const SONICS_LOGO_PICS = {
+  // Crop of the SEATTLE SUPER SONICS wordmark on the cover of the January 9,
+  // 1972 program vs. the Celtics. Seattle Municipal Archives via Flickr, CC BY 2.0
+  // (FlickreviewR passed).
+  "logo-1967": {
+    img: `${SONICS_IMG}/sonics-wordmark-program-1972.jpg`,
+    width: 590,
+    height: 200,
+    alt: "The SEATTLE SUPER SONICS wordmark from a 1972 Sonics game program: SONICS in tall, swooping white letters with SEATTLE SUPER stacked at the left",
+    credit: {
+      what: "Wordmark on a 1972 program",
+      author: "Seattle Municipal Archives",
+      url: "https://commons.wikimedia.org/wiki/File:Sonics_program,_1972_(38824601622).jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    },
+  },
+  // Same file and alt text as best-90s-nba-logos-ranked and the Sonics history story.
+  "logo-1995": {
+    img: "/images/posts/best-90s-nba-logos-ranked/sonics-1995.png",
+    width: 400,
+    height: 362,
+    alt: "Seattle SuperSonics 1995-2001 logo: the Space Needle standing in for the letter I in a bronze and red SONICS wordmark on a green oval, with a basketball at the top of the needle",
+    credit: { commentary: "Team logo, shown for commentary" },
+  },
+  // Crop of a sign over KeyArena's courtside entrance, photographed December
+  // 2004. "Seattle Sonics Entrance" by mikecpeck via Flickr, CC BY 2.0
+  // (FlickreviewR passed).
+  "logo-2001": {
+    img: `${SONICS_IMG}/sonics-logo-2001-sign-2004.jpg`,
+    width: 480,
+    height: 522,
+    alt: "A green and gold Seattle Sonics sign at KeyArena, 2004: SEATTLE over SONICS in gold block letters, EST. 1967, and a white S wrapped around a gold basketball",
+    credit: {
+      what: "Sign at KeyArena, 2004",
+      author: "mikecpeck",
+      url: "https://commons.wikimedia.org/wiki/File:Seattle_Sonics_Entrance.jpg",
+      license: "CC BY 2.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    },
+  },
+} satisfies Record<string, { img: string; width: number; height: number; alt: string; credit: ImageCredit }>;
+
+const logo = (key: keyof typeof SONICS_LOGO_PICS, label: string): LogoOption => ({ kind: "logo", key, label, ...SONICS_LOGO_PICS[key] });
+
+// Labels feed the share text (lib/votes/nbaExpansionShare.ts); keys are stored
+// votes and must never change. Eras and details from the Seattle Times, July 6,
+// 1995 ("three logos during its first seven years", the 1995 logo the first
+// change in 20 years) and the Post-Intelligencer (1975: the skyline against a
+// basketball); the strip above the ballot carries the one-line descriptions.
 export const NBAEXP_SEA_LOGO: Poll = {
   id: "nbaexp:sea-logo",
   closesAt: NBAEXP_CLOSE,
   question: "Which SuperSonics logo should come back?",
   options: [
-    text("logo-1967", "The First Logos (1967-1975)", "Three logos in seven years; the 1967 original had the Space Needle and the jet the team was named for"),
-    text("logo-1975", "The Sonics Classic (1975-1995)", "Green and gold, the team's logo for 20 years, with a smaller Space Needle"),
-    text("logo-1995", "The Space Needle Logo (1995-2001)", "The Space Needle as the I in SONICS, an orbiting basketball, dark green, red and bronze"),
-    text("logo-2001", "The Last Seattle Logo (2001-2008)", "Back to green and gold, used until the team moved to Oklahoma City in 2008"),
+    logo("logo-1967", "The First Logos (1967-1975)"),
+    text("logo-1975", "The Sonics Classic (1975-1995)", "The Seattle skyline against a basketball"),
+    logo("logo-1995", "The Space Needle Logo (1995-2001)"),
+    logo("logo-2001", "The Last Seattle Logo (2001-2008)"),
     text("new-logo", "A Brand-New Logo"),
   ],
 };

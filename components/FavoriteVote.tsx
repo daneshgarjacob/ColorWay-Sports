@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { isClosed, isMulti, optionName, optionPercents, pollFor, type OptionTally, type Poll, type PollOption } from "@/lib/votes/polls";
+import { isClosed, isMulti, isRowOption, optionName, optionPercents, pollFor, type ImageCredit, type OptionTally, type Poll, type PollOption } from "@/lib/votes/polls";
 import { TALLY_KEY, VOTES_KEY, announceVote, anonId, easternDayTime, readJSON, votesWord, writeJSON } from "@/lib/votes/browser";
 
 // Pick-one-of-many fan vote ("Vote For Your Favorite Thanksgiving Uniform"),
@@ -80,6 +80,24 @@ function SavedIcon() {
       <circle cx="10" cy="10" r="10" fill="#15803d" />
       <path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
+  );
+}
+
+/** "Wordmark on a 1972 program. Photo: Author / CC BY 2.0", or a commentary note for a team logo. */
+export function CreditText({ credit }: { credit: ImageCredit }) {
+  if ("commentary" in credit) return <>{credit.commentary}</>;
+  const a = "underline underline-offset-2 hover:no-underline";
+  return (
+    <>
+      {credit.what ? `${credit.what}. ` : ""}Photo:{" "}
+      <a href={credit.url} rel="nofollow noopener" target="_blank" className={a}>
+        {credit.author}
+      </a>{" "}
+      /{" "}
+      <a href={credit.licenseUrl} rel="nofollow noopener" target="_blank" className={a}>
+        {credit.license}
+      </a>
+    </>
   );
 }
 
@@ -213,7 +231,8 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
   };
 
   const { day, date, time } = easternDayTime(poll.closesAt);
-  const rows = options.some((o) => o.kind === "text" || o.kind === "swatch");
+  const rows = options.some(isRowOption);
+  const credits = options.flatMap((o) => (o.kind === "logo" && o.credit ? [{ key: o.key, label: o.label, credit: o.credit }] : []));
 
   let statusEl: React.ReactNode = null;
   if (saving) {
@@ -320,6 +339,20 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
                       ))}
                     </span>
                   )}
+                  {o.kind === "logo" && (
+                    <span aria-hidden="true" className="relative flex h-[60px] w-[76px] flex-none items-center justify-center overflow-hidden rounded-[8px] border border-black/10 bg-[#eef1f5] p-1">
+                      {/* eslint-disable-next-line @next/next/no-img-element -- site serves public/ images raw */}
+                      <img
+                        src={o.img}
+                        alt=""
+                        width={o.width}
+                        height={o.height}
+                        loading="lazy"
+                        decoding="async"
+                        className="!m-0 block !h-auto max-h-full !w-auto max-w-full !rounded-none !shadow-none object-contain"
+                      />
+                    </span>
+                  )}
                   <span className="relative min-w-0 flex-1">
                     <span className="block text-[17px] font-extrabold leading-tight text-navy-deep">
                       {fullName(o)}
@@ -362,7 +395,7 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
         className="grid grid-cols-2 gap-2.5 sm:grid-cols-4"
       >
         {options.map((o) => {
-          if (o.kind === "text" || o.kind === "swatch") return null;
+          if (isRowOption(o)) return null;
           const isChosen = chosen === o.key;
           const isMine = mine === o.key;
           const share = pct ? pct[o.key] : null;
@@ -436,6 +469,17 @@ function PollBox({ poll, options }: { poll: Poll; options: PollOption[] }) {
           );
         })}
       </div>
+      )}
+
+      {credits.length > 0 && (
+        <p className="m-0 mt-2 text-[12px] leading-snug text-[#6b7380]">
+          {credits.map((c, i) => (
+            <span key={c.key}>
+              {i > 0 && " · "}
+              {c.label.replace(/^The /, "")}: <CreditText credit={c.credit} />
+            </span>
+          ))}
+        </p>
       )}
 
       <div aria-live="polite" className={`mt-3 ${rows ? "min-h-[48px]" : "min-h-[22px]"}`}>
