@@ -2,8 +2,8 @@
 title: "Timberwolves Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-17"
-excerpt: "What are the Timberwolves wearing tonight? Their 2026-27 jersey schedule, updated December 17: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-18"
+excerpt: "What are the Timberwolves wearing tonight? Their 2026-27 jersey schedule, updated December 18: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0C2340 0%, #236192 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["minnesota-timberwolves"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 17.** The Timberwolves wore the black Statement Edition jersey in their last game, a 121-118 loss to the Lakers on Wednesday, December 16. Next is Friday, December 18 at home against the Lakers, in the blue Icon Edition jersey, with the Lakers in the gold Icon Edition jersey. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 18.** The Timberwolves wore the black Statement Edition jersey in their last game, a 121-118 loss to the Lakers on Wednesday, December 16. Next is Friday, December 18 at home against the Lakers, in the blue Icon Edition jersey, with the Lakers in the gold Icon Edition jersey. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

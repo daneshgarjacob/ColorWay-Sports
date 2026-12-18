@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-18"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills switch from Nickel City to the red helmet with blue jerseys and white pants against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/nfl-week-15-uniforms-2026/vikings-rivalries-reveal.jpg"
@@ -23,32 +23,34 @@ resurfaceOnUpdate: true
 
 Week 15 of the 2026 NFL season runs from Thursday, December 17 to Monday, December 21: 16 games, with no byes, and two of them on Saturday. It opens with a throwback. **The 49ers wear the white 1994 throwback** at the Chargers on Thursday night, its one game on San Francisco's 2026 schedule. On Saturday the **Eagles go all black** against the Seahawks, their one black game of the season, and the **Bills wear the red helmet with the blue jersey and white pants** against the Bears at night, a change from the gray Nickel City set they had scheduled. On Sunday the **Commanders wear the black Hail Raiser** against Atlanta, the **Buccaneers go all pewter** against New Orleans, the **Rams wear white at home to put the Cowboys in navy**, and on Sunday night the **Vikings debut their purple Rivalries uniform** against the Lions. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
+**Update, Friday, December 18:** Thursday night is final and logged. **Final: 49ers 31, Chargers 21.** San Francisco wore the **white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe**, and Los Angeles wore the **white helmet, powder blue jersey and gold pants**, as both teams posted, checked against ESPN's game photos.
+
 Below is every Week 15 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule page, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look, and we update this page when it does.
 
 ## The Week 15 Alternates And Throwbacks
 
-### San Francisco 49ers At Los Angeles Chargers: The White 1994 Throwback On Thursday Night
+### San Francisco 49ers At Los Angeles Chargers: The White 1994 Throwback On Thursday Night (Final: 49ers 31, Chargers 21)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBCS49ers/status/2080058441599799710"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 49ers unveil their 2026 jersey schedule, July 22, via <a href="https://x.com/NBCS49ers" target="_blank" rel="noopener">@NBCS49ers</a></p>
 
-**Thursday, 8:15 p.m. ET, Prime Video.** San Francisco released its 2026 uniform schedule in July, and Week 15 at the Chargers is the one date for the **white 1994 throwback**, now **confirmed**: the white road jersey from the Super Bowl XXIX season, with **red numbers in a black drop shadow and red sleeve stripes**. The 49ers wore the red version of the set in Week 10 at Dallas, with the gold helmet, white pants with a red and black stripe and red socks, and the red version returns at home against the Eagles in Week 17. The 49ers' game-week post on December 15, "TNF on the horizon," shows the white throwback jersey with the **gold helmet with a red and white center stripe**. The pants come with the game.
+**Thursday, 8:15 p.m. ET, Prime Video. Final: 49ers 31, Chargers 21.** San Francisco released its 2026 uniform schedule in July, and Week 15 at the Chargers is the one date for the **white 1994 throwback**, now **confirmed**: the white road jersey from the Super Bowl XXIX season, with **red numbers in a black drop shadow and red sleeve stripes**. The 49ers wore the red version of the set in Week 10 at Dallas, with the gold helmet, white pants with a red and black stripe and red socks, and the red version returns at home against the Eagles in Week 17. The 49ers' game-week post on December 15, "TNF on the horizon," shows the white throwback jersey with the **gold helmet with a red and white center stripe**. On Thursday the 49ers wore it with **white pants with a red and black stripe**, as ESPN's game photos show.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/49ers/status/2132973990767640828"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"TNF on the horizon," December 15, via @49ers</p>
 
-The Chargers are **confirmed** in **powder blue with gold pants**. Los Angeles published the jersey and the pants for all 17 games on September 1, and on December 16 the team's "Threads" post, captioned "classic combo," spelled it out: **powder jersey, gold pants, powder socks**, with the white helmet and gold facemask. This is the second of two powder-blue-and-gold-pants dates, after the Raiders in Week 2.
+The Chargers are **confirmed** in **powder blue with gold pants**. Los Angeles published the jersey and the pants for all 17 games on September 1, and on December 16 the team's "Threads" post, captioned "classic combo," spelled it out: **powder jersey, gold pants, powder socks**, with the white helmet and gold facemask. The Chargers wore exactly that on Thursday, as ESPN's game photos show. This is the second of two powder-blue-and-gold-pants dates, after the Raiders in Week 2.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/chargers/status/2133367070536724863"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"classic combo," December 16, via @chargers</p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-throwback.jpg" alt="San Francisco 49ers white 1994 throwback jersey with red numbers in a black drop shadow, confirmed at the Chargers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-powder-blue-home.jpg" alt="Los Angeles Chargers powder blue home jersey, confirmed with gold pants against the 49ers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-throwback.jpg" alt="San Francisco 49ers white 1994 throwback jersey with red numbers in a black drop shadow, worn at the Chargers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-powder-blue-home.jpg" alt="Los Angeles Chargers powder blue home jersey, worn with gold pants against the 49ers on Thursday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Worn</figcaption></figure></div>
 
 White, red and black against powder blue and gold on a Thursday night at SoFi Stadium. See the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026), the [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026) and the red version's game in [the 49ers' 1994 throwback against the Cowboys](/stories/49ers-1994-throwback-uniform-cowboys-2026).
 
@@ -165,7 +167,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ## The Prime-Time Games
 
-- **Thursday, 8:15 p.m. ET, Prime Video:** 49ers at Chargers, the white 1994 throwback against powder blue and gold pants.
+- **Thursday, 8:15 p.m. ET, Prime Video:** 49ers at Chargers, the white 1994 throwback against powder blue and gold pants. Both worn as listed. Final: 49ers 31, Chargers 21.
 - **Saturday, 5:00 p.m. ET, FOX:** Seahawks at Eagles, white against the all-black set.
 - **Saturday, 8:20 p.m. ET, CBS:** Bears at Bills, white against the red helmet, blue jersey and white pants.
 - **Sunday, 8:20 p.m. ET, NBC:** Lions at Vikings, white against the purple Rivalries debut.
@@ -241,7 +243,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Thursday, December 17
 
-- **San Francisco 49ers at Los Angeles Chargers**, 8:15 p.m. ET, Prime Video. 49ers: gold helmet, white 1994 throwback, white jersey with red numbers (confirmed). Chargers: white helmet, powder blue jersey, gold pants, powder blue socks (confirmed).
+- **San Francisco 49ers at Los Angeles Chargers**, 8:15 p.m. ET, Prime Video. 49ers: gold helmet, white 1994 throwback, white jersey with red numbers, white pants (worn). Chargers: white helmet, powder blue jersey, gold pants, powder blue socks (worn). Final: 49ers 31, Chargers 21, both looks confirmed from ESPN's game photos.
 
 ### Saturday, December 19
 
@@ -287,7 +289,7 @@ The 49ers wear the white 1994 throwback at the Chargers on Thursday night. On Sa
 
 **Are the 49ers wearing throwbacks on Thursday Night Football?**
 
-Yes. San Francisco's 2026 uniform schedule puts the white 1994 throwback on Week 15 at the Chargers on Thursday, December 17, its one game this season, and the team's December 15 game-week post shows it with the gold helmet. The red version was worn at Dallas in Week 10 and returns against the Eagles in Week 17.
+Yes. San Francisco's 2026 uniform schedule puts the white 1994 throwback on Week 15 at the Chargers on Thursday, December 17, its one game this season, and the team's December 15 game-week post shows it with the gold helmet. The 49ers wore it with white pants and beat the Chargers 31-21. The red version was worn at Dallas in Week 10 and returns against the Eagles in Week 17.
 
 **What are the Chargers wearing against the 49ers?**
 

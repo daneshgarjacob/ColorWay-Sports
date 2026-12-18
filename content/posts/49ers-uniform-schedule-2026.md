@@ -2,7 +2,7 @@
 title: "49ers Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-18"
 excerpt: "The 49ers uniform this week and every 2026 game: the 1994 throwbacks three times and the all-black Rivalries uniform in Week 14 vs. the Rams."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 coverImage: "/images/posts/49ers-uniform-schedule-2026/cover.jpg"
@@ -21,6 +21,8 @@ teams: ["san-francisco-49ers"]
 
 The 49ers released their 2026 uniform schedule in July. San Francisco wears four looks this season: the scarlet home jersey for most home games, the white road set for most away games, the 1994 throwbacks three times (the red version at Dallas in Week 10 and at home against the Eagles in Week 17, and the white version at the Chargers in Week 15), and the all-black Rivalries uniform once, in Week 14 at home against the Rams. Every game is in the week-by-week grid below.
 
+**Update, December 18: what the 49ers wore in Week 15.** San Francisco won **31-21 at the Los Angeles Chargers** on Thursday Night Football in **the white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe**, as the team scheduled and as ESPN's game photos show. The Chargers wore the white helmet, powder blue jersey and gold pants. Next up is Week 16 at Kansas City on Sunday, December 27, at 4:25 p.m. ET on CBS. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+
 **Update, December 15:** San Francisco's game-week post for Week 15 at the Chargers on Thursday, December 17, "TNF on the horizon," shows the **white 1994 throwback with the gold helmet with a red and white center stripe**, the look on the team's July schedule. The pants come with the game. The Chargers confirmed powder blue jerseys, gold pants and powder blue socks.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
@@ -34,7 +36,7 @@ The 49ers released their 2026 uniform schedule in July. San Francisco wears four
 
 **49ers jersey schedule for the rest of 2026**, from the team's announced specials and its scarlet-at-home, white-on-the-road pattern (full grid and every past week below):
 
-- **Week 15, Thursday, December 17, at Chargers:** white 1994 throwback with the gold helmet (team-announced, shown in the team's December 15 post)
+- **Week 15, Thursday, December 17, at Chargers:** white 1994 throwback with the gold helmet and white pants (worn; 49ers 31, Chargers 21)
 - **Week 16, Sunday, December 27, at Chiefs:** white
 - **Week 17, Sunday, January 3, vs. Eagles:** red 1994 throwback (team-announced)
 - **Week 18, at Cardinals (date set by the NFL after Week 17):** white
@@ -133,11 +135,11 @@ How does every one of these jerseys stack up? See our [49ers jerseys 2026 rankin
 
 **What jersey are the 49ers wearing today?**
 
-Week 14 against the Rams, December 13, worn: the all-black Rivalries uniform, the black helmet, black jersey and black pants, as the team scheduled and as ESPN's game photos show. The Rams wore the royal helmet, white jersey and royal pants. Final: 49ers 27, Rams 12. We grade the matchup a B+. Next up is Week 15 at the Chargers on Thursday, December 17, at 8:15 p.m. ET on Prime Video, in the white 1994 throwback with the gold helmet, as the team's December 15 post shows. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 15 at the Chargers, Thursday, December 17, worn: the white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe, as the team scheduled and as ESPN's game photos show. The Chargers wore the white helmet, powder blue jersey and gold pants. Final: 49ers 31, Chargers 21. Next up is Week 16 at Kansas City on Sunday, December 27, at 4:25 p.m. ET on CBS, with the white road jersey on the team's schedule. This answer updates every week. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What jerseys are the 49ers wearing this week?**
 
-Week 14 against the Rams, December 13, worn: the all-black Rivalries uniform, the black helmet, black jersey and black pants, as the team scheduled and as ESPN's game photos show. The Rams wore the royal helmet, white jersey and royal pants. Final: 49ers 27, Rams 12. We grade the matchup a B+. Next up is Week 15 at the Chargers on Thursday, December 17, at 8:15 p.m. ET on Prime Video, in the white 1994 throwback with the gold helmet, as the team's December 15 post shows. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
+Week 15 at the Chargers, Thursday, December 17, worn: the white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe, as the team scheduled and as ESPN's game photos show. The Chargers wore the white helmet, powder blue jersey and gold pants. Final: 49ers 31, Chargers 21. Next up is Week 16 at Kansas City on Sunday, December 27, at 4:25 p.m. ET on CBS, with the white road jersey on the team's schedule. For the rest of the season: Scarlet at home and white on the road for most of the season, including a five-game run of road whites. Four dates are different: the red 1994 throwback at Dallas in Week 10 and at home against Philadelphia in Week 17, the white 1994 throwback on Thursday night against the Chargers in Week 15, and the all-black Rivalries uniform at home against the Rams in Week 14.
 
 **What uniform did the 49ers wear last week?**
 

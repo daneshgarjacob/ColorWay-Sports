@@ -5559,6 +5559,48 @@
       },
       "confirmed": true,
       "source": "NBC Sports Boston highlight frames via ESPN (Celtics white Association, Wizards navy Statement; https://www.espn.com/nba/game/_/gameId/401910117)"
+    },
+    "2026-12-17 ATL@DEN": {
+      "score": {
+        "away": 122,
+        "home": 115
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Altitude highlight frames via ESPN (Nuggets white Association, Hawks black Statement; https://www.espn.com/nba/game/_/gameId/401910132)"
+    },
+    "2026-12-17 DAL@PHI": {
+      "score": {
+        "away": 108,
+        "home": 111
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "NBA TV highlight frames via ESPN (76ers black Specter, Mavericks white Association; https://www.espn.com/nba/game/_/gameId/401910131)"
+    },
+    "2026-12-17 POR@IND": {
+      "score": {
+        "away": 108,
+        "home": 100
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pacers navy Icon, Trail Blazers white Association; https://www.espn.com/nba/game/_/gameId/401910130)"
     }
   }
 }

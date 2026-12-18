@@ -3,16 +3,26 @@ title: "BYU Will Wear Its Classic Royal Uniform For Its First College Football P
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-14"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-18"
 excerpt: "BYU posted its Gameday Threads for the College Football Playoff first round against Indiana: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. It is the same helmet, jersey and pants BYU wore in home wins over Notre Dame and Cincinnati this season. Kickoff, TV, what Indiana is expected to wear and BYU's record in the look."
 gradient: "linear-gradient(135deg, #0062B8 0%, #0062B8 55%, #ffffff 56%, #d9e2f2 100%)"
 cardStyle: words
+coverImage: "/images/posts/byu-classic-royal-uniform-cfp-first-round-indiana-2026/cover.jpg"
+coverImagePosition: "center 30%"
+coverImageFit: "cover"
+homepageHero: "2026-12-18"
+coverCredit:
+  author: "BYU Football"
+  url: "https://x.com/BYUfootball/status/2132518992397078789"
+  license: "via the team"
 kicker: "Uniform News"
 logoSrc: "/logos/teams/ncaa-byu-cougars.png"
 logoSrc2: "/logos/teams/ncaa-indiana-hoosiers.png"
 league: "college"
 teams: ["byu-cougars", "indiana-hoosiers"]
 ---
+
+**Update, Friday, December 18:** It is game day. BYU hosts Indiana tonight at 8 p.m. Eastern on ESPN in the white helmet, royal jersey and white pants below. BYU also painted its field for the game: see [our close look at the playoff end zone](/stories/byu-playoff-field-paint-cfp-first-round-lavell-edwards-stadium-2026).
 
 **BYU is going classic for its College Football Playoff debut.** The Cougars posted their Gameday Threads for Friday's first round game against Indiana on Monday morning, December 14: a **white helmet with royal stripes and a royal facemask**, the **royal jersey** and **white pants**. BYU's caption: "a classic look for the @CFBPlayoff." The No. 8 seed hosts No. 9 Indiana on **Friday, December 18, at 8 p.m. Eastern (6 p.m. in Provo) on ESPN**, at LaVell Edwards Stadium in Provo, Utah.
 

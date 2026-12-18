@@ -2067,11 +2067,11 @@
         "date": "2026-12-17",
         "matchup": "at Los Angeles Chargers, 8:15 p.m. ET on Prime Video, Thursday Night Football, Week 15, SoFi Stadium",
         "status": "Confirmed",
-        "note": "On the team's July uniform schedule and shown in the 49ers' December 15 game-week post: the white 1994 throwback jersey with the gold helmet. The Chargers confirmed the white helmet, powder blue jersey, gold pants and powder blue socks."
+        "note": "Worn as scheduled, confirmed from ESPN's game photos: the white 1994 throwback jersey with the gold helmet and white pants with a red and black stripe. The Chargers wore the white helmet, powder blue jersey and gold pants. Final: 49ers 31, Chargers 21."
       },
       "why": "The road half of the best throwback in the NFL: Super Bowl XXIX white, with the red shadow numbers and the sleeve stripes, on a Thursday night.",
       "whyPlaceholder": true,
-      "story": "The 49ers wear the white 1994 throwback at the Chargers on Thursday Night Football, the only game for it on San Francisco's 2026 schedule. It is the road jersey from the Super Bowl XXIX season: white with red numbers in a black drop shadow and red stripes on the sleeves, under the gold helmet. The red version came out at Dallas in Week 10 and returns at home against the Eagles in Week 17. The Chargers are in the powder blue jersey with gold pants and powder blue socks, a pairing the team called a classic combo. We grade the 1994 throwback set an A-.",
+      "story": "The 49ers wore the white 1994 throwback at the Chargers on Thursday Night Football, the only game for it on San Francisco's 2026 schedule, and won 31-21. It is the road jersey from the Super Bowl XXIX season: white with red numbers in a black drop shadow and red stripes on the sleeves, under the gold helmet, with white pants. The red version came out at Dallas in Week 10 and returns at home against the Eagles in Week 17. The Chargers were in the powder blue jersey with gold pants and powder blue socks, a pairing the team called a classic combo. We grade the 1994 throwback set an A-.",
       "scheduleSlug": "49ers-uniform-schedule-2026",
       "scheduleLabel": "49ers 2026 uniform schedule",
       "related": [
@@ -2084,7 +2084,51 @@
           "label": "Why the Chargers wear gold pants with powder blue"
         }
       ],
-      "shopQuery": "49ers 1994 throwback jersey"
+      "shopQuery": "49ers 1994 throwback jersey",
+      "_editorNote": "Final score 49ers 31, Chargers 21 added by the Fri 12/18 scheduled morning run from ESPN's scoreboard; both uniforms checked against ESPN game photos (https://www.espn.com/nfl/game/_/gameId/401873124). Why-line is still a placeholder."
+    },
+    "2026-12-18": {
+      "team": "BYU Cougars",
+      "teamShort": "BYU",
+      "league": "College Football",
+      "season": "2026",
+      "edition": "Classic royal home (College Football Playoff first round)",
+      "jerseyName": "Classic Royal (White Helmet With Royal Stripes, Royal Jersey, White Pants)",
+      "image": "/images/posts/byu-classic-royal-uniform-cfp-first-round-indiana-2026/cover.jpg",
+      "imageAlt": "BYU's Gameday Threads graphic for the College Football Playoff first round against Indiana: a quarterback in the white helmet with royal stripes and a royal facemask, the royal jersey with white numbers and white pants",
+      "imagePosition": "center 30%",
+      "credit": {
+        "text": "BYU Football",
+        "url": "https://x.com/BYUfootball/status/2132518992397078789",
+        "license": "via the team"
+      },
+      "tweet": {
+        "url": "https://x.com/BYUfootball/status/2132518992397078789",
+        "label": "\"a classic look for the @CFBPlayoff,\" from BYU Football on December 14"
+      },
+      "worn": {
+        "date": "2026-12-18",
+        "matchup": "vs. Indiana, 8 p.m. ET on ESPN, College Football Playoff first round, LaVell Edwards Stadium, Provo, Utah",
+        "status": "Confirmed",
+        "note": "Posted by BYU on December 14 as its Gameday Threads for the playoff: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. Indiana has not posted its full look; as the road team it is expected in white."
+      },
+      "why": "BYU's first College Football Playoff game, at home, in the royal and white look it has not lost in this season.",
+      "whyPlaceholder": true,
+      "story": "BYU wears its classic royal uniform tonight against Indiana in the first College Football Playoff game in school history. It is the white helmet with royal stripes and a royal facemask, the royal jersey with white numbers and white pants, with the new first round patch on the chest. BYU wore the same helmet, jersey and pants in home wins over Notre Dame (28-24) and Cincinnati (42-10) this season, so it is 2-0 in the combination. The winner plays Georgia in the Peach Bowl on January 1.",
+      "scheduleSlug": "byu-uniform-schedule-2026",
+      "scheduleLabel": "BYU 2026 uniform schedule",
+      "related": [
+        {
+          "slug": "byu-classic-royal-uniform-cfp-first-round-indiana-2026",
+          "label": "BYU's classic royal uniform for the playoff"
+        },
+        {
+          "slug": "college-football-playoff-first-round-uniforms-2026",
+          "label": "College Football Playoff first round uniforms: every team"
+        }
+      ],
+      "shop": false,
+      "_editorNote": "Added by the Fri 12/18 scheduled morning run; NOT yet seen by Jake. No colorwayGrade on purpose: we have never graded this exact combination (the CFP top 12 ranking gives BYU's uniforms a B overall; Jake to give a grade). Why-line is a placeholder. Image is BYU's Gameday Threads post, same file as the story cover. Needs the final score tonight."
     }
   }
 }

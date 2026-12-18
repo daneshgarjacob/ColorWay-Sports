@@ -2,8 +2,8 @@
 title: "Warriors Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-17"
-excerpt: "What are the Warriors wearing tonight? Their 2026-27 jersey schedule, updated December 17: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-18"
+excerpt: "What are the Warriors wearing tonight? Their 2026-27 jersey schedule, updated December 18: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D428A 0%, #FFC72C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["golden-state-warriors"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 17.** The Warriors wore the black Statement Edition jersey with GOLDEN STATE in their last game, a 129-106 loss at the Pacers on Wednesday, December 16. Next is Friday, December 18 at the Raptors, in the white Association Edition jersey, with the Raptors in the black Statement Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, December 18.** The Warriors wore the black Statement Edition jersey with GOLDEN STATE in their last game, a 129-106 loss at the Pacers on Wednesday, December 16. Next is Friday, December 18 at the Raptors, in the white Association Edition jersey, with the Raptors in the black Statement Edition jersey. This page has every jersey in the Warriors closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

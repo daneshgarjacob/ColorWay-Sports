@@ -2,7 +2,7 @@
 title: "Sabres Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-18"
 excerpt: "What the Sabres wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #002654 0%, #FCB514 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["buffalo-sabres"]
 ---
 
 <!-- nhl-top:start -->
-The Buffalo Sabres wore the royal blue home sweater in their last game, a 4-3 overtime win over the Calgary Flames at KeyBank Center on Tuesday, December 15. Next up is Friday, December 18, at home against the Montreal Canadiens at KeyBank Center, and the Sabres are scheduled to wear the royal blue Hometown Remix sweater.
+The Buffalo Sabres wore the royal blue home sweater in their last game, a 4-3 overtime win over the Calgary Flames at KeyBank Center on Tuesday, December 15. Next up is tonight, Friday, December 18, at home against the Montreal Canadiens at KeyBank Center, and the Sabres are scheduled to wear the royal blue Hometown Remix sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Sabres Sweater Check, Updated Wednesday, December 16, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>19</strong>, the royal blue home sweater <strong>10</strong>, the black Goathead third jersey <strong>3</strong>, the royal blue Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(34 of 34 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Friday, December 18 vs. the Montreal Canadiens: the royal blue Hometown Remix sweater, its 3rd night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Sabres Sweater Check, Updated Friday, December 18, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>19</strong>, the royal blue home sweater <strong>10</strong>, the black Goathead third jersey <strong>3</strong>, the royal blue Hometown Remix sweater <strong>2</strong> <span style="color: #8892a0;">(34 of 34 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Friday, December 18 vs. the Montreal Canadiens: the royal blue Hometown Remix sweater, its 3rd night this season.</span></div></div>
 
 This is the full Buffalo Sabres uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -75,7 +75,7 @@ The home dark, the road white, and the Black and Red Goathead third. The league-
 
 **What are the Buffalo Sabres wearing tonight?**
 
-Next game, Friday, December 18, at home against the Montreal Canadiens: scheduled to wear the royal blue Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Sabres have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Montreal Canadiens: scheduled to wear the royal blue Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Sabres have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Buffalo Sabres Hometown Remix jersey look like?**
 
