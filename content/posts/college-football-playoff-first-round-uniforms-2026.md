@@ -91,6 +91,13 @@ Indiana has not posted its full first round look, but its "Postseason prep" vide
 
 With BYU in royal, it is royal against crimson and white, with no shared color besides white.
 
+BYU also showed its playoff field on Thursday afternoon, December 17, captioned "The stage is set": an end zone painted dark with **"CFP" in white and "First Round" in gold**, a gold CFP football logo and a gold border, and the royal Y at midfield freshly repainted.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2133715162372977058"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The stage is set," BYU's field at LaVell Edwards Stadium, posted December 17, via <a href="https://x.com/BYUfootball" target="_blank" rel="noopener">@BYUfootball</a></p>
+
 ## No. 11 Iowa At No. 6 Tennessee: Saturday, December 19
 
 **Tennessee confirmed: white helmet with a gold CFP logo, orange jersey with the first round patch, shown December 14 and 15. Iowa confirmed in white: it posted the patch on its white jersey and a CFP decal on its black helmet on December 15.**

@@ -170,9 +170,19 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Miami Dolphins At Green Bay Packers
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-white-road.jpg" alt="Miami Dolphins white road jersey, expected at Green Bay in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Dolphins &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-green-home.jpg" alt="Green Bay Packers green home jersey, expected against the Dolphins in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-white-road.jpg" alt="Miami Dolphins white road jersey, confirmed with aqua pants at Green Bay in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Dolphins &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-green-home.jpg" alt="Green Bay Packers green home jersey, confirmed with the gold helmet and gold pants against the Dolphins in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Confirmed</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, FOX.** Green Bay has not published a game-by-game uniform schedule, so the Packers are **expected** in **green** with the gold helmet, their standard home look, a week after the 1923 throwback against Buffalo on Sunday night. Miami is **expected** in **white** with the white helmet, a week after its white throwback game against Chicago. See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) and the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
+**Sunday, 1:00 p.m. ET, FOX.** The Packers are **confirmed** in **green**: their Week 15 "Threads" post on December 17, captioned "Back in Green & Gold," shows the **gold helmet, green jersey and gold pants**, their standard home look, a week after the 1923 throwback against Buffalo on Sunday night. Miami is **confirmed** in **white with aqua pants**: the Dolphins' "Week 15 Uni" video, captioned "Sunday's look is set," lists **white jersey, aqua pants, aqua socks**, with the white helmet, a week after its white throwback game against Chicago.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2133600609282429052"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Back in Green & Gold," December 17, via @packers</p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MiamiDolphins/status/2133713867645874359"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Sunday's look is set," the Week 15 uniform at Green Bay, via @MiamiDolphins</p> See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) and the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
 
 ### Indianapolis Colts At Tennessee Titans
 
@@ -235,7 +245,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Sunday, December 20
 
-- **Miami Dolphins at Green Bay Packers**, 1:00 p.m. ET, FOX. Dolphins: white helmet, white jersey (expected). Packers: gold helmet, green jersey (expected).
+- **Miami Dolphins at Green Bay Packers**, 1:00 p.m. ET, FOX. Dolphins: white helmet, white jersey, aqua pants (confirmed). Packers: gold helmet, green jersey, gold pants (confirmed).
 - **Indianapolis Colts at Tennessee Titans**, 1:00 p.m. ET, CBS. Colts: white helmet, white jersey (expected). Titans: light blue Titans Blue jersey (expected).
 - **Cleveland Browns at New York Giants**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Giants: blue helmet, royal blue jersey, white pants (scheduled).
 - **Baltimore Ravens at Pittsburgh Steelers**, 1:00 p.m. ET, CBS. Ravens: black helmet, white jersey (expected). Steelers: black helmet, black jersey (expected).

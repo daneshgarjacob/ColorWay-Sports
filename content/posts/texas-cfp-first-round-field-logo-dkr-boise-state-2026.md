@@ -3,7 +3,7 @@ title: "Texas Paints The CFP First Round Logo On Its Field: A Close Look At The 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-15"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-17"
 excerpt: "Texas posted a video of its field being painted for the College Football Playoff first round against Boise State: black and gold CFP First Round logos on both 25-yard lines, the burnt orange Longhorn on a lighter green state of Texas at midfield, and SEC and humann logos near the 25s. Every detail the video shows, plus kickoff and TV."
 gradient: "linear-gradient(135deg, #BF5700 0%, #BF5700 50%, #0a0a0a 51%, #1b1b1b 85%, #C9A227 130%)"
 cardStyle: words
@@ -55,7 +55,14 @@ What both teams are expected to wear, and their records in every uniform this se
 
 ## The Other First Round Fields
 
-Texas is the first of the four first round hosts to show its painted field. As of Tuesday evening, December 15, BYU (LaVell Edwards Stadium), Tennessee (Neyland Stadium) and Miami (Hard Rock Stadium) have posted game week art, uniform and patch videos, but no video or photo of a playoff field. All four games and every team's uniform: [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
+Texas was the first of the four first round hosts to show its painted field. **BYU** followed on Thursday afternoon, December 17, with photos and video captioned "The stage is set": an end zone at LaVell Edwards Stadium painted dark, with **"CFP" in white and "First Round" in gold**, a gold CFP football logo and a gold border, and the royal Y at midfield freshly repainted. BYU hosts Indiana on Friday night, December 18.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2133715162372977058"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The stage is set," BYU's playoff field, posted December 17, via <a href="https://x.com/BYUfootball" target="_blank" rel="noopener">@BYUfootball</a></p>
+
+As of Tuesday evening, December 15, Tennessee (Neyland Stadium) and Miami (Hard Rock Stadium) had posted game week art, uniform and patch videos, but no video or photo of a playoff field. All four games and every team's uniform: [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
 
 
 **Jake's Take:** I think the field looks very nice, and I think it will look good on TV as well. I like how the logo on the field is similar to the patch on the jersey. I do wish it were a little more unique, but it gets the job done. At least they are putting something on the field, on the jersey and, hopefully, on the score bug to make it feel special. There are little icons on the helmets as well. I am excited to see what every field looks like.
