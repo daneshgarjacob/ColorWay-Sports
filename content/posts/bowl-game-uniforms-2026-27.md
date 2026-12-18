@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-18"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -484,9 +484,9 @@ Game page: [Music City Bowl](/bowl-games/music-city-bowl-2026).
 
 *Vrbo Fiesta Bowl, College Football Playoff quarterfinal, No. 2 Utah is the designated home team. Wednesday, December 30, 7:30 p.m. ET on TNT, State Farm Stadium, Glendale, Ariz.*
 
-**Utah: red helmet, red jersey, red pants (Expected).** Not posted yet. As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
+**Utah: icy white helmet with the black uniform (Confirmed).** Utah posted it on December 18: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" ([Utah's post](https://x.com/Utah_Football/status/2134005941557416262)). It is 2-0 in the icy white helmet this season and won its one game in black. As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
 
-**Utah's Fiesta Bowl helmet:** not shown yet, as of December 14. The charcoal helmet with the circle and feather and a desert sunset scene that the Fiesta Bowl's account quoted on X on December 10 is a fan's design, not a Utah reveal. Every special helmet Utah has worn in big games, and what is confirmed so far: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
+**Utah's Fiesta Bowl helmet:** the icy white helmet from the Kansas and Colorado games, per Utah's December 18 post, not a new design. The charcoal helmet with the circle and feather and a desert sunset scene that the Fiesta Bowl's account quoted on X on December 10 is a fan's design, not a Utah reveal. Every special helmet Utah has worn in big games, and what is confirmed so far: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
 
 The opponent is the winner of the first-round game listed above. Whoever it is will be the visiting team, so expect it in white unless Utah picks a white jersey.
 
