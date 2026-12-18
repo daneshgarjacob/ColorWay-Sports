@@ -14,6 +14,13 @@ teams: ["byu-cougars", "indiana-hoosiers", "tennessee-volunteers", "iowa-hawkeye
 
 The College Football Playoff first round is four games on campus: **Indiana at BYU on Friday night, December 18**, then **Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19**. The higher seed hosts, and as the home team it gets first choice of jersey color, so all four home teams are expected in color and all four visitors in white. Here is what each team is expected to wear, its record in that look this season, and what is still open in each game.
 
+**Update, December 17, evening:** **Texas Tech posted its full uniform** for Miami, a "CFP Round 1 Threads" graphic and photos: the **red helmet, white jersey and red pants**. It wore that combination once this season, a 29-7 win at Colorado on October 3. Texas Tech is now **Confirmed** from helmet to pants.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2133772820647923939"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Texas Tech's "CFP Round 1 Threads" for Miami: red helmet, white jersey and red pants, posted December 17, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
+
 **Update, December 17:** **Tennessee posted its full uniform**, captioned "round one threads": the **white helmet, orange jersey and white pants**, the set it wore in all five orange games this season, going 4-1. Tennessee is now **Confirmed** from helmet to pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
@@ -36,8 +43,8 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 - **When is the College Football Playoff first round?** Friday, December 18 (Indiana at BYU, 8 p.m. Eastern on ESPN) and Saturday, December 19 (Iowa at Tennessee at noon on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
 - **Who is the home team?** The higher seed in every game: BYU, Tennessee, Texas and Miami.
 - **What are the home teams wearing?** BYU posted its look: white helmet, royal jersey, white pants. Tennessee showed its white helmet and orange jersey, and Texas its white helmet and burnt orange jersey, each with new CFP helmet decals and the first round patch. Miami is expected in orange.
-- **What are the road teams expected to wear?** White, all four: Indiana, Iowa, Boise State and Texas Tech. Texas Tech posted its white jersey with the patch on December 14, Iowa did the same on December 15, and Boise State posted its full uniform on December 15: blue helmet, white jersey, blue pants.
-- **Has any team posted its playoff uniform?** BYU posted its full look on December 14. Tennessee and Texas showed their helmets and jerseys on December 14 and 15, Texas Tech its white jersey, and Iowa its white jersey and black helmet. Miami has posted nothing on its uniform yet, and we update this page as each team posts.
+- **What are the road teams expected to wear?** White, all four: Indiana, Iowa, Boise State and Texas Tech. Texas Tech posted its full uniform on December 17: red helmet, white jersey, red pants. Iowa posted its white jersey with the patch on December 15, and Boise State posted its full uniform on December 15: blue helmet, white jersey, blue pants.
+- **Has any team posted its playoff uniform?** BYU posted its full look on December 14. Tennessee and Texas showed their helmets and jerseys on December 14 and 15, Texas Tech posted its full look on December 17, red helmet, white jersey and red pants, and Iowa showed its white jersey and black helmet. Miami has posted nothing on its uniform yet, and we update this page as each team posts.
 - **Which game has the most certain uniforms?** Boise State at Texas. Texas has worn burnt orange at every home game and owns no alternates.
 - **Where does each winner go?** The Indiana-BYU winner plays Georgia in the Peach Bowl, Iowa-Tennessee plays Notre Dame in the Cotton Bowl, Boise State-Texas plays Wake Forest in the Rose Bowl, and Texas Tech-Miami plays Utah in the Fiesta Bowl.
 
@@ -50,7 +57,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU<br>Friday, December 18, 8 p.m. ET, ESPN<br>LaVell Edwards Stadium, Provo, Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">BYU, posted: white helmet, royal jersey, white pants. 2-0 in that look, 5-0 in royal at home</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana: crimson helmet, white jersey, white pants. 2-1 in that look</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia, Peach Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee<br>Saturday, December 19, noon ET, ABC/ESPN<br>Neyland Stadium, Knoxville, Tenn.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, confirmed: white helmet with CFP logo, orange jersey, white pants. 4-1 in that set</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa, shown: black helmet with CFP decal, white jersey with the patch. 4-1 with gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame, Cotton Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas<br>Saturday, December 19, 3:30 p.m. ET, TNT<br>Darrell K Royal-Texas Memorial Stadium, Austin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas, shown: white helmet with CFP decals, burnt orange jersey. 7-1 in that set with white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, confirmed: blue helmet, white jersey, blue pants. 0-1 in that set, 4-1 in white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest, Rose Bowl, January 1</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami<br>Saturday, December 19, 7:30 p.m. ET, TNT<br>Hard Rock Stadium, Miami Gardens, Fla.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Miami: white helmet, orange jersey, white pants. 5-0 in orange</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, shown: white jersey with the patch. 4-1 in white on the road</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah, Fiesta Bowl, December 30</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami<br>Saturday, December 19, 7:30 p.m. ET, TNT<br>Hard Rock Stadium, Miami Gardens, Fla.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Miami: white helmet, orange jersey, white pants. 5-0 in orange</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, confirmed: red helmet, white jersey, red pants. 1-0 in that look, 4-1 in white on the road</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah, Fiesta Bowl, December 30</td></tr>
 </tbody></table></div>
 
 Full season records for all 12 playoff teams, in every look they wore, are in [College Football Playoff Teams Record By Uniform](/stories/college-football-playoff-teams-record-by-uniform-2026). The quarterfinal bye teams are covered in [what Georgia, Utah, Notre Dame and Wake Forest will wear in the bowls](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026).
@@ -186,7 +193,7 @@ The full matchup, including both teams' records in every look and what the blue 
 
 ## No. 10 Texas Tech At No. 7 Miami: Saturday, December 19
 
-**Miami in orange at home: expected from its season pattern, nothing posted on its uniform as of December 15. Texas Tech in white on the road: the white jersey with the first round patch, shown December 14.**
+**Miami in orange at home: expected from its season pattern, nothing posted on its uniform as of December 15. Texas Tech confirmed on the road: red helmet, white jersey and red pants, posted December 17.**
 
 **Miami, expected: white helmet, orange jersey, white pants.** Miami went **7-0 at Hard Rock Stadium** this season and is **5-0 in an orange jersey** there: 3-0 in the base orange set (Florida A&amp;M, Florida State, Boston College) and 2-0 in the orange 2001 Tribute throwback (Pitt, Duke). It also won its home games in the green alternate (Central Michigan) and the Military Appreciation camo (Virginia Tech). The base orange set is the one it wore in its last home game, a 45-11 win over Boston College ([Miami uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)). Miami's post celebrating its 7-0 home record shows it:
 
@@ -195,21 +202,28 @@ The full matchup, including both teams' records in every look and what the blue 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Miami's white helmet, orange jersey and white pants in its 7-0 at home post, November 29, via <a href="https://x.com/CanesFootball" target="_blank" rel="noopener">@CanesFootball</a></p>
 
-**Texas Tech, shown: white jersey.** Texas Tech posted a photo on Monday night, December 14, of its **white jersey, "Texas Tech" in red and black across the chest, with the first round patch** sewn on above the red Big 12 logo, after a "Looks good on us" video of the patch. The helmet and pants were not shown:
+**Texas Tech, confirmed: red helmet, white jersey, red pants.** Texas Tech posted its "CFP Round 1 Threads" on Thursday night, December 17, in a video and then seven photos: the **red helmet with a white center stripe and a black Double T, the white jersey and red pants**. It has worn red, white and red once this season, a **29-7 win at Colorado** on October 3, and it is **3-0 in the red helmet** (Colorado, West Virginia, Baylor):
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2133772820647923939"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas Tech's "CFP Round 1 Threads" for Miami: red helmet, white jersey and red pants, posted December 17, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
+
+Texas Tech first posted a photo on Monday night, December 14, of its **white jersey, "Texas Tech" in red and black across the chest, with the first round patch** sewn on above the red Big 12 logo, after a "Looks good on us" video of the patch:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2132650182227419507"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas Tech's white jersey with the first round patch, posted December 14, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
 
-Texas Tech is **4-1 in white** in its road games: at Oregon State, Colorado, Oklahoma State and Baylor, with the loss at Cincinnati. It used the black, red and white helmets in those games and black, white and red pants, so everything above and below the jersey is open. It also lost the Big 12 title game 34-33 to Utah in a black helmet, white jersey and black pants ([Texas Tech uniform schedule](/stories/texas-tech-uniform-schedule-2026)), the most recent white jersey look it posted:
+Texas Tech is **4-1 in white** in its road games: at Oregon State, Colorado, Oklahoma State and Baylor, with the loss at Cincinnati. It used the black, red and white helmets in those games and black, white and red pants. It also lost the Big 12 title game 34-33 to Utah in a black helmet, white jersey and black pants ([Texas Tech uniform schedule](/stories/texas-tech-uniform-schedule-2026)), the last white jersey look it posted before this one:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128301109219340739"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas Tech's black helmet, white jersey and black pants for the Big 12 Championship, posted December 2, via <a href="https://x.com/TexasTechFB" target="_blank" rel="noopener">@TexasTechFB</a></p>
 
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange home jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · Orange, 5-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas Tech · White, 4-1 road</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-orange.jpg" alt="Miami orange home jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · Orange, 5-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-tech-red-raiders-white.jpg" alt="Texas Tech white road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas Tech · Confirmed, Red Pants</figcaption></figure></div>
 
 ## How Home Teams Pick
 
@@ -243,7 +257,7 @@ Expected: the white helmet, orange jersey and white pants. Miami is 5-0 in orang
 
 **What will Texas Tech wear at Miami?**
 
-A white jersey: Texas Tech posted it with the first round patch on December 14. Texas Tech is 4-1 in white in its road games, with black, red and white helmets all used, and it has not shown the helmet or pants.
+A red helmet, white jersey and red pants: Texas Tech posted its "CFP Round 1 Threads" on December 17. It wore that combination once this season, a 29-7 win at Colorado on October 3, and it is 4-1 in white in its road games.
 
 **Is Texas wearing home or away colors against Boise State?**
 
@@ -263,7 +277,7 @@ The black helmet with the gold Tigerhawk, the only helmet Iowa wore in its five 
 
 **What helmet will Texas Tech wear at Miami?**
 
-It is open. Texas Tech showed only its white jersey on December 14. It wore the black, red and white helmets in its road games this season, and the black helmet with a white jersey and black pants in the Big 12 Championship Game. We update when Texas Tech posts its full look.
+The red helmet, with a white center stripe and a black Double T, from the full uniform Texas Tech posted on December 17. Texas Tech is 3-0 in the red helmet this season, at Colorado, against West Virginia and at Baylor. It wore the black helmet with a white jersey and black pants in the Big 12 Championship Game.
 
 **Is Tennessee wearing orange or white against Iowa?**
 
