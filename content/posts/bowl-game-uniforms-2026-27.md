@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-17"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -511,7 +511,14 @@ Game page: [Sun Bowl](/bowl-games/sun-bowl-2026).
 
 **USC: white jersey (Expected).** Not posted yet. USC is the visiting team in ESPN's listing. [USC 2026 uniform schedule](/stories/usc-uniform-schedule-2026).
 
-**Ole Miss: not posted yet.** Ole Miss is the home team in ESPN's listing, so it gets first choice of jersey color. [Ole Miss 2026 uniform schedule](/stories/ole-miss-uniform-schedule-2026).
+**Ole Miss: not posted yet.** Ole Miss is the home team in ESPN's listing, so it gets first choice of jersey color. On December 17 the team posted a "Wear Powder" graphic asking fans to wear powder blue in Las Vegas, with a drawing of a powder blue helmet; it has not posted the uniform itself.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OleMissFB/status/2133721431221383425"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Ole Miss's "Wear Powder" call for the Las Vegas Bowl, via @OleMissFB</p>
+
+ [Ole Miss 2026 uniform schedule](/stories/ole-miss-uniform-schedule-2026).
 
 Game page: [Las Vegas Bowl](/bowl-games/las-vegas-bowl-2026).
 
