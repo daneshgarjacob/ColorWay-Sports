@@ -2,7 +2,7 @@
 title: "Chiefs Uniform Schedule 2026: What The Chiefs Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-18"
 excerpt: "The Chiefs uniform this week and every 2026 game: red at home, white on the road except red at Miami, and no new alternate."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ teams: ["kansas-city-chiefs"]
 ---
 
 While Buffalo was unveiling a gray alternate and a new blue helmet, and the Bears and Packers were being fitted for brand-new Rivalries uniforms, the Kansas City Chiefs announced nothing at all. That is not an oversight. The Chiefs are the most conservative uniform team in the league, and going into 2026 they have no new alternate, no throwback, and no announced plans for either. What they have is red for home, white for the road, and one combination that passes for variety. Here is the full Chiefs 2026 uniform schedule week by week.
+
+**Update, December 18:** The opponent's look for Week 15 is set. The **New England Patriots** posted "The MNF fit" for Monday night at Arrowhead: the **white jersey and navy pants** with the silver helmet. Kansas City is expected in red. See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
 
 **Update, December 13:** Week 14 at Cincinnati was the road set, confirmed from ESPN's game photos: **red helmet, white jersey and red pants**, against the Bengals' striped orange helmet, orange jersey and black pants for Stripe The Jungle. **Final: Bengals 30, Chiefs 20.** Week 15 is at home against the **New England Patriots on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC**, expected in red. Every Week 14 game and uniform is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 

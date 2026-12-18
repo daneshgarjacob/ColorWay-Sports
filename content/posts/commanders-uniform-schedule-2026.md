@@ -2,7 +2,7 @@
 title: "Commanders Uniform & Jersey Schedule 2026: This Week's Jersey"
 category: NFL
 date: "2026-07-16"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-18"
 excerpt: "The Commanders uniform this week and every 2026 game: white is the new primary, burgundy nine times and the black Hail Raiser alternate twice."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["washington-commanders"]
 ---
 
 The Washington Commanders just released their full 2026 uniform schedule, and it comes with a real headline: the white jersey is now the primary. After appearing only three times as an alternate in 2025, the whites take over as the team's most-worn look, the burgundy jersey settles in as the nine-game heritage set, and the all-black "Hail Raiser" alternate makes two appearances, both at home. Here is every Commanders jersey and uniform for 2026, mapped week by week, plus the one wrinkle the schedule leaves open on purpose.
+
+**Update, December 18:** Washington posted its "Uniform Combo" graphic for Sunday against the Falcons, headed "The Hail Raisers": the **black helmet with the gold W and a burgundy and gold stripe, the black jersey with numbers outlined in gold, black pants, and socks striped in burgundy and gold**. Kickoff is Sunday, December 20, at 1:00 p.m. ET on FOX.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2133995712371098048"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"The Hail Raisers" Uniform Combo for Week 15, December 18, via @Commanders</p>
 
 **Update, December 16:** Washington confirmed the **Hail Raiser** for Week 15 against the Falcons on Sunday, December 20. The team posted "Back in black this weekend" with video of the black jersey with burgundy numbers outlined in gold, over black pants. The Commanders are 1-0 in it, the 22-20 win over the Bengals on November 23.
 
