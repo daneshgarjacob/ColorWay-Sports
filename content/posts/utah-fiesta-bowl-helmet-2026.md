@@ -13,7 +13,9 @@ league: "college"
 teams: ["utah-utes", "big-12"]
 ---
 
-**Utah has not announced what it will wear in the Fiesta Bowl, as of Monday, December 14.** The Utes are the No. 2 seed in the College Football Playoff, have a first-round bye, and play a quarterfinal in the Fiesta Bowl on Wednesday, December 30, at State Farm Stadium in Glendale, Arizona, at 5:30 p.m. Mountain (7:30 p.m. Eastern) on TNT. The opponent is the winner of No. 7 Miami and No. 10 Texas Tech, who play in the first round on December 19.
+**Update, December 18:** Utah posted its Fiesta Bowl look: the icy white helmet with the black uniform. Every detail: [Utah's Fiesta Bowl uniform](/stories/utah-fiesta-bowl-uniform-ice-helmet-black-jersey-2026). The desert sunset helmet below is still a fan-made design, not the team's.
+
+**As of Monday, December 14, Utah had not shown what it would wear in the Fiesta Bowl.** The Utes are the No. 2 seed in the College Football Playoff, have a first-round bye, and play a quarterfinal in the Fiesta Bowl on Wednesday, December 30, at State Farm Stadium in Glendale, Arizona, at 5:30 p.m. Mountain (7:30 p.m. Eastern) on TNT. The opponent is the winner of No. 7 Miami and No. 10 Texas Tech, who play in the first round on December 19.
 
 The last two times Utah played in a game this big, it made a helmet just for it. Here is every special Utah helmet of the last five seasons that we could confirm from the team's own posts, from the two Rose Bowls to the Big 12 title game, and what we know so far about the next one.
 
@@ -131,7 +133,7 @@ Two paths are on the table, and only Utah knows which one it is taking. The Rose
 
 **What helmet is Utah wearing in the Fiesta Bowl?**
 
-Utah has not announced it as of December 14, 2026. A fan-made concept has been shared on X, but it is not a team reveal. We will update this page when Utah shows its Fiesta Bowl helmet.
+On December 18, Utah posted that it is taking the icy white helmet and the black uniform to the Fiesta Bowl. The desert sunset helmet shared on X is a fan-made concept, not a team reveal.
 
 **Is the Utah Fiesta Bowl desert sunset helmet real?**
 

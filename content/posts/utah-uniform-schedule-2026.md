@@ -15,12 +15,11 @@ resurfaceOnUpdate: true
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 18:** Utah posted its **Fiesta Bowl** uniform: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" That is the **icy white helmet with the black uniform**, not the all red we expected. Utah is 2-0 in the icy white helmet this season (Kansas and Colorado, both in all white) and 1-0 in black (West Virginia, with a black helmet).
+**Update, December 18:** Utah posted its **Fiesta Bowl** uniform: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" That is the **icy white helmet with the black uniform**, not the all red we expected. Utah is 2-0 in the icy white helmet this season (Kansas and Colorado, both in all white) and 2-0 in black (Houston and West Virginia, both all black with a black helmet).
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Utah_Football/status/2134005941557416262"></a></blockquote>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Utah's Fiesta Bowl uniform post, December 18, via <a href="https://x.com/Utah_Football" target="_blank" rel="noopener">@Utah_Football</a></p>
 
-**Update, December 10:** Utah has **not announced** its helmet or uniform for the **Fiesta Bowl** on Wednesday, December 30, against the Miami-Texas Tech winner. A fan-made concept is circulating on X; it is not a team reveal. Every special helmet Utah has worn before, from the two Rose Bowls to the Big 12 title: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
 
 **Update, December 6:** Utah is the **No. 2 seed** in the College Football Playoff, with a bye, and plays the **Texas Tech-Miami winner** in the **Fiesta Bowl** on Wednesday, December 30, at 7:30 p.m. Eastern on TNT. All red is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 

@@ -484,7 +484,7 @@ Game page: [Music City Bowl](/bowl-games/music-city-bowl-2026).
 
 *Vrbo Fiesta Bowl, College Football Playoff quarterfinal, No. 2 Utah is the designated home team. Wednesday, December 30, 7:30 p.m. ET on TNT, State Farm Stadium, Glendale, Ariz.*
 
-**Utah: icy white helmet with the black uniform (Confirmed).** Utah posted it on December 18: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" ([Utah's post](https://x.com/Utah_Football/status/2134005941557416262)). It is 2-0 in the icy white helmet this season and won its one game in black. As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
+**Utah: icy white helmet with the black uniform (Confirmed).** Utah posted it on December 18: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" ([Utah's post](https://x.com/Utah_Football/status/2134005941557416262)). It is 2-0 in the icy white helmet this season and 2-0 in black, both times all black with a black helmet (Houston and West Virginia). As the higher seed, Utah is the home team and gets first choice of jersey color. [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
 
 **Utah's Fiesta Bowl helmet:** the icy white helmet from the Kansas and Colorado games, per Utah's December 18 post, not a new design. The charcoal helmet with the circle and feather and a desert sunset scene that the Fiesta Bowl's account quoted on X on December 10 is a fan's design, not a Utah reveal. Every special helmet Utah has worn in big games, and what is confirmed so far: [Utah Fiesta Bowl helmet 2026](/stories/utah-fiesta-bowl-helmet-2026).
 
