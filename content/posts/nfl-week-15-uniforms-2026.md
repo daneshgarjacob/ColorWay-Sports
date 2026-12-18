@@ -120,9 +120,14 @@ Black, burgundy and gold against white, black and red. See the [Commanders 2026 
 
 **Sunday, 1:00 p.m. ET, FOX.** Tampa Bay put a date on its **all-pewter** uniform on August 13, and this is it, **confirmed**: a **pewter jersey with a red Buccaneers wordmark and red pirate ship logos on the shoulders, pewter pants with red and white side stripes and solid pewter socks**. It is the second of the two special games the Buccaneers named for 2026, two weeks after the white creamsicle throwback they wore to beat the Chargers on December 6.
 
-New Orleans is **scheduled** in **white** with the gold helmet. The Saints published their jersey and helmet assignments on September 7; the captains pick the pants the week of the game.
+New Orleans is **confirmed** in the **gold helmet, white jersey and gold pants**, from the game-week uniform graphic the team posted on Thursday, December 17. The white jersey and gold helmet were on the schedule the Saints published on September 7; the pants were the open call.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/saints-white-road.jpg" alt="New Orleans Saints white road jersey, scheduled with the gold helmet at Tampa Bay in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Saints &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/buccaneers-pewter-alternate.jpg" alt="Tampa Bay Buccaneers pewter alternate jersey, confirmed against the Saints in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Buccaneers &middot; Confirmed</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Saints/status/2133681139734688075"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Saints' Week 15 uniform combination: gold helmet, white jersey, gold pants, via @Saints</p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/saints-white-road.jpg" alt="New Orleans Saints white road jersey, confirmed with the gold helmet and gold pants at Tampa Bay in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Saints &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/buccaneers-pewter-alternate.jpg" alt="Tampa Bay Buccaneers pewter alternate jersey, confirmed against the Saints in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Buccaneers &middot; Confirmed</figcaption></figure></div>
 
 Pewter and red head to toe against white and gold in an NFC South game. See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026) and the [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026).
 
@@ -234,7 +239,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **Indianapolis Colts at Tennessee Titans**, 1:00 p.m. ET, CBS. Colts: white helmet, white jersey (expected). Titans: light blue Titans Blue jersey (expected).
 - **Cleveland Browns at New York Giants**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Giants: blue helmet, royal blue jersey, white pants (scheduled).
 - **Baltimore Ravens at Pittsburgh Steelers**, 1:00 p.m. ET, CBS. Ravens: black helmet, white jersey (expected). Steelers: black helmet, black jersey (expected).
-- **New Orleans Saints at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Saints: gold helmet, white jersey (scheduled). Buccaneers: all pewter, pewter jersey, pewter pants (confirmed).
+- **New Orleans Saints at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Saints: gold helmet, white jersey, gold pants (confirmed). Buccaneers: all pewter, pewter jersey, pewter pants (confirmed).
 - **Atlanta Falcons at Washington Commanders**, 1:00 p.m. ET, FOX. Falcons: white jersey (scheduled). Commanders: Hail Raiser, black helmet, black jersey, black pants (confirmed).
 - **Cincinnati Bengals at Carolina Panthers**, 1:00 p.m. ET, FOX. Bengals: orange helmet, white jersey, white pants (confirmed December 15). Panthers: black jersey (scheduled).
 - **Jacksonville Jaguars at Houston Texans**, 1:00 p.m. ET, CBS. Jaguars: black helmet, white jersey (expected). Texans: Deep Steel Blue jersey (expected).
@@ -295,7 +300,7 @@ Yes. The team confirmed it on December 16 with a post that reads "Back in black 
 
 **What are the Buccaneers wearing against the Saints?**
 
-The all-pewter uniform, which Tampa Bay announced for December 20 back in August: a pewter jersey with a red Buccaneers wordmark, pewter pants with red and white stripes and pewter socks. The Saints are scheduled in white with the gold helmet.
+The all-pewter uniform, which Tampa Bay announced for December 20 back in August: a pewter jersey with a red Buccaneers wordmark, pewter pants with red and white stripes and pewter socks. The Saints confirmed the gold helmet, white jersey and gold pants on December 17.
 
 **Why are the Cowboys wearing navy against the Rams?**
 
