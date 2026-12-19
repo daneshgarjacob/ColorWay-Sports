@@ -3,7 +3,7 @@ title: "Bills Drop Nickel City For Red Helmets, Blue Jerseys And White Pants Aga
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-15"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-19"
 excerpt: "The Bills changed their Week 15 uniform: against the Bears on Saturday, December 19, Buffalo wears the red helmet with the blue home jersey and white pants instead of the gray Nickel City set it had scheduled. The team posted it on December 15. Here is what changed, the history of the red helmet and the Bills' record by uniform this season."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 coverImage: "/images/posts/bills-red-helmets-bears-week-15-2026/cover.jpg"
@@ -69,7 +69,7 @@ The blue jersey over white pants is the same body the Bills have worn at home th
 
 ## What Do The Bears Wear?
 
-Chicago is **expected** in **white** with the navy helmet, its road set, until the Bears post their game-week look. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+Chicago is **confirmed** in the **navy helmet and white jersey**, its road set: the Bears' [gameday graphic](https://x.com/ChicagoBears/status/2134287726744907798) on Saturday, December 19, shows it. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 ## Frequently Asked Questions
 

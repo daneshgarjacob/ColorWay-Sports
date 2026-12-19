@@ -2129,6 +2129,50 @@
       ],
       "shop": false,
       "_editorNote": "Added by the Fri 12/18 scheduled morning run; NOT yet seen by Jake. No colorwayGrade on purpose: we have never graded this exact combination (the CFP top 12 ranking gives BYU's uniforms a B overall; Jake to give a grade). Why-line is a placeholder. Image is BYU's Gameday Threads post, same file as the story cover. Fri 12/18 night pass: final BYU 31, Indiana 21 from ESPN's scoreboard feed (https://www.espn.com/college-football/game/_/gameId/401874295); both uniforms confirmed from ESPN's game photos (status stays Confirmed); story moved to past tense. Jake 12/18 night gave the MATCHUP grade B+ and the take now in the why-line (his words, placeholder until he OKs the wording). colorwayGrade still left out on purpose: B+ is a matchup grade, not a grade for BYU's jersey; add it only if Jake says it is the jersey grade too."
+    },
+  "2026-12-19": {
+   "team": "Miami Hurricanes",
+   "teamShort": "Miami",
+   "league": "College Football",
+   "season": "2026",
+   "edition": "Orange 2001 Tribute throwback (College Football Playoff first round)",
+   "jerseyName": "Orange 2001 Tribute Throwback (White Helmet With The Orange And Green Stripe, Orange Jersey, White Pants)",
+   "colorwayGrade": "B+",
+   "image": "/images/jersey-of-the-day/miami-orange-2001-tribute-2026-12-19.jpg",
+   "imageAlt": "Miami's CFP First Round Uniform Combo graphic for Texas Tech: a player in the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey, No. 1, with green and white shoulder stripes, and white pants",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Miami Hurricanes Football",
+    "url": "https://x.com/CanesFootball/status/2133605053722427499",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/CanesFootball/status/2133605053722427499",
+    "label": "\"Ready for Round One,\" Miami's uniform post on December 17"
+   },
+   "worn": {
+    "date": "2026-12-19",
+    "matchup": "vs. Texas Tech, 7:30 p.m. ET on TNT, College Football Playoff first round, Hard Rock Stadium, Miami Gardens, Fla.",
+    "status": "Confirmed",
+    "note": "Posted by Miami on December 17 as its CFP First Round Uniform Combo: the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey and white pants. Texas Tech posted the red helmet, white jersey and red pants."
+   },
+   "why": "The orange half of the 2001 national championship set, at home, in a playoff game. We like the white road version a little more, but this is the best orange jersey Miami owns.",
+   "whyPlaceholder": true,
+   "story": "Miami wears its orange 2001 Tribute throwback against Texas Tech in the first round of the College Football Playoff. It is the home half of the set Miami brought back this season from its 2001 national championship team: a white helmet with the orange and green center stripe, an orange jersey with green and white shoulder stripes and white numbers, and white pants. Miami has worn it twice this season and won both, 52-23 over Pittsburgh on October 24 and 36-25 over Duke on November 14. Texas Tech posted the red helmet, white jersey and red pants. We graded the orange set a B+ when Miami revealed it.",
+   "scheduleSlug": "miami-hurricanes-uniform-schedule-2026",
+   "scheduleLabel": "Miami 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "miami-2001-throwback-uniforms",
+     "label": "Miami's 2001 throwbacks: every detail and our grades"
+    },
+    {
+     "slug": "college-football-playoff-first-round-uniforms-2026",
+     "label": "College Football Playoff first round uniforms: every team"
     }
+   ],
+   "shop": false,
+   "_editorNote": "Added by the Sat 12/19 scheduled morning run; NOT yet seen by Jake. Grade B+ is the existing grade for the orange set in miami-2001-throwback-uniforms. Image and tweet are Miami's Dec. 17 uniform post, opened in Chrome and the graphic viewed 12/19. Why-line is a placeholder built from our reveal story's words. Needs tonight's final."
   }
+ }
 }

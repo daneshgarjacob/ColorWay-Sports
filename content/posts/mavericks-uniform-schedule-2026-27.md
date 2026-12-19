@@ -2,8 +2,8 @@
 title: "Mavericks Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-18"
-excerpt: "What are the Mavericks wearing tonight? Their 2026-27 jersey schedule, updated December 18: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-19"
+excerpt: "What are the Mavericks wearing tonight? Their 2026-27 jersey schedule, updated December 19: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #00538C 0%, #002B5E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["dallas-mavericks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 18.** The Mavericks wore the white Association Edition jersey in their last game, a 111-108 loss at the 76ers on Thursday, December 17. Next is Saturday, December 19 at home against the Bulls, in the royal blue Icon Edition jersey, with the Bulls in the red Icon Edition jersey. This page has every jersey in the Mavericks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 19.** The Mavericks wore the white Association Edition jersey in their last game, a 111-108 loss at the 76ers on Thursday, December 17. Next is Saturday, December 19 at home against the Bulls, in the royal blue Icon Edition jersey, with the Bulls in the red Icon Edition jersey. This page has every jersey in the Mavericks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

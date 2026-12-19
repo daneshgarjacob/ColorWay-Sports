@@ -2,8 +2,8 @@
 title: "Trail Blazers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-18"
-excerpt: "What are the Trail Blazers wearing tonight? Their 2026-27 jersey schedule, updated December 18: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-19"
+excerpt: "What are the Trail Blazers wearing tonight? Their 2026-27 jersey schedule, updated December 19: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["portland-trail-blazers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, December 18.** The Trail Blazers wore the white Association Edition jersey in their last game, a 108-100 win at the Pacers on Thursday, December 17. Next is Saturday, December 19 at the Hornets, in the white Association Edition jersey, with the Hornets in the purple Statement Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, December 19.** The Trail Blazers wore the white Association Edition jersey in their last game, a 108-100 win at the Pacers on Thursday, December 17. Next is Saturday, December 19 at the Hornets, in the white Association Edition jersey, with the Hornets in the purple Statement Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

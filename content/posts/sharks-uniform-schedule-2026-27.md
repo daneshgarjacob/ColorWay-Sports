@@ -2,7 +2,7 @@
 title: "Sharks Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-19"
 excerpt: "What the Sharks wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #006D75 0%, #EA7200 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["san-jose-sharks"]
 ---
 
 <!-- nhl-top:start -->
-The San Jose Sharks wore the white road sweater in their last game, a 4-3 shootout win over the Vegas Golden Knights at T-Mobile Arena on Wednesday, December 16. Next up is Saturday, December 19, on the road against the Vancouver Canucks at Rogers Arena, and the Sharks are expected in the white road sweater.
+The San Jose Sharks wore the white road sweater in their last game, a 4-3 shootout win over the Vegas Golden Knights at T-Mobile Arena on Wednesday, December 16. Next up is tonight, Saturday, December 19, on the road against the Vancouver Canucks at Rogers Arena, and the Sharks are expected in the white road sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Sharks Sweater Check, Updated Friday, December 18, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>19</strong>, the teal home sweater <strong>11</strong>, the teal Hometown Remix sweater <strong>5</strong>, the black Cali Fin third jersey <strong>3</strong> <span style="color: #8892a0;">(38 of 38 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, January 2 vs. the Toronto Maple Leafs: the teal Hometown Remix sweater, its 6th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Sharks Sweater Check, Updated Saturday, December 19, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>19</strong>, the teal home sweater <strong>11</strong>, the teal Hometown Remix sweater <strong>5</strong>, the black Cali Fin third jersey <strong>3</strong> <span style="color: #8892a0;">(38 of 38 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Saturday, January 2 vs. the Toronto Maple Leafs: the teal Hometown Remix sweater, its 6th night this season.</span></div></div>
 
 This is the full San Jose Sharks uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -69,7 +69,7 @@ The home dark, the road white, and the Cali Fin Black third. The league-wide Hom
 
 **What are the San Jose Sharks wearing tonight?**
 
-Next game, Saturday, December 19, on the road at the Vancouver Canucks: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Sharks have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, on the road at the Vancouver Canucks: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Sharks have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the San Jose Sharks Hometown Remix jersey look like?**
 

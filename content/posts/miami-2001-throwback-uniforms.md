@@ -3,12 +3,17 @@ title: "Miami's 2001 Throwback Uniforms: The National Championship Set Is Back, 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-22"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-19"
 excerpt: "Miami wears the orange 2001 Tribute set against Pittsburgh on October 24. Miami revealed throwbacks of the 2001 national championship uniforms, and released both the orange home and the white road version. We grade the white an A- and the orange a B+, and argue these should be the primary sets."
 gradient: "linear-gradient(135deg, #005030 0%, #0b6b43 55%, #F47321 130%)"
 coverImage: "/images/posts/miami-2001-throwback-uniforms/cover.jpg"
 coverImagePosition: "center 40%"
 coverImageFit: "cover"
+homepageHero: "2026-12-19"
+coverCredit:
+  author: "Miami Hurricanes and adidas"
+  url: "https://x.com/CanesFootball/status/2102061250838491377"
+  license: "via the team"
 kicker: Uniform Review
 league: "college"
 teams: ["miami-hurricanes"]

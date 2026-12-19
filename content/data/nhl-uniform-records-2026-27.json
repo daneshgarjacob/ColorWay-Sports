@@ -1,13 +1,13 @@
 {
  "league": "nhl",
  "season": "2026-27",
- "through": "2026-12-17",
- "built": "2026-12-18",
+ "through": "2026-12-18",
+ "built": "2026-12-19",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nhl-game-log-2026-27.json (confirmed rows, regular season only) and ESPN finals cached in content/data/nhl-scores-2026-27.json. Records are W-L-OTL. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 558,
-  "teamGamesCounted": 1116,
+  "gamesPlayed": 566,
+  "teamGamesCounted": 1132,
   "teamGamesUnlogged": 0,
   "preseasonExcluded": []
  },
@@ -17,10 +17,10 @@
    "name": "Anaheim Ducks",
    "nickname": "Ducks",
    "tri": "ANA",
-   "gamesPlayed": 36,
-   "gamesCounted": 36,
+   "gamesPlayed": 37,
+   "gamesCounted": 37,
    "w": 17,
-   "l": 16,
+   "l": 17,
    "t": 0,
    "otl": 3,
    "missing": [],
@@ -40,7 +40,7 @@
      ],
      "img": "/images/posts/nhl-daily-tracker/ducks-road.jpg",
      "w": 9,
-     "l": 9,
+     "l": 10,
      "t": 0,
      "otl": 1,
      "games": [
@@ -215,6 +215,15 @@
        "teamScore": 4,
        "oppScore": 3,
        "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Minnesota Wild",
+       "home": false,
+       "teamScore": 2,
+       "oppScore": 3,
+       "result": "L",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -814,9 +823,9 @@
    "name": "Buffalo Sabres",
    "nickname": "Sabres",
    "tri": "BUF",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
-   "w": 16,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
+   "w": 17,
    "l": 13,
    "t": 0,
    "otl": 5,
@@ -1136,6 +1145,55 @@
      ]
     },
     {
+     "id": "royal-blue-remix",
+     "jerseyName": "Royal Blue Remix",
+     "edition": "Hometown Remix",
+     "jerseyKey": "sabres-remix",
+     "helmet": "",
+     "jersey": "Royal Blue",
+     "pants": "",
+     "hexes": [
+      "#003087",
+      "#003087",
+      "#003087"
+     ],
+     "img": "/images/posts/nhl-daily-tracker/sabres-remix.jpg",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "otl": 0,
+     "games": [
+      {
+       "date": "2026-11-04",
+       "opponent": "Ottawa Senators",
+       "home": true,
+       "teamScore": 1,
+       "oppScore": 2,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "New York Rangers",
+       "home": true,
+       "teamScore": 5,
+       "oppScore": 1,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Montreal Canadiens",
+       "home": true,
+       "teamScore": 4,
+       "oppScore": 3,
+       "result": "W",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      }
+     ]
+    },
+    {
      "id": "black-third",
      "jerseyName": "Black Third",
      "edition": "Black and Red Goathead",
@@ -1179,45 +1237,6 @@
        "teamScore": 3,
        "oppScore": 6,
        "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "royal-blue-remix",
-     "jerseyName": "Royal Blue Remix",
-     "edition": "Hometown Remix",
-     "jerseyKey": "sabres-remix",
-     "helmet": "",
-     "jersey": "Royal Blue",
-     "pants": "",
-     "hexes": [
-      "#003087",
-      "#003087",
-      "#003087"
-     ],
-     "img": "/images/posts/nhl-daily-tracker/sabres-remix.jpg",
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "otl": 0,
-     "games": [
-      {
-       "date": "2026-11-04",
-       "opponent": "Ottawa Senators",
-       "home": true,
-       "teamScore": 1,
-       "oppScore": 2,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-25",
-       "opponent": "New York Rangers",
-       "home": true,
-       "teamScore": 5,
-       "oppScore": 1,
-       "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -1657,9 +1676,9 @@
    "name": "Carolina Hurricanes",
    "nickname": "Hurricanes",
    "tri": "CAR",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
-   "w": 26,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
+   "w": 27,
    "l": 5,
    "t": 0,
    "otl": 3,
@@ -1679,7 +1698,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nhl-daily-tracker/hurricanes-road.jpg",
-     "w": 12,
+     "w": 13,
      "l": 3,
      "t": 0,
      "otl": 1,
@@ -1828,6 +1847,16 @@
        "teamScore": 0,
        "oppScore": 1,
        "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Colorado Avalanche",
+       "home": false,
+       "teamScore": 4,
+       "oppScore": 3,
+       "result": "W",
+       "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -2068,9 +2097,9 @@
    "name": "Chicago Blackhawks",
    "nickname": "Blackhawks",
    "tri": "CHI",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
-   "w": 12,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
+   "w": 13,
    "l": 20,
    "t": 0,
    "otl": 2,
@@ -2090,7 +2119,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nhl-daily-tracker/blackhawks-road.jpg",
-     "w": 4,
+     "w": 5,
      "l": 12,
      "t": 0,
      "otl": 1,
@@ -2248,6 +2277,15 @@
        "teamScore": 2,
        "oppScore": 5,
        "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Ottawa Senators",
+       "home": false,
+       "teamScore": 5,
+       "oppScore": 1,
+       "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -2499,12 +2537,12 @@
    "name": "Colorado Avalanche",
    "nickname": "Avalanche",
    "tri": "COL",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
    "w": 21,
    "l": 9,
    "t": 0,
-   "otl": 4,
+   "otl": 5,
    "missing": [],
    "combos": [
     {
@@ -2692,7 +2730,7 @@
      "w": 10,
      "l": 1,
      "t": 0,
-     "otl": 0,
+     "otl": 1,
      "games": [
       {
        "date": "2026-09-30",
@@ -2791,6 +2829,16 @@
        "teamScore": 5,
        "oppScore": 3,
        "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Carolina Hurricanes",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -3719,10 +3767,10 @@
    "name": "Detroit Red Wings",
    "nickname": "Red Wings",
    "tri": "DET",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
    "w": 12,
-   "l": 17,
+   "l": 18,
    "t": 0,
    "otl": 5,
    "missing": [],
@@ -3910,7 +3958,7 @@
      ],
      "img": "/images/posts/nhl-daily-tracker/red-wings-road.jpg",
      "w": 6,
-     "l": 6,
+     "l": 7,
      "t": 0,
      "otl": 2,
      "games": [
@@ -4041,6 +4089,15 @@
        "teamScore": 4,
        "oppScore": 1,
        "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Philadelphia Flyers",
+       "home": false,
+       "teamScore": 2,
+       "oppScore": 5,
+       "result": "L",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -5326,9 +5383,9 @@
    "name": "Minnesota Wild",
    "nickname": "Wild",
    "tri": "MIN",
-   "gamesPlayed": 36,
-   "gamesCounted": 36,
-   "w": 23,
+   "gamesPlayed": 37,
+   "gamesCounted": 37,
+   "w": 24,
    "l": 7,
    "t": 0,
    "otl": 6,
@@ -5563,7 +5620,7 @@
       "#154734"
      ],
      "img": "/images/posts/nhl-daily-tracker/wild-home.jpg",
-     "w": 7,
+     "w": 8,
      "l": 1,
      "t": 0,
      "otl": 2,
@@ -5659,6 +5716,15 @@
        "oppScore": 2,
        "result": "W",
        "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Anaheim Ducks",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 2,
+       "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -5758,12 +5824,12 @@
    "name": "Montreal Canadiens",
    "nickname": "Canadiens",
    "tri": "MTL",
-   "gamesPlayed": 35,
-   "gamesCounted": 35,
+   "gamesPlayed": 36,
+   "gamesCounted": 36,
    "w": 17,
    "l": 12,
    "t": 0,
-   "otl": 6,
+   "otl": 7,
    "missing": [],
    "combos": [
     {
@@ -5946,7 +6012,7 @@
      "w": 7,
      "l": 4,
      "t": 0,
-     "otl": 2,
+     "otl": 3,
      "games": [
       {
        "date": "2026-09-29",
@@ -6067,6 +6133,16 @@
        "oppScore": 2,
        "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Buffalo Sabres",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
     },
@@ -6183,9 +6259,9 @@
    "name": "Nashville Predators",
    "nickname": "Predators",
    "tri": "NSH",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
-   "w": 17,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
+   "w": 18,
    "l": 10,
    "t": 0,
    "otl": 7,
@@ -6205,7 +6281,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nhl-daily-tracker/predators-road.jpg",
-     "w": 8,
+     "w": 9,
      "l": 4,
      "t": 0,
      "otl": 4,
@@ -6359,6 +6435,15 @@
        "oppScore": 2,
        "result": "W",
        "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "New York Rangers",
+       "home": false,
+       "teamScore": 5,
+       "oppScore": 1,
+       "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -6977,9 +7062,9 @@
    "name": "New York Islanders",
    "nickname": "Islanders",
    "tri": "NYI",
-   "gamesPlayed": 34,
-   "gamesCounted": 34,
-   "w": 15,
+   "gamesPlayed": 35,
+   "gamesCounted": 35,
+   "w": 16,
    "l": 12,
    "t": 0,
    "otl": 7,
@@ -6999,7 +7084,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nhl-daily-tracker/islanders-road.jpg",
-     "w": 8,
+     "w": 9,
      "l": 4,
      "t": 0,
      "otl": 4,
@@ -7153,6 +7238,16 @@
        "teamScore": 3,
        "oppScore": 5,
        "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Vegas Golden Knights",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 2,
+       "result": "W",
+       "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
@@ -7372,10 +7467,10 @@
    "name": "New York Rangers",
    "nickname": "Rangers",
    "tri": "NYR",
-   "gamesPlayed": 35,
-   "gamesCounted": 35,
+   "gamesPlayed": 36,
+   "gamesCounted": 36,
    "w": 18,
-   "l": 15,
+   "l": 16,
    "t": 0,
    "otl": 2,
    "missing": [],
@@ -7571,7 +7666,7 @@
      ],
      "img": "/images/posts/nhl-daily-tracker/rangers-home.jpg",
      "w": 10,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "otl": 0,
      "games": [
@@ -7691,6 +7786,15 @@
        "oppScore": 1,
        "result": "W",
        "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Nashville Predators",
+       "home": true,
+       "teamScore": 1,
+       "oppScore": 5,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
     },
@@ -7789,10 +7893,10 @@
    "name": "Ottawa Senators",
    "nickname": "Senators",
    "tri": "OTT",
-   "gamesPlayed": 36,
-   "gamesCounted": 36,
+   "gamesPlayed": 37,
+   "gamesCounted": 37,
    "w": 22,
-   "l": 9,
+   "l": 10,
    "t": 0,
    "otl": 5,
    "missing": [],
@@ -7978,7 +8082,7 @@
      ],
      "img": "/images/posts/nhl-daily-tracker/senators-home.jpg",
      "w": 7,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "otl": 3,
      "games": [
@@ -8103,6 +8207,15 @@
        "result": "L",
        "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Chicago Blackhawks",
+       "home": true,
+       "teamScore": 1,
+       "oppScore": 5,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
     },
@@ -8220,9 +8333,9 @@
    "name": "Philadelphia Flyers",
    "nickname": "Flyers",
    "tri": "PHI",
-   "gamesPlayed": 36,
-   "gamesCounted": 36,
-   "w": 13,
+   "gamesPlayed": 37,
+   "gamesCounted": 37,
+   "w": 14,
    "l": 17,
    "t": 0,
    "otl": 6,
@@ -8570,7 +8683,7 @@
       "#8A8D8F"
      ],
      "img": "/images/posts/nhl-daily-tracker/flyers-remix.jpg",
-     "w": 2,
+     "w": 3,
      "l": 3,
      "t": 0,
      "otl": 0,
@@ -8620,6 +8733,15 @@
        "result": "W",
        "ot": "SO",
        "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Detroit Red Wings",
+       "home": true,
+       "teamScore": 5,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
     }
@@ -8630,9 +8752,9 @@
    "name": "Pittsburgh Penguins",
    "nickname": "Penguins",
    "tri": "PIT",
-   "gamesPlayed": 35,
-   "gamesCounted": 35,
-   "w": 14,
+   "gamesPlayed": 36,
+   "gamesCounted": 36,
+   "w": 15,
    "l": 18,
    "t": 0,
    "otl": 3,
@@ -9011,7 +9133,7 @@
       "#1E4FA0"
      ],
      "img": "/images/posts/nhl-daily-tracker/penguins-remix.jpg",
-     "w": 2,
+     "w": 3,
      "l": 1,
      "t": 0,
      "otl": 0,
@@ -9041,6 +9163,16 @@
        "home": true,
        "teamScore": 3,
        "oppScore": 2,
+       "result": "W",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Seattle Kraken",
+       "home": true,
+       "teamScore": 5,
+       "oppScore": 4,
        "result": "W",
        "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
@@ -9507,14 +9639,175 @@
    "name": "Seattle Kraken",
    "nickname": "Kraken",
    "tri": "SEA",
-   "gamesPlayed": 33,
-   "gamesCounted": 33,
+   "gamesPlayed": 34,
+   "gamesCounted": 34,
    "w": 15,
    "l": 13,
    "t": 0,
-   "otl": 5,
+   "otl": 6,
    "missing": [],
    "combos": [
+    {
+     "id": "white-road",
+     "jerseyName": "White Road",
+     "edition": "Road Sweater",
+     "jerseyKey": "kraken-road",
+     "helmet": "",
+     "jersey": "White",
+     "pants": "",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nhl-daily-tracker/kraken-road.jpg",
+     "w": 5,
+     "l": 6,
+     "t": 0,
+     "otl": 4,
+     "games": [
+      {
+       "date": "2026-10-01",
+       "opponent": "Calgary Flames",
+       "home": false,
+       "teamScore": 6,
+       "oppScore": 1,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-03",
+       "opponent": "Edmonton Oilers",
+       "home": false,
+       "teamScore": 1,
+       "oppScore": 3,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-09",
+       "opponent": "Detroit Red Wings",
+       "home": false,
+       "teamScore": 6,
+       "oppScore": 3,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-11",
+       "opponent": "Washington Capitals",
+       "home": false,
+       "teamScore": 5,
+       "oppScore": 3,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-13",
+       "opponent": "Philadelphia Flyers",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 2,
+       "result": "W",
+       "ot": "SO",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-15",
+       "opponent": "Tampa Bay Lightning",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-17",
+       "opponent": "Florida Panthers",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 8,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-30",
+       "opponent": "Calgary Flames",
+       "home": false,
+       "teamScore": 2,
+       "oppScore": 6,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-14",
+       "opponent": "Carolina Hurricanes",
+       "home": false,
+       "teamScore": 1,
+       "oppScore": 5,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "San Jose Sharks",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-04",
+       "opponent": "Anaheim Ducks",
+       "home": false,
+       "teamScore": 4,
+       "oppScore": 7,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "San Jose Sharks",
+       "home": false,
+       "teamScore": 4,
+       "oppScore": 5,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-15",
+       "opponent": "Nashville Predators",
+       "home": false,
+       "teamScore": 8,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-17",
+       "opponent": "Columbus Blue Jackets",
+       "home": false,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "Pittsburgh Penguins",
+       "home": false,
+       "teamScore": 4,
+       "oppScore": 5,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      }
+     ]
+    },
     {
      "id": "deep-sea-blue-home",
      "jerseyName": "Deep Sea Blue Home",
@@ -9658,157 +9951,6 @@
        "home": true,
        "teamScore": 2,
        "oppScore": 3,
-       "result": "L",
-       "ot": "OT",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "white-road",
-     "jerseyName": "White Road",
-     "edition": "Road Sweater",
-     "jerseyKey": "kraken-road",
-     "helmet": "",
-     "jersey": "White",
-     "pants": "",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nhl-daily-tracker/kraken-road.jpg",
-     "w": 5,
-     "l": 6,
-     "t": 0,
-     "otl": 3,
-     "games": [
-      {
-       "date": "2026-10-01",
-       "opponent": "Calgary Flames",
-       "home": false,
-       "teamScore": 6,
-       "oppScore": 1,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-03",
-       "opponent": "Edmonton Oilers",
-       "home": false,
-       "teamScore": 1,
-       "oppScore": 3,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-09",
-       "opponent": "Detroit Red Wings",
-       "home": false,
-       "teamScore": 6,
-       "oppScore": 3,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-11",
-       "opponent": "Washington Capitals",
-       "home": false,
-       "teamScore": 5,
-       "oppScore": 3,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-13",
-       "opponent": "Philadelphia Flyers",
-       "home": false,
-       "teamScore": 3,
-       "oppScore": 2,
-       "result": "W",
-       "ot": "SO",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-15",
-       "opponent": "Tampa Bay Lightning",
-       "home": false,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "ot": "OT",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-17",
-       "opponent": "Florida Panthers",
-       "home": false,
-       "teamScore": 3,
-       "oppScore": 8,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-30",
-       "opponent": "Calgary Flames",
-       "home": false,
-       "teamScore": 2,
-       "oppScore": 6,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-14",
-       "opponent": "Carolina Hurricanes",
-       "home": false,
-       "teamScore": 1,
-       "oppScore": 5,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-21",
-       "opponent": "San Jose Sharks",
-       "home": false,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-04",
-       "opponent": "Anaheim Ducks",
-       "home": false,
-       "teamScore": 4,
-       "oppScore": 7,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-08",
-       "opponent": "San Jose Sharks",
-       "home": false,
-       "teamScore": 4,
-       "oppScore": 5,
-       "result": "L",
-       "ot": "OT",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-15",
-       "opponent": "Nashville Predators",
-       "home": false,
-       "teamScore": 8,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-17",
-       "opponent": "Columbus Blue Jackets",
-       "home": false,
-       "teamScore": 3,
-       "oppScore": 4,
        "result": "L",
        "ot": "OT",
        "link": "/stories/nhl-uniform-tracker-2026-27"
@@ -11979,14 +12121,194 @@
    "name": "Vegas Golden Knights",
    "nickname": "Golden Knights",
    "tri": "VGK",
-   "gamesPlayed": 35,
-   "gamesCounted": 35,
+   "gamesPlayed": 36,
+   "gamesCounted": 36,
    "w": 19,
    "l": 8,
    "t": 0,
-   "otl": 8,
+   "otl": 9,
    "missing": [],
    "combos": [
+    {
+     "id": "gold-home",
+     "jerseyName": "Gold Home",
+     "edition": "Home Sweater",
+     "jerseyKey": "golden-knights-home",
+     "helmet": "",
+     "jersey": "Gold",
+     "pants": "",
+     "hexes": [
+      "#B4975A",
+      "#B4975A",
+      "#B4975A"
+     ],
+     "img": "/images/posts/nhl-daily-tracker/golden-knights-home.jpg",
+     "w": 10,
+     "l": 2,
+     "t": 0,
+     "otl": 5,
+     "games": [
+      {
+       "date": "2026-09-29",
+       "opponent": "Chicago Blackhawks",
+       "home": true,
+       "teamScore": 5,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-02",
+       "opponent": "Anaheim Ducks",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-08",
+       "opponent": "Toronto Maple Leafs",
+       "home": true,
+       "teamScore": 4,
+       "oppScore": 3,
+       "result": "W",
+       "ot": "SO",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-15",
+       "opponent": "Calgary Flames",
+       "home": true,
+       "teamScore": 6,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-17",
+       "opponent": "Pittsburgh Penguins",
+       "home": true,
+       "teamScore": 6,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-20",
+       "opponent": "Tampa Bay Lightning",
+       "home": true,
+       "teamScore": 2,
+       "oppScore": 6,
+       "result": "L",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-10-27",
+       "opponent": "Ottawa Senators",
+       "home": true,
+       "teamScore": 4,
+       "oppScore": 1,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-11",
+       "opponent": "Utah Mammoth",
+       "home": true,
+       "teamScore": 5,
+       "oppScore": 3,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-13",
+       "opponent": "Nashville Predators",
+       "home": true,
+       "teamScore": 2,
+       "oppScore": 3,
+       "result": "L",
+       "ot": "SO",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-17",
+       "opponent": "Dallas Stars",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "Dallas Stars",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "SO",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-11-28",
+       "opponent": "Montreal Canadiens",
+       "home": true,
+       "teamScore": 6,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-03",
+       "opponent": "Utah Mammoth",
+       "home": true,
+       "teamScore": 6,
+       "oppScore": 1,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-05",
+       "opponent": "Winnipeg Jets",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 2,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-08",
+       "opponent": "Montreal Canadiens",
+       "home": false,
+       "teamScore": 5,
+       "oppScore": 3,
+       "result": "W",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-16",
+       "opponent": "San Jose Sharks",
+       "home": true,
+       "teamScore": 3,
+       "oppScore": 4,
+       "result": "L",
+       "ot": "SO",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-18",
+       "opponent": "New York Islanders",
+       "home": true,
+       "teamScore": 2,
+       "oppScore": 3,
+       "result": "L",
+       "ot": "OT",
+       "link": "/stories/nhl-uniform-tracker-2026-27"
+      }
+     ]
+    },
     {
      "id": "white-road",
      "jerseyName": "White Road",
@@ -12162,176 +12484,6 @@
        "oppScore": 4,
        "result": "L",
        "ot": "OT",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      }
-     ]
-    },
-    {
-     "id": "gold-home",
-     "jerseyName": "Gold Home",
-     "edition": "Home Sweater",
-     "jerseyKey": "golden-knights-home",
-     "helmet": "",
-     "jersey": "Gold",
-     "pants": "",
-     "hexes": [
-      "#B4975A",
-      "#B4975A",
-      "#B4975A"
-     ],
-     "img": "/images/posts/nhl-daily-tracker/golden-knights-home.jpg",
-     "w": 10,
-     "l": 2,
-     "t": 0,
-     "otl": 4,
-     "games": [
-      {
-       "date": "2026-09-29",
-       "opponent": "Chicago Blackhawks",
-       "home": true,
-       "teamScore": 5,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-02",
-       "opponent": "Anaheim Ducks",
-       "home": true,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-08",
-       "opponent": "Toronto Maple Leafs",
-       "home": true,
-       "teamScore": 4,
-       "oppScore": 3,
-       "result": "W",
-       "ot": "SO",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-15",
-       "opponent": "Calgary Flames",
-       "home": true,
-       "teamScore": 6,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-17",
-       "opponent": "Pittsburgh Penguins",
-       "home": true,
-       "teamScore": 6,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-20",
-       "opponent": "Tampa Bay Lightning",
-       "home": true,
-       "teamScore": 2,
-       "oppScore": 6,
-       "result": "L",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-10-27",
-       "opponent": "Ottawa Senators",
-       "home": true,
-       "teamScore": 4,
-       "oppScore": 1,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-11",
-       "opponent": "Utah Mammoth",
-       "home": true,
-       "teamScore": 5,
-       "oppScore": 3,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-13",
-       "opponent": "Nashville Predators",
-       "home": true,
-       "teamScore": 2,
-       "oppScore": 3,
-       "result": "L",
-       "ot": "SO",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-17",
-       "opponent": "Dallas Stars",
-       "home": true,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "ot": "OT",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-19",
-       "opponent": "Dallas Stars",
-       "home": true,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "ot": "SO",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-11-28",
-       "opponent": "Montreal Canadiens",
-       "home": true,
-       "teamScore": 6,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-03",
-       "opponent": "Utah Mammoth",
-       "home": true,
-       "teamScore": 6,
-       "oppScore": 1,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-05",
-       "opponent": "Winnipeg Jets",
-       "home": true,
-       "teamScore": 3,
-       "oppScore": 2,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-08",
-       "opponent": "Montreal Canadiens",
-       "home": false,
-       "teamScore": 5,
-       "oppScore": 3,
-       "result": "W",
-       "link": "/stories/nhl-uniform-tracker-2026-27"
-      },
-      {
-       "date": "2026-12-16",
-       "opponent": "San Jose Sharks",
-       "home": true,
-       "teamScore": 3,
-       "oppScore": 4,
-       "result": "L",
-       "ot": "SO",
        "link": "/stories/nhl-uniform-tracker-2026-27"
       }
      ]
