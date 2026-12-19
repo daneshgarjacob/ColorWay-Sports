@@ -17,6 +17,8 @@ teams: ["carolina-panthers"]
 
 Carolina was the hardest team in the NFL to predict week to week, and now it is not. The Panthers spent years treating **black and Panther blue as co-primaries**, wearing both at home and announcing the choice a few days out, which made them the one club nobody could schedule around. On September 4 they [published the whole thing](https://www.panthers.com/news/carolina-panthers-release-the-2026-jersey-schedule-uniforms-alternates): every jersey, every week, all seventeen games.
 
+**Update, December 19:** The field changes too. Carolina will have **blue end zones** at Bank of America Stadium on Sunday against the Bengals, with CAROLINA in black letters. The team [posted photos of the field](https://x.com/Panthers/status/2133608662660735325) on December 17 and said it is the first time the stadium has had them.
+
 **Update, December 18:** Carolina posted its "Game Threads" graphic for Sunday against the Bengals: the **silver helmet, black jersey, silver pants and black socks**, the same combination the team named for Week 11 against Baltimore. Cincinnati is in the orange helmet, white jersey and white pants. Kickoff is Sunday, December 20, at 1:00 p.m. ET on FOX.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
