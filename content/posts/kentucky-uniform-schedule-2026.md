@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Kentucky is wearing this week? This is the full Kentucky 2026 uniform schedule, game by game, in Will Stein's first season at Kroger Field. The short version: blue jersey at home, white jersey on the road, and the main week-to-week variable is which helmet sits on top. We update this page as each combination is confirmed.
 
-**Update, November 28:** Kentucky wore the color rush **blue helmet, blue jersey and blue pants** against Louisville, confirmed from ESPN's game highlights, and won **24-21** on a 50-yard field goal on the final play. Louisville wore all red. The regular season is complete; Kentucky's bowl game is still to be set.
+**Update, November 28:** Kentucky wore the color rush **blue helmet, blue jersey and blue pants** against Louisville, confirmed from ESPN's game highlights, and won **24-21** on a 50-yard field goal on the final play. Louisville wore all red. The regular season is complete. Kentucky's bowl game is the **Music City Bowl** against **Penn State** on Wednesday, December 30, 3 p.m. ET on ESPN, at Nissan Stadium in Nashville. Kentucky is the home team in ESPN's listing: **blue jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Kentucky wore a **blue helmet, white jersey and blue pants** at Missouri, confirmed from the game broadcast, and lost **28-14**.
 
@@ -99,7 +99,7 @@ Read more: [Kentucky vs. Louisville color rush uniforms for the 2026 Governor's 
 
 **What jersey is Kentucky wearing this week?**
 
-Kentucky wore the color rush set against Louisville on Saturday, November 28, a blue helmet, blue jersey and blue pants, confirmed from ESPN's game highlights, and won 24-21 on a 50-yard field goal on the final play. Louisville wore all red. That was the regular season finale, so Kentucky's next game is a bowl game that has not been set yet. The Wildcats wore blue at home and white on the road in 2026, and the grid above lists every game.
+Kentucky wore the color rush set against Louisville on Saturday, November 28, a blue helmet, blue jersey and blue pants, confirmed from ESPN's game highlights, and won 24-21 on a 50-yard field goal on the final play. Louisville wore all red. That was the regular season finale, so Kentucky's next game is the Music City Bowl against Penn State on Wednesday, December 30. The Wildcats wore blue at home and white on the road in 2026, and the grid above lists every game.
 
 **What are Kentucky's uniforms for 2026?**
 

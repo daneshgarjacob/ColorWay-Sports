@@ -19,6 +19,8 @@ teams: ["minnesota-vikings"]
 
 Most teams let their uniform news trickle out one week at a time. The Vikings did not. Minnesota published its [2026 home game themes](https://www.vikings.com/news/2026-game-themes-us-bank-stadium) on vikings.com on July 28 with a jersey and pants combination attached to every single home date, which means the U.S. Bank Stadium half of this schedule is confirmed rather than projected. Three of the nine are genuine uniform changes: the **Classic** throwback opens the season against Green Bay on the 25th anniversary of 9/11, the brand-new **Rivalries** jersey debuts against Detroit on Sunday Night Football in Week 15, and the **Winter Warrior** whiteout returns against Washington in Week 16. Add the all-purple combo the team listed for the Colts game ("Purple/Purple" in the team's table; on the day, Minnesota wore white pants instead) and the purple-over-white primary for the rest, and here is the full Vikings 2026 uniform schedule, week by week.
 
+**Update, December 13:** the Vikings posted a "Rivalries, MIN vs. DET, Week 15" graphic with the words ["Rocking the Rivalries a week from tonight."](https://x.com/Vikings/status/2132284436230127762) That confirms the new **Rivalries** uniform for its first game, against the Detroit Lions on Sunday Night Football, Sunday, December 20, at 8:20 p.m. ET on NBC. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+
 **Update, December 11: what the Vikings wore in Week 14.** Minnesota beat the **New England Patriots 10-9** on Thursday Night Football in **the purple helmet, white jersey and purple pants**, as ESPN's game photos show. The white jersey was our projection, since the team's July list covers only home games, and the purple pants had not been announced. The Patriots wore the red Pat Patriot throwback, the white helmet, red jersey and white pants. Next up is Week 15 against Detroit at home on Sunday Night Football, December 20, at 8:20 p.m. ET on NBC, the game the team listed for the new Rivalries uniform. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 Want them graded instead? Here is [every Minnesota Vikings jersey ranked](/stories/vikings-jerseys-2026-ranked), worst to best.
@@ -217,10 +219,10 @@ The home half is. The Vikings confirmed the jersey for all nine home games when 
 
 ## More NFL Coverage
 
-- [NFL Uniform Tracker 2026](/stories/nfl-uniform-tracker-2026) — what all 32 teams wear, game by game
-- [What Is the NFL Rivalries Uniform Program?](/stories/what-is-the-nfl-rivalries-uniform-program) — how the division-rival jerseys came to exist
-- [Green Bay Packers 2026 Uniform Schedule](/stories/packers-uniform-schedule-2026) — the Week 1 and Week 10 opponent
-- [Buffalo Bills 2026 Uniform Schedule](/stories/bills-uniform-schedule-2026) — the Week 9 opponent, also fully confirmed
-- [NFL Uniform Release Dates 2026](/stories/nfl-uniform-release-dates-2026) — every team's new-look reveal, tracked
+- [NFL Uniform Tracker 2026](/stories/nfl-uniform-tracker-2026): what all 32 teams wear, game by game
+- [What Is the NFL Rivalries Uniform Program?](/stories/what-is-the-nfl-rivalries-uniform-program): how the division-rival jerseys came to exist
+- [Green Bay Packers 2026 Uniform Schedule](/stories/packers-uniform-schedule-2026): the Week 1 and Week 10 opponent
+- [Buffalo Bills 2026 Uniform Schedule](/stories/bills-uniform-schedule-2026): the Week 9 opponent, also fully confirmed
+- [NFL Uniform Release Dates 2026](/stories/nfl-uniform-release-dates-2026): every team's new-look reveal, tracked
 
 *Home uniform assignments and game themes confirmed by the Minnesota Vikings; road-jersey projections follow the standard home-and-away rotation. Schedule via team and league sources. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Minnesota Vikings or the National Football League. Uniform images via the Minnesota Vikings.*

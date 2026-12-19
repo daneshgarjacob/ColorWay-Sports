@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 USC opened in Week 0, which put the Trojans on the field before almost everybody, and through ten games the Trojans are 7-3. This is the full USC 2026 uniform schedule: the cardinal home set, the white road set, gold pants with both, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, November 28:** USC wore the **cardinal helmet, cardinal jersey and gold pants** at UCLA, as posted, and won the Victory Bell **45-10**. UCLA wore the gold helmet, blue jersey and gold pants. The regular season is complete at 9-3; USC's bowl game is still to be set.
+**Update, November 28:** USC wore the **cardinal helmet, cardinal jersey and gold pants** at UCLA, as posted, and won the Victory Bell **45-10**. UCLA wore the gold helmet, blue jersey and gold pants. The regular season is complete at 9-3. USC's bowl game is the **Las Vegas Bowl** against **Ole Miss** on Thursday, December 31, 3:45 p.m. ET on ESPN, at Allegiant Stadium in Las Vegas. USC is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** USC wore a **cardinal helmet, cardinal jersey and gold pants** against Maryland at the Coliseum, confirmed from the game broadcast, and won **35-21**. Maryland wore its all-white Script Shift set. **Update, November 28:** USC is in the **cardinal helmet, cardinal jersey and gold pants** at UCLA, confirmed from the team's pregame posts.
 
@@ -87,7 +87,7 @@ Cardinal at home, white on the road, gold pants always. USC has one of the three
 
 **What jersey is USC wearing this week?**
 
-USC wore the cardinal helmet, cardinal jersey and gold pants at UCLA on Saturday, November 28, as it posted before the game, and won 45-10. UCLA wore the gold helmet, blue jersey and gold pants, with both teams in color as they have been allowed since 2008. That was the regular season finale, so USC's next game is a bowl game that has not been set yet.
+USC wore the cardinal helmet, cardinal jersey and gold pants at UCLA on Saturday, November 28, as it posted before the game, and won 45-10. UCLA wore the gold helmet, blue jersey and gold pants, with both teams in color as they have been allowed since 2008. That was the regular season finale, so USC's next game is the Las Vegas Bowl against Ole Miss on Thursday, December 31.
 
 **What are USC's uniforms for 2026?**
 

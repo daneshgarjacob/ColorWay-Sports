@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Wisconsin opened 2026 in a uniform the program had never worn before, and then went straight back to one of the most settled wardrobes in the Big Ten. This is the full Wisconsin 2026 uniform schedule: the red home set, the white road set, the white Motion W helmet that goes with both, the all-red Lambeau Field alternate that already came and went, the Red Out with the red helmet for Homecoming against Michigan State, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, November 28:** Wisconsin wore the **white helmet, red jersey and red pants** against Minnesota on Black Friday night, confirmed from Wisconsin's game photos, and won **28-5** to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. The regular season is complete at 8-4; Wisconsin's bowl game is still to be set.
+**Update, November 28:** Wisconsin wore the **white helmet, red jersey and red pants** against Minnesota on Black Friday night, confirmed from Wisconsin's game photos, and won **28-5** to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. The regular season is complete at 8-4. Wisconsin's bowl game is the **Citrus Bowl** against **Oklahoma** on Saturday, January 2, noon ET on ABC, at Camping World Stadium in Orlando, Fla. Wisconsin is the home team in ESPN's listing: **red jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Wisconsin wore **all white, white helmet, white jersey and white pants**, at Purdue, confirmed from Purdue's game photos, and won **42-10**. Purdue wore a black helmet, black jersey and gold pants.
 
@@ -96,7 +96,7 @@ Wisconsin spent its first alternate on the opener, and it spent it well. An all-
 
 **What jersey is Wisconsin wearing this week?**
 
-Wisconsin wore the white helmet, red jersey and red pants against Minnesota on Friday, November 27, confirmed from Wisconsin's game photos, and won 28-5 to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. That was the regular season finale, so Wisconsin's next game is a bowl game that has not been set yet. The week-by-week grid above lists every game and what was worn.
+Wisconsin wore the white helmet, red jersey and red pants against Minnesota on Friday, November 27, confirmed from Wisconsin's game photos, and won 28-5 to take back Paul Bunyan's Axe. Minnesota wore the chrome gold helmet, white jersey and white pants. That was the regular season finale, so Wisconsin's next game is the Citrus Bowl against Oklahoma on Saturday, January 2. The week-by-week grid above lists every game and what was worn.
 
 **What did Wisconsin wear against Notre Dame at Lambeau Field?**
 

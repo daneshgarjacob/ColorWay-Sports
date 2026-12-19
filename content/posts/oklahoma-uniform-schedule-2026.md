@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Oklahoma is one of the few blue-blood programs that still keeps an alternate or two in the closet, which makes the Sooners a little harder to predict than Texas or Michigan. This is the full Oklahoma 2026 uniform schedule: the crimson home set, the white road set, the two alternates that could surface on a given Saturday, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, November 28:** Oklahoma wore a **crimson helmet, white jersey and white pants** at Missouri, confirmed from ESPN's game highlights, and won **34-31**. Missouri wore all black. The regular season is complete; Oklahoma's bowl game is still to be set.
+**Update, November 28:** Oklahoma wore a **crimson helmet, white jersey and white pants** at Missouri, confirmed from ESPN's game highlights, and won **34-31**. Missouri wore all black. The regular season is complete. Oklahoma's bowl game is the **Citrus Bowl** against **Wisconsin** on Saturday, January 2, noon ET on ABC, at Camping World Stadium in Orlando, Fla. Oklahoma is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Oklahoma wore a **crimson helmet, crimson jersey with SOONERS across the chest and white pants** for Senior Day against Texas A&M in Norman, confirmed from the team's pregame tunnel video and the ESPN broadcast highlights, and won **28-7**. Texas A&M wore all white.
 
@@ -86,7 +86,7 @@ Crimson at home, white on the road, the same crimson helmet on both, and one or 
 
 **What jersey is Oklahoma wearing this week?**
 
-Oklahoma wore a crimson helmet, white jersey and white pants at Missouri on Saturday, November 28, confirmed from ESPN's game highlights, and won 34-31. Missouri wore all black. That was the regular season finale, so Oklahoma's next game is a bowl game that has not been set yet.
+Oklahoma wore a crimson helmet, white jersey and white pants at Missouri on Saturday, November 28, confirmed from ESPN's game highlights, and won 34-31. Missouri wore all black. That was the regular season finale, so Oklahoma's next game is the Citrus Bowl against Wisconsin on Saturday, January 2.
 
 **What are Oklahoma's uniforms for 2026?**
 

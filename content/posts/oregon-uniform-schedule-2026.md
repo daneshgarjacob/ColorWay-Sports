@@ -13,7 +13,7 @@ teams: ["oregon-ducks", "big-ten"]
 resurfaceOnUpdate: true
 ---
 
-**Update, November 28:** Oregon wore its posted Game 12 look against Washington, a **chrome helmet with apple green wings, apple green jersey with yellow numbers and apple green pants**, with a **plain silver facemask: no gold chain facemask appeared in the game**, from Oregon's own in-game photos. Washington won **33-27 in two overtimes**, wearing a gold helmet, white jersey and white pants. The loss kept Oregon out of the Big Ten Championship Game; its bowl or playoff destination is still to be set.
+**Update, November 28:** Oregon wore its posted Game 12 look against Washington, a **chrome helmet with apple green wings, apple green jersey with yellow numbers and apple green pants**, with a **plain silver facemask: no gold chain facemask appeared in the game**, from Oregon's own in-game photos. Washington won **33-27 in two overtimes**, wearing a gold helmet, white jersey and white pants. The loss kept Oregon out of the Big Ten Championship Game. Oregon's bowl game is the **Alamo Bowl** against **Houston** on Tuesday, December 29, 9 p.m. ET on ESPN, at the Alamodome in San Antonio. Oregon is the home team in ESPN's listing: **a color jersey, green or black (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 20:** Oregon wore its posted combo at Michigan State, a **yellow helmet with green wings, a white jersey and yellow pants**, confirmed from the team's game photos, and won **45-7**. Michigan State wore a black helmet, black jersey and black pants for Senior Day. [Every detail and the history](/stories/oregon-goldfinger-yellow-white-yellow-uniforms-michigan-state-2026).
 
@@ -110,7 +110,7 @@ Everywhere else in this series the question is which of two jerseys comes out. A
 
 **What jersey is Oregon wearing this week?**
 
-Oregon wore the chrome helmet with apple green wings, an apple green jersey with yellow numbers and apple green pants against Washington on Saturday, November 28, the Game 12 combination it posted on November 25, with a plain silver facemask. No gold chain facemask appeared in the game. Washington won 33-27 in two overtimes, and Oregon's next game is a bowl or playoff game that has not been set yet.
+Oregon wore the chrome helmet with apple green wings, an apple green jersey with yellow numbers and apple green pants against Washington on Saturday, November 28, the Game 12 combination it posted on November 25, with a plain silver facemask. No gold chain facemask appeared in the game. Washington won 33-27 in two overtimes, and Oregon's next game is the Alamo Bowl against Houston on Tuesday, December 29.
 
 **What are Oregon's uniforms for 2026?**
 

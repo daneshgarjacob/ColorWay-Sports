@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 LSU is the one program in college football that wears white at home on purpose, and it changes what everybody else wears in Tiger Stadium. This is the full LSU 2026 uniform schedule, week by week, plus the rule that makes it possible. We update this page as each combination is confirmed.
 
-**Update, November 28:** LSU wore the **gold helmet, white jersey and gold pants** at Arkansas, confirmed from ESPN's game highlights, and won **25-10** to take the Golden Boot. Arkansas wore cardinal head to toe. The regular season is complete at 7-5; LSU's bowl game is still to be set.
+**Update, November 28:** LSU wore the **gold helmet, white jersey and gold pants** at Arkansas, confirmed from ESPN's game highlights, and won **25-10** to take the Golden Boot. Arkansas wore cardinal head to toe. The regular season is complete at 7-5. LSU's bowl game is the **Liberty Bowl** against **Iowa State** on Saturday, January 2, 7:30 p.m. ET on ABC, at Simmons Bank Liberty Stadium in Memphis, Tenn. LSU is the home team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** LSU wore the **gold helmet, white jersey and gold pants** at Tennessee, confirmed from the game broadcast, and lost **27-13**.
 
@@ -86,7 +86,7 @@ Want every big game in one place? Our [college football Week 3 uniform guide](/s
 
 **What jersey is LSU wearing this week?**
 
-LSU wore the gold helmet, white jersey and gold pants at Arkansas on Saturday, November 28, confirmed from ESPN's game highlights, and won 25-10. Arkansas wore a cardinal helmet, cardinal jersey and cardinal pants. That was the regular season finale, so LSU's next game is a bowl game that has not been set yet. LSU wore white at home and on most road trips in 2026, and the grid above lists every game.
+LSU wore the gold helmet, white jersey and gold pants at Arkansas on Saturday, November 28, confirmed from ESPN's game highlights, and won 25-10. Arkansas wore a cardinal helmet, cardinal jersey and cardinal pants. That was the regular season finale, so LSU's next game is the Liberty Bowl against Iowa State on Saturday, January 2. LSU wore white at home and on most road trips in 2026, and the grid above lists every game.
 
 **What are LSU's uniforms for 2026?**
 

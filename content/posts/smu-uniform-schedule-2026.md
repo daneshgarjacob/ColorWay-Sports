@@ -13,6 +13,8 @@ teams: ["smu-mustangs", "acc"]
 resurfaceOnUpdate: true
 ---
 
+**Update, December 18:** SMU plays **UCLA** in the **Sun Bowl** on Thursday, December 31, at 2 p.m. ET on CBS, at Sun Bowl Stadium in El Paso, Texas. UCLA is the designated home team in ESPN's listing and SMU the visitor. Expected: **white jersey**. SMU wore a white jersey in all five road games this season, all white (white helmet, white jersey, white pants) in its last two, at Notre Dame on November 21 and at Stanford on November 28. UCLA is expected in its gold helmet, blue jersey and gold pants, worn in six of its seven home games. Neither team has posted its bowl uniform. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
 **Update, November 21:** SMU wore **all white**, a white helmet, white jersey and white pants, at Notre Dame, confirmed from Notre Dame's game highlight clips, and lost **24-3**. Notre Dame wore a gold helmet, navy jersey and gold pants.
 
 **Update, Nov. 18:** SMU will wear a Visit Dallas sticker on the back of its helmets for its last two games, at Notre Dame on Nov. 21 and at Stanford on Nov. 28. It is the first helmet sponsor in school history. [Every detail](/stories/smu-helmet-sponsor-sticker-visit-dallas-2026).

@@ -16,7 +16,7 @@ teams: ["washington-commanders"]
 
 The Washington Commanders just released their full 2026 uniform schedule, and it comes with a real headline: the white jersey is now the primary. After appearing only three times as an alternate in 2025, the whites take over as the team's most-worn look, the burgundy jersey settles in as the nine-game heritage set, and the all-black "Hail Raiser" alternate makes two appearances, both at home. Here is every Commanders jersey and uniform for 2026, mapped week by week, plus the one wrinkle the schedule leaves open on purpose.
 
-**Update, December 18:** Washington posted its "Uniform Combo" graphic for Sunday against the Falcons, headed "The Hail Raisers": the **black helmet with the gold W and a burgundy and gold stripe, the black jersey with numbers outlined in gold, black pants, and socks striped in burgundy and gold**. Kickoff is Sunday, December 20, at 1:00 p.m. ET on FOX.
+**Update, December 18:** Washington posted its "Uniform Combo" graphic for Sunday against the Falcons, headed "The Hail Raisers": the **black helmet with the gold W logo and a burgundy and gold stripe, the black jersey with numbers outlined in gold, black pants, and socks striped in burgundy and gold**. Kickoff is Sunday, December 20, at 1:00 p.m. ET on FOX.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2133995712371098048"></a></blockquote>
@@ -170,9 +170,9 @@ It happens only once in 2026. White is Washington's new primary but it is mostly
 
 ## More NFL Coverage
 
-- [Washington Commanders New Uniforms 2026](/stories/commanders-new-uniforms-2026) — the full reveal, closet, and Hail Raiser breakdown
-- [Los Angeles Rams New Uniforms 2026 Review](/stories/rams-new-uniforms-2026-review) — the NFC rival's redesign, graded
-- [NFL Uniform Release Dates 2026](/stories/nfl-uniform-release-dates-2026) — every team's new-look reveal, tracked
-- [Atlanta Falcons New Uniforms 2026](/stories/falcons-new-uniforms-2026) — another 2026 NFL rebrand, reviewed
+- [Washington Commanders New Uniforms 2026](/stories/commanders-new-uniforms-2026): the full reveal, closet, and Hail Raiser breakdown
+- [Los Angeles Rams New Uniforms 2026 Review](/stories/rams-new-uniforms-2026-review): the NFC rival's redesign, graded
+- [NFL Uniform Release Dates 2026](/stories/nfl-uniform-release-dates-2026): every team's new-look reveal, tracked
+- [Atlanta Falcons New Uniforms 2026](/stories/falcons-new-uniforms-2026): another 2026 NFL rebrand, reviewed
 
 *Uniform schedule compiled from team and league sources. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Washington Commanders or the National Football League. Cover graphic via the Washington Commanders.*

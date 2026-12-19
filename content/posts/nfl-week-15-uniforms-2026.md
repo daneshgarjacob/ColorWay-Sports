@@ -100,14 +100,14 @@ Red, royal blue and white against navy, orange and white in a December night gam
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The lineup for our new looks," July 16, via <a href="https://x.com/Commanders" target="_blank" rel="noopener">@Commanders</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** Washington released its full 2026 uniform schedule, and the **Hail Raiser** black alternate has two home dates on it: the Bengals in Week 11 and this game, now **confirmed**: the team posted "Back in black this weekend" on December 16 with video of the uniform. It is the **black helmet with the spear-W alternate logo, a black jersey with burgundy numbers outlined in gold and black pants with burgundy and gold striping**. The Commanders debuted it against Cincinnati on Monday Night Football on November 23 and won 22-20.
+**Sunday, 1:00 p.m. ET, FOX.** Washington released its full 2026 uniform schedule, and the **Hail Raiser** black alternate has two home dates on it: the Bengals in Week 11 and this game, now **confirmed**: the team posted "Back in black this weekend" on December 16 with video of the uniform. It is the **black helmet with the gold W logo and a burgundy and gold stripe, a black jersey with burgundy numbers outlined in gold and black pants with burgundy and gold striping**. The Commanders debuted it against Cincinnati on Monday Night Football on November 23 and won 22-20.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2133226641253912583"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Back in black this weekend," December 16, via @Commanders</p>
 
-On December 18 the team posted its [Week 15 "Uniform Combo" graphic](https://x.com/Commanders/status/2133995712371098048), headed "The Hail Raisers": the black helmet with the gold W, the black jersey, black pants, and socks striped in burgundy and gold.
+On December 18 the team posted its [Week 15 "Uniform Combo" graphic](https://x.com/Commanders/status/2133995712371098048), headed "The Hail Raisers": the black helmet with the gold W logo and a burgundy and gold stripe, the black jersey, black pants, and socks striped in burgundy and gold.
 
 Atlanta is **scheduled** in **white**: the Falcons published the jersey for all 17 games on September 10, and this trip is one of their six white road dates. The helmet and pants come with the team's game-week post.
 
@@ -320,7 +320,7 @@ It debuts in Week 15 against the Detroit Lions on Sunday Night Football, Sunday,
 
 **Are the Commanders wearing the Hail Raiser against the Falcons?**
 
-Yes. The team confirmed it on December 16 with a post that reads "Back in black this weekend." The all-black Hail Raiser, a black helmet with the spear-W logo, black jersey and black pants, has two home dates in 2026: the Bengals in Week 11, a 22-20 win, and the Falcons on Sunday, December 20.
+Yes. The team confirmed it on December 16 with a post that reads "Back in black this weekend." The all-black Hail Raiser, a black helmet with the gold W logo and a burgundy and gold stripe, black jersey and black pants, has two home dates in 2026: the Bengals in Week 11, a 22-20 win, and the Falcons on Sunday, December 20.
 
 **What are the Buccaneers wearing against the Saints?**
 

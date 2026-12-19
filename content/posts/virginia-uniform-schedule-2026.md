@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Virginia has three jersey colors, two helmets and a staff that treats every Saturday as a fresh decision. This is the full Virginia 2026 uniform schedule: the orange home set, the all navy look, the white road jersey, the helmet rotation, and a week by week outlook for all twelve games, including a Duke's Mayo Classic trip to Charlotte in a combination straight out of the 1980s. We update this page as each uniform is confirmed.
 
-**Update, November 28:** Virginia wore a **navy helmet, white jersey and navy pants** at Virginia Tech, confirmed from the CW broadcast highlights, and won the Commonwealth Clash **37-13**. Virginia Tech wore a maroon helmet, maroon jersey and maroon pants. The regular season is complete at 7-5; Virginia's bowl game is still to be set.
+**Update, November 28:** Virginia wore a **navy helmet, white jersey and navy pants** at Virginia Tech, confirmed from the CW broadcast highlights, and won the Commonwealth Clash **37-13**. Virginia Tech wore a maroon helmet, maroon jersey and maroon pants. The regular season is complete at 7-5. Virginia's bowl game is the **Pinstripe Bowl** against **Northwestern** on Saturday, December 26, noon ET on ABC, at Yankee Stadium in the Bronx, N.Y. Virginia is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Virginia wore its posted "Rivalry threads" against North Carolina, a **navy helmet with the V-sabre logo and a navy jersey with white numbers outlined in orange**, with **white pants**, confirmed from the game broadcast, and won **41-24**. North Carolina wore a Carolina blue helmet, white jersey and Carolina blue pants.
 
@@ -114,7 +114,7 @@ Virginia wore six different combinations in its first six games: orange over ora
 
 **What jersey is Virginia wearing this week?**
 
-Virginia wore a navy helmet, white jersey and navy pants at Virginia Tech on Saturday, November 28, confirmed from the CW broadcast highlights, and won 37-13. Virginia Tech wore maroon head to toe. That was the regular season finale, so Virginia's next game is a bowl game that has not been set yet.
+Virginia wore a navy helmet, white jersey and navy pants at Virginia Tech on Saturday, November 28, confirmed from the CW broadcast highlights, and won 37-13. Virginia Tech wore maroon head to toe. That was the regular season finale, so Virginia's next game is the Pinstripe Bowl against Northwestern on Saturday, December 26.
 
 **What are Virginia's football uniforms for 2026?**
 

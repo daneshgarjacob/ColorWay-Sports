@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 North Carolina opens the 2026 season in Dublin, and it is the first game of the entire college football season. This is the full North Carolina 2026 uniform schedule: the opener combination, the Carolina blue and white sets, the 100th season of Kenan Stadium, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, November 28:** North Carolina wore **Carolina blue head to toe**, helmet, jersey and pants, against NC State on Senior Day, confirmed from ESPN's game highlights, and won **35-6**. NC State wore a red helmet, white jersey and red pants. The regular season is complete, and North Carolina finishes 6-6, bowl eligible, with any bowl still to be decided.
+**Update, November 28:** North Carolina wore **Carolina blue head to toe**, helmet, jersey and pants, against NC State on Senior Day, confirmed from ESPN's game highlights, and won **35-6**. NC State wore a red helmet, white jersey and red pants. The regular season is complete, and North Carolina finishes 6-6. North Carolina's bowl game is the **Duke's Mayo Bowl** against **Illinois** on Saturday, December 26, 3:30 p.m. ET on ABC, at Bank of America Stadium in Charlotte, N.C. North Carolina is the home team in ESPN's listing: **Carolina blue jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** North Carolina wore a **Carolina blue helmet, white jersey and Carolina blue pants** at Virginia, confirmed from the game broadcast, and lost **41-24**. Virginia wore a navy helmet, navy jersey and white pants.
 

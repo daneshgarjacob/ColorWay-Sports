@@ -15,6 +15,8 @@ teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-stat
 
 This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
 
+**Update, Friday, December 18:** UConn beat Florida Atlantic 42-17 in the Boca Raton Bowl in a white helmet, red jersey and white pants, and Alabama beat Cincinnati 37-27 in the Gasparilla Bowl in the crimson helmet, crimson jersey and white pants. That night BYU beat Indiana 31-21 in the playoff first round in the white helmet, royal jersey and white pants it posted, and now plays Georgia in the Peach Bowl. What every team wore is below, checked against ESPN's game highlights.
+
 **Update, Wednesday, December 16:** four bowls are in the books. Prairie View A&M beat South Carolina State 51-34 in the Celebration Bowl on Saturday. On Tuesday, Tulsa beat Kennesaw State 29-23 in the Salute to Veterans Bowl, in its gold helmet, royal blue jersey and gold pants, and North Texas beat Buffalo 44-35 in the Frisco Football Classic in the white helmet, green jersey and white pants it posted that morning. On Wednesday night, Fresno State beat South Alabama 38-7 in the San Juan Bowl, in the white helmet, red jersey and white pants it posted that day. Next is the playoff first round on Friday and Saturday. Most schools post their bowl uniform in the last few days before kickoff, the way they did for [conference championship week](/stories/college-football-conference-championship-uniforms-2026).
 
 Every look carries one of three labels:
@@ -30,7 +32,7 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 - **When does bowl season start?** Saturday, December 12, with the Cricket Celebration Bowl, Prairie View A&M vs. South Carolina State, at noon on ABC in Atlanta.
 - **How many bowl games are there in 2026-27?** 37 bowl games, plus 11 College Football Playoff games. The newest is the TransPerfect San Juan Bowl, Fresno State vs. South Alabama, on Wednesday, December 16.
 - **When is the College Football Playoff first round?** Friday, December 18 (Indiana at BYU, 8 p.m. on ESPN) and Saturday, December 19 (Iowa at Tennessee at noon on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
-- **Has any team announced its bowl uniform?** Yes, among them Florida Atlantic, Boise State, Texas Tech and Utah, each embedded with its game below and marked Confirmed. We check every bowl team's posts each day and update this page.
+- **Has any team announced its bowl uniform?** Yes, among them Florida Atlantic, Boise State, Tennessee, Texas Tech and Utah, each embedded with its game below and marked Confirmed. We check every bowl team's posts each day and update this page.
 - **When is the last game?** The national championship, Monday, January 25, 2027, at 7:30 p.m. at Allegiant Stadium in Las Vegas.
 
 ## Every Bowl Game At A Glance
@@ -39,16 +41,16 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0d1322; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Date</th><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Matchup</th><th style="padding: 10px 12px; text-align: left;">Time (ET), TV</th><th style="padding: 10px 12px; text-align: left;">Uniforms</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Prairie View A&M 51, South Carolina State 34</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 12</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/celebration-bowl-2026">Celebration Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Prairie View A&M vs. South Carolina State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Prairie View A&M 51, South Carolina State 34. Worn: Prairie View A&M gray, South Carolina State navy</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/salute-to-veterans-bowl-2026">Salute to Veterans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Kennesaw State vs. Tulsa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Tulsa 29, Kennesaw State 23. Worn: Tulsa royal blue, Kennesaw State white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-football-classic-2026">Frisco Football Classic</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">North Texas vs. Buffalo</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: North Texas 44, Buffalo 35. Worn: North Texas green, Buffalo white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 16</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/san-juan-bowl-2026">San Juan Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">South Alabama vs. Fresno State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., CBS Sports Network</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Fresno State 38, South Alabama 7. Worn: South Alabama white, Fresno State red</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/boca-raton-bowl-2026">Boca Raton Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn vs. Florida Atlantic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPNU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn: not posted yet. Florida Atlantic: navy helmet, white jersey, navy pants (confirmed)</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/gasparilla-bowl-2026">Gasparilla Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cincinnati vs. Alabama</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/boca-raton-bowl-2026">Boca Raton Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UConn vs. Florida Atlantic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPNU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: UConn 42, Florida Atlantic 17. Worn: UConn red, Florida Atlantic white</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/gasparilla-bowl-2026">Gasparilla Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Cincinnati vs. Alabama</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Alabama 37, Cincinnati 27. Worn: Alabama crimson, Cincinnati white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Dec. 18</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-1-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 9 Indiana at No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: BYU 31, Indiana 21. Worn: BYU royal, Indiana white</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-2-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-3-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Boise State confirmed: white jersey</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-4-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Texas Tech confirmed: red helmet, white jersey, red pants</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-2-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 11 Iowa at No. 6 Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Tennessee confirmed: white helmet, orange jersey, white pants</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-3-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 12 Boise State at No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Boise State confirmed: blue helmet, white jersey, blue pants. Texas: helmet and jersey shown December 14, pants expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 19</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-first-round-game-4-2026">CFP First Round</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 10 Texas Tech at No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Texas Tech confirmed: red helmet, white jersey, red pants. Miami: orange jersey expected</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 21</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/myrtle-beach-bowl-2026">Myrtle Beach Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">App State vs. Middle Tennessee</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">11 a.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Dec. 21</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/famous-idaho-potato-bowl-2026">Famous Idaho Potato Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Western Michigan vs. Texas State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/puerto-rico-bowl-2026">Puerto Rico Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Delaware vs. Miami (Ohio)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">1:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
@@ -101,11 +103,11 @@ Bowl season opens with the Celebration Bowl, then four bowls in the middle of th
 
 The HBCU national championship game, the MEAC champion against the SWAC champion, and the first game of bowl season.
 
-**Final: Prairie View A&M 51, South Carolina State 34.** We have not confirmed what either team wore yet.
+**Final: Prairie View A&M 51, South Carolina State 34.**
 
-**Prairie View A&M: white jersey (Expected).** Not posted yet. Prairie View A&M is the visiting team in ESPN's listing.
+**Prairie View A&M: purple helmet, gray jersey, gray pants (Worn).** Confirmed from ESPN's game highlights: the purple helmet, the gray jersey with PANTHERS across the chest, and gray pants. Prairie View A&M was the visiting team in ESPN's listing.
 
-**South Carolina State: not posted yet.** South Carolina State is the home team in ESPN's listing, so it gets first choice of jersey color.
+**South Carolina State: white helmet, navy jersey, navy pants (Worn).** Confirmed from ESPN's game highlights: the white helmet, the navy jersey with BULLDOGS on the chest and white numbers, and navy pants. South Carolina State was the home team in ESPN's listing.
 
 Game page: [Celebration Bowl](/bowl-games/celebration-bowl-2026).
 
@@ -164,9 +166,11 @@ Game page: [San Juan Bowl](/bowl-games/san-juan-bowl-2026).
 
 *CURE Auto Insurance Boca Raton Bowl. Friday, December 18, 11 a.m. ET on ESPNU, Flagler Credit Union Stadium, Boca Raton, Fla.*
 
-**UConn: not posted yet.** UConn is the visiting team in ESPN's listing. Florida Atlantic, the home team, is wearing white, so the white jersey we had expected for UConn is no longer our call; we will add its look when the team posts it. [UConn 2026 uniform schedule](/stories/uconn-uniform-schedule-2026).
+**Final: UConn 42, Florida Atlantic 17.**
 
-**Florida Atlantic: navy helmet, white jersey, navy pants (Confirmed).** Florida Atlantic posted its "Bowl game look" on December 16 with blue, white and blue circles in the caption. The photos show the navy helmet with a red and white center stripe and the red Owl logo, the white jersey with navy numbers and navy and red shoulder stripes, and navy pants with a red and white side stripe. Florida Atlantic is the home team in ESPN's listing and the game is in its own stadium.
+**UConn: white helmet, red jersey, white pants (Worn).** Confirmed from ESPN's game highlights: the white helmet, the red jersey with white numbers and white pants. UConn was the visiting team in ESPN's listing, and with Florida Atlantic in white, it wore color. [UConn 2026 uniform schedule](/stories/uconn-uniform-schedule-2026).
+
+**Florida Atlantic: navy helmet, white jersey, navy pants (Worn).** Worn as posted, confirmed from ESPN's game highlights. Florida Atlantic posted its "Bowl game look" on December 16 with blue, white and blue circles in the caption. The photos show the navy helmet with a red and white center stripe and the red Owl logo, the white jersey with navy numbers and navy and red shoulder stripes, and navy pants with a red and white side stripe. Florida Atlantic is the home team in ESPN's listing and the game is in its own stadium.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/FAUFootball/status/2133357630102077703"></a></blockquote>
@@ -179,9 +183,11 @@ Game page: [Boca Raton Bowl](/bowl-games/boca-raton-bowl-2026).
 
 *Union Home Mortgage Gasparilla Bowl. Friday, December 18, 2:30 p.m. ET on ESPN, Raymond James Stadium, Tampa, Fla.*
 
-**Cincinnati: white jersey (Expected).** Not posted yet. Cincinnati is the visiting team in ESPN's listing. [Cincinnati 2026 uniform schedule](/stories/cincinnati-uniform-schedule-2026).
+**Final: Alabama 37, Cincinnati 27.**
 
-**Alabama: crimson jersey (Expected).** Not posted yet. Alabama is the home team in ESPN's listing, and crimson is its home jersey this season. [Alabama 2026 uniform schedule](/stories/alabama-uniform-schedule-2026).
+**Cincinnati: black helmet, white jersey, black pants (Worn).** Confirmed from ESPN's game highlights: the black helmet, the white jersey with black numbers and black pants. Cincinnati was the visiting team in ESPN's listing. [Cincinnati 2026 uniform schedule](/stories/cincinnati-uniform-schedule-2026).
+
+**Alabama: crimson helmet, crimson jersey, white pants (Worn).** Confirmed from ESPN's game highlights. Alabama was the home team in ESPN's listing, and crimson was its home jersey all season. [Alabama 2026 uniform schedule](/stories/alabama-uniform-schedule-2026).
 
 Game page: [Gasparilla Bowl](/bowl-games/gasparilla-bowl-2026).
 
@@ -205,7 +211,12 @@ Game page: [CFP First Round, Game 1](/bowl-games/cfp-first-round-game-1-2026).
 
 **Iowa: black helmet, white jersey, gold pants (white jersey shown, pants expected).** On December 15 Iowa posted the first round patch on its white jersey and a CFP decal on its black helmet. It has not shown the pants. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
-**Tennessee: white helmet, orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Tennessee is the home team and gets first choice of jersey color. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
+**Tennessee: white helmet, orange jersey, white pants (Confirmed).** Tennessee posted its "round one threads" on December 17: the white helmet, the orange jersey with the first round patch on the chest, and white pants. It is 4-1 in that set this season, all at Neyland Stadium. As the higher seed, Tennessee is the home team. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vol_Football/status/2133626918721515596"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Tennessee's "round one threads" for Iowa: white helmet, orange jersey and white pants, posted December 17, via <a href="https://x.com/Vol_Football" target="_blank" rel="noopener">@Vol_Football</a></p>
 
 Game page: [CFP First Round, Game 2](/bowl-games/cfp-first-round-game-2-2026).
 
@@ -220,7 +231,12 @@ Game page: [CFP First Round, Game 2](/bowl-games/cfp-first-round-game-2-2026).
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Boise State's uniform for the playoff first round at Texas: blue helmet, white jersey, blue pants, posted December 15, via <a href="https://x.com/BroncoSportsFB" target="_blank" rel="noopener">@BroncoSportsFB</a></p>
 
-**Texas: white helmet, burnt orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Texas is the home team and gets first choice of jersey color. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
+**Texas: white helmet, burnt orange jersey, white pants (helmet and jersey shown December 14, pants expected).** On December 14 Texas posted photos of its white helmet with CFP decals and the first round patch on its burnt orange jerseys. The pants were not shown; Texas wore white pants with burnt orange in all seven home games this season. As the higher seed, Texas is the home team and gets first choice of jersey color. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2132654397482037392"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Texas's CFP helmet decals and the first round patch on its burnt orange jerseys, posted December 14, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
 
 Game page: [CFP First Round, Game 3](/bowl-games/cfp-first-round-game-3-2026).
 
@@ -237,7 +253,7 @@ Game page: [CFP First Round, Game 3](/bowl-games/cfp-first-round-game-3-2026).
 
 The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026).
 
-**Miami: white helmet, orange jersey, white pants (Expected).** Not posted yet. As the higher seed, Miami is the home team and gets first choice of jersey color. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
+**Miami: white helmet, orange jersey, white pants (Expected).** Miami has not posted the uniform combination. On December 18 Miami athletics called for an Orange Out, in [a post quoted by @CanesFootball](https://x.com/CanesFootball/status/2133979442099753391): "Canes Fam, it's an Orange Out tomorrow! BRING THE ENERGY and WEAR ORANGE." That is a call for fans, and the team's game-week graphics show the orange jersey. As the higher seed, Miami is the home team and gets first choice of jersey color. [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
 
 Game page: [CFP First Round, Game 4](/bowl-games/cfp-first-round-game-4-2026).
 
@@ -440,7 +456,7 @@ Game page: [Holiday Bowl](/bowl-games/holiday-bowl-2026).
 
 **East Carolina: white jersey (Expected).** Not posted yet. East Carolina is the visiting team in ESPN's listing. [East Carolina 2026 uniform schedule](/stories/east-carolina-uniform-schedule-2026).
 
-**South Carolina: garnet jersey (Expected).** Not posted yet. South Carolina is the home team in ESPN's listing, and garnet is its home jersey this season. [South Carolina 2026 uniform schedule](/stories/south-carolina-uniform-schedule-2026).
+**South Carolina: black jersey (Expected).** Not posted yet. South Carolina is the home team in ESPN's listing, and it wore black in five of its seven home games this season (Towson, Kentucky, Tennessee, Texas A&M and Georgia) and garnet in two (Kent State and Mississippi State). [South Carolina 2026 uniform schedule](/stories/south-carolina-uniform-schedule-2026).
 
 Game page: [Birmingham Bowl](/bowl-games/birmingham-bowl-2026).
 
@@ -458,9 +474,9 @@ Game page: [Pop-Tarts Bowl](/bowl-games/pop-tarts-bowl-2026).
 
 *Valero Alamo Bowl. Tuesday, December 29, 9 p.m. ET on ESPN, Alamodome, San Antonio.*
 
-**Houston: not posted yet.** Houston is the visiting team in ESPN's listing. Oregon has worn green, white and black jerseys this season, so the split depends on Oregon's pick. [Houston 2026 uniform schedule](/stories/houston-uniform-schedule-2026).
+**Houston: white jersey (Expected).** Not posted yet. Houston is the visiting team in ESPN's listing, and it wore a white jersey in all six of its road games this season. [Houston 2026 uniform schedule](/stories/houston-uniform-schedule-2026).
 
-**Oregon: not posted yet.** Oregon is the home team in ESPN's listing, so it gets first choice of jersey color. [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
+**Oregon: a color jersey, green or black (Expected).** Not posted yet. Oregon is the home team in ESPN's listing, so it gets first choice of jersey color. It wore a color jersey in all seven home games this season: green against Boise State, Portland State and Washington, black against Nebraska, Northwestern and Michigan, and the dark green Origin of Speed set against UCLA. [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
 
 Game page: [Alamo Bowl](/bowl-games/alamo-bowl-2026).
 
@@ -510,9 +526,9 @@ Game page: [ReliaQuest Bowl](/bowl-games/reliaquest-bowl-2026).
 
 *Old El Paso Sun Bowl. Thursday, December 31, 2 p.m. ET on CBS, Sun Bowl Stadium, El Paso, Texas.*
 
-**SMU: white jersey (Expected).** Not posted yet. SMU is the visiting team in ESPN's listing. [SMU 2026 uniform schedule](/stories/smu-uniform-schedule-2026).
+**SMU: white jersey (Expected).** Not posted yet. SMU is the visiting team in ESPN's listing. It wore a white jersey in all five road games this season, all white in its last two, at Notre Dame on November 21 and at Stanford on November 28. [SMU 2026 uniform schedule](/stories/smu-uniform-schedule-2026).
 
-**UCLA: powder blue jersey (Expected).** Not posted yet. UCLA is the home team in ESPN's listing, and powder blue is its home jersey this season. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
+**UCLA: gold helmet, blue jersey, gold pants (Expected).** Not posted yet. UCLA is the home team in ESPN's listing, and it wore the gold helmet, blue jersey and gold pants in six of its seven home games at the Rose Bowl this season. The powder blue jersey was the 1954 tribute throwback, worn once, for Homecoming against Michigan State on October 24. [UCLA 2026 uniform schedule](/stories/ucla-uniform-schedule-2026).
 
 Game page: [Sun Bowl](/bowl-games/sun-bowl-2026).
 
@@ -522,7 +538,7 @@ Game page: [Sun Bowl](/bowl-games/sun-bowl-2026).
 
 **USC: white jersey (Expected).** Not posted yet. USC is the visiting team in ESPN's listing. [USC 2026 uniform schedule](/stories/usc-uniform-schedule-2026).
 
-**Ole Miss: not posted yet.** Ole Miss is the home team in ESPN's listing, so it gets first choice of jersey color. On December 17 the team posted a "Wear Powder" graphic asking fans to wear powder blue in Las Vegas, with a drawing of a powder blue helmet; it has not posted the uniform itself.
+**Ole Miss: a color jersey (Expected).** Not posted yet. Ole Miss is the home team in ESPN's listing, so it gets first choice of jersey color. In its seven home games in Oxford this season it wore red three times (Charlotte, Missouri and Mississippi State), powder blue twice (LSU and Auburn) and navy twice (Georgia and Wofford), and never white. On December 17 the team posted a "Wear Powder" graphic asking fans to wear powder blue in Las Vegas, with a drawing of a powder blue helmet; it has not posted the uniform itself.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OleMissFB/status/2133721431221383425"></a></blockquote>
@@ -539,7 +555,7 @@ Game page: [Las Vegas Bowl](/bowl-games/las-vegas-bowl-2026).
 
 **Baylor: white jersey (Expected).** Not posted yet. Baylor is the visiting team in ESPN's listing. [Baylor 2026 uniform schedule](/stories/baylor-uniform-schedule-2026).
 
-**Missouri: not posted yet.** Missouri is the home team in ESPN's listing, so it gets first choice of jersey color. [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026).
+**Missouri: black jersey (Expected).** Not posted yet. Missouri is the home team in ESPN's listing, and it wore black in six of its seven home games this season, every one but the opener against Arkansas-Pine Bluff, when it wore white. [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026).
 
 Game page: [Texas Bowl](/bowl-games/texas-bowl-2026).
 
@@ -611,9 +627,9 @@ Game page: [Arizona Bowl](/bowl-games/arizona-bowl-2027).
 
 *AutoZone Liberty Bowl. Saturday, January 2, 7:30 p.m. ET on ABC, Simmons Bank Liberty Stadium, Memphis, Tenn.*
 
-**Iowa State: cardinal jersey (Expected).** Not posted yet. Iowa State is the visiting team in ESPN's listing, but LSU wears white at home, which puts the visitor in color. [Iowa State 2026 uniform schedule](/stories/iowa-state-uniform-schedule-2026).
+**Iowa State: cardinal jersey (Expected).** Not posted yet. Iowa State is the visiting team in ESPN's listing, but LSU is expected in white, which puts the visitor in color. [Iowa State 2026 uniform schedule](/stories/iowa-state-uniform-schedule-2026).
 
-**LSU: white jersey (Expected).** Not posted yet. LSU is the home team in ESPN's listing, and it wears white at home. [LSU 2026 uniform schedule](/stories/lsu-uniform-schedule-2026).
+**LSU: white jersey (Expected).** Not posted yet. LSU is the home team in ESPN's listing. It wore white in five of its seven home games this season, all four SEC home games and Clemson, and purple against Louisiana Tech and McNeese. [LSU 2026 uniform schedule](/stories/lsu-uniform-schedule-2026).
 
 Game page: [Liberty Bowl](/bowl-games/liberty-bowl-2027).
 
@@ -647,7 +663,7 @@ Game page: [CFP National Championship](/bowl-games/cfp-national-championship-202
 
 **What uniforms are teams wearing in bowl games in 2026?**
 
-Florida Atlantic, Boise State, Texas Tech and Utah are among the schools that have posted theirs, each embedded with its game above and marked Confirmed. Most schools post a photo or video in the last few days before kickoff, and this page adds each one, with the post embedded, the day it goes up. Until then each team is listed with its expected jersey color.
+Florida Atlantic, Boise State, Tennessee, Texas Tech and Utah are among the schools that have posted theirs, each embedded with its game above and marked Confirmed. Most schools post a photo or video in the last few days before kickoff, and this page adds each one, with the post embedded, the day it goes up. Until then each team is listed with its expected jersey color.
 
 **When does the 2026-27 bowl season start?**
 
@@ -659,11 +675,11 @@ Saturday, December 12, 2026, with the Cricket Celebration Bowl between Prairie V
 
 **Who decides which team wears white in a bowl game?**
 
-Each bowl names a designated home team, and that team gets first choice of jersey color. ESPN's listing shows which team is home. The home team usually picks its color, but a team like LSU, which wears white at home, can put its opponent in color.
+Each bowl names a designated home team, and that team gets first choice of jersey color. ESPN's listing shows which team is home. The home team usually picks its color, but a team like LSU, which wore white in five of its seven home games this season, can put its opponent in color.
 
-**What will Alabama wear in the Gasparilla Bowl?**
+**What did Alabama wear in the Gasparilla Bowl?**
 
-Alabama is the home team in ESPN's listing for the Gasparilla Bowl against Cincinnati on Friday, December 18, so it is expected in crimson, its home jersey all season. Alabama has not posted its bowl uniform yet.
+Alabama wore the crimson helmet, crimson jersey and white pants in the Gasparilla Bowl on Friday, December 18, confirmed from ESPN's game highlights, and beat Cincinnati 37-27. Cincinnati wore a black helmet, white jersey and black pants.
 
 **What will Clemson and Oklahoma State wear in the Pop-Tarts Bowl?**
 
@@ -671,11 +687,11 @@ Neither has posted yet. Clemson is the home team in ESPN's listing and is expect
 
 **What will Oregon wear in the Alamo Bowl?**
 
-Oregon has not posted its uniform for the Alamo Bowl against Houston on Tuesday, December 29. Oregon has worn green, white and black jerseys this season, so there is no single home look to project. Its full season is on our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
+Oregon has not posted its uniform for the Alamo Bowl against Houston on Tuesday, December 29. Oregon is the home team in ESPN's listing and wore a color jersey in all seven home games this season, green in three, black in three and the dark green Origin of Speed set in one, so it is expected in green or black, with Houston in white. Its full season is on our [Oregon 2026 uniform schedule](/stories/oregon-uniform-schedule-2026).
 
 **What will LSU wear in the Liberty Bowl?**
 
-LSU is the home team in ESPN's listing for the Liberty Bowl against Iowa State on Saturday, January 2, and LSU wears white at home, so LSU is expected in white and Iowa State in cardinal. Neither has posted yet.
+LSU is the home team in ESPN's listing for the Liberty Bowl against Iowa State on Saturday, January 2, and LSU wore white in all four SEC home games and against Clemson this season (purple against Louisiana Tech and McNeese), so LSU is expected in white and Iowa State in cardinal. Neither has posted yet.
 
 **What bowl games are on New Year's Eve 2026?**
 

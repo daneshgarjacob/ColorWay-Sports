@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Arizona State does not have a home uniform and a road uniform so much as a closet. Gold, maroon, white and black helmets, pitchfork or Sparky on the side, three jersey colors and the Roses &amp; Devils throwback, which came out for homecoming against Oklahoma State on November 21. This is the full Arizona State 2026 uniform schedule: the combinations confirmed so far, including the gold Sparky helmet and white jersey the Sun Devils took to Wembley, and a week-by-week outlook for all twelve games. Arizona State announces each combination in game week, so we update this page as every one lands.
 
-**Update, November 28:** Arizona State wore its posted **gold helmet, white jersey and gold pants** at Arizona, confirmed from ESPN's game highlights, and lost the 100th Territorial Cup **42-21**. The regular season is complete, and Arizona State finishes 6-6, bowl eligible, with any bowl still to be decided.
+**Update, November 28:** Arizona State wore its posted **gold helmet, white jersey and gold pants** at Arizona, confirmed from ESPN's game highlights, and lost the 100th Territorial Cup **42-21**. The regular season is complete, and Arizona State finishes 6-6. Arizona State's bowl game is the **Independence Bowl** against **Washington** on Tuesday, December 22, 8:30 p.m. ET on ESPN, at Independence Stadium in Shreveport, La. Arizona State is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Arizona State wore the **Roses &amp; Devils throwback** for homecoming, the gold helmet with the full-body Sparky, maroon jersey with ARIZONA STATE in white block letters and gold pants, confirmed from the game broadcast, and lost **30-27 in overtime** to Oklahoma State, which wore all white.
 
@@ -113,7 +113,7 @@ Through the first three games, Arizona State wore the gold helmet every week and
 
 **What jersey is Arizona State wearing this week?**
 
-Arizona State wore the gold helmet, white jersey and gold pants at Arizona on Saturday, November 28, as it posted on November 26, confirmed from ESPN's game highlights, and lost 42-21. Arizona wore the white helmet, navy jersey and white pants. That was the regular season finale; Arizona State finishes 6-6, bowl eligible, with any bowl still to be decided.
+Arizona State wore the gold helmet, white jersey and gold pants at Arizona on Saturday, November 28, as it posted on November 26, confirmed from ESPN's game highlights, and lost 42-21. Arizona wore the white helmet, navy jersey and white pants. That was the regular season finale; Arizona State finishes 6-6 and plays Washington in the Independence Bowl on Tuesday, December 22.
 
 **What are Arizona State's uniforms for 2026?**
 

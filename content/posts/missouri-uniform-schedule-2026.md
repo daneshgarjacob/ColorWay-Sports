@@ -17,7 +17,7 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Missouri is wearing this week? This is the full Mizzou 2026 uniform schedule, game by game, and it comes with the date every Tigers fan is asking about: **the Memorial Stadium 100th anniversary throwback uniform debuted Saturday, September 19, against Troy at Faurot Field**.
 
-**Update, November 28:** Missouri wore **all black**, the black helmet with the gold M, black jersey and black pants, against Oklahoma on Senior Day, confirmed from the team's pregame posts and ESPN's game highlights, and lost **34-31**. Oklahoma wore a crimson helmet, white jersey and white pants. The regular season is complete at 7-5; Missouri's bowl game is still to be set.
+**Update, November 28:** Missouri wore **all black**, the black helmet with the gold M, black jersey and black pants, against Oklahoma on Senior Day, confirmed from the team's pregame posts and ESPN's game highlights, and lost **34-31**. Oklahoma wore a crimson helmet, white jersey and white pants. The regular season is complete at 7-5. Missouri's bowl game is the **Texas Bowl** against **Baylor** on Thursday, December 31, 7:30 p.m. ET on ESPN, at NRG Stadium in Houston. Missouri is the home team in ESPN's listing: **black jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Cover photo via Mizzou Athletics.</p>
 
@@ -126,7 +126,7 @@ Twelve games, seven at Faurot Field, and one bye.
 
 **What jersey is Missouri wearing this week?**
 
-Missouri wore all black against Oklahoma on Saturday, November 28, Senior Day: the black helmet with the gold M, a black jersey and black pants, confirmed from the team's pregame posts and ESPN's game highlights. Oklahoma won 34-31. That was the regular season finale, so Missouri's next game is a bowl game that has not been set yet, and there is no game this week. The week before, Missouri wore the black helmet, black jersey and white pants in a 28-14 win over Kentucky. Home games were black or gold in 2026, road games usually white.
+Missouri wore all black against Oklahoma on Saturday, November 28, Senior Day: the black helmet with the gold M, a black jersey and black pants, confirmed from the team's pregame posts and ESPN's game highlights. Oklahoma won 34-31. That was the regular season finale, so Missouri's next game is the Texas Bowl against Baylor on Thursday, December 31, and there is no game this week. The week before, Missouri wore the black helmet, black jersey and white pants in a 28-14 win over Kentucky. Home games were black in 2026, except the opener against Arkansas-Pine Bluff in white, and road games were usually white.
 
 **When does Missouri wear the 100th anniversary throwback uniform?**
 

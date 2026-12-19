@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Virginia Tech wears maroon at home and white on the road, but it announces a helmet, jersey, and pants combination before every game and changes it often. This page is the full Virginia Tech 2026 uniform schedule: the maroon home set, the white road set, the all-orange alternate, the Hokie Stone gray, and a week-by-week outlook for all twelve games in James Franklin's first season. Two games in, the Hokies have gone orange over orange under the white helmet against VMI and maroon over white under the white helmet against Old Dominion. We add each combination here once it is confirmed.
 
-**Update, November 28:** Virginia Tech wore **maroon head to toe**, helmet, jersey and pants, against Virginia in the home finale, confirmed from the CW broadcast highlights, and lost **37-13**. Virginia wore a navy helmet, white jersey and navy pants. The regular season is complete, and Virginia Tech finishes 6-6, bowl eligible, with any bowl still to be decided.
+**Update, November 28:** Virginia Tech wore **maroon head to toe**, helmet, jersey and pants, against Virginia in the home finale, confirmed from the CW broadcast highlights, and lost **37-13**. Virginia wore a navy helmet, white jersey and navy pants. The regular season is complete, and Virginia Tech finishes 6-6. Virginia Tech's bowl game is the **Military Bowl** against **Army** on Monday, December 28, 2 p.m. ET on ESPN, at Navy-Marine Corps Memorial Stadium in Annapolis, Md. Virginia Tech is the home team in ESPN's listing: **maroon jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Virginia Tech wore a **white helmet, white jersey and white pants** at Miami, confirmed from the ESPN broadcast highlights, and lost **28-20** after leading 20-14 through three quarters. Miami wore its digital camo Military Appreciation set.
 
@@ -85,7 +85,7 @@ Virginia Tech is the rare program where the home and road colors tell you only h
 
 **What jersey is Virginia Tech wearing this week?**
 
-Virginia Tech wore a maroon helmet, maroon jersey and maroon pants against Virginia on Saturday, November 28, confirmed from the CW broadcast highlights, and lost 37-13. Virginia wore a navy helmet, white jersey and navy pants. That was the regular season finale; Virginia Tech finishes 6-6, bowl eligible, with any bowl still to be decided.
+Virginia Tech wore a maroon helmet, maroon jersey and maroon pants against Virginia on Saturday, November 28, confirmed from the CW broadcast highlights, and lost 37-13. Virginia wore a navy helmet, white jersey and navy pants. That was the regular season finale; Virginia Tech finishes 6-6 and plays Army in the Military Bowl on Monday, December 28.
 
 **What are Virginia Tech's football uniforms for 2026?**
 

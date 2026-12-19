@@ -13,7 +13,7 @@ teams: ["washington-huskies", "big-ten"]
 resurfaceOnUpdate: true
 ---
 
-**Update, November 28:** Washington wore a **gold helmet, white jersey and white pants** at Oregon, confirmed from Oregon's in-game photos, and won **33-27 in two overtimes**. Oregon wore the chrome helmet, apple green jersey and apple green pants. The regular season is complete; Washington's bowl game is still to be set.
+**Update, November 28:** Washington wore a **gold helmet, white jersey and white pants** at Oregon, confirmed from Oregon's in-game photos, and won **33-27 in two overtimes**. Oregon wore the chrome helmet, apple green jersey and apple green pants. The regular season is complete. Washington's bowl game is the **Independence Bowl** against **Arizona State** on Tuesday, December 22, 8:30 p.m. ET on ESPN, at Independence Stadium in Shreveport, La. Washington is the home team in ESPN's listing: **purple jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Washington wore its **"Husky Heritage"** look against Indiana, a **gold helmet with a purple and white center stripe**, a **purple jersey with white numbers** and **gold pants**, as posted by the team on November 18 and confirmed from the team's game photos, and upset the defending national champion **27-24 in overtime** on a Tyler Robles field goal. Indiana wore a crimson helmet, white jersey and white pants.
 
@@ -95,7 +95,7 @@ Six games in, Washington has stayed close to the base set, with one big exceptio
 
 **What jersey is Washington wearing this week?**
 
-Washington wore a gold helmet, white jersey and white pants at Oregon on Saturday, November 28, confirmed from Oregon's in-game photos, and won 33-27 in two overtimes. Oregon wore its chrome helmet, apple green jersey and apple green pants. That was the regular season finale, so Washington's next game is a bowl game that has not been set yet.
+Washington wore a gold helmet, white jersey and white pants at Oregon on Saturday, November 28, confirmed from Oregon's in-game photos, and won 33-27 in two overtimes. Oregon wore its chrome helmet, apple green jersey and apple green pants. That was the regular season finale, so Washington's next game is the Independence Bowl against Arizona State on Tuesday, December 22.
 
 **What are Washington's football uniforms for 2026?**
 

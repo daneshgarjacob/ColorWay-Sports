@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Minnesota plays its colors straight: maroon, gold and white, mixed and matched across helmet, jersey and pants. This is the full Minnesota Gophers 2026 uniform schedule: the maroon home set, the gold jersey that came out for the Gold Out, the white road set, the chrome gold helmet that is back for 2026, and a week-by-week outlook for all twelve games in P.J. Fleck's tenth season. Through their first four games the Gophers wore maroon over gold pants twice and gold over maroon pants once under the maroon helmet, and the chrome gold helmet finally came out on October 3 in the 20-14 win over Michigan. We update this page as each combination is confirmed.
 
-**Update, November 28:** Minnesota wore the **chrome gold helmet, white jersey and white pants** at Wisconsin on Black Friday night, confirmed from Wisconsin's game photos, and lost **28-5**. Wisconsin wore the white helmet, red jersey and red pants. The regular season is complete, and Minnesota finishes 6-6, bowl eligible, with any bowl still to be decided.
+**Update, November 28:** Minnesota wore the **chrome gold helmet, white jersey and white pants** at Wisconsin on Black Friday night, confirmed from Wisconsin's game photos, and lost **28-5**. Wisconsin wore the white helmet, red jersey and red pants. The regular season is complete, and Minnesota finishes 6-6. Minnesota's bowl game is the **Cactus Bowl** against **UCF** on Saturday, December 26, 7:30 p.m. ET on ABC, at Mountain America Stadium in Tempe, Ariz. Minnesota is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Minnesota wore a **maroon helmet with the gold M, maroon jersey and gold pants** for Senior Day against Northwestern, confirmed from Northwestern's game photos, and won **20-17**. Northwestern wore a white helmet, white jersey and purple pants.
 
@@ -86,7 +86,7 @@ In its first six games, Minnesota gave us both of its color jerseys and, against
 
 **What jersey is Minnesota wearing this week?**
 
-Minnesota wore the chrome gold helmet, white jersey and white pants at Wisconsin on Friday, November 27, confirmed from Wisconsin's game photos, and lost 28-5 in the Paul Bunyan's Axe game. Wisconsin wore the white helmet, red jersey and red pants. That was the regular season finale; Minnesota finishes 6-6, bowl eligible, with any bowl still to be decided.
+Minnesota wore the chrome gold helmet, white jersey and white pants at Wisconsin on Friday, November 27, confirmed from Wisconsin's game photos, and lost 28-5 in the Paul Bunyan's Axe game. Wisconsin wore the white helmet, red jersey and red pants. That was the regular season finale; Minnesota finishes 6-6 and plays UCF in the Cactus Bowl on Saturday, December 26.
 
 **What are the Minnesota Gophers football uniforms for 2026?**
 

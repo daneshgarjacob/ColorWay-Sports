@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Arizona wears a navy jersey under a white helmet at home and goes all white on the road, and both of those looks are already on the board in 2026. This is the full Arizona 2026 uniform schedule: the navy home set, the white road set, the all-red Red Out look, the Sandstorm alternate that gets its own themed game against TCU, and a week-by-week outlook for all twelve games, including the 100th Territorial Cup. We update this page as each combination is confirmed.
 
-**Update, November 28:** Arizona wore its posted **white helmet, navy jersey and white pants** against Arizona State, confirmed from ESPN's game highlights, and won the 100th Territorial Cup **42-21**. The regular season is complete at 9-3; Arizona's bowl game is still to be set.
+**Update, November 28:** Arizona wore its posted **white helmet, navy jersey and white pants** against Arizona State, confirmed from ESPN's game highlights, and won the 100th Territorial Cup **42-21**. The regular season is complete at 9-3. Arizona's bowl game is the **Holiday Bowl** against **Duke** on Monday, December 28, 5 p.m. ET on The CW, at Snapdragon Stadium in San Diego. Arizona is the home team in ESPN's listing: **navy jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Arizona wore a **white helmet and white jersey** at Kansas State, confirmed from the game broadcast, and won **35-28 in overtime**. The pants were not shown clearly enough to call. Kansas State wore its silver helmet, purple jersey and silver pants.
 
@@ -99,7 +99,7 @@ In every game we have logged, Arizona has mostly worn what the rules predict: th
 
 **What jersey is Arizona wearing this week?**
 
-Arizona wore the white helmet, navy jersey and white pants against Arizona State on Saturday, November 28, as it posted on November 26, confirmed from ESPN's game highlights, and won the 100th Territorial Cup 42-21. Arizona State wore the gold helmet, white jersey and gold pants. That was the regular season finale, so Arizona's next game is a bowl game that has not been set yet.
+Arizona wore the white helmet, navy jersey and white pants against Arizona State on Saturday, November 28, as it posted on November 26, confirmed from ESPN's game highlights, and won the 100th Territorial Cup 42-21. Arizona State wore the gold helmet, white jersey and gold pants. That was the regular season finale, so Arizona's next game is the Holiday Bowl against Duke on Monday, December 28.
 
 **What are Arizona's football uniforms for 2026?**
 

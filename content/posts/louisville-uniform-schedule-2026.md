@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Louisville wears a red jersey at home, white on the road, and has one announced 2026 alternate: the all-black For The Ville uniform, announced for Stanford on October 31. This is the full Louisville 2026 uniform schedule: the all-white set from the Nashville opener against Ole Miss, the red jersey and Salute to Service helmet from the Villanova game, and a week-by-week outlook for all twelve games, and the black helmet, red jersey and black pants Louisville wore in a 42-10 Senior Day win over Pittsburgh on November 21. We update this page as each combination is confirmed.
 
-**Update, November 28:** Louisville wore the color rush **red helmet, red jersey and red pants** at Kentucky, confirmed from ESPN's game highlights, and lost **24-21** on a 50-yard field goal on the final play. Kentucky wore all blue. The regular season is complete; Louisville's bowl game is still to be set.
+**Update, November 28:** Louisville wore the color rush **red helmet, red jersey and red pants** at Kentucky, confirmed from ESPN's game highlights, and lost **24-21** on a 50-yard field goal on the final play. Kentucky wore all blue. The regular season is complete. Louisville's bowl game is the **Gator Bowl** against **Auburn** on Wednesday, December 30, 11:30 a.m. ET on ESPN, at EverBank Stadium in Jacksonville, Fla. Louisville is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Louisville wore a **black helmet, red jersey and black pants** against Pittsburgh on Senior Day, confirmed from the game broadcast, and won **42-10**. Pitt wore a white helmet, white jersey and royal pants.
 
@@ -99,7 +99,7 @@ Read more: [Kentucky vs. Louisville color rush uniforms for the 2026 Governor's 
 
 **What jersey is Louisville wearing this week?**
 
-Louisville wore the color rush set at Kentucky on Saturday, November 28, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and lost 24-21 on a 50-yard field goal on the final play. Kentucky wore all blue. That was the regular season finale, so Louisville's next game is a bowl game that has not been set yet. The grid above lists every game with what was worn.
+Louisville wore the color rush set at Kentucky on Saturday, November 28, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and lost 24-21 on a 50-yard field goal on the final play. Kentucky wore all blue. That was the regular season finale, so Louisville's next game is the Gator Bowl against Auburn on Wednesday, December 30. The grid above lists every game with what was worn.
 
 **What are Louisville's football uniforms for 2026?**
 

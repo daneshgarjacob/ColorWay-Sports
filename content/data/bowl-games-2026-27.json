@@ -10,7 +10,7 @@
     "A game page is noindex and left out of the sitemap until BOTH teams are set (lib/bowlGames.ts isIndexable)."
   ],
   "season": "2026-27",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "teamsSetDate": "2026-12-06",
   "sources": [
     "https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games",
@@ -68,12 +68,12 @@
       "stadium": "Ford Center at The Star",
       "city": "Frisco, Texas",
       "away": {
-        "id": "north-texas-mean-green",
-        "name": "North Texas"
-      },
-      "home": {
         "id": "buffalo-bulls",
         "name": "Buffalo"
+      },
+      "home": {
+        "id": "north-texas-mean-green",
+        "name": "North Texas"
       }
     },
     {
@@ -146,14 +146,14 @@
         "name": "Indiana",
         "seed": 9,
         "look": "Crimson helmet, white jersey, white pants",
-        "status": "Expected"
+        "status": "Confirmed"
       },
       "home": {
         "id": "byu-cougars",
         "name": "BYU",
         "seed": 8,
-        "look": "Royal jersey",
-        "status": "Expected"
+        "look": "White helmet, royal jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -177,7 +177,7 @@
         "name": "Tennessee",
         "seed": 6,
         "look": "White helmet, orange jersey, white pants",
-        "status": "Expected"
+        "status": "Confirmed"
       }
     },
     {
@@ -193,15 +193,16 @@
         "id": "boise-state-broncos",
         "name": "Boise State",
         "seed": 12,
-        "look": "White jersey",
-        "status": "Expected"
+        "look": "Blue helmet, white jersey, blue pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "texas-longhorns",
         "name": "Texas",
         "seed": 5,
         "look": "White helmet, burnt orange jersey, white pants",
-        "status": "Expected"
+        "status": "Expected",
+        "note": "Helmet and jersey shown by Texas on December 14; pants expected."
       }
     },
     {
@@ -217,8 +218,8 @@
         "id": "texas-tech-red-raiders",
         "name": "Texas Tech",
         "seed": 10,
-        "look": "White jersey",
-        "status": "Expected"
+        "look": "Red helmet, white jersey, red pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "miami-hurricanes",
@@ -671,8 +672,8 @@
         "id": "utah-utes",
         "name": "Utah",
         "seed": 2,
-        "look": "Red helmet, red jersey, red pants",
-        "status": "Expected"
+        "look": "Icy white helmet with the black uniform",
+        "status": "Confirmed"
       }
     },
     {
@@ -759,7 +760,13 @@
       "tv": "ABC/ESPN",
       "stadium": "Mercedes-Benz Stadium",
       "city": "Atlanta",
-      "away": null,
+      "away": {
+        "id": "byu-cougars",
+        "name": "BYU",
+        "seed": 8,
+        "look": "White jersey",
+        "status": "Expected"
+      },
       "home": {
         "id": "georgia-bulldogs",
         "name": "Georgia",
@@ -794,7 +801,7 @@
       "round": "cfp-quarterfinal",
       "date": "2027-01-01",
       "kickoff": "2027-01-01T12:00:00-05:00",
-      "tv": "TNT/TBS/truTV",
+      "tv": "TNT",
       "stadium": "AT&T Stadium",
       "city": "Arlington, Texas",
       "away": null,
