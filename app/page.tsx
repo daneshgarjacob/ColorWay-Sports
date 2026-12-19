@@ -59,11 +59,11 @@ const FRESH_DAYS = 2;
 // team-photo cover. Sunday 12/6 is pinned to the NFL Week 13 guide by its
 // homepageHero; on unpinned days the lead rotates through these.
 const HERO_ROTATION = [
+  "bills-red-helmets-bears-week-15-2026",
   "nfl-week-15-uniforms-2026",
-  "college-football-playoff-first-round-uniforms-2026",
-  "lakers-worth-spectrum-sportsnet-money-2026",
+  "why-do-ohio-state-players-have-stickers-on-their-helmets",
+  "why-do-the-chargers-wear-gold-pants-with-powder-blue",
   "nhl-hometown-remix-jerseys-ranked",
-  "nba-specter-edition-jerseys-on-court-first-games-2026",
 ];
 
 export default async function Home() {
@@ -106,8 +106,10 @@ export default async function Home() {
     .filter((p) => p.homepageHero === todayEt)
     .sort((a, b) => a.date.localeCompare(b.date))
     .slice(0, 2);
+  // 12/18: only stories with a real cover can lead. A words-only story in the
+  // rotation left the lead box empty (Jake's screenshot), so they are skipped.
   const rotation = HERO_ROTATION.map((slug) => filtered.find((p) => p.slug === slug)).filter(
-    (p): p is Post => Boolean(p)
+    (p): p is Post => Boolean(p && p.coverImage)
   );
   // The lead for any day: that day's pin, else the rotation's pick, moved on
   // by one when it would repeat the day before's lead.
