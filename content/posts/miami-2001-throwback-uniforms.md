@@ -3,7 +3,7 @@ title: "Miami's 2001 Throwback Uniforms: The National Championship Set Is Back, 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-22"
-updatedDate: "2026-11-14"
+updatedDate: "2026-12-18"
 excerpt: "Miami wears the orange 2001 Tribute set against Pittsburgh on October 24. Miami revealed throwbacks of the 2001 national championship uniforms, and released both the orange home and the white road version. We grade the white an A- and the orange a B+, and argue these should be the primary sets."
 gradient: "linear-gradient(135deg, #005030 0%, #0b6b43 55%, #F47321 130%)"
 coverImage: "/images/posts/miami-2001-throwback-uniforms/cover.jpg"
@@ -13,6 +13,13 @@ kicker: Uniform Review
 league: "college"
 teams: ["miami-hurricanes"]
 ---
+
+**Update, December 18:** The orange throwback is Miami's **College Football Playoff first round uniform** against **Texas Tech** on Saturday, December 19, at 7:30 p.m. Eastern on TNT at Hard Rock Stadium. Miami posted its "CFP First Round Uniform Combo" on December 17, captioned "Ready for Round One": the **2001 Tribute** home set, white helmet with the orange and green center stripe, orange jersey with the green and white shoulder stripes, white pants. It is the third orange throwback game of 2026, after Pittsburgh and Duke, and Miami won both of those, 52-23 and 36-25.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/CanesFootball/status/2133605053722427499"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">Miami's "CFP First Round Uniform Combo" for Texas Tech, the 2001 Tribute orange, via @CanesFootball</p>
 
 **Update, November 14:** The orange throwback is back on the field. Miami wears the **2001 Tribute** home set again for Homecoming against **Duke** at Hard Rock Stadium: white helmet with the orange and green center stripe, orange jersey with the green and white shoulder stripes, white pants. It is the second orange throwback game of 2026, after Pittsburgh on October 24, and Miami already wore the white version at Notre Dame on November 7.
 

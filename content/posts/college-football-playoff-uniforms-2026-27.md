@@ -60,7 +60,7 @@ All four games are on the higher seed's campus, so the higher seed is the home t
 | **No. 9 Indiana at No. 8 BYU**, Friday, December 18, 8 p.m. ET, ESPN, LaVell Edwards Stadium, Provo, Utah | BYU: **white helmet, royal jersey, white pants**. Confirmed December 14 | Indiana: **crimson helmet, white jersey, white pants**. Expected |
 | **No. 11 Iowa at No. 6 Tennessee**, Saturday, December 19, noon ET, ABC/ESPN, Neyland Stadium, Knoxville, Tenn. | Tennessee: **white helmet with CFP logo, orange jersey**. Confirmed December 15, pants not shown | Iowa: **black helmet, white jersey, gold pants**. Expected |
 | **No. 12 Boise State at No. 5 Texas**, Saturday, December 19, 3:30 p.m. ET, TNT, Darrell K Royal-Texas Memorial Stadium, Austin | Texas: **white helmet with CFP decals, burnt orange jersey**. Confirmed December 14, pants not shown | Boise State: **white jersey**. Expected |
-| **No. 10 Texas Tech at No. 7 Miami**, Saturday, December 19, 7:30 p.m. ET, TNT, Hard Rock Stadium, Miami Gardens, Fla. | Miami: **white helmet, orange jersey, white pants**. Expected | Texas Tech: **white jersey**. Confirmed December 14, helmet and pants not shown |
+| **No. 10 Texas Tech at No. 7 Miami**, Saturday, December 19, 7:30 p.m. ET, TNT, Hard Rock Stadium, Miami Gardens, Fla. | Miami: **orange 2001 Tribute throwback, white helmet, orange jersey, white pants**. Confirmed December 17 | Texas Tech: **white jersey**. Confirmed December 14, helmet and pants not shown |
 
 ### Indiana At BYU
 
@@ -97,7 +97,7 @@ Texas showed its look on December 14: the **white helmet with CFP decals** on th
 
 ### Texas Tech At Miami
 
-Miami is **7-0 in its regular-season home games at Hard Rock Stadium**, and **5-0 in the orange jersey** there, counting two wins in the 2001 Tribute uniform ([Miami uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)). Texas Tech showed its **white jersey with the first round patch** on December 14, without the helmet or pants. It is **4-1 in the white jersey** in its road games, and lost the Big 12 title game to Utah in the black helmet, white jersey and black pants ([Texas Tech uniform schedule](/stories/texas-tech-uniform-schedule-2026)). Miami has not posted its look.
+Miami is **7-0 in its regular-season home games at Hard Rock Stadium**, and **5-0 in the orange jersey** there, counting two wins in the 2001 Tribute uniform ([Miami uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)). Texas Tech showed its **white jersey with the first round patch** on December 14, without the helmet or pants. It is **4-1 in the white jersey** in its road games, and lost the Big 12 title game to Utah in the black helmet, white jersey and black pants ([Texas Tech uniform schedule](/stories/texas-tech-uniform-schedule-2026)). Miami posted its look on December 17: the **orange 2001 Tribute throwback**, white helmet, orange jersey and white pants, in which it is 2-0 this season, against Pittsburgh and Duke.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2132650182227419507"></a></blockquote>
