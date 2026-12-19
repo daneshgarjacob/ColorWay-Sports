@@ -118,7 +118,7 @@ BYU also showed its playoff field on Thursday afternoon, December 17, captioned 
 
 ## No. 11 Iowa At No. 6 Tennessee: Saturday, December 19
 
-**Tennessee confirmed: white helmet with a gold CFP logo, orange jersey with the first round patch and white pants, posted in full as its "round one threads" on December 17. Iowa showed its white jersey with the patch and a CFP decal on its black helmet on December 15; gold pants expected.**
+**Tennessee confirmed: white helmet with a gold CFP logo, orange jersey with the first round patch and white pants, posted in full as its "round one threads" on December 17. Iowa confirmed: black helmet with a CFP decal, white jersey with the patch and gold pants, shown in the team's locker room photos before kickoff on December 19.**
 
 **Tennessee, shown: white helmet, orange jersey.** Tennessee's "gearing up" video on Tuesday morning, December 15, shows the white helmet with the orange stripe, the Power T and the "VOLS" front bumper, plus a **gold CFP logo on the back of the helmet**, on the stripe above the number, between an American flag decal and the Dolly Parton butterfly sticker it has worn all season. Full details: [Tennessee's playoff uniform for Iowa](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026).
 
@@ -148,7 +148,7 @@ The pants were not in either video; Tennessee then posted the full set on Decemb
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Iowa's first round patch, helmet decal and game ball, posted December 15, via <a href="https://x.com/HawkeyeFootball" target="_blank" rel="noopener">@HawkeyeFootball</a></p>
 
-The pants were not in the post. Gold is expected: Iowa wore the black helmet, white jersey and gold pants in all five road games, going **4-1**: wins at Michigan, Washington, Northwestern and Illinois, and a 13-10 loss at Minnesota ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)). Here it is in Iowa's own post from its last road game:
+The pants were not in that post. Iowa's [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435) on December 19 show the gold pants, so the full look is the black helmet, white jersey and gold pants. Iowa wore the black helmet, white jersey and gold pants in all five road games, going **4-1**: wins at Michigan, Washington, Northwestern and Illinois, and a 13-10 loss at Minnesota ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)). Here it is in Iowa's own post from its last road game:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2124283179402240001"></a></blockquote>

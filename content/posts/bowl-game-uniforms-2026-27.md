@@ -209,7 +209,7 @@ Game page: [CFP First Round, Game 1](/bowl-games/cfp-first-round-game-1-2026).
 
 *No. 11 Iowa at No. 6 Tennessee, on campus. Saturday, December 19, noon ET on ABC and ESPN, Neyland Stadium, Knoxville, Tenn.*
 
-**Iowa: black helmet, white jersey, gold pants (white jersey shown, pants expected).** On December 15 Iowa posted the first round patch on its white jersey and a CFP decal on its black helmet. It has not shown the pants. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
+**Iowa: black helmet, white jersey, gold pants (Confirmed).** On December 15 Iowa posted the first round patch on its white jersey and a CFP decal on its black helmet. Its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435) on December 19 show the gold pants. The reasoning for both teams is on our [playoff hub](/stories/college-football-playoff-uniforms-2026-27). [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Tennessee: white helmet, orange jersey, white pants (Confirmed).** Tennessee posted its "round one threads" on December 17: the white helmet, the orange jersey with the first round patch on the chest, and white pants. It is 4-1 in that set this season, all at Neyland Stadium. As the higher seed, Tennessee is the home team. [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026).
 
