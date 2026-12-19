@@ -10,6 +10,9 @@ import { LEAGUE_HREF, LEAGUE_LOGO, LEAGUE_NAME, ORDER, type Matchup } from "@/li
 // pictures both jerseys' season, instead of being plain text.
 const PER_LEAGUE = 5;
 
+// Jake 12/19: card labels read in Title Case ("Gold Jersey", "No Game This Week").
+const labelCase = (s: string) => s.replace(/(^|[\s/(])([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase());
+
 export default function TonightRow({ games, label }: { games: Matchup[]; label: string }) {
   if (!games.length) return null;
   const leagues = ORDER.filter((l) => games.some((g) => g.league === l));
@@ -45,7 +48,7 @@ export default function TonightRow({ games, label }: { games: Matchup[]; label: 
                             {g.away.nickname} <span className="text-[#8A8F98] font-medium">at</span> {g.home.nickname}
                           </div>
                           <div className="mt-0.5 text-[12px] text-[#5b6474]">
-                            {g.away.next?.look} <span className="text-[#aab0ba]">vs</span> {g.home.next?.look}
+                            {labelCase(g.away.next?.look ?? "")} <span className="text-[#aab0ba]">vs</span> {labelCase(g.home.next?.look ?? "")}
                           </div>
                         </>
                       ) : (

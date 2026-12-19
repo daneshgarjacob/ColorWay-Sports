@@ -84,6 +84,8 @@ export function useReportMyTeamsCount(enabled: boolean) {
 // repeated here because that file reads the disk and can't ship to the browser).
 const teamPage = (id: string) => `/teams/${id.replace(":", "/")}`;
 
+// Jake 12/19: card labels read in Title Case ("Gold Jersey", "No Game This Week").
+const labelCase = (s: string) => s.replace(/(^|[\s/(])([a-z])/g, (_, a: string, b: string) => a + b.toUpperCase());
 function MatchSide({ logo, look, img, label }: { logo?: string; look?: string; img?: string; label: string }) {
   return (
     <div className="flex-1 min-w-0 flex flex-col items-center text-center gap-1.5">
@@ -92,7 +94,7 @@ function MatchSide({ logo, look, img, label }: { logo?: string; look?: string; i
         {(img ?? logo) && <img src={img ?? logo} alt="" className={img ? "w-[92%] h-[92%] object-contain" : "w-[55%] h-[55%] object-contain"} />}
       </div>
       <div className="font-display font-black text-[15px] sm:text-[17px] leading-tight">{label}</div>
-      {look && <div className="text-[12px] sm:text-[13px] leading-snug text-foreground/80">{look}</div>}
+      {look && <div className="text-[12px] sm:text-[13px] leading-snug text-foreground/80">{labelCase(look)}</div>}
     </div>
   );
 }
@@ -113,7 +115,7 @@ function Matchup({ t, href }: { t: MyTeamCard; href: string }) {
         <div className="self-center font-display font-black text-[13px] text-steel">at</div>
         {home ? us : them}
       </div>
-      {!g.vs?.look && <div className="text-center text-[11px] text-steel mt-2">{oppName} jersey not posted yet</div>}
+      {!g.vs?.look && <div className="text-center text-[11px] text-steel mt-2">{oppName} Jersey Not Posted Yet</div>}
       {/* Jake 11/21: the panel is where the jerseys live, so the hub (every
           story about the team) is one tap from here instead of a homepage row. */}
       <div className="flex flex-col sm:flex-row items-center justify-center gap-x-6 gap-y-1 mt-3">
@@ -125,7 +127,7 @@ function Matchup({ t, href }: { t: MyTeamCard; href: string }) {
           {`${t.nickname} Hub →`}
         </TeamHubLink>
         <Link prefetch={false} href={href} className="inline-flex items-center min-h-[44px] font-display text-[14px] font-extrabold text-orange">
-          {`Every ${t.nickname} uniform this season →`}
+          {`Every ${t.nickname} Uniform This Season →`}
         </Link>
       </div>
     </div>
@@ -210,7 +212,7 @@ export function MyTeamsRow({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={t.logo} alt="" className="w-7 h-7 object-contain shrink-0" />
               <span className="min-w-0 text-left">
-                <span className="block font-display font-black text-[15px] leading-tight text-black truncate">{t.next?.look ?? t.note}</span>
+                <span className="block font-display font-black text-[15px] leading-tight text-black truncate">{labelCase(t.next?.look ?? t.note ?? "")}</span>
                 <span className="flex items-center gap-1.5 text-[13px] leading-snug text-gray-medium">
                   {isToday(t) && <LiveDot />}
                   <span className="truncate">{nextLine(t)}</span>
