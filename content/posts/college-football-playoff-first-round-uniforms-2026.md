@@ -3,7 +3,7 @@ title: "College Football Playoff First Round Uniforms 2026: What Indiana, BYU, I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-18"
 excerpt: "Every College Football Playoff first round game by uniform: Indiana at BYU on Friday, December 18, then Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19. Who is home, what BYU, Tennessee, Texas, Texas Tech, Iowa and Boise State have shown, what the rest are expected to wear, and each team's record in that look this season."
 gradient: "linear-gradient(135deg, #0062B8 0%, #FF8200 35%, #BF5700 65%, #005030 100%)"
 cardStyle: words
@@ -13,6 +13,8 @@ teams: ["byu-cougars", "indiana-hoosiers", "tennessee-volunteers", "iowa-hawkeye
 ---
 
 The College Football Playoff first round is four games on campus: **Indiana at BYU on Friday night, December 18**, then **Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19**. The higher seed hosts, and as the home team it gets first choice of jersey color, so all four home teams are expected in color and all four visitors in white. Here is what each team is expected to wear, its record in that look this season, and what is still open in each game.
+
+**Update, December 18, night: BYU 31, Indiana 21.** BYU beat the defending national champions in Provo in the **white helmet with royal stripes and a royal facemask, the royal jersey and white pants** it posted on December 14. Indiana wore the **crimson helmet, white jersey and white pants**, as expected. Both looks are confirmed from ESPN's game photos, and both teams wore the first round patch. BYU is now 3-0 in this exact look and plays No. 1 Georgia in the Peach Bowl on January 1.
 
 **Update, December 17, evening:** **Texas Tech posted its full uniform** for Miami, a "CFP Round 1 Threads" graphic and photos: the **red helmet, white jersey and red pants**. It wore that combination once this season, a 29-7 win at Colorado on October 3. Texas Tech is now **Confirmed** from helmet to pants.
 
@@ -46,7 +48,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 - **What are the road teams expected to wear?** White, all four: Indiana, Iowa, Boise State and Texas Tech. Texas Tech posted its full uniform on December 17: red helmet, white jersey, red pants. Iowa posted its white jersey with the patch on December 15, and Boise State posted its full uniform on December 15: blue helmet, white jersey, blue pants.
 - **Has any team posted its playoff uniform?** BYU posted its full look on December 14. Tennessee and Texas showed their helmets and jerseys on December 14 and 15, Texas Tech posted its full look on December 17, red helmet, white jersey and red pants, and Iowa showed its white jersey and black helmet. Miami has posted nothing on its uniform yet, and we update this page as each team posts.
 - **Which game has the most certain uniforms?** Boise State at Texas. Texas has worn burnt orange at every home game and owns no alternates.
-- **Where does each winner go?** The Indiana-BYU winner plays Georgia in the Peach Bowl, Iowa-Tennessee plays Notre Dame in the Cotton Bowl, Boise State-Texas plays Wake Forest in the Rose Bowl, and Texas Tech-Miami plays Utah in the Fiesta Bowl.
+- **Where does each winner go?** BYU beat Indiana and plays Georgia in the Peach Bowl, Iowa-Tennessee plays Notre Dame in the Cotton Bowl, Boise State-Texas plays Wake Forest in the Rose Bowl, and Texas Tech-Miami plays Utah in the Fiesta Bowl.
 
 ## All Four Games By Uniform
 
@@ -54,7 +56,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0d0f14; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Home team, expected look</th><th style="padding: 10px 12px; text-align: left;">Road team, expected look</th><th style="padding: 10px 12px; text-align: left;">Winner plays</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU<br>Friday, December 18, 8 p.m. ET, ESPN<br>LaVell Edwards Stadium, Provo, Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">BYU, posted: white helmet, royal jersey, white pants. 2-0 in that look, 5-0 in royal at home</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana: crimson helmet, white jersey, white pants. 2-1 in that look</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia, Peach Bowl, January 1</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU<br>Friday, December 18, 8 p.m. ET, ESPN<br>LaVell Edwards Stadium, Provo, Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">BYU, worn: white helmet, royal jersey, white pants. Final: BYU 31, Indiana 21. 3-0 in that look</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana, worn: crimson helmet, white jersey, white pants. 2-2 in that look</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia, Peach Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee<br>Saturday, December 19, noon ET, ABC/ESPN<br>Neyland Stadium, Knoxville, Tenn.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, confirmed: white helmet with CFP logo, orange jersey, white pants. 4-1 in that set</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa, shown: black helmet with CFP decal, white jersey with the patch. 4-1 with gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame, Cotton Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas<br>Saturday, December 19, 3:30 p.m. ET, TNT<br>Darrell K Royal-Texas Memorial Stadium, Austin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas, shown: white helmet with CFP decals, burnt orange jersey. 7-1 in that set with white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, confirmed: blue helmet, white jersey, blue pants. 0-1 in that set, 4-1 in white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest, Rose Bowl, January 1</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami<br>Saturday, December 19, 7:30 p.m. ET, TNT<br>Hard Rock Stadium, Miami Gardens, Fla.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Miami: white helmet, orange jersey, white pants. 5-0 in orange</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, confirmed: red helmet, white jersey, red pants. 1-0 in that look, 4-1 in white on the road</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah, Fiesta Bowl, December 30</td></tr>
@@ -64,9 +66,11 @@ Full season records for all 12 playoff teams, in every look they wore, are in [C
 
 ## No. 9 Indiana At No. 8 BYU: Friday, December 18
 
-**BYU confirmed: white helmet, royal jersey, white pants, posted December 14. Indiana in white on the road: expected, not yet posted.**
+**Final: BYU 31, Indiana 21.** BYU wore the white helmet, royal jersey and white pants it posted; Indiana wore the crimson helmet, white jersey and white pants. Both are confirmed from ESPN's game photos.
 
-**BYU, confirmed: white helmet with royal stripes and a royal facemask, royal jersey, white pants.** BYU posted its Gameday Threads for the game on Monday morning, December 14, with the caption "a classic look for the @CFBPlayoff." It is the same helmet, jersey and pants BYU wore in its two biggest home games, a **28-24 win over Notre Dame** on October 17 and a **42-10 win over Cincinnati** on November 28, so BYU is **2-0 in this exact look**. BYU is **7-0 at LaVell Edwards Stadium** this season and **5-0 in the royal jersey** there ([BYU uniform schedule](/stories/byu-uniform-schedule-2026)). Every detail and BYU's record in the look: [BYU's classic royal uniform for its first playoff game](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026).
+**Our grade for the matchup: B+.** The blue really pops against the red on Indiana's helmet and jersey. We wish it had been red vs. blue, color on color, but that is a dream for another time.
+
+**BYU: white helmet with royal stripes and a royal facemask, royal jersey, white pants (Confirmed, worn).** BYU wore it and won 31-21, confirmed from ESPN's game photos, with the first round patch on the royal jersey and the CFP decal on the back of the white helmet. BYU posted its Gameday Threads for the game on Monday morning, December 14, with the caption "a classic look for the @CFBPlayoff." It is the same helmet, jersey and pants BYU wore in its two biggest home games, a **28-24 win over Notre Dame** on October 17 and a **42-10 win over Cincinnati** on November 28, so BYU came in **2-0 in this exact look** and is now **3-0**. BYU finished **8-0 at LaVell Edwards Stadium** this season and is **6-0 in the royal jersey** there ([BYU uniform schedule](/stories/byu-uniform-schedule-2026)). Every detail and BYU's record in the look: [BYU's classic royal uniform for its first playoff game](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2132518992397078789"></a></blockquote>
@@ -82,7 +86,7 @@ BYU's photos from Monday night add the details: the first round patch on the roy
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/byu-cougars-royal.jpg" alt="BYU royal jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">BYU · Royal, Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/byu-cougars-navy.jpg" alt="BYU navy jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">BYU · Navy, Not This Week</figcaption></figure></div>
 
-**Indiana, expected: crimson helmet, white jersey, white pants.** It is the road set Indiana wore at Nebraska, Michigan and Washington, going **2-1**, with the loss in overtime at Washington. Indiana also wore all white once, a 47-15 win at Rutgers, so it is **3-1 in white** ([Indiana uniform schedule](/stories/indiana-uniform-schedule-2026)). Indiana won the Big Ten title on December 5 in crimson, but as the lower seed it is the visitor here. This is the road set as Indiana posted it at Michigan:
+**Indiana: crimson helmet, white jersey, white pants (Confirmed, worn).** Indiana wore it and lost 31-21, confirmed from ESPN's game photos: the crimson helmet with the white IU, the white jersey with HOOSIERS and the numbers in crimson and the first round patch, and white pants. That makes Indiana **2-2** in this set and **3-2 in white** this season. Before the game, it was our expectation: it is the road set Indiana wore at Nebraska, Michigan and Washington, going **2-1**, with the loss in overtime at Washington. Indiana also wore all white once, a 47-15 win at Rutgers, so it is **3-1 in white** ([Indiana uniform schedule](/stories/indiana-uniform-schedule-2026)). Indiana won the Big Ten title on December 5 in crimson, but as the lower seed it is the visitor here. This is the road set as Indiana posted it at Michigan:
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/IndianaFootball/status/2114037287772111008"></a></blockquote>
@@ -237,11 +241,11 @@ Texas showed the white helmet, now with CFP decals on the front and back, and th
 
 **What will BYU wear against Indiana?**
 
-BYU posted it on December 14: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. It wore the same combination in wins over Notre Dame and Cincinnati this season. [Full story](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026).
+BYU posted it on December 14: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. It wore the same combination in wins over Notre Dame and Cincinnati this season. BYU wore it and won 31-21, confirmed from ESPN's game photos. [Full story](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026).
 
 **What will Indiana wear against BYU?**
 
-Expected: the crimson helmet, white jersey and white pants, its road set. Indiana is 2-1 in that look and 3-1 in white jerseys this season.
+The crimson helmet, white jersey and white pants, its road set, confirmed from ESPN's game photos. Indiana lost 31-21 and is 2-2 in that look and 3-2 in white jerseys this season.
 
 **What will Tennessee wear against Iowa?**
 
