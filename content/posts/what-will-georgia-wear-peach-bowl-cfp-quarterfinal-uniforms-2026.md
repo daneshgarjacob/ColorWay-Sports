@@ -3,7 +3,7 @@ title: "What Will Georgia Wear In The Peach Bowl? Who Wears The Home Jersey In T
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-19"
 excerpt: "Georgia, Utah, Notre Dame and Wake Forest have College Football Playoff byes and wait for their quarterfinal opponents. What each is expected to wear in the Peach, Fiesta, Cotton and Rose Bowls, how the home jersey works when the higher seed plays at a bowl site, and each team's record in that look."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #CC0000 35%, #0C2340 65%, #000000 100%)"
 cardStyle: words
@@ -25,7 +25,7 @@ Every look below is **Expected** until the school posts its uniform. Records are
 - **What will Notre Dame wear in the Cotton Bowl?** Expected: gold helmet, navy jersey, gold pants. Notre Dame is 5-0 in it.
 - **What will Wake Forest wear in the Rose Bowl?** Expected: all black. Wake Forest is 4-1 in it.
 - **Who is the home team in a playoff quarterfinal?** The bye teams are the higher seeds in all four games and are expected to be the home team and wear their color. The CFP's published format does not spell out the jersey rule; see below.
-- **Who do the bye teams play?** Georgia plays the Indiana-BYU winner, Utah the Texas Tech-Miami winner, Notre Dame the Iowa-Tennessee winner and Wake Forest the Boise State-Texas winner.
+- **Who do the bye teams play?** Georgia plays BYU, which beat Indiana 31-21 on December 18. Notre Dame plays Iowa, which beat Tennessee 25-24 on December 19. Utah plays the Texas Tech-Miami winner and Wake Forest the Boise State-Texas winner.
 
 ## The Four Quarterfinals By Uniform
 
@@ -35,7 +35,7 @@ Every look below is **Expected** until the school posts its uniform. Records are
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Peach Bowl</strong><br>Friday, January 1, 4 p.m. ET, ABC/ESPN<br>Mercedes-Benz Stadium, Atlanta</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia: red helmet, red jersey, silver pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana or BYU</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Fiesta Bowl</strong><br>Wednesday, December 30, 7:30 p.m. ET, TNT<br>State Farm Stadium, Glendale, Ariz.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah: red helmet, red jersey, red pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech or Miami</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Cotton Bowl</strong><br>Friday, January 1, noon ET, TNT<br>AT&amp;T Stadium, Arlington, Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame: gold helmet, navy jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa or Tennessee</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Cotton Bowl</strong><br>Friday, January 1, noon ET, TNT<br>AT&amp;T Stadium, Arlington, Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame: gold helmet, navy jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Rose Bowl</strong><br>Friday, January 1, 8 p.m. ET, ESPN<br>Rose Bowl Stadium, Pasadena, Calif.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest: black helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State or Texas</td></tr>
 </tbody></table></div>
 
@@ -69,9 +69,9 @@ Utah's opponent is the winner of **Texas Tech at Miami** on December 19. Texas T
 
 Notre Dame wore the **gold helmet, navy jersey and gold pants** in five games, all at Notre Dame Stadium, and won all five ([Notre Dame uniform schedule](/stories/notre-dame-uniform-schedule-2026)). As an independent it has no conference title game, so its only neutral-site games this season were the Shamrock Series against Wisconsin at Lambeau Field, where it was the designated home team and wore the blue Shamrock Series uniform, and Navy at Gillette Stadium, where it was the road team and wore white. The navy set is the expected look at AT&T Stadium. Notre Dame wore its green alternate once, against Stanford on October 10.
 
-Notre Dame's opponent is the winner of **Iowa at Tennessee** on December 19. Iowa is 4-1 in its black helmet, white jersey and gold pants on the road. Tennessee is 4-1 in all white. We do not have a photo of Iowa's white jersey.
+Notre Dame's opponent is **Iowa**, which beat Tennessee 25-24 in the first round at Neyland Stadium on December 19 in its black helmet, white jersey and gold pants. Iowa is now 5-1 in that look on the road and is expected in it again as the visitor. We do not have a photo of Iowa's white jersey.
 
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/notre-dame-fighting-irish-navy.jpg" alt="Notre Dame navy jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Notre Dame · Navy, 5-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/tennessee-volunteers-white.jpg" alt="Tennessee white road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Tennessee · White, 4-1</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:repeat(1,1fr);gap:16px;max-width:220px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/notre-dame-fighting-irish-navy.jpg" alt="Notre Dame navy jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Notre Dame · Navy, 5-0</figcaption></figure></div>
 
 ## Wake Forest In The Rose Bowl: All Black
 
@@ -101,7 +101,7 @@ Expected: all red, the red helmet, red jersey and red pants. Utah is 5-0 in it, 
 
 **What will Notre Dame wear in the Cotton Bowl?**
 
-Expected: the gold helmet, navy jersey and gold pants, its standard home set. Notre Dame is 5-0 in it this season.
+Expected: the gold helmet, navy jersey and gold pants, its standard home set, against Iowa. Notre Dame is 5-0 in it this season.
 
 **Will Notre Dame wear green in the playoff?**
 

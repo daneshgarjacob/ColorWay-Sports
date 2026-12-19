@@ -805,7 +805,13 @@
       "tv": "TNT",
       "stadium": "AT&T Stadium",
       "city": "Arlington, Texas",
-      "away": null,
+      "away": {
+        "id": "iowa-hawkeyes",
+        "name": "Iowa",
+        "seed": 11,
+        "look": "Black helmet, white jersey, gold pants",
+        "status": "Expected"
+      },
       "home": {
         "id": "notre-dame-fighting-irish",
         "name": "Notre Dame",

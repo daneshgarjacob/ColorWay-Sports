@@ -3,7 +3,7 @@ title: "Tennessee Uniform Schedule 2026: Every Jersey and When the Vols Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-20"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-19"
 excerpt: "What Tennessee wears every game in 2026, including the new Smokey Grey Neyland tribute against Auburn and orange against Alabama."
 gradient: "linear-gradient(135deg, #FF8200 0%, #3a2408 55%, #58595B 130%)"
 coverImage: "/images/posts/tennessee-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Tennessee is wearing this week? This is the full Tennessee 2026 uniform schedule, game by game. Orange at Neyland, white on the road, and two dates that break the pattern: the new Smokey Grey, worn against Auburn on October 3 in a 24-14 win, and orange against Alabama on the Third Saturday in October.
+
+**Update, December 19:** Tennessee lost **25-24 to Iowa** in the College Football Playoff first round at Neyland Stadium, ending its season at 10-3. It wore the **white helmet with a gold CFP logo, orange jersey and white pants** it posted on December 17, and is 4-2 in that set this season. Tennessee led 24-19 with 7:39 left before Iowa's Hank Brown scored on a 17-yard run with 2:35 left, according to ESPN's play by play. Iowa wore the black helmet, white jersey and gold pants shown in its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435).
 
 **Update, December 17:** Tennessee confirmed its look for the College Football Playoff first round against Iowa on Saturday, December 19: **white helmet, orange jersey, white pants**, posted as "round one threads." The helmet carries a gold CFP logo on the back and the jersey has the first round patch ([full story](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026)).
 
@@ -143,7 +145,7 @@ Twelve games, seven at Neyland, two alternates on the calendar.
 
 **November 28 at Vanderbilt**, Nashville. Road. White. **Worn: white helmet, white jersey, white pants**, confirmed from ESPN's game highlights. Vanderbilt wore the black helmet, black jersey and gold pants. **Final: Tennessee 26, Vanderbilt 12.**
 
-**December 19 vs. Iowa, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Tennessee is the No. 6 seed and hosts No. 11 Iowa. ★ Confirmed by Tennessee: **white helmet, orange jersey, white pants**, the standard Neyland set, 4-1 at home this season, posted on Thursday, December 17, as "round one threads." Iowa showed its white jersey with the first round patch on December 15. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 19 vs. Iowa, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Tennessee is the No. 6 seed and hosts No. 11 Iowa. ★ Confirmed by Tennessee: **white helmet, orange jersey, white pants**, the standard Neyland set, 4-1 at home this season, posted on Thursday, December 17, as "round one threads." Iowa showed its white jersey with the first round patch on December 15. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). **Worn: white helmet with a gold CFP logo, orange jersey with the first round patch, white pants**, as posted. Iowa wore the black helmet, white jersey and gold pants, shown in its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435). **Final: Iowa 25, Tennessee 24.** Tennessee's season ends at 10-3, and it finished 4-2 in the standard home set.
 
 ## The Two Dates That Matter
 
@@ -153,7 +155,7 @@ October 3 was the first alternate uniform on the calendar, and the Smokey Grey w
 
 ## The Bottom Line
 
-Tennessee's 2026 uniform schedule is orange at Neyland and white on the road, with two alternates. The Smokey Grey Neyland centennial set went on **October 3 against Auburn**, a 24-14 win that moved Tennessee to 4-1, and the Vols wear **orange against Alabama on October 17** in the first color vs color Third Saturday in October since 1970. The Dark Mode black alternate went on **November 7 against Kentucky**, a 34-6 win. The Vols beat LSU 27-13 at Neyland on November 21 in the standard home set and finish at Vanderbilt on November 28.
+Tennessee's 2026 uniform schedule is orange at Neyland and white on the road, with two alternates. The Smokey Grey Neyland centennial set went on **October 3 against Auburn**, a 24-14 win that moved Tennessee to 4-1, and the Vols wear **orange against Alabama on October 17** in the first color vs color Third Saturday in October since 1970. The Dark Mode black alternate went on **November 7 against Kentucky**, a 34-6 win. The Vols beat LSU 27-13 at Neyland on November 21 in the standard home set, won at Vanderbilt in all white on November 28, and wore the standard home set again in a 25-24 loss to Iowa in the College Football Playoff first round on December 19, which ended the season at 10-3.
 
 For more, see the [Alabama 2026 uniform schedule](/stories/alabama-uniform-schedule-2026) and the [Georgia 2026 uniform schedule](/stories/georgia-uniform-schedule-2026).
 
@@ -161,7 +163,7 @@ For more, see the [Alabama 2026 uniform schedule](/stories/alabama-uniform-sched
 
 **What jersey is Tennessee wearing this week?**
 
-Tennessee wore all white at Vanderbilt on Saturday, November 28, white helmet, white jersey and white pants, confirmed from ESPN's game highlights, and won 26-12. Vanderbilt wore a black helmet, black jersey and gold pants. That was the regular season finale, so Tennessee's next game is a bowl or playoff game that has not been set yet.
+Tennessee's season is over. Its last game was the College Football Playoff first round against Iowa on Saturday, December 19, at Neyland Stadium, a 25-24 loss in the white helmet with a gold CFP logo, orange jersey and white pants it posted on December 17. Tennessee finished 10-3. Before that, it wore all white at Vanderbilt on November 28 and won 26-12.
 
 **When did Tennessee wear the Smokey Grey uniform in 2026?**
 

@@ -3,7 +3,7 @@ title: "Notre Dame Uniform Schedule 2026: Every Jersey and the Date the Irish We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-19"
 excerpt: "What Notre Dame wears every game in 2026: the confirmed green jersey date, the Lambeau Field Shamrock Series uniform, and the navy and white sets week by week."
 gradient: "linear-gradient(135deg, #0C2340 0%, #00843D 55%, #C99700 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering when Notre Dame wears green this year, or what they are putting on at Lambeau Field? This is the full Notre Dame 2026 uniform schedule: two confirmed alternate dates, the navy home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 19:** Notre Dame's Cotton Bowl opponent is **No. 11 Iowa**, which beat Tennessee 25-24 in the first round at Neyland Stadium on Saturday in its black helmet, white jersey and gold pants. Notre Dame is the designated home team, so the navy home set is expected, with Iowa expected in its white road set. The game is Friday, January 1, at noon Eastern on TNT. Iowa's season: our [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 **Update, December 6:** Notre Dame is the **No. 3 seed** in the College Football Playoff, with a bye, and plays the **Iowa-Tennessee winner** in the **Cotton Bowl** on Friday, January 1, at noon Eastern on TNT. The navy home set is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
@@ -86,7 +88,7 @@ Twelve games, seven at home, two neutral sites, and an October 24 bye.
 
 **November 28 at Syracuse**, JMA Wireless Dome. White expected. ★ **Worn: gold helmet, white jersey, white pants**, confirmed from ESPN's game highlights, the same all-white body as against Navy, where North Carolina and BYU got the white jersey with gold pants. **Final: Notre Dame 52, Syracuse 17.** Notre Dame finished the regular season 11-1 and is No. 4 in the committee's December 1 ranking; as an independent it has no conference title game.
 
-**January 1, Cotton Bowl, College Football Playoff quarterfinal**, AT&T Stadium, Arlington, Texas, noon Eastern on TNT, against the Iowa-Tennessee winner. Notre Dame is the No. 3 seed with a first-round bye, and the designated home team. Navy expected: **gold helmet, navy jersey, gold pants**, the standard home set, 5-0 this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**January 1, Cotton Bowl, College Football Playoff quarterfinal**, AT&T Stadium, Arlington, Texas, noon Eastern on TNT, against No. 11 Iowa, which beat Tennessee 25-24 in the first round. Notre Dame is the No. 3 seed with a first-round bye, and the designated home team. Navy expected: **gold helmet, navy jersey, gold pants**, the standard home set, 5-0 this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Lambeau Uniform Is the Best Story of the Opener
 
@@ -118,7 +120,7 @@ That gold helmet has real 23.9-karat gold in its paint, and we explain where it 
 
 **When does Notre Dame wear green in 2026?**
 
-Notre Dame wore green on Saturday, October 10, against Stanford at Notre Dame Stadium in the annual Irish Wear Green game. Confirmed from the game photos: gold helmet, Kelly green jersey and green pants, with the Leprechaun logo replacing the ND monogram on the shoulders. Notre Dame won 58-7 to move to 6-0. Most recently, Notre Dame wore the gold helmet, navy jersey and gold pants against SMU on November 21, confirmed from Notre Dame's game photos, and won 24-3, the third straight week in the standard home set after wins over Miami and Boston College. Notre Dame then wore the gold helmet, white jersey and white pants at Syracuse on November 28 and won 52-17. Its next game is the Cotton Bowl, a College Football Playoff quarterfinal, on January 1.
+Notre Dame wore green on Saturday, October 10, against Stanford at Notre Dame Stadium in the annual Irish Wear Green game. Confirmed from the game photos: gold helmet, Kelly green jersey and green pants, with the Leprechaun logo replacing the ND monogram on the shoulders. Notre Dame won 58-7 to move to 6-0. Most recently, Notre Dame wore the gold helmet, navy jersey and gold pants against SMU on November 21, confirmed from Notre Dame's game photos, and won 24-3, the third straight week in the standard home set after wins over Miami and Boston College. Notre Dame then wore the gold helmet, white jersey and white pants at Syracuse on November 28 and won 52-17. Its next game is the Cotton Bowl, a College Football Playoff quarterfinal, against Iowa on January 1.
 
 **What uniform is Notre Dame wearing against Wisconsin at Lambeau Field?**
 

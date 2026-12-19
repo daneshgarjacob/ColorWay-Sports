@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
 updatedDate: "2026-12-19"
-excerpt: "The 2026-27 College Football Playoff bracket is set: Georgia is the No. 1 seed, with Utah, Notre Dame and Wake Forest also getting byes. BYU beat Indiana 31-21 in the first round on December 18 and plays Georgia in the Peach Bowl; Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami are on Saturday, December 19. Every matchup, who is home, the quarterfinal bowls, and what every team is expected to wear based on its record in each look this season."
+excerpt: "The 2026-27 College Football Playoff bracket is set: Georgia is the No. 1 seed, with Utah, Notre Dame and Wake Forest also getting byes. BYU beat Indiana 31-21 in the first round on December 18 and plays Georgia in the Peach Bowl, and Iowa beat Tennessee 25-24 on December 19 and plays Notre Dame in the Cotton Bowl; Boise State at Texas and Texas Tech at Miami are also on Saturday, December 19. Every matchup, who is home, the quarterfinal bowls, and what every team is expected to wear based on its record in each look this season."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #2a2318 55%, #C5A44E 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
 cardStyle: words
@@ -17,6 +17,8 @@ The 2026-27 College Football Playoff bracket is set. **Georgia is the No. 1 seed
 
 Seeds are from the committee's final ranking and seeding, released Sunday, December 6 ([ESPN](https://espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff)). First-round days, times and networks are from [CBS Sports](https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/) and [Yahoo Sports](https://sports.yahoo.com/college-football/articles/college-football-playoff-dates-kickoff-190248666.html); quarterfinal hosts and times are from ESPN's postseason schedule. Every uniform below is labeled **Expected** until the school posts its look, and moves to **Confirmed** when it does.
 
+**Update, Saturday, December 19, afternoon: Iowa 25, Tennessee 24.** Iowa won at Neyland Stadium in the **black helmet with a CFP decal, white jersey and gold pants** shown in its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435), and Tennessee wore the **white helmet with a gold CFP logo, orange jersey and white pants** it posted on December 17. Hank Brown's 17-yard touchdown run with 2:35 left put Iowa ahead after Tennessee had taken a 24-19 lead, according to ESPN's play by play. Iowa is now 5-1 in this road look and plays No. 3 Notre Dame in the **Cotton Bowl** on Friday, January 1, at noon Eastern on TNT.
+
 **Update, Saturday, December 19:** Three first round games are today: **Iowa at Tennessee at noon Eastern on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, and Texas Tech at Miami at 7:30 p.m. on TNT**. On Friday night, **BYU beat Indiana 31-21** in Provo in the white helmet, royal jersey and white pants it posted, and Indiana wore the crimson helmet, white jersey and white pants, both confirmed from ESPN's game photos. BYU now plays No. 1 Georgia in the **Peach Bowl** on January 1. Since our last update, **Boise State** posted its full uniform on December 15 (blue helmet, white jersey, blue pants), **Tennessee** posted its full set on December 17 with white pants, **Texas Tech** posted its full uniform on December 17 (red helmet, white jersey, red pants), and **Miami** posted the **orange 2001 Tribute throwback** on December 17 (white helmet, orange jersey, white pants). For the quarterfinals, **Utah** posted on December 18 that it will wear the icy white helmet with its black uniform in the Fiesta Bowl. Texas has shown its helmet and jersey but not its pants, and Iowa has shown its helmet and jersey but not its pants. Game by game: [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
 
 **Update, December 15:** Four first round teams have now shown their playoff looks. **BYU** posted its full uniform on December 14: white helmet, royal jersey, white pants ([full story](/stories/byu-classic-royal-uniform-cfp-first-round-indiana-2026)). **Tennessee** showed its white helmet, with a new gold CFP logo on the back, and its orange jersey with the first round patch ([full story](/stories/tennessee-orange-uniform-playoff-helmet-decal-cfp-first-round-iowa-2026)). **Texas** showed its white helmet with CFP decals and its burnt orange jersey with the patch. **Texas Tech** showed its white jersey with the patch. Iowa, Miami, Indiana and Boise State have not posted their full looks. Game by game: [College Football Playoff First Round Uniforms](/stories/college-football-playoff-first-round-uniforms-2026).
@@ -25,9 +27,9 @@ Seeds are from the committee's final ranking and seeding, released Sunday, Decem
 
 - **Who is the No. 1 seed?** Georgia (12-1), the SEC champion. Utah (13-0) is No. 2, Notre Dame (11-1) No. 3 and Wake Forest (12-1) No. 4.
 - **What are the first-round games?** No. 9 Indiana at No. 8 BYU, No. 11 Iowa at No. 6 Tennessee, No. 12 Boise State at No. 5 Texas, and No. 10 Texas Tech at No. 7 Miami.
-- **When is the first round?** Friday, December 18 (Indiana at BYU, 8 p.m. Eastern; BYU won 31-21) and Saturday, December 19 (Iowa at Tennessee at noon Eastern on ABC and ESPN, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
+- **When is the first round?** Friday, December 18 (Indiana at BYU, 8 p.m. Eastern; BYU won 31-21) and Saturday, December 19 (Iowa at Tennessee at noon Eastern on ABC and ESPN; Iowa won 25-24, Boise State at Texas at 3:30 p.m. on TNT, Texas Tech at Miami at 7:30 p.m. on TNT).
 - **Who was left out?** USC, No. 12 in the committee's ranking, was the first team out, because Boise State took the fifth automatic bid. Alabama (No. 13) was next.
-- **Where are the quarterfinals?** Utah in the Fiesta Bowl on December 30; Notre Dame in the Cotton Bowl, Georgia against BYU in the Peach Bowl and Wake Forest in the Rose Bowl on January 1.
+- **Where are the quarterfinals?** Utah in the Fiesta Bowl on December 30; Notre Dame against Iowa in the Cotton Bowl, Georgia against BYU in the Peach Bowl and Wake Forest in the Rose Bowl on January 1.
 - **When and where is the national championship?** Monday, January 25, 2027, at Allegiant Stadium in Las Vegas, 7:30 p.m. Eastern on ABC and ESPN.
 
 ## The 12-Team Field
@@ -62,7 +64,7 @@ All four games are on the higher seed's campus, so the higher seed is the home t
 <thead><tr style="background: #0d0f14; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Game</th><th style="padding: 10px 12px; text-align: left;">Home team</th><th style="padding: 10px 12px; text-align: left;">Road team</th></tr></thead>
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 9 Indiana at No. 8 BYU<br>Friday, December 18, 8 p.m. ET, ESPN<br>LaVell Edwards Stadium, Provo, Utah</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">BYU, worn: <strong>white helmet, royal jersey, white pants</strong>. Final: BYU 31, Indiana 21</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana, worn: <strong>crimson helmet, white jersey, white pants</strong></td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee<br>Saturday, December 19, noon ET, ABC/ESPN<br>Neyland Stadium, Knoxville, Tenn.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, confirmed December 17: <strong>white helmet with CFP logo, orange jersey, white pants</strong></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa, shown December 15: <strong>black helmet, white jersey</strong>. Gold pants expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 11 Iowa at No. 6 Tennessee<br>Saturday, December 19, noon ET, ABC/ESPN<br>Neyland Stadium, Knoxville, Tenn.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Tennessee, worn: <strong>white helmet with CFP logo, orange jersey, white pants</strong></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa, worn: <strong>black helmet, white jersey, gold pants</strong>. Final: Iowa 25, Tennessee 24</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 12 Boise State at No. 5 Texas<br>Saturday, December 19, 3:30 p.m. ET, TNT<br>Darrell K Royal-Texas Memorial Stadium, Austin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas, shown December 14: <strong>white helmet with CFP decals, burnt orange jersey</strong>. White pants expected</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State, confirmed December 15: <strong>blue helmet, white jersey, blue pants</strong></td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">No. 10 Texas Tech at No. 7 Miami<br>Saturday, December 19, 7:30 p.m. ET, TNT<br>Hard Rock Stadium, Miami Gardens, Fla.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Miami, confirmed December 17: <strong>orange 2001 Tribute throwback, white helmet, orange jersey, white pants</strong></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech, confirmed December 17: <strong>red helmet, white jersey, red pants</strong></td></tr>
 </tbody></table></div>
@@ -82,14 +84,16 @@ Before the game, BYU was **7-0 at home** this season and **5-0 at home in the ro
 
 ### Iowa At Tennessee
 
-Tennessee showed its look in two videos on December 14 and 15: the **white helmet with the orange stripe and a gold CFP logo on the back**, and the **orange jersey with the first round patch**. Tennessee then posted the full set on December 17 as its "round one threads," with **white pants**, so it is **Confirmed**. It wore white pants with the orange jersey every time this season and is **4-1** in that set at home, the loss to Texas.
+**Final: Iowa 25, Tennessee 24.** Iowa wore the black helmet, white jersey and gold pants shown in its locker room photos before kickoff, and Tennessee wore the white helmet, orange jersey and white pants it posted. Iowa is now **5-1** in its road look and plays Notre Dame in the Cotton Bowl on January 1. Tennessee finished **6-2 at home** and 10-3 overall.
+
+Before the game, Tennessee showed its look in two videos on December 14 and 15: the **white helmet with the orange stripe and a gold CFP logo on the back**, and the **orange jersey with the first round patch**. Tennessee then posted the full set on December 17 as its "round one threads," with **white pants**, so it is **Confirmed**. It wore white pants with the orange jersey every time this season and came in **4-1** in that set at home, the loss to Texas. With the loss to Iowa it is **4-2**.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vol_Football/status/2132827954505757103"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Tennessee's helmet for the first round, posted December 15, via <a href="https://x.com/Vol_Football" target="_blank" rel="noopener">@Vol_Football</a></p>
 
- It also wore the Smokey Grey against Auburn and the Dark Mode set against Kentucky at home, winning both ([Tennessee uniform schedule](/stories/tennessee-uniform-schedule-2026)). Iowa showed its black helmet with a CFP decal and its white jersey with the first round patch on December 15, without the pants. It has worn the same road look in all five road games, the black helmet, white jersey and gold pants, and is **4-1** in it ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)), so gold pants are expected.
+ It also wore the Smokey Grey against Auburn and the Dark Mode set against Kentucky at home, winning both ([Tennessee uniform schedule](/stories/tennessee-uniform-schedule-2026)). Iowa showed its black helmet with a CFP decal and its white jersey with the first round patch on December 15, without the pants, and its locker room photos before kickoff on December 19 showed the gold pants. It had worn the same road look in all five road games, the black helmet, white jersey and gold pants, going **4-1** ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)), and is now **5-1** in it.
 
 ### Boise State At Texas
 
@@ -120,7 +124,7 @@ The top three seeds picked their bowls this year, and the bye team, as the highe
 <thead><tr style="background: #0d0f14; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Bowl</th><th style="padding: 10px 12px; text-align: left;">Date, time, TV</th><th style="padding: 10px 12px; text-align: left;">Stadium</th><th style="padding: 10px 12px; text-align: left;">Matchup</th><th style="padding: 10px 12px; text-align: left;">Bye team's look</th></tr></thead>
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Vrbo Fiesta Bowl</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Wednesday, December 30, 7:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">State Farm Stadium, Glendale, Ariz. (retractable roof, grass)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 2 Utah</strong> vs. Texas Tech-Miami winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Icy white helmet, black uniform</strong>. Confirmed December 18</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Goodyear Cotton Bowl Classic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, noon ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">AT&amp;T Stadium, Arlington, Texas (retractable roof, turf)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 3 Notre Dame</strong> vs. Iowa-Tennessee winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Gold helmet, navy jersey, gold pants</strong>. Expected</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Goodyear Cotton Bowl Classic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, noon ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">AT&amp;T Stadium, Arlington, Texas (retractable roof, turf)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 3 Notre Dame</strong> vs. No. 11 Iowa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Gold helmet, navy jersey, gold pants</strong>. Expected. Iowa is expected in white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Chick-fil-A Peach Bowl</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, 4 p.m. ET, ABC/ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Mercedes-Benz Stadium, Atlanta (retractable roof, turf)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 1 Georgia</strong> vs. No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Red helmet, red jersey, silver pants</strong>. Expected. BYU is expected in white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Rose Bowl Game</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, 8 p.m. ET, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Rose Bowl Stadium, Pasadena, Calif. (open air, grass)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 4 Wake Forest</strong> vs. Boise State-Texas winner</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Black helmet, black jersey, black pants</strong>. Expected</td></tr>
 </tbody></table></div>
@@ -179,7 +183,7 @@ Georgia, at 12-1 after beating Texas 34-17 for the SEC title. Utah (13-0) is No.
 
 **What are the College Football Playoff first-round matchups?**
 
-No. 9 Indiana at No. 8 BYU on Friday, December 18 at 8 p.m. Eastern on ESPN, which BYU won 31-21; No. 11 Iowa at No. 6 Tennessee on Saturday, December 19 at noon on ABC/ESPN; No. 12 Boise State at No. 5 Texas at 3:30 p.m. on TNT; and No. 10 Texas Tech at No. 7 Miami at 7:30 p.m. on TNT.
+No. 9 Indiana at No. 8 BYU on Friday, December 18 at 8 p.m. Eastern on ESPN, which BYU won 31-21; No. 11 Iowa at No. 6 Tennessee on Saturday, December 19 at noon on ABC/ESPN, which Iowa won 25-24; No. 12 Boise State at No. 5 Texas at 3:30 p.m. on TNT; and No. 10 Texas Tech at No. 7 Miami at 7:30 p.m. on TNT.
 
 **Who was the first team out of the College Football Playoff?**
 
@@ -193,13 +197,17 @@ Texas showed the white helmet, with new CFP decals, and the burnt orange jersey 
 
 BYU, 31-21, on Friday, December 18 in Provo. BYU wore the white helmet, royal jersey and white pants, and Indiana wore the crimson helmet, white jersey and white pants, both confirmed from ESPN's game photos. BYU plays No. 1 Georgia in the Peach Bowl on January 1 at 4 p.m. Eastern on ABC and ESPN.
 
+**Who won Iowa vs. Tennessee in the College Football Playoff?**
+
+Iowa, 25-24, on Saturday, December 19 at Neyland Stadium in Knoxville. Iowa wore the black helmet, white jersey and gold pants, and Tennessee wore the white helmet, orange jersey and white pants. Iowa plays No. 3 Notre Dame in the Cotton Bowl on January 1 at noon Eastern on TNT.
+
 **What will Georgia wear in the Peach Bowl?**
 
 Expected: the red helmet, red jersey and silver pants, against BYU. Georgia is the higher seed, is expected to be the home team, and wore that look in the same stadium to win the SEC title on December 5. It is 7-1 in the red jersey this season.
 
 **Which bowls host the 2026-27 CFP quarterfinals?**
 
-The Fiesta Bowl (Utah, Wednesday, December 30, 7:30 p.m. Eastern on TNT), the Cotton Bowl (Notre Dame, Friday, January 1, noon on TNT), the Peach Bowl (Georgia against BYU, 4 p.m. on ABC/ESPN) and the Rose Bowl (Wake Forest, 8 p.m. on ESPN).
+The Fiesta Bowl (Utah, Wednesday, December 30, 7:30 p.m. Eastern on TNT), the Cotton Bowl (Notre Dame against Iowa, Friday, January 1, noon on TNT), the Peach Bowl (Georgia against BYU, 4 p.m. on ABC/ESPN) and the Rose Bowl (Wake Forest, 8 p.m. on ESPN).
 
 **Which bowls host the 2026-27 CFP semifinals?**
 
