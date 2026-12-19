@@ -101,6 +101,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // ads.txt is served by Mediavine so the list of ad buyers stays current on
+      // its own. Our copied file went out of date three times (Oct, Dec 9, Dec 18)
+      // and each time new buyers could not bid until we refreshed it by hand.
+      {
+        source: "/ads.txt",
+        destination:
+          "https://adstxt.mediavine.com/sites/248fd8c4-77fb-4142-acb9-6610f6e7c3ea/ads.txt",
+        permanent: true,
+      },
       // Seven 2026-27 schedule posts were published on 2026-08-26 under bare
       // nicknames, then renamed the same afternoon so they carry their city
       // ("heat" -> "miami-heat"). The originals were live long enough to be
