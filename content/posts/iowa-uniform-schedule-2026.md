@@ -3,7 +3,7 @@ title: "Iowa Uniform Schedule 2026: Every Jersey and When the Hawkeyes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-19"
 excerpt: "Iowa uniform schedule 2026: every Hawkeyes jersey by game, the black home uniform, white road jersey, the all-black Cy-Hawk alternate, and what Iowa wears this week."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #FFCD00 130%)"
 cardStyle: words
@@ -86,7 +86,7 @@ Iowa runs one of the most stable wardrobes in the Big Ten. The helmet does not c
 
 **November 27 vs. Nebraska (Friday).** Black expected. The Heroes Game on Black Friday, an 11 a.m. Central kickoff on CBS, with Nebraska in white as the visitor. **Worn: black helmet, black jersey, gold pants**, the standard home look, with an American flag decal on the helmet, confirmed from ESPN's game highlights of the CBS broadcast. Nebraska wore a white helmet and white jersey. **Final: Iowa 31, Nebraska 7.**
 
-**December 19 at Tennessee, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Iowa is the No. 11 seed. Road white expected: **black helmet, white jersey, gold pants**, the look Iowa has worn in all five road games this season, going 4-1. Tennessee is expected in orange. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 19 at Tennessee, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Iowa is the No. 11 seed. Road white expected: **black helmet, white jersey, gold pants**, the look Iowa has worn in all five road games this season, going 4-1. Iowa showed the first round patch on its white jersey and a CFP decal on its black helmet on December 15; the pants were not shown. Tennessee posted its white helmet, orange jersey and white pants on December 17. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 

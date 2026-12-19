@@ -3,7 +3,7 @@ title: "UConn Uniform Schedule 2026: Every Jersey and When the Huskies Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-19"
 excerpt: "What UConn wears every game in 2026: the navy home set, the white road set, the new red alternate jersey, and the full week-by-week uniform schedule."
 gradient: "linear-gradient(135deg, #0C2340 0%, #1d3b66 55%, #E4002B 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 UConn had not worn an alternate uniform since 2016, and that streak is over. The Huskies revealed a red jersey in August, the first primarily red jersey any UConn team is believed to have worn, and it debuted on October 3 for Homecoming against Syracuse. This is the full UConn 2026 uniform schedule: the navy home set, the white road set, the new red alternate, and a week-by-week outlook for all twelve games in Jason Candle's first season, including a Friday night game at The Rent. We update this page as each combination is confirmed.
+
+**Update, December 18:** UConn beat Florida Atlantic **42-17** in the Boca Raton Bowl in a **white helmet, red jersey and white pants**, confirmed from ESPN's game highlights. It was the red jersey's second game, after Homecoming against Syracuse. Florida Atlantic, the home team, wore the navy helmet, white jersey and navy pants it posted. Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** UConn beat Old Dominion **29-21** on Senior Day in **all navy, navy helmet, navy jersey and navy pants**, confirmed from the game broadcast. Old Dominion wore a white helmet, white jersey and light blue pants.
 
@@ -62,6 +64,7 @@ It looks like a standalone jersey. There is no red helmet and no red pants. It w
   <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs James Madison</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy</div></div>
   <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Old Dominion</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Navy / Navy / Navy</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Wyoming</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
+  <div style="background: #C8102E; color: #ffffff; border: 2px solid #0C2340; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Florida Atlantic (Boca Raton Bowl)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Red / White</div></div>
 </div>
 
 **September 5 vs. Lafayette.** ★ Confirmed from UConn Athletics game photography: **navy helmet with the husky head, navy jersey, navy pants**, all navy for the home opener and Jason Candle's first game. UConn won 56-7 in front of 31,831 at Pratt & Whitney Stadium and set a school record with 671 total yards.
@@ -90,6 +93,8 @@ It looks like a standalone jersey. There is no red helmet and no red pants. It w
 
 **November 28 at Wyoming.** White expected. The regular season ends at War Memorial Stadium in Laramie, kickoff time to be announced, with Wyoming in brown at home. **Worn: navy helmet, white jersey, navy pants**, confirmed from UConn's and Wyoming's game photos, in the snow in Laramie. Wyoming wore a white helmet, brown jersey and gold pants. **Final: UConn 17, Wyoming 10.**
 
+**December 18 vs. Florida Atlantic, Boca Raton Bowl (Friday)**, Flagler Credit Union Stadium, Boca Raton, Fla., 11 a.m. Eastern on ESPNU. UConn was the visiting team in ESPN's listing, and with Florida Atlantic in white, it wore color. **Worn: white helmet, red jersey, white pants**, confirmed from ESPN's game highlights. Florida Atlantic wore the navy helmet, white jersey and navy pants it posted on December 16. **Final: UConn 42, Florida Atlantic 17.** Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
 Here is the home slate the way UConn announced it in January, the first graphic of the Candle era.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
@@ -108,7 +113,7 @@ Through its first six games, UConn wore all navy in its first two home games, al
 
 **What jersey is UConn wearing this week?**
 
-UConn wore all navy, a navy helmet, navy jersey and navy pants, against Old Dominion on Saturday, November 21, Senior Day, confirmed from the game broadcast, and won 29-21. Earlier it played at Air Force, hosted North Carolina and beat James Madison 46-22 on November 14; we have not logged the uniforms from those games yet. Next is the regular season finale at Wyoming on November 28, where white is expected. The week-by-week grid above lists every game with the expected uniform.
+UConn wore all navy, a navy helmet, navy jersey and navy pants, against Old Dominion on Saturday, November 21, Senior Day, confirmed from the game broadcast, and won 29-21. Earlier it played at Air Force, hosted North Carolina and beat James Madison 46-22 on November 14; we have not logged the uniforms from those games yet. In the regular season finale at Wyoming on November 28, UConn wore a navy helmet, white jersey and navy pants in the snow and won 17-10. In the Boca Raton Bowl against Florida Atlantic on Friday, December 18, UConn wore a white helmet, the red jersey and white pants, confirmed from ESPN's game highlights, and won 42-17. The week-by-week grid above lists every game.
 
 **What are UConn's football uniforms for 2026?**
 

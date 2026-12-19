@@ -1,9 +1,9 @@
 ---
-title: "BYU Will Wear Its Classic Royal Uniform For Its First College Football Playoff Game Against Indiana"
+title: "BYU Wore Its Classic Royal Uniform And Beat Indiana 31-21 In Its First College Football Playoff Game"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-14"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-19"
 excerpt: "BYU posted its Gameday Threads for the College Football Playoff first round against Indiana: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. It is the same helmet, jersey and pants BYU wore in home wins over Notre Dame and Cincinnati this season. Kickoff, TV, what Indiana is expected to wear and BYU's record in the look."
 gradient: "linear-gradient(135deg, #0062B8 0%, #0062B8 55%, #ffffff 56%, #d9e2f2 100%)"
 cardStyle: words
@@ -22,11 +22,11 @@ league: "college"
 teams: ["byu-cougars", "indiana-hoosiers"]
 ---
 
-**Update, Friday, December 18:** It is game day. BYU hosts Indiana tonight at 8 p.m. Eastern on ESPN in the white helmet, royal jersey and white pants below. BYU also painted its field for the game: see [our close look at the playoff end zone](/stories/byu-playoff-field-paint-cfp-first-round-lavell-edwards-stadium-2026).
+**Final: BYU 31, Indiana 21.** BYU beat the defending national champions on Friday night, December 18, in the **white helmet with royal stripes and a royal facemask, royal jersey and white pants** it posted, with the first round patch on the jersey, confirmed from ESPN's game photos. Indiana wore the **crimson helmet, white jersey and white pants**. BYU is now 3-0 in this exact look and plays No. 1 Georgia in the Peach Bowl on January 1. BYU also painted its field for the game: see [our close look at the playoff end zone](/stories/byu-playoff-field-paint-cfp-first-round-lavell-edwards-stadium-2026).
 
 **BYU is going classic for its College Football Playoff debut.** The Cougars posted their Gameday Threads for Friday's first round game against Indiana on Monday morning, December 14: a **white helmet with royal stripes and a royal facemask**, the **royal jersey** and **white pants**. BYU's caption: "a classic look for the @CFBPlayoff." The No. 8 seed hosts No. 9 Indiana on **Friday, December 18, at 8 p.m. Eastern (6 p.m. in Provo) on ESPN**, at LaVell Edwards Stadium in Provo, Utah.
 
-It is the same helmet, jersey and pants BYU wore in its two biggest home games this season, a **28-24 win over Notre Dame** on October 17 and a **42-10 win over Cincinnati** on November 28. That makes BYU **2-0 in this exact combination** this season, and Friday will be the third time it wears it ([Sports Illustrated's BYU site](https://www.si.com/college/byu/football/byu-football-to-wear-classic-uniforms-for-cfp-debut-against-indiana) also counts it as the third).
+It is the same helmet, jersey and pants BYU wore in its two biggest home games this season, a **28-24 win over Notre Dame** on October 17 and a **42-10 win over Cincinnati** on November 28. That makes BYU **2-0 in this exact combination** this season going into the game, and Friday was the third time it wore it ([Sports Illustrated's BYU site](https://www.si.com/college/byu/football/byu-football-to-wear-classic-uniforms-for-cfp-debut-against-indiana) also counts it as the third).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2132518992397078789"></a></blockquote>
@@ -38,8 +38,9 @@ It is the same helmet, jersey and pants BYU wore in its two biggest home games t
 - **What uniform is BYU wearing against Indiana?** White helmet with royal stripes and a royal facemask, royal jersey with white numbers, white pants. BYU posted it on December 14.
 - **When is BYU vs. Indiana?** Friday, December 18, 8 p.m. Eastern (6 p.m. Mountain) on ESPN, at LaVell Edwards Stadium in Provo.
 - **Has BYU worn this before?** Yes, twice this season, both wins: 28-24 over Notre Dame on October 17 and 42-10 over Cincinnati on November 28.
-- **What will Indiana wear?** Indiana has not posted its full look. As the road team it is expected in white, most likely its crimson helmet, white jersey and white pants. Its December 11 "Postseason prep" video shows the playoff patch being sewn onto white jerseys.
-- **Who plays the winner?** No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1.
+- **What did Indiana wear?** The crimson helmet, white jersey and white pants, confirmed from ESPN's game photos.
+- **Who won?** BYU, 31-21.
+- **Who does BYU play next?** No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1.
 
 ## What BYU Is Wearing Against Indiana
 
@@ -72,7 +73,7 @@ BYU went **7-0 at LaVell Edwards Stadium** this season: 5-0 in the royal jersey 
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">vs. Notre Dame, October 17</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">White helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Won 28-24</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">vs. Cincinnati, November 28</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">White helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Won 42-10</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">vs. Indiana, December 18 (CFP first round)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">White helmet, royal jersey, white pants (posted)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, 8 p.m. ET, ESPN</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">vs. Indiana, December 18 (CFP first round)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">White helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Won 31-21</td></tr>
 </tbody></table></div>
 
 The other royal home games: Utah Tech in the royal helmet, royal jersey and white pants; Arizona in the white helmet over all royal; and Baylor in the white helmet, royal jersey and royal pants. All three were wins. Notre Dame wore its gold helmet, white jersey and gold pants in Provo on October 17, and Cincinnati wore a red helmet, white jersey and black pants.
@@ -84,7 +85,9 @@ This is the look BYU's last Gameday Threads post showed, for the Cincinnati fina
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">BYU's white helmet, royal jersey and white pants for Cincinnati, posted November 23, via <a href="https://x.com/BYUfootball" target="_blank" rel="noopener">@BYUfootball</a></p>
 
-## What Indiana Is Expected To Wear
+## What Indiana Wore
+
+Indiana wore the **crimson helmet, white jersey and white pants**, as expected, confirmed from ESPN's game photos. Before the game:
 
 Indiana is the visitor, so it is expected in white. Its road set this season has been the **crimson helmet, white jersey and white pants**, worn at Nebraska, Michigan and Washington (2-1), and it also won once in all white at Rutgers ([Indiana uniform schedule](/stories/indiana-uniform-schedule-2026)). Indiana has not posted its full first round combination yet. Its "Postseason prep" video on December 11 shows the new College Football Playoff first round patch being sewn onto white jerseys:
 
@@ -115,17 +118,17 @@ Yes. BYU wore the white helmet, royal jersey and white pants in its 28-24 home w
 
 **What is BYU's record in the white helmet, royal jersey and white pants?**
 
-2-0 this season: Notre Dame and Cincinnati. BYU is 5-0 in the royal jersey at home and 7-0 at home overall.
+3-0 this season: Notre Dame, Cincinnati and Indiana in the playoff first round. BYU is 6-0 in the royal jersey at home and 8-0 at home overall.
 
 **Is BYU wearing navy against Indiana?**
 
 No. BYU posted the royal jersey. It wore navy twice at home this season, both wins.
 
-**What will Indiana wear against BYU?**
+**What did Indiana wear against BYU?**
 
-Indiana has not posted its full look. As the road team it is expected in white, most likely the crimson helmet, white jersey and white pants it wore at Nebraska, Michigan and Washington. Its December 11 prep video shows the playoff patch going onto white jerseys.
+The crimson helmet, white jersey and white pants, the road set it wore at Nebraska, Michigan and Washington, confirmed from ESPN's game photos. Its December 11 prep video had shown the playoff patch going onto white jerseys.
 
-**What time is BYU vs. Indiana and what channel is it on?**
+**When was BYU vs. Indiana and what channel was it on?**
 
 Friday, December 18, at 8 p.m. Eastern, 6 p.m. Mountain, on ESPN.
 
@@ -135,9 +138,9 @@ LaVell Edwards Stadium in Provo, Utah, BYU's home field. In the 12-team format, 
 
 **Is this BYU's first College Football Playoff game?**
 
-Yes. Friday is BYU's College Football Playoff debut and its first home playoff game.
+Yes. Friday, December 18, was BYU's College Football Playoff debut and its first home playoff game, and BYU won 31-21.
 
-**Who does the BYU-Indiana winner play?**
+**Who does BYU play next?**
 
 No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1.
 
@@ -154,4 +157,4 @@ Yes. BYU's December 14 video shows the new first round patch being sewn onto its
 - **BYU's full season:** [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026), including the [all-white look at Kansas](/stories/byu-all-white-uniform-royal-facemask-kansas-2026) and the [all-navy look against Arizona State](/stories/byu-all-navy-uniforms-arizona-state-2026).
 - **Indiana's full season:** [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
-We update this page when Indiana posts its uniform, and with the result.
+We update this page when BYU posts its Peach Bowl uniform.

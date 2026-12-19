@@ -3,7 +3,7 @@ title: "Alabama Uniform Schedule 2026: Every Jersey and When the Crimson Tide We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-19"
 excerpt: "What Alabama wears every game in 2026. Crimson at home, white on the road, and why the Tide's uniform schedule is the most locked-down in the SEC."
 gradient: "linear-gradient(135deg, #9E1B32 0%, #2a0a10 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Alabama is wearing this week? This is the full Alabama 2026 uniform schedule, game by game. The short version: crimson at home, white on the road, and almost nothing else, because Alabama guards its uniform more carefully than any program in the sport.
 
-**Update, November 28:** Alabama wore the **crimson helmet, crimson jersey and white pants** in the Iron Bowl, confirmed from ESPN's game highlights, and lost **30-23** to Auburn, which wore all white. The regular season is complete at 9-3; Alabama's bowl or playoff destination is still to be set.
+**Update, December 18:** Alabama beat Cincinnati **37-27** in the Gasparilla Bowl in Tampa in the **crimson helmet, crimson jersey and white pants**, confirmed from ESPN's game highlights, and finished the season 10-3. Alabama was the home team in ESPN's listing. Cincinnati wore a black helmet, white jersey and black pants. Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+**Update, November 28:** Alabama wore the **crimson helmet, crimson jersey and white pants** in the Iron Bowl, confirmed from ESPN's game highlights, and lost **30-23** to Auburn, which wore all white. The regular season is complete at 9-3.
 
 **Update, November 21:** Alabama wore the standard home uniform against Chattanooga, a **crimson helmet, crimson jersey and white pants**, confirmed from the game broadcast, and won **47-0**.
 
@@ -41,7 +43,7 @@ The numbered helmet is the detail that makes it. No logo, no wordmark, just the 
 
 ## The Full Alabama 2026 Uniform Schedule, Week by Week
 
-Twelve games, seven at Bryant-Denny, no alternates announced.
+Twelve regular season games, seven at Bryant-Denny, plus the Gasparilla Bowl. No alternates announced.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(138px, 1fr)); gap: 10px; margin: 1.5em 0;">
   <div style="background: #9E1B32; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">SEP 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs East Carolina</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / Crimson / White</div></div>
@@ -57,6 +59,7 @@ Twelve games, seven at Bryant-Denny, no alternates announced.
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Vanderbilt</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / White / White</div></div>
   <div style="background: #9E1B32; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chattanooga</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson / Crimson / White</div></div>
   <div style="background: #9E1B32; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Auburn</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson</div></div>
+  <div style="background: #9E1B32; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cincinnati (Gasparilla Bowl)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Crimson</div></div>
 </div>
 
 SEC home teams wear color and visitors wear white, so the road games below are close to automatic.
@@ -93,6 +96,8 @@ SEC home teams wear color and visitors wear white, so the road games below are c
 
 **November 28 vs. Auburn**, Tuscaloosa. The Iron Bowl at home. Crimson. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from ESPN's game highlights. Auburn wore all white. **Final: Auburn 30, Alabama 23.**
 
+**December 18 vs. Cincinnati, Gasparilla Bowl (Friday)**, Raymond James Stadium, Tampa, 2:30 p.m. Eastern on ESPN. Alabama was the home team in ESPN's listing. **Worn: crimson helmet, crimson jersey, white pants**, confirmed from ESPN's game highlights. Cincinnati wore a black helmet, white jersey and black pants. **Final: Alabama 37, Cincinnati 27.** Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
 ## The LSU Game Is the Only Real Question
 
 LSU is the one program in the SEC that regularly wears white at home, and Alabama's trip to Baton Rouge on **November 7** is the only game on this schedule where the Tide might not be in the expected jersey. If LSU goes white, Alabama wears crimson on the road. LSU did go white, and Alabama wore the crimson helmet, crimson jersey and white pants on the road, confirmed from the game broadcast, and won 31-13.
@@ -109,7 +114,7 @@ Want every big game in one place? Our [college football Week 5 uniform guide](/s
 
 **What jersey is Alabama wearing this week?**
 
-Alabama wore the crimson helmet, crimson jersey and white pants against Auburn in the Iron Bowl on Saturday, November 28, confirmed from ESPN's game highlights, and lost 30-23. Auburn wore all white. That was the regular season finale, so Alabama's next game is a bowl or playoff game that has not been set yet.
+Alabama wore the crimson helmet, crimson jersey and white pants against Auburn in the Iron Bowl on Saturday, November 28, confirmed from ESPN's game highlights, and lost 30-23. Auburn wore all white. In the Gasparilla Bowl against Cincinnati on Friday, December 18, Alabama wore the same crimson helmet, crimson jersey and white pants, confirmed from ESPN's game highlights, and won 37-27 to finish 10-3.
 
 **Does Alabama have alternate uniforms in 2026?**
 

@@ -3,7 +3,7 @@ title: "Tennessee Shows Its Playoff Uniform For Iowa: The White Helmet With A CF
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-15"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-19"
 excerpt: "Tennessee posted two videos for its College Football Playoff first round game against Iowa: a white helmet with the orange stripe and a gold CFP logo on the back, and the first round patch being stitched onto orange jerseys. Kickoff, TV, every detail Tennessee showed, what Iowa is expected to wear, and the Vols' record in each uniform this season."
 gradient: "linear-gradient(135deg, #FF8200 0%, #FF8200 55%, #ffffff 56%, #f1f1f1 100%)"
 cardStyle: words
@@ -23,6 +23,8 @@ The helmet video, captioned "gearing up," walks around a white Tennessee helmet 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Tennessee's helmet for the College Football Playoff first round against Iowa, posted December 15, via <a href="https://x.com/Vol_Football" target="_blank" rel="noopener">@Vol_Football</a></p>
 
+**Update, Saturday, December 19:** It is game day. Tennessee hosts Iowa today at noon Eastern on ABC and ESPN in the white helmet, orange jersey and white pants it posted. Iowa's "finishing touches" post on December 15 shows the first round patch on its **white jersey** and a CFP decal on its **black helmet**; it did not show the pants, and gold pants are expected ([Iowa's post](https://x.com/HawkeyeFootball/status/2133004267963478036)).
+
 **Update, December 17:** Tennessee posted the full uniform on Thursday, captioned "round one threads": the **white helmet, orange jersey and white pants**. The graphic shows a player in the complete set with the first round patch on the chest of the orange jersey, so the pants, the one piece missing from the two videos, are now confirmed as white.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
@@ -35,7 +37,7 @@ The helmet video, captioned "gearing up," walks around a white Tennessee helmet 
 - **What is Tennessee wearing against Iowa?** The white helmet with the orange stripe and a gold CFP logo on the back, and the orange jersey with the first round patch. Tennessee showed both in videos on December 14 and 15, then posted the full set with **white pants** on December 17 as its "round one threads." It is the same combination Tennessee wore in all five orange games this season.
 - **When is Tennessee vs. Iowa?** Saturday, December 19, noon Eastern on ABC and ESPN, at Neyland Stadium in Knoxville.
 - **What is Tennessee's record in orange this season?** 4-1 in the white helmet, orange jersey and white pants: Furman, Kennesaw State, Alabama and LSU, with the only loss to Texas, 20-17.
-- **What will Iowa wear?** Iowa has not shown its look for the game. It wore the black helmet, white jersey and gold pants in all five road games this season, going 4-1.
+- **What will Iowa wear?** The black helmet and white jersey, which Iowa showed on December 15 with the first round patch and a CFP helmet decal. Gold pants are expected: it wore the black helmet, white jersey and gold pants in all five road games this season, going 4-1.
 - **Who plays the winner?** No. 3 Notre Dame in the Cotton Bowl, a College Football Playoff quarterfinal, on January 1.
 
 ## What Tennessee Showed
@@ -86,7 +88,7 @@ Tennessee last wore the orange jersey on November 21, a 27-13 win over LSU, in t
 
 ## What Iowa Is Expected To Wear
 
-Iowa is the visitor, so it is expected in white. It wore the **black helmet, white jersey and gold pants** in all five road games this season, going **4-1**: wins at Michigan, Washington, Northwestern and Illinois, and a 13-10 loss at Minnesota ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)). Iowa's game week posts since December 12 are promotional art and a captains photo, not a uniform post. Every visitor to Neyland Stadium this season wore white except Alabama, whose color against color game both schools agreed to in August.
+Iowa is the visitor, so it is expected in white. It wore the **black helmet, white jersey and gold pants** in all five road games this season, going **4-1**: wins at Michigan, Washington, Northwestern and Illinois, and a 13-10 loss at Minnesota ([Iowa uniform schedule](/stories/iowa-uniform-schedule-2026)). Iowa's "finishing touches" post on December 15 shows the first round patch on its **white jersey** and a CFP decal on its **black helmet**; it did not show the pants. Every visitor to Neyland Stadium this season wore white except Alabama, whose color against color game both schools agreed to in August.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2124283179402240001"></a></blockquote>
@@ -123,7 +125,7 @@ No. Tennessee's videos show the white helmet and the orange jersey. Dark Mode (K
 
 **What will Iowa wear against Tennessee?**
 
-Iowa has not shown its look. As the road team it is expected in white, most likely the black helmet, white jersey and gold pants it wore in all five road games this season.
+The black helmet and white jersey, which Iowa showed on December 15 with the first round patch and a CFP helmet decal. It has not shown the pants; gold is expected, as in all five road games this season.
 
 **What time is Tennessee vs. Iowa and what channel is it on?**
 

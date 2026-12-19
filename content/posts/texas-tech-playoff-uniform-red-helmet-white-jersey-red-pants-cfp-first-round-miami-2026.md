@@ -3,7 +3,8 @@ title: "Texas Tech Posts Its Playoff Uniform For Miami: Red Helmet, White Jersey
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-17"
-excerpt: "Texas Tech posted its \"CFP Round 1 Threads\" for Saturday's College Football Playoff first round game at Miami: a red helmet, white jersey and red pants, with the first round patch on the chest. Kickoff, TV, every detail Texas Tech showed, what Miami is expected to wear, and the Red Raiders' record in each piece this season."
+updatedDate: "2026-12-19"
+excerpt: "Texas Tech posted its \"CFP Round 1 Threads\" for Saturday's College Football Playoff first round game at Miami: a red helmet, white jersey and red pants, with the first round patch on the chest. Kickoff, TV, every detail Texas Tech showed, what Miami is wearing, and the Red Raiders' record in each piece this season."
 gradient: "linear-gradient(135deg, #CC0000 0%, #CC0000 55%, #000000 56%, #1a0505 100%)"
 cardStyle: words
 kicker: "Uniform News"
@@ -12,6 +13,8 @@ logoSrc2: "/logos/teams/ncaa-miami-hurricanes.png"
 league: "college"
 teams: ["texas-tech-red-raiders", "miami-hurricanes"]
 ---
+
+**Update, Saturday, December 19:** It is game day. Texas Tech plays at Miami tonight at 7:30 p.m. Eastern on TNT. Miami posted its "CFP First Round Uniform Combo" on December 17: the **orange 2001 Tribute throwback**, a **white helmet with the orange and green center stripe, the orange jersey with the green and white shoulder stripes, and white pants** ([Miami's post](https://x.com/CanesFootball/status/2133605053722427499)). Miami is 2-0 in that set this season.
 
 **Texas Tech is going red, white and red for its playoff game at Miami.** On Thursday night, December 17, Texas Tech posted its "CFP Round 1 Threads" for Saturday's College Football Playoff first round game: a **red helmet, white jersey and red pants**. The No. 10 seed plays at No. 7 Miami on **Saturday, December 19, at 7:30 p.m. Eastern on TNT**, at Hard Rock Stadium in Miami Gardens.
 
@@ -27,7 +30,7 @@ Texas Tech posted the graphic in a video and then seven photos, captioned "Say o
 - **What is Texas Tech wearing at Miami?** The red helmet, white jersey and red pants, from the "CFP Round 1 Threads" the team posted on December 17.
 - **When is Texas Tech vs. Miami?** Saturday, December 19, 7:30 p.m. Eastern on TNT, at Hard Rock Stadium in Miami Gardens, Fla.
 - **Has Texas Tech worn this combination before this season?** Once: a 29-7 win at Colorado on October 3.
-- **What will Miami wear?** Our Miami schedule page lists the game as "Orange expected": white helmet, orange jersey, white pants.
+- **What will Miami wear?** The orange 2001 Tribute throwback: white helmet, orange jersey, white pants, posted by Miami on December 17.
 - **Who plays the winner?** No. 2 Utah in the Fiesta Bowl, a College Football Playoff quarterfinal, on December 30.
 
 ## What Texas Tech Showed
@@ -50,13 +53,13 @@ From our [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule
 
 Texas Tech's last road game before the title game was at Baylor on November 21, in a red helmet, white jersey and black pants. The playoff look swaps the black pants for red.
 
-## What Miami Is Expected To Wear
+## What Miami Is Wearing
 
-Miami is the home team and the higher seed. Our [Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026) lists the game as "Orange expected": the **white helmet, orange jersey and white pants**. As of our first round guide, Miami had posted nothing on its uniform for the game.
+Miami is the home team and the higher seed. Miami posted its "CFP First Round Uniform Combo" on December 17: the **orange 2001 Tribute throwback**, a **white helmet with the orange and green center stripe, the orange jersey with the green and white shoulder stripes, and white pants**. It is the home half of the [2001 throwbacks](/stories/miami-2001-throwback-uniforms) ([Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)).
 
 Miami went **7-0 at Hard Rock Stadium** in the regular season and is **5-0 in an orange jersey** there: 3-0 in the base orange set (Florida A&amp;M, Florida State, Boston College) and 2-0 in the orange 2001 Tribute throwback (Pitt, Duke). The base orange set is what Miami wore in its last home game, a 45-11 win over Boston College on November 28. Its most recent game was the ACC Championship Game against Wake Forest on December 5, a 34-31 loss, in all white.
 
-If Miami wears orange, it is red, white and red against white, orange and white.
+That makes it red, white and red against white, orange and white.
 
 ## More College Football Playoff Uniforms
 
@@ -67,4 +70,4 @@ If Miami wears orange, it is red, white and red against white, orange and white.
 - **Texas Tech's full season:** [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule-2026).
 - **Miami's full season:** [Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026).
 
-We update this page when Miami posts its uniform, and with the result.
+We update this page with the result.

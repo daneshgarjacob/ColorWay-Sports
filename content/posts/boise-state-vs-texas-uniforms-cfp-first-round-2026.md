@@ -3,7 +3,7 @@ title: "Boise State Vs. Texas Uniforms: The Blue Turf Team In Austin, What Each 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-19"
 excerpt: "No. 12 Boise State plays at No. 5 Texas in the College Football Playoff first round on Saturday, December 19, at 3:30 p.m. Eastern on TNT. Texas is expected in burnt orange, the only home look it owns, which puts Boise State in white. What each team will wear, Boise State's record away from its blue turf, and both teams' records in every uniform."
 gradient: "linear-gradient(135deg, #0033A0 0%, #0033A0 48%, #BF5700 52%, #BF5700 100%)"
 cardStyle: words
@@ -13,6 +13,8 @@ teams: ["boise-state-broncos", "texas-longhorns"]
 ---
 
 **No. 12 Boise State plays at No. 5 Texas on Saturday, December 19, at 3:30 p.m. Eastern on TNT**, in the College Football Playoff first round at Darrell K Royal-Texas Memorial Stadium in Austin. It is the bracket's most predictable uniform game. Texas has one home look, the **white helmet, burnt orange jersey and white pants**, and has worn it in every home game. That leaves Boise State, the team known for its blue field, in **white**, away from its blue field. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1.
+
+**Update, Saturday, December 19:** It is game day. Boise State plays at Texas today at 3:30 p.m. Eastern on TNT. Boise State is confirmed in the blue helmet, white jersey and blue pants it posted on December 15. Texas has shown its white helmet and burnt orange jersey, and white pants are expected.
 
 **Update, December 15:** **Texas showed its look** on Monday night, December 14: the white helmet with new CFP logo decals on the front and back, and the burnt orange jersey with the first round patch. The pants were not shown. On Tuesday, Texas also showed its field, with black and gold CFP First Round logos painted on both 25-yard lines ([every detail of the playoff field](/stories/texas-cfp-first-round-field-logo-dkr-boise-state-2026)).
 

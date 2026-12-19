@@ -3,7 +3,7 @@ title: "Texas Uniform Schedule 2026: What the Longhorns Wear Every Game"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-19"
 excerpt: "Texas Longhorns uniform schedule 2026: burnt orange at home, the white road set, and why Texas is one of the few programs that refuses alternates. Every game."
 gradient: "linear-gradient(135deg, #BF5700 0%, #2a1607 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Texas is wearing this week? The answer is easier here than anywhere else in college football, and that is the whole story. This is the full Texas 2026 uniform schedule, game by game, plus why the Longhorns are the one major program you can predict twelve months out.
+
+**Update, December 19:** Texas hosts Boise State in the College Football Playoff first round today at 3:30 p.m. Eastern on TNT. On December 14 Texas posted photos of its **white helmet with new CFP logo decals** on the front and back and the **first round patch on its burnt orange jerseys** ([Texas's post](https://x.com/TexasFootball/status/2132654397482037392)). The pants were not shown, and white pants are expected. Boise State posted its blue helmet, white jersey and blue pants on December 15. Every first round look: our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
 
 **Update, December 6:** Texas is the **No. 5 seed** in the College Football Playoff and hosts **No. 12 Boise State** in the first round on Saturday, December 19, at 3:30 p.m. Eastern on TNT. Burnt orange is expected at home. The winner plays Wake Forest in the Rose Bowl. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
@@ -84,7 +86,7 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
 
 **December 5 vs. Georgia, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Texas clinched with the win at Texas A&M. Georgia is the designated home team in ESPN's listing, and the icy whites are expected. Texas wore all white in the 2024 SEC Championship Game against Georgia even as the designated home team. **Worn: white helmet, white jersey, white pants**, the icy whites, confirmed from ESPN's game photos and highlights. Georgia wore the red helmet, red jersey and silver pants. **Final: Georgia 34, Texas 17.** The full game: [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
-**December 19 vs. Boise State, College Football Playoff first round**, Darrell K Royal-Texas Memorial Stadium, Austin, 3:30 p.m. Eastern on TNT. Texas is the No. 5 seed and hosts No. 12 Boise State. Burnt orange expected: **white helmet, burnt orange jersey, white pants**, the only home look Texas owns, and it is 6-1 at home in it this season. Boise State is expected in white. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 19 vs. Boise State, College Football Playoff first round**, Darrell K Royal-Texas Memorial Stadium, Austin, 3:30 p.m. Eastern on TNT. Texas is the No. 5 seed and hosts No. 12 Boise State. Burnt orange expected: **white helmet, burnt orange jersey, white pants**, the only home look Texas owns, and it is 6-1 at home in it this season. Texas showed the white helmet, with new CFP decals, and the burnt orange jersey with the first round patch on December 14; the pants were not shown. Boise State posted its blue helmet, white jersey and blue pants on December 15. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Two Games Worth Watching
 

@@ -3,7 +3,7 @@ title: "Cincinnati Uniform Schedule 2026: Every Jersey and When the Bearcats Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-19"
 excerpt: "Cincinnati Bearcats uniform schedule 2026: every jersey and helmet week by week, from the all-red opener to black at Nipp at Night and white on the road."
 gradient: "linear-gradient(135deg, #000000 0%, #1f1f1f 55%, #E00122 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Cincinnati has worn a different uniform in each of its first five games this season, from all red under a white Cincy script helmet against Boston College to head-to-toe white at Arizona. This is the full Cincinnati 2026 uniform schedule: the black, red and white Nike sets, the helmet rotation, and a week-by-week outlook for all twelve games, including the Victory Bell game the Bearcats won at TQL Stadium. We update this page as each combination is confirmed.
+
+**Update, December 18:** Cincinnati lost **37-27** to Alabama in the Gasparilla Bowl in Tampa in a **black helmet, white jersey and black pants**, confirmed from ESPN's game highlights. Cincinnati was the visiting team in ESPN's listing. Alabama wore the crimson helmet, crimson jersey and white pants. Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Cincinnati wore a **red helmet, black jersey and black pants** against Colorado in the last home game, confirmed from the game broadcast, and won **35-28**. Colorado wore a white helmet, gold jersey and white pants.
 
@@ -48,6 +50,7 @@ The current wardrobe arrived in July 2025 with the start of Cincinnati's Nike de
   <div style="background: #f1f3f8; color: #333; border: 2px solid #E00122; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Iowa State</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Black</div></div>
   <div style="background: #111111; color: #ffffff; border: 2px solid #E00122; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Colorado</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / Black / Black</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at BYU</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / White / Black</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 2px solid #E00122; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Alabama (Gasparilla Bowl)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / White / Black</div></div>
 </div>
 
 **September 5 vs. Boston College.** ★ Confirmed from the broadcast: **white helmet with the Cincy script, red jersey, red pants**, the Cincy Red set head to toe under a white shell for the 3:30 p.m. opener at Nippert Stadium. It is the same all-red formula Cincinnati used to open 2025 against Nebraska, with the helmet flipped from red to white. Boston College wore gold helmets, white jerseys and gold pants. Cincinnati won 34-15.
@@ -82,6 +85,8 @@ The current wardrobe arrived in July 2025 with the start of Cincinnati's Nike de
 
 **November 28 at BYU.** White expected. The regular season finale in Provo, where BYU wears royal at home. BYU has announced its look for the game: a **white helmet, royal jersey and white pants**, posted on Monday of game week as "Classic"; see the [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026). Cincinnati has not posted its uniform yet. **Worn: red helmet, white jersey, black pants**, confirmed from ESPN's game highlights. BYU wore its announced white helmet, royal jersey and white pants. **Final: BYU 42, Cincinnati 10.**
 
+**December 18 vs. Alabama, Gasparilla Bowl (Friday)**, Raymond James Stadium, Tampa, 2:30 p.m. Eastern on ESPN. Cincinnati was the visiting team in ESPN's listing. **Worn: black helmet, white jersey, black pants**, the same road set as Houston and Iowa State, confirmed from ESPN's game highlights. Alabama wore the crimson helmet, crimson jersey and white pants. **Final: Alabama 37, Cincinnati 27.** Every bowl: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
 ## The Bottom Line
 
 The first two games brought two different sets and two different helmets: Cincinnati went all red under the white script shell for the opener and black under the red C-Paw shell for the first night game. That is the pattern to expect all fall. Road dates at Arizona, West Virginia, Houston, Iowa State and BYU should be white, and every home date is a choice between black and red, with three helmet colors and two logos on top. Then came black helmet, red jersey and black pants for the Victory Bell game at TQL Stadium, and all black for the 31-26 Big 12 opener win over Kansas State, The fifth was all white, helmet included, at Arizona on October 3, a 34-7 loss, which made five games in five different combinations. Since then we have logged a red helmet, white jersey and red pants at West Virginia, all red against Texas Tech, and a black helmet, white jersey and black pants at Houston. The grid above has every date, and we fill in the stars as each uniform is confirmed.
@@ -90,7 +95,7 @@ The first two games brought two different sets and two different helmets: Cincin
 
 **What jersey is Cincinnati wearing this week?**
 
-Cincinnati wore a red helmet, black jersey and black pants against Colorado at Nippert Stadium on Saturday, November 21, the last home game, confirmed from the game broadcast, and won 35-28. The two weeks before, it wore a black helmet, white jersey and black pants in losses at Houston and Iowa State. In the regular season finale at BYU on November 28, Cincinnati wore a red helmet, white jersey and black pants, confirmed from ESPN's game highlights, and lost 42-10. The grid above lists every game, and we update it as each combination is confirmed.
+Cincinnati wore a red helmet, black jersey and black pants against Colorado at Nippert Stadium on Saturday, November 21, the last home game, confirmed from the game broadcast, and won 35-28. The two weeks before, it wore a black helmet, white jersey and black pants in losses at Houston and Iowa State. In the regular season finale at BYU on November 28, Cincinnati wore a red helmet, white jersey and black pants, confirmed from ESPN's game highlights, and lost 42-10. In the Gasparilla Bowl against Alabama on Friday, December 18, Cincinnati wore a black helmet, white jersey and black pants, confirmed from ESPN's game highlights, and lost 37-27. The grid above lists every game, and we update it as each combination is confirmed.
 
 **What are Cincinnati's football uniforms for 2026?**
 
