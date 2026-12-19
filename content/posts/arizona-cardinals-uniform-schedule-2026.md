@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-18"
 excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["arizona-cardinals"]
 ---
 
 Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey came out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
+
+**Update, December 18:** Arizona posted its "Gameday Threads" graphic for Week 15 against the Jets, captioned "white threads @ home": the **white helmet, white jersey and white pants**, as the team's September schedule listed for its one home game in white. Kickoff is Sunday, December 20, at 4:05 p.m. ET on FOX.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AZCardinals/status/2134025001221468453"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Gameday Threads" for Week 15: white at home against the Jets, December 18, via @AZCardinals</p>
 
 **Update, December 6: what the Cardinals wore in Week 13.** Arizona beat the **Philadelphia Eagles 39-38** in **the white helmet, Cardinal Red jersey and red pants**, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Next up is the Week 14 bye, then Week 15 against the Jets at home on Sunday, December 20, at 4:05 p.m. ET on FOX. Every Week 13 look is in our [NFL Week 13 uniform guide](/stories/nfl-week-13-uniforms-2026).
 
@@ -78,7 +85,7 @@ Here is the whole season at a glance, every game as the team announced it, so ev
   <div style="background: #141414; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85; color: #ffffff;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Commanders</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ All Black</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Red · Red Pants</div></div>
   <div style="background: #eceff3; color: #98a0ac; border: 1px dashed #cdd3db; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jets</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jets</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">at Saints</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
