@@ -236,9 +236,16 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Denver Broncos At Las Vegas Raiders
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-white-road.jpg" alt="Denver Broncos Summit White road jersey, scheduled at Las Vegas in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/raiders-black-home.jpg" alt="Las Vegas Raiders black home jersey, expected against the Broncos in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Raiders &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-white-road.jpg" alt="Denver Broncos Summit White road jersey, confirmed with white pants at Las Vegas in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/raiders-black-home.jpg" alt="Las Vegas Raiders black home jersey, expected against the Broncos in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Raiders &middot; Expected</figcaption></figure></div>
 
-**Sunday, 4:25 p.m. ET, CBS.** Denver published its jersey for all 17 games, and this trip is **Summit White**, **scheduled**. Las Vegas named home themes but no uniforms, so the Raiders are **expected** in the **silver helmet and black jersey**. See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) and the [Raiders 2026 uniform schedule](/stories/raiders-uniform-schedule-2026).
+**Sunday, 4:25 p.m. ET, CBS.** Denver published its jersey for all 17 games, and this trip is **Summit White**, now **confirmed**: the Broncos posted their ["Threads"](https://x.com/Broncos/status/2134318533123113353) graphic on December 19, captioned "All Summit White", the **navy helmet, Summit White jersey and white pants**, the same combination as last week's win at the Jets. Las Vegas named home themes but no uniforms, so the Raiders are **expected** in the **silver helmet and black jersey**.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2134318533123113353"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Denver's Week 15 uniform combination: navy helmet, Summit White jersey, white pants, via @Broncos</p>
+
+See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) and the [Raiders 2026 uniform schedule](/stories/raiders-uniform-schedule-2026).
 
 ### New England Patriots At Kansas City Chiefs
 
@@ -273,7 +280,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **Cincinnati Bengals at Carolina Panthers**, 1:00 p.m. ET, FOX. Bengals: orange helmet, white jersey, white pants (confirmed December 15). Panthers: silver helmet, black jersey, silver pants (confirmed December 18).
 - **Jacksonville Jaguars at Houston Texans**, 1:00 p.m. ET, CBS. Jaguars: black helmet, white jersey (expected). Texans: Deep Steel Blue jersey (expected).
 - **New York Jets at Arizona Cardinals**, 4:05 p.m. ET, FOX. Jets: green helmet, Gotham Green jersey (expected). Cardinals: white helmet, white jersey, white pants (confirmed December 18).
-- **Denver Broncos at Las Vegas Raiders**, 4:25 p.m. ET, CBS. Broncos: Summit White jersey (scheduled). Raiders: silver helmet, black jersey (expected).
+- **Denver Broncos at Las Vegas Raiders**, 4:25 p.m. ET, CBS. Broncos: navy helmet, Summit White jersey, white pants (confirmed December 19). Raiders: silver helmet, black jersey (expected).
 - **Dallas Cowboys at Los Angeles Rams**, 4:25 p.m. ET, CBS. Cowboys: silver helmet, navy jersey (scheduled). Rams: royal helmet, white jersey, white pants (confirmed).
 - **Detroit Lions at Minnesota Vikings**, 8:20 p.m. ET, NBC. Lions: silver helmet, white jersey (expected). Vikings: Rivalries, matte purple helmet with a gold facemask, purple jersey (confirmed).
 
