@@ -168,9 +168,14 @@ Navy and silver against white, royal and yellow. See the [Cowboys 2026 uniform s
 
 **Sunday, 8:20 p.m. ET, NBC.** Minnesota listed the uniform for every 2026 home game in July, and this is the date for the new **Rivalries** uniform, **confirmed**, its first game: the Vikings posted a "Rivalries, MIN vs. DET, Week 15" graphic on December 13 with the words ["Rocking the Rivalries a week from tonight."](https://x.com/Vikings/status/2132284436230127762) Revealed on August 25, it is a **deep "Purple Dynasty" jersey with ivory and metallic gold, two-tone numbers cut to look like runes and Nordic knot trim drawn from the Gjallarhorn**, under a **matte purple helmet with the ivory horn, a gold knot stripe, a gold facemask and SKOL in Viking Age runes on the front bumper**. The reveal photos show it with purple pants. It is also the Vikings' Walter Payton NFL Man of the Year game.
 
-Detroit is **expected** in **white** with the silver helmet, the road set our Lions page has for this trip. The pants come with the team's game-week post.
+Detroit is **confirmed** in the **white jersey and silver pants**: the Lions' video on Saturday, December 19, ends on the words "Week 15 @ MIN verdict: silver pants" next to a graphic of a player in the white jersey and silver pants. The helmet is expected to be the usual silver.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, expected at Minnesota on Sunday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/vikings-purple-rivalries.jpg" alt="Minnesota Vikings purple Rivalries jersey with rune-style numbers, scheduled to debut against the Lions on Sunday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Vikings &middot; Scheduled</figcaption></figure></div>
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2134455492030455916"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Detroit's Week 15 pants pick: silver, December 19, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, confirmed with silver pants at Minnesota on Sunday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/vikings-purple-rivalries.jpg" alt="Minnesota Vikings purple Rivalries jersey with rune-style numbers, scheduled to debut against the Lions on Sunday Night Football in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Vikings &middot; Scheduled</figcaption></figure></div>
 
 Deep purple, ivory and gold against Honolulu blue, silver and white under the lights at U.S. Bank Stadium, against the rival the set was built around. See the [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026), the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026), every new set in [the 2026 NFL Rivalries uniforms, ranked](/stories/nfl-rivalries-uniforms-2026-ranked) and [what the NFL Rivalries uniform program is](/stories/what-is-the-nfl-rivalries-uniform-program).
 
@@ -179,7 +184,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 - **Thursday, 8:15 p.m. ET, Prime Video:** 49ers at Chargers, the white 1994 throwback against powder blue and gold pants. Both worn as listed. Final: 49ers 31, Chargers 21.
 - **Saturday, 5:00 p.m. ET, FOX:** Seahawks at Eagles, white against the all-black set. Both worn as listed. Final: Seahawks 25, Eagles 17.
 - **Saturday, 8:20 p.m. ET, CBS:** Bears at Bills, white against the red helmet, blue jersey and white pants.
-- **Sunday, 8:20 p.m. ET, NBC:** Lions at Vikings, white against the purple Rivalries debut.
+- **Sunday, 8:20 p.m. ET, NBC:** Lions at Vikings, white with silver pants against the purple Rivalries debut.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Patriots at Chiefs, white with navy pants against red.
 
 ## The Rest Of Week 15
@@ -284,7 +289,7 @@ See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) 
 - **New York Jets at Arizona Cardinals**, 4:05 p.m. ET, FOX. Jets: green helmet, Gotham Green jersey (expected). Cardinals: white helmet, white jersey, white pants (confirmed December 18).
 - **Denver Broncos at Las Vegas Raiders**, 4:25 p.m. ET, CBS. Broncos: navy helmet, Summit White jersey, white pants (confirmed December 19). Raiders: silver helmet, black jersey (expected).
 - **Dallas Cowboys at Los Angeles Rams**, 4:25 p.m. ET, CBS. Cowboys: silver helmet, navy jersey (scheduled). Rams: royal helmet, white jersey, white pants (confirmed).
-- **Detroit Lions at Minnesota Vikings**, 8:20 p.m. ET, NBC. Lions: silver helmet, white jersey (expected). Vikings: Rivalries, matte purple helmet with a gold facemask, purple jersey (confirmed).
+- **Detroit Lions at Minnesota Vikings**, 8:20 p.m. ET, NBC. Lions: white jersey, silver pants (confirmed December 19), silver helmet expected. Vikings: Rivalries, matte purple helmet with a gold facemask, purple jersey (confirmed).
 
 ### Monday, December 21
 
