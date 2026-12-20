@@ -70,7 +70,7 @@ Utah is **13-0**. It is **2-0 in the icy white helmet** this season, 41-24 over 
 
 Utah's opponent is **Miami**, which beat Texas Tech 35-33 in double overtime in the first round at Hard Rock Stadium on December 19 in its orange 2001 Tribute throwback, white helmet, orange jersey and white pants. Utah is the designated home team and has posted black, so Miami is expected in its all-white road set, which it is 4-1 in this season.
 
-<div style="display:grid;grid-template-columns:repeat(1,1fr);gap:16px;max-width:220px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-white.jpg" alt="Miami white jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · White, 4-2</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:repeat(1,1fr);gap:16px;max-width:220px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/miami-hurricanes-white.jpg" alt="Miami white jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Miami · All white, 4-1</figcaption></figure></div>
 
 
 ## Notre Dame In The Cotton Bowl: Navy
