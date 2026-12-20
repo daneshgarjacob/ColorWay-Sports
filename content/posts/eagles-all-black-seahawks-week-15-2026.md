@@ -3,7 +3,7 @@ title: "Eagles Go All Black Against The Seahawks On Saturday: Black Helmet, Blac
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-15"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-19"
 excerpt: "The Eagles wear all black against the Seahawks on Saturday, December 19, at 5:00 p.m. ET on FOX: the black helmet, black jersey and black pants. It is Philadelphia's one black game of 2026, set by the team on September 4, and the week before Kelly Green on Christmas Eve."
 gradient: "linear-gradient(135deg, #0a0a0a 0%, #1b1b1b 55%, #004C54 130%)"
 cardStyle: words
@@ -15,6 +15,8 @@ teams: ["philadelphia-eagles", "seattle-seahawks"]
 ---
 
 **The Eagles wear all black against the Seattle Seahawks on Saturday, December 19, at 5:00 p.m. ET on FOX** at Lincoln Financial Field: the **black helmet, black jersey and black pants**. It is Philadelphia's **one black game of the 2026 season**.
+
+**Final: Seahawks 25, Eagles 17.** Philadelphia wore the black helmet, black jersey and black pants, and Seattle wore the navy helmet, white jersey and navy pants it posted, both as ESPN's game photos show. Seattle scored two second half touchdowns, the go-ahead one on Sam Darnold's 4-yard pass to Cooper Kupp with 10:07 left, according to ESPN's play by play.
 
 The team set the date on **September 4**, when it announced its three alternate games. The graphic shows the Kelly Green dates on one side and, on the other, a player in the black helmet, black jersey and black pants under "Sat. Dec 19th, Week 15" and the Seahawks logo.
 
@@ -56,7 +58,7 @@ Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-un
 
 **What are the Eagles wearing against the Seahawks?**
 
-All black: the black helmet, black jersey and black pants, on Saturday, December 19, at 5:00 p.m. ET on FOX.
+All black: the black helmet, black jersey and black pants, on Saturday, December 19, at 5:00 p.m. ET on FOX. They wore it and lost 25-17.
 
 **How many times do the Eagles wear black in 2026?**
 

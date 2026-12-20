@@ -3,8 +3,8 @@ title: "Wake Forest Football Uniforms 2026: Every Look Of Its First Playoff Seas
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-06"
-excerpt: "Wake Forest is in the College Football Playoff for the first time, as the No. 4 seed, and plays in the Rose Bowl on January 1. Every uniform it wore in a 12-1 season: two jerseys, eight different combinations, 7-1 in black, 5-0 in white and 4-1 in all black, the look expected in Pasadena."
+updatedDate: "2026-12-19"
+excerpt: "Wake Forest is in the College Football Playoff for the first time, as the No. 4 seed, and plays Texas in the Rose Bowl on January 1. Every uniform it wore in a 12-1 season: two jerseys, eight different combinations, 7-1 in black, 5-0 in white and 4-1 in all black, the look expected in Pasadena."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #9E7E38 130%)"
 logoSrc: "/logos/teams/ncaa-wake-forest-demon-deacons.png"
 cardStyle: words
@@ -13,7 +13,7 @@ league: "college"
 teams: ["wake-forest-demon-deacons", "acc"]
 ---
 
-**Wake Forest is in the College Football Playoff for the first time.** The Demon Deacons are the **No. 4 seed** at 12-1, the ACC champion after a 34-31 win over Miami in Charlotte on December 5, and they have a first-round bye. Their first playoff game is the **Rose Bowl on Friday, January 1, at 8 p.m. Eastern on ESPN**, against the Boise State-Texas winner, per our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). This is every uniform Wake Forest wore to get there, its record in each, and the all-black look it is expected to wear in Pasadena.
+**Wake Forest is in the College Football Playoff for the first time.** The Demon Deacons are the **No. 4 seed** at 12-1, the ACC champion after a 34-31 win over Miami in Charlotte on December 5, and they have a first-round bye. Their first playoff game is the **Rose Bowl on Friday, January 1, at 8 p.m. Eastern on ESPN**, against **No. 5 Texas**, which beat Boise State 44-18 in the first round on December 19, per our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). This is every uniform Wake Forest wore to get there, its record in each, and the all-black look it is expected to wear in Pasadena.
 
 The game-by-game log is our [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026), from game broadcasts and photos, with scores checked against [ESPN's Wake Forest schedule](https://www.espn.com/college-football/team/schedule/_/id/154/wake-forest-demon-deacons).
 
@@ -78,14 +78,11 @@ Both Miami games were all black against Miami's all white. Wake Forest lost the 
 
 **Expected: black helmet, black jersey, black pants.** Wake Forest is the No. 4 seed and the higher seed in the Rose Bowl, it has worn the black jersey in all six home games and the ACC title game, and all black is the look it last wore, in its biggest win. The helmet is the open question: Wake Forest has paired the all-black body with the matte black helmet, the black helmet with the gold WF and the gloss black Deacs script helmet. It posted its ACC title look on December 4, the day before that game, and we will mark the Rose Bowl look **Confirmed** when it posts.
 
-Its opponent is the Boise State-Texas winner, which plays on December 19. Both are expected to be in white against Wake Forest:
-
-- **Texas** has worn the all-white icy whites in every game this season where the other team wore color. It is 3-2 in them ([Texas uniform schedule](/stories/texas-uniform-schedule-2026)).
-- **Boise State** is 4-1 in white on the road this season ([Boise State uniform schedule](/stories/boise-state-uniform-schedule-2026)). We do not have a photo of Boise State's white jersey.
+Its opponent is **Texas**, which beat Boise State 44-18 in the first round on December 19 in its white helmet, burnt orange jersey and white pants. As the visitor, Texas is expected in white: it has worn the all-white icy whites in every game this season where the other team wore color, and it is 3-2 in them ([Texas uniform schedule](/stories/texas-uniform-schedule-2026)). Texas has not posted its Rose Bowl uniform yet.
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-white.jpg" alt="Texas white road jersey, the icy whites" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · White</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-black.jpg" alt="Wake Forest black jersey, expected in the Rose Bowl" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wake Forest · Expected</figcaption></figure></div>
 
-The Rose Bowl is an open-air stadium with a grass field, and Wake Forest has not played there this season. What each first round team wears on December 19 is in our [first round uniform guide](/stories/college-football-playoff-first-round-uniforms-2026), and the other bye teams are in [what Georgia, Utah, Notre Dame and Wake Forest will wear in the quarterfinals](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026).
+The Rose Bowl is an open-air stadium with a grass field, and Wake Forest has not played there this season. What each first round team wore is in our [first round uniform guide](/stories/college-football-playoff-first-round-uniforms-2026), and the other bye teams are in [what Georgia, Utah, Notre Dame and Wake Forest will wear in the quarterfinals](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026).
 
 ## Frequently Asked Questions
 
@@ -115,7 +112,7 @@ The name Wake Forest gave its matte black helmet, black jersey and black pants a
 
 **Who does Wake Forest play in the College Football Playoff?**
 
-The winner of No. 12 Boise State at No. 5 Texas, played December 19. The Rose Bowl is Friday, January 1, at 8 p.m. Eastern on ESPN.
+No. 5 Texas, which beat No. 12 Boise State 44-18 in the first round on December 19. The Rose Bowl is Friday, January 1, at 8 p.m. Eastern on ESPN.
 
 **What did Wake Forest wear in the ACC Championship Game?**
 
@@ -128,7 +125,7 @@ A gloss black helmet with the gold Deacs script, a black jersey with old gold nu
 - **All black on the road:** [Wake Forest at Georgia Tech](/stories/wake-forest-all-black-uniforms-georgia-tech-2026).
 - **The bracket:** [College Football Playoff Uniforms 2026-27](/stories/college-football-playoff-uniforms-2026-27).
 - **Every playoff team's record in every look:** [College Football Playoff Teams Record By Uniform](/stories/college-football-playoff-teams-record-by-uniform-2026).
-- **The possible Rose Bowl opponents:** [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
+- **How Texas got to the Rose Bowl:** [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
 
 We update this page when Wake Forest posts its Rose Bowl uniform.
 

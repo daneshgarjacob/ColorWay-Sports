@@ -3,7 +3,7 @@ title: "College Football Playoff Teams Record By Uniform 2026: All 12 Teams' Rec
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-19"
 excerpt: "Every 2026-27 College Football Playoff team's record in every uniform it wore this season, from Utah's 13-0 run through seven looks to Texas, which wore only two. One table per team, all 12 teams, with every score."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #3a2f1a 55%, #C5A44E 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -15,14 +15,16 @@ teams: ["georgia-bulldogs", "utah-utes", "notre-dame-fighting-irish", "wake-fore
 
 The 12 teams in the 2026-27 College Football Playoff wore **at least 70 different uniform combinations** between them this season. Utah went **13-0** across seven of them. Texas wore only **two**, the same two it wears every year. This page is the record book: every playoff team's record in every look it wore in 2026, with every score, in seed order.
 
-Each team's looks come from our team uniform schedule pages, which log every game from game photos and broadcasts. Every score was checked against ESPN's team schedules on December 6. A few looks are logged from the team's own posted uniform rather than game photos, and those are marked "as posted." For who plays whom and what each team is expected to wear next, see our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27) and the [first round uniform guide](/stories/college-football-playoff-first-round-uniforms-2026).
+Each team's looks come from our team uniform schedule pages, which log every game from game photos and broadcasts. Every score was checked against ESPN's team schedules on December 6, and first round results were added as each game finished. A few looks are logged from the team's own posted uniform rather than game photos, and those are marked "as posted." For who plays whom and what each team is expected to wear next, see our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27) and the [first round uniform guide](/stories/college-football-playoff-first-round-uniforms-2026).
+
+**Update, December 19:** Three first round games are in. **BYU beat Indiana 31-21** on December 18 in the white helmet, royal jersey and white pants, with Indiana in the crimson helmet, white jersey and white pants. **Iowa beat Tennessee 25-24** on December 19 in the black helmet, white jersey and gold pants, with Tennessee in the white helmet, orange jersey and white pants. **Texas beat Boise State 44-18** on December 19 in the white helmet, burnt orange jersey and white pants, with Boise State in the blue helmet, white jersey and blue pants. Each team's table below now includes its playoff game.
 
 ## Quick Answers
 
 - **Which playoff team is unbeaten in every uniform?** Utah, 13-0 in seven different looks.
 - **Which team wore the most combinations?** Texas Tech, 12 different looks in 13 games.
 - **Which team wore the fewest?** Texas, two: burnt orange at home and the icy whites on the road.
-- **Most wins in a single look?** Indiana, 8-1 in the crimson helmet, crimson jersey and white pants.
+- **Most wins in a single look?** Indiana and Texas, 8-1 each: Indiana in the crimson helmet, crimson jersey and white pants, and Texas in the white helmet, burnt orange jersey and white pants.
 - **Which teams are unbeaten in their home jersey?** Utah (red, 6-0), Notre Dame (navy, 5-0), Miami (orange, 5-0) and Texas Tech (red, 4-0).
 - **Which teams are unbeaten in white?** Georgia (5-0), Utah (5-0) and Wake Forest (5-0).
 
@@ -36,14 +38,14 @@ Each team's looks come from our team uniform schedule pages, which log every gam
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">2. <a href="/stories/utah-uniform-schedule-2026">Utah</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">13-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Red 6-0, white 5-0, black 2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">3. <a href="/stories/notre-dame-uniform-schedule-2026">Notre Dame</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Navy 5-0, white 4-1, blue 1-0, green 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">4. <a href="/stories/wake-forest-uniform-schedule-2026">Wake Forest</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">12-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Black 7-1, white 5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">8</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">5. <a href="/stories/texas-uniform-schedule-2026">Texas</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">10-3</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Burnt orange 7-1, white 3-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">6. <a href="/stories/tennessee-uniform-schedule-2026">Tennessee</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">10-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Orange 4-1, white 4-1, grey 1-0, black 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">5. <a href="/stories/texas-uniform-schedule-2026">Texas</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-3</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Burnt orange 8-1, white 3-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">6. <a href="/stories/tennessee-uniform-schedule-2026">Tennessee</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">10-3</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Orange 4-2, white 4-1, grey 1-0, black 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">7. <a href="/stories/miami-hurricanes-uniform-schedule-2026">Miami</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Orange 5-0, white 4-2, green 1-0, camo 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">6</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">8. <a href="/stories/byu-uniform-schedule-2026">BYU</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">10-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Royal 5-1, white 3-1, navy 2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">8</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">9. <a href="/stories/indiana-uniform-schedule-2026">Indiana</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Crimson 8-1, white 3-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">8. <a href="/stories/byu-uniform-schedule-2026">BYU</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Royal 6-1, white 3-1, navy 2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">8</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">9. <a href="/stories/indiana-uniform-schedule-2026">Indiana</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-3</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Crimson 8-1, white 3-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">10. <a href="/stories/texas-tech-uniform-schedule-2026">Texas Tech</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Red 4-0, black 3-0, white 4-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">12</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">11. <a href="/stories/iowa-uniform-schedule-2026">Iowa</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">10-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Black 6-1, white 4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">12. <a href="/stories/boise-state-uniform-schedule-2026">Boise State</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Blue 6-1, white 4-1, black 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">9</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">11. <a href="/stories/iowa-uniform-schedule-2026">Iowa</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Black 6-1, white 5-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">12. <a href="/stories/boise-state-uniform-schedule-2026">Boise State</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">11-3</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Blue 6-1, white 4-2, black 1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">9</td></tr>
 </tbody></table></div>
 
 "Looks worn" counts distinct helmet, jersey and pants combinations. Jersey colors group every look with that jersey, so Utah's red counts the Ute Proud game, and Miami's orange counts the two 2001 Tribute games.
@@ -127,7 +129,7 @@ From our [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedu
 
 Wake Forest wore white in five of its six road games and won all five. At Georgia Tech it wore black because the home team chose white. The all-black look is 4-1, with the loss and the title both against Miami. More in [Wake Forest's first playoff season by uniform](/stories/wake-forest-football-uniforms-2026-first-playoff).
 
-## 5. Texas: 10-3
+## 5. Texas: 11-3
 
 From our [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026), with scores from [ESPN's Texas schedule](https://www.espn.com/college-football/team/schedule/_/id/251/texas-longhorns):
 
@@ -137,13 +139,13 @@ From our [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026), wi
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #BF5700; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, burnt orange jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas State 59-7, Ohio State 24-23, UTSA 30-6, Ole Miss 34-27, Mississippi State 31-3, at LSU 22-21, Arkansas 45-3; lost to Florida 27-24</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, burnt orange jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">8-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas State 59-7, Ohio State 24-23, UTSA 30-6, Ole Miss 34-27, Mississippi State 31-3, at LSU 22-21, Arkansas 45-3, Boise State 44-18 (CFP first round); lost to Florida 27-24</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white (the icy whites)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Tennessee 20-17, at Missouri 34-20, at Texas A&amp;M 16-6; lost to Oklahoma 27-24 (Dallas) and Georgia 34-17 (SEC Championship, Atlanta)</td></tr>
 </tbody></table></div>
 
 Two of Texas's three losses came in white. The burnt orange went on the road once, at LSU, because LSU wore white at home.
 
-## 6. Tennessee: 10-2
+## 6. Tennessee: 10-3
 
 From our [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026), with scores from [ESPN's Tennessee schedule](https://www.espn.com/college-football/team/schedule/_/id/2633/tennessee-volunteers):
 
@@ -153,13 +155,13 @@ From our [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #FF8200; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, orange jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Furman 56-9, Kennesaw State 42-9, Alabama 26-10, LSU 27-13; lost to Texas 20-17</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, orange jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Furman 56-9, Kennesaw State 42-9, Alabama 26-10, LSU 27-13; lost to Texas 20-17 and Iowa 25-24 (CFP first round)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Georgia Tech 45-24, at Arkansas 24-17, at Texas A&amp;M 22-7, at Vanderbilt 26-12; lost at South Carolina 27-24</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Smokey Grey (grey helmet, grey jersey, cream pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Auburn 24-14</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Dark Mode (black helmet, black jersey, black pants)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Kentucky 34-6</td></tr>
 </tbody></table></div>
 
-Both of Tennessee's losses were by three points, one in each base color. The two alternates, Smokey Grey and Dark Mode, each came out once at Neyland Stadium and won. We do not have photos of those two jerseys.
+Tennessee lost three times: by three points in orange to Texas, by three points in white at South Carolina, and by one point in orange to Iowa in the playoff first round. The two alternates, Smokey Grey and Dark Mode, each came out once at Neyland Stadium and won. We do not have photos of those two jerseys.
 
 ## 7. Miami: 11-2
 
@@ -181,7 +183,7 @@ From our [Miami 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedul
 
 Both Miami losses came in white jerseys. In orange, green or camo, it went 7-0, every one of them at Hard Rock Stadium.
 
-## 8. BYU: 10-2
+## 8. BYU: 11-2
 
 From our [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026), with scores from [ESPN's BYU schedule](https://www.espn.com/college-football/team/schedule/_/id/252/byu-cougars):
 
@@ -191,7 +193,7 @@ From our [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026), with s
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0062B8; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Notre Dame 28-24, Cincinnati 42-10</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Notre Dame 28-24, Cincinnati 42-10, Indiana 31-21 (CFP first round)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, royal jersey, royal pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Arizona 28-17, Baylor 28-7</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Royal helmet, royal jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Utah Tech 63-7</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All royal</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">lost at Utah 28-20</td></tr>
@@ -201,9 +203,9 @@ From our [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026), with s
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All navy</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Arizona State 27-20</td></tr>
 </tbody></table></div>
 
-BYU is 7-0 at LaVell Edwards Stadium: 5-0 in royal and 2-0 in navy. Both losses were on the road, one in all royal at Utah and one in white at UCF.
+BYU is 8-0 at LaVell Edwards Stadium, counting the playoff win over Indiana: 6-0 in royal and 2-0 in navy. Both losses were on the road, one in all royal at Utah and one in white at UCF.
 
-## 9. Indiana: 11-2
+## 9. Indiana: 11-3
 
 From our [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026), with scores from [ESPN's Indiana schedule](https://www.espn.com/college-football/team/schedule/_/id/84/indiana-hoosiers):
 
@@ -214,7 +216,7 @@ From our [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026)
 <thead><tr style="background: #990000; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Uniform</th><th style="padding: 10px 12px; text-align: left;">Record</th><th style="padding: 10px 12px; text-align: left;">Games</th></tr></thead>
 <tbody>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Crimson helmet, crimson jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">8-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">North Texas 52-16, Howard 55-0, Western Kentucky 38-0, Northwestern 29-23, Minnesota 23-16 (OT), USC 27-13, Purdue 41-14, UCLA 31-21 (Big Ten Championship, Indianapolis); lost to Ohio State 19-15</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Crimson helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Nebraska 20-17, at Michigan 13-6 (OT); lost at Washington 27-24 (OT)</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Crimson helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Nebraska 20-17, at Michigan 13-6 (OT); lost at Washington 27-24 (OT) and at BYU 31-21 (CFP first round)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Rutgers 47-15</td></tr>
 </tbody></table></div>
 
@@ -246,7 +248,7 @@ From our [Texas Tech 2026 uniform schedule](/stories/texas-tech-uniform-schedule
 
 Twelve looks in 13 games. Texas Tech is 7-0 in a red or black jersey and 4-2 in white, with both losses in white. We do not have a photo of Texas Tech's red jersey.
 
-## 11. Iowa: 10-2
+## 11. Iowa: 11-2
 
 From our [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026), with scores from [ESPN's Iowa schedule](https://www.espn.com/college-football/team/schedule/_/id/2294/iowa-hawkeyes):
 
@@ -259,12 +261,12 @@ From our [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026), with
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, black jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">3-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Northern Illinois 40-0, Northern Iowa 55-0, Nebraska 31-7</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, black jersey (pants not shown clearly)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Wisconsin 30-0</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All black</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa State 16-13 (alternate), Purdue 28-7; lost to Ohio State 31-14</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Michigan 20-19, at Washington 41-24, at Northwestern 24-10, at Illinois 34-17; lost at Minnesota 13-10</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Black helmet, white jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Michigan 20-19, at Washington 41-24, at Northwestern 24-10, at Illinois 34-17, at Tennessee 25-24 (CFP first round); lost at Minnesota 13-10</td></tr>
 </tbody></table></div>
 
-The black helmet was on for all 12 games. Iowa wore the same road look, white jersey and gold pants, in all five road games. We do not have a photo of Iowa's white jersey.
+The black helmet was on for all 13 games. Iowa wore the same road look, white jersey and gold pants, in all six road games, including the playoff win at Tennessee. We do not have a photo of Iowa's white jersey.
 
-## 12. Boise State: 11-2
+## 12. Boise State: 11-3
 
 From our [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedule-2026), with scores from [ESPN's Boise State schedule](https://www.espn.com/college-football/team/schedule/_/id/68/boise-state-broncos):
 
@@ -282,22 +284,22 @@ From our [Boise State 2026 uniform schedule](/stories/boise-state-uniform-schedu
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">All white</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Fresno State 38-31, at Colorado State 49-28</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">White helmet, white jersey, blue pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Washington State 31-10</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Blue helmet, white jersey, white pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">1-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">at Western Michigan 32-7</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Blue helmet, white jersey, blue pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">lost at Oregon 34-27</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Blue helmet, white jersey, blue pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">0-2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">lost at Oregon 34-27 and at Texas 44-18 (CFP first round)</td></tr>
 </tbody></table></div>
 
-Nine looks in 13 games, the second most in the field. Boise State lost once in blue and once in white. We do not have a photo of Boise State's white jersey.
+Nine looks in 14 games, the second most in the field. Boise State lost once in blue and twice in white, the second time at Texas in the playoff. We do not have a photo of Boise State's white jersey.
 
 ## How We Count
 
 - A **look** is the helmet, jersey and pants together. Two games in the same three pieces count as one look, even if a decal or patch changed.
-- **Records** include conference championship games, which are neutral-site games. They do not include anything before the 2026 season.
+- **Records** include conference championship games, which are neutral-site games, and College Football Playoff games. They do not include anything before the 2026 season.
 - **"As posted"** means the team posted the uniform before the game and we have not matched it to a game photo. Three games are logged that way: Utah at Colorado, Wake Forest at Cal and Texas Tech against Arizona State.
 
 ## Frequently Asked Questions
 
 **Which College Football Playoff team has the best record in one uniform?**
 
-Indiana has the most wins in a single look, 8-1 in the crimson helmet, crimson jersey and white pants. Utah's all red is 5-0, and Notre Dame's standard navy home set is 5-0.
+Indiana and Texas share the most wins in a single look: Indiana is 8-1 in the crimson helmet, crimson jersey and white pants, and Texas is 8-1 in the white helmet, burnt orange jersey and white pants, counting its playoff win over Boise State. Utah's all red is 5-0, and Notre Dame's standard navy home set is 5-0.
 
 **Is any playoff team unbeaten in every uniform it wore?**
 
@@ -309,7 +311,7 @@ Yes, Utah. It went 13-0 in seven different combinations: all red, all white, all
 
 **What is Texas's record in burnt orange in 2026?**
 
-7-1. It is 6-1 at home in burnt orange, with the loss to Florida, and won 22-21 at LSU in burnt orange. Texas is 3-2 in the icy whites.
+8-1. It is 7-1 at home in burnt orange, with the loss to Florida and the 44-18 playoff win over Boise State, and won 22-21 at LSU in burnt orange. Texas is 3-2 in the icy whites.
 
 **Which playoff team wore the most uniform combinations?**
 
@@ -325,7 +327,7 @@ Texas, with two: the white helmet, burnt orange jersey and white pants, and the 
 
 **Which playoff teams lost a home game?**
 
-Seven of the 12 lost once at home: Georgia (to Auburn, in red), Wake Forest (to Miami, in all black), Texas (to Florida, in burnt orange), Tennessee (to Texas, in orange), Indiana (to Ohio State, in crimson), Iowa (to Ohio State, in all black) and Boise State (to San Diego State, in all blue). Utah, Notre Dame, Miami, BYU and Texas Tech were unbeaten at home.
+Seven of the 12 lost at home: Georgia (to Auburn, in red), Wake Forest (to Miami, in all black), Texas (to Florida, in burnt orange), Tennessee (to Texas and, in the playoff, Iowa, both in orange), Indiana (to Ohio State, in crimson), Iowa (to Ohio State, in all black) and Boise State (to San Diego State, in all blue). Utah, Notre Dame, Miami, BYU and Texas Tech were unbeaten at home.
 
 ## More College Football Playoff Uniforms
 

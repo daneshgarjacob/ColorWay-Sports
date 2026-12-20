@@ -2,7 +2,7 @@
 title: "Eagles Uniform Schedule 2026: What The Eagles Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-15"
+updatedDate: "2026-12-19"
 excerpt: "The Eagles uniform this week and every 2026 game: Kelly Green in Week 9 vs. the Giants and Week 16 vs. the Texans, all-black in Week 15 vs. Seattle."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007233 130%)"
 coverImage: "/images/posts/eagles-uniform-schedule-2026/cover.jpg"
@@ -20,6 +20,8 @@ teams: ["philadelphia-eagles"]
 ---
 
 No alternate jersey in the NFL generates the reaction Kelly Green does, and the Eagles know it, which is why they ration it to about three games a year. For 2026 the closet is midnight green at home, white on the road, Kelly Green for a small number of showcase dates, and the black alternate for one. The first Kelly Green date is now official: Week 9 against the Giants on November 8, with New York in its Vintage White throwback. The wordmark got a subtle update this year too. Here is the Eagles 2026 uniform schedule week by week, plus the games the Kelly Greens are most likely to land on.
+
+**Update, December 19: what the Eagles wore in Week 15.** Philadelphia lost **25-17 to the Seattle Seahawks** at home in **the all-black set, the black helmet, black jersey and black pants**, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, white jersey and navy pants. The Eagles are 4-10 and were eliminated from playoff contention, according to ESPN's game recap. Next up is Week 16 against Houston at home on Thursday, December 24, in Kelly Green. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Eagles wore in Week 14.** Philadelphia lost **27-0 to the Indianapolis Colts** at home in **the midnight green helmet, midnight green jersey and white pants**, confirmed from ESPN's game photos. The Colts wore the white helmet, white jersey and white pants. Next up is Week 15 against Seattle at home on Saturday, December 19, at 5:00 p.m. ET on FOX, in the black alternate. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -89,9 +91,9 @@ That is two wearings rather than the three Philadelphia has settled into recentl
 Worth saying plainly: Kelly Green is a better uniform than the midnight green primary, and the gap is wide enough that two wearings still feels like rationing.
 
 
-## The Black Alternate (Week 15, Confirmed)
+## The Black Alternate (Week 15, Worn)
 
-Philadelphia wears the all-black set, the **black helmet, black jersey and black pants**, for **Week 15 against the Seattle Seahawks on Saturday, December 19**, at 5:00 p.m. ET on FOX. That is the club's one black game of 2026, confirmed alongside the Kelly Green dates on September 4, and the team's graphic shows the full black-on-black look. [More on the Eagles' black game](/stories/eagles-all-black-seahawks-week-15-2026).
+Philadelphia wears the all-black set, the **black helmet, black jersey and black pants**, for **Week 15 against the Seattle Seahawks on Saturday, December 19**, at 5:00 p.m. ET on FOX. That is the club's one black game of 2026, confirmed alongside the Kelly Green dates on September 4, and the team's graphic shows the full black-on-black look. Philadelphia wore it as scheduled, as ESPN's game photos show, and lost 25-17. [More on the Eagles' black game](/stories/eagles-all-black-seahawks-week-15-2026).
 
 We had this one wrong. Our read was that the black set would land on Christmas Eve against Houston, since a Thursday night in late December is exactly the stage a club picks for it. The Eagles went the other way: Kelly Green on Christmas Eve, black the week before against Seattle.
 
@@ -128,11 +130,11 @@ How does every one of these jerseys stack up? See our [Eagles jerseys 2026 ranki
 
 **What jersey are the Eagles wearing today?**
 
-Week 14 against Indianapolis, December 13, worn: the midnight green helmet, midnight green jersey and white pants, confirmed from ESPN's game photos. The Colts wore the white helmet, white jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Next up is Week 15 against Seattle at home on Saturday, December 19, at 5:00 p.m. ET on FOX, in the black alternate. This answer updates every week. For the rest of the season: Midnight green at home and white on the road covers most of the season. The three alternate games are confirmed: Kelly Green in Week 9 against the Giants on November 8 and Week 16 against the Texans on December 24, and the black alternate in Week 15 against the Seahawks on December 19.
+Week 15 against Seattle, Saturday, December 19, worn: the black helmet, black jersey and black pants, the all-black alternate, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, white jersey and navy pants. Final: Seahawks 25, Eagles 17. Next up is Week 16 against Houston at home on Thursday, December 24, in Kelly Green. This answer updates every week. For the rest of the season: Midnight green at home and white on the road covers most of the season. The three alternate games are confirmed: Kelly Green in Week 9 against the Giants on November 8 and Week 16 against the Texans on December 24, and the black alternate in Week 15 against the Seahawks on December 19.
 
 **What jerseys are the Eagles wearing this week?**
 
-Week 14 against Indianapolis, December 13, worn: the midnight green helmet, midnight green jersey and white pants, confirmed from ESPN's game photos. The Colts wore the white helmet, white jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Next up is Week 15 against Seattle at home on Saturday, December 19, at 5:00 p.m. ET on FOX, in the black alternate. For the rest of the season: Midnight green at home and white on the road covers most of the season. The three alternate games are confirmed: Kelly Green in Week 9 against the Giants on November 8 and Week 16 against the Texans on December 24, and the black alternate in Week 15 against the Seahawks on December 19.
+Week 15 against Seattle, Saturday, December 19, worn: the black helmet, black jersey and black pants, the all-black alternate, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, white jersey and navy pants. Final: Seahawks 25, Eagles 17. Next up is Week 16 against Houston at home on Thursday, December 24, in Kelly Green. For the rest of the season: Midnight green at home and white on the road covers most of the season. The three alternate games are confirmed: Kelly Green in Week 9 against the Giants on November 8 and Week 16 against the Texans on December 24, and the black alternate in Week 15 against the Seahawks on December 19.
 
 **What uniform did the Eagles wear last week?**
 
@@ -144,7 +146,7 @@ Midnight green helmet, midnight green jersey and white pants, confirmed by the t
 
 **What are the Eagles wearing next week?**
 
-Week 15 is the black alternate at home against the Seahawks on Saturday, December 19. In Week 14 against the Colts, Philadelphia wore the midnight green helmet, midnight green jersey and white pants and lost 27-0. In Week 13 at Arizona, it wore the midnight green helmet, white jersey and white pants and lost 39-38. On Thanksgiving it wore white with midnight green pants at Dallas and won 39-38, and [what the Cowboys and Eagles wore](/stories/cowboys-eagles-thanksgiving-what-they-wore-2026) has every detail. Otherwise it is midnight green at the Linc and white on the road. The only exceptions are the three confirmed alternate games: Kelly Green in Weeks 9 and 16, and the black set in Week 15.
+Week 16 is Kelly Green at home against the Texans on Thursday, December 24. In Week 15 against the Seahawks on Saturday, December 19, Philadelphia wore the all-black set, the black helmet, black jersey and black pants, and lost 25-17. In Week 14 against the Colts, Philadelphia wore the midnight green helmet, midnight green jersey and white pants and lost 27-0. In Week 13 at Arizona, it wore the midnight green helmet, white jersey and white pants and lost 39-38. On Thanksgiving it wore white with midnight green pants at Dallas and won 39-38, and [what the Cowboys and Eagles wore](/stories/cowboys-eagles-thanksgiving-what-they-wore-2026) has every detail. Otherwise it is midnight green at the Linc and white on the road. The only exceptions are the three confirmed alternate games: Kelly Green in Weeks 9 and 16, and the black set in Week 15.
 
 **What jerseys do the Eagles have in 2026?**
 
@@ -156,7 +158,7 @@ Two dates, both confirmed and both at Lincoln Financial Field: Week 9 against th
 
 **When do the Eagles wear the black alternate in 2026?**
 
-Week 15 against the Seattle Seahawks on Saturday, December 19, confirmed by the club on September 4. It is the full black set, the black helmet, black jersey and black pants, and it is the only black game on the 2026 schedule.
+Week 15 against the Seattle Seahawks on Saturday, December 19, confirmed by the club on September 4. It was the full black set, the black helmet, black jersey and black pants, and it is the only black game on the 2026 schedule. The Eagles wore it and lost 25-17.
 
 **What is the Eagles' primary uniform for 2026?**
 
@@ -172,7 +174,7 @@ The alternates are. The Eagles confirmed all three alternate games by September 
 
 **Why are the Eagles wearing black?**
 
-The all-black set, the black helmet, black jersey and black pants, is Philadelphia's alternate, and the club uses it for one game a year. In 2026 that game is Week 15 at home against the Seattle Seahawks on Saturday, December 19.
+The all-black set, the black helmet, black jersey and black pants, is Philadelphia's alternate, and the club uses it for one game a year. In 2026 that game was Week 15 at home against the Seattle Seahawks on Saturday, December 19, a 25-17 loss.
 
 **Why do the Eagles wear Kelly Green?**
 

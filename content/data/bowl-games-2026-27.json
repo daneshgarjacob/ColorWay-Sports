@@ -201,8 +201,7 @@
         "name": "Texas",
         "seed": 5,
         "look": "White helmet, burnt orange jersey, white pants",
-        "status": "Expected",
-        "note": "Helmet and jersey shown by Texas on December 14; pants expected."
+        "status": "Confirmed"
       }
     },
     {
@@ -786,7 +785,13 @@
       "tv": "ESPN",
       "stadium": "Rose Bowl",
       "city": "Pasadena, Calif.",
-      "away": null,
+      "away": {
+        "id": "texas-longhorns",
+        "name": "Texas",
+        "seed": 5,
+        "look": "White helmet, white jersey, white pants",
+        "status": "Expected"
+      },
       "home": {
         "id": "wake-forest-demon-deacons",
         "name": "Wake Forest",

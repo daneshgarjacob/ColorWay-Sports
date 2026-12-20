@@ -23,6 +23,8 @@ resurfaceOnUpdate: true
 
 Week 15 of the 2026 NFL season runs from Thursday, December 17 to Monday, December 21: 16 games, with no byes, and two of them on Saturday. It opens with a throwback. **The 49ers wear the white 1994 throwback** at the Chargers on Thursday night, its one game on San Francisco's 2026 schedule. On Saturday the **Eagles go all black** against the Seahawks, their one black game of the season, and the **Bills wear the red helmet with the blue jersey and white pants** against the Bears at night, a change from the gray Nickel City set they had scheduled. On Sunday the **Commanders wear the black Hail Raiser** against Atlanta, the **Buccaneers go all pewter** against New Orleans, the **Rams wear white at home to put the Cowboys in navy**, and on Sunday night the **Vikings debut their purple Rivalries uniform** against the Lions. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
+**Update, Saturday, December 19:** Saturday's early game is final and logged. **Final: Seahawks 25, Eagles 17.** Philadelphia wore the **all-black set, the black helmet, black jersey and black pants**, and Seattle wore the **navy helmet, white jersey and navy pants**, as both teams posted, checked against ESPN's game photos. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, and Kupp's 4-yard catch with 10:07 left put Seattle ahead to stay, according to ESPN's play by play.
+
 **Update, Friday, December 18:** Thursday night is final and logged. **Final: 49ers 31, Chargers 21.** San Francisco wore the **white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe**, and Los Angeles wore the **white helmet, powder blue jersey and gold pants**, as both teams posted, checked against ESPN's game photos. Two more looks are confirmed: the **Patriots** posted the **white jersey and navy pants** for Monday night at Kansas City, and the **Commanders** posted their full Hail Raiser uniform combo for Sunday against Atlanta.
 
 Below is every Week 15 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule page, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat every pants call below as the least certain part of the line until the team posts its game-week look, and we update this page when it does.
@@ -56,23 +58,23 @@ White, red and black against powder blue and gold on a Thursday night at SoFi St
 
 **Jake's Take:** I like the Niners' throwbacks. The Chargers' powder blue top with yellow pants is by far my least favorite of their powder blue looks, and probably my least favorite combination they have.
 
-### Seattle Seahawks At Philadelphia Eagles: All Black On Saturday
+### Seattle Seahawks At Philadelphia Eagles: All Black On Saturday (Final: Seahawks 25, Eagles 17)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Mark your calendars," the Eagles' alternate uniform dates, September 4, via <a href="https://x.com/Eagles" target="_blank" rel="noopener">@Eagles</a></p>
 
-**Saturday, 5:00 p.m. ET, FOX.** Philadelphia announced its three alternate games on September 4, and this is the one date for the **all-black set**, **confirmed**: the **black helmet, black jersey and black pants**, as the team's September 4 graphic shows. The other two alternate games are Kelly Green, against the Giants in Week 9 and against the Texans on Christmas Eve in Week 16.
+**Saturday, 5:00 p.m. ET, FOX. Final: Seahawks 25, Eagles 17.** Philadelphia announced its three alternate games on September 4, and this is the one date for the **all-black set**, **confirmed**: the **black helmet, black jersey and black pants**, as the team's September 4 graphic shows. The Eagles wore exactly that on Saturday, as ESPN's game photos show. The other two alternate games are Kelly Green, against the Giants in Week 9 and against the Texans on Christmas Eve in Week 16.
 
-Seattle is **confirmed** in **white with navy pants**. The Seahawks' "Saturday fit check" post on December 16 reads "Week Fifteen, White, Navy" and shows the **navy helmet, white jersey and navy pants**, the same combination they wore on their last trip, at San Francisco in Week 12.
+Seattle is **confirmed** in **white with navy pants**. The Seahawks' "Saturday fit check" post on December 16 reads "Week Fifteen, White, Navy" and shows the **navy helmet, white jersey and navy pants**, the same combination they wore on their last trip, at San Francisco in Week 12. Seattle wore it on Saturday, as ESPN's game photos show.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2133329351131476218"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Saturday fit check," December 16, via @Seahawks</p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-white-road.jpg" alt="Seattle Seahawks white road jersey, confirmed at Philadelphia on Saturday in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-black-alternate.jpg" alt="Philadelphia Eagles black alternate jersey, confirmed with the black helmet against the Seahawks in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-white-road.jpg" alt="Seattle Seahawks white road jersey, worn at Philadelphia on Saturday in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-black-alternate.jpg" alt="Philadelphia Eagles black alternate jersey, worn with the black helmet against the Seahawks in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Worn</figcaption></figure></div>
 
 Black on black against navy, white and action green in a December Saturday game at the Linc. See [the Eagles' all-black game](/stories/eagles-all-black-seahawks-week-15-2026), the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) and the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
 
@@ -175,7 +177,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 ## The Prime-Time Games
 
 - **Thursday, 8:15 p.m. ET, Prime Video:** 49ers at Chargers, the white 1994 throwback against powder blue and gold pants. Both worn as listed. Final: 49ers 31, Chargers 21.
-- **Saturday, 5:00 p.m. ET, FOX:** Seahawks at Eagles, white against the all-black set.
+- **Saturday, 5:00 p.m. ET, FOX:** Seahawks at Eagles, white against the all-black set. Both worn as listed. Final: Seahawks 25, Eagles 17.
 - **Saturday, 8:20 p.m. ET, CBS:** Bears at Bills, white against the red helmet, blue jersey and white pants.
 - **Sunday, 8:20 p.m. ET, NBC:** Lions at Vikings, white against the purple Rivalries debut.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Patriots at Chiefs, white with navy pants against red.
@@ -266,7 +268,7 @@ See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) 
 
 ### Saturday, December 19
 
-- **Seattle Seahawks at Philadelphia Eagles**, 5:00 p.m. ET, FOX. Seahawks: navy helmet, white jersey, navy pants (confirmed). Eagles: all-black set, black helmet, black jersey, black pants (confirmed).
+- **Seattle Seahawks at Philadelphia Eagles**, 5:00 p.m. ET, FOX. Seahawks: navy helmet, white jersey, navy pants (worn). Eagles: all-black set, black helmet, black jersey, black pants (worn). Final: Seahawks 25, Eagles 17, both looks confirmed from ESPN's game photos.
 - **Chicago Bears at Buffalo Bills**, 8:20 p.m. ET, CBS. Bears: navy helmet, white jersey (confirmed December 19). Bills: red helmet, royal blue jersey, white pants (confirmed December 15, replacing the scheduled Nickel City set).
 
 ### Sunday, December 20
@@ -316,7 +318,7 @@ The powder blue jersey with gold pants and powder blue socks, with the white hel
 
 **What are the Eagles wearing against the Seahawks?**
 
-The all-black set, the black helmet, black jersey and black pants, on Saturday, December 19. Philadelphia confirmed it on September 4 as its one black game of 2026. Seattle confirmed the navy helmet, white jersey and navy pants on December 16. [More on the Eagles' black game](/stories/eagles-all-black-seahawks-week-15-2026).
+The all-black set, the black helmet, black jersey and black pants, on Saturday, December 19. Philadelphia confirmed it on September 4 as its one black game of 2026. Seattle confirmed the navy helmet, white jersey and navy pants on December 16. Both teams wore those looks, and Seattle won 25-17. [More on the Eagles' black game](/stories/eagles-all-black-seahawks-week-15-2026).
 
 **When do the Eagles wear Kelly Green again?**
 

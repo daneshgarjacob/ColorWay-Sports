@@ -3,7 +3,7 @@ topViewsRank: 9
 title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-19"
 excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Christmas Day Rivalries jersey and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["seattle-seahawks"]
 ---
 
 The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know is Christmas Day: the grey Rivalries jersey with the green chrome helmet against the Rams, who go all black. Every Seahawks game is below, with what they wore and what's next.
+
+**Update, December 19: what the Seahawks wore in Week 15.** Seattle won **25-17 at the Philadelphia Eagles** in the **navy helmet, white jersey and navy pants** from its "Saturday fit check" post, as ESPN's game photos show. Philadelphia wore its all-black set, the black helmet, black jersey and black pants. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, according to ESPN's play by play, and Seattle is 9-5. Next up is Week 16 against the Rams at home on Christmas Day, Friday, December 25, in the Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 16:** Seattle confirmed **white jerseys with navy pants** for Week 15 at the Eagles on Saturday, December 19, at 5:00 p.m. ET on FOX. The team's "Saturday fit check" graphic reads "Week Fifteen, White, Navy" and shows the **navy helmet, the white jersey with navy numbers outlined in action green and navy pants with the green stripe**. It is the second white-over-navy game of 2026, after Week 12 at San Francisco. The Eagles wear their all-black set.
 
@@ -131,11 +133,11 @@ How does every one of these jerseys stack up? See our [Seahawks jerseys 2026 ran
 
 **What jersey are the Seahawks wearing today?**
 
-Week 14 against the Giants, December 13, worn: the navy helmet, college navy jersey and navy pants, "Navy on Navy," as the team posted on December 10 and as ESPN's game photos show. The Giants wore the blue helmet, white jersey and white pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Next up is Week 15 at Philadelphia on Saturday, December 19, at 5:00 p.m. ET on FOX, in the navy helmet, white jersey and navy pants the team confirmed on December 16. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. Next up is Week 16 against the Rams at home on Friday, December 25, Christmas Day, in the Rivalries uniform. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 **What jerseys are the Seahawks wearing this week?**
 
-Week 14 against the Giants, December 13, worn: the navy helmet, college navy jersey and navy pants, "Navy on Navy," as the team posted on December 10 and as ESPN's game photos show. The Giants wore the blue helmet, white jersey and white pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Next up is Week 15 at Philadelphia on Saturday, December 19, at 5:00 p.m. ET on FOX, in the navy helmet, white jersey and navy pants the team confirmed on December 16. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. Next up is Week 16 against the Rams at home on Friday, December 25, Christmas Day, in the Rivalries uniform. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2115587643509723630"></a></blockquote>
@@ -149,7 +151,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Seahawks wearing next week?**
 
-Week 15 at the Eagles on Saturday, December 19: the navy helmet, white jersey and navy pants, confirmed by the team on December 16. After that, College Navy at Lumen Field and white on the road, unless the week is one of the three confirmed alternate dates or Week 6 at Denver, where Seattle wears the royal blue throwback.
+Week 16 against the Rams at home on Friday, December 25, Christmas Day: the Rivalries uniform, confirmed by the team. Seattle wore the navy helmet, white jersey and navy pants at the Eagles in Week 15 and won 25-17. After that, College Navy at Lumen Field and white on the road, unless the week is one of the three confirmed alternate dates or Week 6 at Denver, where Seattle wears the royal blue throwback.
 
 **What jerseys do the Seahawks have in 2026?**
 

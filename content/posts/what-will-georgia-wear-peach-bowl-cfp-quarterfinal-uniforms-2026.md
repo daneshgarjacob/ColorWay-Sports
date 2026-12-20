@@ -25,7 +25,7 @@ Every look below is **Expected** until the school posts its uniform. Records are
 - **What will Notre Dame wear in the Cotton Bowl?** Expected: gold helmet, navy jersey, gold pants. Notre Dame is 5-0 in it.
 - **What will Wake Forest wear in the Rose Bowl?** Expected: all black. Wake Forest is 4-1 in it.
 - **Who is the home team in a playoff quarterfinal?** The bye teams are the higher seeds in all four games and are expected to be the home team and wear their color. The CFP's published format does not spell out the jersey rule; see below.
-- **Who do the bye teams play?** Georgia plays BYU, which beat Indiana 31-21 on December 18. Notre Dame plays Iowa, which beat Tennessee 25-24 on December 19. Utah plays the Texas Tech-Miami winner and Wake Forest the Boise State-Texas winner.
+- **Who do the bye teams play?** Georgia plays BYU, which beat Indiana 31-21 on December 18. Notre Dame plays Iowa, which beat Tennessee 25-24 on December 19. Wake Forest plays Texas, which beat Boise State 44-18 on December 19. Utah plays the Texas Tech-Miami winner.
 
 ## The Four Quarterfinals By Uniform
 
@@ -33,10 +33,10 @@ Every look below is **Expected** until the school posts its uniform. Records are
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95em;">
 <thead><tr style="background: #0d0f14; color: #ffffff;"><th style="padding: 10px 12px; text-align: left;">Bowl</th><th style="padding: 10px 12px; text-align: left;">Bye team, expected look</th><th style="padding: 10px 12px; text-align: left;">Record in that look</th><th style="padding: 10px 12px; text-align: left;">Opponent, expected in white</th></tr></thead>
 <tbody>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Peach Bowl</strong><br>Friday, January 1, 4 p.m. ET, ABC/ESPN<br>Mercedes-Benz Stadium, Atlanta</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia: red helmet, red jersey, silver pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Indiana or BYU</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Peach Bowl</strong><br>Friday, January 1, 4 p.m. ET, ABC/ESPN<br>Mercedes-Benz Stadium, Atlanta</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia: red helmet, red jersey, silver pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 8 BYU</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Fiesta Bowl</strong><br>Wednesday, December 30, 7:30 p.m. ET, TNT<br>State Farm Stadium, Glendale, Ariz.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah: red helmet, red jersey, red pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Texas Tech or Miami</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Cotton Bowl</strong><br>Friday, January 1, noon ET, TNT<br>AT&amp;T Stadium, Arlington, Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame: gold helmet, navy jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Rose Bowl</strong><br>Friday, January 1, 8 p.m. ET, ESPN<br>Rose Bowl Stadium, Pasadena, Calif.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest: black helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Boise State or Texas</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Rose Bowl</strong><br>Friday, January 1, 8 p.m. ET, ESPN<br>Rose Bowl Stadium, Pasadena, Calif.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest: black helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 5 Texas</td></tr>
 </tbody></table></div>
 
 ## How The Home Jersey Works At A Bowl
@@ -53,7 +53,7 @@ So the safe reading is that each bye team, as the higher seed, is the home team 
 
 Georgia wore its **red helmet, red jersey and silver pants** in eight games this season and went **7-1**, the loss to Auburn on October 17 ([Georgia uniform schedule](/stories/georgia-uniform-schedule-2026)). Two of those wins came at Mercedes-Benz Stadium, the Peach Bowl's home: **27-8 over Florida** on October 31 and **34-17 over Texas** in the SEC Championship Game on December 5. Georgia has not worn white at Mercedes-Benz Stadium this season. In white jerseys it is 5-0, four of those games on the road.
 
-Georgia's opponent is the winner of **Indiana at BYU** on December 18. Indiana is expected in its crimson helmet, white jersey and white pants (2-1 this season). BYU is 3-1 in white jerseys, all on the road. We do not have a photo of Indiana's white jersey.
+Georgia's opponent is **BYU**, which beat Indiana 31-21 in the first round in Provo on December 18 in its white helmet, royal jersey and white pants. As the visitor, BYU is expected in white: it is 3-1 in white jerseys this season, all on the road.
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/georgia-bulldogs-red.jpg" alt="Georgia red jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Georgia · Red, 7-1</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/byu-cougars-white.jpg" alt="BYU white road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">BYU · White, 3-1</figcaption></figure></div>
 
@@ -77,7 +77,7 @@ Notre Dame's opponent is **Iowa**, which beat Tennessee 25-24 in the first round
 
 Wake Forest is **7-1 in its black jersey** and **4-1 in all black**, including the 34-31 ACC Championship win over Miami ([Wake Forest uniform schedule](/stories/wake-forest-uniform-schedule-2026)). It is making its first playoff appearance, and every look from its season is in [Wake Forest Football Uniforms 2026](/stories/wake-forest-football-uniforms-2026-first-playoff).
 
-Wake Forest's opponent is the winner of **Boise State at Texas** on December 19. Texas is 3-2 in its all-white icy whites. Boise State is 4-1 in white on the road. That game is broken down in [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
+Wake Forest's opponent is **Texas**, which beat Boise State 44-18 in the first round in Austin on December 19 in its white helmet, burnt orange jersey and white pants. As the visitor, Texas is expected in its all-white icy whites, which it is 3-2 in this season. That game is broken down in [Boise State vs. Texas uniforms](/stories/boise-state-vs-texas-uniforms-cfp-first-round-2026).
 
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/wake-forest-demon-deacons-black.jpg" alt="Wake Forest black jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wake Forest · Black, 7-1</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/cfb-jerseys/texas-longhorns-white.jpg" alt="Texas white jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texas · White, 3-2</figcaption></figure></div>
 
@@ -89,7 +89,7 @@ Expected: the red helmet, red jersey and silver pants. Georgia is 7-1 in that lo
 
 **Who does Georgia play in the Peach Bowl?**
 
-The winner of No. 9 Indiana at No. 8 BYU, played Friday, December 18. The Peach Bowl is Friday, January 1, at 4 p.m. Eastern on ABC and ESPN.
+No. 8 BYU, which beat No. 9 Indiana 31-21 in the first round on Friday, December 18. The Peach Bowl is Friday, January 1, at 4 p.m. Eastern on ABC and ESPN.
 
 **Is Georgia the home team in the Peach Bowl?**
 
@@ -109,7 +109,7 @@ Navy is expected. Notre Dame has worn green once this season, in the Irish Wear 
 
 **What will Wake Forest wear in the Rose Bowl?**
 
-Expected: all black, the black helmet, black jersey and black pants it wore to win the ACC title. Wake Forest is 4-1 in all black and 7-1 in the black jersey.
+Expected: all black, the black helmet, black jersey and black pants it wore to win the ACC title, against Texas. Wake Forest is 4-1 in all black and 7-1 in the black jersey.
 
 **When are the College Football Playoff quarterfinals?**
 
