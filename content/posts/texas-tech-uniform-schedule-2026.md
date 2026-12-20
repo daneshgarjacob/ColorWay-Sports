@@ -3,7 +3,7 @@ title: "Texas Tech Uniform Schedule 2026: Mahomes Let's Ride Date"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-19"
 excerpt: "Texas Tech uniform schedule 2026: what the Red Raiders wear every game, week by week, including the date the Patrick Mahomes Let's Ride jersey hits the field."
 gradient: "linear-gradient(135deg, #CC0000 0%, #1a0505 55%, #000000 130%)"
 coverImage: "/images/posts/texas-tech-uniform-schedule-2026/cover.jpg"
@@ -15,9 +15,11 @@ teams: ["texas-tech-red-raiders", "big-12"]
 resurfaceOnUpdate: true
 ---
 
-Wondering what jersey Texas Tech is wearing this week? This is the full Texas Tech 2026 uniform schedule, game by game, and it now includes the date every Red Raiders fan was asking about: **the new Patrick Mahomes "Let's Ride" uniform debuted Friday night, September 18, against No. 23 Houston in Lubbock**, in prime time on FOX, and Texas Tech won 28-26. Most recently the Red Raiders wore a black helmet, a white jersey and black pants in the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost 34-33.
+Wondering what jersey Texas Tech is wearing this week? This is the full Texas Tech 2026 uniform schedule, game by game, and it now includes the date every Red Raiders fan was asking about: **the new Patrick Mahomes "Let's Ride" uniform debuted Friday night, September 18, against No. 23 Houston in Lubbock**, in prime time on FOX, and Texas Tech won 28-26. Most recently the Red Raiders wore a red helmet, a white jersey and red pants at Miami in the College Football Playoff first round on Saturday, December 19, confirmed from ESPN's game photos, and lost 35-33 in double overtime, ending the season at 11-3. Before that they wore a black helmet, a white jersey and black pants in the Big 12 Championship Game against Utah on Friday, December 4, confirmed from ESPN's game highlights, and lost 34-33.
 
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Cover photo via Texas Tech Athletics.</p>
+
+**Update, December 19:** Texas Tech lost **35-33 in double overtime at No. 7 Miami** in the College Football Playoff first round, ending its season at 11-3. It wore the **red helmet, white jersey and red pants** it posted on December 17, confirmed from ESPN's game photos, and is 1-1 in that combination this season. Miami wore its orange 2001 Tribute throwback, white helmet, orange jersey and white pants. Thomas Castellanos threw a 2-yard touchdown pass to Micah Hudson and ran 38 yards for another in the third quarter to give Texas Tech a 17-14 lead, and his 9-yard touchdown pass to Terrance Carter Jr. in the second overtime pulled Texas Tech within 35-33, but the two-point try failed, according to ESPN's play by play.
 
 **Update, December 17:** Texas Tech posted its "CFP Round 1 Threads" for Saturday's playoff game at Miami: **red helmet, white jersey, red pants**, the red helmet with the white center stripe and black Double T, and the first round patch on the jersey. Texas Tech wore red, white and red once this season, a 29-7 win at Colorado on October 3, and is 3-0 in the red helmet.
 
@@ -130,7 +132,7 @@ Twelve games, seven in Lubbock, one bye, and one Mahomes night.
 
 **December 4 vs. Utah, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Texas Tech clinched its spot on November 26. Utah is the designated home team in ESPN's listing. **Confirmed December 2: black helmet, white jersey, black pants**, from the team's "The mission is black and white" video and its "Big 12 Championship Threads" photo set, with the Big 12 Championship patch on the jersey. **Worn: black helmet, white jersey, black pants**, as posted, confirmed from ESPN's game highlights. Utah wore all red, a red helmet, red jersey and red pants. **Final: Utah 34, Texas Tech 33.** Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026).
 
-**December 19 at Miami, College Football Playoff first round**, Hard Rock Stadium, Miami Gardens, 7:30 p.m. Eastern on TNT. Texas Tech is the No. 10 seed. **Confirmed December 17: red helmet, white jersey, red pants**, from the team's "CFP Round 1 Threads" graphic and photos. Texas Tech is 4-1 in the white jersey in its road games this season and won 29-7 at Colorado on October 3 in this same red, white and red. The winner plays No. 2 Utah in the Fiesta Bowl on December 30. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 19 at Miami, College Football Playoff first round**, Hard Rock Stadium, Miami Gardens, 7:30 p.m. Eastern on TNT. Texas Tech is the No. 10 seed. **Confirmed December 17: red helmet, white jersey, red pants**, from the team's "CFP Round 1 Threads" graphic and photos. Texas Tech is 4-1 in the white jersey in its road games this season and won 29-7 at Colorado on October 3 in this same red, white and red. The winner plays No. 2 Utah in the Fiesta Bowl on December 30. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). **Worn: red helmet, white jersey with the first round patch, red pants**, as posted, confirmed from ESPN's game photos. Miami wore the orange 2001 Tribute throwback, white helmet, orange jersey and white pants. **Final: Miami 35, Texas Tech 33 (2OT).** Texas Tech's season ends at 11-3, 4-2 in the white jersey on the road and 1-1 in red, white and red.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasTechFB/status/2128301109219340739"></a></blockquote>

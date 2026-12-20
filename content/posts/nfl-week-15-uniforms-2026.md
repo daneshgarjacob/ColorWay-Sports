@@ -23,6 +23,8 @@ resurfaceOnUpdate: true
 
 Week 15 of the 2026 NFL season runs from Thursday, December 17 to Monday, December 21: 16 games, with no byes, and two of them on Saturday. It opens with a throwback. **The 49ers wear the white 1994 throwback** at the Chargers on Thursday night, its one game on San Francisco's 2026 schedule. On Saturday the **Eagles go all black** against the Seahawks, their one black game of the season, and the **Bills wear the red helmet with the blue jersey and white pants** against the Bears at night, a change from the gray Nickel City set they had scheduled. On Sunday the **Commanders wear the black Hail Raiser** against Atlanta, the **Buccaneers go all pewter** against New Orleans, the **Rams wear white at home to put the Cowboys in navy**, and on Sunday night the **Vikings debut their purple Rivalries uniform** against the Lions. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
+**Update, Saturday, December 19, night:** Saturday's night game is final and logged. **Final: Bills 34, Bears 28.** Buffalo wore the **red helmet, royal blue jersey and white pants** it posted on December 15, and Chicago wore the **navy helmet, white jersey and navy pants**, all confirmed from ESPN's game photos; the Bears' gameday graphic had not shown the pants. Josh Allen threw four touchdown passes, two to DJ Moore, and Buffalo came back from 14-0 down in the first quarter, according to ESPN's play by play. The win clinched the AFC East, according to ESPN's game recap.
+
 **Update, Saturday, December 19:** Saturday's early game is final and logged. **Final: Seahawks 25, Eagles 17.** Philadelphia wore the **all-black set, the black helmet, black jersey and black pants**, and Seattle wore the **navy helmet, white jersey and navy pants**, as both teams posted, checked against ESPN's game photos. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, and Kupp's 4-yard catch with 10:07 left put Seattle ahead to stay, according to ESPN's play by play.
 
 **Update, Friday, December 18:** Thursday night is final and logged. **Final: 49ers 31, Chargers 21.** San Francisco wore the **white 1994 throwback, the gold helmet, white jersey and white pants with a red and black stripe**, and Los Angeles wore the **white helmet, powder blue jersey and gold pants**, as both teams posted, checked against ESPN's game photos. Two more looks are confirmed: the **Patriots** posted the **white jersey and navy pants** for Monday night at Kansas City, and the **Commanders** posted their full Hail Raiser uniform combo for Sunday against Atlanta.
@@ -78,7 +80,7 @@ Seattle is **confirmed** in **white with navy pants**. The Seahawks' "Saturday f
 
 Black on black against navy, white and action green in a December Saturday game at the Linc. See [the Eagles' all-black game](/stories/eagles-all-black-seahawks-week-15-2026), the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) and the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
 
-### Chicago Bears At Buffalo Bills: Red Helmets On Saturday Night
+### Chicago Bears At Buffalo Bills: Red Helmets On Saturday Night (Final: Bills 34, Bears 28)
 
 **Update, December 15: the Bills changed this game's uniform.** Buffalo now wears the **red helmet, the blue home jersey and white pants**, the team posted on Tuesday. It replaces the gray Nickel City set the Bills had scheduled for this date before the season, and the team's home-game list on buffalobills.com now reads "Red Helmets with primary home uniform." [The full story on the change](/stories/bills-red-helmets-bears-week-15-2026).
 
@@ -87,16 +89,16 @@ Black on black against navy, white and action green in a December Saturday game 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Christmas is coming early to Highmark Stadium," the Bears game graphic, December 15, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
 
-**Saturday, 8:20 p.m. ET, CBS.** Buffalo's look is **confirmed**: the **red helmet**, worn from 1984 until the 2011 rebrand and brought back last season for the Week 18 finale against the Jets, with the **royal blue home jersey and white pants**. It is the first of two red-helmet games in eight days; the second is Christmas Day at Denver, with the white jersey and white pants. Nickel City now has one game this season, the Week 3 debut against the Chargers.
+**Saturday, 8:20 p.m. ET, CBS. Final: Bills 34, Bears 28.** Buffalo's look is **confirmed**: the **red helmet**, worn from 1984 until the 2011 rebrand and brought back last season for the Week 18 finale against the Jets, with the **royal blue home jersey and white pants**. It is the first of two red-helmet games in eight days; the second is Christmas Day at Denver, with the white jersey and white pants. Nickel City now has one game this season, the Week 3 debut against the Chargers. The Bills wore the red helmet, royal blue jersey and white pants on Saturday, as ESPN's game photos show.
 
-Chicago is **confirmed** in the **navy helmet and white jersey**. The Bears' gameday graphic on Saturday morning, December 19, shows three players in the navy helmet with the orange C and the white road jersey; it does not show the pants. Chicago's one navy road date this season was Week 14 at Miami, where the Dolphins wore their white throwback at home.
+Chicago is **confirmed** in the **navy helmet and white jersey**. The Bears' gameday graphic on Saturday morning, December 19, shows three players in the navy helmet with the orange C and the white road jersey; it does not show the pants. Chicago wore the navy helmet and white jersey with **navy pants** on Saturday, as ESPN's game photos show. Chicago's one navy road date this season was Week 14 at Miami, where the Dolphins wore their white throwback at home.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2134287726744907798"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Live from New York, it's Saturday night," the Bears' gameday graphic, December 19, via <a href="https://x.com/ChicagoBears" target="_blank" rel="noopener">@ChicagoBears</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-white-road.jpg" alt="Chicago Bears white road jersey, confirmed at Buffalo on Saturday night in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bills-royal-home.jpg" alt="Buffalo Bills royal blue home jersey, worn with the red helmet and white pants against the Bears on Saturday night in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bills &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-white-road.jpg" alt="Chicago Bears white road jersey, worn at Buffalo on Saturday night in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bills-royal-home.jpg" alt="Buffalo Bills royal blue home jersey, worn with the red helmet and white pants against the Bears on Saturday night in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bills &middot; Worn</figcaption></figure></div>
 
 Red, royal blue and white against navy, orange and white in a December night game in Orchard Park. See the [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026) and the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026).
 
@@ -183,7 +185,7 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 - **Thursday, 8:15 p.m. ET, Prime Video:** 49ers at Chargers, the white 1994 throwback against powder blue and gold pants. Both worn as listed. Final: 49ers 31, Chargers 21.
 - **Saturday, 5:00 p.m. ET, FOX:** Seahawks at Eagles, white against the all-black set. Both worn as listed. Final: Seahawks 25, Eagles 17.
-- **Saturday, 8:20 p.m. ET, CBS:** Bears at Bills, white against the red helmet, blue jersey and white pants.
+- **Saturday, 8:20 p.m. ET, CBS:** Bears at Bills, white against the red helmet, blue jersey and white pants. Both worn, with navy pants for the Bears. Final: Bills 34, Bears 28.
 - **Sunday, 8:20 p.m. ET, NBC:** Lions at Vikings, white with silver pants against the purple Rivalries debut.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Patriots at Chiefs, white with navy pants against red.
 
@@ -274,7 +276,7 @@ See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) 
 ### Saturday, December 19
 
 - **Seattle Seahawks at Philadelphia Eagles**, 5:00 p.m. ET, FOX. Seahawks: navy helmet, white jersey, navy pants (worn). Eagles: all-black set, black helmet, black jersey, black pants (worn). Final: Seahawks 25, Eagles 17, both looks confirmed from ESPN's game photos.
-- **Chicago Bears at Buffalo Bills**, 8:20 p.m. ET, CBS. Bears: navy helmet, white jersey (confirmed December 19). Bills: red helmet, royal blue jersey, white pants (confirmed December 15, replacing the scheduled Nickel City set).
+- **Chicago Bears at Buffalo Bills**, 8:20 p.m. ET, CBS. Bears: navy helmet, white jersey, navy pants (worn). Bills: red helmet, royal blue jersey, white pants (worn, replacing the scheduled Nickel City set). Final: Bills 34, Bears 28, both looks confirmed from ESPN's game photos.
 
 ### Sunday, December 20
 

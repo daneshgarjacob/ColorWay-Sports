@@ -3,7 +3,7 @@ title: "Utah Picks Its Fiesta Bowl Uniform: The Icy White Helmet With The Black 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-18"
-excerpt: "Utah posted its Fiesta Bowl uniform on Friday: \"Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!\" That is the icy white helmet from the Kansas and Colorado games with the black uniform, not the all red Utah wore to win the Big 12 title. Kickoff, TV, the possible opponents, and Utah's record in each piece this season."
+excerpt: "Utah posted its Fiesta Bowl uniform on Friday: \"Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!\" That is the icy white helmet from the Kansas and Colorado games with the black uniform, not the all red Utah wore to win the Big 12 title. Kickoff, TV, the opponent, Miami, and Utah's record in each piece this season."
 gradient: "linear-gradient(135deg, #111111 0%, #111111 55%, #CC0000 56%, #7a0000 100%)"
 cardStyle: words
 kicker: "Uniform News"
@@ -25,7 +25,7 @@ teams: ["utah-utes", "texas-tech-red-raiders", "miami-hurricanes"]
 - **When is the Fiesta Bowl?** Wednesday, December 30, 7:30 p.m. Eastern on TNT, at State Farm Stadium in Glendale, Ariz.
 - **Is the helmet new?** No. It is the icy white helmet Utah wore against Kansas on October 10 and at Colorado on October 17.
 - **Has Utah worn the icy white helmet with black before?** Not this season. Both icy white helmet games were with a white jersey and white pants.
-- **Who does Utah play?** The winner of No. 10 Texas Tech at No. 7 Miami, a first round game on Saturday, December 19.
+- **Who does Utah play?** No. 7 Miami, which beat No. 10 Texas Tech 35-33 in double overtime in the first round on Saturday, December 19.
 
 ## The Icy White Helmet
 
@@ -50,12 +50,14 @@ Utah is 13-0. From our [Utah 2026 uniform schedule](/stories/utah-uniform-schedu
 
 The all red set was the look Utah wore to beat Texas Tech at AT&amp;T Stadium on December 4, a red helmet with the circle and feather logo, red jersey and red pants. The story of that logo: [Is Utah's Drum And Feather Logo Retired?](/stories/utah-circle-and-feather-helmet-big-12-championship-2026)
 
-## The Possible Opponents
+## The Opponent: Miami
 
-Utah is the designated home team, which gives it first choice of jersey color. It plays the winner of Saturday's first round game at Hard Rock Stadium in Miami Gardens, at 7:30 p.m. Eastern on TNT.
+**Update, December 19:** Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium, so Utah plays **Miami**. Miami wore its orange 2001 Tribute throwback, white helmet, orange jersey and white pants, and Texas Tech wore the red helmet, white jersey and red pants, both confirmed from ESPN's game photos. Utah is the designated home team and has posted black, so Miami is expected in its all-white road set, white helmet, white jersey and white pants, which it is 4-1 in this season ([Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)).
 
-- **Texas Tech** has posted its "CFP Round 1 Threads" for Miami: a red helmet, white jersey and red pants. Utah beat Texas Tech 34-33 in the Big 12 title game, when Texas Tech wore a black helmet, white jersey and black pants. More: [Texas Tech's playoff uniform for Miami](/stories/texas-tech-playoff-uniform-red-helmet-white-jersey-red-pants-cfp-first-round-miami-2026).
-- **Miami** is listed as "Orange expected" on our [Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026): a white helmet, orange jersey and white pants.
+Before the first round game, Utah's possible opponents were these two:
+
+- **Texas Tech** had posted its "CFP Round 1 Threads" for Miami: a red helmet, white jersey and red pants. Utah beat Texas Tech 34-33 in the Big 12 title game, when Texas Tech wore a black helmet, white jersey and black pants. More: [Texas Tech's playoff uniform for Miami](/stories/texas-tech-playoff-uniform-red-helmet-white-jersey-red-pants-cfp-first-round-miami-2026).
+- **Miami** posted the orange 2001 Tribute throwback for its home game against Texas Tech: a white helmet, orange jersey and white pants.
 
 Both matchups are in our [College Football Playoff first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
 
@@ -67,6 +69,6 @@ Both matchups are in our [College Football Playoff first round uniforms guide](/
 - [College Football Playoff Uniforms 2026-27](/stories/college-football-playoff-uniforms-2026-27)
 - [Bowl Game Uniforms 2026-27](/stories/bowl-game-uniforms-2026-27)
 
-We update this page when the Fiesta Bowl opponent is set, and with the result.
+The Fiesta Bowl opponent is set: Miami. We update this page with the result.
 
 *Sources: Utah Football on X, December 18, 2026, and its October post for the Colorado game; our Utah, Texas Tech and Miami 2026 uniform schedules; our College Football Playoff first round and bowl game guides.*

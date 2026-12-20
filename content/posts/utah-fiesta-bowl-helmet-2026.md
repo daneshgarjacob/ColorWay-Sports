@@ -3,7 +3,7 @@ title: "Utah Fiesta Bowl Helmet 2026: Is The Desert Sunset Helmet Real? Every Ut
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-10"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-19"
 excerpt: "Is the Utah Fiesta Bowl helmet with the desert sunset real? No: it is a fan-made design the Fiesta Bowl quoted on X, and Utah has not announced its helmet as of December 14. Here is every special helmet before it, each from the team's own posts: the white rose helmet at the 2022 Rose Bowl, the red rose helmet at the 2023 Rose Bowl, the Malama Lahaina and circle and feather hand-painted helmets, and the red circle and feather helmet that won the Big 12 title."
 gradient: "linear-gradient(135deg, #CC0000 0%, #CC0000 55%, #111111 55%, #111111 100%)"
 cardStyle: words
@@ -12,6 +12,8 @@ logoSrc: "/logos/teams/ncaa-utah-utes.png"
 league: "college"
 teams: ["utah-utes", "big-12"]
 ---
+
+**Update, December 19:** Utah's opponent is No. 7 Miami, which beat Texas Tech 35-33 in double overtime in the first round. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 18:** Utah posted its Fiesta Bowl look: the icy white helmet with the black uniform. Every detail: [Utah's Fiesta Bowl uniform](/stories/utah-fiesta-bowl-uniform-ice-helmet-black-jersey-2026). The desert sunset helmet below is still a fan-made design, not the team's.
 
@@ -153,7 +155,7 @@ Wednesday, December 30, 2026, at State Farm Stadium in Glendale, Arizona, at 5:3
 
 **Who does Utah play in the Fiesta Bowl?**
 
-The winner of No. 7 Miami vs. No. 10 Texas Tech, who play in the first round on December 19. Utah is the No. 2 seed and has a first-round bye.
+No. 7 Miami, which beat No. 10 Texas Tech 35-33 in double overtime in the first round on December 19. Utah is the No. 2 seed and had a first-round bye.
 
 **What helmet did Utah wear in the 2022 Rose Bowl?**
 

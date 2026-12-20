@@ -226,7 +226,7 @@
         "seed": 7,
         "look": "White helmet, orange jersey, white pants",
         "status": "Confirmed",
-        "note": "The orange 2001 Tribute throwback, posted by Miami on December 17 as its CFP First Round Uniform Combo. Miami is 2-0 in it this season, against Pittsburgh and Duke."
+        "note": "The orange 2001 Tribute throwback, posted by Miami on December 17 as its CFP First Round Uniform Combo. Miami is 3-0 in it this season, against Pittsburgh, Duke and Texas Tech."
       }
     },
     {
@@ -667,7 +667,13 @@
       "tv": "TNT",
       "stadium": "State Farm Stadium",
       "city": "Glendale, Ariz.",
-      "away": null,
+      "away": {
+        "id": "miami-hurricanes",
+        "name": "Miami",
+        "seed": 7,
+        "look": "White helmet, white jersey, white pants",
+        "status": "Expected"
+      },
       "home": {
         "id": "utah-utes",
         "name": "Utah",
