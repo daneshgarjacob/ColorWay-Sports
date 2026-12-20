@@ -3,7 +3,7 @@ title: "Appalachian State Uniform Schedule 2026: Every Jersey and When the Mount
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-20"
 excerpt: "What App State wears every game in 2026: the black home set, the white road look, both helmets, and the full uniform schedule week by week."
 gradient: "linear-gradient(135deg, #111111 0%, #3d3526 55%, #FFCC00 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 App State runs one of the cleanest uniform programs in the Sun Belt: two jerseys, two helmets, gold on everything, and almost no gimmicks. This is the full Appalachian State 2026 uniform schedule, the black home set, the white road look, the helmets that go with each, and a week-by-week outlook for all twelve games. Two are already confirmed. We update this page as each combination is locked in.
+
+**Update, December 20:** App State posted its **Myrtle Beach Bowl uniform** on Saturday, December 19: a **black helmet, white jersey and black pants**. The jersey has black numbers outlined in gold and black and gold stripes on the sleeves, the pants have the block A on the hip, and the Myrtle Beach Bowl patch is on the chest, opposite the Sun Belt logo. The game is against Middle Tennessee on Monday, December 21, at 11 a.m. ET on ESPN at Brooks Stadium in Conway, S.C. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AppState_FB/status/2134455407246770670"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">App State's Myrtle Beach Bowl uniform: black helmet, white jersey, black pants, via @AppState_FB</p>
 
 **Update, November 21:** App State wore a **black helmet, black jersey and black pants** against ULM on Senior Day, confirmed from the game broadcast, and won **17-16** in overtime. ULM wore white jerseys and white pants.
 

@@ -3,7 +3,7 @@ title: "Arizona State Uniform Schedule 2026: Every Jersey and When the Sun Devil
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-20"
 excerpt: "The Arizona State 2026 uniform schedule: every jersey and helmet combination the Sun Devils wear, confirmed game by game, including the Roses & Devils 1986 Rose Bowl throwback worn against Oklahoma State on November 21."
 gradient: "linear-gradient(135deg, #8C1D40 0%, #5c132a 55%, #FFC627 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Arizona State does not have a home uniform and a road uniform so much as a closet. Gold, maroon, white and black helmets, pitchfork or Sparky on the side, three jersey colors and the Roses &amp; Devils throwback, which came out for homecoming against Oklahoma State on November 21. This is the full Arizona State 2026 uniform schedule: the combinations confirmed so far, including the gold Sparky helmet and white jersey the Sun Devils took to Wembley, and a week-by-week outlook for all twelve games. Arizona State announces each combination in game week, so we update this page as every one lands.
+
+**Update, December 20:** Arizona State posted its **Independence Bowl uniform**: the **gold helmet with the full-body Sparky**, a **white jersey** and **gold pants**. The helmet has a maroon and white stripe down the middle and a white facemask, the jersey has ARIZONA STATE in maroon across the chest and maroon numbers outlined in gold, and the pants have maroon and white stripes down the side. The Independence Bowl's 50th anniversary patch is on the chest, opposite the Big 12 logo. The game is against Washington on Tuesday, December 22, at 8:30 p.m. ET on ESPN in Shreveport, La. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ASUFootball/status/2134695605570265401"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Arizona State's Independence Bowl uniform: gold Sparky helmet, white jersey, gold pants, via @ASUFootball</p>
 
 **Update, November 28:** Arizona State wore its posted **gold helmet, white jersey and gold pants** at Arizona, confirmed from ESPN's game highlights, and lost the 100th Territorial Cup **42-21**. The regular season is complete, and Arizona State finishes 6-6. Arizona State's bowl game is the **Independence Bowl** against **Washington** on Tuesday, December 22, 8:30 p.m. ET on ESPN, at Independence Stadium in Shreveport, La. Arizona State is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

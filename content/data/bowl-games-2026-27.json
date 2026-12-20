@@ -240,7 +240,9 @@
       "city": "Conway, S.C.",
       "away": {
         "id": "app-state-mountaineers",
-        "name": "App State"
+        "name": "App State",
+        "look": "Black helmet, white jersey, black pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "middle-tennessee-blue-raiders",
@@ -258,7 +260,9 @@
       "city": "Boise, Idaho",
       "away": {
         "id": "western-michigan-broncos",
-        "name": "Western Michigan"
+        "name": "Western Michigan",
+        "look": "White helmet, white jersey, gold pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "texas-state-bobcats",
@@ -314,7 +318,9 @@
       "city": "Shreveport, La.",
       "away": {
         "id": "arizona-state-sun-devils",
-        "name": "Arizona State"
+        "name": "Arizona State",
+        "look": "Gold helmet, white jersey, gold pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "washington-huskies",
