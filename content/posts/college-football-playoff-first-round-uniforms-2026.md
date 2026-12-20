@@ -1,10 +1,10 @@
 ---
-title: "College Football Playoff First Round Uniforms 2026: What Indiana, BYU, Iowa, Tennessee, Boise State, Texas, Texas Tech And Miami Will Wear"
+title: "College Football Playoff First Round Uniforms 2026: What BYU, Indiana, Iowa, Tennessee, Texas, Boise State, Miami And Texas Tech Wore, With Every Result"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
 updatedDate: "2026-12-19"
-excerpt: "Every College Football Playoff first round game by uniform: Indiana at BYU on Friday, December 18, then Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19. Who is home, what BYU, Tennessee, Texas, Texas Tech, Miami, Iowa and Boise State have shown, what the rest are expected to wear, and each team's record in that look this season."
+excerpt: "Every College Football Playoff first round game by uniform, all four final: BYU 31, Indiana 21 on Friday, December 18, then Iowa 25, Tennessee 24, Texas 44, Boise State 18 and Miami 35, Texas Tech 33 in double overtime on Saturday, December 19. What all eight teams wore, confirmed from game photos, and each team's record in that look this season."
 gradient: "linear-gradient(135deg, #0062B8 0%, #FF8200 35%, #BF5700 65%, #005030 100%)"
 cardStyle: words
 kicker: "CFP First Round"
@@ -12,7 +12,7 @@ league: "college"
 teams: ["byu-cougars", "indiana-hoosiers", "tennessee-volunteers", "iowa-hawkeyes", "texas-longhorns", "boise-state-broncos", "miami-hurricanes", "texas-tech-red-raiders"]
 ---
 
-The College Football Playoff first round is four games on campus: **Indiana at BYU on Friday night, December 18**, then **Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday, December 19**. The higher seed hosts, and as the home team it gets first choice of jersey color, so all four home teams are expected in color and all four visitors in white. Here is what each team is expected to wear, its record in that look this season, and what is still open in each game.
+The College Football Playoff first round was four games on campus, and all four are final. **BYU beat Indiana 31-21** in Provo on Friday night, December 18. On Saturday, December 19, **Iowa won 25-24 at Tennessee**, **Texas beat Boise State 44-18** in Austin and **Miami beat Texas Tech 35-33 in double overtime** at Hard Rock Stadium. The higher seed hosted each game, and as the home team it got first choice of jersey color. Here is what each team wore, its record in that look this season, and who each winner plays in the quarterfinals.
 
 **Update, December 19, night: Miami 35, Texas Tech 33 (2OT).** Miami won at Hard Rock Stadium in the **orange 2001 Tribute throwback, white helmet with the orange and green center stripe, orange jersey and white pants** it posted on December 17, and Texas Tech wore the **red helmet, white jersey and red pants** it posted the same day, both confirmed from ESPN's game photos. Jake Weinberg's 34-yard field goal with six seconds left tied it 20-20 and forced overtime. In the second overtime Darian Mensah threw a 3-yard touchdown pass to Cooper Barkate and a two-point pass to Malachi Toney, and Texas Tech answered with Thomas Castellanos's 9-yard touchdown pass to Terrance Carter Jr., but its two-point try failed, according to ESPN's play by play. Miami is now **3-0** in the orange throwback and plays No. 2 Utah in the Fiesta Bowl on December 30. All four first round games are final.
 

@@ -38,22 +38,22 @@ Seeds are from the committee's final ranking and seeding, released Sunday, Decem
 
 ## The 12-Team Field
 
-From the committee's final ranking and seeding ([ESPN](https://espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff)):
+Seeds from the committee's final ranking and seeding ([ESPN](https://espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff)). Records include the first round, which is final:
 
-| Seed | Team | Record | How it got in | First game |
+| Seed | Team | Record | How it got in | Status |
 |---|---|---|---|---|
-| No. 1 | [Georgia](/stories/georgia-uniform-schedule-2026) | 12-1 | SEC champion | Peach Bowl, January 1 |
-| No. 2 | [Utah](/stories/utah-uniform-schedule-2026) | 13-0 | Big 12 champion | Fiesta Bowl, December 30 |
-| No. 3 | [Notre Dame](/stories/notre-dame-uniform-schedule-2026) | 11-1 | At-large | Cotton Bowl, January 1 |
-| No. 4 | [Wake Forest](/stories/wake-forest-uniform-schedule-2026) | 12-1 | ACC champion | Rose Bowl, January 1 |
-| No. 5 | [Texas](/stories/texas-uniform-schedule-2026) | 10-3 | At-large | Hosts Boise State, December 19 |
-| No. 6 | [Tennessee](/stories/tennessee-uniform-schedule-2026) | 10-2 | At-large | Hosts Iowa, December 19 |
-| No. 7 | [Miami](/stories/miami-hurricanes-uniform-schedule-2026) | 11-2 | At-large | Hosts Texas Tech, December 19 |
-| No. 8 | [BYU](/stories/byu-uniform-schedule-2026) | 10-2 | At-large | Hosts Indiana, December 18 |
-| No. 9 | [Indiana](/stories/indiana-uniform-schedule-2026) | 11-2 | Big Ten champion | At BYU, December 18 |
-| No. 10 | [Texas Tech](/stories/texas-tech-uniform-schedule-2026) | 11-2 | At-large | At Miami, December 19 |
-| No. 11 | [Iowa](/stories/iowa-uniform-schedule-2026) | 10-2 | At-large | At Tennessee, December 19 |
-| No. 12 | [Boise State](/stories/boise-state-uniform-schedule-2026) | 11-2 | Pac-12 champion, fifth automatic bid | At Texas, December 19 |
+| No. 1 | [Georgia](/stories/georgia-uniform-schedule-2026) | 12-1 | SEC champion | Bye; plays BYU in the Peach Bowl, January 1 |
+| No. 2 | [Utah](/stories/utah-uniform-schedule-2026) | 13-0 | Big 12 champion | Bye; plays Miami in the Fiesta Bowl, December 30 |
+| No. 3 | [Notre Dame](/stories/notre-dame-uniform-schedule-2026) | 11-1 | At-large | Bye; plays Iowa in the Cotton Bowl, January 1 |
+| No. 4 | [Wake Forest](/stories/wake-forest-uniform-schedule-2026) | 12-1 | ACC champion | Bye; plays Texas in the Rose Bowl, January 1 |
+| No. 5 | [Texas](/stories/texas-uniform-schedule-2026) | 11-3 | At-large | Beat Boise State 44-18; plays Wake Forest in the Rose Bowl, January 1 |
+| No. 6 | [Tennessee](/stories/tennessee-uniform-schedule-2026) | 10-3 | At-large | Eliminated, lost to Iowa 25-24 |
+| No. 7 | [Miami](/stories/miami-hurricanes-uniform-schedule-2026) | 12-2 | At-large | Beat Texas Tech 35-33 (2OT); plays Utah in the Fiesta Bowl, December 30 |
+| No. 8 | [BYU](/stories/byu-uniform-schedule-2026) | 11-2 | At-large | Beat Indiana 31-21; plays Georgia in the Peach Bowl, January 1 |
+| No. 9 | [Indiana](/stories/indiana-uniform-schedule-2026) | 11-3 | Big Ten champion | Eliminated, lost at BYU 31-21 |
+| No. 10 | [Texas Tech](/stories/texas-tech-uniform-schedule-2026) | 11-3 | At-large | Eliminated, lost at Miami 35-33 (2OT) |
+| No. 11 | [Iowa](/stories/iowa-uniform-schedule-2026) | 11-2 | At-large | Beat Tennessee 25-24; plays Notre Dame in the Cotton Bowl, January 1 |
+| No. 12 | [Boise State](/stories/boise-state-uniform-schedule-2026) | 11-3 | Pac-12 champion, fifth automatic bid | Eliminated, lost at Texas 44-18 |
 
 Indiana won the Big Ten but is the No. 9 seed: the committee ranked it ninth, and conference champions no longer get an automatic bye. Boise State was outside the committee's top 25 and is seeded 12th as the highest-ranked champion from outside the four biggest conferences. Wake Forest is making its first playoff appearance, per ESPN.
 
