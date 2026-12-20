@@ -5769,6 +5769,63 @@
       },
       "confirmed": true,
       "source": "NBC Sports Boston highlight frames via ESPN (Celtics white Association, Jazz purple Icon; https://www.espn.com/nba/game/_/gameId/401910136)"
+    },
+    "2026-12-19 CHI@DAL": {
+      "score": {
+        "away": 107,
+        "home": 128
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "CHSN highlight frames via ESPN (Mavericks blue Icon, Bulls red Icon; https://www.espn.com/nba/game/_/gameId/401910147)"
+    },
+    "2026-12-19 LAL@DEN": {
+      "score": {
+        "away": 114,
+        "home": 106
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "Altitude highlight frames via ESPN (Nuggets navy Icon, Lakers gold Icon; https://www.espn.com/nba/game/_/gameId/401910148)"
+    },
+    "2026-12-19 ORL@ATL": {
+      "score": {
+        "away": 91,
+        "home": 99
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Hawks white Association, Magic black pinstripe Statement; https://www.espn.com/nba/game/_/gameId/401910146)"
+    },
+    "2026-12-19 POR@CHA": {
+      "score": {
+        "away": 119,
+        "home": 108
+      },
+      "ot": true,
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Trail Blazers broadcast highlight frames via ESPN (Hornets purple Statement, Trail Blazers white Association; https://www.espn.com/nba/game/_/gameId/401910145)"
     }
   }
 }

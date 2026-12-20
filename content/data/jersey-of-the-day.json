@@ -2131,48 +2131,88 @@
       "_editorNote": "Added by the Fri 12/18 scheduled morning run; NOT yet seen by Jake. No colorwayGrade on purpose: we have never graded this exact combination (the CFP top 12 ranking gives BYU's uniforms a B overall; Jake to give a grade). Why-line is a placeholder. Image is BYU's Gameday Threads post, same file as the story cover. Fri 12/18 night pass: final BYU 31, Indiana 21 from ESPN's scoreboard feed (https://www.espn.com/college-football/game/_/gameId/401874295); both uniforms confirmed from ESPN's game photos (status stays Confirmed); story moved to past tense. Jake 12/18 night gave the MATCHUP grade B+ and the take now in the why-line (his words, placeholder until he OKs the wording). colorwayGrade still left out on purpose: B+ is a matchup grade, not a grade for BYU's jersey; add it only if Jake says it is the jersey grade too."
     },
   "2026-12-19": {
-   "team": "Miami Hurricanes",
-   "teamShort": "Miami",
-   "league": "College Football",
-   "season": "2026",
-   "edition": "Orange 2001 Tribute throwback (College Football Playoff first round)",
-   "jerseyName": "Orange 2001 Tribute Throwback (White Helmet With The Orange And Green Stripe, Orange Jersey, White Pants)",
-   "colorwayGrade": "B+",
-   "image": "/images/jersey-of-the-day/miami-orange-2001-tribute-2026-12-19.jpg",
-   "imageAlt": "Miami's CFP First Round Uniform Combo graphic for Texas Tech: a player in the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey, No. 1, with green and white shoulder stripes, and white pants",
-   "imagePosition": "center 30%",
-   "credit": {
-    "text": "Miami Hurricanes Football",
-    "url": "https://x.com/CanesFootball/status/2133605053722427499",
-    "license": "via the team"
-   },
-   "tweet": {
-    "url": "https://x.com/CanesFootball/status/2133605053722427499",
-    "label": "\"Ready for Round One,\" Miami's uniform post on December 17"
-   },
-   "worn": {
-    "date": "2026-12-19",
-    "matchup": "vs. Texas Tech, 7:30 p.m. ET on TNT, College Football Playoff first round, Hard Rock Stadium, Miami Gardens, Fla.",
-    "status": "Confirmed",
-    "note": "Posted by Miami on December 17 as its CFP First Round Uniform Combo: the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey and white pants. Texas Tech posted the red helmet, white jersey and red pants."
-   },
-   "why": "The orange half of the 2001 national championship set, at home, in a playoff game. We like the white road version a little more, but this is the best orange jersey Miami owns.",
-   "whyPlaceholder": true,
-   "story": "Miami wears its orange 2001 Tribute throwback against Texas Tech in the first round of the College Football Playoff. It is the home half of the set Miami brought back this season from its 2001 national championship team: a white helmet with the orange and green center stripe, an orange jersey with green and white shoulder stripes and white numbers, and white pants. Miami has worn it twice this season and won both, 52-23 over Pittsburgh on October 24 and 36-25 over Duke on November 14. Texas Tech posted the red helmet, white jersey and red pants. We graded the orange set a B+ when Miami revealed it.",
-   "scheduleSlug": "miami-hurricanes-uniform-schedule-2026",
-   "scheduleLabel": "Miami 2026 uniform schedule",
-   "related": [
-    {
-     "slug": "miami-2001-throwback-uniforms",
-     "label": "Miami's 2001 throwbacks: every detail and our grades"
+    "team": "Miami Hurricanes",
+    "teamShort": "Miami",
+    "league": "College Football",
+    "season": "2026",
+    "edition": "Orange 2001 Tribute throwback (College Football Playoff first round)",
+    "jerseyName": "Orange 2001 Tribute Throwback (White Helmet With The Orange And Green Stripe, Orange Jersey, White Pants)",
+    "colorwayGrade": "B+",
+    "image": "/images/jersey-of-the-day/miami-orange-2001-tribute-2026-12-19.jpg",
+    "imageAlt": "Miami's CFP First Round Uniform Combo graphic for Texas Tech: a player in the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey, No. 1, with green and white shoulder stripes, and white pants",
+    "imagePosition": "center 30%",
+    "credit": {
+      "text": "Miami Hurricanes Football",
+      "url": "https://x.com/CanesFootball/status/2133605053722427499",
+      "license": "via the team"
     },
-    {
-     "slug": "college-football-playoff-first-round-uniforms-2026",
-     "label": "College Football Playoff first round uniforms: every team"
-    }
-   ],
-   "shop": false,
-   "_editorNote": "Added by the Sat 12/19 scheduled morning run; NOT yet seen by Jake. Grade B+ is the existing grade for the orange set in miami-2001-throwback-uniforms. Image and tweet are Miami's Dec. 17 uniform post, opened in Chrome and the graphic viewed 12/19. Why-line is a placeholder built from our reveal story's words. Needs tonight's final."
+    "tweet": {
+      "url": "https://x.com/CanesFootball/status/2133605053722427499",
+      "label": "\"Ready for Round One,\" Miami's uniform post on December 17"
+    },
+    "worn": {
+      "date": "2026-12-19",
+      "matchup": "vs. Texas Tech, 7:30 p.m. ET on TNT, College Football Playoff first round, Hard Rock Stadium, Miami Gardens, Fla.",
+      "status": "Confirmed",
+      "note": "Worn as posted, confirmed from ESPN's game photos: the white helmet with the orange and green center stripe, the orange 2001 Tribute jersey and white pants, posted by Miami on December 17 as its CFP First Round Uniform Combo. Texas Tech wore the red helmet, white jersey and red pants. Final: Miami 35, Texas Tech 33 in double overtime."
+    },
+    "why": "The orange half of the 2001 national championship set, at home, in a playoff game. We like the white road version a little more, but this is the best orange jersey Miami owns.",
+    "whyPlaceholder": true,
+    "story": "Miami wore its orange 2001 Tribute throwback against Texas Tech in the first round of the College Football Playoff and won 35-33 in double overtime at Hard Rock Stadium. It is the home half of the set Miami brought back this season from its 2001 national championship team: a white helmet with the orange and green center stripe, an orange jersey with green and white shoulder stripes and white numbers, and white pants. Miami is now 3-0 in it this season, after beating Pittsburgh 52-23 on October 24 and Duke 36-25 on November 14. Texas Tech wore the red helmet, white jersey and red pants. We graded the orange set a B+ when Miami revealed it. Miami plays Utah in the Fiesta Bowl next.",
+    "scheduleSlug": "miami-hurricanes-uniform-schedule-2026",
+    "scheduleLabel": "Miami 2026 uniform schedule",
+    "related": [
+      {
+        "slug": "miami-2001-throwback-uniforms",
+        "label": "Miami's 2001 throwbacks: every detail and our grades"
+      },
+      {
+        "slug": "college-football-playoff-first-round-uniforms-2026",
+        "label": "College Football Playoff first round uniforms: every team"
+      }
+    ],
+    "shop": false,
+    "_editorNote": "Added by the Sat 12/19 scheduled morning run; NOT yet seen by Jake. Grade B+ is the existing grade for the orange set in miami-2001-throwback-uniforms. Image and tweet are Miami's Dec. 17 uniform post, opened in Chrome and the graphic viewed 12/19. Why-line is a placeholder built from our reveal story's words. Needs tonight's final. Sun 12/20 scheduled morning run: final Miami 35, Texas Tech 33 (2OT) added, matching the first round guide (both looks confirmed there from ESPN game photos Sat night); story moved to past tense, record 3-0."
+  },
+  "2026-12-20": {
+    "team": "Minnesota Vikings",
+    "teamShort": "Vikings",
+    "league": "NFL",
+    "season": "2026",
+    "edition": "Purple Rivalries uniform (its first game)",
+    "jerseyName": "Purple Rivalries (Matte Purple Helmet With A Gold Facemask, Deep Purple Jersey With Ivory And Gold Rune Numbers)",
+    "colorwayGrade": "F",
+    "image": "/images/posts/vikings-uniform-schedule-2026/rivalries-group.jpg",
+    "imageAlt": "The Vikings' Rivalries reveal graphic: players in the deep purple jersey with ivory and gold numbers and gold Nordic knot trim on the shoulders, purple pants, and the matte purple helmet with the ivory horn and a gold facemask",
+    "imagePosition": "center 20%",
+    "credit": {
+      "text": "Minnesota Vikings",
+      "url": "https://www.vikings.com/news/unveiling-new-rivalries-uniform-2026",
+      "license": "via the team"
+    },
+    "worn": {
+      "date": "2026-12-20",
+      "matchup": "vs. Detroit Lions, 8:20 p.m. ET on NBC, Sunday Night Football, Week 15, U.S. Bank Stadium",
+      "status": "Announced",
+      "note": "On the Vikings' home uniform schedule since July for this date, and the team posted a \"Rivalries, MIN vs. DET, Week 15\" graphic on December 13. It is the uniform's first game. The Lions picked the white jersey with silver pants."
+    },
+    "why": "A brand new uniform on Sunday Night Football against the rival it was made for. We gave it an F when it was revealed, so tonight is its chance to change our mind.",
+    "whyPlaceholder": true,
+    "story": "The Vikings wear their new Rivalries uniform for the first time against the Lions on Sunday Night Football. Revealed on August 25, it is a deep purple jersey with ivory and metallic gold numbers cut to look like runes, a Nordic knot pattern on the shoulders taken from the Gjallarhorn at U.S. Bank Stadium, and a matte purple helmet with the ivory horn, a gold knot stripe and a gold facemask. The reveal photos show it with purple pants. Minnesota put this date on its home uniform schedule in July. Detroit picked the white jersey with silver pants. We graded the set an F in our ranking of the 16 Rivalries uniforms, where the rune numbers were the one part we liked.",
+    "scheduleSlug": "vikings-uniform-schedule-2026",
+    "scheduleLabel": "Vikings 2026 uniform schedule",
+    "related": [
+      {
+        "slug": "nfl-week-15-uniforms-2026",
+        "label": "NFL Week 15 uniforms: every game"
+      },
+      {
+        "slug": "nfl-rivalries-uniforms-2026-ranked",
+        "label": "The 2026 NFL Rivalries uniforms, ranked"
+      }
+    ],
+    "shopQuery": "Minnesota Vikings Rivalries jersey",
+    "_editorNote": "Added by the Sun 12/20 scheduled morning run; NOT yet seen by Jake. Grade F is the existing grade in nfl-rivalries-uniforms-2026-ranked and vikings-jerseys-2026-ranked: Jake may prefer a different pick or to hold the grade until he sees it on the field. Alternative for today: Buccaneers all pewter vs Saints (1 p.m. ET). Image is the team's reveal graphic already on the site. Why-line is a placeholder. Status Announced (team schedule + Dec 13 post); needs tonight's final and a game-photo check, including the pants."
   }
  }
 }

@@ -2,8 +2,8 @@
 title: "Spurs Jersey Schedule 2026-27: What The Spurs Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-19"
-excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 19: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-20"
+excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 20: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C4CED4 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["san-antonio-spurs"]
 ---
 
 <!-- nba-now:start -->
-**Updated Saturday, December 19.** The Spurs wore the silver ABA home Classic Edition jersey in their last game, a 111-107 loss to the Bulls on Friday, December 18. Next is Sunday, December 20 at the Pelicans, in the silver Statement Edition jersey with SAN ANTONIO, with the Pelicans in the red Crescent City Statement Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Sunday, December 20.** The Spurs wore the silver ABA home Classic Edition jersey in their last game, a 111-107 loss to the Bulls on Friday, December 18. Next is Sunday, December 20 at the Pelicans, in the silver Statement Edition jersey with SAN ANTONIO, with the Pelicans in the red Crescent City Statement Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

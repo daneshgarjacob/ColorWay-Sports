@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-20"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills switch from Nickel City to the red helmet with blue jerseys and white pants against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/nfl-week-15-uniforms-2026/vikings-rivalries-reveal.jpg"
@@ -15,7 +15,7 @@ coverCredit:
   license: "via the team"
 logoSrc: "/logos/leagues/nfl.png"
 kicker: "This Week"
-homepageHero: "2026-12-15"
+homepageHero: "2026-12-20"
 league: nfl
 teams: []
 resurfaceOnUpdate: true
@@ -215,9 +215,9 @@ Deep purple, ivory and gold against Honolulu blue, silver and white under the li
 
 ### Cleveland Browns At New York Giants
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-white-road.jpg" alt="Cleveland Browns white road jersey, expected at the Giants in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-royal-home.jpg" alt="New York Giants royal blue home jersey, scheduled against the Browns in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-white-road.jpg" alt="Cleveland Browns white road jersey, confirmed at the Giants in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-royal-home.jpg" alt="New York Giants royal blue home jersey, scheduled against the Browns in Week 15 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Scheduled</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, CBS.** New York published all 17 assignments on September 2, and this home game is the **royal blue** jersey with white pants under the blue NY helmet, **scheduled**. Cleveland has not published a uniform schedule and has used its three alternate-helmet dates on the all-brown Alpha Dawg, so the Browns are **expected** in **white** with the orange helmet. See the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026) and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
+**Sunday, 1:00 p.m. ET, CBS.** New York published all 17 assignments on September 2, and this home game is the **royal blue** jersey with white pants under the blue NY helmet, **scheduled**. Cleveland has not published a uniform schedule and has used its three alternate-helmet dates on the all-brown Alpha Dawg, so white with the orange helmet was the expected call, and it is now **confirmed**: on Sunday morning the Browns posted photos from the MetLife Stadium locker room with the words ["back in the road whites,"](https://x.com/Browns/status/2134665371814936922) showing the white jersey with brown numbers beside the orange helmet. The pants are not in the photos. See the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026) and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
 
 ### Baltimore Ravens At Pittsburgh Steelers
 
@@ -282,7 +282,7 @@ See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) 
 
 - **Miami Dolphins at Green Bay Packers**, 1:00 p.m. ET, FOX. Dolphins: white helmet, white jersey, aqua pants (confirmed). Packers: gold helmet, green jersey, gold pants (confirmed).
 - **Indianapolis Colts at Tennessee Titans**, 1:00 p.m. ET, CBS. Colts: white helmet, white jersey (expected). Titans: light blue Titans Blue jersey (expected).
-- **Cleveland Browns at New York Giants**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Giants: blue helmet, royal blue jersey, white pants (scheduled).
+- **Cleveland Browns at New York Giants**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (confirmed December 20). Giants: blue helmet, royal blue jersey, white pants (scheduled).
 - **Baltimore Ravens at Pittsburgh Steelers**, 1:00 p.m. ET, CBS. Ravens: black helmet, white jersey (expected). Steelers: black helmet, black jersey (expected).
 - **New Orleans Saints at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Saints: gold helmet, white jersey, gold pants (confirmed). Buccaneers: all pewter, pewter jersey, pewter pants (confirmed).
 - **Atlanta Falcons at Washington Commanders**, 1:00 p.m. ET, FOX. Falcons: white jersey (scheduled). Commanders: Hail Raiser, black helmet, black jersey, black pants (confirmed; full combo posted December 18).

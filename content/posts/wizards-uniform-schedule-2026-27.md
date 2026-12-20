@@ -2,8 +2,8 @@
 title: "Wizards Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-19"
-excerpt: "What are the Wizards wearing tonight? Their 2026-27 jersey schedule, updated December 19: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-20"
+excerpt: "What are the Wizards wearing tonight? Their 2026-27 jersey schedule, updated December 20: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #002B5C 0%, #E31837 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["washington-wizards"]
 ---
 
 <!-- nba-now:start -->
-**Updated Saturday, December 19.** The Wizards wore the navy Statement Edition jersey with the District in their last game, a 108-105 win over the Knicks on Friday, December 18. Next is Sunday, December 20 at the Nets, in the red Icon Edition jersey, with the Nets in the white Association Edition jersey. This page has every jersey in the Wizards closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Sunday, December 20.** The Wizards wore the navy Statement Edition jersey with the District in their last game, a 108-105 win over the Knicks on Friday, December 18. Next is Sunday, December 20 at the Nets, in the red Icon Edition jersey, with the Nets in the white Association Edition jersey. This page has every jersey in the Wizards closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

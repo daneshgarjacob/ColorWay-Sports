@@ -3,7 +3,7 @@ title: "Browns Uniform Schedule 2026: What The Browns Wear This Week"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Browns uniform this week and every 2026 game: the all-brown Alpha Dawg, the orange and white sets and the record in each look."
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-20"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,6 +15,8 @@ teams: ["cleveland-browns"]
 ---
 
 **The Browns have worn Alpha Dawg three times in 2026 and are 2-1 in it:** the all-brown look, with the brown helmet and its orange center stripes, the brown jersey with orange numbers, brown pants and brown socks. They beat Pittsburgh 27-24 on Thursday night in Week 4, beat Houston 27-24 in Week 10, and lost 16-13 to Las Vegas on Sunday Night Football in Week 12, a game the team never announced it for. The league caps alternate helmets at three games a season, so we expect the orange helmet and brown jersey for the rest of the home schedule. Cleveland wore that look, with orange pants, to beat Cincinnati 27-10 in Week 13 on December 6, and with white pants to beat Atlanta 27-13 in Week 14 on December 13. Cleveland has not published a 2026 uniform schedule, so the rest of this page is the week-by-week grid with our calls, plus the rest of the closet and where it fits.
+
+**Update, December 20: what the Browns are wearing in Week 15.** Cleveland plays at the **New York Giants on Sunday, December 20, at 1:00 p.m. ET on CBS** in the **orange helmet and white jersey**, confirmed: the team posted photos from the MetLife Stadium locker room on Sunday morning with the words ["back in the road whites."](https://x.com/Browns/status/2134665371814936922) The pants are not in the photos. The Giants are scheduled in the blue helmet, royal blue jersey and white pants. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Browns wore in Week 14.** Cleveland beat the **Atlanta Falcons 27-13** in **the orange helmet, brown jersey and white pants**, as the team posted on December 10 and as ESPN's game photos show. The Falcons wore the black helmet, white jersey and black pants. Next up is Week 15 at the New York Giants on Sunday, December 20, at 1:00 p.m. ET on CBS. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -133,11 +135,11 @@ How does every one of these jerseys stack up? See our [Browns jerseys 2026 ranki
 
 **What jersey are the Browns wearing today?**
 
-Week 14 against Atlanta, December 13, worn: the orange helmet, brown jersey and white pants, as the team posted on December 10 and as ESPN's game photos show. The Falcons wore the black helmet, white jersey and black pants. Final: Browns 27, Falcons 13. We grade the matchup a C-. Next up is Week 15 at the Giants on Sunday, December 20, at 1:00 p.m. ET on CBS, where we expect white. This answer updates every week. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect the orange helmet and brown jersey for the home games left.
+Week 14 against Atlanta, December 13, worn: the orange helmet, brown jersey and white pants, as the team posted on December 10 and as ESPN's game photos show. The Falcons wore the black helmet, white jersey and black pants. Final: Browns 27, Falcons 13. We grade the matchup a C-. Next up is Week 15 at the Giants on Sunday, December 20, at 1:00 p.m. ET on CBS, in the orange helmet and white jersey, which the team confirmed on game morning. This answer updates every week. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect the orange helmet and brown jersey for the home games left.
 
 **What jerseys are the Browns wearing this week?**
 
-Week 14 against Atlanta, December 13, worn: the orange helmet, brown jersey and white pants, as the team posted on December 10 and as ESPN's game photos show. The Falcons wore the black helmet, white jersey and black pants. Final: Browns 27, Falcons 13. We grade the matchup a C-. Next up is Week 15 at the Giants on Sunday, December 20, at 1:00 p.m. ET on CBS, where we expect white. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect the orange helmet and brown jersey for the home games left.
+Week 14 against Atlanta, December 13, worn: the orange helmet, brown jersey and white pants, as the team posted on December 10 and as ESPN's game photos show. The Falcons wore the black helmet, white jersey and black pants. Final: Browns 27, Falcons 13. We grade the matchup a C-. Next up is Week 15 at the Giants on Sunday, December 20, at 1:00 p.m. ET on CBS, in the orange helmet and white jersey, which the team confirmed on game morning. For the rest of the season we expect brown at Huntington Bank Field and white on the road. Alpha Dawg has been worn three times (Week 4 against Pittsburgh, Week 10 against Houston and Week 12 against Las Vegas), which is the league's cap on alternate helmet games, so we expect the orange helmet and brown jersey for the home games left.
 
 **What uniform did the Browns wear last week?**
 
