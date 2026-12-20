@@ -55,7 +55,7 @@ export async function generateMetadata({
     // The week grid is already in the club's schedule post, the page fans search
     // for, so Google is pointed there (Jake 11/4: the two were competing).
     alternates: { canonical: `/stories/${entry.scheduleSlug}` },
-    // Two-team noindex test (lib/nflTrackerNoindex.ts). Links are still followed.
+    // Team trackers are noindex since 2026-12-20 (lib/nflTrackerNoindex.ts). Links are still followed.
     ...(isNoindexTestTeam(team)
       ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
       : {}),

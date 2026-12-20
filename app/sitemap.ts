@@ -88,7 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
-    // Noindex test pages stay out of the sitemap (lib/nflTrackerNoindex.ts).
+    // Noindex team trackers stay out of the sitemap (lib/nflTrackerNoindex.ts).
     ...allNflTeamKeys().filter((team) => !isNoindexTestTeam(team)).map((team) => ({
       url: `https://www.colorwaysports.com/nfl-tracker/${team}`,
       lastModified: new Date(),

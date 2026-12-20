@@ -9,6 +9,15 @@
 // To extend: add tracker keys (the URL slug after /nfl-tracker/). To revert:
 // empty the list. The page and app/sitemap.ts both read it, so nothing else
 // needs to change.
+//
+// Review 2026-12-20 (Search Console, 7 days vs the 7 before): Bengals schedule
+// story 402 clicks vs 241, 49ers story 42 vs 11; the two hidden trackers lost 7
+// clicks between them. Jake approved all 32 the same day. NOINDEX_ALL_TEAMS
+// covers every /nfl-tracker/<team> page (the /nfl-tracker hub stays indexed).
+// To revert: set it to false (the two original test teams stay hidden) and
+// empty the list.
+export const NOINDEX_ALL_TEAMS = true;
 export const NOINDEX_TEST_TEAMS: readonly string[] = ["bengals", "49ers"];
 
-export const isNoindexTestTeam = (key: string) => NOINDEX_TEST_TEAMS.includes(key);
+export const isNoindexTestTeam = (key: string) =>
+  NOINDEX_ALL_TEAMS || NOINDEX_TEST_TEAMS.includes(key);
