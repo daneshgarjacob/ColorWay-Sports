@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-20"
 excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["arizona-cardinals"]
 ---
 
 Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey came out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
+
+**Update, December 20: what the Cardinals wore in Week 15.** Arizona lost **35-14 to the New York Jets** at home in **the white helmet, white jersey and white pants** it posted on December 18, as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Geno Smith passed for 261 yards and two touchdowns for New York, according to ESPN's game recap. The Cardinals are 4-10. Next up is Week 16 at New Orleans on Sunday, December 27, at 1:00 p.m. ET on FOX, in Cardinal red, as the team scheduled. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 18:** Arizona posted its "Gameday Threads" graphic for Week 15 against the Jets, captioned "white threads @ home": the **white helmet, white jersey and white pants**, as the team's September schedule listed for its one home game in white. Kickoff is Sunday, December 20, at 4:05 p.m. ET on FOX.
 
@@ -153,11 +155,11 @@ How does every one of these jerseys stack up? See our [Cardinals jerseys 2026 ra
 
 **What jersey are the Cardinals wearing today?**
 
-Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Next up is the Week 14 bye, then Week 15 against the Jets at home on Sunday, December 20, at 4:05 p.m. ET on FOX. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
+Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Week 14 was the bye. Week 15 against the Jets at home, Sunday, December 20, worn: the white helmet, white jersey and white pants, as the team posted on December 18 and as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Final: Jets 35, Cardinals 14. Next up is Week 16 at New Orleans on Sunday, December 27, in Cardinal red. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
 
 **What jerseys are the Cardinals wearing this week?**
 
-Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Next up is the Week 14 bye, then Week 15 against the Jets at home on Sunday, December 20, at 4:05 p.m. ET on FOX. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
+Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Week 14 was the bye. Week 15 against the Jets at home, Sunday, December 20, worn: the white helmet, white jersey and white pants, as the team posted on December 18 and as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Final: Jets 35, Cardinals 14. Next up is Week 16 at New Orleans on Sunday, December 27, in Cardinal red. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
 
 **What uniform did the Cardinals wear last week?**
 

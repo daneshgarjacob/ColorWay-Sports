@@ -12,4 +12,6 @@ linkLabel: "Panthers uniform schedule"
 
 **The uniform:** Carolina is in the **silver helmet, black jersey, silver pants and black socks**, which the team posted on Friday. Cincinnati is in the orange helmet, white jersey and white pants. Kickoff is Sunday, December 20, at 1:00 p.m. Eastern on FOX.
 
+**Final: Panthers 45, Bengals 20.** The blue end zones were there on Sunday: the blue paint is visible at the goal line in ESPN's photo of a Chuba Hubbard touchdown run. Both teams wore the looks above, as ESPN's game photos show, and the win clinched Carolina's second straight NFC South title, according to ESPN's game recap.
+
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Panthers/status/2133608662660735325"></a></blockquote>

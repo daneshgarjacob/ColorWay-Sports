@@ -2,7 +2,7 @@
 title: "Dolphins Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-20"
 excerpt: "The Dolphins uniform this week and every 2026 game: the white throwback, the Dark Water Rivalries uniform and every aqua and white game."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 coverImage: "/images/posts/dolphins-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["miami-dolphins"]
 ---
 
 Miami has confirmed two uniform games for 2026, and they sit at opposite ends of the taste spectrum. The white throwback comes out in Week 14 against Chicago, and it is still the best thing the franchise owns. The Dark Water Rivalries uniform closes the home schedule against Buffalo on January 3, and we have already said our piece about that one. Here is the full Miami Dolphins 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the aqua and white sets.
+
+**Update, December 20: what the Dolphins wore in Week 15.** Miami lost **28-7 at the Green Bay Packers** in **the white helmet, white jersey and aqua pants**, as the team posted on December 17 and as ESPN's game photos show. The Packers wore the gold helmet, green jersey and gold pants. It was Miami's eighth straight loss, according to ESPN's game recap. The Dolphins are 1-13. Next up is Week 16 against the Chargers at home on Sunday, December 27, at 1:00 p.m. ET on FOX, where we expect aqua. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 17: what the Dolphins wear in Week 15.** Miami plays at the **Green Bay Packers on Sunday, December 20, at 1:00 p.m. ET on FOX** in the **white helmet, white jersey, aqua pants and aqua socks**. The team's "Week 15 Uni" video, captioned "Sunday's look is set," lists **white jersey, aqua pants, aqua socks**. It is the white-over-aqua combination Miami wore against Detroit in Week 9 and at Indianapolis in Week 10. The Packers confirmed the gold helmet, green jersey and gold pants the same day. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -131,11 +133,11 @@ How does every one of these jerseys stack up? See our [Dolphins jerseys 2026 ran
 
 **What jersey are the Dolphins wearing today?**
 
-Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 is at Green Bay on Sunday, December 20, at 1:00 p.m. ET on FOX, in the white helmet, white jersey, aqua pants and aqua socks, confirmed by the team's December 17 post. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Green Bay, Sunday, December 20, worn: the white helmet, white jersey and aqua pants, as the team posted on December 17 and as ESPN's game photos show. The Packers wore the gold helmet, green jersey and gold pants. Final: Packers 28, Dolphins 7. Next up is Week 16 against the Chargers at home on Sunday, December 27, at 1:00 p.m. ET on FOX, where we expect aqua. This answer updates every week. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What jerseys are the Dolphins wearing this week?**
 
-Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 is at Green Bay on Sunday, December 20, at 1:00 p.m. ET on FOX, in the white helmet, white jersey, aqua pants and aqua socks, confirmed by the team's December 17 post. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
+Week 14 against Chicago, December 13, worn: the white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as the team posted on December 9 and as ESPN's game photos show. The Bears wore the navy helmet, navy jersey and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Green Bay, Sunday, December 20, worn: the white helmet, white jersey and aqua pants, as the team posted on December 17 and as ESPN's game photos show. The Packers wore the gold helmet, green jersey and gold pants. Final: Packers 28, Dolphins 7. Next up is Week 16 against the Chargers at home on Sunday, December 27, at 1:00 p.m. ET on FOX, where we expect aqua. For the rest of the season: Mostly white, home and away. Aqua comes out three times: at the Jets in Week 7, at Buffalo in Week 11, and at home against the Chargers in Week 16. The two confirmed specials are the white throwback in Week 14 against Chicago and the Dark Water Rivalries set in Week 17 against Buffalo, both at Hard Rock Stadium.
 
 **What uniform did the Dolphins wear last week?**
 
@@ -143,7 +145,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Dolphins wearing next week?**
 
-Check the week in the grid above. Miami is mostly in white, with aqua in Weeks 7, 11 and 16, the throwback in Week 14 and Dark Water in Week 17.
+Week 16 against the Chargers at home on Sunday, December 27, at 1:00 p.m. ET on FOX, where we expect aqua. In Week 15 at Green Bay on Sunday, December 20, Miami wore the white helmet, white jersey and aqua pants it posted on December 17 and lost 28-7. For the rest of the season, check the week in the grid above. Miami is mostly in white, with aqua in Weeks 7, 11 and 16, the throwback in Week 14 and Dark Water in Week 17.
 
 **What jerseys do the Dolphins have in 2026?**
 

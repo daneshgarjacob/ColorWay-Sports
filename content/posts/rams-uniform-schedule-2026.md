@@ -3,7 +3,7 @@ topViewsRank: 12
 title: "Rams Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-07-24"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-20"
 excerpt: "The Rams uniform this week and every 2026 game: royal five times, white eight, plus Classic Sol, Fearsome White and Midnight Mode."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 coverImage: "/images/posts/rams-leaked-alternate-jerseys-2026/rams-five-uniforms-lineup.jpg"
@@ -17,6 +17,8 @@ homepageFeature: true
 ---
 
 The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every one of the 17 games has a jersey. The alternate dates were set in August: the gold **Classic Sol** twice, both in prime time, the royal-and-white **Fearsome White** once on the holiday slate, and the black **Midnight Mode** Rivalries jersey on Christmas Day at Seattle. The September 1 release filled in the other 13: primary royal five times, primary white eight times, and the white count includes one home game, Week 15 against Dallas, where the Rams are wearing white on purpose to make the Cowboys wear navy. Here is the full Rams 2026 uniform schedule, week by week, as the team announced it.
+
+**Update, December 20: what the Rams wore in Week 15.** Los Angeles beat the **Dallas Cowboys 30-23** at SoFi Stadium in **the royal helmet, white jersey and white pants** it posted on December 17, as ESPN's game photos show. The Cowboys wore the navy jersey, as scheduled, but with the **white helmet** and white pants rather than the silver helmet. Blake Corum rushed for 150 yards and a touchdown, and the win eliminated Dallas from playoff contention, according to ESPN's game recap. The Rams are 8-6. Next up is Week 16 at Seattle on Christmas Day, Friday, December 25, at 8:15 p.m. ET on FOX, in the black Midnight Mode Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 17:** Los Angeles confirmed its Week 15 look at home against the Dallas Cowboys on Sunday, December 20 (4:25 p.m. ET, CBS): the **white jersey, white pants** and white socks, shown with the royal helmet with the yellow horns, from the team's "Threads" uniform graphic. The white jersey was on the September 1 schedule; the pants and socks are new. Dallas is scheduled in navy.
 
@@ -130,7 +132,7 @@ The royal home jersey gets five games: the Week 1 opener against the 49ers in Me
 <img src="/images/posts/rams-uniform-schedule-2026/white-games.jpg" alt="Los Angeles Rams white primary jersey schedule graphic, assigned to road games at the Broncos, Eagles, Raiders, Commanders, Cardinals, 49ers, and Buccaneers plus the Week 15 home game against the Cowboys" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Credit: Los Angeles Rams</p>
 
-The white primary is the workhorse: seven road games, at the Broncos in Week 3, the Eagles in Week 4, the Raiders in Week 7, the Commanders in Week 9, the Cardinals in Week 10, the 49ers in Week 14, and the Buccaneers in Week 17, plus one home game that is the best piece of scheduling on this list. In Week 15 the Rams host Dallas and are wearing white at SoFi Stadium on purpose. The Cowboys wear white at home by tradition and would much rather wear it everywhere; forcing them into the navy jersey on the road is a small piece of gamesmanship the league's home teams have used for decades, and it also happens to produce a cleaner-looking game than royal against white would. It remains one of the cleanest road looks in the NFC and, in our view, the best jersey the Rams own. Note that the new Fearsome White is a separate alternate; the primary white is the everyday set.
+The white primary is the workhorse: seven road games, at the Broncos in Week 3, the Eagles in Week 4, the Raiders in Week 7, the Commanders in Week 9, the Cardinals in Week 10, the 49ers in Week 14, and the Buccaneers in Week 17, plus one home game that is the best piece of scheduling on this list. In Week 15 the Rams hosted Dallas and wore white at SoFi Stadium on purpose, with white pants, and won 30-23; the Cowboys wore the navy jersey with the white helmet and white pants. The Cowboys wear white at home by tradition and would much rather wear it everywhere; forcing them into the navy jersey on the road is a small piece of gamesmanship the league's home teams have used for decades, and it also happens to produce a cleaner-looking game than royal against white would. It remains one of the cleanest road looks in the NFC and, in our view, the best jersey the Rams own. Note that the new Fearsome White is a separate alternate; the primary white is the everyday set.
 
 
 ## Midnight Mode (Rivalries Alternate, 1 Game)
@@ -159,11 +161,11 @@ How does every one of these jerseys stack up? See our [Rams jerseys 2026 ranking
 
 **What jersey are the Rams wearing today?**
 
-Week 14 at San Francisco, Sunday, December 13, worn: the royal helmet, white jersey and royal pants, as the team posted on December 10, confirmed from ESPN's game photos. The 49ers wore their all-black Rivalries uniform and won 27-12 at Levi's Stadium. We grade the matchup a B+. Next up is Week 15 at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, also in white. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
+Week 14 at San Francisco, Sunday, December 13, worn: the royal helmet, white jersey and royal pants, as the team posted on December 10, confirmed from ESPN's game photos. The 49ers wore their all-black Rivalries uniform and won 27-12 at Levi's Stadium. We grade the matchup a B+. Week 15 against Dallas at home, Sunday, December 20, worn: the royal helmet, white jersey and white pants, as the team posted on December 17 and as ESPN's game photos show. The Cowboys wore the white helmet, navy jersey and white pants. Final: Rams 30, Cowboys 23. Next up is Week 16 at Seattle on Friday, December 25, Christmas Day, in the black Midnight Mode Rivalries uniform. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
 
 **What jerseys are the Rams wearing this week?**
 
-Week 14 at San Francisco, Sunday, December 13, worn: the royal helmet, white jersey and royal pants, as the team posted on December 10, confirmed from ESPN's game photos. The 49ers wore their all-black Rivalries uniform and won 27-12 at Levi's Stadium. We grade the matchup a B+. Next up is Week 15 at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, also in white. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
+Week 14 at San Francisco, Sunday, December 13, worn: the royal helmet, white jersey and royal pants, as the team posted on December 10, confirmed from ESPN's game photos. The 49ers wore their all-black Rivalries uniform and won 27-12 at Levi's Stadium. We grade the matchup a B+. Week 15 against Dallas at home, Sunday, December 20, worn: the royal helmet, white jersey and white pants, as the team posted on December 17 and as ESPN's game photos show. The Cowboys wore the white helmet, navy jersey and white pants. Final: Rams 30, Cowboys 23. Next up is Week 16 at Seattle on Friday, December 25, Christmas Day, in the black Midnight Mode Rivalries uniform. For the rest of the season: Every game is assigned in the grid above. Royal in Weeks 1, 5, 6, 8 and 18; white in Weeks 3, 4, 7, 9, 10, 14, 15 and 17; Classic Sol in Weeks 2 and 13; Fearsome White in Week 12; and the black Midnight Mode Rivalries jersey in Week 16 at Seattle on Christmas Day.
 
 **What uniform did the Rams wear last week?**
 
@@ -171,7 +173,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Rams wearing next week?**
 
-Week 15 at home against Dallas on Sunday, December 20, at 4:25 p.m. ET on CBS, in white, which puts the Cowboys in navy. The gold Classic Sol is done for 2026: the Rams wore it for the second and last time on December 3, a 17-10 loss to Kansas City, after a 28-6 win over the Giants in Week 2. After that, check the grid above; every game has a jersey. The one home game that is not royal or an alternate is Week 15 against Dallas, where the Rams wear white.
+The black Midnight Mode Rivalries uniform at Seattle in Week 16 on Christmas Day, Friday, December 25, at 8:15 p.m. ET on FOX. In Week 15 at home against Dallas on Sunday, December 20, the Rams wore the royal helmet, white jersey and white pants, which put the Cowboys in navy, and won 30-23. The gold Classic Sol is done for 2026: the Rams wore it for the second and last time on December 3, a 17-10 loss to Kansas City, after a 28-6 win over the Giants in Week 2. After that, check the grid above; every game has a jersey. The one home game that is not royal or an alternate was Week 15 against Dallas, where the Rams wore white.
 
 **What jerseys do the Rams have in 2026?**
 
@@ -203,7 +205,7 @@ Yes. The Rams published the jersey for all 17 games on September 1, 2026, after 
 
 **Why are the Rams wearing white at home against the Cowboys?**
 
-Because Dallas wears white at home and prefers it everywhere. The home team chooses, so by wearing white in Week 15 the Rams force the Cowboys into their navy road jersey, which Dallas famously dislikes. It is a scheduling move as old as the rivalry and it makes for a cleaner-looking game.
+Because Dallas wears white at home and prefers it everywhere. The home team chooses, so by wearing white in Week 15 the Rams force the Cowboys into their navy road jersey, which Dallas famously dislikes. It is a scheduling move as old as the rivalry and it makes for a cleaner-looking game. On Sunday, December 20, the Cowboys wore the navy jersey with the white helmet and white pants, as ESPN's game photos show, and the Rams won 30-23.
 
 **Why are the Rams wearing black?**
 

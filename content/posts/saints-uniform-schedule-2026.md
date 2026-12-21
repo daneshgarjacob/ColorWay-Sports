@@ -2,7 +2,7 @@
 title: "Saints Uniform Schedule 2026: What The Saints Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-20"
 excerpt: "The Saints uniform this week and every 2026 game: the gold jersey once under the black helmet, white at home twice and the white helmet three times."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["new-orleans-saints"]
 ---
 
 The Saints published their full 2026 uniform schedule on September 7, and the plan is built on helmets rather than jerseys. The **gold jersey comes out once**, against Cleveland under the black helmet, **white gets two home dates**, black travels to Baltimore, and all three helmets are on the calendar: the gold shell as the base, the white shell three times, the black shell twice. The one thing the team left open is pants, which the captains pick the week of each game. Here is the full New Orleans Saints 2026 uniform schedule, week by week, every game confirmed by the club.
+
+**Update, December 20: what the Saints wore in Week 15.** New Orleans beat the **Tampa Bay Buccaneers 32-20** on the road in **the gold helmet, white jersey and gold pants**, as the team posted on December 17 and as ESPN's game photos show. The Buccaneers wore their all-pewter set, the pewter helmet, pewter jersey and pewter pants. Audric Estime scored on runs of 46 and 2 yards, according to ESPN's game recap, and the loss ended Tampa Bay's playoff hopes. The Saints are 4-10. Next up is Week 16 against Arizona at home on Sunday, December 27, at 1:00 p.m. ET on FOX, in the white alternate under the white helmet. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 17:** New Orleans confirmed its Week 15 look at Tampa Bay on Sunday, December 20 (1:00 p.m. ET, FOX): **gold helmet, white jersey, gold pants**, from the team's game-week uniform graphic. The Buccaneers wear their all-pewter uniform.
 
@@ -150,11 +152,11 @@ How does every one of these jerseys stack up? See our [Saints jerseys 2026 ranki
 
 **What jersey are the Saints wearing today?**
 
-Week 14 at Carolina, December 13, worn: the gold helmet, white jersey and black pants, confirmed from ESPN's game photos. The Panthers wore the black helmet, Panther blue jersey and blue pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Next up is Week 15 at Tampa Bay on Sunday, December 20, at 1:00 p.m. ET on FOX, in the gold helmet, white jersey and gold pants the team posted on December 17. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 14 at Carolina, December 13, worn: the gold helmet, white jersey and black pants, confirmed from ESPN's game photos. The Panthers wore the black helmet, Panther blue jersey and blue pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Week 15 at Tampa Bay, Sunday, December 20, worn: the gold helmet, white jersey and gold pants the team posted on December 17, as ESPN's game photos show. The Buccaneers wore their all-pewter set, the pewter helmet, pewter jersey and pewter pants. Final: Saints 32, Buccaneers 20. Next up is Week 16 against Arizona at home on Sunday, December 27, at 1:00 p.m. ET on FOX, in the white alternate under the white helmet. This answer updates every week. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What jerseys are the Saints wearing this week?**
 
-Week 14 at Carolina, December 13, worn: the gold helmet, white jersey and black pants, confirmed from ESPN's game photos. The Panthers wore the black helmet, Panther blue jersey and blue pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Next up is Week 15 at Tampa Bay on Sunday, December 20, at 1:00 p.m. ET on FOX, in the gold helmet, white jersey and gold pants the team posted on December 17. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
+Week 14 at Carolina, December 13, worn: the gold helmet, white jersey and black pants, confirmed from ESPN's game photos. The Panthers wore the black helmet, Panther blue jersey and blue pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Week 15 at Tampa Bay, Sunday, December 20, worn: the gold helmet, white jersey and gold pants the team posted on December 17, as ESPN's game photos show. The Buccaneers wore their all-pewter set, the pewter helmet, pewter jersey and pewter pants. Final: Saints 32, Buccaneers 20. Next up is Week 16 against Arizona at home on Sunday, December 27, at 1:00 p.m. ET on FOX, in the white alternate under the white helmet. For the rest of the season: Check the week in the grid above, because the Saints published a full plan: black at home except two white games and the gold game against Cleveland, white on the road except black in Baltimore.
 
 **What uniform did the Saints wear last week?**
 

@@ -2,7 +2,7 @@
 title: "NY Giants Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-20"
 excerpt: "The Giants uniform this week and every 2026 game: Legacy throwbacks twice, Vintage White twice and blue on the road at Washington and Dallas."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
 coverImage: "/images/posts/new-york-giants-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,8 @@ teams: ["new-york-giants"]
 ---
 
 The Giants published their full 2026 uniform schedule on September 2, and the throwbacks got four games instead of one. New York wore the **Legacy Blue uniform twice**, on October 4 against Arizona for the fortieth anniversary of the Super Bowl XXI team and again on December 6 against San Francisco, and brought back the **Vintage White** Color Rush set for back-to-back games in Weeks 9 and 10. The rest is royal blue and white, with blue travelling to Washington and Dallas. Here is the complete New York Giants 2026 uniform schedule, week by week, every game now confirmed by the team.
+
+**Update, December 20: what the Giants wore in Week 15.** New York beat the **Cleveland Browns 21-13** at home in **the blue helmet, royal blue jersey and white pants**, as the team scheduled and as ESPN's game photos show. The Browns wore the orange helmet, white jersey and brown pants. The Giants were down 10 at halftime, and Abdul Carter forced a fumble and made 10 tackles while Malik Nabers caught six passes for 91 yards and a touchdown, according to ESPN's game recap. The Giants are 8-5-1. Next up is Week 16 at Detroit on Monday Night Football, December 28, at 8:15 p.m. ET on ESPN and ABC, in white, as the team scheduled. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Giants wore in Week 14.** New York lost **38-10 at the Seattle Seahawks** in **the blue helmet, white jersey and white pants**, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, college navy jersey and navy pants. Next up is Week 15 against Cleveland at home on Sunday, December 20, at 1:00 p.m. ET on CBS. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -50,7 +52,7 @@ Seventeen games, four uniforms: royal blue eight times, white five times, Legacy
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Colts</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
   <div style="background: #1E4DB7; color: #ffffff; border-bottom: 4px solid #A71930; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Legacy Blue</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Seahawks</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
-  <div style="background: #0B2265; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Browns</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue</div></div>
+  <div style="background: #0B2265; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Browns</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue · White Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Lions</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · MNF</div></div>
   <div style="background: #0B2265; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Cowboys</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue · Road</div></div>
   <div style="background: #0B2265; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue</div></div>
@@ -147,11 +149,11 @@ How does every one of these jerseys stack up? See our [Giants jerseys 2026 ranki
 
 **What jersey are the Giants wearing today?**
 
-Week 14 at Seattle, December 13, worn: the blue helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, college navy jersey and navy pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Next up is Week 15 against Cleveland at home on Sunday, December 20, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 14 at Seattle, December 13, worn: the blue helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, college navy jersey and navy pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Week 15 against Cleveland at home, Sunday, December 20, worn: the blue helmet, royal blue jersey and white pants, as the team scheduled and as ESPN's game photos show. The Browns wore the orange helmet, white jersey and brown pants. Final: Giants 21, Browns 13. Next up is Week 16 at Detroit on Monday Night Football, December 28, at 8:15 p.m. ET on ESPN and ABC, in white, as the team scheduled. This answer updates every week. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What jerseys are the Giants wearing this week?**
 
-Week 14 at Seattle, December 13, worn: the blue helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, college navy jersey and navy pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Next up is Week 15 against Cleveland at home on Sunday, December 20, at 1:00 p.m. ET on CBS. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
+Week 14 at Seattle, December 13, worn: the blue helmet, white jersey and white pants, as the team scheduled and as ESPN's game photos show. The Seahawks wore the navy helmet, college navy jersey and navy pants. Final: Seahawks 38, Giants 10. We grade the matchup a B. Week 15 against Cleveland at home, Sunday, December 20, worn: the blue helmet, royal blue jersey and white pants, as the team scheduled and as ESPN's game photos show. The Browns wore the orange helmet, white jersey and brown pants. Final: Giants 21, Browns 13. Next up is Week 16 at Detroit on Monday Night Football, December 28, at 8:15 p.m. ET on ESPN and ABC, in white, as the team scheduled. For the rest of the season: Check the week in the grid above. Blue for home games and the trips to Washington and Dallas, white for the other road games, Legacy Blue in Weeks 4 and 13, and Vintage White in Weeks 9 and 10.
 
 **What uniform did the Giants wear last week?**
 
@@ -159,7 +161,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Giants wearing next week?**
 
-Look up the week in the schedule above. The team has published every game, so there are no open dates left on the calendar.
+White at Detroit in Week 16 on Monday Night Football, December 28, at 8:15 p.m. ET on ESPN and ABC, as the team scheduled. In Week 15 against Cleveland at home on Sunday, December 20, New York wore the blue helmet, royal blue jersey and white pants, against the Browns' orange helmet, white jersey and brown pants, and won 21-13. For any other week, look up the schedule above. The team has published every game, so there are no open dates left on the calendar.
 
 **What jerseys do the Giants have in 2026?**
 

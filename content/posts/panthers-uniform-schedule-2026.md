@@ -2,7 +2,7 @@
 title: "Panthers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-20"
 excerpt: "The Panthers uniform this week and every 2026 game: black six times at home, Panther blue three and white on every road trip."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 coverImage: "/images/posts/panthers-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,8 @@ teams: ["carolina-panthers"]
 ---
 
 Carolina was the hardest team in the NFL to predict week to week, and now it is not. The Panthers spent years treating **black and Panther blue as co-primaries**, wearing both at home and announcing the choice a few days out, which made them the one club nobody could schedule around. On September 4 they [published the whole thing](https://www.panthers.com/news/carolina-panthers-release-the-2026-jersey-schedule-uniforms-alternates): every jersey, every week, all seventeen games.
+
+**Update, December 20: what the Panthers wore in Week 15.** Carolina beat the **Cincinnati Bengals 45-20** at home in **the silver helmet, black jersey and silver pants**, as the team posted on December 18 and as ESPN's game photos show. The new **blue end zones** are visible at the goal line in ESPN's photo of a Chuba Hubbard touchdown run. The Bengals wore the striped orange helmet, white jersey and white pants. Bryce Young threw four touchdown passes and Hubbard ran for two, according to ESPN's game recap, and the win clinched a second straight NFC South title. The Panthers are 8-6. Next up is Week 16 at Pittsburgh on Sunday, December 27, at 1:00 p.m. ET on FOX, in white. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 19:** The field changes too. Carolina will have **blue end zones** at Bank of America Stadium on Sunday against the Bengals, with CAROLINA in black letters. The team [posted photos of the field](https://x.com/Panthers/status/2133608662660735325) on December 17 and said it is the first time the stadium has had them.
 
@@ -138,11 +140,11 @@ How does every one of these jerseys stack up? See our [Panthers jerseys 2026 ran
 
 **What jersey are the Panthers wearing today?**
 
-Week 14 against New Orleans, December 13, worn: the black helmet, Panther blue jersey and blue pants, as the team posted on December 11 and as ESPN's game photos show. The Saints wore the gold helmet, white jersey and black pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Next up is Week 15 against Cincinnati at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in black on the published schedule. This answer updates every week. For the rest of the season: Check the grid above, because Carolina has now published all seventeen games. Black at home in Weeks 4, 9, 11, 15, 17 and 18, Panther blue at home in Weeks 1, 7 and 14, and white in all eight road games. Pants and socks are still announced closer to kickoff.
+Week 14 against New Orleans, December 13, worn: the black helmet, Panther blue jersey and blue pants, as the team posted on December 11 and as ESPN's game photos show. The Saints wore the gold helmet, white jersey and black pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Week 15 against Cincinnati at home, Sunday, December 20, worn: the silver helmet, black jersey and silver pants the team posted on December 18, as ESPN's game photos show. The Bengals wore the striped orange helmet, white jersey and white pants. Final: Panthers 45, Bengals 20. Next up is Week 16 at Pittsburgh on Sunday, December 27, at 1:00 p.m. ET on FOX, in white. This answer updates every week. For the rest of the season: Check the grid above, because Carolina has now published all seventeen games. Black at home in Weeks 4, 9, 11, 15, 17 and 18, Panther blue at home in Weeks 1, 7 and 14, and white in all eight road games. Pants and socks are still announced closer to kickoff.
 
 **What jerseys are the Panthers wearing this week?**
 
-Week 14 against New Orleans, December 13, worn: the black helmet, Panther blue jersey and blue pants, as the team posted on December 11 and as ESPN's game photos show. The Saints wore the gold helmet, white jersey and black pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Next up is Week 15 against Cincinnati at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in black on the published schedule. For the rest of the season: Check the grid above, because Carolina has now published all seventeen games. Black at home in Weeks 4, 9, 11, 15, 17 and 18, Panther blue at home in Weeks 1, 7 and 14, and white in all eight road games. Pants and socks are still announced closer to kickoff.
+Week 14 against New Orleans, December 13, worn: the black helmet, Panther blue jersey and blue pants, as the team posted on December 11 and as ESPN's game photos show. The Saints wore the gold helmet, white jersey and black pants. Final: Panthers 52, Saints 35. We grade the matchup a D. Week 15 against Cincinnati at home, Sunday, December 20, worn: the silver helmet, black jersey and silver pants the team posted on December 18, as ESPN's game photos show. The Bengals wore the striped orange helmet, white jersey and white pants. Final: Panthers 45, Bengals 20. Next up is Week 16 at Pittsburgh on Sunday, December 27, at 1:00 p.m. ET on FOX, in white. For the rest of the season: Check the grid above, because Carolina has now published all seventeen games. Black at home in Weeks 4, 9, 11, 15, 17 and 18, Panther blue at home in Weeks 1, 7 and 14, and white in all eight road games. Pants and socks are still announced closer to kickoff.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Panthers/status/2115497115115983341"></a></blockquote>

@@ -3,7 +3,7 @@ title: "Commanders Will Wear The Hail Raiser Vs. Bengals On Monday Night Footbal
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-16"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-20"
 excerpt: "The Commanders wear the all-black Hail Raiser for the first time against the Bengals on Monday Night Football, November 23, at home: the black helmet with the Spear W, a black jersey with burgundy numbers outlined in gold, and black pants. The Bengals have confirmed orange helmets, white jerseys and white pants. Every detail, the second date and our grade."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #3a0d0d 60%, #FFB612 130%)"
 coverImage: "/images/posts/commanders-reveal-2026/HF852oPWoAADrja.jpg"
@@ -44,7 +44,7 @@ teams: ["washington-commanders", "cincinnati-bengals"]
 - **When?** Monday, November 23, 8:15 p.m. ET on ESPN, against the Bengals in Landover.
 - **What did the Bengals wear?** As the Bengals announced: orange helmet, white jersey, white pants and black socks.
 - **Is this the first time the Hail Raiser is worn?** Yes. It was revealed on April 15, 2026, and this was its first game, a 22-20 win.
-- **Will the Commanders wear it again?** Once more, in Week 15 against Atlanta on Sunday, December 20, also at home.
+- **Will the Commanders wear it again?** Once more, in Week 15 against Atlanta on Sunday, December 20, also at home. They wore it, as ESPN's game photos show, and lost 22-21, so the Hail Raiser is 1-1.
 - **Our grade:** A for the uniform, A- for the matchup. It's the best uniform Washington owns.
 
 ## What The Commanders Are Wearing Against The Bengals
@@ -87,7 +87,7 @@ The helmet is what makes it. The Spear W replaces the primary logo, it has a rea
 ## When The Commanders Wear The Hail Raiser Again
 
 - **Week 11 vs. Cincinnati**, Monday, November 23, Monday Night Football. The first game.
-- **Week 15 vs. Atlanta**, Sunday, December 20. The second and last date of 2026.
+- **Week 15 vs. Atlanta**, Sunday, December 20. The second and last date of 2026. Final: Falcons 22, Commanders 21.
 
 Both are at home. Every week of Washington's season is on our [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026), and we log what both teams actually wear in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). The rest of the week is in our [NFL Week 11 uniforms guide](/stories/nfl-week-11-uniforms-2026).
 
@@ -115,7 +115,7 @@ No. Monday night against the Bengals, November 23, was its first game, and Washi
 
 **How many times will the Commanders wear the Hail Raiser in 2026?**
 
-Twice, both at home: Week 11 against the Bengals and Week 15 against the Falcons on Sunday, December 20.
+Twice, both at home: Week 11 against the Bengals, a 22-20 win, and Week 15 against the Falcons on Sunday, December 20, a 22-21 loss.
 
 **What are the Bengals wearing against the Commanders?**
 

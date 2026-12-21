@@ -3,6 +3,7 @@ title: "Buccaneers Go All Pewter Against The Saints On Sunday: Saints In Gold He
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-17"
+updatedDate: "2026-12-20"
 excerpt: "Both teams have posted their Week 15 looks. The Buccaneers wear all pewter against the Saints on Sunday, December 20, at 1:00 p.m. ET on FOX, and New Orleans is confirmed in the gold helmet, white jersey and gold pants. Every detail from both teams' posts, plus how often each has worn its look this season."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 50%, #101820 75%, #D3BC8D 130%)"
 cardStyle: words
@@ -14,6 +15,8 @@ teams: ["tampa-bay-buccaneers", "new-orleans-saints"]
 ---
 
 **The Tampa Bay Buccaneers wear their all-pewter uniform against the New Orleans Saints on Sunday, December 20, at 1:00 p.m. ET on FOX** at Raymond James Stadium. Both teams posted their Week 15 uniform graphics on Thursday, December 17, so both sides of this NFC South game are now **confirmed**.
+
+**Final: Saints 32, Buccaneers 20.** Tampa Bay wore the pewter helmet, pewter jersey and pewter pants, and New Orleans wore the gold helmet, white jersey and gold pants, both as ESPN's game photos show. Audric Estime scored on runs of 46 and 2 yards, and the loss ended Tampa Bay's playoff hopes, according to ESPN's game recap. The Buccaneers are 0-1 in all pewter, and the Saints are 1-1 in this combination.
 
 ## What The Buccaneers Wear Against The Saints
 
@@ -65,11 +68,11 @@ Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-un
 
 **What are the Buccaneers wearing against the Saints?**
 
-All pewter: the pewter helmet with a black facemask, the pewter jersey and pewter pants, from the team's December 17 post.
+All pewter: the pewter helmet with a black facemask, the pewter jersey and pewter pants, from the team's December 17 post. They wore it and lost 32-20.
 
 **What are the Saints wearing against the Buccaneers?**
 
-The gold helmet, white jersey and gold pants, from the team's December 17 post.
+The gold helmet, white jersey and gold pants, from the team's December 17 post. They wore it and won 32-20.
 
 **What time is Saints at Buccaneers, and what channel?**
 

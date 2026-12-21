@@ -3,7 +3,7 @@ topViewsRank: 4
 title: "Buccaneers Uniform Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-08-13"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-20"
 excerpt: "The Buccaneers uniform this week and every 2026 game: the 1976 creamsicle throwback, the all-pewter look and the result of every game."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -21,6 +21,8 @@ teams: ["tampa-bay-buccaneers"]
 ---
 
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
+
+**Update, December 20: what the Buccaneers wore in Week 15.** Tampa Bay lost **32-20 to the New Orleans Saints** at home in **the all-pewter set, the pewter helmet, pewter jersey and pewter pants**, as the team announced in August and as ESPN's game photos show. The Saints wore the gold helmet, white jersey and gold pants. Audric Estime scored on runs of 46 and 2 yards for New Orleans, and the loss ended Tampa Bay's playoff hopes, according to ESPN's game recap. The Buccaneers are 5-9, and 0-1 in all pewter. Next up is Week 16 at Atlanta on Sunday, December 27, at 1:00 p.m. ET on CBS. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Buccaneers wore in Week 14.** Tampa Bay won **33-32 at the Baltimore Ravens** in **the pewter helmet, white jersey and pewter pants**, as the team posted on December 9 ("Headed to Baltimore in white & pewter") and as ESPN's game photos show. The Ravens wore the black helmet, purple jersey and white pants. Next up is Week 15 against the Saints at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the all-pewter set. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -58,7 +60,7 @@ Tampa Bay has not published a full week-by-week uniform schedule. Most NFL teams
 
 **December 6 vs the Los Angeles Chargers: the white 1976 creamsicle throwback.** It is the **white** version of the set, not the orange jersey: the white helmet with Bucco Bruce on the side, a **white jersey with orange numbers outlined in red**, and **white pants**, the road look the franchise wore from 1976 through 1996. The team opened game week on December 2 with ["It's Creamsicle Week!"](https://x.com/Buccaneers/status/2128144572945686929), and its July 22 announcement of "The '76 Jersey" shows the white jersey. We broke down [that matchup in full when it was announced](/stories/chargers-bucs-uniforms-december-2026), including what the Chargers are wearing opposite it: the gold Charger Power jersey with white pants, one of two gold uniforms Los Angeles teams wear in Week 13 ([Rams and Chargers gold uniforms](/stories/rams-chargers-gold-yellow-uniforms-week-13-2026)).
 
-**December 20 vs the New Orleans Saints — the all-pewter set.** Head to toe, and the newest addition to the wardrobe. Kickoff is 1:00 PM.
+**December 20 vs the New Orleans Saints: the all-pewter set.** Head to toe, and the newest addition to the wardrobe. Worn as announced, the pewter helmet, pewter jersey and pewter pants, as ESPN's game photos show, in a 32-20 loss.
 
 <img src="/images/posts/buccaneers-uniform-schedule-2026/saints-matchup.jpg" alt="Tampa Bay Buccaneers graphic announcing the Saints at Buccaneers game on December 20 at 1:00 PM, the date the all-pewter uniform will be worn" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via the Tampa Bay Buccaneers</p>
@@ -144,19 +146,19 @@ How does every one of these jerseys stack up? See our [Buccaneers jerseys 2026 r
 
 **What jersey are the Buccaneers wearing today?**
 
-Week 14 at Baltimore, December 13, worn: the pewter helmet, white jersey and pewter pants, as the team posted on December 9 and as ESPN's game photos show. The Ravens wore the black helmet, purple jersey and white pants. Final: Buccaneers 33, Ravens 32. We grade the matchup a C+. Next up is Week 15 against the Saints at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the all-pewter set. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 14 at Baltimore, December 13, worn: the pewter helmet, white jersey and pewter pants, as the team posted on December 9 and as ESPN's game photos show. The Ravens wore the black helmet, purple jersey and white pants. Final: Buccaneers 33, Ravens 32. We grade the matchup a C+. Week 15 against the Saints at home, Sunday, December 20, worn: the all-pewter set, the pewter helmet, pewter jersey and pewter pants, as ESPN's game photos show. The Saints wore the gold helmet, white jersey and gold pants. Final: Saints 32, Buccaneers 20. Next up is Week 16 at Atlanta on Sunday, December 27, at 1:00 p.m. ET on CBS. This answer updates every week. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two special games were December 6 in the creamsicle throwbacks, a 20-12 win, and December 20 in the all-pewter set, a 32-20 loss. We update this page the moment the team announces more.
 
 **What is the Buccaneers' uniform schedule for 2026?**
 
-Tampa Bay has confirmed two special uniform games so far: the creamsicle throwbacks on December 6 against the Chargers, and the all-pewter set on December 20 against the Saints. The rest of the season's assignments have not been published.
+Tampa Bay confirmed two special uniform games: the creamsicle throwbacks on December 6 against the Chargers, a 20-12 win, and the all-pewter set on December 20 against the Saints, a 32-20 loss. The rest of the season's assignments have not been published.
 
 **What jerseys do the Buccaneers have in 2026?**
 
-Four looks. Tampa Bay has not published a full week-by-week uniform schedule, so the base is a projection: the white jersey at home through the early-season heat (Weeks 3, 4, 6 and 8) and on the road, and the red jersey at Raymond James Stadium the rest of the way, both under the pewter helmet. Two specials are confirmed and dated. The creamsicle throwback, the white shell with Bucco Bruce on the side and the orange the franchise wore from 1976 through 1996, comes out in Week 13 against the Chargers on Sunday, December 6. The all-pewter set follows in Week 15 against the Saints on Sunday, December 20 at 1:00 p.m.: a pewter jersey with a red Buccaneers wordmark, red pirate ship logos on each shoulder, matching pewter pants with red and white side stripes, and solid pewter socks. Pewter itself is not new to Tampa Bay, but the full head-to-toe version with a game attached is the new addition for 2026. Week 1 at Cincinnati was the pewter helmet with the white jersey.
+Four looks. Tampa Bay has not published a full week-by-week uniform schedule, so the base is a projection: the white jersey at home through the early-season heat (Weeks 3, 4, 6 and 8) and on the road, and the red jersey at Raymond James Stadium the rest of the way, both under the pewter helmet. Two specials are confirmed and dated. The creamsicle throwback, the white shell with Bucco Bruce on the side and the orange the franchise wore from 1976 through 1996, comes out in Week 13 against the Chargers on Sunday, December 6. The all-pewter set followed in Week 15 against the Saints on Sunday, December 20, a 32-20 loss: a pewter jersey with a red Buccaneers wordmark, red pirate ship logos on each shoulder, matching pewter pants with red and white side stripes, and solid pewter socks. Pewter itself is not new to Tampa Bay, but the full head-to-toe version with a game attached is the new addition for 2026. Week 1 at Cincinnati was the pewter helmet with the white jersey.
 
 **When will the Buccaneers wear the pewter uniforms?**
 
-Sunday, December 20, 2026, against the New Orleans Saints at Raymond James Stadium.
+Sunday, December 20, 2026, against the New Orleans Saints at Raymond James Stadium. Tampa Bay wore the pewter helmet, pewter jersey and pewter pants, as ESPN's game photos show, and lost 32-20.
 
 **When will the Buccaneers wear the creamsicle uniforms?**
 
@@ -172,11 +174,11 @@ Not exactly. Pewter is not new to Tampa Bay. What is new is that the club releas
 
 **Will the Buccaneers wear pewter more than once in 2026?**
 
-Unknown. Only the December 20 game has been confirmed.
+Unknown. Only the December 20 game was announced, and the team has not named another pewter date.
 
 **What are the Buccaneers wearing this week?**
 
-Week 14 at Baltimore, December 13, worn: the pewter helmet, white jersey and pewter pants, as the team posted on December 9 and as ESPN's game photos show. The Ravens wore the black helmet, purple jersey and white pants. Final: Buccaneers 33, Ravens 32. We grade the matchup a C+. Next up is Week 15 against the Saints at home on Sunday, December 20, at 1:00 p.m. ET on FOX, in the all-pewter set. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two games that are locked in are December 6 in the creamsicle throwbacks and December 20 in the all-pewter set. We update this page the moment the team announces more.
+Week 14 at Baltimore, December 13, worn: the pewter helmet, white jersey and pewter pants, as the team posted on December 9 and as ESPN's game photos show. The Ravens wore the black helmet, purple jersey and white pants. Final: Buccaneers 33, Ravens 32. We grade the matchup a C+. Week 15 against the Saints at home, Sunday, December 20, worn: the all-pewter set, the pewter helmet, pewter jersey and pewter pants, as ESPN's game photos show. The Saints wore the gold helmet, white jersey and gold pants. Final: Saints 32, Buccaneers 20. Next up is Week 16 at Atlanta on Sunday, December 27, at 1:00 p.m. ET on CBS. For the rest of the season: Tampa Bay has not published week-by-week uniform assignments for 2026, so there is no confirmed jersey for most dates. The two special games were December 6 in the creamsicle throwbacks, a 20-12 win, and December 20 in the all-pewter set, a 32-20 loss. We update this page the moment the team announces more.
 
 **What color pants do the Buccaneers wear with the pewter jersey?**
 
