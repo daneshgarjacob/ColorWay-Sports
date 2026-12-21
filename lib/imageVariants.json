@@ -1096,15 +1096,6 @@
    ]
   ]
  },
- "/images/posts/cowboys-white-helmet-navy-jersey-rams-week-15-2026/cover.jpg": {
-  "w": 1600,
-  "v": [
-   [
-    800,
-    "/images/posts/cowboys-white-helmet-navy-jersey-rams-week-15-2026/cover.w800.webp"
-   ]
-  ]
- },
  "/images/posts/dolphins-uniform-schedule-2026/cover.jpg": {
   "w": 1500,
   "v": [
@@ -1147,6 +1138,15 @@
    [
     800,
     "/images/posts/giants-vintage-white-vs-eagles-kelly-green-2026/cover-game.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/golden-knights-hometown-remix-jersey-worst/cover.jpg": {
+  "w": 1280,
+  "v": [
+   [
+    400,
+    "/images/posts/golden-knights-hometown-remix-jersey-worst/cover.w400.webp"
    ]
   ]
  },
@@ -1618,15 +1618,6 @@
    [
     800,
     "/images/posts/nfl-week-12-uniforms-2026/cover.w800.webp"
-   ]
-  ]
- },
- "/images/posts/nfl-week-15-uniforms-2026/buccaneers-all-pewter-saints.jpg": {
-  "w": 1600,
-  "v": [
-   [
-    800,
-    "/images/posts/nfl-week-15-uniforms-2026/buccaneers-all-pewter-saints.w800.webp"
    ]
   ]
  },

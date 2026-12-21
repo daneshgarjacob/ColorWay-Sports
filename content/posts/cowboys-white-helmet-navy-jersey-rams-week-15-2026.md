@@ -5,14 +5,9 @@ category: NFL
 date: "2026-12-20"
 excerpt: "The Cowboys wore white helmets with their navy jerseys and white pants against the Rams on Sunday, December 20, instead of the silver helmet. It is a pairing Dallas first wore on Christmas Day 2025, and an NFL rule change in 2025 is what makes it legal. Here is what the Cowboys wore, how it differs from their other white helmet uniforms and when the white helmet comes out next."
 gradient: "linear-gradient(135deg, #041E42 0%, #041E42 55%, #869397 130%)"
-coverImage: "/images/posts/cowboys-white-helmet-navy-jersey-rams-week-15-2026/cover.jpg"
-coverImagePosition: "center 25%"
-coverImageFit: "cover"
-coverCredit:
-  author: "Dallas Cowboys"
-  url: "https://www.dallascowboys.com/photos/game-day-gallery-cowboys-at-rams-2026"
-  license: "via the team"
+cardStyle: words
 kicker: "Close Look"
+homepageHero: "2026-12-21"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-dallas-cowboys.png"
 league: nfl

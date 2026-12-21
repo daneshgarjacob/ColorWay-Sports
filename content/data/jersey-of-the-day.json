@@ -2217,6 +2217,54 @@
     ],
     "shopQuery": "Minnesota Vikings Rivalries jersey",
     "_editorNote": "Added by the Sun 12/20 scheduled morning run; NOT yet seen by Jake. Grade F is the existing grade in nfl-rivalries-uniforms-2026-ranked and vikings-jerseys-2026-ranked: Jake may prefer a different pick or to hold the grade until he sees it on the field. Alternative for today: Buccaneers all pewter vs Saints (1 p.m. ET). Image is the team's reveal graphic already on the site. Why-line is a placeholder. Status Announced (team schedule + Dec 13 post); needs tonight's final and a game-photo check, including the pants."
+  },
+  "2026-12-21": {
+    "team": "Vegas Golden Knights",
+    "teamShort": "Golden Knights",
+    "league": "NHL",
+    "season": "2026-27",
+    "edition": "Hometown Remix",
+    "jerseyName": "Black Hometown Remix (Black With Jade Casino Table Shoulders And Roulette Sleeve Bands)",
+    "colorwayGrade": "F",
+    "image": "/images/posts/golden-knights-hometown-remix-jersey-worst/cover.jpg",
+    "imageAlt": "A Golden Knights player, No. 9, in the black Hometown Remix sweater: the gold knight shield inside an ornate jade frame, a jade shoulder yoke with gold trim, and red and black roulette bands on the sleeves and socks",
+    "imagePosition": "center 25%",
+    "credit": {
+      "text": "Vegas Golden Knights",
+      "url": "https://x.com/GoldenKnights/status/2117292170579169749",
+      "license": "via the team"
+    },
+    "tweet": {
+      "url": "https://x.com/GoldenKnights/status/2117292170579169749",
+      "label": "The Hometown Remix reveal, from the Golden Knights"
+    },
+    "worn": {
+      "date": "2026-12-21",
+      "matchup": "vs. Carolina Hurricanes, 9:30 p.m. ET (6:30 p.m. local), T-Mobile Arena",
+      "status": "Announced",
+      "note": "Announced by the Golden Knights on December 20: \"The Golden Knights will wear their Hometown Remix jerseys tomorrow when they host the Carolina Hurricanes.\" The Hurricanes are expected in their white road sweater."
+    },
+    "why": "The worst sweater in the Remix program, against the team that beat Vegas for the Stanley Cup in June. Four themes on one jersey: felt, cards, roulette and gold.",
+    "whyPlaceholder": true,
+    "story": "The Golden Knights wear their black Hometown Remix sweater tonight at home against the Hurricanes, the team that beat them in six games in the 2026 Stanley Cup Final. Vegas built it around the casino floor: a black sweater with the knight shield in metallic gold inside an ornate jade frame, a jade shoulder yoke with a felt table texture and the four card suits, red and black sleeve bands cut like a roulette wheel, numbers in a playing card typeface and \"Since 2017\" inside the hem. It is the second of five nights for it this season. Vegas lost the first, 6-3 to the Canucks on November 15, so it is 0-1. The rest are January 28 against the Sabres, February 18 against the Blue Jackets and March 15 against the Jets. We ranked it 32nd of the 32 Remix jerseys and graded it an F.",
+    "scheduleSlug": "golden-knights-uniform-schedule-2026-27",
+    "scheduleLabel": "Golden Knights 2026-27 uniform schedule",
+    "related": [
+      {
+        "slug": "golden-knights-hometown-remix-jersey-worst",
+        "label": "Why the Golden Knights' Remix is the ugliest in the NHL"
+      },
+      {
+        "slug": "nhl-hometown-remix-jerseys-ranked",
+        "label": "Every Hometown Remix jersey, ranked"
+      },
+      {
+        "slug": "golden-knights-logo-and-jersey-history",
+        "label": "Every Golden Knights jersey since 2017, graded"
+      }
+    ],
+    "shopQuery": "Vegas Golden Knights Hometown Remix jersey",
+    "_editorNote": "Added Mon 12/21 morning; NOT yet seen by Jake. Picked over Patriots at Chiefs (Patriots were JOTD 12/10) and the homepage lead is the Cowboys white helmet story, so no team overlap. Sweater night announced by the team on Dec. 20 (x.com/GoldenKnights/status/2134829148791341375, logged in content/news/2026-12-20-golden-knights-hometown-remix-monday-hurricanes.md); 6:30 p.m. start is local Pacific time from that post. Sweater details from golden-knights-hometown-remix-jersey-worst and golden-knights-logo-and-jersey-history. Grade F from golden-knights-logo-and-jersey-history (32nd of 32 in nhl-hometown-remix-jerseys-ranked). Record 0-1 (L 6-3 vs. Canucks, Nov. 15) from content/data/nhl-uniform-records-2026-27.json. 2026 Cup Final result (Carolina in 6) from our Stanley Cup Final tracker story title. Hurricanes white is Expected per hurricanes-uniform-schedule-2026-27 (league default). Image is the existing cover of golden-knights-hometown-remix-jersey-worst (studio reveal photo, player No. 9 not named); credit points to the team's reveal post embedded on our Remix pages, but X blocked fetching the post today, so the image-to-post match was not rechecked. Note: second F grade in a row after the Vikings. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
   }
  }
 }
