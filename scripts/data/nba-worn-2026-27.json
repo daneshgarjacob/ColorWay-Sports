@@ -5826,6 +5826,146 @@
       },
       "confirmed": true,
       "source": "Trail Blazers broadcast highlight frames via ESPN (Hornets purple Statement, Trail Blazers white Association; https://www.espn.com/nba/game/_/gameId/401910145)"
+    },
+    "2026-12-20 DET@BOS": {
+      "score": {
+        "away": 115,
+        "home": 118
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "NBC Sports Boston highlight frames via ESPN (Celtics black Specter with the glowing green, Pistons white Association; https://www.espn.com/nba/game/_/gameId/401910156)"
+    },
+    "2026-12-20 GSW@MIL": {
+      "score": {
+        "away": 116,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "NBC Sports Bay Area highlight frames via ESPN (Warriors white Association, Bucks black Statement; https://www.espn.com/nba/game/_/gameId/401910157)"
+    },
+    "2026-12-20 HOU@TOR": {
+      "score": {
+        "away": 106,
+        "home": 108
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN highlight frame at Toronto (Raptors red Icon, Rockets white Association; https://www.espn.com/nba/game/_/gameId/401910150)"
+    },
+    "2026-12-20 IND@LAC": {
+      "score": {
+        "away": 132,
+        "home": 124
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights (Pacers yellow pinstripe INDIANA Statement, Clippers white Association; Intuit Dome; https://www.espn.com/nba/game/_/gameId/401910158)"
+    },
+    "2026-12-20 OKC@ATL": {
+      "score": {
+        "away": 120,
+        "home": 110
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "Thunder TV highlight frames via ESPN (Hawks red Icon, Thunder white Association; https://www.espn.com/nba/game/_/gameId/401910154)"
+    },
+    "2026-12-20 PHX@MEM": {
+      "score": {
+        "away": 105,
+        "home": 96
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "DAZN highlight frames via ESPN (Suns black Statement, Grizzlies light blue Statement; https://www.espn.com/nba/game/_/gameId/401910151)"
+    },
+    "2026-12-20 SAC@MIA": {
+      "score": {
+        "away": 107,
+        "home": 119
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "NBC Sports California highlight frames and ESPN game photo (Kings black Icon, Heat white Association; https://www.espn.com/nba/game/_/gameId/401910153)"
+    },
+    "2026-12-20 SAS@NOP": {
+      "score": {
+        "away": 109,
+        "home": 96
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "ESPN game highlights and game photo (Spurs silver SAN ANTONIO Statement, Pelicans red Crescent City Statement; https://www.espn.com/nba/game/_/gameId/401910155)"
+    },
+    "2026-12-20 UTA@CLE": {
+      "score": {
+        "away": 115,
+        "home": 119
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "ESPN highlight frames (Cavaliers white Association, Jazz purple Icon; https://www.espn.com/nba/game/_/gameId/401910152)"
+    },
+    "2026-12-20 WAS@BKN": {
+      "score": {
+        "away": 102,
+        "home": 105
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "YES highlight frames via ESPN (Wizards red Icon, Nets white Association; https://www.espn.com/nba/game/_/gameId/401910149)"
     }
   }
 }
