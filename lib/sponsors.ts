@@ -71,6 +71,27 @@ export const SPONSORS: Sponsor[] = [
     end: "2026-12-31",
     slugs: NFL_TEAM_SCHEDULES,
   },
+  {
+    // Gameday Hospitality trial (John, 12/10 yes; Krystal Russillo, director of
+    // marketing, sent logo, line and link 12/21): $200 flat for Fri Jan 1 through
+    // Sun Jan 31, 2027 on all 32 NFL team schedule pages; report first week of
+    // February. Invoice 0003 to jmikulec@gamedayhospitality.com. Flip `enabled`
+    // to true once Krystal approves the preview (and by Dec 31 at the latest).
+    id: "gameday",
+    name: "Gameday Hospitality",
+    label: "NFL Uniform Schedules presented by",
+    line: "Elevate Your Gameday",
+    logo: "/images/sponsors/gameday-hospitality-logo.png",
+    logoWidth: 938,
+    logoHeight: 472,
+    logoDisplayHeight: 48,
+    url: "https://www.gamedayhospitality.com/nfl-pro-football-tailgate-event-schedule/",
+    campaign: "colorway_nfl_schedules_jan_trial",
+    enabled: false,
+    start: "2027-01-01",
+    end: "2027-01-31",
+    slugs: NFL_TEAM_SCHEDULES,
+  },
 ];
 
 function etToday(now: Date): string {
