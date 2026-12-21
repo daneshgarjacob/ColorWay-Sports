@@ -293,7 +293,7 @@ For the Boise State game, see [Boise State vs. Texas uniforms](/stories/boise-st
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">App State's Myrtle Beach Bowl uniform: black helmet, white jersey, black pants, via @AppState_FB</p>
 
-**Middle Tennessee: not posted yet.** Middle Tennessee is the home team in ESPN's listing, so it gets first choice of jersey color.
+**Middle Tennessee: silver helmet, posted December 21.** The team posted photos of a silver helmet with the blue MT logo and a silver facemask on the field at Brooks Stadium on the morning of the game. The post shows only the helmet. Middle Tennessee is the home team in ESPN's listing, so it gets first choice of jersey color.
 
 Game page: [Myrtle Beach Bowl](/bowl-games/myrtle-beach-bowl-2026).
 
