@@ -15,7 +15,7 @@ league: nfl
 teams: ["seattle-seahawks"]
 ---
 
-The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know is Christmas Day: the grey Rivalries jersey with the green chrome helmet against the Rams, who go all black. Every Seahawks game is below, with what they wore and what's next.
+The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know is Christmas Day: the grey Rivalries jersey with the green chrome helmet against the Rams, who go all black. Every Seahawks game is below, with what they wore and what's next. Why the helmet is green, and what 12 As One on the back means, is in [why are the Seahawks wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas).
 
 **Update, December 19: what the Seahawks wore in Week 15.** Seattle won **25-17 at the Philadelphia Eagles** in the **navy helmet, white jersey and navy pants** from its "Saturday fit check" post, as ESPN's game photos show. Philadelphia wore its all-black set, the black helmet, black jersey and black pants. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, according to ESPN's play by play, and Seattle is 9-5. Next up is Week 16 against the Rams at home on Christmas Day, Friday, December 25, in the Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
