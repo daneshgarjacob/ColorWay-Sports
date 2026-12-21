@@ -31,11 +31,11 @@ teams:
 
 **NFL teams wearing a throwback uniform in 2026 are 16-11. That means 16 wins and 11 losses in 27 games.**
 
-We log the uniform every NFL team wears in every game, then match it to the final score. Through Week 15's Thursday game, 17 of the 32 teams have worn a throwback at least once. The latest was the San Francisco 49ers, who won **31-21 at the Los Angeles Chargers** on Thursday night in the white 1994 throwback with the gold helmet.
+We log the uniform every NFL team wears in every game, then match it to the final score. Through Week 15's Sunday afternoon games on December 20, 17 of the 32 teams have worn a throwback at least once. The latest was the San Francisco 49ers, who won **31-21 at the Los Angeles Chargers** on Thursday night in the white 1994 throwback with the gold helmet.
 
 ## Quick Answers
 
-- **What is the record of NFL teams in throwback uniforms in 2026?** 16-11 (16 wins, 11 losses, no ties) through Thursday, December 17.
+- **What is the record of NFL teams in throwback uniforms in 2026?** 16-11 (16 wins, 11 losses, no ties) through Sunday afternoon, December 20.
 - **How many games is that?** 27 team games, by 17 teams. Two games had a throwback on both sides, so they came in 25 NFL games.
 - **Which teams are unbeaten in throwbacks?** The 49ers (2-0) and Jaguars (2-0), plus five teams at 1-0: the Bears, Broncos, Buccaneers, Steelers and Vikings.
 - **Which teams have not won in a throwback?** Five teams at 0-1: the Cowboys, Dolphins, Eagles, Jets and Packers.
@@ -46,7 +46,7 @@ We log the uniform every NFL team wears in every game, then match it to the fina
 
 ## How We Count
 
-Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Records run through Week 14 plus Week 15's Thursday game, 49ers at Chargers on December 17.
+Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Records run through Week 14 plus Week 15's games through Sunday afternoon, December 20. The only throwback in Week 15 so far was the 49ers' at the Chargers on Thursday, December 17; none of the 26 teams that played on Saturday or Sunday afternoon wore one.
 
 A **throwback game** is any game where a team wore a uniform that its own ColorWay Sports uniform schedule page calls a throwback. That includes the Giants' Vintage White, the Eagles' Kelly Green, the Rams' Classic Sol and the Jets' Classic. Not counted:
 
@@ -161,7 +161,7 @@ We will add each result the morning after. Every alternate, throwback and Rivalr
 
 **What is the record of NFL teams in throwback uniforms in 2026?**
 
-16-11 through Thursday, December 17: 16 wins and 11 losses in 27 team games, by 17 teams.
+16-11 through Sunday afternoon, December 20: 16 wins and 11 losses in 27 team games, by 17 teams.
 
 **Which NFL team has the best record in throwbacks in 2026?**
 
@@ -183,4 +183,4 @@ In 2026, throwback teams have won 16 of 27 games. Most of those games were at ho
 - [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026)
 - [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
 
-*Records from ColorWay Sports' game-by-game NFL uniform log, with final scores from ESPN, through Week 14 and Week 15's Thursday game (December 17, 2026). Throwback designations from each team's ColorWay Sports uniform schedule page. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any team.*
+*Records from ColorWay Sports' game-by-game NFL uniform log, with final scores from ESPN, through Week 14 and Week 15's games through Sunday afternoon (December 20, 2026). Throwback designations from each team's ColorWay Sports uniform schedule page. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any team.*
