@@ -121,7 +121,7 @@ Want the dates first? Here is [when every team debuts its Remix jersey](/stories
 
 **Red and white.** The most traditional sweater of the 32. Detroit kept its red-and-white look and arched "HOCKEYTOWN" across the chest above the Winged Wheel. The details are inside: a purple octopus pattern in the hem for the Joe Louis Arena tradition, and copper lace eyelets at the collar.
 
-*The Red Wings wear it seven times, starting Sunday, December 20 against Tampa Bay; three of the seven are road games. Every date is in our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates).*
+*Debuted Sunday, Dec. 20 vs. Tampa Bay, a 4-1 win. Worn seven times; three of the seven are road games. Every date is in our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates).*
 
 <div style="display: flex; justify-content: center; margin: 1.2em 0 1.8em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitRedWings/status/2117270542998802704"></a></blockquote>
@@ -211,7 +211,7 @@ Want the dates first? Here is [when every team debuts its Remix jersey](/stories
 
 **Navy, red and white.** The Rangers dropped the team name for "NEW YORK" in diagonal stair-step lettering, with the 1990s Lady Liberty head as a patch over the heart. A textured red sleeve band carries a pattern from the base of the Statue of Liberty's torch, and the captain's patch honors first responders.
 
-*The Rangers have not posted their Remix dates yet.*
+*Debuted Sunday, Dec. 20 at the Islanders, a 4-3 overtime loss, with the Islanders in their white Remix. The Rangers have not posted any Remix dates.*
 
 <div style="display: flex; justify-content: center; margin: 1.2em 0 1.8em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NYRangers/status/2117272537100910865"></a></blockquote>

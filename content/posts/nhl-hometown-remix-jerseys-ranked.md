@@ -184,7 +184,7 @@ White with black stripes and neon green trim. The color pops and it will stand o
 
 Red and white with "HOCKEYTOWN" arched over the Winged Wheel. A classic team in a classic uniform. It is the safest sweater of all 32, which keeps it out of the top half.
 
-**The Red Wings wear it seven times, starting Sunday, December 20 against Tampa Bay.** [Red Wings uniform schedule](/stories/red-wings-uniform-schedule-2026-27)
+**First worn Sunday, Dec. 20 vs. Tampa Bay, a 4-1 win. Seven games.** [Red Wings uniform schedule](/stories/red-wings-uniform-schedule-2026-27)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DetroitRedWings/status/2117270542998802704"></a></blockquote>
@@ -244,7 +244,7 @@ Deep sea blue with two cream stripes and the anchor logo finally on the chest. S
 
 Navy with "NEW YORK" in diagonal lettering and the Lady Liberty head over the heart. Rangers fans have been rough on it. We think it is a great navy look.
 
-**The Rangers have not posted their Remix dates yet.** [Rangers uniform schedule](/stories/new-york-rangers-uniform-schedule-2026-27)
+**First worn Sunday, Dec. 20 at the Islanders, a 4-3 overtime loss. The Rangers have not posted any Remix dates.** [Rangers uniform schedule](/stories/new-york-rangers-uniform-schedule-2026-27)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NYRangers/status/2117272537100910865"></a></blockquote>

@@ -47,7 +47,7 @@ The Rangers' Hometown Remix is navy with red and white. It drops the team name f
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NYRangers/status/2117272537100910865"></a></blockquote>
 </div>
 
-The Rangers have not posted their Remix dates yet. We will list every date here, and mark each one in the game log below, once they do.
+The Rangers have not posted their Remix dates. They wore it for the first time on Sunday, December 20, on the road at the Islanders, and lost 4-3 in overtime. We will list every date here, and mark each one in the game log below, once they post them.
 
 **Our ranking: No. 11 of 32.** See where it lands in [our ranking of all 32 Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-ranked), and every design and debut date in [our NHL Hometown Remix guide](/stories/nhl-hometown-remix-2026-27).
 
@@ -82,7 +82,7 @@ Navy with red and white. "NEW YORK" runs across the chest in diagonal stair-step
 
 **When do the New York Rangers wear the Hometown Remix jersey?**
 
-The Rangers have not posted their Hometown Remix dates yet. The jersey was revealed on Nov. 2 with the rest of the league's, and we will add every date to this page, and to the game log, as soon as the team announces them.
+The Rangers have not posted their Hometown Remix dates. They wore it for the first time on Sunday, December 20 at the Islanders, a 4-3 overtime loss. We will add every date to this page, and to the game log, as soon as the team announces them.
 
 **How many jerseys do the New York Rangers wear in a season?**
 
