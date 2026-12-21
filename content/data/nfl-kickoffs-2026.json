@@ -2058,8 +2058,8 @@
    "week": 16,
    "away": "Buccaneers",
    "home": "Falcons",
-   "kickoff": "2026-12-27T05:00Z",
-   "timeSet": false,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeSet": true,
    "venue": "Mercedes-Benz Stadium",
    "neutral": false
   },
@@ -2067,8 +2067,8 @@
    "week": 16,
    "away": "Bengals",
    "home": "Colts",
-   "kickoff": "2026-12-27T05:00Z",
-   "timeSet": false,
+   "kickoff": "2026-12-26T21:30Z",
+   "timeSet": true,
    "venue": "Lucas Oil Stadium",
    "neutral": false
   },
@@ -2076,8 +2076,8 @@
    "week": 16,
    "away": "Commanders",
    "home": "Vikings",
-   "kickoff": "2026-12-27T05:00Z",
-   "timeSet": false,
+   "kickoff": "2026-12-27T01:00Z",
+   "timeSet": true,
    "venue": "U.S. Bank Stadium",
    "neutral": false
   },
@@ -2085,8 +2085,8 @@
    "week": 16,
    "away": "Panthers",
    "home": "Steelers",
-   "kickoff": "2026-12-27T05:00Z",
-   "timeSet": false,
+   "kickoff": "2026-12-27T18:00Z",
+   "timeSet": true,
    "venue": "Acrisure Stadium",
    "neutral": false
   },

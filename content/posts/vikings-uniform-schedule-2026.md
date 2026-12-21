@@ -46,7 +46,7 @@ All nine home games, straight from the team. This is the part nobody has to gues
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#ffffff;">All Purple</strong> &middot; Week 12 vs. Falcons &middot; Sunday, November 29 (purple over white was listed)</p>
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#ffffff;">Purple over White</strong> &middot; Week 13 vs. Panthers &middot; Sunday, December 6</p>
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC62F;">Rivalries</strong> &middot; Week 15 vs. Lions &middot; Sunday, December 20</p>
-  <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC62F;">Winter Warrior</strong> &middot; Week 16 vs. Commanders &middot; Date TBD</p>
+  <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC62F;">Winter Warrior</strong> &middot; Week 16 vs. Commanders &middot; Saturday, December 26</p>
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#ffffff;">Purple over White</strong> &middot; Week 18 vs. Bears &middot; Date TBD</p>
 </div>
 
@@ -79,7 +79,7 @@ Home games carry the confirmed jersey. Most road games are the white road set, w
   <div style="background: #4F2683; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bears</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Purple / White</div></div>
 </div>
 
-<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">What the grid can and cannot promise: every ★ is <strong>officially confirmed by the Vikings</strong>, and that covers all nine home games at U.S. Bank Stadium. Five of the eight road games are the white road set, which is the standard away look but has not been announced week by week, and that includes Week 11 in Mexico City, where San Francisco is the designated home team. Minnesota wears purple at Tampa Bay in Week 3 and at Detroit in Week 8, and the Winter Warrior at the Jets in Week 17. Pant colors on the road are an equipment-staff call the week of each game. The Week 16 and Week 18 dates are still open because the league holds late-season windows for flexible scheduling. The Rivalries uniform was revealed on August 25.</p>
+<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">What the grid can and cannot promise: every ★ is <strong>officially confirmed by the Vikings</strong>, and that covers all nine home games at U.S. Bank Stadium. Five of the eight road games are the white road set, which is the standard away look but has not been announced week by week, and that includes Week 11 in Mexico City, where San Francisco is the designated home team. Minnesota wears purple at Tampa Bay in Week 3 and at Detroit in Week 8, and the Winter Warrior at the Jets in Week 17. Pant colors on the road are an equipment-staff call the week of each game. The Week 18 date is still open because the league holds late-season windows for flexible scheduling. The Rivalries uniform was revealed on August 25.</p>
 
 **Announced vs. worn:** twice this season Minnesota wore different pants than it had listed, in Week 5 at New Orleans and Week 7 against the Colts. [Every 2026 Vikings game, what the team announced and what it actually wore](/stories/vikings-announced-uniforms-vs-what-they-wore-2026).
 
@@ -130,7 +130,7 @@ Rivalries jerseys and the rest of the collection go on sale **Tuesday, September
 <div style="display: flex; justify-content: center; margin: 1.5em 0;"><img src="/images/posts/vikings-uniform-schedule-2026/week-16-winter-whiteout.jpg" alt="Minnesota Vikings Week 16 Winter Whiteout Winter Warrior uniform announcement vs the Washington Commanders, date and time to be determined" style="width: 100%; max-width: 420px; border-radius: 12px;" /></div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -0.5em;">via the Minnesota Vikings</p>
 
-One quick bit of housekeeping, because the graphic can be read two ways: "Winter Whiteout" is the name of the game-day theme, and the jersey the team wears for it is officially the **Winter Warrior**. It is Minnesota's all-white alternate, white jersey and white pants accented with metallic gray and purple, topped by the first all-white helmet in franchise history, and it is back for a third straight season. The date and time are still to be determined, but the opponent is set: the **Washington Commanders** in Week 16, which doubles as the Inspire Change game.
+One quick bit of housekeeping, because the graphic can be read two ways: "Winter Whiteout" is the name of the game-day theme, and the jersey the team wears for it is officially the **Winter Warrior**. It is Minnesota's all-white alternate, white jersey and white pants accented with metallic gray and purple, topped by the first all-white helmet in franchise history, and it is back for a third straight season. The game is **Saturday, December 26, at 8:00 p.m. ET on NFL Network**, against the **Washington Commanders** in Week 16, which doubles as the Inspire Change game.
 
 We are big fans of this one. The Winter Warrior leans all the way into what Minnesota actually is, a cold-weather team that plays a December brand of football, and an all-white kit under the U.S. Bank Stadium lights with the metallic-gray trim reads like frost on the sleeves. A stadium-wide whiteout in the crowd to match the uniform is exactly the kind of coordinated moment that makes a look feel like an event instead of a jersey change. We grade the Winter Warrior a **B+**, and the purple horns on that white shell are the detail that keeps it from feeling generic.
 
@@ -201,7 +201,7 @@ Once in 2026: Week 15 against the Detroit Lions on Sunday, December 20, on Sunda
 
 **What is the Vikings' Winter Warrior uniform, and when do they wear it in 2026?**
 
-The Winter Warrior is Minnesota's all-white alternate, a white jersey and white pants accented with metallic gray and purple, worn with the first all-white helmet in franchise history. In 2026 it returns for the Week 16 "Winter Whiteout" home game against the Washington Commanders, with the date and time to be determined, and comes out again the next week on the road at the New York Jets in Week 17.
+The Winter Warrior is Minnesota's all-white alternate, a white jersey and white pants accented with metallic gray and purple, worn with the first all-white helmet in franchise history. In 2026 it returns for the Week 16 "Winter Whiteout" home game against the Washington Commanders on Saturday, December 26, and comes out again the next week on the road at the New York Jets in Week 17.
 
 **Is "Winter Whiteout" the same as the Winter Warrior jersey?**
 

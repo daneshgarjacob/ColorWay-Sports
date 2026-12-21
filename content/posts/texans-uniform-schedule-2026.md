@@ -15,6 +15,8 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
+**Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans).
+
 **Final, December 20: what the Texans wore in Week 15.** Houston lost **16-10 to the Jacksonville Jaguars** at home in **the navy helmet, Deep Steel Blue jersey and white pants**, as ESPN's game photos show. The Jaguars wore the black helmet, white jersey and black pants. Josh Hines-Allen's strip-sack led to a Bhayshul Tuten touchdown run, and the win clinched a second straight AFC South title for Jacksonville, which played without Trevor Lawrence, according to ESPN's game recap. The Texans are 5-9. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video, projected in white. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Final, December 13:** Week 14 at Washington, December 13, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Commanders wore the burgundy helmet, burgundy jersey and burgundy pants. Final: Commanders 22, Texans 19 (OT). We grade the matchup a C-. Next up is Week 15 against Jacksonville at home on Sunday, December 20, at 1:00 p.m. ET on CBS.

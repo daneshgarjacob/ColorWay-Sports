@@ -18,6 +18,8 @@ teams: ["buffalo-bills"]
 
 Most teams dribble their uniform news out one week at a time. The Bills did the opposite: ahead of the Return of Blue & Red scrimmage at the new Highmark Stadium, they published the jersey they will wear for every single 2026 home game at once. That means the Buffalo half of this schedule is confirmed, not projected, and it answers the question people actually search for. The new gray **Nickel City** set was scheduled twice and is now down to one game, the all-white **Cold Front** Rivalries uniform gets Salute to Service against Miami, the **red alternate** closes the season, and the blue primary carries the other four. Buffalo has since added the road half of the story too: the **red helmet** returns on Christmas Day at Denver. Here is the full Bills 2026 uniform schedule, week by week.
 
+**Why the Bills wear red helmets on Christmas:** the history of the 1984 to 2011 shell and the Bills' record since it came back are in [why are the Bills wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos).
+
 **Update, December 19: what the Bills wore in Week 15.** Buffalo beat the **Chicago Bears 34-28** at home in **the red helmet, blue jersey and white pants**, as the team posted on December 15 and as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Josh Allen threw four touchdown passes, two to DJ Moore, and Buffalo came back from 14-0 down in the first quarter, according to ESPN's play by play. The win clinched the AFC East, according to ESPN's game recap. The Bills are 12-2. Next up is Week 16 at Denver on Christmas Day, in the red helmet with the white jersey and white pants. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 15: the Bills changed their Week 15 uniform.** Against the Bears on Saturday, December 19, Buffalo wears the **red helmet, the blue home jersey and white pants**, not the gray Nickel City set it had scheduled for that game. The team posted the look on Tuesday, and its home-game list on buffalobills.com now reads "Red Helmets with primary home uniform." [The full story](/stories/bills-red-helmets-bears-week-15-2026).
@@ -156,7 +158,7 @@ Buffalo made it official on August 25: the red helmet comes back for the Christm
 
 We had this game flagged as the likely landing spot before it was announced, for the reason the team just confirmed: the red shell is a holiday-game asset now rather than a full-time helmet, and Christmas on Netflix is the largest audience Buffalo will have all season.
 
-The combination is the part worth getting excited about. White jersey, white pants, red helmet is the cleanest way this franchise can dress. The all-white body gives the shell nothing to compete with, so the red reads as the only real color on the field, and it is a straight line back to the 1984 to 2010 helmet that a generation of Bills fans grew up on. It is also the second straight season Buffalo has reached for it after last year's Highmark Stadium farewell against the Jets, which is starting to look less like a one-off and more like a tradition the team is deliberately building.
+The combination is the part worth getting excited about. White jersey, white pants, red helmet is the cleanest way this franchise can dress. The all-white body gives the shell nothing to compete with, so the red reads as the only real color on the field, and it is a straight line back to the 1984 to 2011 helmet that a generation of Bills fans grew up on. It is also the second straight season Buffalo has reached for it after last year's Highmark Stadium farewell against the Jets, which is starting to look less like a one-off and more like a tradition the team is deliberately building.
 
 <div style="margin: 2em auto; max-width: 520px; padding: 2em; background: linear-gradient(135deg, #C60C30, #00338D); border-radius: 16px; text-align: center; position: relative; overflow: hidden;">
     <div style="position: relative; z-index: 1;">
@@ -240,7 +242,7 @@ The home half is. The Bills confirmed the jersey for all eight home games. The n
 
 **Why are the Bills wearing red?**
 
-Red is Buffalo's alternate jersey, and in 2026 the Bills save it for the home finale against the New York Jets in Week 18, a date the NFL has not set yet. The red helmet is a separate piece: it comes back twice, with the blue jersey and white pants against the Bears in Week 15, a 34-28 win, and with the white jersey and white pants for the Christmas Day game at Denver in Week 16, a straight line back to the helmet Buffalo wore from 1984 to 2010.
+Red is Buffalo's alternate jersey, and in 2026 the Bills save it for the home finale against the New York Jets in Week 18, a date the NFL has not set yet. The red helmet is a separate piece: it comes back twice, with the blue jersey and white pants against the Bears in Week 15, a 34-28 win, and with the white jersey and white pants for the Christmas Day game at Denver in Week 16, a straight line back to the helmet Buffalo wore from 1984 to 2011.
 
 **Why are the Bills wearing white at home?**
 

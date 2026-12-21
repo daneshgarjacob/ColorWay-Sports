@@ -16,6 +16,8 @@ teams: ["denver-broncos"]
 
 The Broncos did the thing more teams should do: they published the whole uniform schedule at once, all 17 games, jersey by jersey, before the season starts. No week-of guessing, no waiting for a Wednesday practice photo. Here is the complete Denver Broncos 2026 uniform schedule, and one honest complaint about how they spent their alternates.
 
+**Why the Broncos wear navy on Christmas:** what Midnight Navy is, why navy and Denver's 3-0 record in it are in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills).
+
 **Update, December 20: what the Broncos wore in Week 15.** Denver won **31-30 at the Las Vegas Raiders** in **the navy helmet, Summit White jersey and white pants** it posted on December 19, as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Bo Nix capped an 86-yard drive with a 14-yard touchdown pass to Troy Franklin with 40 seconds left, according to ESPN's game recap. The Broncos are 11-3. Next up is Week 16 against Buffalo at home on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix, in Midnight Navy. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 19:** Denver confirmed its Week 15 look at the **Las Vegas Raiders**: **the navy helmet, Summit White jersey and white pants** with white socks, from the "Threads" graphic the team posted on Saturday with the caption "All Summit White". It is the same combination the Broncos wore at the Jets in Week 14. Kickoff is Sunday, December 20, at 4:25 p.m. ET on CBS.

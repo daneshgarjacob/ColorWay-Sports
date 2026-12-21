@@ -157,7 +157,7 @@ Four jerseys. The royal blue home set takes the Lucas Oil Stadium dates that are
 
 **When do the Colts wear alternate uniforms in 2026?**
 
-The Colts wear alternates for three home games at Lucas Oil Stadium in 2026: the new Rivalries jersey in Week 3 vs. the Houston Texans (September 27), the White Out in Week 9 vs. the Dallas Cowboys (November 8), and Indiana Nights in Week 16 vs. the Cincinnati Bengals (December 26-27).
+The Colts wear alternates for three home games at Lucas Oil Stadium in 2026: the new Rivalries jersey in Week 3 vs. the Houston Texans (September 27), the White Out in Week 9 vs. the Dallas Cowboys (November 8), and Indiana Nights in Week 16 vs. the Cincinnati Bengals (December 26).
 
 **What is the Colts' Indiana Nights uniform?**
 
@@ -173,7 +173,7 @@ Yes, on August 25. It is called Anvil Strike: a dark anthracite "Anvil Steel" je
 
 **Why are the Colts wearing black helmets?**
 
-The black helmet goes with Indiana Nights, the alternate inspired by the blue and black of Indiana's night sky. It is back for a fourth season in 2026 and gets one game, Week 16 at home against the Bengals on December 26 or 27.
+The black helmet goes with Indiana Nights, the alternate inspired by the blue and black of Indiana's night sky. It is back for a fourth season in 2026 and gets one game, Week 16 at home against the Bengals on Saturday, December 26.
 
 **Why are the Colts wearing white at home?**
 

@@ -1,0 +1,93 @@
+---
+title: "Why Are The Bills Wearing Red Helmets? The 1984 To 2011 Helmet Returns For Christmas At Denver"
+author: "colorway-sports-staff"
+category: NFL
+date: "2026-12-21"
+excerpt: "Why are the Bills wearing red helmets on Christmas? Buffalo wore a red helmet from 1984 until its 2011 rebrand, the era of four straight Super Bowl trips, and the team announced in August that it would bring the red shell back with white jerseys and white pants for Christmas Day at Denver. Here is the history and the Bills' record in it."
+gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
+cardStyle: words
+kicker: "Close Look"
+logoSrc: "/logos/leagues/nfl.png"
+logoSrc2: "/logos/teams/nfl-buffalo-bills.png"
+league: nfl
+teams: ["buffalo-bills", "denver-broncos"]
+---
+
+**The Bills are wearing red helmets on Christmas because the red shell is their throwback helmet from 1984 to 2011, and Buffalo announced in August that it would wear it, with the white jersey and white pants, for the Christmas Day game at Denver.** The Bills play the Broncos on Friday, December 25, at 4:30 p.m. ET on Netflix at Empower Field at Mile High, according to [the Bills](https://www.buffalobills.com/news/bills-bring-back-red-helmets-for-christmas-day-showdown-vs-broncos) and [ESPN's schedule](https://www.espn.com/nfl/game/_/gameId/401873142).
+
+## What The Bills Are Wearing
+
+From [the Bills' August 25 announcement](https://www.buffalobills.com/news/bills-bring-back-red-helmets-for-christmas-day-showdown-vs-broncos), which the team summed up as "Red Helmets. Christmas Day. Netflix.":
+
+- **Helmet:** red, the shell Buffalo wore from 1984 to 2011.
+- **Jersey:** the white road jersey.
+- **Pants:** white.
+
+The jersey and pants are Buffalo's regular road set. The helmet is the only throwback piece.
+
+<div style="display:grid;grid-template-columns:1fr;gap:16px;max-width:260px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bills-white-road.jpg" alt="Buffalo Bills white road jersey with royal blue numbers outlined in red and red, white and blue sleeve stripes" style="display:block;width:100%;max-width:240px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5f7085;">The White Road Jersey, Worn Under The Red Helmet</figcaption></figure></div>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2092243238748852239"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Bills' Christmas Day red helmet announcement, August 25, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
+
+## Why Did The Bills Have Red Helmets?
+
+**Buffalo wore white helmets when it started play in the AFL in 1960, then changed to a red shell in 1984** to help quarterback Joe Ferguson pick out his teammates from the opponents, according to [NFL.com](https://www.nfl.com/news/bills-to-bring-back-red-helmet-in-2025-regular-season-finale-vs-jets). The Bills kept the red helmet until their 2011 rebrand, when they went back to white.
+
+That span is the best stretch in team history. Jim Kelly arrived in 1986, and his four Super Bowl appearances all came in the red helmet, per NFL.com. The Bills' own list of [the top five red-helmet games](https://www.buffalobills.com/news/top-5-bills-games-in-the-red-helmets) includes all four of the AFC Championship wins that sent Buffalo to those Super Bowls.
+
+## When The Red Helmet Came Back
+
+- **January 4, 2026:** the 2025 regular-season finale against the Jets, the last regular-season game at the old Highmark Stadium. It was the first time since 2011 that Buffalo moved off the white helmet, per NFL.com. The Bills won 35-8, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772967).
+- **December 19, 2026:** the Bills switched their Week 15 home game against the Bears from the gray Nickel City set to the red helmet with the blue jersey and white pants, and won 34-28, according to [ESPN's box score](https://www.espn.com/nfl/game/_/gameId/401873126), whose game photos show the red helmets. That story is in [Bills drop Nickel City for red helmets](/stories/bills-red-helmets-bears-week-15-2026).
+- **December 25, 2026:** Christmas Day at Denver, with the white jersey and white pants.
+
+This is the second straight season the Bills have brought the red helmet back, the team says.
+
+## The Bills' Record In The Red Helmet Since It Returned
+
+**2-0.** Buffalo beat the Jets 35-8 in the 2025 finale and the Bears 34-28 last Saturday, both at home, according to ESPN. Christmas is the first time the red helmet goes on the road since it came back. The Bills come in 12-2 and the Broncos 11-3, according to ESPN.
+
+## What Are The Broncos Wearing?
+
+**Midnight Navy**, Denver's alternate, as the Broncos announced on August 12. Why Denver picked navy, and its 3-0 record in it, is in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). It is a rematch of last season's divisional playoff game, which Denver won 33-30 in overtime, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772982).
+
+Every Bills game and uniform is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026), and Denver's is on the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026). All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026), and our ranking of every Buffalo look is in [Bills jerseys 2026, ranked](/stories/bills-jerseys-2026-ranked).
+
+## Our Take
+
+Red helmet, white jersey, white pants is the cleanest way the Bills can dress. With nothing else colored below the neck, the red shell is the whole uniform, and it is a straight line back to the Kelly years. Against Denver's navy on Christmas, it should be the best-looking game of the day.
+
+## Frequently Asked Questions
+
+**Why are the Bills wearing red helmets?**
+
+The red helmet is Buffalo's throwback shell from 1984 to 2011. The team announced on August 25 that it would wear it, with the white jersey and white pants, for the Christmas Day game at Denver.
+
+**When did the Bills wear red helmets?**
+
+From 1984 until their 2011 rebrand, per NFL.com. Since then: the 2025 finale against the Jets, the December 19, 2026, win over the Bears and Christmas Day 2026 at Denver.
+
+**Why did the Bills switch to red helmets in 1984?**
+
+To help quarterback Joe Ferguson tell his teammates apart from the opponents, according to NFL.com.
+
+**Are the Bills wearing red helmets on Christmas?**
+
+Yes. The red helmet with the white jersey and white pants at Denver on Friday, December 25, at 4:30 p.m. ET on Netflix.
+
+**Is the red helmet the same as the Bills' red jersey?**
+
+No. The red helmet is a separate piece. Buffalo's red alternate jersey is a different uniform.
+
+**What is the Bills' record in red helmets since they came back?**
+
+2-0: a 35-8 win over the Jets in January 2026 and a 34-28 win over the Bears on December 19, 2026.
+
+**What are the Broncos wearing against the Bills?**
+
+Their Midnight Navy alternate.
+
+*Sources: the Buffalo Bills' Christmas red helmet announcement (August 25, 2026) and "Top 5 Bills games in the red helmets" (July 22, 2025), NFL.com's 2025 red helmet story, the Bills' posts on X, the Denver Broncos' Midnight Navy announcement (August 12, 2026), and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Buffalo Bills, the Denver Broncos or the NFL.*
