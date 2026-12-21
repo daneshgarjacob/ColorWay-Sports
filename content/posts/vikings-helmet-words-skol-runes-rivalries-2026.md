@@ -3,7 +3,7 @@ title: "What Words Are On The Vikings Helmet? It Says SKOL, Written In Viking Ru
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-20"
-excerpt: "What do the words on the Vikings helmet say? The four symbols on the front of Minnesota's new Rivalries helmet spell SKOL in Younger Futhark, the rune alphabet used in Scandinavia during the Viking Age. The same word is inside the jersey collar and on the runestones at U.S. Bank Stadium. Here is what it means, where else it appears and when the Vikings wear it."
+excerpt: "What do the words on the Vikings helmet say? The four symbols on the front of Minnesota's new Rivalries helmet spell SKOL in Younger Futhark, the rune alphabet used in Scandinavia during the Viking Age. The same word is inside the jersey collar and on the runestones at U.S. Bank Stadium. Here is what it means, where else it appears and when the Vikings wore it."
 gradient: "linear-gradient(135deg, #4F2683 0%, #1a0d2e 55%, #FFC62F 130%)"
 coverImage: "/images/posts/vikings-uniform-schedule-2026/rivalries-helmet-runes.jpg"
 coverImagePosition: "center 40%"
@@ -19,7 +19,7 @@ league: nfl
 teams: ["minnesota-vikings"]
 ---
 
-**The words on the front of the Vikings helmet say SKOL.** They are written in runes, not in the letters we use today, which is why they look like symbols. The Vikings put them on the new Rivalries helmet, the matte purple helmet with the gold facemask that the team wears for the first time on Sunday, December 20, against the Detroit Lions on Sunday Night Football.
+**The words on the front of the Vikings helmet say SKOL.** They are written in runes, not in the letters we use today, which is why they look like symbols. The Vikings put them on the new Rivalries helmet, the matte purple helmet with the gold facemask that the team wore for the first time on Sunday, December 20, in a 27-24 loss to the Detroit Lions on Sunday Night Football.
 
 ## What The Vikings Helmet Says
 
@@ -59,7 +59,7 @@ The numbers on the jersey follow the same idea. They are two colors, ivory and g
 
 ## When The Vikings Wear It
 
-The Vikings wear the Rivalries uniform once in 2026: Sunday, December 20, against the Lions at U.S. Bank Stadium, 8:20 p.m. ET on NBC. Minnesota put the date on its home uniform schedule in July.
+The Vikings wore the Rivalries uniform once in 2026: Sunday, December 20, against the Lions at U.S. Bank Stadium on Sunday Night Football. Minnesota put the date on its home uniform schedule in July. It was the uniform's first game, and the Vikings wore the matte purple helmet with the gold facemask, the deep purple jersey with ivory and gold numbers and purple pants, as ESPN's game photos show. The Lions won 27-24, so the uniform is 0-1.
 
 Every game and every jersey is on our [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026). For how this uniform compares with the rest, see [every Vikings jersey ranked](/stories/vikings-jerseys-2026-ranked) and [the 2026 NFL Rivalries uniforms, ranked](/stories/nfl-rivalries-uniforms-2026-ranked). Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -91,4 +91,4 @@ Inside the collar of the Rivalries jersey and on the runestones at U.S. Bank Sta
 
 **When do the Vikings wear the Rivalries uniform?**
 
-Sunday, December 20, 2026, against the Detroit Lions on Sunday Night Football. It is the uniform's first game.
+Once in 2026: Sunday, December 20, against the Detroit Lions on Sunday Night Football. It was the uniform's first game, and the Vikings lost 27-24.

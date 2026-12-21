@@ -82,7 +82,7 @@ The White Out is the Colts' all-white combination, the white jersey worn with wh
 ## Week 16 vs. Bengals: Indiana Nights
 
 <div style="background: linear-gradient(135deg, #0a1a2e 0%, #05386b 100%); border-radius: 14px; padding: 22px 24px; margin: 1.6em 0; border-left: 5px solid #A2AAAD;">
-<div style="font-size: 0.72em; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #A2AAAD;">Week 16 · December 26-27 · Lucas Oil Stadium</div>
+<div style="font-size: 0.72em; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #A2AAAD;">Week 16 · Saturday, December 26 · Lucas Oil Stadium</div>
 <div style="font-size: 1.35em; font-weight: 900; color: #ffffff; margin: 5px 0 3px;">Indiana Nights</div>
 <div style="font-size: 0.95em; color: #cfe0f5;">vs. Cincinnati Bengals</div>
 </div>
