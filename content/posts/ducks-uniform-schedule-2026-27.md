@@ -50,6 +50,8 @@ It debuted Sunday, Nov. 8 against the Pittsburgh Penguins. The Ducks wear it 10 
 
 **Our ranking: No. 16 of 32.** See where it lands in [our ranking of all 32 Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-ranked), and every design and debut date in [our NHL Hometown Remix guide](/stories/nhl-hometown-remix-2026-27).
 
+Why green, and why the hem says Orange Country, is in [why are the Ducks wearing green](/stories/why-are-the-ducks-wearing-green-mighty-ducks-hometown-remix).
+
 ## The Ducks Game-by-Game Uniform Schedule
 
 <!-- nhl-key-dates:start -->
