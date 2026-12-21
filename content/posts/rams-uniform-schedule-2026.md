@@ -20,6 +20,8 @@ The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every o
 
 **Update, December 20: what the Rams wore in Week 15.** Los Angeles beat the **Dallas Cowboys 30-23** at SoFi Stadium in **the royal helmet, white jersey and white pants** it posted on December 17, as ESPN's game photos show. The Cowboys wore the navy jersey, as scheduled, but with the **white helmet** and white pants rather than the silver helmet. Blake Corum rushed for 150 yards and a touchdown, and the win eliminated Dallas from playoff contention, according to ESPN's game recap. The Rams are 8-6. Next up is Week 16 at Seattle on Christmas Day, Friday, December 25, at 8:15 p.m. ET on FOX, in the black Midnight Mode Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
+**Why the Rams wear black on Christmas:** what Midnight Mode is, what every detail means and the Rams' 1-0 record in it are in [why are the Rams wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
+
 **Update, December 17:** Los Angeles confirmed its Week 15 look at home against the Dallas Cowboys on Sunday, December 20 (4:25 p.m. ET, CBS): the **white jersey, white pants** and white socks, shown with the royal helmet with the yellow horns, from the team's "Threads" uniform graphic. The white jersey was on the September 1 schedule; the pants and socks are new. Dallas is scheduled in navy.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">

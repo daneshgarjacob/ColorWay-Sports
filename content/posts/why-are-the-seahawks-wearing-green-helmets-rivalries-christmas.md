@@ -52,7 +52,7 @@ Wolf grey is a Seahawks color with a history. The team wore a wolf grey alternat
 
 ## Why The Rams Are Wearing Black
 
-Christmas night is the first game in which both teams wear their Rivalries uniforms, according to the Seahawks. The Rams wear theirs too: **Midnight Mode**, their all-black set. Both teams announced it on August 14.
+Christmas night is the first game in which both teams wear their Rivalries uniforms, according to the Seahawks. The Rams wear theirs too: **Midnight Mode**, their all-black set. Both teams announced it on August 14. What Midnight Mode is and what its details mean are in [why are the Rams wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>

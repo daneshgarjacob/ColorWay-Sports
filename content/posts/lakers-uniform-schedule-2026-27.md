@@ -23,6 +23,8 @@ teams: ["los-angeles-lakers"]
 
 **Lakers Specter Edition debut, December 14:** the Lakers wore the black Specter jersey, with purple light streaks, black numbers outlined in gold and a gold LAKERS wordmark, for the first time on Monday, December 14, and beat the Pelicans **111-103** at Crypto.com Arena, so it is **1-0**. It has two games left, both at home: **December 21 vs the Pacers** and **December 23 vs the Nuggets**. Jake graded it a C from the reveal photos and an F after watching it on the court. Photos, details and both grades: [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27).
 
+**Why the Lakers are wearing black:** what the Specter Edition is, why only eight teams have one and the Lakers' record in it are in [why are the Lakers wearing black](/stories/why-are-the-lakers-wearing-black-specter-edition-pacers-nuggets).
+
 **Purple beats gold at home:** the Lakers wear the purple Statement 13 times at Crypto.com Arena this season and gold just 9. We charted every home game by jersey in [Lakers Home Jerseys 2026-27](/stories/lakers-home-jerseys-2026-27-purple-over-gold).
 
 <!-- nba-uniform-counts:grid:start -->

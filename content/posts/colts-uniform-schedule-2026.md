@@ -18,6 +18,8 @@ teams: ["indianapolis-colts"]
 
 **Update, December 20: what the Colts wore in Week 15.** Indianapolis lost **20-14 at the Tennessee Titans** in **the white helmet, white jersey and white pants**, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. The Colts are 4-10. Next up is Week 16 against the **Cincinnati Bengals at home on Saturday, December 26, at 4:30 p.m. ET on NFL Network**, in Indiana Nights. The Bengals posted their combination for the game on December 21: the [striped orange helmet, white jersey and orange pants](https://x.com/Bengals/status/2135036916781187457). Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
+**Why the Colts wear black helmets in Week 16:** what Indiana Nights is and what the Indiana C logo means are in [why are the Colts wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
+
 **Update, December 13: what the Colts wore in Week 14.** Indianapolis won at the **Philadelphia Eagles 27-0** in the **white helmet, white jersey and white pants**, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. We grade the matchup a B-. Next up is Week 15 at the **Tennessee Titans on Sunday, December 20, at 1:00 p.m. ET on CBS**, where we expect white. Every Week 14 game is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">

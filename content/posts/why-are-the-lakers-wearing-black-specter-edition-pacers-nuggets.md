@@ -1,0 +1,95 @@
+---
+title: "Why Are The Lakers Wearing Black? The Specter Edition, Nike's Jersey For The NBA's Oldest Teams"
+author: "colorway-sports-staff"
+category: NBA
+date: "2026-12-21"
+excerpt: "Why are the Lakers wearing black? It is the Specter Edition, a jersey Nike made only for eight of the NBA's oldest franchises. It is black with purple light streaks and gold trim, and the Lakers wear it at home against the Pacers on December 21 and the Nuggets on December 23. They are 1-0 in it."
+gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1250 55%, #552583 100%)"
+cardStyle: words
+kicker: "Close Look"
+logoSrc: "/logos/leagues/nba.png"
+logoSrc2: "/logos/teams/nba-los-angeles-lakers.png"
+league: nba
+teams: ["los-angeles-lakers"]
+---
+
+**The Lakers are wearing black because it is their Specter Edition jersey, a new uniform Nike and the NBA made for the 2026-27 season only for eight of the league's oldest franchises.** The Lakers wear it at Crypto.com Arena on Monday, December 21, against the Indiana Pacers (7:00 p.m. PT, NBA TV) and on Wednesday, December 23, against the Denver Nuggets (7:00 p.m. PT, Prime Video), according to [ESPN's schedule](https://www.espn.com/nba/game/_/gameId/401910167). The full breakdown is in our [Lakers Specter Edition jersey guide](/stories/lakers-specter-edition-jersey-2026-27).
+
+## What The Lakers Are Wearing
+
+From the Lakers' own reveal photos, posted November 23:
+
+- **The base:** black.
+- **The purple:** Lakers purple in blurry light streaks across the front and down the sides, like a long-exposure photo.
+- **The numbers:** black, with a thick gold outline.
+- **The wordmark:** the LAKERS script in gold, smaller than on the regular jerseys.
+- **The trim:** gold piping around the neck and arm holes.
+- **The patch:** the gold Albert patch on the chest, the team's sponsor this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2124946654470226085"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Lakers' Specter Edition reveal, November 23, via <a href="https://x.com/Lakers" target="_blank" rel="noopener">@Lakers</a></p>
+
+## Why Black?
+
+The Specter Edition is not a Lakers idea. It is a league-wide Nike line announced at an event in Brooklyn in September, and it went only to eight franchises with roots in the NBA's earliest years: the Lakers, Celtics, Knicks, Warriors, 76ers, Pistons, Hawks and Kings, according to [ESPN's report on the announcement](https://abc7.com/post/nba-nike-announces-new-specter-uniforms-leagues-oldest-teams/19816518/). Nike said the designs draw on each team's history, its city and its fans. Those eight franchises have won 53 of the NBA's 84 titles, according to the same report.
+
+So the black is the Specter look, not a change to the Lakers' colors: the purple and gold are still there, as the streaks, the outlines and the trim. Why only those eight teams got one, with every team's founding year, is in [why did only 8 NBA teams get Specter Edition jerseys](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
+
+## When The Lakers Wear It
+
+Three games, all at home:
+
+- **Monday, December 14 vs. the New Orleans Pelicans:** worn, a 111-103 win.
+- **Monday, December 21 vs. the Indiana Pacers.**
+- **Wednesday, December 23 vs. the Denver Nuggets.**
+
+The Lakers' reveal post named December 14 as the debut. The other two dates are on the NBA's game-by-game uniform schedule, and every Lakers game is on our [Lakers jersey schedule](/stories/lakers-uniform-schedule-2026-27). After Wednesday, the Specter is done for the season.
+
+## The Lakers' Record In The Specter Jersey
+
+**1-0.** The Lakers beat the Pelicans 111-103 on December 14 without Luka Doncic, behind 31 points and 10 assists from Austin Reaves, according to [ESPN's box score](https://www.espn.com/nba/game/_/gameId/401910114).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2132709972391940471"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Specter on the court on December 14, via <a href="https://x.com/Lakers" target="_blank" rel="noopener">@Lakers</a></p>
+
+The Lakers come into Monday's game 22-6 on a four-game winning streak, and the Pacers are 12-16, according to ESPN. The Lakers' record in every jersey they wear is in [the Lakers' record in every jersey](/stories/lakers-record-in-every-jersey-2026-27).
+
+## Our Take
+
+It is a black jersey for one of the best color combinations in sports, and on TV it reads as black with a little color in it. We graded it a C from the reveal photos, and after watching it on the court Jake gave it an F: too dark, no contrast and a wordmark that is too small. It is last of the eight in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked).
+
+## Frequently Asked Questions
+
+**Why are the Lakers wearing black tonight?**
+
+It is the Specter Edition, a Nike jersey made only for eight of the NBA's oldest franchises. The Lakers wear it on December 21 against the Pacers and December 23 against the Nuggets.
+
+**Is the Lakers black jersey new?**
+
+Yes. The Specter Edition is new for the 2026-27 season. The Lakers revealed theirs on November 23 and wore it for the first time on December 14.
+
+**What do the purple streaks on the Lakers jersey mean?**
+
+They are part of the Specter design: blurry light streaks in Lakers purple over the black base, like a long-exposure photo.
+
+**Is the Lakers black jersey a Christmas jersey?**
+
+No. The Lakers' three Specter games are December 14, 21 and 23. None is on Christmas Day.
+
+**Why do the Lakers have a Specter jersey and the Clippers don't?**
+
+Only eight of the oldest franchises got one: the Lakers, Celtics, Knicks, Warriors, 76ers, Pistons, Hawks and Kings.
+
+**How many times do the Lakers wear the Specter jersey?**
+
+Three, all at home: December 14, December 21 and December 23.
+
+**What is the Lakers' record in the black jersey?**
+
+1-0 after a 111-103 win over the Pelicans on December 14.
+
+*Sources: the Los Angeles Lakers' posts on X (November 23 and December 14, 2026), ESPN's report on the Specter Edition announcement, the NBA's uniform schedule, and ESPN's box score and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Los Angeles Lakers, Nike or the NBA.*
