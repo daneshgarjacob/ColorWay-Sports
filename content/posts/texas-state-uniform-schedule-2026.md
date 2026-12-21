@@ -3,7 +3,7 @@ title: "Texas State Uniform Schedule 2026: Every Jersey and When the Bobcats Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-30"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-20"
 excerpt: "What Texas State wears every game in its first Pac-12 season: maroon and gold at home, the white road set, the Bobcats script helmet and the full schedule."
 gradient: "linear-gradient(135deg, #501214 0%, #2e0a0c 55%, #8D734A 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Texas State is playing its first Pac-12 season, and the Bobcats have already used two different gold helmets in San Marcos. This is the full Texas State 2026 uniform schedule: the maroon home jersey, the white road set, the gold and white helmets, the Bobcats script shell that showed up for Family Weekend, every game played so far, including the 31-29 loss in the Pac-12 opener at San Diego State on October 3, and the expected uniform for the rest of the year. We update this page as each combination is confirmed.
+
+**Update, December 20:** Texas State posted its **Famous Idaho Potato Bowl uniform** on Sunday, December 20: a **gold helmet, maroon jersey and gold pants**. The helmet has the maroon Bobcat head on the side, a maroon and white stripe down the middle and a maroon facemask, the jersey has TEXAS STATE in gold across the chest and gold numbers outlined in white, and the Potato Bowl patch is on the chest, above the adidas logo. It is the combination the Bobcats wore in their first two home games, against UTSA and North Texas. The game is against Western Michigan on Monday, December 21, at 2:30 p.m. ET on ESPN at Albertsons Stadium in Boise, and Western Michigan is in a white helmet, white jersey and gold pants. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TXSTATEFOOTBALL/status/2134839662984491359"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Texas State's Famous Idaho Potato Bowl uniform: gold helmet, maroon jersey, gold pants, via @TXSTATEFOOTBALL</p>
 
 **Update, November 21:** Texas State beat Washington State **42-14** on Senior Day. Texas State wore the gold helmet, maroon jersey and maroon pants, confirmed from Texas State's game photos. Washington State wore all white.
 

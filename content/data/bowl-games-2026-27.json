@@ -266,7 +266,9 @@
       },
       "home": {
         "id": "texas-state-bobcats",
-        "name": "Texas State"
+        "name": "Texas State",
+        "look": "Gold helmet, maroon jersey, gold pants",
+        "status": "Confirmed"
       }
     },
     {
