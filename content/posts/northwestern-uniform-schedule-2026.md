@@ -3,7 +3,7 @@ title: "Northwestern Uniform Schedule 2026: Every Jersey and When the Wildcats W
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-22"
 excerpt: "What Northwestern wears every game in 2026: the purple home set, the white road look, the new Purple Gothics alternate, and every game week by week."
 gradient: "linear-gradient(135deg, #4E2A84 0%, #6b3fa0 55%, #B6862C 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Northwestern ran through ten different uniform combinations last season, so "purple at home, white on the road" only gets you halfway. This is the full Northwestern 2026 uniform schedule: the purple home set, the white road set, the black Gothics, the brand new Purple Gothics alternate that has a debut date already circled, and a week-by-week outlook for all twelve games. The season also splits across two stadiums, because the new Ryan Field opens in October. We update this page as each combination is confirmed.
+
+**Update, December 22:** Northwestern's Pinstripe Bowl uniform is confirmed: **purple helmet, purple jersey and white pants**, which the team posted on December 21 as its "Pinstripe Bowl combo" and called a "classic look in NYC." The Pinstripe Bowl patch is on the chest above the Under Armour logo, and a bowl decal is on the back of the helmet next to the American flag. It is the combination Northwestern wore against South Dakota State on September 5 and posted for the Penn State game on October 2. Northwestern plays Virginia at Yankee Stadium on Saturday, December 26, at noon ET on ABC. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NUFBFamily/status/2135169857671053613"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Northwestern's Pinstripe Bowl combo, via <a href="https://x.com/NUFBFamily" target="_blank" rel="noopener">@NUFBFamily</a></p>
 
 **Update, November 28:** Northwestern wore its posted all black Gothic set, **black helmet, black Gothic jersey and black pants**, against Illinois, confirmed from the team's in-game photos, and won **31-17** to keep the Land of Lincoln Trophy. Illinois wore an orange helmet, white jersey and orange pants. The regular season is complete at 7-5. Northwestern's bowl game is the **Pinstripe Bowl** against **Virginia** on Saturday, December 26, noon ET on ABC, at Yankee Stadium in the Bronx, N.Y. Northwestern is the home team in ESPN's listing: **purple jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
