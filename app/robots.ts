@@ -15,12 +15,11 @@ export default function robots(): MetadataRoute.Robots {
         "/twitter-image",
         "/*/twitter-image",
       ],
-      disallow: [
-        "/api/",
-        "/_next/",
-        "/_next/static/",
-        "/*?dpl=",
-      ],
+      // /_next/ (the site's CSS and JavaScript) must stay crawlable so Google
+      // can render pages the way readers see them. It was blocked from May to
+      // Dec 2026, which left Google listing thousands of those files as
+      // "indexed, though blocked by robots.txt". Do not block it again.
+      disallow: ["/api/"],
     },
     sitemap: [
       "https://www.colorwaysports.com/sitemap.xml",
