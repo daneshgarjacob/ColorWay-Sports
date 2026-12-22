@@ -3,7 +3,7 @@ title: "Vegas Golden Knights Logo And Jersey History: Every Look Since The 2016 
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-11-23"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-21"
 excerpt: "Ten years ago this week, Bill Foley revealed the Vegas Golden Knights' name and helmet logo. Why Golden Knights, the trademark fights with the U.S. Army and a college, and every jersey since 2017 in plain colors: the steel grey original, the white road, the metallic gold home, both Reverse Retros, the 2024 Winter Classic and the casino Hometown Remix, each one graded."
 gradient: "linear-gradient(135deg, #111111 0%, #333F42 55%, #B4975A 130%)"
 coverImage: "/images/posts/golden-knights-logo-and-jersey-history/cover.jpg"
@@ -189,7 +189,7 @@ Revealed **November 2, 2026**, as part of the NHL and Fanatics Hometown Remix pr
 - **Sleeves:** **red and black** bands cut like a roulette wheel, with gold stripes.
 - **Numbers:** a playing-card typeface. **Hem:** "Since 2017."
 
-Four more Remix nights are left: Dec. 21 vs. Carolina, Jan. 28 vs. Buffalo, Feb. 18 vs. Columbus and March 15 vs. Winnipeg.
+Vegas is 1-1 in it: a 6-3 loss to Vancouver in the debut and a 4-1 win over Carolina on Dec. 21. Three more Remix nights are left: Jan. 28 vs. Buffalo, Feb. 18 vs. Columbus and March 15 vs. Winnipeg.
 
 **Grade: F.** We ranked it [32nd of 32 Hometown Remix jerseys](/stories/nhl-hometown-remix-jerseys-ranked), and our full case is in [the Golden Knights' Hometown Remix jersey is the ugliest in the NHL](/stories/golden-knights-hometown-remix-jersey-worst). Felt, cards, roulette and gold on one sweater is four themes too many.
 

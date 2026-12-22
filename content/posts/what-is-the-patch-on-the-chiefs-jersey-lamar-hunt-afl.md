@@ -13,7 +13,7 @@ league: nfl
 teams: ["kansas-city-chiefs", "new-england-patriots"]
 ---
 
-**The patch on the Chiefs jersey is the logo of the old American Football League, with the letters LH on the football for Lamar Hunt, the man who founded both the Chiefs and the AFL.** It sits over the heart on the left side of the chest, and it is on every Chiefs game jersey, home and road. You will see it on the red jerseys tonight, Monday, December 21, when Kansas City hosts the New England Patriots on Monday Night Football at 8:15 p.m. ET on ESPN and ABC.
+**The patch on the Chiefs jersey is the logo of the old American Football League, with the letters LH on the football for Lamar Hunt, the man who founded both the Chiefs and the AFL.** It sits over the heart on the left side of the chest, and it is on every Chiefs game jersey, home and road. It was on the red jerseys on Monday, December 21, when Kansas City lost 23-20 to the New England Patriots on Monday Night Football.
 
 ## What The Chiefs Patch Is
 
@@ -51,11 +51,11 @@ The team's historian, Bob Moore, wrote in 2022 that the 10-year patch was design
 
 Not this season. In 2023 the Chiefs added a second patch for Lamar Hunt's widow, Norma Hunt: the initials NKH in gold on a football, worn on the right side of the jersey across from the Lamar Hunt patch. The team said it was for the 2023 season, on both home and road uniforms, in [its announcement on September 7, 2023](https://chiefs.com/news/kansas-city-chiefs-announce-plans-to-honor-legacy-of-norma-hunt).
 
-## What Both Teams Wear Tonight
+## What Both Teams Wore On Monday Night
 
-Kansas City is expected in its home red jersey, with the AFL patch, and the red helmet with the arrowhead. The pants are a game-week call: white is the usual pairing, and red pants with the red jersey are the one change the Chiefs make, usually for a prime-time home game.
+Kansas City wore its home red jersey, with the AFL patch, the red helmet with the arrowhead and white pants, as ESPN's game photos show. White is the usual pairing. Red pants with the red jersey are the one change the Chiefs make, usually for a prime-time home game, and they did not make it this time.
 
-New England posted "The MNF fit" on December 18: the **white jersey and navy pants** with the **silver helmet**.
+New England wore what it posted as "The MNF fit" on December 18: the **white jersey and navy pants** with the **silver helmet**. The Patriots won 23-20.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2134038496277110862"></a></blockquote>
@@ -98,4 +98,4 @@ Yes. It is a permanent part of the uniform, according to the team.
 
 A 2023 patch for Norma Hunt, Lamar Hunt's widow, worn on the right side of the jersey that season only.
 
-*Sources: the Kansas City Chiefs' announcement that the Lamar Hunt patch would become permanent (January 31, 2008), the Chiefs' articles on the AFL 10-year patch (June 15, 2015) and on Lamar Hunt's uniform patches (November 12, 2022), the Chiefs' Norma Hunt announcement (September 7, 2023), the New England Patriots' post of December 18, 2026, and ESPN's schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Kansas City Chiefs or the NFL.*
+*Sources: the Kansas City Chiefs' announcement that the Lamar Hunt patch would become permanent (January 31, 2008), the Chiefs' articles on the AFL 10-year patch (June 15, 2015) and on Lamar Hunt's uniform patches (November 12, 2022), the Chiefs' Norma Hunt announcement (September 7, 2023), the New England Patriots' post of December 18, 2026, and ESPN's game photos and final score. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Kansas City Chiefs or the NFL.*

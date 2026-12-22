@@ -2,7 +2,7 @@
 title: "Chiefs Uniform Schedule 2026: What The Chiefs Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-21"
 excerpt: "The Chiefs uniform this week and every 2026 game: red at home, white on the road except red at Miami, and no new alternate."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 cardStyle: words
@@ -14,7 +14,9 @@ teams: ["kansas-city-chiefs"]
 
 While Buffalo was unveiling a gray alternate and a new blue helmet, and the Bears and Packers were being fitted for brand-new Rivalries uniforms, the Kansas City Chiefs announced nothing at all. That is not an oversight. The Chiefs are the most conservative uniform team in the league, and going into 2026 they have no new alternate, no throwback, and no announced plans for either. What they have is red for home, white for the road, and one combination that passes for variety. Here is the full Chiefs 2026 uniform schedule week by week.
 
-**Update, December 18:** The opponent's look for Week 15 is set. The **New England Patriots** posted "The MNF fit" for Monday night at Arrowhead: the **white jersey and navy pants** with the silver helmet. Kansas City is expected in red. See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026). Wondering about the round patch over the heart on every Chiefs jersey? [What is the patch on the Chiefs jersey](/stories/what-is-the-patch-on-the-chiefs-jersey-lamar-hunt-afl) explains the AFL logo and the LH for Lamar Hunt.
+**Update, December 21:** Week 15 against New England on Monday Night Football was red over white, confirmed from ESPN's game photos: **red helmet, red jersey and white pants**, not the red pants. The Patriots wore the silver helmet, white jersey and navy pants. **Final: Patriots 23, Chiefs 20.** It was the first loss of the season in that combination, which is now 6-1, and the Chiefs are 9-5. Week 16 is at home against the **San Francisco 49ers on Sunday, December 27, at 4:25 p.m. ET on CBS**, expected in red. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
+
+**Update, December 18:** The opponent's look for Week 15 was set. The **New England Patriots** posted "The MNF fit" for Monday night at Arrowhead: the **white jersey and navy pants** with the silver helmet. Kansas City was expected in red. See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026). Wondering about the round patch over the heart on every Chiefs jersey? [What is the patch on the Chiefs jersey](/stories/what-is-the-patch-on-the-chiefs-jersey-lamar-hunt-afl) explains the AFL logo and the LH for Lamar Hunt.
 
 **Update, December 13:** Week 14 at Cincinnati was the road set, confirmed from ESPN's game photos: **red helmet, white jersey and red pants**, against the Bengals' striped orange helmet, orange jersey and black pants for Stripe The Jungle. **Final: Bengals 30, Chiefs 20.** Week 15 is at home against the **New England Patriots on Monday Night Football, December 21, at 8:15 p.m. ET on ESPN and ABC**, expected in red. Every Week 14 game and uniform is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -47,7 +49,7 @@ Nine games in red, eight in white, and a Week 5 bye. All eight home games are re
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 12</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bills</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Rams</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bengals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
-  <div style="background: #E31837; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Patriots</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
+  <div style="background: #E31837; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Patriots</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Red · White Pants (Worn)</div></div>
   <div style="background: #E31837; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Chargers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #E31837; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red</div></div>
@@ -59,7 +61,7 @@ Nine games in red, eight in white, and a Week 5 bye. All eight home games are re
 
 ## The Red Home Set (8 Games)
 
-Red jersey, white pants, red helmet, and a gold-outlined number that has barely moved in sixty years. It is the look for all eight home dates, starting with the Week 1 Monday-night opener against Denver on September 14 and running through the Week 18 finale against the Raiders. The best of the bunch on paper is Week 15 against New England on Monday, December 21, and Week 16 against the 49ers the following Sunday, a pair of December marquee games at Arrowhead.
+Red jersey, white pants, red helmet, and a gold-outlined number that has barely moved in sixty years. It is the look for all eight home dates, starting with the Week 1 Monday-night opener against Denver on September 14 and running through the Week 18 finale against the Raiders. The best of the bunch on paper were Week 15 against New England on Monday, December 21, a 23-20 loss in red over white, and Week 16 against the 49ers the following Sunday, a pair of December marquee games at Arrowhead.
 
 There is a strong argument that the Chiefs simply got it right the first time. The red is saturated without being loud, the gold does the work of a trim color rather than a second primary, and the arrowhead reads instantly at any distance. Nothing in the last decade of alternate-uniform design has produced anything Kansas City would obviously be better off wearing.
 
@@ -71,7 +73,7 @@ White jersey, red pants, red helmet. The one change so far was **white on white 
 
 ## The Red-on-Red Wrinkle
 
-The one deviation the Chiefs allow themselves is red pants with the red jersey, a full monochrome look they have pulled out for selected home games under Andy Reid. It has no announced 2026 date and it never does. It appears when the club feels like it, usually for a prime-time home game, which in 2026 would point at the Week 1 Monday opener against Denver or the Week 15 Monday game against New England.
+The one deviation the Chiefs allow themselves is red pants with the red jersey, a full monochrome look they have pulled out for selected home games under Andy Reid. It has no announced 2026 date and it never does. It appears when the club feels like it, usually for a prime-time home game, which in 2026 pointed at the Week 1 Monday opener against Denver or the Week 15 Monday game against New England. The Chiefs wore white pants for both.
 
 We are on record that monochrome is usually a mistake, and Kansas City is one of the few teams it works for, mostly because the red is dark enough to hold its shape under lights and the gold trim keeps the whole thing from turning into a single block of color.
 
@@ -89,11 +91,11 @@ How does every one of these jerseys stack up? See our [Chiefs jerseys 2026 ranki
 
 **What jersey are the Chiefs wearing today?**
 
-Week 14 at Cincinnati on Sunday, December 13, worn: red helmet, white jersey and red pants, confirmed from ESPN's game photos. The Bengals wore the striped orange helmet, orange jersey and black pants and won 30-20. We grade the matchup a B-. Next up is Week 15 at home against New England on Monday night, December 21, at 8:15 p.m. ET on ESPN and ABC, expected in red. This answer updates every week. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
+Week 15 at home against New England on Monday Night Football, December 21, worn: red helmet, red jersey and white pants, confirmed from ESPN's game photos. The Patriots wore the silver helmet, white jersey and navy pants and won 23-20. Next up is Week 16 at home against the 49ers on Sunday, December 27, at 4:25 p.m. ET on CBS, expected in red. This answer updates every week. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
 
 **What jerseys are the Chiefs wearing this week?**
 
-Week 14 at Cincinnati on Sunday, December 13, worn: red helmet, white jersey and red pants, confirmed from ESPN's game photos. The Bengals wore the striped orange helmet, orange jersey and black pants and won 30-20. We grade the matchup a B-. Next up is Week 15 at home against New England on Monday night, December 21, at 8:15 p.m. ET on ESPN and ABC, expected in red. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
+Week 15 at home against New England on Monday Night Football, December 21, worn: red helmet, red jersey and white pants, confirmed from ESPN's game photos. The Patriots wore the silver helmet, white jersey and navy pants and won 23-20. Next up is Week 16 at home against the 49ers on Sunday, December 27, at 4:25 p.m. ET on CBS, expected in red. For the rest of the season: Red if Kansas City is at Arrowhead, white if they are on the road, with one exception: red at Miami in Week 3, since the Dolphins wear white at home. That is nearly the whole answer. The Chiefs are the most conservative uniform team in the league and have no alternate, no throwback and nothing announced for 2026, so the only variable is home or away.
 
 **What uniform did the Chiefs wear last week?**
 
@@ -101,7 +103,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Chiefs wearing next week?**
 
-Red at home against New England in Week 15, Monday, December 21, at 8:15 p.m. ET on ESPN and ABC. Kansas City wore white over red pants in the 30-20 loss at Cincinnati on December 13. Red at home, white on the road, except Week 3 at Miami in red. Nine games in red, eight in white, and no alternates to complicate it.
+Red at home against the 49ers in Week 16, Sunday, December 27, at 4:25 p.m. ET on CBS, which is our call. Kansas City wore red over white pants in the 23-20 loss to New England on Monday, December 21. Red at home, white on the road, except Week 3 at Miami in red. Nine games in red, eight in white, and no alternates to complicate it.
 
 **What jerseys do the Chiefs have in 2026?**
 

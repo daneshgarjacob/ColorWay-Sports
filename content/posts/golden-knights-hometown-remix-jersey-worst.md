@@ -33,7 +33,7 @@ The best Hometown Remix jerseys do the opposite: one idea, one strong color, a b
 
 ## When Vegas Wears It
 
-The Golden Knights wear the Hometown Remix jersey five times. It debuted Sunday, Nov. 15 against Vancouver, a 6-3 Canucks win with Vancouver in road white, and returns Dec. 21 vs. Carolina, Jan. 28 vs. Buffalo, Feb. 18 vs. Columbus and Mar. 15 vs. Winnipeg. Every date is on our [Golden Knights uniform schedule](/stories/golden-knights-uniform-schedule-2026-27). How it compares with every other Vegas sweater since 2017: [Golden Knights logo and jersey history](/stories/golden-knights-logo-and-jersey-history).
+The Golden Knights wear the Hometown Remix jersey five times. It debuted Sunday, Nov. 15 against Vancouver, a 6-3 Canucks win with Vancouver in road white. Vegas wore it again on Monday, Dec. 21 and beat Carolina 4-1, with the Hurricanes in road white, so it is 1-1 in the sweater. It returns Jan. 28 vs. Buffalo, Feb. 18 vs. Columbus and Mar. 15 vs. Winnipeg. Every date is on our [Golden Knights uniform schedule](/stories/golden-knights-uniform-schedule-2026-27). How it compares with every other Vegas sweater since 2017: [Golden Knights logo and jersey history](/stories/golden-knights-logo-and-jersey-history).
 
 ## Frequently Asked Questions
 
@@ -44,7 +44,7 @@ In our ranking, the Vegas Golden Knights'. It finished 32nd of 32, behind the Li
 The Las Vegas casino: a jade felt-table yoke with card suits, roulette-wheel sleeve bands, playing-card numbers and the knight shield in an ornate jade frame.
 
 **When do the Golden Knights wear the Hometown Remix jersey?**
-Five times. It debuted Sunday, Nov. 15 against the Vancouver Canucks at T-Mobile Arena, and the next date is Dec. 21 vs. Carolina.
+Five times. It debuted Sunday, Nov. 15 against the Vancouver Canucks at T-Mobile Arena, a 6-3 loss, and Vegas beat Carolina 4-1 in it on Dec. 21. The next date is Jan. 28 vs. Buffalo.
 
 **What is the best Hometown Remix jersey?**
 The Pittsburgh Penguins' pop-art sweater, with the Washington Capitals second. See [all 32 ranked](/stories/nhl-hometown-remix-jerseys-ranked).
