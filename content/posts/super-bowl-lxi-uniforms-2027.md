@@ -21,7 +21,7 @@ The uniform rules are already set. **The NFC champion is the designated home tea
 - **When is Super Bowl LXI?** Sunday, February 14, 2027.
 - **Where is Super Bowl LXI?** SoFi Stadium in Inglewood, California, home of the Rams and Chargers.
 - **Who is the home team in Super Bowl LXI?** The NFC champion. The designation alternates by conference, and the NFC has it in odd-numbered Super Bowls.
-- **Can teams wear alternate uniforms in the Super Bowl?** No. Alternate and throwback jerseys are barred from the Super Bowl ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-updates-uniform-policy-allows-teams-to-wear-throwback-or-alternate-jerseys-more-than-ever-before)).
+- **Can teams wear alternate uniforms in the Super Bowl?** Not under the current rule. Alternate and throwback jerseys are barred from the Super Bowl unless the league grants an exception ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-updates-uniform-policy-allows-teams-to-wear-throwback-or-alternate-jerseys-more-than-ever-before)).
 - **Do teams in white win more Super Bowls?** Yes, historically: 37 of the first 60.
 - **Who is on TV?** ABC and ESPN carry the game ([Wikipedia's Super Bowl LXI page](https://en.wikipedia.org/wiki/Super_Bowl_LXI), citing the network's plans).
 
@@ -89,7 +89,7 @@ The designated home team picks first, and the other team wears a contrasting uni
 
 **Can teams wear throwbacks or alternates in the Super Bowl?**
 
-No. Only primary jerseys are allowed, the team color or white.
+Not under the current rule, which calls for a primary jersey, the team color or white. The league has made exceptions: the 49ers wore throwbacks in Super Bowl XXIX and the Rams wore an alternate in Super Bowl LVI ([every time it happened](/stories/can-nfl-teams-wear-alternate-uniforms-in-the-playoffs)).
 
 **What is the Super Bowl record for teams wearing white?**
 

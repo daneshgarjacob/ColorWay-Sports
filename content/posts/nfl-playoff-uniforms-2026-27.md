@@ -18,7 +18,7 @@ The 2026-27 playoffs open with **Wild Card weekend, January 16 to 18, 2027**, an
 
 ## Quick Answers
 
-- **Can NFL teams wear alternate uniforms in the playoffs?** No. The Houston Texans put it simply before their January 2025 Wild Card game: "the NFL rules don't allow alternate uniforms in the Playoffs" ([Houston Texans](https://www.houstontexans.com/news/can-the-texans-wear-their-h-town-or-battle-red-uniforms-in-the-playoffs)).
+- **Can NFL teams wear alternate uniforms in the playoffs?** Not under the current rule, though the league has made exceptions, most recently for the Rams in Super Bowl LVI ([every time it happened](/stories/can-nfl-teams-wear-alternate-uniforms-in-the-playoffs)). The Houston Texans put it simply before their January 2025 Wild Card game: "the NFL rules don't allow alternate uniforms in the Playoffs" ([Houston Texans](https://www.houstontexans.com/news/can-the-texans-wear-their-h-town-or-battle-red-uniforms-in-the-playoffs)).
 - **Can they wear alternate pants?** Yes. The league changed that in spring 2025, so teams can now pair primary jerseys with alternate pants in the playoffs ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-updates-uniform-policy-allows-teams-to-wear-throwback-or-alternate-jerseys-more-than-ever-before)).
 - **Who picks the jerseys in a playoff game?** The home team, which is the higher seed. The road team then wears the contrasting color.
 - **When do the 2026-27 NFL playoffs start?** Wild Card weekend is January 16-18, 2027, then the Divisional Round January 23-24, the conference championships January 31 and Super Bowl LXI on February 14 ([Paramount+ / CBS](https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule)).
@@ -26,9 +26,9 @@ The 2026-27 playoffs open with **Wild Card weekend, January 16 to 18, 2027**, an
 
 ## How NFL Playoff Uniform Rules Work
 
-**1. Primary jerseys only.** A playoff team chooses between its primary home jersey (the team color) and its primary white. Throwbacks, Color Rush sets, Rivalries uniforms and other alternates are out for every round. That is why the Eagles could not wear Kelly Green in Super Bowl LIX ([CBS Sports](https://www.cbssports.com/nfl/news/why-eagles-cant-wear-their-iconic-kelly-green-uniforms-in-super-bowl-lix-against-the-chiefs)).
+**1. Primary jerseys only.** A playoff team chooses between its primary home jersey (the team color) and its primary white. Throwbacks, Color Rush sets, Rivalries uniforms and other alternates are out for every round unless the league grants an exception, which it has done before. That is why the Eagles could not wear Kelly Green in Super Bowl LIX ([CBS Sports](https://www.cbssports.com/nfl/news/why-eagles-cant-wear-their-iconic-kelly-green-uniforms-in-super-bowl-lix-against-the-chiefs)).
 
-**2. Alternate pants are allowed.** Since the 2025 rule change, a team can pair a primary jersey with pants from the alternate side of its closet ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-updates-uniform-policy-allows-teams-to-wear-throwback-or-alternate-jerseys-more-than-ever-before)). Last January it showed up right away: the Jaguars wore teal over teal pants and the Bears navy over navy pants in the Wild Card round ([ESPN Deportes](https://espndeportes.espn.com/futbol-americano/nota/_/id/16164321/nfl-playoffs-2026-ronda-de-comodines-que-uniformes-usaran-los-equipos)).
+**2. Alternate pants are allowed.** Since the 2025 rule change, a team can pair a primary jersey with pants from the alternate side of its closet ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-updates-uniform-policy-allows-teams-to-wear-throwback-or-alternate-jerseys-more-than-ever-before)). Last January the Jaguars wore teal over teal pants and the Bears navy over navy pants in the Wild Card round ([ESPN Deportes](https://espndeportes.espn.com/futbol-americano/nota/_/id/16164321/nfl-playoffs-2026-ronda-de-comodines-que-uniformes-usaran-los-equipos)).
 
 **3. The home team picks.** The higher seed hosts every game through the conference championships and gets first choice of jersey color. Most home teams wear their color; a few, like the Broncos and Rams this season, wear white often enough that white at home is a real option.
 
@@ -47,7 +47,7 @@ Dates from [Paramount+ / CBS](https://www.paramountplus.com/shows/nfl-on-cbs/new
 
 ## Every Team In Playoff Position (Through Week 13)
 
-Seeds and records are from [ESPN's playoff standings](https://www.espn.com/nfl/standings/_/view/playoff) after Thursday, December 3, before Sunday's Week 13 games. Each team's two tiles are its primary home and road jerseys, the only two it can choose from in January. Where a team was in last season's Wild Card round, we list what it wore, from [ESPN Deportes](https://espndeportes.espn.com/futbol-americano/nota/_/id/16164321/nfl-playoffs-2026-ronda-de-comodines-que-uniformes-usaran-los-equipos).
+Seeds and records are from [ESPN's playoff standings](https://www.espn.com/nfl/standings/_/view/playoff) after Thursday, December 3, before Sunday's Week 13 games. Each team's two tiles are its primary home and road jerseys, the two it can choose from in January under the current rule. Where a team was in last season's Wild Card round, we list what it wore, from [ESPN Deportes](https://espndeportes.espn.com/futbol-americano/nota/_/id/16164321/nfl-playoffs-2026-ronda-de-comodines-que-uniformes-usaran-los-equipos).
 
 ## AFC Teams In Playoff Position
 
@@ -135,7 +135,7 @@ Purple at home and white on the road. The Classic throwback, the Winter Warrior 
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-royal-home.jpg" alt="Los Angeles Rams royal home jersey, their primary playoff home uniform" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Home &middot; Royal</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-white-road.jpg" alt="Los Angeles Rams white road jersey, their primary playoff road uniform" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Road &middot; White</figcaption></figure></div>
 
-Royal and white are the primaries, and the Rams wore white more often this season, including one home game. Classic Sol, Fearsome White and Midnight Mode are optional uniforms. Blue and yellow helmet, white jersey and yellow pants in last season's Wild Card round. Full season: [Rams uniform schedule](/stories/rams-uniform-schedule-2026).
+Royal and white are the primaries, and the Rams wore white more often this season, including one home game. Classic Sol, Fearsome White and Midnight Mode are optional uniforms. Royal and yellow helmet, white jersey and royal pants in last season's Wild Card round. Full season: [Rams uniform schedule](/stories/rams-uniform-schedule-2026).
 
 ## In The Hunt
 
@@ -145,7 +145,7 @@ Just outside the field after Thursday: in the AFC, the Browns (6-5), Texans (5-6
 
 **Can NFL teams wear throwback jerseys in the playoffs?**
 
-No. Throwbacks, like every other optional uniform, are not allowed in the postseason. Teams choose between their primary color jersey and their primary white.
+Not under the current rule. The 49ers did it in the 1994 season with the league's permission ([every time it happened](/stories/can-nfl-teams-wear-alternate-uniforms-in-the-playoffs)). Teams choose between their primary color jersey and their primary white.
 
 **Can teams wear alternate helmets in the playoffs?**
 
@@ -153,7 +153,7 @@ Before Super Bowl LIX, CBS Sports reported that teams cannot wear an alternate h
 
 **Can teams wear alternate pants in the playoffs?**
 
-Yes, since the 2025 rule change. That is how the Jaguars wore teal pants and the Bears navy pants in last season's Wild Card round.
+Yes, since the 2025 rule change. The jersey still has to be a primary one.
 
 **Who decides what uniforms are worn in an NFL playoff game?**
 
