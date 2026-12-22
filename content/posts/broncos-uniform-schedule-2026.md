@@ -6,7 +6,7 @@ excerpt: "The Broncos wore Summit White with white pants to beat the Raiders 31-
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
 coverImage: "/images/posts/broncos-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-22"
 coverImageFit: "cover"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-denver-broncos.png"
@@ -133,6 +133,8 @@ We are not sold on it. A white helmet is the one piece Denver does not need, bec
 </div>
 
 Denver spent both navy games on the two nights the largest possible audience is watching, and that is smart calendar management. The Rams game is the first home Sunday night game Denver has had since 2023, and the Christmas date is a rematch of a Divisional Round game people are still arguing about. If you are going to break out the second-best thing in the closet, break it out when the audience is biggest.
+
+**The Bills' side is confirmed.** Buffalo posted its Christmas combination on December 22: the **red helmet, white jersey, white pants and red socks**. See the [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2087554888943219077"></a></blockquote>
@@ -270,7 +272,7 @@ No. It is a modern alternate from the Mile High Collection, introduced ahead of 
 
 **What are the Broncos wearing on Christmas Day 2026?**
 
-The Midnight Navy jersey, against the Buffalo Bills. The helmet has not been announced.
+The Midnight Navy jersey, against the Buffalo Bills. The helmet has not been announced. The Bills confirmed the red helmet, white jersey, white pants and red socks on December 22.
 
 **How many uniforms do the Broncos have in 2026?**
 

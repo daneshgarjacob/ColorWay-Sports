@@ -2,7 +2,7 @@
 title: "Bills Uniform Schedule 2026: What The Bills Wear This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-22"
 excerpt: "The Bills uniform this week and every 2026 game: the red helmet with blue jerseys and white pants vs. the Bears in place of Nickel City, Cold Front vs. Miami, the red alternate finale and the red helmet on Christmas Day."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 coverImage: "/images/posts/bills-uniform-schedule-2026/cover.jpg"
@@ -14,11 +14,18 @@ league: nfl
 teams: ["buffalo-bills"]
 ---
 
-**Last game: Week 15 against the Chicago Bears on Saturday, December 19.** Buffalo won **34-28** at Highmark Stadium in the red helmet, blue jersey and white pants it posted on December 15, confirmed from ESPN's game photos. Chicago wore the navy helmet, white jersey and navy pants. [The red helmet story](/stories/bills-red-helmets-bears-week-15-2026). **Next:** the red helmet with the white jersey and white pants at Denver on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix.
+**Last game: Week 15 against the Chicago Bears on Saturday, December 19.** Buffalo won **34-28** at Highmark Stadium in the red helmet, blue jersey and white pants it posted on December 15, confirmed from ESPN's game photos. Chicago wore the navy helmet, white jersey and navy pants. [The red helmet story](/stories/bills-red-helmets-bears-week-15-2026). **Next:** the red helmet with the white jersey, white pants and red socks at Denver on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix, confirmed by the team on December 22.
 
 Most teams dribble their uniform news out one week at a time. The Bills did the opposite: ahead of the Return of Blue & Red scrimmage at the new Highmark Stadium, they published the jersey they will wear for every single 2026 home game at once. That means the Buffalo half of this schedule is confirmed, not projected, and it answers the question people actually search for. The new gray **Nickel City** set was scheduled twice and is now down to one game, the all-white **Cold Front** Rivalries uniform gets Salute to Service against Miami, the **red alternate** closes the season, and the blue primary carries the other four. Buffalo has since added the road half of the story too: the **red helmet** returns on Christmas Day at Denver. Here is the full Bills 2026 uniform schedule, week by week.
 
 **Why the Bills wear red helmets on Christmas:** the history of the 1984 to 2011 shell and the Bills' record since it came back are in [why are the Bills wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos).
+
+**Update, December 22: Week 16 is confirmed.** The Bills posted their uniform combination for Christmas Day at Denver, captioned "Christmas fits." The "WK16 AT DEN" graphic reads "White White Red" and shows the **red helmet, white jersey, white pants and red socks**. It is the red helmet and all-white set the team announced on August 25. Kickoff is Friday, December 25, at 4:30 p.m. ET on Netflix.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2135418941203771836"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"Christmas fits." Buffalo's Week 16 uniform combination at Denver, December 22, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
 
 **Update, December 19: what the Bills wore in Week 15.** Buffalo beat the **Chicago Bears 34-28** at home in **the red helmet, blue jersey and white pants**, as the team posted on December 15 and as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Josh Allen threw four touchdown passes, two to DJ Moore, and Buffalo came back from 14-0 down in the first quarter, according to ESPN's play by play. The win clinched the AFC East, according to ESPN's game recap. The Bills are 12-2. Next up is Week 16 at Denver on Christmas Day, in the red helmet with the white jersey and white pants. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -94,7 +101,7 @@ Home games carry the confirmed jersey. Road games follow the white road set, wit
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Patriots</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Blue Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
   <div style="background: #00338D; color: #ffffff; border: 2px solid #C60C30; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bears</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Red Helmet · Blue</div></div>
-  <div style="background: #ffffff; color: #C60C30; border: 2px solid #C60C30; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #00338D;">at Broncos</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Red Helmet</div></div>
+  <div style="background: #ffffff; color: #C60C30; border: 2px solid #C60C30; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #00338D;">at Broncos</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Red Helmet · White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #C60C30; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jets</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Red Alternate</div></div>
 </div>
@@ -150,7 +157,7 @@ Two road dates are worth circling. Week 16 is Christmas Day at Denver on Netflix
 
 ## The Red Helmet Is Confirmed: Christmas Day at Denver (Week 16)
 
-Buffalo made it official on August 25: the red helmet comes back for the Christmas Day road game at Denver, worn with the white jersey and white pants, at 4:30 p.m. Eastern on Netflix.
+Buffalo made it official on August 25: the red helmet comes back for the Christmas Day road game at Denver, worn with the white jersey and white pants, at 4:30 p.m. Eastern on Netflix. The team confirmed the full combination again in game week, on December 22, with red socks.
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2092243238748852239"></a></blockquote>
@@ -158,7 +165,7 @@ Buffalo made it official on August 25: the red helmet comes back for the Christm
 
 We had this game flagged as the likely landing spot before it was announced, for the reason the team just confirmed: the red shell is a holiday-game asset now rather than a full-time helmet, and Christmas on Netflix is the largest audience Buffalo will have all season.
 
-The combination is the part worth getting excited about. White jersey, white pants, red helmet is the cleanest way this franchise can dress. The all-white body gives the shell nothing to compete with, so the red reads as the only real color on the field, and it is a straight line back to the 1984 to 2011 helmet that a generation of Bills fans grew up on. It is also the second straight season Buffalo has reached for it after last year's Highmark Stadium farewell against the Jets, which is starting to look less like a one-off and more like a tradition the team is deliberately building.
+The combination is the part worth getting excited about. White jersey, white pants, red helmet is the cleanest way this franchise can dress. The white jersey and pants give the shell nothing to compete with, the red socks match it, and it is a straight line back to the 1984 to 2011 helmet that a generation of Bills fans grew up on. It is also the second straight season Buffalo has reached for it after last year's Highmark Stadium farewell against the Jets, which is starting to look less like a one-off and more like a tradition the team is deliberately building.
 
 <div style="margin: 2em auto; max-width: 520px; padding: 2em; background: linear-gradient(135deg, #C60C30, #00338D); border-radius: 16px; text-align: center; position: relative; overflow: hidden;">
     <div style="position: relative; z-index: 1;">
@@ -190,7 +197,7 @@ How does every one of these jerseys stack up? See our [Bills jerseys 2026 rankin
 
 **What jersey are the Bills wearing today?**
 
-Week 14 at Green Bay on Sunday Night Football, December 13, worn: the white helmet, white jersey and white pants, as the team posted on December 9 and as ESPN's game photos show. The Packers wore the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 against the Bears at home on Saturday, December 19, worn: the red helmet, blue jersey and white pants, which the team posted on December 15 in place of the scheduled Nickel City set, as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 at Denver on Friday, December 25, Christmas Day, in the red helmet with the white jersey and white pants. This answer updates every week. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray got Week 3, the red helmet with the blue jersey and white pants is Week 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
+Week 14 at Green Bay on Sunday Night Football, December 13, worn: the white helmet, white jersey and white pants, as the team posted on December 9 and as ESPN's game photos show. The Packers wore the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 against the Bears at home on Saturday, December 19, worn: the red helmet, blue jersey and white pants, which the team posted on December 15 in place of the scheduled Nickel City set, as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 at Denver on Friday, December 25, Christmas Day, in the red helmet with the white jersey, white pants and red socks, as the team posted on December 22. This answer updates every week. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray got Week 3, the red helmet with the blue jersey and white pants is Week 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
 
 **What color are the Bills end zones for the home opener?**
 
@@ -198,7 +205,7 @@ Red. Bills Mafia voted for red end zones in an official poll posted by team COO 
 
 **What jerseys are the Bills wearing this week?**
 
-Week 14 at Green Bay on Sunday Night Football, December 13, worn: the white helmet, white jersey and white pants, as the team posted on December 9 and as ESPN's game photos show. The Packers wore the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 against the Bears at home on Saturday, December 19, worn: the red helmet, blue jersey and white pants, which the team posted on December 15 in place of the scheduled Nickel City set, as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 at Denver on Friday, December 25, Christmas Day, in the red helmet with the white jersey and white pants. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray got Week 3, the red helmet with the blue jersey and white pants is Week 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
+Week 14 at Green Bay on Sunday Night Football, December 13, worn: the white helmet, white jersey and white pants, as the team posted on December 9 and as ESPN's game photos show. The Packers wore the 1923 Classic throwback, the brown leather-look helmet, navy jersey and tan pants. Final: Bills 40, Packers 37. We grade the matchup a C+. Week 15 against the Bears at home on Saturday, December 19, worn: the red helmet, blue jersey and white pants, which the team posted on December 15 in place of the scheduled Nickel City set, as ESPN's game photos show. The Bears wore the navy helmet, white jersey and navy pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 at Denver on Friday, December 25, Christmas Day, in the red helmet with the white jersey, white pants and red socks, as the team posted on December 22. For the rest of the season: Buffalo has the most crowded home calendar in the league, so the week matters more here than the venue. The blue primary has four confirmed home dates (Weeks 2, 4, 8 and 12), Nickel City gray got Week 3, the red helmet with the blue jersey and white pants is Week 15, Cold Front is Week 11 against Miami, and the red alternate closes the season in Week 18. Road games are the white set.
 
 **What uniform did the Bills wear last week?**
 
@@ -206,7 +213,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Bills wearing next week?**
 
-The red helmet with the white jersey and white pants at Denver in Week 16 on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix, which the team confirmed on August 25. In Week 15 against the Bears on Saturday, December 19, Buffalo wore the red helmet, blue jersey and white pants it posted on December 15, in place of the gray Nickel City set on the original home schedule, and won 34-28. For home games, check the grid above, because Buffalo confirmed its home schedule and it rotates four different looks.
+The red helmet with the white jersey, white pants and red socks at Denver in Week 16 on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix. The team announced it on August 25 and posted the full combination on December 22. In Week 15 against the Bears on Saturday, December 19, Buffalo wore the red helmet, blue jersey and white pants it posted on December 15, in place of the gray Nickel City set on the original home schedule, and won 34-28. For home games, check the grid above, because Buffalo confirmed its home schedule and it rotates four different looks.
 
 **What jerseys do the Bills have in 2026?**
 
@@ -234,7 +241,7 @@ Five jerseys: the blue primary, the white road set, the gray Nickel City alterna
 
 **Will the Bills wear the red helmet in 2026?**
 
-Yes, twice. On December 15 the Bills moved the Week 15 home game against the Bears on Saturday, December 19, to the red helmet with the blue home jersey and white pants, in place of Nickel City, and wore it in a 34-28 win, confirmed from ESPN's game photos. And Buffalo confirmed on August 25 that the red helmet returns for the Christmas Day road game at Denver in Week 16, worn with the white jersey and white pants, kicking off at 4:30 p.m. Eastern on Netflix. Both are separate from the red alternate jersey, which the Bills wear at home in Week 18 against the Jets.
+Yes, twice. On December 15 the Bills moved the Week 15 home game against the Bears on Saturday, December 19, to the red helmet with the blue home jersey and white pants, in place of Nickel City, and wore it in a 34-28 win, confirmed from ESPN's game photos. And Buffalo confirmed on August 25 that the red helmet returns for the Christmas Day road game at Denver in Week 16, worn with the white jersey and white pants, kicking off at 4:30 p.m. Eastern on Netflix. The team's December 22 post shows red socks with it. Both are separate from the red alternate jersey, which the Bills wear at home in Week 18 against the Jets.
 
 **Is the full Bills 2026 uniform schedule official?**
 

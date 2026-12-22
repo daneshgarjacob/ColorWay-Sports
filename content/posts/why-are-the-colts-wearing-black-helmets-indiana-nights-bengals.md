@@ -3,6 +3,7 @@ title: "Why Are The Colts Wearing Black Helmets? The Indiana Nights Uniform, Exp
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
+updatedDate: "2026-12-22"
 excerpt: "Why are the Colts wearing black helmets against the Bengals? It is Indiana Nights, the Colts' alternate uniform inspired by the blue and black of the Indiana night sky: a black helmet, a heathered blue jersey with black trim and a C logo with the shape of Indiana inside it. Here is what every detail means."
 gradient: "linear-gradient(135deg, #0b0f14 0%, #002C5F 55%, #A2AAAD 130%)"
 cardStyle: words
@@ -42,6 +43,10 @@ The Bengals game is the last of the Colts' three alternate games this season and
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2003107235636093240"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Indiana Nights, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
+
+## What Are The Bengals Wearing?
+
+The **striped orange helmet, white jersey and orange pants with black stripes**, with white socks. The Bengals **confirmed** it on December 21 in their ["Week 16 Uni Combo"](https://x.com/Bengals/status/2135036916781187457) post, captioned "Combo @ the Colts."
 
 Every Colts game and uniform is on our [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026), and Cincinnati's side is on the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
 

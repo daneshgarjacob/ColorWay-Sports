@@ -35,7 +35,7 @@ teams: []
 |---|---|---|---|
 | Thu 12/24, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Eagles](/stories/eagles-uniform-schedule-2026) | White (schedule) | Kelly Green (confirmed) |
 | Fri 12/25, 1:00 p.m. | [Packers](/stories/packers-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White (schedule) | Rivalries (confirmed) |
-| Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet (confirmed) | Midnight Navy (confirmed) |
+| Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet, White (confirmed) | Midnight Navy (confirmed) |
 | Fri 12/25, 8:15 p.m. | [Rams](/stories/rams-uniform-schedule-2026) at [Seahawks](/stories/seahawks-uniform-schedule-2026) | Midnight Mode (confirmed) | Rivalries (confirmed) |
 | Sat 12/26, 4:30 p.m. | [Bengals](/stories/bengals-uniform-schedule-2026) at [Colts](/stories/colts-uniform-schedule-2026) | White, orange pants (confirmed) | Indiana Nights (confirmed) |
 | Sat 12/26, 8:00 p.m. | [Commanders](/stories/commanders-uniform-schedule-2026) at [Vikings](/stories/vikings-uniform-schedule-2026) | Burgundy (confirmed) | Winter Warrior (confirmed) |
@@ -65,7 +65,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Arizona Cardinals](/stories/arizona-cardinals-uniform-schedule-2026) | Cardinal Red (5 of 9) | 3 (all played) | Wk 16, Sun 12/27 at Saints: Cardinal Red (confirmed) |
 | [Atlanta Falcons](/stories/falcons-uniform-schedule-2026) | Red (7 of 9) | 2 (all played) | Wk 16, Sun 12/27 vs Buccaneers: Red (confirmed) |
 | [Baltimore Ravens](/stories/ravens-uniform-schedule-2026) | Purple (4 of 8) | 4 (1 left) | Wk 16, Sun 12/27 vs Browns: Purple (schedule) |
-| [Buffalo Bills](/stories/bills-uniform-schedule-2026) | Blue (4 of 8) | 5 (2 left) | Wk 16, Fri 12/25 at Broncos: Red Helmet (confirmed) |
+| [Buffalo Bills](/stories/bills-uniform-schedule-2026) | Blue (4 of 8) | 5 (2 left) | Wk 16, Fri 12/25 at Broncos: Red Helmet, White (confirmed) |
 | [Carolina Panthers](/stories/panthers-uniform-schedule-2026) | Black (6 of 9) | 3 (all played) | Wk 16, Sun 12/27 at Steelers: White (confirmed) |
 | [Chicago Bears](/stories/bears-uniform-schedule-2026) | Navy (7 of 9) | 2 (1 left) | Wk 16, Fri 12/25 vs Packers: Rivalries (confirmed) |
 | [Cincinnati Bengals](/stories/bengals-uniform-schedule-2026) | Black (4 of 8) | 4 (all played) | Wk 16, Sat 12/26 at Colts: White, orange pants (confirmed) |

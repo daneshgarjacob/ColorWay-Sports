@@ -2,7 +2,7 @@
 title: "Bears Jerseys 2026: Every Chicago Bears Uniform Ranked, Worst To Best"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-22"
 author: "colorway-sports-staff"
 excerpt: "Chicago Bears jerseys 2026, ranked and graded: the navy home, the white road and the Christmas Day Rivalries set, with every date each one is worn."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
@@ -112,7 +112,7 @@ Yes, one. The "Return of the Monsters" Rivalries uniform was revealed on August 
 
 **When do the Bears wear their Rivalries uniform?**
 
-Once in 2026, in Week 16 on Friday, December 25, at noon Central against the Green Bay Packers at Soldier Field, streaming on Netflix. It stays in the rotation for three seasons.
+Once in 2026, in Week 16 on Friday, December 25, at noon Central against the Green Bay Packers at Soldier Field, streaming on Netflix. The Bears confirmed it in a game-week post on December 22. It stays in the rotation for three seasons.
 
 **When do the Bears wear their orange jersey in 2026?**
 

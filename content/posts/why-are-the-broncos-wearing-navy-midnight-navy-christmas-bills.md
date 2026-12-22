@@ -3,6 +3,7 @@ title: "Why Are The Broncos Wearing Navy? The Midnight Navy Alternate, A Nod To 
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
+updatedDate: "2026-12-22"
 excerpt: "Why are the Broncos wearing navy on Christmas? It is Denver's Midnight Navy alternate from the Mile High Collection, and navy was the Broncos' main jersey color from 1997 through 2011, the John Elway Super Bowl years. Here is what the uniform is, what the details mean and Denver's record in it."
 gradient: "linear-gradient(135deg, #0C2340 0%, #1a2f52 55%, #FB4F14 130%)"
 cardStyle: words
@@ -55,7 +56,7 @@ Christmas is the second and last Midnight Navy game of 2026. Denver comes in 11-
 
 ## What Are The Bills Wearing?
 
-The red helmet, with the white jersey and white pants, as [the Bills announced on August 25](https://www.buffalobills.com/news/bills-bring-back-red-helmets-for-christmas-day-showdown-vs-broncos). The full story is in [why are the Bills wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos), and Buffalo's season is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
+The red helmet, with the white jersey and white pants, as [the Bills announced on August 25](https://www.buffalobills.com/news/bills-bring-back-red-helmets-for-christmas-day-showdown-vs-broncos). The team confirmed the full combination [on December 22](https://x.com/BuffaloBills/status/2135418941203771836), with red socks. The full story is in [why are the Bills wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos), and Buffalo's season is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
 
 All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026), the full season is in the [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026), and our ranking of every Denver uniform is in [Broncos jerseys 2026, ranked](/stories/broncos-jerseys-2026-ranked).
 

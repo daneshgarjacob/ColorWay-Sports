@@ -3,7 +3,7 @@ title: "Bills Drop Nickel City For Red Helmets, Blue Jerseys And White Pants Aga
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-15"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-22"
 excerpt: "The Bills changed their Week 15 uniform: against the Bears on Saturday, December 19, Buffalo wears the red helmet with the blue home jersey and white pants instead of the gray Nickel City set it had scheduled. The team posted it on December 15. Here is what changed, the history of the red helmet and the Bills' record by uniform this season."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 coverImage: "/images/posts/bills-red-helmets-bears-week-15-2026/cover.jpg"
@@ -90,7 +90,7 @@ Once: Week 3 against the Chargers on September 27, a 24-16 win.
 
 **Are the Bills wearing red helmets on Christmas?**
 
-Yes, as announced on August 25: the red helmet with the white jersey and white pants at Denver on Christmas Day. The team has not announced a change to that game.
+Yes, as announced on August 25: the red helmet with the white jersey and white pants at Denver on Christmas Day. The team confirmed it again on December 22, with red socks.
 
 **When did the Bills wear red helmets?**
 
