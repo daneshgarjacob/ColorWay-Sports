@@ -37,7 +37,7 @@ The Bengals do something almost nobody in the NFL does: they wear white at home,
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #FB4F14;">Bengals Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 15 at Panthers, Sun., Dec. 20):</strong> Worn: striped orange helmet, white jersey, white pants, as the team posted on December 15 and as ESPN's game photos show. Final: Panthers 45, Bengals 20. <strong>Next:</strong> Week 16 at Colts, Sat., Dec. 26, 4:30 p.m. ET, NFL Network. Confirmed by the team on December 21: striped orange helmet, white jersey, orange pants.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 15 at Panthers, Sun., Dec. 20):</strong> Worn: striped orange helmet, white jersey, white pants, as the team posted on December 15 and as ESPN's game photos show. Final: Panthers 45, Bengals 20. We grade the matchup a B. <strong>Next:</strong> Week 16 at Colts, Sat., Dec. 26, 4:30 p.m. ET, NFL Network. Confirmed by the team on December 21: striped orange helmet, white jersey, orange pants.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Previous Game (Week 14 vs. Chiefs, Dec. 13):</strong> Striped orange helmet, orange jersey, black pants. Won 30-20. The Chiefs wore the red helmet, white jersey and red pants.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-4, Orange 3-0, Black 2-1. Full breakdown below.</p>
 </div>

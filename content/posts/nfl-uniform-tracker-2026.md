@@ -49,7 +49,7 @@ Week 15 ran from Thursday, December 17 to Monday, December 21, with no byes. It 
 
 ### New England Patriots at Kansas City Chiefs
 
-What the Patriots and Chiefs wore, helmet to pants, confirmed from ESPN's game photos at Arrowhead Stadium on Monday Night Football. Kansas City wore the red helmet, red jersey and white pants, not the red pants it sometimes saves for prime time. New England wore the silver helmet, white jersey and navy pants, the look the team posted on December 18. The Patriots won 23-20, the first loss of the season for the Chiefs in red over white, which is now 6-1.
+What the Patriots and Chiefs wore, helmet to pants, confirmed from ESPN's game photos at Arrowhead Stadium on Monday Night Football. Kansas City wore the red helmet, red jersey and white pants, not the red pants it sometimes saves for prime time. New England wore the silver helmet, white jersey and navy pants, the look the team posted on December 18. The Patriots won 23-20, the first loss of the season for the Chiefs in red over white, which is now 6-1. We grade the matchup a B.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -57,7 +57,7 @@ What the Patriots and Chiefs wore, helmet to pants, confirmed from ESPN's game p
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Monday Night Football</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -77,7 +77,7 @@ What the Patriots and Chiefs wore, helmet to pants, confirmed from ESPN's game p
 
 ### Miami Dolphins at Green Bay Packers
 
-What the Dolphins and Packers wore, helmet to pants, confirmed from ESPN's game photos at Lambeau Field. Green Bay wore the gold helmet, green jersey and gold pants, the "Back in Green & Gold" look the team posted on December 17. Miami wore the white helmet, white jersey and aqua pants from its "Week 15 Uni" video. The Packers won 28-7.
+What the Dolphins and Packers wore, helmet to pants, confirmed from ESPN's game photos at Lambeau Field. Green Bay wore the gold helmet, green jersey and gold pants, the "Back in Green & Gold" look the team posted on December 17. Miami wore the white helmet, white jersey and aqua pants from its "Week 15 Uni" video. The Packers won 28-7. We grade the matchup a B+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -85,7 +85,7 @@ What the Dolphins and Packers wore, helmet to pants, confirmed from ESPN's game 
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -103,7 +103,7 @@ What the Dolphins and Packers wore, helmet to pants, confirmed from ESPN's game 
 
 ### Indianapolis Colts at Tennessee Titans
 
-What the Colts and Titans wore, helmet to pants, confirmed from ESPN's game photos in Nashville. Tennessee wore the white helmet, Titans Blue jersey and white pants. Indianapolis wore the white helmet, white jersey and white pants. The Titans won 20-14.
+What the Colts and Titans wore, helmet to pants, confirmed from ESPN's game photos in Nashville. Tennessee wore the white helmet, Titans Blue jersey and white pants. Indianapolis wore the white helmet, white jersey and white pants. The Titans won 20-14. We grade the matchup a B-.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -111,7 +111,7 @@ What the Colts and Titans wore, helmet to pants, confirmed from ESPN's game phot
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B-" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B-</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -129,7 +129,7 @@ What the Colts and Titans wore, helmet to pants, confirmed from ESPN's game phot
 
 ### Cleveland Browns at New York Giants
 
-What the Browns and Giants wore, helmet to pants, confirmed from ESPN's game photos at MetLife Stadium. The Giants wore the blue helmet, royal blue jersey and white pants, the home jersey on the schedule the team published on September 2. Cleveland wore the orange helmet, white jersey and brown pants. New York won 21-13.
+What the Browns and Giants wore, helmet to pants, confirmed from ESPN's game photos at MetLife Stadium. The Giants wore the blue helmet, royal blue jersey and white pants, the home jersey on the schedule the team published on September 2. Cleveland wore the orange helmet, white jersey and brown pants. New York won 21-13. We grade the matchup a B.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -137,7 +137,7 @@ What the Browns and Giants wore, helmet to pants, confirmed from ESPN's game pho
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -155,7 +155,7 @@ What the Browns and Giants wore, helmet to pants, confirmed from ESPN's game pho
 
 ### Baltimore Ravens at Pittsburgh Steelers
 
-What the Ravens and Steelers wore, helmet to pants, confirmed from ESPN's game photos in Pittsburgh. The Steelers wore the black helmet, black jersey and gold pants. Baltimore wore the black helmet, white jersey and purple pants, matching its gameday graphic. The game ended in a 13-13 tie after overtime.
+What the Ravens and Steelers wore, helmet to pants, confirmed from ESPN's game photos in Pittsburgh. The Steelers wore the black helmet, black jersey and gold pants. Baltimore wore the black helmet, white jersey and purple pants, matching its gameday graphic. The game ended in a 13-13 tie after overtime. We grade the matchup a B+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -163,7 +163,7 @@ What the Ravens and Steelers wore, helmet to pants, confirmed from ESPN's game p
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -181,7 +181,7 @@ What the Ravens and Steelers wore, helmet to pants, confirmed from ESPN's game p
 
 ### New Orleans Saints at Tampa Bay Buccaneers
 
-What the Saints and Buccaneers wore, helmet to pants, confirmed from ESPN's game photos in Tampa. The Buccaneers wore the all-pewter set they announced in August, the pewter helmet, pewter jersey with the red wordmark and pewter pants. New Orleans wore the gold helmet, white jersey and gold pants it posted on December 17. The Saints won 32-20, so Tampa Bay is 0-1 in all pewter.
+What the Saints and Buccaneers wore, helmet to pants, confirmed from ESPN's game photos in Tampa. The Buccaneers wore the all-pewter set they announced in August, the pewter helmet, pewter jersey with the red wordmark and pewter pants. New Orleans wore the gold helmet, white jersey and gold pants it posted on December 17. The Saints won 32-20, so Tampa Bay is 0-1 in all pewter. We grade the matchup a C+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -189,7 +189,7 @@ What the Saints and Buccaneers wore, helmet to pants, confirmed from ESPN's game
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -207,7 +207,7 @@ What the Saints and Buccaneers wore, helmet to pants, confirmed from ESPN's game
 
 ### Atlanta Falcons at Washington Commanders
 
-What the Falcons and Commanders wore, helmet to pants, confirmed from ESPN's game photos in Washington. The Commanders wore the black Hail Raiser, as the team posted on December 18: the black helmet with the gold W, black jersey with burgundy numbers outlined in gold, and black pants. Atlanta wore the black helmet, white jersey and black pants. The Falcons won 22-21, so the Hail Raiser is 1-1.
+What the Falcons and Commanders wore, helmet to pants, confirmed from ESPN's game photos in Washington. The Commanders wore the black Hail Raiser, as the team posted on December 18: the black helmet with the gold W, black jersey with burgundy numbers outlined in gold, and black pants. Atlanta wore the black helmet, white jersey and black pants. The Falcons won 22-21, so the Hail Raiser is 1-1. We grade the matchup a C.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -215,7 +215,7 @@ What the Falcons and Commanders wore, helmet to pants, confirmed from ESPN's gam
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -233,7 +233,7 @@ What the Falcons and Commanders wore, helmet to pants, confirmed from ESPN's gam
 
 ### Cincinnati Bengals at Carolina Panthers
 
-What the Bengals and Panthers wore, helmet to pants, confirmed from ESPN's game photos in Charlotte. The Panthers wore the silver helmet, black jersey and silver pants they posted on December 18, on a field with the team's new blue end zones. Cincinnati wore the striped orange helmet, white jersey and white pants from its December 15 post. Carolina won 45-20.
+What the Bengals and Panthers wore, helmet to pants, confirmed from ESPN's game photos in Charlotte. The Panthers wore the silver helmet, black jersey and silver pants they posted on December 18, on a field with the team's new blue end zones. Cincinnati wore the striped orange helmet, white jersey and white pants from its December 15 post. Carolina won 45-20. We grade the matchup a B.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -241,7 +241,7 @@ What the Bengals and Panthers wore, helmet to pants, confirmed from ESPN's game 
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -259,7 +259,7 @@ What the Bengals and Panthers wore, helmet to pants, confirmed from ESPN's game 
 
 ### Jacksonville Jaguars at Houston Texans
 
-What the Jaguars and Texans wore, helmet to pants, confirmed from ESPN's game photos in Houston. The Texans wore the navy helmet, Deep Steel Blue jersey and white pants. Jacksonville wore the black helmet, white jersey and black pants. The Jaguars won 16-10.
+What the Jaguars and Texans wore, helmet to pants, confirmed from ESPN's game photos in Houston. The Texans wore the navy helmet, Deep Steel Blue jersey and white pants. Jacksonville wore the black helmet, white jersey and black pants. The Jaguars won 16-10. We grade the matchup a C+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -267,7 +267,7 @@ What the Jaguars and Texans wore, helmet to pants, confirmed from ESPN's game ph
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">1:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -285,7 +285,7 @@ What the Jaguars and Texans wore, helmet to pants, confirmed from ESPN's game ph
 
 ### New York Jets at Arizona Cardinals
 
-What the Jets and Cardinals wore, helmet to pants, confirmed from ESPN's game photos in Arizona. The Cardinals wore white at home, the white helmet, white jersey and white pants they posted on December 18, their one white home date of the season. That put the Jets in color on the road, the green helmet, Gotham Green jersey and green pants. New York won 35-14.
+What the Jets and Cardinals wore, helmet to pants, confirmed from ESPN's game photos in Arizona. The Cardinals wore white at home, the white helmet, white jersey and white pants they posted on December 18, their one white home date of the season. That put the Jets in color on the road, the green helmet, Gotham Green jersey and green pants. New York won 35-14. We grade the matchup a C+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -293,7 +293,7 @@ What the Jets and Cardinals wore, helmet to pants, confirmed from ESPN's game ph
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">4:05 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -311,7 +311,7 @@ What the Jets and Cardinals wore, helmet to pants, confirmed from ESPN's game ph
 
 ### Denver Broncos at Las Vegas Raiders
 
-What the Broncos and Raiders wore, helmet to pants, confirmed from ESPN's game photos in Las Vegas. Denver wore the navy helmet, Summit White jersey and white pants, the "All Summit White" look the team posted on December 19. The Raiders wore the silver helmet, black jersey and silver pants. The Broncos won 31-30.
+What the Broncos and Raiders wore, helmet to pants, confirmed from ESPN's game photos in Las Vegas. Denver wore the navy helmet, Summit White jersey and white pants, the "All Summit White" look the team posted on December 19. The Raiders wore the silver helmet, black jersey and silver pants. The Broncos won 31-30. We grade the matchup a B.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -319,7 +319,7 @@ What the Broncos and Raiders wore, helmet to pants, confirmed from ESPN's game p
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">4:25 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -337,7 +337,7 @@ What the Broncos and Raiders wore, helmet to pants, confirmed from ESPN's game p
 
 ### Dallas Cowboys at Los Angeles Rams
 
-What the Cowboys and Rams wore, helmet to pants, confirmed from ESPN's game photos at SoFi Stadium. The Rams chose white at home, the royal helmet, white jersey and white pants they posted on December 17, which put Dallas in navy. The Cowboys wore the navy jersey and white pants with the white helmet, not the silver helmet we had listed. Los Angeles won 30-23.
+What the Cowboys and Rams wore, helmet to pants, confirmed from ESPN's game photos at SoFi Stadium. The Rams chose white at home, the royal helmet, white jersey and white pants they posted on December 17, which put Dallas in navy. The Cowboys wore the navy jersey and white pants with the white helmet, not the silver helmet we had listed. Los Angeles won 30-23. We grade the matchup a B+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -345,7 +345,7 @@ What the Cowboys and Rams wore, helmet to pants, confirmed from ESPN's game phot
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">4:25 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -363,7 +363,7 @@ What the Cowboys and Rams wore, helmet to pants, confirmed from ESPN's game phot
 
 ### Detroit Lions at Minnesota Vikings
 
-What the Lions and Vikings wore, helmet to pants, confirmed from ESPN's game photos at U.S. Bank Stadium on Sunday Night Football. Minnesota wore its new Rivalries uniform for the first time: the matte purple helmet with a gold facemask, deep purple jersey with ivory and gold numbers, and purple pants. Detroit wore the silver helmet, white jersey and silver pants, the pants the team announced on December 19. The Lions won 27-24, and the Rivalries uniform finishes its one scheduled game 0-1.
+What the Lions and Vikings wore, helmet to pants, confirmed from ESPN's game photos at U.S. Bank Stadium on Sunday Night Football. Minnesota wore its new Rivalries uniform for the first time: the matte purple helmet with a gold facemask, deep purple jersey with ivory and gold numbers, and purple pants. Detroit wore the silver helmet, white jersey and silver pants, the pants the team announced on December 19. The Lions won 27-24, and the Rivalries uniform finishes its one scheduled game 0-1. We grade the matchup a C+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -371,7 +371,7 @@ What the Lions and Vikings wore, helmet to pants, confirmed from ESPN's game pho
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Sunday Night Football</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -391,7 +391,7 @@ What the Lions and Vikings wore, helmet to pants, confirmed from ESPN's game pho
 
 ### Seattle Seahawks at Philadelphia Eagles
 
-What the Seahawks and Eagles wore, helmet to pants, confirmed from ESPN's game photos in Philadelphia. The Eagles wore the all-black set, the black helmet, black jersey and black pants, on the one date the team gave it this season. Seattle wore the navy helmet, white jersey and navy pants from its December 16 post. The Seahawks won 25-17.
+What the Seahawks and Eagles wore, helmet to pants, confirmed from ESPN's game photos in Philadelphia. The Eagles wore the all-black set, the black helmet, black jersey and black pants, on the one date the team gave it this season. Seattle wore the navy helmet, white jersey and navy pants from its December 16 post. The Seahawks won 25-17. We grade the matchup a B-.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -399,7 +399,7 @@ What the Seahawks and Eagles wore, helmet to pants, confirmed from ESPN's game p
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Saturday, 5:00 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B-" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B-</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -417,7 +417,7 @@ What the Seahawks and Eagles wore, helmet to pants, confirmed from ESPN's game p
 
 ### Chicago Bears at Buffalo Bills
 
-What the Bears and Bills wore, helmet to pants, confirmed from ESPN's game photos at Highmark Stadium on Saturday night. Buffalo wore the red helmet with the royal blue jersey and white pants, as the team posted on December 15, in place of the gray Nickel City set it had scheduled. Chicago wore the navy helmet, white jersey and navy pants. The Bills won 34-28.
+What the Bears and Bills wore, helmet to pants, confirmed from ESPN's game photos at Highmark Stadium on Saturday night. Buffalo wore the red helmet with the royal blue jersey and white pants, as the team posted on December 15, in place of the gray Nickel City set it had scheduled. Chicago wore the navy helmet, white jersey and navy pants. The Bills won 34-28. We grade the matchup a B+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -425,7 +425,7 @@ What the Bears and Bills wore, helmet to pants, confirmed from ESPN's game photo
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Saturday, 8:20 ET</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -445,7 +445,7 @@ What the Bears and Bills wore, helmet to pants, confirmed from ESPN's game photo
 
 ### San Francisco 49ers at Los Angeles Chargers
 
-What the 49ers and Chargers wore, helmet to pants, confirmed from ESPN's game photos at SoFi Stadium on Thursday Night Football. San Francisco wore the white 1994 throwback, its one date on the team's 2026 uniform schedule: the gold helmet, white jersey with red numbers in a black drop shadow, and white pants with a red and black stripe. The Chargers wore the white helmet, powder blue jersey and gold pants they confirmed on December 16. The 49ers won 31-21.
+What the 49ers and Chargers wore, helmet to pants, confirmed from ESPN's game photos at SoFi Stadium on Thursday Night Football. San Francisco wore the white 1994 throwback, its one date on the team's 2026 uniform schedule: the gold helmet, white jersey with red numbers in a black drop shadow, and white pants with a red and black stripe. The Chargers wore the white helmet, powder blue jersey and gold pants they confirmed on December 16. The 49ers won 31-21. We grade the matchup a B.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -453,7 +453,7 @@ What the 49ers and Chargers wore, helmet to pants, confirmed from ESPN's game ph
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 15</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Thursday Night Football</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">

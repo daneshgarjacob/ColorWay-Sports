@@ -205,7 +205,7 @@ Houston is 5-9, with four wins in white and one in navy. The Rivalries uniform d
 
 **What are the Texans wearing today?**
 
-Week 14 at Washington, December 13, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Commanders wore the burgundy helmet, burgundy jersey and burgundy pants. Final: Commanders 22, Texans 19 (OT). We grade the matchup a C-. Week 15 against Jacksonville at home, Sunday, December 20, worn: the navy helmet, Deep Steel Blue jersey and white pants, as ESPN's game photos show. The Jaguars wore the black helmet, white jersey and black pants. Final: Jaguars 16, Texans 10. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video. This answer updates every week.
+Week 14 at Washington, December 13, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Commanders wore the burgundy helmet, burgundy jersey and burgundy pants. Final: Commanders 22, Texans 19 (OT). We grade the matchup a C-. Week 15 against Jacksonville at home, Sunday, December 20, worn: the navy helmet, Deep Steel Blue jersey and white pants, as ESPN's game photos show. The Jaguars wore the black helmet, white jersey and black pants. Final: Jaguars 16, Texans 10. We grade the matchup a C+. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video. This answer updates every week.
 
 **What color jersey are the Texans wearing this week?**
 
