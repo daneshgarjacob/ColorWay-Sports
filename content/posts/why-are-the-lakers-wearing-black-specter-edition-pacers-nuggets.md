@@ -6,7 +6,9 @@ date: "2026-12-21"
 updatedDate: "2026-12-22"
 excerpt: "Why are the Lakers wearing black? It is the Specter Edition, a jersey Nike made only for eight of the NBA's oldest franchises. It is black with purple light streaks and gold trim, and the Lakers wear it at home against the Pacers on December 21 and the Nuggets on December 23. They are 2-0 in it after beating the Pacers 109-108."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1250 55%, #552583 100%)"
-cardStyle: words
+coverImage: "/images/posts/why-are-the-lakers-wearing-black-specter-edition-pacers-nuggets/cover.jpg"
+coverImagePosition: "40% 35%"
+coverImageFit: "cover"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/nba.png"
 logoSrc2: "/logos/teams/nba-los-angeles-lakers.png"
@@ -56,6 +58,14 @@ The Lakers' reveal post named December 14 as the debut. The other two dates are 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2132709972391940471"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Specter on the court on December 14, via <a href="https://x.com/Lakers" target="_blank" rel="noopener">@Lakers</a></p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:1.5em 0 0.5em;">
+<img src="/images/posts/why-are-the-lakers-wearing-black-specter-edition-pacers-nuggets/luka-front.jpg" alt="Luka Doncic in the front of the Lakers black Specter Edition jersey, number 77 in black with a gold outline over purple light streaks, at Crypto.com Arena on December 21, 2026" style="width: 100%; border-radius: 10px;" loading="lazy" decoding="async" />
+<img src="/images/posts/why-are-the-lakers-wearing-black-specter-edition-pacers-nuggets/luka-back.jpg" alt="The back of Luka Doncic's Lakers black Specter Edition jersey, number 77 outlined in gold with DONCIC in gold below it, at Crypto.com Arena on December 21, 2026" style="width: 100%; border-radius: 10px;" loading="lazy" decoding="async" />
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Luka Doncic in the Specter against the Pacers on December 21, front and back. Photos: ColorWay Sports</p>
+
+We were at Crypto.com Arena on Monday, and these are our own photos from the stands. The back is plain black, with the number outlined in gold and the player's name in gold below it. The purple streaks only come back at the bottom of the jersey and on the shorts.
 
 The Lakers came into Monday's game 22-6 on a four-game winning streak and beat the 12-16 Pacers by a point, according to ESPN. The Lakers' record in every jersey they wear is in [the Lakers' record in every jersey](/stories/lakers-record-in-every-jersey-2026-27).
 
