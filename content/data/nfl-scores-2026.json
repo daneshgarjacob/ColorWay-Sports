@@ -2318,6 +2318,184 @@
     "awayScore": 40,
     "final": true
    }
+  ],
+  "15": [
+   {
+    "id": "401873124",
+    "week": 15,
+    "date": "2026-12-17",
+    "kickoff": "2026-12-18T01:15Z",
+    "home": "Los Angeles Chargers",
+    "away": "San Francisco 49ers",
+    "homeScore": 21,
+    "awayScore": 31,
+    "final": true
+   },
+   {
+    "id": "401873125",
+    "week": 15,
+    "date": "2026-12-19",
+    "kickoff": "2026-12-19T22:00Z",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "homeScore": 17,
+    "awayScore": 25,
+    "final": true
+   },
+   {
+    "id": "401873126",
+    "week": 15,
+    "date": "2026-12-19",
+    "kickoff": "2026-12-20T01:20Z",
+    "home": "Buffalo Bills",
+    "away": "Chicago Bears",
+    "homeScore": 34,
+    "awayScore": 28,
+    "final": true
+   },
+   {
+    "id": "401873133",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Green Bay Packers",
+    "away": "Miami Dolphins",
+    "homeScore": 28,
+    "awayScore": 7,
+    "final": true
+   },
+   {
+    "id": "401873131",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Tennessee Titans",
+    "away": "Indianapolis Colts",
+    "homeScore": 20,
+    "awayScore": 14,
+    "final": true
+   },
+   {
+    "id": "401873130",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "New York Giants",
+    "away": "Cleveland Browns",
+    "homeScore": 21,
+    "awayScore": 13,
+    "final": true
+   },
+   {
+    "id": "401873128",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "homeScore": 13,
+    "awayScore": 13,
+    "final": true
+   },
+   {
+    "id": "401873134",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Tampa Bay Buccaneers",
+    "away": "New Orleans Saints",
+    "homeScore": 20,
+    "awayScore": 32,
+    "final": true
+   },
+   {
+    "id": "401873127",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Washington Commanders",
+    "away": "Atlanta Falcons",
+    "homeScore": 21,
+    "awayScore": 22,
+    "final": true
+   },
+   {
+    "id": "401873129",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Carolina Panthers",
+    "away": "Cincinnati Bengals",
+    "homeScore": 45,
+    "awayScore": 20,
+    "final": true
+   },
+   {
+    "id": "401873132",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T18:00Z",
+    "home": "Houston Texans",
+    "away": "Jacksonville Jaguars",
+    "homeScore": 10,
+    "awayScore": 16,
+    "final": true
+   },
+   {
+    "id": "401873135",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:05Z",
+    "home": "Arizona Cardinals",
+    "away": "New York Jets",
+    "homeScore": 14,
+    "awayScore": 35,
+    "final": true
+   },
+   {
+    "id": "401873137",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:25Z",
+    "home": "Las Vegas Raiders",
+    "away": "Denver Broncos",
+    "homeScore": 30,
+    "awayScore": 31,
+    "final": true
+   },
+   {
+    "id": "401873136",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-20T21:25Z",
+    "home": "Los Angeles Rams",
+    "away": "Dallas Cowboys",
+    "homeScore": 30,
+    "awayScore": 23,
+    "final": true
+   },
+   {
+    "id": "401873138",
+    "week": 15,
+    "date": "2026-12-20",
+    "kickoff": "2026-12-21T01:20Z",
+    "home": "Minnesota Vikings",
+    "away": "Detroit Lions",
+    "homeScore": 24,
+    "awayScore": 27,
+    "final": true
+   },
+   {
+    "id": "401873139",
+    "week": 15,
+    "date": "2026-12-21",
+    "kickoff": "2026-12-22T01:15Z",
+    "home": "Kansas City Chiefs",
+    "away": "New England Patriots",
+    "homeScore": 20,
+    "awayScore": 23,
+    "final": true
+   }
   ]
  }
 }

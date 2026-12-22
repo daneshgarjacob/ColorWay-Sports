@@ -100,6 +100,10 @@ const JERSEY_NAMES = {
   "chargers-gold-charger-power": "Charger Power Gold", // worn Week 13 at Tampa Bay
   "dolphins-white-throwback": "White Throwback", // worn Week 14 vs. Chicago (team throwback-week posts, Dec. 9; ESPN game photos)
   "packers-navy-1923-classic": "1923 Classic Throwback", // worn Week 14 vs. Buffalo (Packers "Way back Wednesday" post, Dec. 9; ESPN game photos)
+  "vikings-purple-rivalries": "Rivalries Purple", // Vikings Rivalries uniform, first worn Week 15 vs. Detroit (tracker; ESPN game photos)
+  "49ers-white-throwback": "1994 White Throwback", // worn Week 15 at the Chargers (49ers uniform schedule; ESPN game photos)
+  "eagles-black-alternate": "Black Alternate", // all black, worn Week 15 vs. Seattle
+  "buccaneers-pewter-alternate": "Pewter Alternate", // all pewter, worn Week 15 vs. New Orleans
   "49ers-black-rivalries": "Rivalries Black", // all-black Rivalries uniform, worn Week 14 vs. the Rams (49ers uniform schedule; ESPN game photos)
 };
 // Photos that show the same jersey as another photo: count them as one jersey.
