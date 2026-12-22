@@ -2265,6 +2265,54 @@
     ],
     "shopQuery": "Vegas Golden Knights Hometown Remix jersey",
     "_editorNote": "Added Mon 12/21 morning; NOT yet seen by Jake. Picked over Patriots at Chiefs (Patriots were JOTD 12/10) and the homepage lead is the Cowboys white helmet story, so no team overlap. Sweater night announced by the team on Dec. 20 (x.com/GoldenKnights/status/2134829148791341375, logged in content/news/2026-12-20-golden-knights-hometown-remix-monday-hurricanes.md); 6:30 p.m. start is local Pacific time from that post. Sweater details from golden-knights-hometown-remix-jersey-worst and golden-knights-logo-and-jersey-history. Grade F from golden-knights-logo-and-jersey-history (32nd of 32 in nhl-hometown-remix-jerseys-ranked). Record 0-1 (L 6-3 vs. Canucks, Nov. 15) from content/data/nhl-uniform-records-2026-27.json. 2026 Cup Final result (Carolina in 6) from our Stanley Cup Final tracker story title. Hurricanes white is Expected per hurricanes-uniform-schedule-2026-27 (league default). Image is the existing cover of golden-knights-hometown-remix-jersey-worst (studio reveal photo, player No. 9 not named); credit points to the team's reveal post embedded on our Remix pages, but X blocked fetching the post today, so the image-to-post match was not rechecked. Note: second F grade in a row after the Vikings. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
+  },
+  "2026-12-22": {
+   "team": "Golden State Warriors",
+   "teamShort": "Warriors",
+   "league": "NBA",
+   "season": "2026-27",
+   "edition": "Specter Edition (its third and last scheduled game)",
+   "jerseyName": "Black Specter Edition (Black With Royal Blue Streaks Down One Side, Gold Trim And Gold-Outlined Numbers)",
+   "colorwayGrade": "C",
+   "image": "/images/jersey-of-the-day/warriors-black-specter-2026-12-22.jpg",
+   "imageAlt": "The Warriors' game day graphic for December 22 against the Mavericks: a Warriors player, No. 2, in the black Specter Edition jersey with royal blue streaks down one side, a small gold WARRIORS wordmark, gold trim and black numbers outlined in gold",
+   "imagePosition": "center 35%",
+   "credit": {
+    "text": "Golden State Warriors",
+    "url": "https://x.com/warriors/status/2135397451318395044",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/warriors/status/2135397451318395044",
+    "label": "\"Back in The Bay,\" the Warriors' game day post for December 22"
+   },
+   "worn": {
+    "date": "2026-12-22",
+    "matchup": "vs. Dallas Mavericks, 10:30 p.m. ET (7:30 p.m. local) on NBC and Peacock, Chase Center",
+    "status": "Announced",
+    "note": "On the NBA's game-by-game uniform schedule for tonight, and the Warriors' game day graphic on December 22 shows the black Specter Edition jersey. The Mavericks are scheduled to wear their white Association Edition."
+   },
+   "why": "Black, royal blue and gold on national TV, in the last scheduled night for it. We gave it a C because the blue streaks only run down one side, but it looked better moving than it did in the photos.",
+   "whyPlaceholder": true,
+   "story": "The Warriors wear their black Specter Edition jersey against the Mavericks tonight at Chase Center, the third and last game it is scheduled for this season. Specter is Nike's dark fifth jersey for the NBA's eight oldest teams. Golden State's is black with royal blue light streaks running down one side from the shoulder to the hem, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. The Warriors are 1-1 in it: a 105-103 win over the Clippers on November 29 and a 114-110 loss to the Jazz on December 1. Dallas is scheduled to wear its white Association Edition, so it is black against white again. We graded it a C after seeing it on the court, down from a B from the official photos, and ranked it seventh of the eight Specter jerseys.",
+   "scheduleSlug": "warriors-uniform-schedule-2026-27",
+   "scheduleLabel": "Warriors 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "warriors-specter-edition-jersey-2026-27",
+     "label": "Warriors Specter Edition jersey: every detail and every game"
+    },
+    {
+     "slug": "nba-specter-edition-jerseys-ranked",
+     "label": "All eight Specter Edition jerseys, ranked"
+    },
+    {
+     "slug": "nba-specter-edition-jerseys-on-court-first-games-2026",
+     "label": "How the Specter jerseys have looked on the court"
+    }
+   ],
+   "shopQuery": "Golden State Warriors Specter Edition jersey",
+   "_editorNote": "Added by the Tue 12/22 scheduled morning run; NOT yet seen by Jake. Picked an NBA look because Monday's pick was an NHL Remix and today's homepage lead is the Islanders Fisherman story, so no team overlap. Grade C is the existing grade in nba-specter-edition-jerseys-ranked and warriors-specter-edition-jersey-2026-27. Image and tweet are the Warriors' Dec. 22 game day post, opened in Chrome and the graphic viewed 12/22 (it is a game graphic with text on it, not a plain photo). Record 1-1 from scripts/data/nba-worn-2026-27.json. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
   }
  }
 }

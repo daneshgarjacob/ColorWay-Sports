@@ -2,7 +2,7 @@
 title: "Lakers Specter Edition Jersey: What The Black And Gold Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-23"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-22"
 excerpt: "The Lakers wore their black Nike Specter Edition jersey for the first time on December 14 and beat the Pelicans 111-103. It is black, with purple light streaks across the front, black numbers outlined in gold and a gold LAKERS wordmark. Two home games left: December 21 vs the Pacers and December 23 vs the Nuggets. Reveal grade: C. On-court grade: F."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1250 55%, #552583 100%)"
 author: "colorway-sports-staff"
@@ -32,7 +32,7 @@ teams: ["los-angeles-lakers"]
 
 **Jake's Take:** I watched the Lakers play in the Specter jersey on TV and absolutely hated it. It is way too dark, with no contrast, and the Lakers wordmark in the center of the chest is way too small, which is the same problem on all the Specter jerseys. On the court it gets an F.
 
-**Reveal grade: C. On-court grade: F.** It stays No. 8 of 8, last, in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The Lakers wear it twice more, both at home: December 21 vs the Pacers and December 23 vs the Nuggets.
+**Reveal grade: C. On-court grade: F.** It stays No. 8 of 8, last, in [our Specter ranking](/stories/nba-specter-edition-jerseys-ranked). The Lakers wore it again on December 21, a 109-108 win over the Pacers, and wear it once more, at home on December 23 vs the Nuggets.
 
 **The Lakers' Specter Edition jersey is black with purple and gold.** The team posted its official photos on Monday, November 23, with the caption "Built for the spotlight. Specter Edition - Taking center stage 12/14." The base is **black**, with **purple light streaks** running across the front and down the sides, **black numbers outlined in gold**, a **gold LAKERS wordmark** and **gold trim** around the neck and arms. The Lakers wear it **three times, all at home**: December 14 vs the Pelicans (worn, a 111-103 win), December 21 vs the Pacers and December 23 vs the Nuggets.
 
@@ -44,7 +44,7 @@ teams: ["los-angeles-lakers"]
 ## Quick Answers
 
 - **What does the Lakers Specter jersey look like?** Black, with purple light streaks across the front, black numbers outlined in gold, a gold LAKERS wordmark, a black Nike logo outlined in gold and gold trim.
-- **When do the Lakers wear it?** December 14 vs the Pelicans (worn), December 21 vs the Pacers and December 23 vs the Nuggets. All three are home games.
+- **When do the Lakers wear it?** December 14 vs the Pelicans (worn), December 21 vs the Pacers (worn) and December 23 vs the Nuggets. All three are home games.
 - **When was the first game?** Monday, December 14, against New Orleans, a 111-103 Lakers win. The Lakers were the last of the eight Specter teams to debut theirs.
 - **When does it go on sale?** November 30, the date the Specter jerseys go on sale (per the Hawks' official page). The Lakers have not posted their own sale details yet.
 - **Why do the Lakers have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Lakers date back to the 1946 Detroit Gems. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
@@ -105,7 +105,7 @@ Black, with purple light streaks across the front and sides, black numbers outli
 
 **When do the Lakers wear the Specter Edition jersey?**
 
-Three home games: December 14 vs the Pelicans (a 111-103 win), December 21 vs the Pacers and December 23 vs the Nuggets.
+Three home games: December 14 vs the Pelicans (a 111-103 win), December 21 vs the Pacers (a 109-108 win) and December 23 vs the Nuggets.
 
 **When did the Lakers Specter jersey debut?**
 

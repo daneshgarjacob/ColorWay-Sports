@@ -3,9 +3,17 @@ title: "Why Are The Islanders Wearing A Fisherman Jersey? It Is Their Hometown R
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-21"
+updatedDate: "2026-12-22"
 excerpt: "Why are the Islanders wearing a fisherman jersey? The white sweater with the bearded fisherman is the Islanders' Hometown Remix jersey, the NHL's league-wide special edition for 2026-27, and it brings back the Fisherman logo the team wore for only two seasons in the 1990s. Here is what it is, where the fisherman came from, every detail on it and the Islanders' record in it."
 gradient: "linear-gradient(135deg, #00539B 0%, #0b1f3a 55%, #F47D30 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-are-the-islanders-wearing-a-fisherman-jersey-hometown-remix/cover.jpg"
+coverImagePosition: "center 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "New York Islanders"
+  url: "https://x.com/NYIslanders/status/2134802683274170772"
+  license: "via the team"
+homepageHero: "2026-12-22"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/nhl.png"
 logoSrc2: "/logos/teams/nhl-new-york-islanders.png"
