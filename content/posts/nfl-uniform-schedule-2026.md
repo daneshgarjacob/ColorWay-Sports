@@ -34,7 +34,7 @@ teams: []
 | Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
 |---|---|---|---|
 | Thu 12/24, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Eagles](/stories/eagles-uniform-schedule-2026) | White (schedule) | Kelly Green (confirmed) |
-| Fri 12/25, 1:00 p.m. | [Packers](/stories/packers-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White (schedule) | Rivalries (confirmed) |
+| Fri 12/25, 1:00 p.m. | [Packers](/stories/packers-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White, White Pants (confirmed) | Rivalries (confirmed) |
 | Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet, White (confirmed) | Midnight Navy (confirmed) |
 | Fri 12/25, 8:15 p.m. | [Rams](/stories/rams-uniform-schedule-2026) at [Seahawks](/stories/seahawks-uniform-schedule-2026) | Midnight Mode (confirmed) | Rivalries (confirmed) |
 | Sat 12/26, 4:30 p.m. | [Bengals](/stories/bengals-uniform-schedule-2026) at [Colts](/stories/colts-uniform-schedule-2026) | White, orange pants (confirmed) | Indiana Nights (confirmed) |
@@ -73,7 +73,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Dallas Cowboys](/stories/cowboys-uniform-schedule-2026) | White (6 of 9) | 4 (1 left) | Wk 16, Sun 12/27 vs Jaguars: Arctic White (confirmed) |
 | [Denver Broncos](/stories/broncos-uniform-schedule-2026) | Sunset Orange (4 of 8) | 4 (2 left) | Wk 16, Fri 12/25 vs Bills: Midnight Navy (confirmed) |
 | [Detroit Lions](/stories/lions-uniform-schedule-2026) | Honolulu Blue (5 of 9) | 4 (1 left) | Wk 16, Mon 12/28 vs Giants: Black (schedule) |
-| [Green Bay Packers](/stories/packers-uniform-schedule-2026) | Green (7 of 9) | 2 (all played) | Wk 16, Fri 12/25 at Bears: White (schedule) |
+| [Green Bay Packers](/stories/packers-uniform-schedule-2026) | Green (7 of 9) | 2 (all played) | Wk 16, Fri 12/25 at Bears: White, White Pants (confirmed) |
 | [Houston Texans](/stories/texans-uniform-schedule-2026) | Deep Steel Blue (3 of 8) | 3 (1 left) | Wk 16, Thu 12/24 at Eagles: White (schedule) |
 | [Indianapolis Colts](/stories/colts-uniform-schedule-2026) | Blue (5 of 8) | 3 (1 left) | Wk 16, Sat 12/26 vs Bengals: Indiana Nights (confirmed) |
 | [Jacksonville Jaguars](/stories/jaguars-uniform-schedule-2026) | Teal (5 of 8) | 4 (1 left) | Wk 16, Sun 12/27 at Cowboys: Black (schedule) |

@@ -31,7 +31,7 @@ Every look below comes from the team's own announcement where one exists, and ea
 | Date And Time (ET) | Game | Road Team | Home Team | TV |
 |---|---|---|---|---|
 | Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White (expected) | Kelly Green (confirmed) | Prime Video |
-| Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White (expected) | Rivalries (confirmed) | Netflix |
+| Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (confirmed) | Rivalries (confirmed) | Netflix |
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | Midnight Navy (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
 
@@ -39,11 +39,16 @@ Records are through Thursday, December 3, from [ESPN's standings](https://www.es
 
 ## Packers At Bears, 1:00 p.m. ET (Netflix)
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, expected at the Bears on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with burnt orange numbers, confirmed for Christmas Day 2026 against the Packers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, confirmed with white pants at the Bears on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with burnt orange numbers, confirmed for Christmas Day 2026 against the Packers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure></div>
 
 **Bears, confirmed:** the Nike Rivalries uniform Chicago revealed on August 25 and wears one time in 2026, on Christmas Day at Soldier Field. It is a navy jersey with burnt orange numbers trimmed in white from the 1948 era, three-stripe sleeve trim from the 1930s, and the football-shaped GSH patch for George Halas, a replica of the memorial patch from 1983. The pants are orange and the orange helmet carries a revamped BEARS wordmark on the bumper. The Bears posted it for this game on December 22, captioned ["The Return of the Monsters"](https://x.com/ChicagoBears/status/2135375248837288195): the orange helmet with the navy C, the navy jersey with orange numbers and orange and white sleeve stripes, and the orange football-shaped GSH patch. The pants are visible on one player in that graphic, and they are orange.
 
-**Packers, expected:** white. Green Bay has not published a game-by-game uniform schedule, so our [Packers uniform schedule](/stories/packers-uniform-schedule-2026) projects the standard road white opposite Chicago's dark Rivalries jersey. Green Bay posts its combination the week of the game, and we will add it here.
+**Packers, confirmed:** the gold helmet, white jersey and white pants. Green Bay posted it on December 22, captioned "It's a white Christmas." The video opens on the white jersey with the usual gold pants, and the gold pants then turn white, with white socks. Green Bay's road look this season has been the white jersey with gold pants. Every Green Bay game is in our [Packers uniform schedule](/stories/packers-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135389903093366842"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"It's a white Christmas." Green Bay's look at Chicago, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
 Bears and Packers each get a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026).
 
@@ -129,7 +134,7 @@ Their Rivalries uniform: the grey jersey with the green chrome helmet, at home a
 
 **What are the Packers wearing at Chicago on Christmas?**
 
-White is expected, since Chicago is in a dark Rivalries jersey and Green Bay wears white on the road. The Packers post their combination during game week.
+The gold helmet, white jersey and white pants. The Packers posted the look on December 22, captioned "It's a white Christmas," in a video where the usual gold pants turn white.
 
 **Is there an NFL game on Christmas Eve 2026?**
 
