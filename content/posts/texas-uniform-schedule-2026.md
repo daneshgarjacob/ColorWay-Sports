@@ -3,7 +3,7 @@ title: "Texas Uniform Schedule 2026: What the Longhorns Wear Every Game"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-21"
 excerpt: "Texas Longhorns uniform schedule 2026: burnt orange at home, the white road set, and why Texas is one of the few programs that refuses alternates. Every game."
 gradient: "linear-gradient(135deg, #BF5700 0%, #2a1607 55%, #FFFFFF 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Texas is wearing this week? The answer is easier here than anywhere else in college football, and that is the whole story. This is the full Texas 2026 uniform schedule, game by game, plus why the Longhorns are the one major program you can predict twelve months out.
+
+**Update, December 21:** Texas posted "Dressed for Pasadena" with a close-up of its Rose Bowl jersey: the round **"Rose Bowl Game presented by Prudential" patch** on a **white jersey** with burnt orange stripes and lettering. The helmet and pants were not shown. The icy whites, white helmet, white jersey and white pants, are still the expected look against Wake Forest on Friday, January 1.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2135093936188506149"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Texas's Rose Bowl patch on the white jersey, December 21, via @TexasFootball</p>
 
 **Update, December 19, final: Texas 44, Boise State 18.** Texas won its College Football Playoff first round game at Darrell K Royal-Texas Memorial Stadium in the **white helmet with CFP decals, burnt orange jersey and white pants**, confirmed from ESPN's game photos. Boise State wore the blue helmet, white jersey and blue pants it posted on December 15. Arch Manning threw three touchdown passes to Ryan Wingo and Texas led 24-0 at halftime, according to ESPN's game recap. Texas is now 11-3, **8-1** in the burnt orange set and 7-1 at home, and plays **No. 4 Wake Forest in the Rose Bowl** on Friday, January 1, at 8 p.m. Eastern on ESPN.
 
@@ -91,7 +98,7 @@ Twelve games, zero alternates, and the most predictable wardrobe in college foot
 
 **December 19 vs. Boise State, College Football Playoff first round**, Darrell K Royal-Texas Memorial Stadium, Austin, 3:30 p.m. Eastern on TNT. Texas is the No. 5 seed and hosts No. 12 Boise State. Burnt orange expected: **white helmet, burnt orange jersey, white pants**, the only home look Texas owns, and it is 6-1 at home in it this season. Texas showed the white helmet, with new CFP decals, and the burnt orange jersey with the first round patch on December 14; the pants were not shown. Boise State posted its blue helmet, white jersey and blue pants on December 15. The winner plays No. 4 Wake Forest in the Rose Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). **Worn: white helmet with CFP decals, burnt orange jersey with the first round patch, white pants**, confirmed from ESPN's game photos. Boise State wore the blue helmet, white jersey and blue pants. Arch Manning threw three touchdown passes to Ryan Wingo, Texas led 24-0 at halftime, and Derrek Cooper added a 49-yard touchdown run in the third quarter, according to ESPN's play by play. **Final: Texas 44, Boise State 18.** Texas is now 8-1 in the burnt orange set and 7-1 at home.
 
-**January 1 vs. Wake Forest, Rose Bowl, College Football Playoff quarterfinal (Friday)**, Rose Bowl Stadium, Pasadena, Calif., 8 p.m. Eastern on ESPN. Wake Forest is the No. 4 seed and the designated home team, so Texas is the visitor. Icy whites expected: **white helmet, white jersey, white pants**, the look Texas wore on the road and at both neutral-site games this season, 3-2 in all. Texas has not posted its Rose Bowl uniform yet. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**January 1 vs. Wake Forest, Rose Bowl, College Football Playoff quarterfinal (Friday)**, Rose Bowl Stadium, Pasadena, Calif., 8 p.m. Eastern on ESPN. Wake Forest is the No. 4 seed and the designated home team, so Texas is the visitor. Icy whites expected: **white helmet, white jersey, white pants**, the look Texas wore on the road and at both neutral-site games this season, 3-2 in all. On December 21 Texas showed the white jersey with the Rose Bowl patch; the helmet and pants have not been shown. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Two Games Worth Watching
 
