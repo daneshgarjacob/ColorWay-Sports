@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { getAllNews, groupByDay, newsThumb, recentNews, stamp, uniquePhotos } from "@/lib/news";
 import { getAllPosts, getAllPostsByDate } from "@/lib/posts";
 import StoryCard from "@/components/StoryCard";
@@ -21,6 +22,14 @@ export const metadata: Metadata = {
       "Uniform news the day it breaks, from the teams themselves. Reveals, weekly combinations, throwbacks and on-field mishaps.",
     url: "/news",
     type: "website",
+    images: [SHARE_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Wire: Uniform News as It Happens",
+    description:
+      "Uniform news the day it breaks, from the teams themselves. Reveals, weekly combinations, throwbacks and on-field mishaps.",
+    images: [SHARE_IMAGE],
   },
 };
 

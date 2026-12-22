@@ -4,6 +4,7 @@ import MvSlot from "@/components/MvSlot";
 import { Fragment } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { teamPagePath, type MyTeamCard } from "@/lib/myTeams";
 import { ORDER, LEAGUE_NAME, LEAGUE_LOGO, tonightMatchups, type Matchup } from "@/lib/tonight";
 import { nbaCourtFor, NBA_SLUG_TRI } from "@/lib/nbaCourts.mjs";
@@ -15,10 +16,15 @@ import { getAllPosts } from "@/lib/posts";
 // slate across leagues, both teams' jerseys side by side (lib/tonight.ts).
 // Refreshes after midnight Eastern like the homepage.
 
+const TITLE = "Today's Uniforms: What Every Team Is Wearing Today";
+const DESCRIPTION = "Every NFL, NBA, NHL and college football game today, with the jersey each team is wearing. Updated daily.";
+
 export const metadata: Metadata = {
-  title: "Today's Uniforms: What Every Team Is Wearing Today",
-  description: "Every NFL, NBA, NHL and college football game today, with the jersey each team is wearing. Updated daily.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/tonight" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/tonight", type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 // 11/12 Jake: the old cards boxed each jersey in its own bordered square and

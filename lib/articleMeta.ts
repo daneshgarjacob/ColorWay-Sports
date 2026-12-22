@@ -20,6 +20,13 @@ import type { Author } from "@/lib/authors";
 export const SITE = "https://www.colorwaysports.com";
 export const MIN_LARGE_WIDTH = 1200;
 
+/**
+ * The site's default share image (app/opengraph-image.tsx). A page that sets its
+ * own `openGraph` replaces the root layout's, which drops this image, so those
+ * pages name it again in openGraph.images and twitter.images.
+ */
+export const SHARE_IMAGE = { url: "/opengraph-image", width: 1200, height: 630, alt: "ColorWay Sports" };
+
 const IMAGE_DIMS = imageDims as unknown as Record<string, [number, number]>;
 
 export interface SchemaImage {

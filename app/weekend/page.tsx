@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import MvSlot, { slotAfterCard } from "@/components/MvSlot";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import type { ReactNode } from "react";
 import Breadcrumbs from "@/components/browse/Breadcrumbs";
 import HubGameCard, { HubGameRow } from "@/components/hub/HubGameCard";
@@ -29,7 +30,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: "/weekend" },
-    openGraph: { title, description, url: "/weekend", type: "website" },
+    openGraph: { title, description, url: "/weekend", type: "website", images: [SHARE_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [SHARE_IMAGE] },
   };
 }
 

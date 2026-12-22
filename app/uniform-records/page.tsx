@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -40,7 +41,8 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/uniform-records" },
-  openGraph: { title: "NFL, NBA And NHL Uniform Records", description: DESCRIPTION, url: "/uniform-records", type: "website" },
+  openGraph: { title: "NFL, NBA And NHL Uniform Records", description: DESCRIPTION, url: "/uniform-records", type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: "NFL, NBA And NHL Uniform Records", description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 function ComboRow({ c, rank, showPct }: { c: LeagueCombo; rank?: number; showPct?: boolean }) {

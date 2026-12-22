@@ -9,7 +9,6 @@ import { getAllNewsMeta, newsForTeam, newsThumb, uniquePhotos, type NewsMeta, ty
 import type { MyTeamCard } from "@/lib/myTeams";
 import {
   LEAGUE_HUBS,
-  TEAM_GROUPS,
   groupsOf,
   storyTeamSlug,
   locateTag,
@@ -116,12 +115,4 @@ export function newestStoryByTeam(days = 30, now = new Date()): Record<string, {
     }
   }
   return out;
-}
-
-/** Every browse page path, for the sitemap. */
-export function browsePaths(): string[] {
-  return [
-    ...LEAGUE_HUBS.map((h) => h.path),
-    ...TEAM_GROUPS.map((x) => `${LEAGUE_HUBS.find((h) => h.key === x.league)!.path}/${x.slug}`),
-  ];
 }

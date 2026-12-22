@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { getPostBySlug } from "@/lib/posts";
 import { buildMlbTeamIndex, firstLoggedDay } from "@/lib/mlbTrackerTeamIndex";
 import { slotAfterGroup } from "@/components/MvSlot";
@@ -20,6 +21,14 @@ export const metadata: Metadata = {
       "A visual uniform calendar for all 30 MLB teams — the jersey worn each day, plus home and road usage counts.",
     url: "/mlb-tracker",
     type: "website",
+    images: [SHARE_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MLB Uniform Calendars 2026: Every Jersey Every Team Wore, Day by Day",
+    description:
+      "A visual uniform calendar for all 30 MLB teams — the jersey worn each day, plus home and road usage counts.",
+    images: [SHARE_IMAGE],
   },
 };
 

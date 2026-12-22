@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { getPostBySlug } from "@/lib/posts";
 import TeamUniformBreakdown from "@/components/TeamUniformBreakdown";
 import MlbTonightBlock from "@/components/MlbTonightBlock";
@@ -66,7 +67,8 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/mlb-tracker/${team}` },
-    openGraph: { title, description, url: `/mlb-tracker/${team}`, type: "article" },
+    openGraph: { title, description, url: `/mlb-tracker/${team}`, type: "article", images: [SHARE_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [SHARE_IMAGE] },
   };
 }
 

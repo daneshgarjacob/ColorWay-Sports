@@ -178,12 +178,14 @@ function rehypeLazyImages() {
         const props = node.properties || {};
         const src = typeof props.src === "string" ? props.src.split(/[?#]/)[0] : "";
         const dims = src ? IMAGE_DIMS[src] : undefined;
-        // Skipped when the markup sets any height (style or an h-/max-h- class):
-        // there a width attribute would stop the browser deriving the width
-        // from that height and could stretch the image.
+        // Skipped when the markup sets a real height (style height, max-height or
+        // min-height, or an h-/max-h- class): there a width attribute would stop
+        // the browser deriving the width from that height and could stretch the
+        // image. "height:auto" (and "max-height:none") set nothing, so those
+        // images do get their size reserved.
         const style = typeof props.style === "string" ? props.style : "";
         const cls = Array.isArray(props.className) ? props.className.join(" ") : String(props.className ?? "");
-        const setsHeight = /height/i.test(style) || /(^|\s)(max-|min-)?h-/.test(cls);
+        const setsHeight = /(^|[;\s])(max-|min-)?height\s*:(?!\s*(auto|none)\b)/i.test(style) || /(^|\s)(max-|min-)?h-/.test(cls);
         if (dims && !setsHeight && props.width === undefined && props.height === undefined) {
           node.properties = { ...props, width: dims[0], height: dims[1] };
         }

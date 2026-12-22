@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -28,7 +29,8 @@ export const metadata: Metadata = {
   title: `${TITLE} | ColorWay Sports`,
   description: DESC,
   alternates: { canonical: CANONICAL },
-  openGraph: { title: TITLE, description: DESC, url: CANONICAL, type: "website" },
+  openGraph: { title: TITLE, description: DESC, url: CANONICAL, type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: [SHARE_IMAGE] },
 };
 
 // Short card titles for the "Stories Behind The TikToks" row (the full post

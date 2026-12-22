@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { notFound } from "next/navigation";
 import WinterCalendarPage from "@/components/WinterCalendarPage";
 import { winterTeamKeys, winterTeamByKey, shortDate } from "@/lib/winterTrackerIndex";
@@ -27,7 +28,8 @@ export async function generateMetadata({
     // The calendar also lives in the club's schedule post, the page fans search
     // for, so Google is pointed there (Jake 11/4: the two were competing).
     alternates: { canonical: `/stories/${entry.scheduleSlug}` },
-    openGraph: { title, description, url: `/nhl-tracker/${team}`, type: "article" },
+    openGraph: { title, description, url: `/nhl-tracker/${team}`, type: "article", images: [SHARE_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [SHARE_IMAGE] },
   };
 }
 

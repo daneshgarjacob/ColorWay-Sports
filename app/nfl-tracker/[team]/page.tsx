@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import InlineNewsletter from "@/components/InlineNewsletter";
 import MvSlot from "@/components/MvSlot";
 import TrackerRail from "@/components/TrackerRail";
@@ -52,14 +53,18 @@ export async function generateMetadata({
   return {
     title,
     description,
-    // The week grid is already in the club's schedule post, the page fans search
-    // for, so Google is pointed there (Jake 11/4: the two were competing).
-    alternates: { canonical: `/stories/${entry.scheduleSlug}` },
+    // Self-canonical (12/22). It used to point at the club's schedule post, but the
+    // page is noindex, and noindex plus a canonical to another URL is a mixed
+    // signal; Mediavine also reads the canonical as the page's URL and credited
+    // these pages' ads to the schedule post. noindex alone keeps the two from
+    // competing in search (Jake 11/4).
+    alternates: { canonical: `/nfl-tracker/${team}` },
     // Team trackers are noindex since 2026-12-20 (lib/nflTrackerNoindex.ts). Links are still followed.
     ...(isNoindexTestTeam(team)
       ? { robots: { index: false, follow: true, googleBot: { index: false, follow: true } } }
       : {}),
-    openGraph: { title, description, url: `/nfl-tracker/${team}`, type: "article" },
+    openGraph: { title, description, url: `/nfl-tracker/${team}`, type: "article", images: [SHARE_IMAGE] },
+    twitter: { card: "summary_large_image", title, description, images: [SHARE_IMAGE] },
   };
 }
 

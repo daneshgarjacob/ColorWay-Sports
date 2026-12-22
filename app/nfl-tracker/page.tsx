@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { getPostBySlug } from "@/lib/posts";
 import { buildNflTeamIndex } from "@/lib/nflTrackerTeamIndex";
 import { getNflLatestFromTracker } from "@/lib/nflTeamLatest";
@@ -36,7 +37,8 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/nfl-tracker" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/nfl-tracker", type: "website" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/nfl-tracker", type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 export default async function NflTrackerHub() {

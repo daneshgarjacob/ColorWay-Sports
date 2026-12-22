@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { buildWinterIndex } from "@/lib/winterTrackerIndex";
 import { ARCHIVE_BASE } from "@/lib/uniformArchive";
 import { slotAfterGroup } from "@/components/MvSlot";
@@ -36,7 +37,8 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: PATH, type: "website" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: PATH, type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [SHARE_IMAGE] },
 };
 
 export default function NbaTrackerHub() {
