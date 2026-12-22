@@ -60,7 +60,7 @@ const FRESH_DAYS = 2;
 // homepageHero; on unpinned days the lead rotates through these.
 const HERO_ROTATION = [
   "bills-red-helmets-bears-week-15-2026",
-  "nfl-week-15-uniforms-2026",
+  "nfl-week-16-uniforms-2026",
   "why-do-ohio-state-players-have-stickers-on-their-helmets",
   "why-do-the-chargers-wear-gold-pants-with-powder-blue",
   "nhl-hometown-remix-jerseys-ranked",

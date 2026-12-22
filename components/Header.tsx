@@ -64,7 +64,7 @@ const leagues: NavLeague[] = [
     ],
     // The current week's guide (was the Thanksgiving hub through Week 12).
     extraLinks: [
-      { label: "NFL Week 15 Uniforms", href: "/stories/nfl-week-15-uniforms-2026" },
+      { label: "NFL Week 16 Uniforms", href: "/stories/nfl-week-16-uniforms-2026" },
       // 12/3: every NFL, college, NBA and NHL game Friday to Monday (moves on its own each Tuesday).
       { label: "This Weekend's Uniforms", href: "/weekend" },
       // Site plan 11/16 item 6: win-loss in every uniform, from our own game logs.

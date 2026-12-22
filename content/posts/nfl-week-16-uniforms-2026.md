@@ -1,0 +1,344 @@
+---
+title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bears' Christmas Rivalries Debut, The Eagles In Kelly Green And The Vikings' Winter Warrior"
+author: "colorway-sports-staff"
+category: NFL
+date: "2026-12-22"
+updatedDate: "2026-12-22"
+excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debut their Rivalries uniform against the Packers on Christmas Day, the Bills wear red helmets at the Broncos' Midnight Navy, the Rams and Seahawks both wear Rivalries uniforms, and the Colts go Indiana Nights and the Vikings Winter Warrior on Saturday, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
+gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
+coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
+coverImagePosition: "50% 8%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Chicago Bears"
+  url: "https://x.com/ChicagoBears"
+  license: "via the team"
+logoSrc: "/logos/leagues/nfl.png"
+kicker: "This Week"
+league: nfl
+teams: []
+resurfaceOnUpdate: true
+---
+
+Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opens on Christmas Eve with the **Eagles in Kelly Green** against the Texans. On Christmas Day the **Bears wear their new Rivalries uniform for the first time** against the Packers, the **Bills bring the red helmet** to Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wear their Rivalries uniforms** at night. On Saturday the **Colts wear Indiana Nights** with the black helmet and the **Vikings wear the all-white Winter Warrior**. On Sunday the **Jets wear their Gotham City Rivalries uniform**, the **Saints wear the white alternate** and the **Cowboys wear the Arctic White Color Rush**, and we expect the **Lions in black** on Monday night. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+
+Below is every Week 16 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted or announced the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule page, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat any pants call that is not confirmed as the least certain part of the line until the team posts its game-week look, and we update this page when it does. Records are for this season through Week 15, from [our log of every game](/uniform-records), and count the jersey with all pants together unless we say otherwise.
+
+## The Week 16 Alternates And Rivalries Uniforms
+
+### Houston Texans At Philadelphia Eagles: Kelly Green On Christmas Eve
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2119489946058883319"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Eagles in Kelly Green before the Giants game on November 8, via <a href="https://x.com/Eagles" target="_blank" rel="noopener">@Eagles</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"TNF FIT," Houston's Week 16 look, December 22, via <a href="https://x.com/HoustonTexans" target="_blank" rel="noopener">@HoustonTexans</a></p>
+
+**Thursday, 8:15 p.m. ET, Prime Video.** Philadelphia announced this date on September 4, and it is the second of two **Kelly Green** games this season, **confirmed**. It is the throwback to the 1985 to 1995 Eagles: a **kelly green helmet with silver wings, a kelly green jersey with white numbers trimmed in black, and gray pants with a green and white stripe**. The Eagles are **0-1** in it this season, a 19-11 loss to the Giants in Week 9.
+
+Houston is **confirmed** in the **navy helmet, white jersey, red pants and white socks**, from the team's Week 16 Threads graphic on December 22, with the 25th season patch on the chest. The Texans are 3-6 in white, and every one of those games came with white or navy pants, so this is the first red-pants look with the white jersey this season.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white jersey, confirmed with red pants at the Eagles on Christmas Eve in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, confirmed against the Texans on Christmas Eve in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
+
+White, red and navy against Kelly Green and silver. See the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026), the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026) and [why the Eagles are wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans).
+
+### Green Bay Packers At Chicago Bears: The Rivalries Debut On Christmas Day
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2135375248837288195"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The Return of the Monsters," December 22, via <a href="https://x.com/ChicagoBears" target="_blank" rel="noopener">@ChicagoBears</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135495609385951257"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Green Bay's Week 16 Threads graphic, with the Christmas patch, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
+
+**Friday, 1:00 p.m. ET, Netflix.** Chicago wears its new **Rivalries** uniform for the first time, and this is its one date this season, **confirmed** by the team's December 22 post: the **orange helmet with the navy C, a navy jersey with orange numbers and orange and white sleeve stripes, and orange pants**, with the football-shaped GSH patch for George Halas on the chest. The Bears are 11-3 and 6-1 at home.
+
+Green Bay is **confirmed** in the **gold helmet, white jersey, white pants and white socks**. The Packers posted it on December 22 as "It's a white Christmas," and their Threads graphic also shows a **Christmas patch**, the NFL shield over two crossed candy canes. Green Bay is 2-2 in white this season, all four with gold pants.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, confirmed with white pants at the Bears on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with orange numbers and the GSH patch, confirmed to debut against the Packers on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure></div>
+
+All white and gold against navy and orange at Soldier Field. See the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026), the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026), [why the Bears wear GSH](/stories/why-bears-wear-gsh-on-sleeves) and all three games in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026).
+
+### Buffalo Bills At Denver Broncos: Red Helmets Against Midnight Navy
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2135418941203771836"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Christmas fits," Buffalo's Week 16 combination, December 22, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2087554888943219077"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Broncos' Midnight Navy dates, the Rams in Week 3 and the Bills on Christmas, via <a href="https://x.com/Broncos" target="_blank" rel="noopener">@Broncos</a></p>
+
+**Friday, 4:30 p.m. ET, Netflix.** Buffalo is **confirmed** in the **red helmet, white jersey, white pants and red socks**. The Bills announced the helmet on August 25 and posted the full combination on December 22. It is the shell Buffalo wore from 1984 to 2011, and it is 1-0 this season, a 34-28 win over the Bears in Week 15 with the blue jersey.
+
+Denver is **confirmed** in **Midnight Navy**, the navy alternate it announced in August for this game and the Rams game in Week 3, a 30-26 win. The Broncos are 1-0 in it this season. The helmet, pants and socks come with the team's game-week post: Denver wore the navy helmet and navy pants with it in Week 3, and has also worn it with the white helmet, in 2024.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bills-white-road.jpg" alt="Buffalo Bills white road jersey, confirmed with the red helmet at the Broncos on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bills &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-navy-alternate.jpg" alt="Denver Broncos Midnight Navy alternate jersey, confirmed against the Bills on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Confirmed</figcaption></figure></div>
+
+Red and white against navy and orange. See the [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026), the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026), [why the Bills are wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos) and [why the Broncos are wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills).
+
+### Los Angeles Rams At Seattle Seahawks: Rivalries Against Rivalries
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2135486383502565590"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"It's beginning to look a lot like Rivalries," Seattle's game poster, December 22, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rams' Christmas Day uniform announcement, August 14, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
+
+**Friday, 8:15 p.m. ET, FOX.** Both teams announced on August 14 that they would wear their Rivalries uniforms, **confirmed**, and the Seahawks say it is the first game in which both teams do. Seattle wears its **iridescent green helmet with a chrome finish, a wolf grey jersey with green numbers and wolf grey pants**, with a soundwave pattern on the shoulders for the crowd noise.
+
+The Rams wear **Midnight Mode**: a **matte, near-black helmet with yellow horns, and a near-black jersey and pants with royal blue and yellow accents**. Each uniform gets this one date in 2026, and each is 1-0 since it came out in 2025, with both wins against the other team.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg" alt="Los Angeles Rams near-black Midnight Mode Rivalries jersey, confirmed at the Seahawks on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks wolf grey Rivalries jersey with green numbers, confirmed against the Rams on Christmas Day in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure></div>
+
+Near-black and yellow against grey and chrome green. See the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026), the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026), [why the Seahawks are wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas) and [why the Rams are wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
+
+### Cincinnati Bengals At Indianapolis Colts: Black Helmets For Indiana Nights
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Bengals/status/2135036916781187457"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Combo @ the Colts," Cincinnati's Week 16 uniform, December 21, via <a href="https://x.com/Bengals" target="_blank" rel="noopener">@Bengals</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2003107235636093240"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Indiana Nights, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
+
+**Saturday, 4:30 p.m. ET, NFL Network.** Indianapolis wears **Indiana Nights**, **confirmed**, on its one date this season: a **black helmet with a heather blue stripe, and a heathered blue jersey with black trim** and a C logo with the outline of Indiana inside it. The Colts' regular helmet is white, so the black shell is the part people will notice. The uniform is in its fourth season.
+
+Cincinnati is **confirmed** in the **striped orange helmet, white jersey and orange pants with black stripes**, with white socks, from its December 21 post. The Bengals are 1-0 in that exact combination this season, a 34-17 win over Atlanta in Week 9, and 4-4 in the white jersey.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white jersey, confirmed with orange pants at the Colts on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/colts-indiana-nights-alternate.jpg" alt="Indianapolis Colts Indiana Nights heathered blue jersey with black trim, confirmed with the black helmet against the Bengals on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Colts &middot; Confirmed</figcaption></figure></div>
+
+White, orange and black against blue and black. See the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026), the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026) and [why the Colts are wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
+
+### Washington Commanders At Minnesota Vikings: The Winter Warrior Puts Washington In Burgundy
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vikings/status/1798701377209630911"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Winter Warrior unveiling, June 2024, via <a href="https://x.com/Vikings" target="_blank" rel="noopener">@Vikings</a></p>
+
+**Saturday, 8:00 p.m. ET, NFL Network.** Minnesota attached a uniform to every 2026 home game in July, and this one is the **Winter Warrior**, **scheduled**: a **matte white helmet with a metallic stripe and a gray facemask, a white jersey with purple icicle numbers and white pants**. The Vikings are 2-0 in it since 2024, against the Bears and the Lions, and call the game Winter Whiteout. They have it on the schedule again next week at the Jets.
+
+White at home leaves Washington free to wear color, and the Commanders are **scheduled** in **burgundy** on their published season schedule. They are 4-3 in the burgundy jersey, and the pants split it: 3-0 with burgundy pants and 1-3 with white or gold. The helmet and pants come with the team's game-week post.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/commanders-burgundy-home.jpg" alt="Washington Commanders burgundy jersey, scheduled at the Vikings on Saturday in Week 16 of 2026 because Minnesota wears white at home" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Commanders &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/vikings-white-alternate.jpg" alt="Minnesota Vikings white Winter Warrior jersey with purple numbers, scheduled against the Commanders on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Vikings &middot; Scheduled</figcaption></figure></div>
+
+Burgundy and gold against white, gray and purple. See the [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026), the [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026) and [why the Vikings are wearing white at home](/stories/why-are-the-vikings-wearing-white-at-home-winter-warrior-commanders).
+
+### Arizona Cardinals At New Orleans Saints: White At Home, Red On The Road
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Saints/status/2126088666284245258"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Saints' all-white alternate for Week 12 at Cincinnati, November 26, via <a href="https://x.com/Saints" target="_blank" rel="noopener">@Saints</a></p>
+
+**Sunday, 1:00 p.m. ET, FOX.** New Orleans published its jersey and helmet plan on September 7, and this is the third and last date for the **white alternate**, **scheduled**: the **white helmet with a white jersey and gold numbers**. The Saints wore white pants with it both times this season and are 1-1, a win at the Giants and a loss at Cincinnati. The captains pick the pants the week of the game.
+
+Arizona took the opening. The Cardinals are **scheduled** in **Cardinal red** on the road, one of two red road dates on the schedule they published September 1. They are 2-2 in red this season, every time with the white helmet and red pants.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cardinals-cardinal-home.jpg" alt="Arizona Cardinals red jersey, scheduled at the Saints in Week 16 of 2026 because New Orleans wears white at home" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cardinals &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/saints-white-alternate.jpg" alt="New Orleans Saints white alternate jersey with gold numbers, scheduled with the white helmet against the Cardinals in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Saints &middot; Scheduled</figcaption></figure></div>
+
+Red against white and gold in the Superdome. See the [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026) and the [Cardinals 2026 uniform schedule](/stories/arizona-cardinals-uniform-schedule-2026).
+
+### New England Patriots At New York Jets: Gotham City Rivalries
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2135495745960542359"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"New look this week," a logo post from December 22, via <a href="https://x.com/nyjets" target="_blank" rel="noopener">@nyjets</a></p>
+
+**Sunday, 1:00 p.m. ET, CBS.** The Jets named three special games for 2026 before the season, and the **Gotham City** Rivalries uniform against the Patriots is the last of them, **confirmed**: a **dark green jersey with gothic numbers and shoulder stripes under a gloss black helmet with an italic JETS wordmark**. On December 22 the team posted a gothic "NY" logo captioned "new look this week," without showing a uniform. The Jets have not worn this set yet in 2026.
+
+New England is **expected** in **white** with the silver helmet, the road set our Patriots page has for this trip. The Patriots are 3-4 in white, and 2-1 when they pair it with navy pants, the look they wore to win at Kansas City on Monday night.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/patriots-white-road.jpg" alt="New England Patriots white road jersey, expected at the Jets in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Patriots &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jets-green-rivalries.jpg" alt="New York Jets dark green Gotham City Rivalries jersey, confirmed against the Patriots in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jets &middot; Confirmed</figcaption></figure></div>
+
+White, red and navy against dark green and black. See the [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026), the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and [every NFL Rivalries uniform, ranked](/stories/nfl-rivalries-uniforms-2026-ranked).
+
+### Jacksonville Jaguars At Dallas Cowboys: Arctic White On Sunday Night Football
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/dallascowboys/status/2095278463485653498"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Cowboys' 2026 uniform schedule, September 2, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
+
+**Sunday, 8:20 p.m. ET, NBC.** Dallas published all 17 of its uniforms on September 2, and this is the third and last date for the **Arctic White Color Rush**, **scheduled**: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-0** in it this season and 1-7 in their regular white jersey.
+
+With Dallas in white, Jacksonville can wear color, and the Jaguars are **expected** in the **black alternate**, the jersey our Jaguars page has for this trip. The team has not posted its look for this game. Jacksonville has not worn the black jersey in 2026.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-black-alternate.jpg" alt="Jacksonville Jaguars black alternate jersey with teal sleeves, expected at the Cowboys on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-arctic-white-alternate.jpg" alt="Dallas Cowboys Arctic White Color Rush jersey with navy shoulders, scheduled against the Jaguars on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure></div>
+
+Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026), the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) and [why the Cowboys wear white at home](/stories/why-do-the-cowboys-wear-white-at-home).
+
+### New York Giants At Detroit Lions: Black On Monday Night Football
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2135204877873639684"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"You know what time it is," December 21, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
+
+**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is **expected** in its **black alternate**, with the Honolulu blue helmet. The Lions have not shown a uniform for this game. What they have posted is a black graphic on December 21 with the logo as a glowing blue outline and the words "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants.
+
+New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-white-road.jpg" alt="New York Giants white road jersey, scheduled at the Lions on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-black-2nd-alternate.jpg" alt="Detroit Lions black alternate jersey with Honolulu blue numbers, expected against the Giants on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Expected</figcaption></figure></div>
+
+White and red against black and Honolulu blue. See the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026) and the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026).
+
+## The Standalone Games
+
+- **Thursday, 8:15 p.m. ET, Prime Video:** Texans at Eagles, white and red pants against Kelly Green.
+- **Friday, 1:00 p.m. ET, Netflix:** Packers at Bears, all white under the gold helmet against the navy Rivalries debut.
+- **Friday, 4:30 p.m. ET, Netflix:** Bills at Broncos, red helmets and white against Midnight Navy.
+- **Friday, 8:15 p.m. ET, FOX:** Rams at Seahawks, near-black Midnight Mode against wolf grey and chrome green.
+- **Saturday, 4:30 p.m. ET, NFL Network:** Bengals at Colts, white and orange pants against Indiana Nights.
+- **Saturday, 8:00 p.m. ET, NFL Network:** Commanders at Vikings, burgundy against the all-white Winter Warrior.
+- **Sunday, 8:20 p.m. ET, NBC:** Jaguars at Cowboys, black against Arctic White.
+- **Monday, 8:15 p.m. ET, ESPN and ABC:** Giants at Lions, white against black.
+
+## The Rest Of Week 16
+
+### Tampa Bay Buccaneers At Atlanta Falcons
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/buccaneers-white-road.jpg" alt="Tampa Bay Buccaneers white road jersey, expected at the Falcons in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Buccaneers &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/falcons-red-alternate.jpg" alt="Atlanta Falcons red home jersey, scheduled against the Buccaneers in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Falcons &middot; Scheduled</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, CBS.** Atlanta published its full jersey schedule on September 10, and this home game is **red**, **scheduled**, the color that became the primary home jersey with the 2026 redesign. The Falcons are 1-6 in it. Tampa Bay has not published week-by-week uniforms, so the Buccaneers are **expected** in **white** with the pewter helmet. The pants are worth watching: they are 3-3 in white with pewter pants and 0-4 in white with white pants. See the [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026) and the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
+
+### Carolina Panthers At Pittsburgh Steelers
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/panthers-white-road.jpg" alt="Carolina Panthers white road jersey, scheduled at the Steelers in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Panthers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/steelers-black-home.jpg" alt="Pittsburgh Steelers black home jersey, expected against the Panthers in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Steelers &middot; Expected</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, FOX.** Carolina published the jersey for all 17 games on September 4, and this trip is **white**, **scheduled**, a jersey it is 4-3 in. The helmet and pants come with the team's game-week post. Pittsburgh is **expected** in **black** with the black helmet, its standard home look. The Steelers are 5-1-1 in the black jersey with gold pants and have not lost at home this season, with one tie. See the [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026) and the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
+
+### Los Angeles Chargers At Miami Dolphins
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chargers-white-road.jpg" alt="Los Angeles Chargers white road jersey, scheduled with gold pants at the Dolphins in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chargers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-aqua-home.jpg" alt="Miami Dolphins aqua home jersey, expected against the Chargers in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Dolphins &middot; Expected</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, FOX.** Los Angeles published the jersey and the pants for all 17 games on September 1, and this is **white with gold pants**, **scheduled**, the second of two games in that pairing. The first was a 22-6 loss at Kansas City in Week 6. Miami is **expected** in **aqua** with the white helmet, the one home date our Dolphins page has for it. The Dolphins are 0-11 in their regular white jersey and 1-1 in aqua, and their one win this season came in aqua, at the Jets in Week 7. See the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026) and the [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026).
+
+### Cleveland Browns At Baltimore Ravens
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-white-road.jpg" alt="Cleveland Browns white road jersey, expected at the Ravens in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg" alt="Baltimore Ravens purple home jersey, expected against the Browns in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Expected</figcaption></figure></div>
+
+**Sunday, 1:00 p.m. ET, CBS.** Baltimore is **expected** in **purple** with the black helmet, its standard home jersey. The Ravens are 2-2 in it this season. Cleveland is **expected** in **white** with the orange helmet, and the Browns are 1-5 in white against 7-1 in brown. See the [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
+
+### Tennessee Titans At Las Vegas Raiders
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/titans-white-road.jpg" alt="Tennessee Titans white road jersey, expected at the Raiders in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Titans &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/raiders-black-home.jpg" alt="Las Vegas Raiders black home jersey, expected against the Titans in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Raiders &middot; Expected</figcaption></figure></div>
+
+**Sunday, 4:05 p.m. ET, FOX.** Las Vegas named themes for its home games but no uniforms, so the Raiders are **expected** in the **silver helmet and black jersey**, the look they have worn for every home game so far. They are 1-6 in it. Tennessee is **expected** in **white** with the white helmet, and the Titans are 1-5 in white. See the [Raiders 2026 uniform schedule](/stories/raiders-uniform-schedule-2026) and the [Titans 2026 uniform schedule](/stories/titans-uniform-schedule-2026).
+
+### San Francisco 49ers At Kansas City Chiefs
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-white-road.jpg" alt="San Francisco 49ers white road jersey, scheduled at the Chiefs in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chiefs-red-home.jpg" alt="Kansas City Chiefs red home jersey with the AFL patch, expected against the 49ers in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chiefs &middot; Expected</figcaption></figure></div>
+
+**Sunday, 4:25 p.m. ET, CBS.** San Francisco's July uniform schedule has the **white** road jersey here, **scheduled**, with the gold helmet. The 49ers are 13-1, and the one loss came in this jersey, 29-20 at Atlanta in Week 7. They are 3-1 in it. Kansas City has not published a game-by-game uniform schedule, so the Chiefs are **expected** in **red** with the red helmet at Arrowhead. They are 6-1 in red with white pants after Monday night's 23-20 loss to New England. See the [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026), the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026) and [what the patch on the Chiefs jersey is](/stories/what-is-the-patch-on-the-chiefs-jersey-lamar-hunt-afl).
+
+## Every Week 16 Game
+
+### Thursday, December 24
+
+- **Houston Texans at Philadelphia Eagles**, 8:15 p.m. ET, Prime Video. Texans: navy helmet, white jersey, red pants (confirmed). Eagles: Kelly Green, kelly green helmet, kelly green jersey, gray pants (confirmed).
+
+### Friday, December 25
+
+- **Green Bay Packers at Chicago Bears**, 1:00 p.m. ET, Netflix. Packers: gold helmet, white jersey, white pants (confirmed). Bears: Rivalries, orange helmet, navy jersey, orange pants (confirmed).
+- **Buffalo Bills at Denver Broncos**, 4:30 p.m. ET, Netflix. Bills: red helmet, white jersey, white pants (confirmed). Broncos: Midnight Navy jersey (confirmed).
+- **Los Angeles Rams at Seattle Seahawks**, 8:15 p.m. ET, FOX. Rams: Midnight Mode, near-black helmet, jersey and pants (confirmed). Seahawks: Rivalries, green helmet, wolf grey jersey, wolf grey pants (confirmed).
+
+### Saturday, December 26
+
+- **Cincinnati Bengals at Indianapolis Colts**, 4:30 p.m. ET, NFL Network. Bengals: striped orange helmet, white jersey, orange pants (confirmed). Colts: Indiana Nights, black helmet, blue jersey with black trim (confirmed).
+- **Washington Commanders at Minnesota Vikings**, 8:00 p.m. ET, NFL Network. Commanders: burgundy jersey (scheduled). Vikings: Winter Warrior, white helmet, white jersey, white pants (scheduled).
+
+### Sunday, December 27
+
+- **Tampa Bay Buccaneers at Atlanta Falcons**, 1:00 p.m. ET, CBS. Buccaneers: pewter helmet, white jersey (expected). Falcons: red jersey (scheduled).
+- **Carolina Panthers at Pittsburgh Steelers**, 1:00 p.m. ET, FOX. Panthers: white jersey (scheduled). Steelers: black helmet, black jersey (expected).
+- **Los Angeles Chargers at Miami Dolphins**, 1:00 p.m. ET, FOX. Chargers: white jersey, gold pants (scheduled). Dolphins: white helmet, aqua jersey (expected).
+- **Arizona Cardinals at New Orleans Saints**, 1:00 p.m. ET, FOX. Cardinals: Cardinal red jersey (scheduled). Saints: white helmet, white alternate jersey (scheduled).
+- **New England Patriots at New York Jets**, 1:00 p.m. ET, CBS. Patriots: silver helmet, white jersey (expected). Jets: Gotham City Rivalries, black helmet, dark green jersey (confirmed).
+- **Cleveland Browns at Baltimore Ravens**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Ravens: black helmet, purple jersey (expected).
+- **Tennessee Titans at Las Vegas Raiders**, 4:05 p.m. ET, FOX. Titans: white helmet, white jersey (expected). Raiders: silver helmet, black jersey (expected).
+- **San Francisco 49ers at Kansas City Chiefs**, 4:25 p.m. ET, CBS. 49ers: gold helmet, white jersey (scheduled). Chiefs: red helmet, red jersey (expected).
+- **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black alternate jersey (expected). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (scheduled).
+
+### Monday, December 28
+
+- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (expected).
+
+### Byes
+
+None. All 32 teams play in Week 16.
+
+## The Bottom Line
+
+Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours, including the Jaguars and Lions in black, until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+
+Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
+
+<span id="faq"></span>
+
+## Frequently Asked Questions
+
+**What uniforms are NFL teams wearing in Week 16 of 2026?**
+
+The Eagles wear Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debut their navy and orange Rivalries uniform against the Packers, the Bills wear the red helmet at the Broncos, who are in Midnight Navy, and the Rams and Seahawks both wear Rivalries uniforms. On Saturday the Colts wear Indiana Nights against the Bengals and the Vikings wear the all-white Winter Warrior against the Commanders. On Sunday the Jets wear their Gotham City Rivalries uniform against the Patriots, the Saints wear the white alternate against the Cardinals and the Cowboys wear the Arctic White Color Rush against the Jaguars.
+
+**What are the Eagles wearing on Christmas Eve?**
+
+Kelly Green, against the Houston Texans on Thursday, December 24, at 8:15 p.m. ET on Prime Video. It is the second of two Kelly Green games this season. The Texans wear the navy helmet, white jersey and red pants.
+
+**What uniforms are NFL teams wearing on Christmas Day?**
+
+Packers at Bears: white jersey and white pants for Green Bay, the navy Rivalries uniform for Chicago. Bills at Broncos: the red helmet with white for Buffalo, Midnight Navy for Denver. Rams at Seahawks: near-black Midnight Mode for Los Angeles, wolf grey with green helmets for Seattle.
+
+**When do the Bears wear their Rivalries uniform?**
+
+On Christmas Day, Friday, December 25, at 1:00 p.m. ET against the Packers, its first game and its one date in 2026. It is an orange helmet, a navy jersey with orange numbers and orange pants.
+
+**Why are the Bills wearing red helmets?**
+
+It is the shell Buffalo wore from 1984 to 2011. The team announced in August that it would bring it back for Christmas Day at Denver, with the white jersey and white pants, and also wore it against the Bears in Week 15.
+
+**Why are the Vikings wearing white at home?**
+
+It is the Winter Warrior, their all-white alternate with a white helmet, and the game is Minnesota's Winter Whiteout. The home team picks its jersey first, which is why the Commanders are scheduled in burgundy.
+
+**Why are the Colts wearing black helmets?**
+
+The black helmet is part of Indiana Nights, the alternate inspired by the blue and black of the Indiana night sky. The Colts wear it against the Bengals on Saturday, December 26.
+
+**What are the Cowboys wearing on Sunday Night Football?**
+
+The Arctic White Color Rush, on the schedule Dallas published September 2: a white helmet, white jersey with navy shoulders and white pants. The Cowboys are 2-0 in it this season. We expect the Jaguars in their black alternate.
+
+**What are the Lions wearing on Monday Night Football?**
+
+We expect the black alternate with the Honolulu blue helmet, against the Giants in white. The Lions posted a black graphic on December 21 but have not shown a uniform. They are 2-0 in black this season.
+
+**Which NFL teams are on bye in Week 16?**
+
+None. All 32 teams play.
+
+**Are there Saturday NFL games in Week 16?**
+
+Two, on Saturday, December 26, both on NFL Network: the Cincinnati Bengals at the Indianapolis Colts at 4:30 p.m. ET, and the Washington Commanders at the Minnesota Vikings at 8:00 p.m. ET.
+
+*Sources: each team's published uniform schedule and posts, including the December 21 and 22 posts from the Bengals, Bears, Bills, Packers, Texans, Seahawks, Jets and Lions, the Eagles' September 4 alternate dates, the Rams' and Seahawks' August 14 announcement, the Broncos' August Midnight Navy announcement, the Vikings' July home game themes, the Cardinals' and Chargers' September 1 schedules, the Cowboys' and Giants' September 2 schedules, the Panthers', Saints' and Falcons' September schedules, the Commanders' published schedule and the 49ers' July schedule; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*
