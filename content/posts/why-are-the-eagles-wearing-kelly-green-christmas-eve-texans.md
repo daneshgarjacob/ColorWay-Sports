@@ -64,7 +64,9 @@ Christmas Eve is the second and last Kelly Green game of 2026. The Eagles come i
 
 ## What Are The Texans Wearing?
 
-Houston is the road team, and with the Eagles in a colored jersey, our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026) projects white. We update it as soon as the Texans post their game-week look.
+Houston wears the **navy helmet, white jersey, red pants and white socks**, from the team's Week 16 Threads graphic on December 22. The season is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
 
 Every Eagles game and uniform is on our [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026). The Christmas Day games that follow are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026), and the full season is in the [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026). Our ranking of every Philadelphia uniform is in [Eagles jerseys 2026, ranked](/stories/eagles-jerseys-2026-ranked).
 
@@ -100,6 +102,6 @@ Kelly Green is brighter and grassier. Midnight green is darker and leans toward 
 
 **What are the Texans wearing against the Eagles?**
 
-White is expected, since Houston is the road team and Philadelphia is in color.
+The navy helmet, white jersey, red pants and white socks, as the Texans posted on December 22.
 
 *Sources: the Philadelphia Eagles' 2026 alternate uniform announcement (September 4, 2026) and "How the Kelly Green uniforms became reality" (October 17, 2023), NFL.com's 2023 Kelly Green reveal, the Eagles' posts on X, and ESPN's box score, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Philadelphia Eagles, the Houston Texans or the NFL.*

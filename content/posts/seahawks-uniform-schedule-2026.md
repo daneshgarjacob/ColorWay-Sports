@@ -3,7 +3,7 @@ topViewsRank: 9
 title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-22"
 excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Christmas Day Rivalries jersey and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
@@ -95,6 +95,10 @@ The Seahawks came into the program with the first wave in 2025 alongside the res
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
+
+**Update, December 22:** Seattle posted its game-week poster, captioned "It's beginning to look a lot like Rivalries." The illustration reads "Rivalries, Christmas Day, Rams vs Seahawks, Week Sixteen" and shows Seahawks players in a green helmet, a light jersey with green numbers and navy socks.
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2135486383502565590"></a></blockquote>
 
 That has not happened before in the program, and it is the version of Rivalries the league presumably wanted all along. A single team in a special uniform reads as a merchandise drop. Two rivals in matching-concept uniforms on the biggest regular-season stage of the year reads as an event. Whatever you think of the jerseys individually, the staging here is the best the program has managed. See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) for their side of it.
 

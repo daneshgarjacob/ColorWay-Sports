@@ -33,7 +33,7 @@ teams: []
 
 | Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
 |---|---|---|---|
-| Thu 12/24, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Eagles](/stories/eagles-uniform-schedule-2026) | White (schedule) | Kelly Green (confirmed) |
+| Thu 12/24, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Eagles](/stories/eagles-uniform-schedule-2026) | White, Red Pants (confirmed) | Kelly Green (confirmed) |
 | Fri 12/25, 1:00 p.m. | [Packers](/stories/packers-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White, White Pants (confirmed) | Rivalries (confirmed) |
 | Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet, White (confirmed) | Midnight Navy (confirmed) |
 | Fri 12/25, 8:15 p.m. | [Rams](/stories/rams-uniform-schedule-2026) at [Seahawks](/stories/seahawks-uniform-schedule-2026) | Midnight Mode (confirmed) | Rivalries (confirmed) |
@@ -74,7 +74,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Denver Broncos](/stories/broncos-uniform-schedule-2026) | Sunset Orange (4 of 8) | 4 (2 left) | Wk 16, Fri 12/25 vs Bills: Midnight Navy (confirmed) |
 | [Detroit Lions](/stories/lions-uniform-schedule-2026) | Honolulu Blue (5 of 9) | 4 (1 left) | Wk 16, Mon 12/28 vs Giants: Black (schedule) |
 | [Green Bay Packers](/stories/packers-uniform-schedule-2026) | Green (7 of 9) | 2 (all played) | Wk 16, Fri 12/25 at Bears: White, White Pants (confirmed) |
-| [Houston Texans](/stories/texans-uniform-schedule-2026) | Deep Steel Blue (3 of 8) | 3 (1 left) | Wk 16, Thu 12/24 at Eagles: White (schedule) |
+| [Houston Texans](/stories/texans-uniform-schedule-2026) | Deep Steel Blue (3 of 8) | 3 (1 left) | Wk 16, Thu 12/24 at Eagles: White, Red Pants (confirmed) |
 | [Indianapolis Colts](/stories/colts-uniform-schedule-2026) | Blue (5 of 8) | 3 (1 left) | Wk 16, Sat 12/26 vs Bengals: Indiana Nights (confirmed) |
 | [Jacksonville Jaguars](/stories/jaguars-uniform-schedule-2026) | Teal (5 of 8) | 4 (1 left) | Wk 16, Sun 12/27 at Cowboys: Black (schedule) |
 | [Kansas City Chiefs](/stories/chiefs-uniform-schedule-2026) | Red (8 of 8) | 0 | Wk 16, Sun 12/27 vs 49ers: Red (schedule) |
@@ -127,7 +127,7 @@ The NFL x Nike Rivalries program gives a club a jersey built around its division
 
 <!-- nfl-hub-faq:start -->
 **What uniforms are NFL teams wearing this week?**
-Week 16 runs Thursday, December 24 to Monday, December 28: 16 games, and 18 of the 32 uniforms are confirmed by the teams so far. The alternates: the Eagles in the Kelly Green against the Texans, the Bears in the Rivalries uniform against the Packers, the Bills in the red helmet at the Broncos, the Broncos in the Midnight Navy against the Bills, the Rams in the Midnight Mode at the Seahawks, the Seahawks in the Rivalries uniform against the Rams, the Colts in the Indiana Nights against the Bengals, the Vikings in the Winter Warrior against the Commanders, the Saints in the white alternate against the Cardinals, the Jets in the Rivalries uniform against the Patriots, the Jaguars in black at the Cowboys, the Cowboys in the Arctic White against the Jaguars and the Lions in black against the Giants. The full matchup table is at the top of this page.
+Week 16 runs Thursday, December 24 to Monday, December 28: 16 games, and 20 of the 32 uniforms are confirmed by the teams so far. The alternates: the Eagles in the Kelly Green against the Texans, the Bears in the Rivalries uniform against the Packers, the Bills in the red helmet at the Broncos, the Broncos in the Midnight Navy against the Bills, the Rams in the Midnight Mode at the Seahawks, the Seahawks in the Rivalries uniform against the Rams, the Colts in the Indiana Nights against the Bengals, the Vikings in the Winter Warrior against the Commanders, the Saints in the white alternate against the Cardinals, the Jets in the Rivalries uniform against the Patriots, the Jaguars in black at the Cowboys, the Cowboys in the Arctic White against the Jaguars and the Lions in black against the Giants. The full matchup table is at the top of this page.
 
 **How many alternate uniform games are left in the 2026 NFL season?**
 21 of the 98 alternate, throwback and Rivalries games on the 2026 calendar are still to be played, every one listed by date on this page.

@@ -23,6 +23,13 @@ Green Bay is getting a new uniform this year, and now we have seen all of it. Th
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"It's a white Christmas." Green Bay's Week 16 look at Chicago, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
+**Later on December 22: the Week 16 Threads graphic.** The team's Threads post, captioned "Nothing beats a matching set on Christmas," shows No. 87 in the gold helmet, white jersey, white pants and white socks. It also shows a Christmas patch, the NFL shield over two crossed candy canes with "2026" under it, and a small version of it is on the chest of the jersey in the photo.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135495609385951257"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Green Bay's Week 16 Threads graphic, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
+
 **Update, December 20: what the Packers wore in Week 15.** Green Bay beat the **Miami Dolphins 28-7** at Lambeau Field in **the gold helmet, green jersey and gold pants**, as the team posted on December 17 and as ESPN's game photos show. The Dolphins wore the white helmet, white jersey and aqua pants. Jordan Love threw two touchdown passes and ran for a 12-yard score, and the Packers rushed for a season-high 163 yards, according to ESPN's game recap. The Packers are 8-6. Next up is Week 16 at Chicago on Christmas Day, Friday, December 25, at 1:00 p.m. ET on Netflix, where we expect white opposite the Bears' Rivalries debut. Chicago posted its look for the game on December 22: the orange helmet and the navy Rivalries jersey with orange numbers. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 17: what the Packers wear in Week 15.** Green Bay hosts the **Miami Dolphins on Sunday, December 20, at 1:00 p.m. ET on FOX** at Lambeau Field, in **Vintage Green: the gold helmet, green jersey and gold pants**, confirmed by the team's Week 15 "Threads" post on December 17, captioned "Back in Green & Gold." It is the standard home look, a week after the 1923 throwback. Miami confirmed **white jersey, aqua pants and aqua socks** in its own "Week 15 Uni" post. After that comes **Week 16 at Chicago on Christmas Day, Friday, December 25, at 1:00 p.m. ET on Netflix**, where Green Bay is expected in white opposite the Bears' Rivalries debut. Every Week 15 game is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).

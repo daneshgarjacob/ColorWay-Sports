@@ -3,7 +3,7 @@ topViewsRank: 8
 title: "Texans Uniform Schedule 2026: What The Texans Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-22"
 excerpt: "The Texans uniform this week and every 2026 game: Battle Red, the white-helmet Rivalries uniform and Houston's record in each look."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ teams: ["houston-texans"]
 ---
 
 **Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans).
+
+**Update, December 22: Week 16 is confirmed, white jersey and red pants.** The Texans posted their Week 16 Threads graphic for Christmas Eve at Philadelphia, captioned "TNF FIT." It shows Tank Dell in the **navy helmet, white jersey, red pants and white socks**, with the 25th season patch on the chest. The Eagles wear Kelly Green. Kickoff is Thursday, December 24, at 8:15 p.m. ET on Prime Video.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"TNF FIT." Houston's Week 16 look at Philadelphia, December 22, via <a href="https://x.com/HoustonTexans" target="_blank" rel="noopener">@HoustonTexans</a></p>
 
 **Final, December 20: what the Texans wore in Week 15.** Houston lost **16-10 to the Jacksonville Jaguars** at home in **the navy helmet, Deep Steel Blue jersey and white pants**, as ESPN's game photos show. The Jaguars wore the black helmet, white jersey and black pants. Josh Hines-Allen's strip-sack led to a Bhayshul Tuten touchdown run, and the win clinched a second straight AFC South title for Jacksonville, which played without Trevor Lawrence, according to ESPN's game recap. The Texans are 5-9. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video, projected in white. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -33,7 +40,7 @@ Houston published one of the more useful uniform announcements in the league thi
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #A71930;">Texans Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Next (Week 16 at Eagles, Thu., Dec. 24):</strong> 8:15 p.m. ET on Prime Video. Our projection is white on the road.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Next (Week 16 at Eagles, Thu., Dec. 24):</strong> 8:15 p.m. ET on Prime Video. ★ Confirmed: navy helmet, white jersey, red pants and white socks, from the team's Week 16 Threads post on December 22.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 15 vs. Jaguars, Dec. 20):</strong> Navy helmet, Deep Steel Blue jersey, white pants, as ESPN's game photos show. Lost 16-10. The Jaguars wore the black helmet, white jersey and black pants.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 4-6, Battle Red 0-1, Deep Steel Blue 1-2. Full breakdown below.</p>
 </div>
@@ -209,11 +216,11 @@ Week 14 at Washington, December 13, worn: the navy helmet, white jersey and navy
 
 **What color jersey are the Texans wearing this week?**
 
-Against Jacksonville at home on Sunday, December 20, Houston wore the navy helmet, Deep Steel Blue jersey and white pants, as ESPN's game photos show, and lost 16-10. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video, projected in white.
+Against Jacksonville at home on Sunday, December 20, Houston wore the navy helmet, Deep Steel Blue jersey and white pants, as ESPN's game photos show, and lost 16-10. Next up is Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, at 8:15 p.m. ET on Prime Video, in the navy helmet, white jersey and red pants the team posted on December 22.
 
 **Texans uniform schedule 2026: what do they wear every week?**
 
-Played so far: Week 1 Liberty White (vs. Bills, L), Week 2 Deep Steel Blue (vs. Bengals, L), Week 3 white with navy pants (at Colts, L), Week 4 white with navy pants and red socks for the 25th Season (vs. Cowboys, L), Week 5 all white (at Titans, W), Week 6 white with navy pants (vs. Jaguars in London, W), Week 7 Battle Red (vs. Giants, L), Week 9 white (at Chargers, W), Week 10 white (at Browns, L), Week 11 the HOUSTON/US Rivalries uniform (vs. Colts, W), Week 12 all navy (vs. Ravens, W), Week 13 all white (at Steelers, L), Week 14 white with navy pants (at Commanders, L), Week 15 Deep Steel Blue with white pants (vs. Jaguars, L). Still to come, our projections: white at Philadelphia on Christmas Eve (Week 16) and Green Bay (Week 17) and the Blue Alternate vs. Tennessee (Week 18). The grid at the top of this page has every week.
+Played so far: Week 1 Liberty White (vs. Bills, L), Week 2 Deep Steel Blue (vs. Bengals, L), Week 3 white with navy pants (at Colts, L), Week 4 white with navy pants and red socks for the 25th Season (vs. Cowboys, L), Week 5 all white (at Titans, W), Week 6 white with navy pants (vs. Jaguars in London, W), Week 7 Battle Red (vs. Giants, L), Week 9 white (at Chargers, W), Week 10 white (at Browns, L), Week 11 the HOUSTON/US Rivalries uniform (vs. Colts, W), Week 12 all navy (vs. Ravens, W), Week 13 all white (at Steelers, L), Week 14 white with navy pants (at Commanders, L), Week 15 Deep Steel Blue with white pants (vs. Jaguars, L). Still to come: white with red pants at Philadelphia on Christmas Eve (Week 16), confirmed by the team on December 22, and our projections for the rest, white at Green Bay (Week 17) and the Blue Alternate vs. Tennessee (Week 18). The grid at the top of this page has every week.
 
 **What uniform did the Texans wear last week?**
 
@@ -221,7 +228,7 @@ Week 15 against the Jacksonville Jaguars at home on Sunday, December 20: the nav
 
 **What are the Texans wearing next week?**
 
-Week 16 at the Philadelphia Eagles on Christmas Eve, Thursday, December 24 (8:15 p.m. ET, Prime Video). Our projection is white on the road. In Week 15 against Jacksonville, Houston wore the navy helmet, Deep Steel Blue jersey and white pants and lost 16-10 to the Jaguars in white over black pants.
+Week 16 at the Philadelphia Eagles on Christmas Eve, Thursday, December 24 (8:15 p.m. ET, Prime Video). Houston wears the navy helmet, white jersey, red pants and white socks, as the team posted on December 22. In Week 15 against Jacksonville, Houston wore the navy helmet, Deep Steel Blue jersey and white pants and lost 16-10 to the Jaguars in white over black pants.
 
 **What is the Texans' record in each uniform in 2026?**
 

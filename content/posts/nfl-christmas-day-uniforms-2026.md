@@ -30,7 +30,7 @@ Every look below comes from the team's own announcement where one exists, and ea
 
 | Date And Time (ET) | Game | Road Team | Home Team | TV |
 |---|---|---|---|---|
-| Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White (expected) | Kelly Green (confirmed) | Prime Video |
+| Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (confirmed) | Kelly Green (confirmed) | Prime Video |
 | Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (confirmed) | Rivalries (confirmed) | Netflix |
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | Midnight Navy (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
@@ -84,7 +84,7 @@ The rest of each season: [Rams uniform schedule](/stories/rams-uniform-schedule-
 
 ## Christmas Eve: Texans At Eagles, 8:15 p.m. ET (Prime Video)
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White jersey, expected at the Eagles on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, confirmed against the Texans on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white jersey, confirmed at the Eagles on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, confirmed against the Texans on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
 
 Week 16 opens on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on Prime Video ([NBC Philadelphia](https://www.nbcphiladelphia.com/news/sports/nfl/nfl-christmas-schedule-games-2026-rams-seahawks/4401922/)).
 
@@ -94,7 +94,12 @@ Week 16 opens on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on P
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
 </div>
 
-**Texans, expected:** white. Houston's road games project to its white set, and our [Texans uniform schedule](/stories/texans-uniform-schedule-2026) lists Philadelphia on Christmas Eve among them. Houston announces each game's uniform during game week, and we update this section when it does. Philadelphia's season is in the [Eagles uniform schedule](/stories/eagles-uniform-schedule-2026).
+**Texans, confirmed:** the **navy helmet, white jersey, red pants and white socks**, from Houston's Week 16 Threads graphic on December 22, captioned "TNF FIT." Houston's season is in our [Texans uniform schedule](/stories/texans-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
+</div>
+ Philadelphia's season is in the [Eagles uniform schedule](/stories/eagles-uniform-schedule-2026).
 
 ## What Else To Know
 
