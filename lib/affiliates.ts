@@ -215,6 +215,29 @@ function sectionJersey(heading: string): string | null {
 }
 
 /**
+ * NBA Uniform Closet photos: the photo itself and a "Shop this jersey" line
+ * under its caption go to Fanatics. Since Nov 18 the photos sit above the text
+ * shop lines and a tap only enlarged them; phone clicks per 100 views fell
+ * from about 6 to 1. ImageZoom skips images inside a link.
+ * Off unless CLOSET_PHOTO_LINKS=1 (preview) until Jake approves.
+ */
+function linkClosetPhotos(
+  closet: string,
+  o: { slug: string; league: string; team: string; nickname: string },
+): string {
+  if (o.league !== "nba") return closet;
+  return closet.replace(
+    /(<figure [^>]*>)(<img [^>]*>)(<figcaption [^>]*>)([^<]*?(?:&middot;|&#xB7;|\u00b7)\s*)(Association|Icon|Statement|City|Classic|Specter)(<\/figcaption>)/g,
+    (_all, fig: string, img: string, cap: string, color: string, ed: string, capEnd: string) => {
+      const href = fanaticsHref(o.slug, `${o.team} ${ed} Edition jersey`);
+      const a = `<a href="${href}" rel="${AFFILIATE_REL}" target="_blank" aria-label="Shop the ${o.nickname} ${ed} Edition jersey at Fanatics" style="display: block; text-decoration: none;">`;
+      const shop = `<div style="margin-top: 6px; font-size: 0.78em; font-weight: 700;">${shopLine(href, "Shop this jersey")}</div>`;
+      return fig + a + img + "</a>" + cap + color + ed + capEnd + shop;
+    },
+  );
+}
+
+/**
  * Adds one small "Shop the <team> <jersey>" text line per jersey to a team
  * schedule post. NBA/NHL: inside each Uniform Closet card. NFL/MLB: at the end
  * of each jersey's own section. Duplicate jerseys (navy at home, navy in
@@ -247,7 +270,7 @@ export function addScheduleShopLinks(
         return a + label + b + body + "</div>" + link + close.slice("</div>".length);
       },
     );
-    return { html: html.slice(0, start) + out + (end < 0 ? "" : html.slice(end)), added };
+    return { html: html.slice(0, start) + linkClosetPhotos(out, o) + (end < 0 ? "" : html.slice(end)), added };
   }
 
   // NFL / MLB: split on h2 and append a line to each jersey section.
