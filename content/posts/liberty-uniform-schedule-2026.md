@@ -3,7 +3,7 @@ title: "Liberty Uniform Schedule 2026: Every Jersey and When the Flames Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-22"
 excerpt: "What Liberty wears every game in 2026: the red home jersey, the white road set, the navy and black alternates, and the full Flames uniform schedule."
 gradient: "linear-gradient(135deg, #0a254e 0%, #14386e 55%, #B72025 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Liberty owns one of the deepest closets in Conference USA and is not shy about opening it. Four jersey colors, four helmet shells, and a habit of building a new look for a specific Saturday. This is the full Liberty 2026 uniform schedule: the red home set, the white road set, the navy and black alternates, the custom helmets, and a week by week outlook for all twelve games in Jamey Chadwell's fourth season. We update this page as each combination is confirmed.
+
+**Update, December 22:** Liberty will wear a **white helmet, white jersey and white pants** in the Frisco Bowl against New Mexico on Wednesday, December 23, from the team's "the perfect combo" photos at Dude Perfect's headquarters. The helmet has a cartoon eagle in a red sweater on the side and a red facemask, and the bowl patch is on the chest. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LibertyFootball/status/2135436494227558670"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Liberty's Frisco Bowl uniform: white helmet, white jersey, white pants, via @LibertyFootball</p>
 
 **Update, December 5:** Liberty lost the **Conference USA Championship Game** to **Jacksonville State**, **20-17**, at Williams Stadium on Friday, December 4. Liberty wore the **navy helmet, red jersey and navy pants** it posted on December 2, confirmed from ESPN's game highlights. It was the first time this season we have seen the red jersey over navy pants. Jacksonville State wore a white helmet, white jersey and white pants, also confirmed from ESPN's game highlights. Liberty had closed the regular season with a **52-29** win at Missouri State on November 28. Every title game matchup is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -116,6 +123,8 @@ Kickoff was 3:30 p.m. Eastern. If there was going to be one new piece of equipme
 **November 28 at Missouri State.** White expected. Regular season finale in Springfield at 2 p.m. Eastern. Liberty's own schedule page still carries a December 4 placeholder for the Conference USA Championship Game, which tells you what the program is playing for. **Worn: navy helmet, light blue jersey, navy pants**, confirmed from ESPN's game highlights. We had white down; it was light blue for the second road game in a row. **Final: Liberty 52, Missouri State 29.**
 
 **December 4 vs. Jacksonville State, Conference USA Championship Game**, Williams Stadium, Lynchburg, 6 p.m. Eastern on CBS Sports Network. **Confirmed December 2: navy helmet, red jersey, navy pants**, from the team's photo post. Jacksonville State posted its "Championship Threads" the same day: white helmet with the red gamecock, white jersey. **Worn: navy helmet, red jersey, navy pants**, as posted, confirmed from ESPN's game highlights. Jacksonville State wore a white helmet, white jersey and white pants. **Final: Jacksonville State 20, Liberty 17.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
+
+**December 23 vs. New Mexico, Frisco Bowl**, Ford Center at The Star, Frisco, Texas, 9 p.m. Eastern on ESPN. ★ Confirmed by Liberty: **white helmet, white jersey, white pants**, with a cartoon eagle in a red sweater on the helmet.
 
 ## The Bottom Line
 

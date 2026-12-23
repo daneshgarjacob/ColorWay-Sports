@@ -3,7 +3,7 @@ title: "Oregon State Uniform Schedule 2026: Every Jersey and When the Beavers We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-22"
 excerpt: "What Oregon State wears every game in 2026: the black home set, the all white road look, the orange alternate, and the full Beavers uniform schedule."
 gradient: "linear-gradient(135deg, #D73F09 0%, #b8350a 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Oregon State spent two years as a football independent and comes back into a conference in 2026, and the uniforms came along for the ride. This is the full Oregon State 2026 uniform schedule: the black home set, the all white road look, the orange jersey that finally came out for an all orange look against San Diego State, the white helmet the Beavers wore through September, the orange helmet that debuted in the Pac-12 opener at Colorado State, and a week by week outlook for all twelve games in JaMarcus Shephard's first season. We update this page as each combination is confirmed.
+
+**Update, December 22:** Oregon State will wear a **black helmet, black jersey and black pants** in the Poinsettia Bowl against Stanford on Wednesday, December 23, from the team's "Classic black for the Poinsettia Bowl" post. The bowl patch is on the chest, next to the Pac-12 logo. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BeaverFootball/status/2135480540509987126"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Oregon State's Poinsettia Bowl uniform: black helmet, black jersey, black pants, via @BeaverFootball</p>
 
 **Update, November 21:** Oregon State wore a **black helmet, orange jersey and black pants** for Senior Day against Utah State, confirmed from the game broadcast, and won **31-24**. It is the first time the black helmet has appeared in a game we have logged this season. Utah State wore a navy helmet, white jersey and white pants.
 
@@ -93,6 +100,8 @@ That leaves the broadcast as the source of truth, and through September the patt
 **November 21 vs. Utah State.** Black expected. Senior Day at Reser and the last guaranteed home game, 7:30 p.m. Pacific on CBS Sports Network. If Oregon State has an alternate saved for 2026, this is the date to watch. More: [Utah State uniform schedule](/stories/utah-state-uniform-schedule-2026). **Worn: black helmet, orange jersey, black pants**, confirmed from the game broadcast. Utah State wore a navy helmet, white jersey and white pants. **Final: Oregon State 31, Utah State 24.**
 
 **November 28, flex week, on the road.** White expected. The Pac-12 built its calendar around a Week 13 flex game that does not count in the conference standings and is not locked in until six days out. Oregon State is one of the four road teams that week, along with Boise State, San Diego State and Texas State, and the hosts are Colorado State, Fresno State, Utah State and Washington State. The opponent is set by the conference late in the season. **Update:** the flex game was **at Fresno State**, a second trip to Valley Children's Stadium after Halloween. **Worn: black helmet, white jersey, black pants**, confirmed from ESPN's game highlights. **Final: Oregon State 38, Fresno State 10.**
+
+**December 23 vs. Stanford, Poinsettia Bowl**, Snapdragon Stadium, San Diego, 4:30 p.m. Pacific (7:30 p.m. ET) on The CW. ★ Confirmed by Oregon State: **black helmet, black jersey, black pants**, with an orange and white stripe on the pants. More: [Stanford uniform schedule](/stories/stanford-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/pac12/status/2021773796177543382"></a></blockquote>
