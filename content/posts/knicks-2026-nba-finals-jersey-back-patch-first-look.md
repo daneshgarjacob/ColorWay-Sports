@@ -22,7 +22,7 @@ featuredOrder: 1
 
 **What is the 2026 NBA Finals patch?**
 
-The 2026 NBA Finals patch features the Larry O'Brien Trophy mark with the "2026 NBA Finals" wordmark in a cream-and-white design, and both teams in the Finals wear it. For 2026 the NBA moved the patch from the upper-left chest to the top center of the back of the jersey, just below the collar.
+The 2026 NBA Finals patch features the Larry O'Brien Trophy mark with the "2026 NBA Finals" wordmark in a cream-and-white design, and both teams in the Finals wear it. The patch sits at the top center of the back of the jersey, just below the collar. It has been there since the 2015 Finals. Before that it was on the upper-left chest. More in [what the patch on the back of NBA jerseys means](/stories/what-is-the-patch-on-the-back-of-nba-jerseys-playoffs).
 
 **Where is the NBA Finals patch on the Knicks 2026 Finals jersey?**
 

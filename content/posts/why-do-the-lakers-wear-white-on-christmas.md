@@ -129,7 +129,7 @@ We checked the jersey for each game against video from that day. Results are fro
 
 **2022: another City Edition.** This one was white with "Los Angeles" on the chest, worn at Dallas.
 
-**The snowflake.** The regular white jersey can get a small holiday touch too. In 2025 there was a snowflake around the NBA logo on the back.
+**The snowflake.** The regular white jersey can get a small holiday touch too. In 2025 there was a snowflake around the NBA logo on the back. Here is [what the snowflake patch is](/stories/what-is-the-snowflake-patch-on-the-back-of-nba-jerseys-christmas).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2004351956890886275"></a></blockquote>
