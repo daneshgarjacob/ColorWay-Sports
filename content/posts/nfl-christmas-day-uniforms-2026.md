@@ -104,6 +104,7 @@ Week 16 opens on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on P
 ## What Else To Know
 
 - **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wear Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
+- **A candy cane patch.** The Packers showed the NFL's Christmas patch on their jersey for this game: the league shield over two crossed candy canes. [Why NFL teams wear the candy cane patch](/stories/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day).
 - **Two streaming games, one broadcast game.** Netflix carries the two afternoon games; Fox has the night game.
 - **The rest of Week 16** is played the weekend after Christmas and ends with the Giants at the Lions on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
 
