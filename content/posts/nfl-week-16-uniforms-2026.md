@@ -130,11 +130,11 @@ Near-black and yellow against grey and chrome green. See the [Seahawks 2026 unif
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Combo @ the Colts," Cincinnati's Week 16 uniform, December 21, via <a href="https://x.com/Bengals" target="_blank" rel="noopener">@Bengals</a></p>
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
-<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2003107235636093240"></a></blockquote>
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2135847113594646903"></a></blockquote>
 </div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Indiana Nights, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Saturday's uni deets," the Colts' Indiana Nights graphic, December 23, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
 
-**Saturday, 4:30 p.m. ET, NFL Network.** Indianapolis wears **Indiana Nights**, **confirmed**, on its one date this season: a **black helmet with a heather blue stripe, and a heathered blue jersey with black trim** and a C logo with the outline of Indiana inside it. The Colts' regular helmet is white, so the black shell is the part people will notice. The uniform is in its fourth season.
+**Saturday, 4:30 p.m. ET, NFL Network.** Indianapolis wears **Indiana Nights**, **confirmed**, on its one date this season: a **black helmet with a heather blue stripe, a heathered blue jersey with black trim and matching blue pants**, and a C logo with the outline of Indiana inside it. The team posted the full look on December 23. The Colts' regular helmet is white, so the black shell is the part people will notice. The uniform is in its fourth season.
 
 Cincinnati is **confirmed** in the **striped orange helmet, white jersey and orange pants with black stripes**, with white socks, from its December 21 post. The Bengals are 1-0 in that exact combination this season, a 34-17 win over Atlanta in Week 9, and 4-4 in the white jersey.
 

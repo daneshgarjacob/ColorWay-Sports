@@ -2,7 +2,7 @@
 title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-21"
+updatedDate: "2026-12-23"
 excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -15,6 +15,13 @@ teams: ["indianapolis-colts"]
 
 <img src="/images/posts/colts-uniform-schedule-2026/cover.jpg" alt="Indianapolis Colts 2026 game themes and promotions graphic announcing the alternate uniform schedule" style="width: 100%; border-radius: 10px; margin-bottom: 2.5em;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -2em; margin-bottom: 2.5em;">via the Indianapolis Colts</p>
+
+**Update, December 23:** Indianapolis posted its uniform graphic for Saturday against the Bengals, captioned "Saturday's uni deets." It confirms **Indiana Nights: the black helmet with a blue stripe, the heathered blue jersey and matching blue pants with white striping**.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2135847113594646903"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Colts' Week 16 uniform graphic: Indiana Nights, via @Colts</p>
 
 **Update, December 20: what the Colts wore in Week 15.** Indianapolis lost **20-14 at the Tennessee Titans** in **the white helmet, white jersey and white pants**, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. The Colts are 4-10. Next up is Week 16 against the **Cincinnati Bengals at home on Saturday, December 26, at 4:30 p.m. ET on NFL Network**, in Indiana Nights. The Bengals posted their combination for the game on December 21: the [striped orange helmet, white jersey and orange pants](https://x.com/Bengals/status/2135036916781187457). Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
