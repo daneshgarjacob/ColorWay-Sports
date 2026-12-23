@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { leagueColor } from "@/lib/leagueColors";
+import { HolidayBand } from "@/components/Holiday";
 import { TEAM_LOGOS, COMPETITION_LOGOS, teamSlug } from "@/lib/teamLogos";
 import teamPageIds from "@/content/data/team-page-ids.json";
 import { CFB_CONFERENCE_SCHOOLS, TEAM_GROUPS, groupPath, groupsOf, hubByNavLabel } from "@/lib/teamGroups";
@@ -413,6 +414,7 @@ export default function Header() {
         <div aria-hidden="true" className={`absolute inset-x-0 top-0 h-[60px] sm:h-[72px] lg:h-[64px] pointer-events-none transition-[background-color,box-shadow] duration-[450ms] ease-[cubic-bezier(0.22,0.8,0.2,1)] ${scrolled ? "bg-white/[0.62] shadow-[inset_0_1px_0_rgba(255,255,255,0.7),inset_0_-1px_0_rgba(0,0,0,0.04)]" : "bg-[#0025CC]"}`} />
         {/* Lower half (league row / phone quick bar): frosted white when scrolled, so the whole header reads as glass */}
         <div aria-hidden="true" className={`absolute inset-x-0 top-[60px] sm:top-[72px] lg:top-[64px] bottom-0 pointer-events-none transition-[background-color,box-shadow] duration-[450ms] ease-[cubic-bezier(0.22,0.8,0.2,1)] ${scrolled ? "bg-white/80" : "bg-white"}`} />
+        <HolidayBand />
         <div className="relative w-full max-w-[1140px] mx-auto px-4 sm:px-8 flex items-center justify-between h-[60px] sm:h-[72px] gap-6 lg:h-[64px] lg:grid lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-x-12 lg:items-center">
           {/* Logo — Outline Stamp + Hanken wordmark */}
           <Link prefetch={false} href="/" aria-label="ColorWay Sports home" className="flex items-center gap-2 sm:gap-2.5 lg:gap-2 min-w-0 flex-shrink-0">

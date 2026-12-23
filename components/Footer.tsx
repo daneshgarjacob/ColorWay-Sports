@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HolidayFooterLine } from "@/components/Holiday";
 import { InstagramIcon, LinkedInIcon, TikTokIcon, XIcon } from "@/components/FollowCard";
 
 const navLinks = [
@@ -34,7 +35,8 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0025CC] border-t border-white/10">
+    <footer className="relative bg-[#0025CC] border-t border-white/10">
+      <HolidayFooterLine />
       <div className="max-w-[1200px] mx-auto px-5 py-12 flex flex-col items-center text-center">
         {/* Logo — stacked, centered badge: flag icon on top of the wordmark + tagline (matches the social lockup) */}
         <div className="flex flex-col items-center mb-1">
