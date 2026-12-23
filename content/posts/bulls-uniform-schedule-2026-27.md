@@ -3,7 +3,7 @@ title: "Bulls Jersey Schedule 2026-27: What The Bulls Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Bulls wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["chicago-bulls"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Bulls wore the red Icon Edition jersey in their last game, a 128-107 loss at the Mavericks on Saturday, December 19. Next is Monday, December 21 at the Heat, in the red Icon Edition jersey, with the Heat in the black Icon Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Bulls wore the red Icon Edition jersey in their last game, a 128-122 loss at the Heat on Monday, December 21. Next is Wednesday, December 23 at the Heat, in the white Association Edition jersey, with the Heat in the red Statement Edition jersey. This page has every jersey in the Bulls closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 12-16. They have worn the Association Edition 13 times (12 scheduled), the Icon Edition eight times and the Statement Edition seven times (8 scheduled). One game was a change from the schedule: October 21 at the Raptors, Association Edition for Statement Edition. For the full season the Association Edition is scheduled most, 28 games. The next special night is **Thursday, January 14 vs the Timberwolves**: the white City Edition jersey with red Chicago script, its first game of the season, the first of six City Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 12-17. They have worn the Association Edition 13 times (12 scheduled), the Icon Edition nine times and the Statement Edition seven times (8 scheduled). One game was a change from the schedule: October 21 at the Raptors, Association Edition for Statement Edition. For the full season the Association Edition is scheduled most, 28 games. The next special night is **Thursday, January 14 vs the Timberwolves**: the white City Edition jersey with red Chicago script, its first game of the season, the first of six City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Update, October 19:** The Bulls released their [2026-27 City Edition](/stories/nba-city-edition-jerseys-2026-27) on NBA Jersey Day: the 2017-18 Chicago flag set returns, a white shirt with the red "Chicago" script and the city flag's four red stars down the side. It is on for six games: January 14 vs the Timberwolves, February 25, March 6, March 15, March 24 and April 7, all at the United Center. We grade it a B-.
@@ -28,7 +28,7 @@ teams: ["chicago-bulls"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">28</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">23 home, 5 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 13 so far</div></div>
-  <div style="background: #CE1141; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">0 home, 26 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 8 so far</div></div>
+  <div style="background: #CE1141; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">0 home, 26 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">22</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 10 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 7 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">6</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">6 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
@@ -85,7 +85,7 @@ Association Edition, Icon Edition, Statement Edition and City Edition. Four jers
 
 **What are the Chicago Bulls wearing tonight?**
 
-The next Bulls game is Monday, December 21 at the Heat, in the red Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Bulls game is Wednesday, December 23 at the Heat, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Chicago Bulls wear in a season?**
 
@@ -93,10 +93,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Chicago Bulls wore last game?**
 
-Right here. Last game, a 128-107 loss at the Mavericks on December 19, the Bulls wore the red Icon Edition jersey. This page is the Bulls uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 128-122 loss at the Heat on December 21, the Bulls wore the red Icon Edition jersey. This page is the Bulls uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Bulls are 12-16 through 28 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 28 games, with 26 Icon Edition, 22 Statement Edition and 6 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Bulls are 12-17 through 29 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 28 games, with 26 Icon Edition, 22 Statement Edition and 6 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

@@ -3,7 +3,7 @@ title: "Cavaliers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Cavaliers wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Cavaliers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #860038 0%, #FDBB30 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["cleveland-cavaliers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Cavaliers wore the white Association Edition jersey in their last game, a 119-115 win over the Jazz on Sunday, December 20. Next is Monday, December 21 at home against the Knicks, in the black Statement Edition jersey with gold C, with the Knicks in the white Association Edition jersey. This page has every jersey in the Cavaliers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Cavaliers wore the black Statement Edition jersey with gold C in their last game, a 107-100 win over the Knicks on Monday, December 21. Next is Wednesday, December 23 at the Wizards, in the white Association Edition jersey, with the Wizards in the navy Statement Edition jersey with the District. This page has every jersey in the Cavaliers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 29 games played, 12-17. They have worn the Association Edition 14 times, the Statement Edition 11 times and the Icon Edition four times, every game as scheduled. For the full season the Association Edition is scheduled most, 40 games. The next special night is **Wednesday, January 27 vs the Pistons**: the white fading to light blue City Edition jersey, its first game of the season, the first of seven City Edition games left. Every game is in the table below.
+**Season so far:** 30 games played, 13-17. They have worn the Association Edition 14 times, the Statement Edition 12 times and the Icon Edition four times, every game as scheduled. For the full season the Association Edition is scheduled most, 40 games. The next special night is **Wednesday, January 27 vs the Pistons**: the white fading to light blue City Edition jersey, its first game of the season, the first of seven City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -26,7 +26,7 @@ teams: ["cleveland-cavaliers"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">40</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">14 home, 26 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 14 so far</div></div>
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">22</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">13 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">22</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">13 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
   <div style="background: #860038; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">13</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 4 so far</div></div>
   <div style="background: #E4ECF4; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">7</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
@@ -92,7 +92,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the Cleveland Cavaliers wearing tonight?**
 
-The next Cavaliers game is Monday, December 21 vs the Knicks, in the black Statement Edition jersey with gold C. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Cavaliers game is Wednesday, December 23 at the Wizards, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Cleveland Cavaliers wear in a season?**
 
@@ -100,10 +100,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Cleveland Cavaliers wore last game?**
 
-Right here. Last game, a 119-115 win over the Jazz on December 20, the Cavaliers wore the white Association Edition jersey. This page is the Cavaliers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 107-100 win over the Knicks on December 21, the Cavaliers wore the black Statement Edition jersey with gold C. This page is the Cavaliers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Cavaliers are 12-17 through 29 games, and the Association Edition has been on the floor most, 14 times. For the full season it is an Association Edition year first, 40 games, with 22 Statement Edition, 13 Icon Edition and 7 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Cavaliers are 13-17 through 30 games, and the Association Edition has been on the floor most, 14 times. For the full season it is an Association Edition year first, 40 games, with 22 Statement Edition, 13 Icon Edition and 7 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

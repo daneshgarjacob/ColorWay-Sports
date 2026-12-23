@@ -1,13 +1,13 @@
 {
  "league": "nba",
  "season": "2026-27",
- "through": "2026-12-21",
- "built": "2026-12-22",
+ "through": "2026-12-22",
+ "built": "2026-12-23",
  "note": "Built by scripts/build-uniform-records.mjs from scripts/data/nba-worn-2026-27.json (confirmed rows only, scores from the same log). Do not hand-edit.",
  "totals": {
   "teams": 30,
-  "teamGamesCounted": 868,
-  "teamGamesUnlogged": 0
+  "teamGamesCounted": 870,
+  "teamGamesUnlogged": 4
  },
  "teams": [
   {
@@ -2242,9 +2242,9 @@
    "key": "mavericks",
    "name": "Dallas Mavericks",
    "nickname": "Mavericks",
-   "gamesPlayed": 27,
-   "gamesCounted": 27,
-   "w": 16,
+   "gamesPlayed": 28,
+   "gamesCounted": 28,
+   "w": 17,
    "l": 11,
    "t": 0,
    "missing": [],
@@ -2493,7 +2493,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nba-daily-tracker/mavericks-association.jpg",
-     "w": 4,
+     "w": 5,
      "l": 4,
      "t": 0,
      "games": [
@@ -2574,6 +2574,16 @@
        "teamScore": 108,
        "oppScore": 111,
        "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-22",
+       "opponent": "Golden State Warriors",
+       "home": false,
+       "teamScore": 128,
+       "oppScore": 118,
+       "result": "W",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
       }
@@ -2928,12 +2938,18 @@
    "key": "pistons",
    "name": "Detroit Pistons",
    "nickname": "Pistons",
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "gamesCounted": 28,
    "w": 16,
    "l": 12,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-12-22",
+     "opponent": "Oklahoma City Thunder",
+     "home": false
+    }
+   ],
    "combos": [
     {
      "id": "white",
@@ -3301,10 +3317,10 @@
    "key": "warriors",
    "name": "Golden State Warriors",
    "nickname": "Warriors",
-   "gamesPlayed": 28,
-   "gamesCounted": 28,
+   "gamesPlayed": 29,
+   "gamesCounted": 29,
    "w": 15,
-   "l": 13,
+   "l": 14,
    "t": 0,
    "missing": [],
    "combos": [
@@ -3643,7 +3659,7 @@
      ],
      "img": "/images/posts/nba-daily-tracker/warriors-specter.jpg",
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -3662,6 +3678,16 @@
        "home": true,
        "teamScore": 110,
        "oppScore": 114,
+       "result": "L",
+       "ot": false,
+       "link": "/stories/nba-uniform-tracker-2026-27"
+      },
+      {
+       "date": "2026-12-22",
+       "opponent": "Dallas Mavericks",
+       "home": true,
+       "teamScore": 118,
+       "oppScore": 128,
        "result": "L",
        "ot": false,
        "link": "/stories/nba-uniform-tracker-2026-27"
@@ -7444,12 +7470,18 @@
    "key": "thunder",
    "name": "Oklahoma City Thunder",
    "nickname": "Thunder",
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "gamesCounted": 28,
    "w": 15,
    "l": 13,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-12-22",
+     "opponent": "Detroit Pistons",
+     "home": true
+    }
+   ],
    "combos": [
     {
      "id": "blue",
@@ -10035,12 +10067,18 @@
    "key": "raptors",
    "name": "Toronto Raptors",
    "nickname": "Raptors",
-   "gamesPlayed": 28,
+   "gamesPlayed": 29,
    "gamesCounted": 28,
    "w": 12,
    "l": 16,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-12-22",
+     "opponent": "Washington Wizards",
+     "home": false
+    }
+   ],
    "combos": [
     {
      "id": "red",
@@ -10761,12 +10799,18 @@
    "key": "wizards",
    "name": "Washington Wizards",
    "nickname": "Wizards",
-   "gamesPlayed": 29,
+   "gamesPlayed": 30,
    "gamesCounted": 29,
    "w": 10,
    "l": 19,
    "t": 0,
-   "missing": [],
+   "missing": [
+    {
+     "date": "2026-12-22",
+     "opponent": "Toronto Raptors",
+     "home": true
+    }
+   ],
    "combos": [
     {
      "id": "navy",

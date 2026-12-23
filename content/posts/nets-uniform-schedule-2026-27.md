@@ -14,9 +14,9 @@ teams: ["brooklyn-nets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Nets wore the white Association Edition jersey in their last game, a 105-102 win over the Wizards on Sunday, December 20. Next is Monday, December 21 at home against the Trail Blazers, in the white Association Edition jersey, with the Trail Blazers in the black Icon Edition jersey.
+**Updated Tuesday, December 22.** The Nets wore the white Association Edition jersey in their last game, a 112-95 win over the Trail Blazers on Monday, December 21. Next is Wednesday, December 23 at home against the Spurs, in the white Classic Edition jersey with red Nets script, with the Spurs in the black Icon Edition jersey.
 
-**Season so far:** 28 games played, 10-18. They have worn the Statement Edition eight times, the Association Edition seven times, the Classic Edition seven times and the Icon Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 22 games. The next special night is **Wednesday, December 23 vs the Spurs**: the white Classic Edition jersey with red Nets script, the first of ten Classic Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 11-18. They have worn the Association Edition eight times, the Statement Edition eight times, the Classic Edition seven times and the Icon Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 22 games. The next special night is **Wednesday, December 23 vs the Spurs**: the white Classic Edition jersey with red Nets script, the first of ten Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->
 
 The Brooklyn Nets have already picked a jersey for every game of the 2026-27 season. It is not in a press release. It is on the team's own schedule page at nba.com/nets/schedule, where every one of the 80 regular season games carries a jersey tag, and we counted all of them as of September 28, 2026. Thanks to the reader who sent it in.

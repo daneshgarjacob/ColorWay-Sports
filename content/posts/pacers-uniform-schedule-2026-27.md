@@ -14,9 +14,9 @@ teams: ["indiana-pacers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Pacers wore the gold pinstriped Statement Edition jersey in their last game, a 132-124 win at the Clippers on Sunday, December 20. Next is Monday, December 21 at the Lakers, in the gold pinstriped Statement Edition jersey, with the Lakers in the black Specter Edition jersey with purple streaks.
+**Updated Tuesday, December 22.** The Pacers wore the gold pinstriped Statement Edition jersey in their last game, a 109-108 loss at the Lakers on Monday, December 21. Next is Wednesday, December 23 at the Suns, in the gold pinstriped Statement Edition jersey, with the Suns in the purple Icon Edition jersey.
 
-**Season so far:** 28 games played, 12-16. They have worn the Statement Edition 12 times, the Classic Edition seven times, the Association Edition six times and the Icon Edition three times, every game as scheduled. For the full season the Statement Edition is scheduled most, 32 games. The next special night is **Sunday, December 27 at the Nuggets**: the blue ABA road Classic Edition jersey, the first of eight Classic Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 12-17. They have worn the Statement Edition 13 times, the Classic Edition seven times, the Association Edition six times and the Icon Edition three times, every game as scheduled. For the full season the Statement Edition is scheduled most, 32 games. The next special night is **Sunday, December 27 at the Nuggets**: the blue ABA road Classic Edition jersey, the first of eight Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->
 
 The Indiana Pacers did something most NBA teams never do: on September 18, 2026 they published their own uniform schedule for the 2026-27 season, jersey by jersey and date by date. We counted every game on it. The gold pinstriped Statement jersey is the story. It is scheduled for **31 games**, more than the Association white (13) and the Icon navy (10) combined.

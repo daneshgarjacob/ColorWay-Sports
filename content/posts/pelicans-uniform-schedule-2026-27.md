@@ -3,7 +3,7 @@ title: "Pelicans Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Pelicans wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Pelicans wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0C2340 0%, #C8102E 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["new-orleans-pelicans"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Pelicans wore the red Crescent City Statement Edition jersey in their last game, a 109-96 loss to the Spurs on Sunday, December 20. Next is Monday, December 21 at home against the Grizzlies, in the white Association Edition jersey, with the Grizzlies in the navy Icon Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Pelicans wore the white Association Edition jersey in their last game, a 102-90 loss to the Grizzlies on Monday, December 21. Next is Wednesday, December 23 at home against the Thunder, in the navy Icon Edition jersey, with the Thunder in the white Association Edition jersey. This page has every jersey in the Pelicans closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 30 games played, 8-22. They have worn the Statement Edition 11 times, the Association Edition ten times and the Icon Edition nine times, every game as scheduled. For the full season the Statement Edition is scheduled most, 27 games. The next special night is **Sunday, January 17 vs the Spurs**: the black City Edition jersey with green NOLA, its first game of the season, the first of nine City Edition games left. Every game is in the table below.
+**Season so far:** 31 games played, 8-23. They have worn the Association Edition 11 times, the Statement Edition 11 times and the Icon Edition nine times, every game as scheduled. For the full season the Statement Edition is scheduled most, 27 games. The next special night is **Sunday, January 17 vs the Spurs**: the black City Edition jersey with green NOLA, its first game of the season, the first of nine City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -26,7 +26,7 @@ teams: ["new-orleans-pelicans"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #C8102E; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">27</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 15 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
-  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 14 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
+  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 14 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
   <div style="background: #0C2340; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">22</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 12 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">9</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
@@ -83,7 +83,7 @@ Statement Edition, Association Edition, Icon Edition and City Edition. Four jers
 
 **What are the New Orleans Pelicans wearing tonight?**
 
-The next Pelicans game is Monday, December 21 vs the Grizzlies, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Pelicans game is Wednesday, December 23 vs the Thunder, in the navy Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the New Orleans Pelicans wear in a season?**
 
@@ -91,10 +91,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the New Orleans Pelicans wore last game?**
 
-Right here. Last game, a 109-96 loss to the Spurs on December 20, the Pelicans wore the red Crescent City Statement Edition jersey. This page is the Pelicans uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 102-90 loss to the Grizzlies on December 21, the Pelicans wore the white Association Edition jersey. This page is the Pelicans uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Pelicans are 8-22 through 30 games, and the Statement Edition has been on the floor most, 11 times. For the full season it is a Statement Edition year first, 27 games, with 24 Association Edition, 22 Icon Edition and 9 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Pelicans are 8-23 through 31 games, and the Association Edition has been on the floor most, 11 times. For the full season it is a Statement Edition year first, 27 games, with 24 Association Edition, 22 Icon Edition and 9 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

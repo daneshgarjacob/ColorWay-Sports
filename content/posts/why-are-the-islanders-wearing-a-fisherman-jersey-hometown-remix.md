@@ -21,7 +21,7 @@ league: "nhl"
 teams: ["new-york-islanders", "boston-bruins"]
 ---
 
-**The Islanders are wearing a fisherman jersey because it is their Hometown Remix jersey, the special edition every NHL team got for 2026-27, and New York's brings back the Fisherman logo it wore for only two seasons in the 1990s.** Tuesday's game against the Boston Bruins, at 7 p.m. ET at UBS Arena on MSG Sportsnet and NESN, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401892984), is one of the Islanders' 11 Hometown Remix dates, according to [the team's schedule](https://www.nhl.com/islanders/news/islanders-announce-2026-27-hometown-remix-jersey-schedule).
+**The Islanders are wearing a fisherman jersey because it is their Hometown Remix jersey, the special edition every NHL team got for 2026-27, and New York's brings back the Fisherman logo it wore for only two seasons in the 1990s.** They wore it at UBS Arena on Tuesday, December 22 and beat the Boston Bruins 5-2, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401892984), with Boston in its own brown Hometown Remix. It was one of the Islanders' 11 Hometown Remix dates, according to [the team's schedule](https://www.nhl.com/islanders/news/islanders-announce-2026-27-hometown-remix-jersey-schedule).
 
 ## What The Islanders Are Wearing
 
@@ -59,13 +59,14 @@ Hometown Remix is a league-wide set built around each team's local culture, and 
 
 ## The Islanders' Record In The Fisherman
 
-**2-1.** From our game logs, checked against [ESPN](https://www.espn.com/nhl/team/schedule/_/name/nyi) scores:
+**3-1.** From our game logs, checked against [ESPN](https://www.espn.com/nhl/team/schedule/_/name/nyi) scores:
 
 - **Nov. 5 vs. Carolina:** lost 5-3 in the debut.
 - **Nov. 25 vs. St. Louis:** won 3-2 in a shootout.
 - **Dec. 20 vs. the Rangers:** won 4-3 in overtime, with the Rangers in their own Remix for the first time.
+- **Dec. 22 vs. Boston:** won 5-2, with the Bruins in their brown Remix.
 
-Tuesday against Boston is the fourth of 11 nights. The rest: Dec. 27 vs. Ottawa, Jan. 13 vs. Pittsburgh, Jan. 20 vs. Buffalo, Feb. 26 vs. Philadelphia, March 9 vs. Montreal, March 20 vs. Philadelphia and April 1 at Pittsburgh, the only road date.
+Tuesday against Boston was the fourth of 11 nights. The rest: Dec. 27 vs. Ottawa, Jan. 13 vs. Pittsburgh, Jan. 20 vs. Buffalo, Feb. 26 vs. Philadelphia, March 9 vs. Montreal, March 20 vs. Philadelphia and April 1 at Pittsburgh, the only road date.
 
 Every Islanders game and sweater is on our [Islanders 2026-27 uniform schedule](/stories/islanders-uniform-schedule-2026-27), and Boston's side is on the [Bruins 2026-27 uniform schedule](/stories/bruins-uniform-schedule-2026-27). All 32 designs are in our [NHL Hometown Remix guide](/stories/nhl-hometown-remix-2026-27), every team's record is in [Hometown Remix jerseys, record by team](/stories/nhl-hometown-remix-jerseys-record-2026-27), and we rank this one 19th in [all 32 Hometown Remix jerseys, ranked](/stories/nhl-hometown-remix-jerseys-ranked). The fan-voted navy lighthouse design coming later is in [the Islanders' third jersey, graded](/stories/islanders-third-jersey-navy-lighthouse).
 
@@ -101,6 +102,6 @@ Long Island and New York. They are on updated lighthouse patches, one on each sh
 
 **What is the Islanders' record in the fisherman jersey?**
 
-2-1 through December 20, 2026.
+3-1 through December 22, 2026.
 
 *Sources: the New York Islanders' Hometown Remix page, the Islanders' Hometown Remix schedule announcement (October 1, 2026), the Islanders' reveal post of November 2, 2026, NHL.com's history of the Fisherman logo, and ESPN's schedule and scores. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the New York Islanders or the NHL.*

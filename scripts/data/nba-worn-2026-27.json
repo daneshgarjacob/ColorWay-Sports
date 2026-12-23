@@ -6106,6 +6106,20 @@
       },
       "confirmed": true,
       "source": "NBC Sports California highlight frames via ESPN (Kings black Icon, Magic white pinstripe Association; https://www.espn.com/nba/game/_/gameId/401910161)"
+    },
+    "2026-12-22 DAL@GSW": {
+      "score": {
+        "away": 128,
+        "home": 118
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "NBC highlight frames and ESPN game photo (Warriors black Specter with the royal blue streaks down one side and gold trim, their third game in it; Mavericks white Association; https://www.espn.com/nba/game/_/gameId/401910171)"
     }
   }
 }

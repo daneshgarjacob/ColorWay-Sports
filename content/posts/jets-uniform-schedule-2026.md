@@ -103,7 +103,7 @@ The team laid out the full combination on October 22: the white helmet with gree
 
 ## Gotham City Rivalries (Week 16 vs. Patriots, Confirmed)
 
-The Gotham City Football uniform is the Jets' entry in the NFL x Nike Rivalries program, and it returns for the home finale against New England on Sunday, December 27. The Jets came into the program with the 2025 AFC East wave alongside the Bills, Dolphins, and Patriots, and the rule is the same for everyone: the uniform comes out at a home game against a division rival.
+The Gotham City Football uniform is the Jets' entry in the NFL x Nike Rivalries program, and it returns for the second-to-last home game, against New England on Sunday, December 27. The Jets came into the program with the 2025 AFC East wave alongside the Bills, Dolphins, and Patriots, and the rule is the same for everyone: the uniform comes out at a home game against a division rival.
 
 **Update, December 22:** the Jets posted twice about it on Tuesday. The first post is a gothic "NY" logo under a jet silhouette, captioned "new look this week." The second, captioned "rivalries week," is an illustrated poster that reads "Welcome to Gotham City" with "Pats vs Jets, Sun. Dec 27, 1PM" along the bottom, and its drawing shows Jets players in a dark helmet with a slanted JETS wordmark and a dark jersey with striped shoulders. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
@@ -170,7 +170,7 @@ Once, at home in Week 7 against the Miami Dolphins on Sunday, October 25, for th
 
 **When do the Jets wear the Gotham City Rivalries jersey in 2026?**
 
-At the home finale, Week 16 against the New England Patriots on Sunday, December 27. The NFL x Nike Rivalries uniforms are worn at home games against division rivals, and the Jets entered the program with the 2025 AFC East wave.
+At home in Week 16, against the New England Patriots on Sunday, December 27. It is the Jets' second-to-last home game, before the Vikings visit in Week 17. The NFL x Nike Rivalries uniforms are worn at home games against division rivals, and the Jets entered the program with the 2025 AFC East wave.
 
 **What is the Jets' primary uniform for 2026?**
 

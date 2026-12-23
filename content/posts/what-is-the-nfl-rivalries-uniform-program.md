@@ -2,7 +2,7 @@
 title: "What Is the NFL Rivalries Program? The Alternate Uniforms Teams Wear Once a Year, Explained"
 category: NFL
 date: "2026-07-23"
-updatedDate: "2026-09-16"
+updatedDate: "2026-12-22"
 excerpt: "All eight 2026 Rivalries uniforms are out: HOUSTON/US, Anvil Strike, Bold City, Music City, and the NFC North class. Here is how the program works and every reveal."
 gradient: "linear-gradient(135deg, #013369 0%, #101820 55%, #D50A0A 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -72,7 +72,7 @@ Each set is built to reflect the specific team and city rather than a league-wid
 
 ## The One-Game Rule
 
-Here is the part that makes them feel like an event: each participating team wears its Rivalries uniform for just one home game a year, against a division opponent. One appearance, one stage, and then it goes back in the closet until next season.
+Here is the part that makes them feel like an event: each participating team wears its Rivalries uniform for just one game a year, against a division opponent and almost always at home. The Rams are the exception in 2026: they wear theirs on the road at Seattle on December 25. One appearance, one stage, and then it goes back in the closet until next season.
 
 That scarcity is the entire hook. A uniform you only see once a season carries far more weight than one a team rotates through every few weeks, and it turns a single divisional Sunday into a marked date on the calendar. It also means the matchup is the statement. Saving your best alternate for a particular rival says that is the game your season is measured against.
 
@@ -110,11 +110,11 @@ The Rivalries program is the rare alternate concept with a real idea behind it. 
 
 **What is the NFL Rivalries program?**
 
-It is a Nike initiative that gives select NFL teams a special alternate uniform designed to be worn against a division rival. Each team wears its Rivalries uniform for one home game a year.
+It is a Nike initiative that gives select NFL teams a special alternate uniform designed to be worn against a division rival. Each team wears its Rivalries uniform for one game a year, almost always at home.
 
 **How often do teams wear their Rivalries uniforms?**
 
-Once per season, in a single home game against a division opponent. The one-game limit is what makes the uniforms feel like an event.
+Once per season, in a single game against a division opponent. It is almost always a home game, though the Rams wear theirs at Seattle in 2026. The one-game limit is what makes the uniforms feel like an event.
 
 **Which teams have Rivalries uniforms?**
 

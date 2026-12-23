@@ -3,7 +3,7 @@ title: "Miami Heat Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Heat wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Heat wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #98002E 0%, #F9A01B 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["miami-heat"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Heat wore the white Association Edition jersey in their last game, a 119-107 win over the Kings on Sunday, December 20. Next is Monday, December 21 at home against the Bulls, in the black Icon Edition jersey, with the Bulls in the red Icon Edition jersey. This page has every jersey in the Heat closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Heat wore the black Icon Edition jersey in their last game, a 128-122 win over the Bulls on Monday, December 21. Next is Wednesday, December 23 at home against the Bulls, in the red Statement Edition jersey, with the Bulls in the white Association Edition jersey. This page has every jersey in the Heat closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 19-9. They have worn the Association Edition 13 times, the Icon Edition ten times, the Statement Edition four times and the Vice City Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Sunday, January 17 vs the Warriors**: the light blue City Edition jersey with pink Miami script, its first game of the season, the first of 18 City Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 20-9. They have worn the Association Edition 13 times, the Icon Edition 11 times, the Statement Edition four times and the Vice City Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Sunday, January 17 vs the Warriors**: the light blue City Edition jersey with pink Miami script, its first game of the season, the first of 18 City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -26,7 +26,7 @@ teams: ["miami-heat"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">29</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 19 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 13 so far</div></div>
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">21</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">21</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
   <div style="background: #41B6E6; color: #14284b; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">18</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
   <div style="background: #98002E; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">13</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 4 so far</div></div>
   <div style="background: #1a1530; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Vice City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">1</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">1 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 1 so far</div></div>
@@ -112,7 +112,7 @@ Association Edition, Icon Edition, City Edition, Statement Edition and Vice City
 
 **What are the Miami Heat wearing tonight?**
 
-The next Heat game is Monday, December 21 vs the Bulls, in the black Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Heat game is Wednesday, December 23 vs the Bulls, in the red Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Miami Heat wear in a season?**
 
@@ -120,10 +120,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Miami Heat wore last game?**
 
-Right here. Last game, a 119-107 win over the Kings on December 20, the Heat wore the white Association Edition jersey. This page is the Miami Heat uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 128-122 win over the Bulls on December 21, the Heat wore the black Icon Edition jersey. This page is the Miami Heat uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Heat are 19-9 through 28 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 29 games, with 21 Icon Edition, 18 City Edition, 13 Statement Edition and 1 Vice City Edition. This page logs what is actually worn every game, updated the morning after.
+The Heat are 20-9 through 29 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 29 games, with 21 Icon Edition, 18 City Edition, 13 Statement Edition and 1 Vice City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

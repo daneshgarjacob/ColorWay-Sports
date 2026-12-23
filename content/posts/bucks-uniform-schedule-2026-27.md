@@ -14,9 +14,9 @@ teams: ["milwaukee-bucks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Bucks wore the black Statement Edition jersey with cream trim in their last game, a 116-101 loss to the Warriors on Sunday, December 20. Next is Monday, December 21 at the Spurs, in the white Association Edition jersey, with the Spurs in the black Icon Edition jersey.
+**Updated Tuesday, December 22.** The Bucks wore the white Association Edition jersey in their last game, a 118-103 loss at the Spurs on Monday, December 21. Next is Wednesday, December 23 at home against the Timberwolves, in the green Icon Edition jersey, with the Timberwolves in the white Association Edition jersey.
 
-**Season so far:** 30 games played, 5-25. They have worn the Association Edition 13 times, the Icon Edition nine times and the Statement Edition eight times, every game as scheduled. For the full season the Association Edition is scheduled most, 31 games. The next special night is **Thursday, January 28 vs the Heat**: the cream City Edition jersey with green and blue stripes, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
+**Season so far:** 31 games played, 5-26. They have worn the Association Edition 14 times, the Icon Edition nine times and the Statement Edition eight times, every game as scheduled. For the full season the Association Edition is scheduled most, 31 games. The next special night is **Thursday, January 28 vs the Heat**: the cream City Edition jersey with green and blue stripes, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
 <!-- nba-now:end -->
 
 The Milwaukee Bucks have already assigned a jersey to every game of the 2026-27 season. It was not announced. It sits in the data behind the team's own schedule page at nba.com/bucks/schedule, where each of the 80 regular season games carries a jersey, and we counted all of them as of September 28, 2026.

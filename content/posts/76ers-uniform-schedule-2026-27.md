@@ -3,7 +3,7 @@ title: "76ers Jersey Schedule 2026-27: What The 76ers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,18 +14,18 @@ teams: ["philadelphia-76ers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The 76ers wore the black Specter Edition jersey with red stars in their last game, a 111-108 win over the Mavericks on Thursday, December 17. Next is Monday, December 21 at the Hornets, in the royal blue Icon Edition jersey, with the Hornets in the white Association Edition jersey with teal pinstripes. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The 76ers wore the royal blue Icon Edition jersey in their last game, a 107-96 loss at the Hornets on Monday, December 21. Next is Wednesday, December 23 at home against the Rockets, in the red Statement Edition jersey with Phila script, with the Rockets in the white Association Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 19-9. They have worn the Association Edition 11 times, the Icon Edition nine times, the Statement Edition five times and the Specter Edition three times, every game as scheduled. For the full season the Icon Edition is scheduled most, 30 games. The next special night is **Thursday, January 14 vs the Nets**: the City Edition jersey, its first game of the season, the first of ten City Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 19-10. They have worn the Association Edition 11 times, the Icon Edition ten times, the Statement Edition five times and the Specter Edition three times, every game as scheduled. For the full season the Icon Edition is scheduled most, 30 games. The next special night is **Thursday, January 14 vs the Nets**: the City Edition jersey, its first game of the season, the first of ten City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
 ## How Many Times the 76ers Wear Each Jersey in 2026-27
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
-  <div style="background: #006BB6; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">30</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">21 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
+  <div style="background: #006BB6; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">30</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">21 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">28</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 21 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
   <div style="background: #ED174C; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">11</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">5 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 5 so far</div></div>
   <div style="background: #EFE8D8; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">10</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">5 home, 5 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
@@ -79,7 +79,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 <!-- nba-uniform-counts:faq:start -->
 **What jersey do the Philadelphia 76ers wear the most in 2026-27?**
 
-The Icon Edition, scheduled for 30 of 82 games with a posted call (21 home, 9 road), and worn nine times so far. Then it goes Association Edition 28, Statement Edition 11, City Edition 10, Specter Edition 3.
+The Icon Edition, scheduled for 30 of 82 games with a posted call (21 home, 9 road), and worn ten times so far. Then it goes Association Edition 28, Statement Edition 11, City Edition 10, Specter Edition 3.
 
 **When do the Philadelphia 76ers wear their City Edition jersey?**
 
@@ -100,7 +100,7 @@ Icon Edition, Association Edition, Statement Edition, City Edition and Specter E
 
 **What are the Philadelphia 76ers wearing tonight?**
 
-The next 76ers game is Monday, December 21 at the Hornets, in the royal blue Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next 76ers game is Wednesday, December 23 vs the Rockets, in the red Statement Edition jersey with Phila script. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Philadelphia 76ers wear in a season?**
 
@@ -108,10 +108,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Philadelphia 76ers wore last game?**
 
-Right here. Last game, a 111-108 win over the Mavericks on December 17, the 76ers wore the black Specter Edition jersey with red stars. This page is the 76ers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 107-96 loss at the Hornets on December 21, the 76ers wore the royal blue Icon Edition jersey. This page is the 76ers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The 76ers are 19-9 through 28 games, and the Association Edition has been on the floor most, 11 times. For the full season it is an Icon Edition year first, 30 games, with 28 Association Edition, 11 Statement Edition, 10 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
+The 76ers are 19-10 through 29 games, and the Association Edition has been on the floor most, 11 times. For the full season it is an Icon Edition year first, 30 games, with 28 Association Edition, 11 Statement Edition, 10 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

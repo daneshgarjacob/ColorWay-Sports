@@ -2,8 +2,8 @@
 title: "Warriors Specter Edition Jersey: What The Black And Blue Uniform Looks Like And Every Game They Wear It"
 category: "NBA"
 date: "2026-11-24"
-updatedDate: "2026-12-05"
-excerpt: "The Warriors posted official photos of their Nike Specter Edition jersey on November 23: black, with royal blue light streaks running down one side, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. They wear it three times at home, November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. On sale November 30. Our grade: C after seeing it on court (B from the photos)."
+updatedDate: "2026-12-22"
+excerpt: "The Warriors posted official photos of their Nike Specter Edition jersey on November 23: black, with royal blue light streaks running down one side, black numbers outlined in gold, a small gold WARRIORS wordmark and gold trim. They wore it three times at home, November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks, and went 1-2. On sale November 30. Our grade: C after seeing it on court (B from the photos)."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0f2350 55%, #1D428A 100%)"
 author: "colorway-sports-staff"
 cardStyle: words
@@ -14,7 +14,7 @@ league: "nba"
 teams: ["golden-state-warriors"]
 ---
 
-**The Warriors' Specter Edition jersey is black with royal blue and gold.** The team posted its official photos on Monday, November 23, with the caption "A jersey worn with obsession. Our Specter Edition uniform honors 80 seasons of teamwork, perseverance, and joy that define Warriors basketball." The base is **black**, with **royal blue light streaks** running down one side from the shoulder to the hem, **black numbers outlined in gold**, a small **gold WARRIORS wordmark** and **gold trim** around the neck and arms. The Warriors wear it **three times, all at home**: November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. They are one of four teams that debut a Specter jersey on November 29, the first night any team wears one.
+**The Warriors' Specter Edition jersey is black with royal blue and gold.** The team posted its official photos on Monday, November 23, with the caption "A jersey worn with obsession. Our Specter Edition uniform honors 80 seasons of teamwork, perseverance, and joy that define Warriors basketball." The base is **black**, with **royal blue light streaks** running down one side from the shoulder to the hem, **black numbers outlined in gold**, a small **gold WARRIORS wordmark** and **gold trim** around the neck and arms. The Warriors wore it **three times, all at home**, and went **1-2**: a 105-103 win over the Clippers on November 29, a 114-110 loss to the Jazz on December 1 and a 128-118 loss to the Mavericks on December 22, the last Specter game on their schedule. They were one of four teams that debuted a Specter jersey on November 29, the first night any team wore one.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/2124933501468217774"></a></blockquote>
@@ -24,7 +24,7 @@ teams: ["golden-state-warriors"]
 ## Quick Answers
 
 - **What does the Warriors Specter jersey look like?** Black, with royal blue light streaks down the left side, black numbers outlined in gold, a small gold WARRIORS wordmark, a gold Nike logo and gold trim.
-- **When do the Warriors wear it?** November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks. All three are home games at Chase Center.
+- **When do the Warriors wear it?** November 29 vs the Clippers (worn), December 1 vs the Jazz (worn) and December 22 vs the Mavericks (worn). All three were home games at Chase Center, and no more are scheduled this season.
 - **When was the first game?** Sunday, November 29, against the Clippers. The Warriors wore it as scheduled and won 105-103 on a Gui Santos layup at the buzzer ([how all four debut jerseys looked on the court](/stories/nba-specter-edition-jerseys-on-court-first-games-2026)).
 - **When does it go on sale?** On sale now. The Warriors said on November 29 that it was available that day at Golden State Shop at Thrive City and online from November 30.
 - **Why do the Warriors have one?** Nike made the Specter Edition only for the NBA's eight oldest franchises. The Warriors date back to the 1946 Philadelphia Warriors. [Why only eight teams](/stories/why-only-8-nba-teams-got-specter-edition-jerseys).
@@ -66,12 +66,12 @@ The second Warriors post is a short video with Curry in the jersey, posted half 
 <div style="background: #1D428A; color: #ffffff; padding: 10px 18px; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;">Warriors Specter Edition Games, 2026-27</div>
 <div style="padding: 6px 18px 10px; font-size: 15px; line-height: 1.7; color: #1c1c1c;">
 <p style="margin: 8px 0;"><strong>Sunday, November 29 vs Los Angeles Clippers.</strong> The debut, worn as scheduled: Warriors 105, Clippers 103. The Clippers wore their white Association Edition.</p>
-<p style="margin: 8px 0;"><strong>Tuesday, December 1 vs Utah Jazz, 7 p.m. PT.</strong> Moved up from 8 p.m., per the Warriors, on NBC Sports Bay Area. The Jazz wear their white Association Edition.</p>
-<p style="margin: 8px 0;"><strong>Tuesday, December 22 vs Dallas Mavericks, 7:30 p.m. PT.</strong> On NBC nationally. The Mavericks wear their white Association Edition.</p>
+<p style="margin: 8px 0;"><strong>Tuesday, December 1 vs Utah Jazz.</strong> Worn as scheduled: Jazz 114, Warriors 110. The Jazz wore their white Association Edition.</p>
+<p style="margin: 8px 0;"><strong>Tuesday, December 22 vs Dallas Mavericks.</strong> Worn as scheduled, on NBC nationally: Mavericks 128, Warriors 118. The Mavericks wore their white Association Edition.</p>
 </div>
 </div>
 
-All three are at Chase Center, from the NBA's official 2026-27 game-by-game uniform schedule. Every one of the three opponents is in white, so all three Warriors Specter games are black against white. That is different from the Lakers, whose first two Specter games are dark against dark. The December 22 game against Dallas is the one most of the country will see.
+All three are at Chase Center, from the NBA's official 2026-27 game-by-game uniform schedule. Every one of the three opponents wore white, so all three Warriors Specter games were black against white. That is different from the Lakers, whose first two Specter games are dark against dark. The Warriors finished 1-2 in it.
 
 The Warriors' posts do not give a date, unlike the Knicks', Pistons' and Lakers'. The NBA schedule is the source for all three games.
 
@@ -135,7 +135,7 @@ Black, with royal blue light streaks down the left side, black numbers outlined 
 
 **When do the Warriors wear the Specter Edition jersey?**
 
-Three home games: November 29 vs the Clippers, December 1 vs the Jazz and December 22 vs the Mavericks.
+Three home games: November 29 vs the Clippers (a 105-103 win), December 1 vs the Jazz (a 114-110 loss) and December 22 vs the Mavericks (a 128-118 loss). That was the last one on the schedule this season.
 
 **When was the Warriors Specter jersey debut?**
 
@@ -182,4 +182,4 @@ We grade it a C after seeing it on court (a B in April and from the official pho
 - [Lakers Specter Edition Jersey: What The Black And Gold Uniform Looks Like And Every Game They Wear It](/stories/lakers-specter-edition-jersey-2026-27)
 - [Every New NBA Uniform, Logo, Court and Patch for 2026-27](/stories/every-new-nba-uniform-logo-court-patch-2026-27)
 
-*Sources: the Golden State Warriors' Specter Edition posts (November 23 and 29, 2026), ESPN's game highlights and box score for November 29, the Warriors' December 1 game time change (November 20, 2026), the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Golden State Warriors, Nike or the NBA.*
+*Sources: the Golden State Warriors' Specter Edition posts (November 23 and 29, 2026), ESPN's game highlights and box score for November 29, ESPN's game highlights and final scores for December 1 and December 22, the Atlanta Hawks' Specter page on NBA.com, the NBA's 2026-27 game-by-game uniform schedule and Nike's Specter Edition announcement (September 10, 2026). ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Golden State Warriors, Nike or the NBA.*

@@ -3,7 +3,7 @@ title: "Clippers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D428A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["la-clippers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Clippers wore the white Association Edition jersey in their last game, a 132-124 loss to the Pacers on Sunday, December 20. Next is Monday, December 21 at home against the Nuggets, in the royal blue Icon Edition jersey, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Clippers wore the royal blue Icon Edition jersey in their last game, a 126-88 loss to the Nuggets on Monday, December 21. Next is Wednesday, December 23 at home against the Warriors, in the red Statement Edition jersey with Los Angeles script, with the Warriors in the royal blue Icon Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 27 games played, 5-22. They have worn the Icon Edition 11 times, the Association Edition ten times and the Statement Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 26 games. The next special night is **Friday, January 15 vs the Magic**: the pacific blue City Edition jersey, its first game of the season, the first of five City Edition games left. Every game is in the table below.
+**Season so far:** 28 games played, 5-23. They have worn the Icon Edition 12 times, the Association Edition ten times and the Statement Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 26 games. The next special night is **Friday, January 15 vs the Magic**: the pacific blue City Edition jersey, its first game of the season, the first of five City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -27,7 +27,7 @@ teams: ["la-clippers"]
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 17 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
   <div style="background: #C8102E; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 15 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 6 so far</div></div>
-  <div style="background: #0C2340; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">25</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">16 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
+  <div style="background: #0C2340; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">25</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">16 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
   <div style="background: #2E7FC9; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">5</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">5 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
 
@@ -88,7 +88,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the LA Clippers wearing tonight?**
 
-The next Clippers game is Monday, December 21 vs the Nuggets, in the royal blue Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Clippers game is Wednesday, December 23 vs the Warriors, in the red Statement Edition jersey with Los Angeles script. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the LA Clippers wear in a season?**
 
@@ -96,10 +96,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the LA Clippers wore last game?**
 
-Right here. Last game, a 132-124 loss to the Pacers on December 20, the Clippers wore the white Association Edition jersey. This page is the Clippers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 126-88 loss to the Nuggets on December 21, the Clippers wore the royal blue Icon Edition jersey. This page is the Clippers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Clippers are 5-22 through 27 games, and the Icon Edition has been on the floor most, 11 times. For the full season it is an Association Edition year first, 26 games, with 26 Statement Edition, 25 Icon Edition and 5 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Clippers are 5-23 through 28 games, and the Icon Edition has been on the floor most, 12 times. For the full season it is an Association Edition year first, 26 games, with 26 Statement Edition, 25 Icon Edition and 5 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

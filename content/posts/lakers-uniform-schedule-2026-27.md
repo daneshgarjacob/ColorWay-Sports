@@ -3,7 +3,7 @@ title: "Lakers Jersey Schedule 2026-27: What The Lakers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #552583 0%, #FDB927 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["los-angeles-lakers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Lakers wore the gold Icon Edition jersey in their last game, a 114-106 win at the Nuggets on Saturday, December 19. Next is Monday, December 21 at home against the Pacers, in the black Specter Edition jersey with purple streaks, with the Pacers in the gold pinstriped Statement Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Lakers wore the black Specter Edition jersey with purple streaks in their last game, a 109-108 win over the Pacers on Monday, December 21. Next is Wednesday, December 23 at home against the Nuggets, in the black Specter Edition jersey with purple streaks, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 22-6. They have worn the Icon Edition 11 times, the Statement Edition nine times, the Association Edition seven times and the Specter Edition once, every game as scheduled. For the full season the Icon Edition is scheduled most, 28 games. The next special night is **Monday, December 21 vs the Pacers**: the black Specter Edition jersey with purple streaks, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
+**Season so far:** 29 games played, 23-6. They have worn the Icon Edition 11 times, the Statement Edition nine times, the Association Edition seven times and the Specter Edition twice, every game as scheduled. For the full season the Icon Edition is scheduled most, 28 games. The next special night is **Wednesday, December 23 vs the Nuggets**: the black Specter Edition jersey with purple streaks, the last Specter Edition game on the schedule. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Lakers Specter Edition debut, December 14:** the Lakers wore the black Specter jersey, with purple light streaks, black numbers outlined in gold and a gold LAKERS wordmark, for the first time on Monday, December 14, and beat the Pelicans **111-103** at Crypto.com Arena, so it is **1-0**. It has two games left, both at home: **December 21 vs the Pacers** and **December 23 vs the Nuggets**. Jake graded it a C from the reveal photos and an F after watching it on the court. Photos, details and both grades: [Lakers Specter Edition Jersey](/stories/lakers-specter-edition-jersey-2026-27).
@@ -35,7 +35,7 @@ teams: ["los-angeles-lakers"]
   <div style="background: #552583; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">20</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">14 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">19</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 9 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 7 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">12</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">5 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
-  <div style="background: #24123f; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Specter Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">3</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">3 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 1 so far</div></div>
+  <div style="background: #24123f; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Specter Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">3</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">3 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 2 so far</div></div>
 </div>
 
 The big number is how many games each jersey is scheduled for this season; the last line counts the games it has actually been worn, from the game photos. That covers all 82 games. The last two, December 6 at the Thunder and December 10 vs the Jazz, were added by the league after NBA Cup group play ended on November 27, since the Lakers did not reach the knockout round. Both jersey calls are in the count above.
@@ -95,7 +95,7 @@ The Icon Edition, scheduled for 28 of 82 games with a posted call (9 home, 19 ro
 
 **When do the Los Angeles Lakers wear the Specter Edition?**
 
-Three games: December 14 vs the Pelicans (worn), December 21 vs the Pacers and December 23 vs the Nuggets. The Specter Edition is Nike's new fifth uniform for the NBA's eight oldest franchises, and we break it down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27).
+Three games: December 14 vs the Pelicans (worn), December 21 vs the Pacers (worn) and December 23 vs the Nuggets. The Specter Edition is Nike's new fifth uniform for the NBA's eight oldest franchises, and we break it down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27).
 
 **Do the Los Angeles Lakers always wear white at home?**
 
@@ -108,7 +108,7 @@ Icon Edition, Statement Edition, Association Edition, City Edition and Specter E
 
 **What are the Los Angeles Lakers wearing tonight?**
 
-The next Lakers game is Monday, December 21 vs the Pacers, in the black Specter Edition jersey with purple streaks. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Lakers game is Wednesday, December 23 vs the Nuggets, in the black Specter Edition jersey with purple streaks. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Los Angeles Lakers wear in a season?**
 
@@ -116,10 +116,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Los Angeles Lakers wore last game?**
 
-Right here. Last game, a 114-106 win at the Nuggets on December 19, the Lakers wore the gold Icon Edition jersey. This page is the Lakers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 109-108 win over the Pacers on December 21, the Lakers wore the black Specter Edition jersey with purple streaks. This page is the Lakers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Lakers are 22-6 through 28 games, and the Icon Edition has been on the floor most, 11 times. For the full season it is an Icon Edition year first, 28 games, with 20 Statement Edition, 19 Association Edition, 12 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
+The Lakers are 23-6 through 29 games, and the Icon Edition has been on the floor most, 11 times. For the full season it is an Icon Edition year first, 28 games, with 20 Statement Edition, 19 Association Edition, 12 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

@@ -3,7 +3,7 @@ title: "Spurs Jersey Schedule 2026-27: What The Spurs Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Spurs wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C4CED4 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["san-antonio-spurs"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Spurs wore the silver Statement Edition jersey with SAN ANTONIO in their last game, a 109-96 win at the Pelicans on Sunday, December 20. Next is Monday, December 21 at home against the Bucks, in the black Icon Edition jersey, with the Bucks in the white Association Edition jersey. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Spurs wore the black Icon Edition jersey in their last game, a 118-103 win over the Bucks on Monday, December 21. Next is Wednesday, December 23 at the Nets, in the black Icon Edition jersey, with the Nets in the white Classic Edition jersey with red Nets script. This page has every jersey in the Spurs closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 30 games played, 24-6. They have worn the Association Edition 13 times, the Icon Edition ten times, the Statement Edition five times and the Classic Edition twice, every game as scheduled. For the full season the Icon Edition is scheduled most, 26 games. The next special night is **Wednesday, January 6 vs the Pacers**: the silver ABA home Classic Edition jersey, the first of six Classic Edition games left. Every game is in the table below.
+**Season so far:** 31 games played, 25-6. They have worn the Association Edition 13 times, the Icon Edition 11 times, the Statement Edition five times and the Classic Edition twice, every game as scheduled. For the full season the Icon Edition is scheduled most, 26 games. The next special night is **Wednesday, January 6 vs the Pacers**: the silver ABA home Classic Edition jersey, the first of six Classic Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Update, October 12 (confirmed):** The September leak was right. The Spurs released their 2026-27 **Classic Edition** on October 12: a silver uniform with the original arched SPURS wordmark that recreates the home uniform worn at HemisFair Arena after the 1973 move to San Antonio, plus a new Classic Edition court with a SAN ANTONIO TEXAS center circle. The club's release named **nine Classic Nights**, starting November 4 against Dallas. The NBA's game-by-game uniform schedule now has eight of them: on December 23 at Brooklyn, the night the Nets wear their own Classic, it lists the Spurs in the black Icon jersey instead. All eight are marked in the table below. The leak story is in our [NBA Hardwood Classics leak post](/stories/nba-hardwood-classics-2026-27-nuggets-spurs-aba-jerseys-leak).
@@ -27,7 +27,7 @@ teams: ["san-antonio-spurs"]
 ## How Many Times the Spurs Wear Each Jersey in 2026-27
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 14 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">26</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 14 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 14 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 13 so far</div></div>
   <div style="background: #C4CED4; color: #14284b; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">12</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">6 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 5 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">12</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">6 home, 6 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
@@ -90,7 +90,7 @@ The eight Classic Nights: November 4 vs Dallas (the uniform and court debut), De
 <!-- nba-uniform-counts:faq:start -->
 **What jersey do the San Antonio Spurs wear the most in 2026-27?**
 
-The Icon Edition, scheduled for 26 of 82 games with a posted call (12 home, 14 road), and worn ten times so far. Then it goes Association Edition 24, Statement Edition 12, City Edition 12, Classic Edition 8.
+The Icon Edition, scheduled for 26 of 82 games with a posted call (12 home, 14 road), and worn 11 times so far. Then it goes Association Edition 24, Statement Edition 12, City Edition 12, Classic Edition 8.
 
 **When do the San Antonio Spurs wear their City Edition jersey?**
 
@@ -115,7 +115,7 @@ Eight Classic Nights on the NBA's uniform schedule: November 4 vs the Mavericks,
 
 **What are the San Antonio Spurs wearing tonight?**
 
-The next Spurs game is Monday, December 21 vs the Bucks, in the black Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Spurs game is Wednesday, December 23 at the Nets, in the black Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the San Antonio Spurs wear in a season?**
 
@@ -123,10 +123,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the San Antonio Spurs wore last game?**
 
-Right here. Last game, a 109-96 win at the Pelicans on December 20, the Spurs wore the silver Statement Edition jersey with SAN ANTONIO. This page is the Spurs uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 118-103 win over the Bucks on December 21, the Spurs wore the black Icon Edition jersey. This page is the Spurs uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Spurs are 24-6 through 30 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Icon Edition year first, 26 games, with 24 Association Edition, 12 Statement Edition, 12 City Edition and 8 Classic Edition. This page logs what is actually worn every game, updated the morning after.
+The Spurs are 25-6 through 31 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Icon Edition year first, 26 games, with 24 Association Edition, 12 Statement Edition, 12 City Edition and 8 Classic Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

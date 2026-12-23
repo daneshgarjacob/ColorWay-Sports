@@ -3,7 +3,7 @@ title: "Knicks Jersey Schedule 2026-27: What The Knicks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #F58426 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["new-york-knicks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Knicks wore the white Association Edition jersey in their last game, a 108-105 loss at the Wizards on Friday, December 18. Next is Monday, December 21 at the Cavaliers, in the white Association Edition jersey, with the Cavaliers in the black Statement Edition jersey with gold C. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Knicks wore the white Association Edition jersey in their last game, a 107-100 loss at the Cavaliers on Monday, December 21. Next is Wednesday, December 23 at home against the Jazz, in the royal blue and black spray Specter Edition jersey, with the Jazz in the white Association Edition jersey with purple mountains. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 15-13. They have worn the Association Edition 16 times, the Statement Edition six times, the Icon Edition five times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 42 games. The next special night is **Wednesday, December 23 vs the Jazz**: the royal blue and black spray Specter Edition jersey, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
+**Season so far:** 29 games played, 15-14. They have worn the Association Edition 17 times, the Statement Edition six times, the Icon Edition five times and the Specter Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 42 games. The next special night is **Wednesday, December 23 vs the Jazz**: the royal blue and black spray Specter Edition jersey, the first of two Specter Edition games left. The Specter is broken down in our [Specter Edition guide](/stories/nba-specter-edition-jerseys-2026-27). Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Knicks Specter Edition, official photos out November 23:** the Specter jersey, with grainy royal blue and black vertical stripes, black numbers outlined in orange and an orange NEW YORK wordmark, is worn three times, all at home: **November 29 vs the Hawks** (the debut, worn in a 132-108 loss), **December 23 vs the Jazz** and **December 27 vs the Nets**. It goes on sale November 30. Photos, details and our grade: [Knicks Specter Edition Jersey](/stories/knicks-specter-edition-jersey-2026-27).
@@ -27,7 +27,7 @@ teams: ["new-york-knicks"]
 ## How Many Times the Knicks Wear Each Jersey in 2026-27
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
-  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">42</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">17 home, 25 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 16 so far</div></div>
+  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">42</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">17 home, 25 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 17 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">14</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">10 home, 4 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 6 so far</div></div>
   <div style="background: #006BB6; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">12</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">0 home, 12 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 5 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">11</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 0 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
@@ -82,7 +82,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 <!-- nba-uniform-counts:faq:start -->
 **What jersey do the New York Knicks wear the most in 2026-27?**
 
-The Association Edition, scheduled for 42 of 82 games with a posted call (17 home, 25 road), and worn 16 times so far. Then it goes Statement Edition 14, Icon Edition 12, City Edition 11, Specter Edition 3.
+The Association Edition, scheduled for 42 of 82 games with a posted call (17 home, 25 road), and worn 17 times so far. Then it goes Statement Edition 14, Icon Edition 12, City Edition 11, Specter Edition 3.
 
 **When do the New York Knicks wear their City Edition jersey?**
 
@@ -103,7 +103,7 @@ Association Edition, Statement Edition, Icon Edition, City Edition and Specter E
 
 **What are the New York Knicks wearing tonight?**
 
-The next Knicks game is Monday, December 21 at the Cavaliers, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Knicks game is Wednesday, December 23 vs the Jazz, in the royal blue and black spray Specter Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the New York Knicks wear in a season?**
 
@@ -111,10 +111,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the New York Knicks wore last game?**
 
-Right here. Last game, a 108-105 loss at the Wizards on December 18, the Knicks wore the white Association Edition jersey. This page is the Knicks uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 107-100 loss at the Cavaliers on December 21, the Knicks wore the white Association Edition jersey. This page is the Knicks uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Knicks are 15-13 through 28 games, and the Association Edition has been on the floor most, 16 times. For the full season it is an Association Edition year first, 42 games, with 14 Statement Edition, 12 Icon Edition, 11 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
+The Knicks are 15-14 through 29 games, and the Association Edition has been on the floor most, 17 times. For the full season it is an Association Edition year first, 42 games, with 14 Statement Edition, 12 Icon Edition, 11 City Edition and 3 Specter Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

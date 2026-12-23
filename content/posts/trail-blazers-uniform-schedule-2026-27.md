@@ -3,7 +3,7 @@ title: "Trail Blazers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Trail Blazers wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Trail Blazers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["portland-trail-blazers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Trail Blazers wore the white Association Edition jersey in their last game, a 119-108 overtime win at the Hornets on Saturday, December 19. Next is Monday, December 21 at the Nets, in the black Icon Edition jersey, with the Nets in the white Association Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Trail Blazers wore the black Icon Edition jersey in their last game, a 112-95 loss at the Nets on Monday, December 21. Next is Wednesday, December 23 at the Celtics, in the black Icon Edition jersey, with the Celtics in the white Association Edition jersey. This page has every jersey in the Trail Blazers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 17-11. They have worn the Association Edition 13 times, the Statement Edition ten times and the Icon Edition five times, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Friday, January 15 vs the Kings**: the cream City Edition jersey with red ripcity, its first game of the season, the first of nine City Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 17-12. They have worn the Association Edition 13 times, the Statement Edition ten times and the Icon Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Friday, January 15 vs the Kings**: the cream City Edition jersey with red ripcity, its first game of the season, the first of nine City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -27,7 +27,7 @@ teams: ["portland-trail-blazers"]
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">29</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">14 home, 15 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 13 so far</div></div>
   <div style="background: #E03A3E; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">13 home, 11 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 10 so far</div></div>
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">20</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 13 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 5 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">20</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 13 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 6 so far</div></div>
   <div style="background: #EFE3C6; color: #14284b; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">9</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 2 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
 
@@ -89,7 +89,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the Portland Trail Blazers wearing tonight?**
 
-The next Trail Blazers game is Monday, December 21 at the Nets, in the black Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Trail Blazers game is Wednesday, December 23 at the Celtics, in the black Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Portland Trail Blazers wear in a season?**
 
@@ -97,10 +97,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Portland Trail Blazers wore last game?**
 
-Right here. Last game, a 119-108 overtime win at the Hornets on December 19, the Trail Blazers wore the white Association Edition jersey. This page is the Trail Blazers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 112-95 loss at the Nets on December 21, the Trail Blazers wore the black Icon Edition jersey. This page is the Trail Blazers uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Trail Blazers are 17-11 through 28 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 29 games, with 24 Statement Edition, 20 Icon Edition and 9 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Trail Blazers are 17-12 through 29 games, and the Association Edition has been on the floor most, 13 times. For the full season it is an Association Edition year first, 29 games, with 24 Statement Edition, 20 Icon Edition and 9 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

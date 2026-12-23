@@ -3,6 +3,7 @@ title: "Why Are The Ducks Wearing Green? The Mighty Ducks Movie Colors, Back As 
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-21"
+updatedDate: "2026-12-22"
 excerpt: "Why are the Ducks wearing green? The jade green jersey with purple sleeves and the duck mask is Anaheim's Hometown Remix jersey, built on the colors the District 5 Ducks wore in The Mighty Ducks movies. Here is what is on it, why it says Orange Country, when the Ducks wear it and their record in it."
 gradient: "linear-gradient(135deg, #00875A 0%, #3d1f6b 55%, #F2C200 130%)"
 cardStyle: words
@@ -13,7 +14,7 @@ league: "nhl"
 teams: ["anaheim-ducks", "vegas-golden-knights"]
 ---
 
-**The Ducks are wearing green because it is their Hometown Remix jersey, and its jade green, deep purple and gold are the colors the District 5 Ducks wore in The Mighty Ducks movies in the 1990s, according to [the team](https://www.nhl.com/ducks/news/a-mighty-remix).** Anaheim wears it at home against the Vegas Golden Knights on Tuesday, December 22, at 6:30 p.m. PT (9:30 p.m. ET) at Honda Center, on TNT and truTV, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401892993). The team lists the game as one of its 10 Hometown Remix nights in [its announcement](https://www.nhl.com/ducks/news/ducks-unveil-hometown-remix-jersey-for-2026-27-season).
+**The Ducks are wearing green because it is their Hometown Remix jersey, and its jade green, deep purple and gold are the colors the District 5 Ducks wore in The Mighty Ducks movies in the 1990s, according to [the team](https://www.nhl.com/ducks/news/a-mighty-remix).** Anaheim wore it at Honda Center on Tuesday, December 22 and beat the Vegas Golden Knights 3-1, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401892993), with Vegas in its white road sweater. The team listed the game as one of its 10 Hometown Remix nights in [its announcement](https://www.nhl.com/ducks/news/ducks-unveil-hometown-remix-jersey-for-2026-27-season).
 
 ## Why Green Instead Of Orange
 
@@ -53,14 +54,15 @@ It has been a hit. On reveal day, November 2, the Ducks team store sold the most
 
 ## The Ducks' Record In Green
 
-**2-2.** From our game logs, checked against [ESPN](https://www.espn.com/nhl/team/schedule/_/name/ana) scores:
+**3-2.** From our game logs, checked against [ESPN](https://www.espn.com/nhl/team/schedule/_/name/ana) scores:
 
 - **Nov. 8 vs. Pittsburgh:** won 5-2 in the debut.
 - **Nov. 11 vs. Nashville:** lost 4-2.
 - **Nov. 27 vs. Los Angeles:** lost 5-3.
 - **Dec. 6 vs. Winnipeg:** won 4-3.
+- **Dec. 22 vs. Vegas:** won 3-1.
 
-Tuesday against Vegas is the fifth of 10 nights, all at home. The rest: Jan. 8 vs. Dallas, Jan. 12 vs. the Rangers, Feb. 24 vs. Seattle, March 5 vs. Tampa Bay and March 18 vs. Utah.
+Tuesday against Vegas was the fifth of 10 nights, all at home. The rest: Jan. 8 vs. Dallas, Jan. 12 vs. the Rangers, Feb. 24 vs. Seattle, March 5 vs. Tampa Bay and March 18 vs. Utah.
 
 Every Ducks game and sweater is on our [Ducks 2026-27 uniform schedule](/stories/ducks-uniform-schedule-2026-27), and the Golden Knights' side is on the [Golden Knights 2026-27 uniform schedule](/stories/golden-knights-uniform-schedule-2026-27). All 32 designs are in our [NHL Hometown Remix guide](/stories/nhl-hometown-remix-2026-27), every team's record is in [Hometown Remix jerseys, record by team](/stories/nhl-hometown-remix-jerseys-record-2026-27), and we rank this one 16th in [all 32 Hometown Remix jerseys, ranked](/stories/nhl-hometown-remix-jerseys-ranked).
 
@@ -84,11 +86,11 @@ It is an intentional play on words on Orange County, stitched into the hem, acco
 
 **When do the Ducks wear the green jersey?**
 
-10 home games in 2026-27. Tuesday, December 22 against Vegas is the fifth, and the last is March 18 against Utah.
+10 home games in 2026-27. Tuesday, December 22 against Vegas, a 3-1 win, was the fifth. The next is January 8 against Dallas, and the last is March 18 against Utah.
 
 **What is the Ducks' record in the green jersey?**
 
-2-2 through December 20, 2026.
+3-2 through December 22, 2026.
 
 **Have the Ducks worn green before?**
 

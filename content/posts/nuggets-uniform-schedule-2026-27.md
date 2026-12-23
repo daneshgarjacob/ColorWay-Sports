@@ -3,7 +3,7 @@ title: "Nuggets Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Nuggets wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Nuggets wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0E2240 0%, #FEC524 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["denver-nuggets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Nuggets wore the navy Icon Edition jersey in their last game, a 114-106 loss to the Lakers on Saturday, December 19. Next is Monday, December 21 at the Clippers, in the white Association Edition jersey, with the Clippers in the royal blue Icon Edition jersey. This page has every jersey in the Nuggets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Nuggets wore the white Association Edition jersey in their last game, a 126-88 win at the Clippers on Monday, December 21. Next is Wednesday, December 23 at the Lakers, in the white Association Edition jersey, with the Lakers in the black Specter Edition jersey with purple streaks. This page has every jersey in the Nuggets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 26 games played, 14-12. They have worn the Association Edition 11 times, the Icon Edition nine times and the Statement Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 23 games. The next special night is **Sunday, December 27 vs the Pacers**: the orange ABA Denver Classic Edition jersey, its first game of the season, the first of nine Classic Edition games left. Every game is in the table below.
+**Season so far:** 27 games played, 15-12. They have worn the Association Edition 12 times, the Icon Edition nine times and the Statement Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 23 games. The next special night is **Sunday, December 27 vs the Pacers**: the orange ABA Denver Classic Edition jersey, its first game of the season, the first of nine Classic Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 **Update, October 12 (confirmed):** The September leak was right. The Nuggets released their 2026-27 Classic Edition on October 12: an orange **Throwback Nights** jersey in Denver Rockets colors with an arched DENVER and the original Rockets logo on the shorts, plus a new orange **ABA court**. Denver wears it for **seven home games**, all marked in the table below. The full story of the leak is in our [NBA Hardwood Classics leak post](/stories/nba-hardwood-classics-2026-27-nuggets-spurs-aba-jerseys-leak).
@@ -27,7 +27,7 @@ teams: ["denver-nuggets"]
 ## How Many Times the Nuggets Wear Each Jersey in 2026-27
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
-  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">23</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">3 home, 20 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
+  <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">23</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">3 home, 20 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
   <div style="background: #0E2240; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">23</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 11 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
   <div style="background: #1D428A; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">17</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 5 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 6 so far</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">10</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">7 home, 3 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
@@ -87,7 +87,7 @@ Denver wears it seven times, all at Ball Arena: December 27 vs Indiana, January 
 <!-- nba-uniform-counts:faq:start -->
 **What jersey do the Denver Nuggets wear the most in 2026-27?**
 
-The Association Edition, scheduled for 23 of 82 games with a posted call (3 home, 20 road), and worn 11 times so far. Then it goes Icon Edition 23, Statement Edition 17, City Edition 10, Classic Edition 9.
+The Association Edition, scheduled for 23 of 82 games with a posted call (3 home, 20 road), and worn 12 times so far. Then it goes Icon Edition 23, Statement Edition 17, City Edition 10, Classic Edition 9.
 
 **When do the Denver Nuggets wear their City Edition jersey?**
 
@@ -112,7 +112,7 @@ Seven home games at Ball Arena: December 27 vs the Pacers, January 21 vs the Wiz
 
 **What are the Denver Nuggets wearing tonight?**
 
-The next Nuggets game is Monday, December 21 at the Clippers, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Nuggets game is Wednesday, December 23 at the Lakers, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Denver Nuggets wear in a season?**
 
@@ -120,10 +120,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Denver Nuggets wore last game?**
 
-Right here. Last game, a 114-106 loss to the Lakers on December 19, the Nuggets wore the navy Icon Edition jersey. This page is the Nuggets uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 126-88 win at the Clippers on December 21, the Nuggets wore the white Association Edition jersey. This page is the Nuggets uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Nuggets are 14-12 through 26 games, and the Association Edition has been on the floor most, 11 times. For the full season it is an Association Edition year first, 23 games, with 23 Icon Edition, 17 Statement Edition, 10 City Edition and 9 Classic Edition. This page logs what is actually worn every game, updated the morning after.
+The Nuggets are 15-12 through 27 games, and the Association Edition has been on the floor most, 12 times. For the full season it is an Association Edition year first, 23 games, with 23 Icon Edition, 17 Statement Edition, 10 City Edition and 9 Classic Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

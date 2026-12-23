@@ -29,7 +29,7 @@ Here are all four New York Jets jerseys for 2026, ranked worst to first and grad
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/1997652353298706550"></a></blockquote>
 </div>
 
-Gotham City Football is the Jets' entry in the NFL x Nike Rivalries program, a dark green jersey with UCLA-style shoulder stripes and gothic numbers, worn under a black gloss helmet with an italic JETS wordmark. It debuted in December 2025 with the AFC East wave and has one date in 2026: the home finale against the New England Patriots on Sunday, December 27.
+Gotham City Football is the Jets' entry in the NFL x Nike Rivalries program, a dark green jersey with UCLA-style shoulder stripes and gothic numbers, worn under a black gloss helmet with an italic JETS wordmark. It debuted in December 2025 with the AFC East wave and has one date in 2026: the home game against the New England Patriots on Sunday, December 27.
 
 The shoulder stripes are the best Jets stripes in decades, a real piece of the franchise's 1960s and 1970s look, and the black helmet is a genuine idea rather than a color swap. The trouble is the base. The green is pushed so dark that under stadium lights it reads swamp rather than Jets green, and the comic book theme is doing work a franchise with a good nickname does not need.
 
@@ -127,4 +127,4 @@ Once, at home against the Miami Dolphins on Sunday, October 25, the team's First
 
 **When do the Jets wear the Gotham City jersey in 2026?**
 
-Once, in the home finale against the New England Patriots on Sunday, December 27. Rivalries uniforms are worn at home against a division rival.
+Once, at home against the New England Patriots on Sunday, December 27. Rivalries uniforms are almost always worn at home against a division rival.

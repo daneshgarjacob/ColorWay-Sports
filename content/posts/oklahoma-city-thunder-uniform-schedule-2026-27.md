@@ -2,8 +2,8 @@
 title: "OKC Thunder Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-21"
-excerpt: "What are the Thunder wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-22"
+excerpt: "What are the Thunder wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #007AC1 0%, #EF3B24 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["oklahoma-city-thunder"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Thunder wore the white Association Edition jersey in their last game, a 120-110 win at the Hawks on Sunday, December 20. Next is Tuesday, December 22 at home against the Pistons, in the orange Statement Edition jersey, with the Pistons in the royal blue Icon Edition jersey. This page has every jersey in the Thunder closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Thunder wore the white Association Edition jersey in their last game, a 120-110 win at the Hawks on Sunday, December 20. Next is Tuesday, December 22 at home against the Pistons, in the orange Statement Edition jersey, with the Pistons in the royal blue Icon Edition jersey. This page has every jersey in the Thunder closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

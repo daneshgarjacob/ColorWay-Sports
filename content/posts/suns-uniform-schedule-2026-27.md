@@ -3,7 +3,7 @@ title: "Suns Jersey Schedule 2026-27: What The Suns Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Suns wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Suns wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D1160 0%, #E56020 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["phoenix-suns"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Suns wore the black Statement Edition jersey with PHOENIX in their last game, a 105-96 win at the Grizzlies on Sunday, December 20. Next is Monday, December 21 at the Timberwolves, in the black Statement Edition jersey with PHOENIX, with the Timberwolves in the white Association Edition jersey. This page has every jersey in the Suns closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Suns wore the black Statement Edition jersey with PHOENIX in their last game, a 119-113 win at the Timberwolves on Monday, December 21. Next is Wednesday, December 23 at home against the Pacers, in the purple Icon Edition jersey, with the Pacers in the gold pinstriped Statement Edition jersey. This page has every jersey in the Suns closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 28 games played, 14-14. They have worn the Statement Edition 11 times, the Association Edition nine times and the Icon Edition eight times, every game as scheduled. For the full season the Association Edition is scheduled most, 24 games. The next special night is **Monday, January 18 at the Clippers**: the black City Edition jersey with Valley sunset, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
+**Season so far:** 29 games played, 15-14. They have worn the Statement Edition 12 times, the Association Edition nine times and the Icon Edition eight times, every game as scheduled. For the full season the Association Edition is scheduled most, 24 games. The next special night is **Monday, January 18 at the Clippers**: the black City Edition jersey with Valley sunset, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -26,7 +26,7 @@ teams: ["phoenix-suns"]
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">4 home, 20 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 9 so far</div></div>
-  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">14 home, 10 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 11 so far</div></div>
+  <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">24</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">14 home, 10 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
   <div style="background: #1D1160; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">23</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">15 home, 8 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 8 so far</div></div>
   <div style="background: #000000; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">11</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">8 home, 3 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
@@ -89,7 +89,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the Phoenix Suns wearing tonight?**
 
-The next Suns game is Monday, December 21 at the Timberwolves, in the black Statement Edition jersey with PHOENIX. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Suns game is Wednesday, December 23 vs the Pacers, in the purple Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Phoenix Suns wear in a season?**
 
@@ -97,10 +97,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Phoenix Suns wore last game?**
 
-Right here. Last game, a 105-96 win at the Grizzlies on December 20, the Suns wore the black Statement Edition jersey with PHOENIX. This page is the Suns uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 119-113 win at the Timberwolves on December 21, the Suns wore the black Statement Edition jersey with PHOENIX. This page is the Suns uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Suns are 14-14 through 28 games, and the Statement Edition has been on the floor most, 11 times. For the full season it is an Association Edition year first, 24 games, with 24 Statement Edition, 23 Icon Edition and 11 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Suns are 15-14 through 29 games, and the Statement Edition has been on the floor most, 12 times. For the full season it is an Association Edition year first, 24 games, with 24 Statement Edition, 23 Icon Edition and 11 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->

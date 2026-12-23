@@ -3,7 +3,7 @@ title: "Grizzlies Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
 updatedDate: "2026-12-22"
-excerpt: "What are the Grizzlies wearing tonight? Their 2026-27 jersey schedule, updated December 21: every game's uniform, last game and next, with counts."
+excerpt: "What are the Grizzlies wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #5D76A9 0%, #12173F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,11 +14,11 @@ teams: ["memphis-grizzlies"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 21.** The Grizzlies wore the light blue Statement Edition jersey in their last game, a 105-96 loss to the Suns on Sunday, December 20. Next is Monday, December 21 at the Pelicans, in the navy Icon Edition jersey, with the Pelicans in the white Association Edition jersey. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 22.** The Grizzlies wore the navy Icon Edition jersey in their last game, a 102-90 win at the Pelicans on Monday, December 21. Next is Wednesday, December 23 at home against the Raptors, in the navy Icon Edition jersey, with the Raptors in the red Icon Edition jersey. This page has every jersey in the Grizzlies closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 30 games played, 19-11. They have worn the Association Edition 12 times, the Statement Edition 12 times and the Icon Edition six times, every game as scheduled. For the full season the Association Edition is scheduled most, 27 games. The next special night is **Saturday, January 16 vs the Cavaliers**: the midnight blue City Edition jersey with gold trim, its first game of the season, the first of 14 City Edition games left. Every game is in the table below.
+**Season so far:** 31 games played, 20-11. They have worn the Association Edition 12 times, the Statement Edition 12 times and the Icon Edition seven times, every game as scheduled. For the full season the Association Edition is scheduled most, 27 games. The next special night is **Saturday, January 16 vs the Cavaliers**: the midnight blue City Edition jersey with gold trim, its first game of the season, the first of 14 City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -27,7 +27,7 @@ teams: ["memphis-grizzlies"]
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Association Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">27</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">11 home, 16 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
   <div style="background: #5D76A9; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Statement Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">25</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">12 home, 13 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 12 so far</div></div>
-  <div style="background: #12173F; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">16</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 6 so far</div></div>
+  <div style="background: #12173F; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">Icon Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">16</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 7 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 7 so far</div></div>
   <div style="background: #0C2340; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.85;">City Edition</div><div style="font-size: 2.2em; font-weight: 900; line-height: 1.1; margin-top: 6px;">14</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">9 home, 5 road</div><div style="font-size: 0.85em; font-weight: 600; margin-top: 2px;">Worn 0 so far</div></div>
 </div>
 
@@ -87,7 +87,7 @@ Association Edition, Statement Edition, Icon Edition and City Edition. Four jers
 
 **What are the Memphis Grizzlies wearing tonight?**
 
-The next Grizzlies game is Monday, December 21 at the Pelicans, in the navy Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Grizzlies game is Wednesday, December 23 vs the Raptors, in the navy Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Memphis Grizzlies wear in a season?**
 
@@ -95,10 +95,10 @@ Four in a normal NBA season: Association, Icon, Statement and City Edition, plus
 
 **Where can I see what the Memphis Grizzlies wore last game?**
 
-Right here. Last game, a 105-96 loss to the Suns on December 20, the Grizzlies wore the light blue Statement Edition jersey. This page is the Grizzlies uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
+Right here. Last game, a 102-90 win at the Pelicans on December 21, the Grizzlies wore the navy Icon Edition jersey. This page is the Grizzlies uniform record for 2026-27. Every other club is in the [NBA uniform schedule hub](/stories/nba-uniform-schedule-2026-27), and we run the same format for [every NFL club](/stories/nfl-uniform-schedule-2026) and [every MLB club](/stories/mlb-uniform-schedule-2026).
 
 ## The Bottom Line
 
 <!-- nba-uniform-counts:bottom:start -->
-The Grizzlies are 19-11 through 30 games, and the Association Edition has been on the floor most, 12 times. For the full season it is an Association Edition year first, 27 games, with 25 Statement Edition, 16 Icon Edition and 14 City Edition. This page logs what is actually worn every game, updated the morning after.
+The Grizzlies are 20-11 through 31 games, and the Association Edition has been on the floor most, 12 times. For the full season it is an Association Edition year first, 27 games, with 25 Statement Edition, 16 Icon Edition and 14 City Edition. This page logs what is actually worn every game, updated the morning after.
 <!-- nba-uniform-counts:bottom:end -->
