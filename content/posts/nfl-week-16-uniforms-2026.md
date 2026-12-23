@@ -98,7 +98,17 @@ Red and white against navy and orange. See the [Bills 2026 uniform schedule](/st
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rams' Christmas Day uniform announcement, August 14, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
-**Friday, 8:15 p.m. ET, FOX.** Both teams announced on August 14 that they would wear their Rivalries uniforms, **confirmed**, and the Seahawks say it is the first game in which both teams do. Seattle wears its **iridescent green helmet with a chrome finish, a wolf grey jersey with green numbers and wolf grey pants**, with a soundwave pattern on the shoulders for the crowd noise.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2135503126954393938"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The coldest Christmas fits," Seattle's Rivalries uniform photos, December 22, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2135498155009647082"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Midnight Mode activated," the Rams' Week 16 game graphic, December 22, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
+
+**Friday, 8:15 p.m. ET, FOX.** Both teams announced on August 14 that they would wear their Rivalries uniforms, **confirmed**, and the Seahawks say it is the first game in which both teams do. Seattle wears its **iridescent green helmet with a chrome finish, a wolf grey jersey with green numbers and wolf grey pants**, with a soundwave pattern on the shoulders for the crowd noise. On December 22 the team posted photos of it with navy sleeves and navy socks, and the Rams posted their game graphic with the caption "Midnight Mode activated."
 
 The Rams wear **Midnight Mode**: a **matte, near-black helmet with yellow horns, and a near-black jersey and pants with royal blue and yellow accents**. Each uniform gets this one date in 2026, and each is 1-0 since it came out in 2025, with both wins against the other team.
 
@@ -163,7 +173,7 @@ Red against white and gold in the Superdome. See the [Saints 2026 uniform schedu
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"New look this week," a logo post from December 22, via <a href="https://x.com/nyjets" target="_blank" rel="noopener">@nyjets</a></p>
 
-**Sunday, 1:00 p.m. ET, CBS.** The Jets named three special games for 2026 before the season, and the **Gotham City** Rivalries uniform against the Patriots is the last of them, **confirmed**: a **dark green jersey with gothic numbers and shoulder stripes under a gloss black helmet with an italic JETS wordmark**. On December 22 the team posted a gothic "NY" logo captioned "new look this week," without showing a uniform. The Jets have not worn this set yet in 2026.
+**Sunday, 1:00 p.m. ET, CBS.** The Jets named three special games for 2026 before the season, and the **Gotham City** Rivalries uniform against the Patriots is the last of them, **confirmed**: a **dark green jersey with gothic numbers and shoulder stripes under a gloss black helmet with an italic JETS wordmark**. On December 22 the team posted a gothic "NY" logo captioned "new look this week," without showing a uniform, and then an illustrated "Welcome to Gotham City" poster captioned "rivalries week." The Jets have not worn this set yet in 2026.
 
 New England is **expected** in **white** with the silver helmet, the road set our Patriots page has for this trip. The Patriots are 3-4 in white, and 2-1 when they pair it with navy pants, the look they wore to win at Kansas City on Monday night.
 

@@ -3,7 +3,7 @@ topViewsRank: 10
 title: "Jets Uniform Schedule 2026: What The Jets Wear This Week"
 category: NFL
 date: "2026-08-10"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-22"
 excerpt: "The Jets uniform this week and every 2026 game: the all-white White Out, the Classic throwback and the Gotham City Rivalries jersey."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 60%, #1f7a55 130%)"
 coverImage: "/images/posts/jets-uniform-schedule-2026/cover.jpg"
@@ -104,6 +104,12 @@ The team laid out the full combination on October 22: the white helmet with gree
 ## Gotham City Rivalries (Week 16 vs. Patriots, Confirmed)
 
 The Gotham City Football uniform is the Jets' entry in the NFL x Nike Rivalries program, and it returns for the home finale against New England on Sunday, December 27. The Jets came into the program with the 2025 AFC East wave alongside the Bills, Dolphins, and Patriots, and the rule is the same for everyone: the uniform comes out at a home game against a division rival.
+
+**Update, December 22:** the Jets posted twice about it on Tuesday. The first post is a gothic "NY" logo under a jet silhouette, captioned "new look this week." The second, captioned "rivalries week," is an illustrated poster that reads "Welcome to Gotham City" with "Pats vs Jets, Sun. Dec 27, 1PM" along the bottom, and its drawing shows Jets players in a dark helmet with a slanted JETS wordmark and a dark jersey with striped shoulders. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2135499388264853954"></a></blockquote>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Rivalries week," the Jets' Gotham City poster, December 22, via <a href="https://x.com/nyjets" target="_blank" rel="noopener">@nyjets</a></p>
 
 Closing the home schedule with it is the right call. A Jets-Patriots December date at MetLife is the exact matchup the program was built to dress up, and there is a Rivalries giveaway attached. For the wider background, see our [explainer on the NFL Rivalries uniform program](/stories/what-is-the-nfl-rivalries-uniform-program).
 

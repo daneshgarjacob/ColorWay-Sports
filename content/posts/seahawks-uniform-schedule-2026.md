@@ -100,6 +100,12 @@ The Seahawks came into the program with the first wave in 2025 alongside the res
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2135486383502565590"></a></blockquote>
 
+**Update, December 22, afternoon:** Seattle followed the poster with photos of the uniform itself. A post captioned "The coldest Christmas fits" shows the dark iridescent helmet, the wolf grey jersey with the striped pattern across the shoulders, wolf grey pants, navy sleeves and navy socks, and a second post, "The return of Rivalries," shows the uniform with the words "Rivalries, Friday."
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2135503126954393938"></a></blockquote>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The coldest Christmas fits," Seattle's Rivalries uniform photos, December 22, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
+
 That has not happened before in the program, and it is the version of Rivalries the league presumably wanted all along. A single team in a special uniform reads as a merchandise drop. Two rivals in matching-concept uniforms on the biggest regular-season stage of the year reads as an event. Whatever you think of the jerseys individually, the staging here is the best the program has managed. See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) for their side of it.
 
 For the background on how the waves and the rules work, see our [Rivalries program explainer](/stories/what-is-the-nfl-rivalries-uniform-program).

@@ -3,7 +3,7 @@ topViewsRank: 12
 title: "Rams Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-07-24"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-22"
 excerpt: "The Rams uniform this week and every 2026 game: royal five times, white eight, plus Classic Sol, Fearsome White and Midnight Mode."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 coverImage: "/images/posts/rams-leaked-alternate-jerseys-2026/rams-five-uniforms-lineup.jpg"
@@ -19,6 +19,12 @@ homepageFeature: true
 The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every one of the 17 games has a jersey. The alternate dates were set in August: the gold **Classic Sol** twice, both in prime time, the royal-and-white **Fearsome White** once on the holiday slate, and the black **Midnight Mode** Rivalries jersey on Christmas Day at Seattle. The September 1 release filled in the other 13: primary royal five times, primary white eight times, and the white count includes one home game, Week 15 against Dallas, where the Rams are wearing white on purpose to make the Cowboys wear navy. Here is the full Rams 2026 uniform schedule, week by week, as the team announced it.
 
 **Update, December 20: what the Rams wore in Week 15.** Los Angeles beat the **Dallas Cowboys 30-23** at SoFi Stadium in **the royal helmet, white jersey and white pants** it posted on December 17, as ESPN's game photos show. The Cowboys wore the navy jersey, as scheduled, but with the **white helmet** and white pants rather than the silver helmet. Blake Corum rushed for 150 yards and a touchdown, and the win eliminated Dallas from playoff contention, according to ESPN's game recap. The Rams are 8-6. Next up is Week 16 at Seattle on Christmas Day, Friday, December 25, at 8:15 p.m. ET on FOX, in the black Midnight Mode Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 22:** Los Angeles posted its Week 16 game graphic, captioned "Midnight Mode activated." It shows Rams players in the near-black helmet with yellow horns, the near-black jersey with yellow and royal blue on the shoulders and near-black pants, and lists the game at Seattle as Friday, December 25, at 5:15 p.m. Pacific. The Seahawks wear their grey Rivalries uniform. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2135498155009647082"></a></blockquote>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Midnight Mode activated," the Rams' Week 16 game graphic, December 22, via <a href="https://x.com/RamsNFL" target="_blank" rel="noopener">@RamsNFL</a></p>
 
 **Why the Rams wear black on Christmas:** what Midnight Mode is, what every detail means and the Rams' 1-0 record in it are in [why are the Rams wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
 
