@@ -64,7 +64,7 @@ Christmas Eve is the second and last Kelly Green game of 2026. The Eagles come i
 
 ## What Are The Texans Wearing?
 
-Houston wears the **navy helmet, white jersey, red pants and white socks**, from the team's Week 16 Threads graphic on December 22. The season is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+Houston wears the **navy helmet, white jersey, red pants and white socks**, from the team's Week 16 Threads graphic on December 22. More in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). The season is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
 

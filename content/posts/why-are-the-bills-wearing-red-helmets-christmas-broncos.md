@@ -3,7 +3,7 @@ title: "Why Are The Bills Wearing Red Helmets? The 1984 To 2011 Helmet Returns F
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 excerpt: "Why are the Bills wearing red helmets on Christmas? Buffalo wore a red helmet from 1984 until its 2011 rebrand, the era of four straight Super Bowl trips, and the team announced in August that it would bring the red shell back with white jerseys and white pants for Christmas Day at Denver. Here is the history and the Bills' record in it."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 cardStyle: words
@@ -61,7 +61,7 @@ This is the second straight season the Bills have brought the red helmet back, t
 
 ## What Are The Broncos Wearing?
 
-**Midnight Navy**, Denver's alternate, as the Broncos announced on August 12. Why Denver picked navy, and its 3-0 record in it, is in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). It is a rematch of last season's divisional playoff game, which Denver won 33-30 in overtime, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772982).
+**Midnight Navy**, Denver's alternate, as the Broncos announced on August 12, with the **white helmet** [the team confirmed on December 22](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills). Why Denver picked navy, and its 3-0 record in it, is in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). It is a rematch of last season's divisional playoff game, which Denver won 33-30 in overtime, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772982).
 
 Every Bills game and uniform is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026), and Denver's is on the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026). All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026), and our ranking of every Buffalo look is in [Bills jerseys 2026, ranked](/stories/bills-jerseys-2026-ranked).
 
@@ -97,6 +97,6 @@ No. The red helmet is a separate piece. Buffalo's red alternate jersey is a diff
 
 **What are the Broncos wearing against the Bills?**
 
-Their Midnight Navy alternate.
+Their white helmet and Midnight Navy alternate jersey.
 
 *Sources: the Buffalo Bills' Christmas red helmet announcement (August 25, 2026) and "Top 5 Bills games in the red helmets" (July 22, 2025), NFL.com's 2025 red helmet story, the Bills' posts on X, including the December 22 Week 16 uniform graphic, the Denver Broncos' Midnight Navy announcement (August 12, 2026), and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Buffalo Bills, the Denver Broncos or the NFL.*

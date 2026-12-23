@@ -3,7 +3,7 @@ topViewsRank: 8
 title: "Texans Uniform Schedule 2026: What The Texans Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 excerpt: "The Texans uniform this week and every 2026 game: Battle Red, the white-helmet Rivalries uniform and Houston's record in each look."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
@@ -15,7 +15,7 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
-**Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans).
+**Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans). Houston's side is in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles).
 
 **Update, December 22: Week 16 is confirmed, white jersey and red pants.** The Texans posted their Week 16 Threads graphic for Christmas Eve at Philadelphia, captioned "TNF FIT." It shows Tank Dell in the **navy helmet, white jersey, red pants and white socks**, with the 25th season patch on the chest. The Eagles wear Kelly Green. Kickoff is Thursday, December 24, at 8:15 p.m. ET on Prime Video.
 
@@ -102,7 +102,7 @@ Here is the whole season at a glance, with the final score under every game play
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Steelers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White · SNF</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Commanders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #03202F; color: #A5ACAF; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Deep Steel Blue · White Pants</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Red Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #0091DA; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Titans</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">Blue Alternate</div></div>
 </div>

@@ -2,11 +2,11 @@
 title: "Broncos Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-12"
-excerpt: "The Broncos wore Summit White with white pants to beat the Raiders 31-30 on Sunday, December 20, and wear Midnight Navy against the Bills on Christmas Day. Every 2026 game."
+excerpt: "The Broncos wore Summit White with white pants to beat the Raiders 31-30 on Sunday, December 20, and wear Midnight Navy with the white helmet against the Bills on Christmas Day. Every 2026 game."
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
 coverImage: "/images/posts/broncos-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 coverImageFit: "cover"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-denver-broncos.png"
@@ -17,6 +17,13 @@ teams: ["denver-broncos"]
 The Broncos did the thing more teams should do: they published the whole uniform schedule at once, all 17 games, jersey by jersey, before the season starts. No week-of guessing, no waiting for a Wednesday practice photo. Here is the complete Denver Broncos 2026 uniform schedule, and one honest complaint about how they spent their alternates.
 
 **Why the Broncos wear navy on Christmas:** what Midnight Navy is, why navy and Denver's 3-0 record in it are in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills).
+
+**Update, December 22: the white helmet is confirmed for Christmas.** The Broncos showed it on the last slide of a "Swipe to defrost" post, a white helmet in the snow under "Week 16, Bills at Broncos." [The team's release](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills) confirms the **Summit White helmet** with the **Midnight Navy jersey**. The pants and socks have not been announced. Kickoff is Friday, December 25, at 4:30 p.m. ET on Netflix.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2135451606103585134"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Broncos' "Swipe to defrost" post, with the white helmet on the last slide, December 22, via <a href="https://x.com/Broncos" target="_blank" rel="noopener">@Broncos</a></p>
 
 **Update, December 20: what the Broncos wore in Week 15.** Denver won **31-30 at the Las Vegas Raiders** in **the navy helmet, Summit White jersey and white pants** it posted on December 19, as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Bo Nix capped an 86-yard drive with a 14-yard touchdown pass to Troy Franklin with 40 seconds left, according to ESPN's game recap. The Broncos are 11-3. Next up is Week 16 against Buffalo at home on Christmas Day, Friday, December 25, at 4:30 p.m. ET on Netflix, in Midnight Navy. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
@@ -75,7 +82,7 @@ Nine games in Summit White, four in Sunset Orange, two in Midnight Navy, two in 
   <div style="background: #FB4F14; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Sunset Orange · Orange Pants · W 41-10</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jets</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Summit White · White Pants · W 24-22</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Summit White · White Pants</div></div>
-  <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bills</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Midnight Navy</div></div>
+  <div style="background: #0C2340; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Bills</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Midnight Navy &middot; White Helmet</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Patriots</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Summit White</div></div>
   <div style="background: #1b6ac9; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Chargers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Throwback</div></div>
 </div>
@@ -147,21 +154,19 @@ The set works because it is not a costume. Navy is not a color Denver borrowed f
 
 The execution is clean too. The deep navy base, the orange piping, the 5280 helmet bumper and the number treatment all read from distance, and the set avoids the trap most navy alternates fall into, which is going so dark the whole uniform becomes a silhouette on television. The orange is doing real work. We hold it at an A- rather than an A for one reason: the numbers get slightly lost against the navy at speed. That is a legibility problem, not a taste problem.
 
-### The Helmet Is Genuinely Undecided
+### The Christmas Helmet Is White
 
-This is the part worth being precise about, because it is already getting reported wrong.
+**Confirmed December 22:** Denver wears the **Summit White helmet** with the Midnight Navy jersey against the Bills, according to [the Broncos](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills). The team said the pants and socks will be announced ahead of the game.
 
-The announcement graphic shows two players in Midnight Navy, one in a navy helmet and one in a white helmet, and that has been read in a few places as a confirmed split, one helmet per game. It is not. The Broncos' own release says plainly that the team "will announce the corresponding helmet, pant and sock colors ahead of the matchups." Nothing has been assigned to a date.
+Denver has worn this jersey with both helmets:
 
-What the graphic is doing is showing you both options, and both have real precedent:
+- **In 2024**, the **Summit White helmet** with an all-Midnight Navy uniform, in a win over the Browns.
+- **In 2025**, the **primary metallic satin navy helmet** with the same all-navy set, against the Bengals.
+- **In Week 3 of 2026**, the navy helmet again, in a 30-26 win over the Rams.
 
-- **In 2024**, Denver paired the **Summit White helmet** with an all-Midnight Navy uniform and beat the Browns in it.
-- **In 2025**, Denver went the other way, pairing its **primary metallic satin navy helmet** with the same all-blue set against the Bengals.
+The Broncos are 2-1 in the Summit White helmet since the Mile High Collection debuted in 2024, and 1-0 when they pair it with Midnight Navy, per the team.
 
-Denver is 2-0 in Midnight Navy since the Mile High Collection arrived ahead of the 2024 season. Reading the graphic as a schedule is guessing. Reading it as a menu is closer to the truth.
-
-For what it is worth, we think the white helmet is the better of the two. The navy-on-navy version is handsome but it flattens out under stadium lights, and the white shell is what gives the set its contrast and lets the orange do something. If Denver wants the Christmas game to look like an event on Netflix, white is the shell that photographs.
-
+We think the white helmet is the better of the two. The navy-on-navy version is handsome but it flattens out under stadium lights, and the white shell gives the set its contrast and lets the orange do something.
 
 ## The Orange Crush Throwback: Only Twice, and That Is the Problem
 
@@ -236,11 +241,11 @@ How does every one of these jerseys stack up? See our [Broncos jerseys 2026 rank
 
 **What jersey are the Broncos wearing today?**
 
-Week 14 at the New York Jets, December 13, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 12 and as ESPN's game photos confirm. The Jets wore the green helmet, green jersey and white pants. Final: Broncos 24, Jets 22. We grade the matchup a C+. Week 15 at the Las Vegas Raiders, Sunday, December 20, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 19 and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Broncos 31, Raiders 30. We grade the matchup a B. Next up is Week 16 against the Bills at home on Friday, December 25, Christmas Day, in Midnight Navy. This answer updates every week. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
+Week 14 at the New York Jets, December 13, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 12 and as ESPN's game photos confirm. The Jets wore the green helmet, green jersey and white pants. Final: Broncos 24, Jets 22. We grade the matchup a C+. Week 15 at the Las Vegas Raiders, Sunday, December 20, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 19 and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Broncos 31, Raiders 30. We grade the matchup a B. Next up is Week 16 against the Bills at home on Friday, December 25, Christmas Day, in the white helmet and Midnight Navy jersey. This answer updates every week. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
 
 **What jerseys are the Broncos wearing this week?**
 
-Week 14 at the New York Jets, December 13, worn: the navy helmet, Summit White jersey and white pants, confirmed from ESPN's game photos. The Jets wore the green helmet, green jersey and white pants. Final: Broncos 24, Jets 22. We grade the matchup a C+. Week 15 at the Las Vegas Raiders, Sunday, December 20, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 19 and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Broncos 31, Raiders 30. We grade the matchup a B. Next up is Week 16 against the Bills at home on Friday, December 25, Christmas Day, in Midnight Navy. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
+Week 14 at the New York Jets, December 13, worn: the navy helmet, Summit White jersey and white pants, confirmed from ESPN's game photos. The Jets wore the green helmet, green jersey and white pants. Final: Broncos 24, Jets 22. We grade the matchup a C+. Week 15 at the Las Vegas Raiders, Sunday, December 20, worn: the navy helmet, Summit White jersey and white pants, as the team posted on December 19 and as ESPN's game photos show. The Raiders wore the silver helmet, black jersey and silver pants. Final: Broncos 31, Raiders 30. We grade the matchup a B. Next up is Week 16 against the Bills at home on Friday, December 25, Christmas Day, in the white helmet and Midnight Navy jersey. For the rest of the season: Denver published all 17 games: Summit White in Weeks 1, 4, 5, 7, 9, 12, 14, 15 and 17, Sunset Orange in Weeks 2, 8, 11 and 13, Midnight Navy in Weeks 3 and 16, and the Orange Crush throwback in Weeks 6 and 18. Week 10 is the bye.
 
 **What uniform did the Broncos wear last week?**
 
@@ -264,7 +269,7 @@ Week 3 against the Los Angeles Rams on Sunday Night Football on September 27, an
 
 **What helmet do the Broncos wear with the Midnight Navy jersey?**
 
-For Week 3 against the Rams it is the navy helmet with Midnight Navy pants, the full monochrome. Week 16 against Buffalo has not been announced; the Broncos confirm the helmet, pant and sock colors ahead of each game. Denver has worn this jersey with the Summit White helmet in 2024 against the Browns and with the primary metallic satin navy helmet in 2025 against the Bengals, so both are live options, and the announcement graphic shows both.
+For Week 3 against the Rams it is the navy helmet with Midnight Navy pants, the full monochrome. For Week 16 against Buffalo it is the Summit White helmet, which the team confirmed on December 22. Denver also wore the Summit White helmet with this jersey in 2024 against the Browns, and the navy helmet with it in 2025 against the Bengals.
 
 **Is Midnight Navy a throwback?**
 
@@ -272,7 +277,7 @@ No. It is a modern alternate from the Mile High Collection, introduced ahead of 
 
 **What are the Broncos wearing on Christmas Day 2026?**
 
-The Midnight Navy jersey, against the Buffalo Bills. The helmet has not been announced. The Bills confirmed the red helmet, white jersey, white pants and red socks on December 22.
+The white helmet and the Midnight Navy jersey, against the Buffalo Bills. The team confirmed the helmet on December 22 and has not announced the pants and socks. The Bills confirmed the red helmet, white jersey, white pants and red socks on December 22.
 
 **How many uniforms do the Broncos have in 2026?**
 

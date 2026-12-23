@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants, and the Chiefs just lost in red over white for the first time. The Dolphins are 0-11 in white. Every unbeaten and winless NFL uniform combination through Week 15, from our own game-by-game log of 448 team-games, plus every record on the line in Week 16: the Broncos' 1-0 Midnight Navy, the Cowboys' 2-0 Arctic White, the Lions' 2-0 black and the Eagles' 0-1 Kelly Green."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -103,7 +103,7 @@ The last version of this story put four jerseys on watch. Two are still unbeaten
 
 Here is what is at stake in each Week 16 game, December 24 to 28, using the look each team has confirmed, scheduled or is expected to wear on its own schedule page, all of them linked from our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026). Records in this section are by jersey, with all pants counted together. Expected looks are projections until the team posts its game-week uniform, and we log what is actually worn in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
-Most of the lists above get the week off. Miami is expected in aqua, not white. San Francisco is scheduled in white, not scarlet. Only two combinations from the tables could show up, and both depend on pants: the Commanders' all burgundy (3-0) and the Buccaneers' white jersey with white pants (0-4).
+Most of the lists above get the week off. Miami is expected in aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination is confirmed: the Buccaneers' white jersey with white pants (0-4), at Atlanta. One unbeaten combination could show up, depending on the pants: the Commanders' all burgundy (3-0).
 
 ### The Five We Are Watching
 
@@ -121,7 +121,7 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Rams at Seahawks (Friday):** Rams Midnight Mode (confirmed), **first game of 2026**. Seahawks Rivalries (confirmed), **first game of 2026**.
 - **Bengals at Colts (Saturday):** Bengals white with orange pants (confirmed), **4-4** in the jersey and 1-0 in this combination, a 34-17 win over Atlanta in Week 9. Colts Indiana Nights (confirmed), **first game of 2026**.
 - **Commanders at Vikings (Saturday):** Commanders burgundy (confirmed), **4-3**. Vikings Winter Warrior (confirmed), **first game of 2026**.
-- **Buccaneers at Falcons:** Buccaneers white (expected), **3-7**. Falcons red (confirmed), **1-6**.
+- **Buccaneers at Falcons:** Buccaneers white with white pants (confirmed), **3-7** in the jersey and 0-4 in this combination. Falcons red (confirmed), **1-6**.
 - **Panthers at Steelers:** Panthers white (confirmed), **4-3**. Steelers black (expected), **5-1-1**. Pittsburgh is 6-0-1 at home.
 - **Chargers at Dolphins:** Chargers white with gold pants (confirmed), **2-4** in the jersey and 0-1 in this combination, a 22-6 loss at Kansas City in Week 6. Dolphins aqua (expected), **1-1**.
 - **Cardinals at Saints:** Cardinals Cardinal Red (confirmed), **2-2**. Saints white alternate with the white helmet (confirmed), **1-1**.

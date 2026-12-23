@@ -2,7 +2,7 @@
 title: "Every Denver Broncos Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-23"
 author: "colorway-sports-staff"
 excerpt: "Broncos jerseys 2026, ranked and graded: Sunset Orange, Summit White, Midnight Navy and the Orange Crush throwback uniforms, with every date Denver wears them."
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
@@ -70,7 +70,7 @@ Midnight Navy is the Mile High Collection alternate, introduced ahead of the 202
 
 The orange is what keeps it from the trap most navy alternates fall into, going so dark the uniform turns into a silhouette on television. We graded it an A- on our [Broncos uniform schedule](/stories/broncos-uniform-schedule-2026), and the only thing holding it back is legibility: the numbers get slightly lost against the navy at speed.
 
-The helmet is still undecided. Denver has worn this jersey with the Summit White helmet (2024, against the Browns) and with the navy helmet (2025, against the Bengals), and the team says it will announce the helmet, pants and socks before each game. We prefer the white shell, which gives the set contrast and lets the orange do something.
+Denver confirmed the white helmet for the Christmas game on December 22, after wearing the navy helmet against the Rams in Week 3. Denver has worn this jersey with the Summit White helmet (2024, against the Browns) and with the navy helmet (2025, against the Bengals). We prefer the white shell, which gives the set contrast and lets the orange do something.
 
 When it is worn in 2026: twice, both confirmed and both national windows. Week 3 against the Rams on Sunday Night Football on September 27, and Week 16 against the Bills on Christmas Day, Friday, December 25, on Netflix.
 
@@ -134,6 +134,6 @@ Twice: Week 6 against the Seattle Seahawks on Thursday Night Football on October
 
 **When do the Broncos wear Midnight Navy in 2026?**
 
-Twice: Week 3 against the Los Angeles Rams on Sunday Night Football on September 27, and Week 16 against the Buffalo Bills on Christmas Day. The helmet for each game has not been announced.
+Twice: Week 3 against the Los Angeles Rams on Sunday Night Football on September 27, and Week 16 against the Buffalo Bills on Christmas Day. It was the navy helmet against the Rams, and it is the white helmet against the Bills, confirmed on December 22.
 
 *Uniform dates via the Denver Broncos 2026 uniform schedule. Helmet, pant and sock colors are confirmed by the team week of game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Denver Broncos or the National Football League.*

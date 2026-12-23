@@ -2,7 +2,7 @@
 title: "Packers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 excerpt: "The Packers uniform this week and every 2026 game: Vintage Green, Classic White, the 1923 throwback and the new Rivalries set."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/packers-uniform-schedule-2026/cover.jpg"
@@ -16,7 +16,7 @@ teams: ["green-bay-packers"]
 
 Green Bay is getting a new uniform this year, and now we have seen all of it. The Packers are part of the 2026 Rivalries wave alongside the rest of the NFC North, and their set arrived at the league-wide reveal on August 25: a vintage 1919-inspired look with a cream matte helmet, the old interlocking GB logo, and a debut confirmed for **Week 5 against the Bears on October 11**. Here is the Packers 2026 uniform schedule week by week, with the new uniform where it lands.
 
-**Update, December 22: Week 16 is confirmed, with white pants.** The Packers posted their look for Christmas Day at Chicago, captioned "It's a white Christmas." The 11-second video opens on Jordan Love in the gold helmet, white jersey and gold pants, and the gold pants then turn white, so the team is showing the **gold helmet, white jersey, white pants and white socks**. Green Bay's road look this season has been the white jersey with gold pants. This is not the all-white alternate with the white helmet, which is not in the 2026 lineup. The Bears wear their Rivalries uniform, the orange helmet and navy jersey. Kickoff is Friday, December 25, at 1:00 p.m. ET on Netflix.
+**Update, December 22: Week 16 is confirmed, with white pants.** The Packers posted their look for Christmas Day at Chicago, captioned "It's a white Christmas." The 11-second video opens on Jordan Love in the gold helmet, white jersey and gold pants, and the gold pants then turn white, so the team is showing the **gold helmet, white jersey, white pants and white socks**. Green Bay's road look this season has been the white jersey with gold pants. This is not the all-white alternate with the white helmet, which is not in the 2026 lineup. The history is in [why are the Packers wearing white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears). The Bears wear their Rivalries uniform, the orange helmet and navy jersey. Kickoff is Friday, December 25, at 1:00 p.m. ET on Netflix.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135389903093366842"></a></blockquote>

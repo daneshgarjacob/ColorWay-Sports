@@ -3,8 +3,8 @@ title: "Why Are The Broncos Wearing Navy? The Midnight Navy Alternate, A Nod To 
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-updatedDate: "2026-12-22"
-excerpt: "Why are the Broncos wearing navy on Christmas? It is Denver's Midnight Navy alternate from the Mile High Collection, and navy was the Broncos' main jersey color from 1997 through 2011, the John Elway Super Bowl years. Here is what the uniform is, what the details mean and Denver's record in it."
+updatedDate: "2026-12-23"
+excerpt: "Why are the Broncos wearing navy on Christmas? It is Denver's Midnight Navy alternate from the Mile High Collection, and navy was the Broncos' main jersey color from 1997 through 2011, the John Elway Super Bowl years. Denver wears it with the white helmet against the Bills. Here is what the uniform is, what the details mean and Denver's record in it."
 gradient: "linear-gradient(135deg, #0C2340 0%, #1a2f52 55%, #FB4F14 130%)"
 cardStyle: words
 kicker: "Close Look"
@@ -40,13 +40,18 @@ Midnight Navy is not a throwback, though. It is a modern uniform that carries th
 
 ## Which Helmet Do The Broncos Wear With It?
 
-Denver has worn this jersey with both of its helmets, according to [the team](https://www.denverbroncos.com/news/broncos-to-wear-midnight-navy-helmets-jerseys-pants-vs-los-angeles-rams):
+**The white helmet.** Denver confirmed it for Christmas on December 22. The Broncos have worn this jersey with both of their helmets, according to [the team](https://www.denverbroncos.com/news/broncos-to-wear-midnight-navy-helmets-jerseys-pants-vs-los-angeles-rams):
 
 - **2024 against the Browns:** the **white** alternate helmet with navy jersey and navy pants. The white helmet has a stripe of triangle clusters for Denver's mountain peaks, per the team's unveiling.
 - **2025 against the Bengals:** the **navy** primary helmet with the all-navy uniform.
 - **2026 against the Rams, September 27:** the **navy** primary helmet, navy jersey, navy pants and navy socks.
 
-The Broncos post the helmet, pants and socks for each game during game week, and they said in August that they would announce the Christmas combination ahead of the game. We add it to our [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) the moment the team posts it.
+The Broncos are 2-1 in the Summit White helmet since 2024 and 1-0 when they pair it with this jersey, per [the team](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills). The pants and socks for Christmas have not been announced. They go on our [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026) when the team posts them.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2135451606103585134"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Broncos' "Swipe to defrost" post, with the white helmet on the last slide, December 22, via <a href="https://x.com/Broncos" target="_blank" rel="noopener">@Broncos</a></p>
 
 ## The Broncos' Record In Midnight Navy
 
@@ -62,7 +67,7 @@ All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories
 
 ## Our Take
 
-Navy against the Bills' red helmets and white jerseys should be the best-looking matchup of Christmas Day. Midnight Navy works because the orange does real work on it, and the white helmet version is the one we want to see on Netflix: it gives the set contrast that the all-navy look loses under the lights.
+Navy against the Bills' red helmets and white jerseys should be the best-looking matchup of Christmas Day. Midnight Navy works because the orange does real work on it, and the white helmet is the right call for Netflix. It gives the set contrast that the all-navy look loses under the lights.
 
 ## Frequently Asked Questions
 
@@ -84,7 +89,7 @@ It is Denver's elevation in feet, one mile. It is in the pant stripe and inside 
 
 **What helmet do the Broncos wear with the navy jersey?**
 
-Either one. Denver has worn it with the white alternate helmet (2024) and the navy primary helmet (2025 and September 2026). The team posts the Christmas helmet during game week.
+The white alternate helmet on Christmas, confirmed by the team on December 22. Denver also wore the white helmet with it in 2024, and the navy primary helmet in 2025 and September 2026.
 
 **How many times do the Broncos wear Midnight Navy in 2026?**
 
@@ -94,4 +99,4 @@ Twice: against the Rams on September 27, a 30-26 win, and against the Bills on F
 
 3-0: wins over the Browns in 2024, the Bengals in 2025 and the Rams in 2026.
 
-*Sources: the Denver Broncos' Mile High Collection unveiling (April 22, 2024), Midnight Navy schedule announcement (August 12, 2026) and Rams game uniform release (September 23, 2026), the Buffalo Bills' Christmas announcement (August 25, 2026), the Broncos' posts on X, and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Denver Broncos, the Buffalo Bills or the NFL.*
+*Sources: the Denver Broncos' Mile High Collection unveiling (April 22, 2024), Midnight Navy schedule announcement (August 12, 2026) Rams game uniform release (September 23, 2026) and Christmas helmet release (December 22, 2026), the Buffalo Bills' Christmas announcement (August 25, 2026), the Broncos' posts on X, and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Denver Broncos, the Buffalo Bills or the NFL.*

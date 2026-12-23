@@ -54,16 +54,16 @@ All three games are on Friday, December 25. The matchups, times and channels are
 | Game | Time And TV | Road Team | Home Team |
 |---|---|---|---|
 | Packers at Bears | 1:00 p.m. ET, Netflix | Gold helmet, white jersey, white pants | Rivalries: orange helmet, navy jersey, orange pants |
-| Bills at Broncos | 4:30 p.m. ET, Netflix | Red helmet, white jersey, white pants, red socks | Midnight Navy jersey |
+| Bills at Broncos | 4:30 p.m. ET, Netflix | Red helmet, white jersey, white pants, red socks | White helmet, Midnight Navy jersey |
 | Rams at Seahawks | 8:15 p.m. ET, FOX | Midnight Mode: near-black helmet, jersey and pants | Rivalries: green chrome helmet, wolf grey jersey and pants |
 
 ### Packers At Bears
 
-Green Bay goes with white pants in place of its usual gold. Chicago wears its [Rivalries uniform](/stories/what-is-the-nfl-rivalries-uniform-program) for the first time, and it already has a patch on the chest: the orange football with [GSH for George Halas](/stories/why-bears-wear-gsh-on-sleeves). The Bears have not shown where a Christmas patch would go with it. See the [Packers schedule](/stories/packers-uniform-schedule-2026) and the [Bears schedule](/stories/bears-uniform-schedule-2026).
+Green Bay goes with [white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears) in place of its usual gold. Chicago wears its [Rivalries uniform](/stories/what-is-the-nfl-rivalries-uniform-program) for the first time, and it already has a patch on the chest: the orange football with [GSH for George Halas](/stories/why-bears-wear-gsh-on-sleeves). The Bears have not shown where a Christmas patch would go with it. See the [Packers schedule](/stories/packers-uniform-schedule-2026) and the [Bears schedule](/stories/bears-uniform-schedule-2026).
 
 ### Bills At Broncos
 
-Buffalo wears the [red helmet](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos) for the second game in a row. Denver wears its [Midnight Navy alternate](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). Jon Heath [reported on X](https://x.com/ByJonHeath/status/2135453662726041781) that the Broncos will pair it with their white helmet. See the [Bills schedule](/stories/bills-uniform-schedule-2026) and the [Broncos schedule](/stories/broncos-uniform-schedule-2026).
+Buffalo wears the [red helmet](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos) for the second game in a row. Denver wears its [Midnight Navy alternate](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). The Broncos [confirmed the white helmet](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills) for this game on December 22. See the [Bills schedule](/stories/bills-uniform-schedule-2026) and the [Broncos schedule](/stories/broncos-uniform-schedule-2026).
 
 ### Rams At Seahawks
 
@@ -101,4 +101,4 @@ On the player's left chest, above the number, in the Packers' graphic.
 
 Packers at Bears at 1:00 p.m. ET on Netflix, Bills at Broncos at 4:30 p.m. ET on Netflix, and Rams at Seahawks at 8:15 p.m. ET on FOX.
 
-*Sources: the Green Bay Packers (December 22, 2026) and NFL Media (December 10, 2025) on X, NFL.com, Jon Heath on X, and the team posts linked in our Week 16 guide. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or its teams.*
+*Sources: the Green Bay Packers (December 22, 2026) and NFL Media (December 10, 2025) on X, NFL.com, the Denver Broncos' December 22 helmet release, and the team posts linked in our Week 16 guide. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or its teams.*
