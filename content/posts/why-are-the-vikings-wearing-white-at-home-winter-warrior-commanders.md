@@ -3,7 +3,7 @@ title: "Why Are The Vikings Wearing White At Home? The Winter Warrior Uniform An
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-excerpt: "Why are the Vikings wearing white at home against the Commanders? It is the Winter Warrior, Minnesota's all-white alternate with the first white helmet in team history, worn once a season in December. Here is what every detail means, from the icicle numbers to the metal stripe on the helmet, and the Vikings' 2-0 record in it."
+excerpt: "Why are the Vikings wearing white at home against the Commanders? It is the Winter Warrior, Minnesota's all-white alternate with the first white helmet in team history, worn in December since 2024. Here is what every detail means, from the icicle numbers to the metal stripe on the helmet, and the Vikings' 2-0 record in it."
 gradient: "linear-gradient(135deg, #f4f5f7 0%, #A5ACAF 55%, #4F2683 130%)"
 cardStyle: words
 kicker: "Close Look"
