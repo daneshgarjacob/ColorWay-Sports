@@ -2,8 +2,8 @@
 title: "Knicks Jersey Schedule 2026-27: What The Knicks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-22"
-excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-23"
+excerpt: "What are the Knicks wearing tonight? Their 2026-27 jersey schedule, updated December 23: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #F58426 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["new-york-knicks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 22.** The Knicks wore the white Association Edition jersey in their last game, a 107-100 loss at the Cavaliers on Monday, December 21. Next is Wednesday, December 23 at home against the Jazz, in the royal blue and black spray Specter Edition jersey, with the Jazz in the white Association Edition jersey with purple mountains. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 23.** The Knicks wore the white Association Edition jersey in their last game, a 107-100 loss at the Cavaliers on Monday, December 21. Next is Wednesday, December 23 at home against the Jazz, in the royal blue and black spray Specter Edition jersey, with the Jazz in the white Association Edition jersey with purple mountains. This page has every jersey in the Knicks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

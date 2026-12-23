@@ -1,9 +1,9 @@
 ---
-title: "Warriors Record In Every Jersey 2026-27: 9-2 At Home, 2-8 On The Road, And The Specter Is 1-1"
+title: "Warriors Record In Every Jersey 2026-27: 6-6 In White, 6-3 In Royal Blue, And The Specter Finishes 1-2"
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-01"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-23"
 excerpt: "The Warriors are 11-10 through December 1: 4-4 in white, 4-3 in royal blue, 2-2 in black and 1-1 in the black Specter with the blue streaks, a buzzer-beater over the Clippers and a 114-110 loss to the Jazz. The regular jerseys are winning or even at home and losing on the road, royal blue has a winning record and the worst point margin, and the Specter has one game left, December 22. Every Warriors game by jersey from our own log, home and road splits, points allowed, and the next date for every jersey."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0f2147 55%, #FFC72C 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ logoSrc2: "/logos/teams/nba-golden-state-warriors.png"
 league: "nba"
 teams: ["golden-state-warriors"]
 ---
+
+**Update, Wednesday, December 23:** the Warriors are **15-14** through Tuesday, December 22: **6-6** in white, **6-3** in royal blue, **2-3** in black and **1-2** in the black Specter. Tuesday's 128-118 loss to the Mavericks was the last Specter game on their schedule. Everything below runs through December 1.
 
 **The Warriors are 11-10 through Tuesday, December 1, and their record in every jersey comes down to one thing: where they play.** They are **9-2 at home** and **2-8 on the road**. By jersey, they are **4-4 in white**, **4-3 in royal blue**, **2-2 in black** and **1-1 in the black Specter**. The black City Edition jersey has not been worn yet.
 

@@ -2313,6 +2313,46 @@
    ],
    "shopQuery": "Golden State Warriors Specter Edition jersey",
    "_editorNote": "Added by the Tue 12/22 scheduled morning run; NOT yet seen by Jake. Picked an NBA look because Monday's pick was an NHL Remix and today's homepage lead is the Islanders Fisherman story, so no team overlap. Grade C is the existing grade in nba-specter-edition-jerseys-ranked and warriors-specter-edition-jersey-2026-27. Image and tweet are the Warriors' Dec. 22 game day post, opened in Chrome and the graphic viewed 12/22 (it is a game graphic with text on it, not a plain photo). Record 1-1 from scripts/data/nba-worn-2026-27.json. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
+  },
+  "2026-12-23": {
+   "team": "Brooklyn Nets",
+   "teamShort": "Nets",
+   "league": "NBA",
+   "season": "2026-27",
+   "edition": "Classic Edition (ABA throwback)",
+   "jerseyName": "White Classic Edition (White With A Red Nets Script And Red, White And Blue Piping)",
+   "colorwayGrade": "A-",
+   "image": "/images/jersey-of-the-day/nets-white-classic-2026-12-23.jpg",
+   "imageAlt": "The Nets' game day graphic for December 23 against the Spurs: a Nets player seated in the white Classic Edition uniform with a red Nets script outlined in navy and red, white and blue piping, holding a red, white and blue ABA basketball",
+   "imagePosition": "center 25%",
+   "credit": {
+    "text": "Brooklyn Nets",
+    "url": "https://x.com/BrooklynNets/status/2135751906538483911",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/BrooklynNets/status/2135751906538483911",
+    "label": "\"HAPPY GAMEDAY!\" the Nets' game day post for December 23"
+   },
+   "worn": {
+    "date": "2026-12-23",
+    "matchup": "vs. San Antonio Spurs, 7:30 p.m. ET on YES, Barclays Center",
+    "status": "Announced",
+    "note": "On the Nets' Classic Edition schedule, and the team's game day graphic shows it. The Spurs are scheduled to wear their black Icon Edition jersey."
+   },
+   "why": "A red script, red, white and blue piping and an ABA ball in the team's own photo. We gave it an A-, and the piping is our favorite part.",
+   "whyPlaceholder": true,
+   "story": "The Nets wear their white Classic Edition at home against the Spurs tonight. It goes back to the team's ABA days for the 50th anniversary of the ABA-NBA merger: white with a red Nets script underlined across the chest, red numbers outlined in navy, and red, white and blue piping around the collar, the armholes and down the sides. Brooklyn has it scheduled for 17 games, more than any of the other three former ABA teams, and tonight is the eighth. The Nets are 2-5 in it so far. Both wins came on the road, 98-90 over the Pacers on November 1 and 118-116 over the Hornets on November 28, and they are 0-4 in it at Barclays Center. The Spurs are a former ABA team too, but tonight they are scheduled to wear their regular black jersey. We graded the Nets' Classic an A-.",
+   "scheduleSlug": "nets-uniform-schedule-2026-27",
+   "scheduleLabel": "Nets 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "nba-classic-edition-jerseys-courts-2026-27",
+     "label": "All four ABA Classic Edition jerseys and courts, ranked"
+    }
+   ],
+   "shopQuery": "Brooklyn Nets Classic Edition jersey",
+   "_editorNote": "Added by the Wed 12/23 scheduled morning run; NOT yet seen by Jake. Picked over the four Specter jerseys on tonight's schedule because Tuesday's pick was a Specter. Grade A- is the existing grade in nba-classic-edition-jerseys-courts-2026-27. Image and tweet are the Nets' Dec. 23 game day post, read in Chrome and the graphic viewed 12/23. Record 2-5 (0-4 home, 2-1 road) counted from scripts/data/nba-worn-2026-27.json. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
   }
  }
 }

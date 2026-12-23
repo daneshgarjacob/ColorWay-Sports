@@ -1,10 +1,10 @@
 ---
-title: "NHL Teams Are 58-41-9 At Home In Hometown Remix Jerseys After A 15-21-2 Start: Every Team's Record"
+title: "NHL Teams Are 62-41-9 At Home In Hometown Remix Jerseys After A 15-21-2 Start: Every Team's Record"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-11-17"
-updatedDate: "2026-12-22"
-excerpt: "NHL teams are 58-41-9 at home in their Hometown Remix jerseys through December 21, a .579 points percentage, after a 15-21-2 start. In their regular home sweaters they are 215-157-45 (.570). All 32 teams have now worn one: the Red Wings won their debut 4-1 and the Rangers lost theirs 4-3 in overtime at the Islanders. The Hurricanes are 4-0-0, the Capitals 3-0-0, and the Bruins are 1-4-0 in brown. Every team's record, from our game-by-game log."
+updatedDate: "2026-12-23"
+excerpt: "NHL teams are 62-41-9 at home in their Hometown Remix jerseys through December 22, a .594 points percentage, after a 15-21-2 start. In their regular home sweaters they are 215-159-47 (.567). All four home teams that wore one on Tuesday won: the Islanders, Rangers, Blue Jackets and Ducks. The Hurricanes are 4-0-0, the Capitals 3-0-0, and the Bruins are 1-5-0 in brown. Every team's record, from our game-by-game log."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1b2733 55%, #5ec8f0 130%)"
 cardStyle: words
 kicker: "NHL Uniforms"
@@ -45,21 +45,21 @@ teams:
   - new-york-rangers
 ---
 
-*Updated Dec. 22 with every Remix game through Monday night, Dec. 21, when the Golden Knights won in theirs for the first time, 4-1 over Carolina. Earlier versions ran through Nov. 17, Dec. 3 and Dec. 20.*
+*Updated Dec. 23. The headline numbers and Quick Answers run through Tuesday night, Dec. 22, when all four home teams in a Remix won: the Islanders 5-2 over the Bruins, the Rangers 3-2 over the Devils, the Blue Jackets 4-3 in overtime over the Canadiens and the Ducks 3-1 over the Golden Knights. The tables and findings further down run through Dec. 21.*
 
-**NHL teams are 58-41-9 at home in their Hometown Remix jerseys. That is 58 wins, 41 regulation losses and 9 overtime or shootout losses.**
+**NHL teams are 62-41-9 at home in their Hometown Remix jerseys. That is 62 wins, 41 regulation losses and 9 overtime or shootout losses.**
 
-That works out to a .579 points percentage. In their regular home sweaters, NHL teams are 215-157-45, a .570 points percentage. When we first ran these numbers on Nov. 17, the Remix was 15-21-2 at home, a .421 points percentage. Since then it is 43-20-7. We log what every NHL team wears in every game and match it to the final score. Every number here runs through Monday, Dec. 21.
+That works out to a .594 points percentage. In their regular home sweaters, NHL teams are 215-159-47, a .567 points percentage. When we first ran these numbers on Nov. 17, the Remix was 15-21-2 at home, a .421 points percentage. Since then it is 47-20-7. We log what every NHL team wears in every game and match it to the final score.
 
 ## Quick Answers
 
-- **Hometown Remix record at home:** **58-41-9** in 108 games, a .579 points percentage.
-- **Regular home sweater record:** **215-157-45** in 417 games, a .570 points percentage. The Remix is now a hair ahead, after trailing by about sixteen hundredths on Nov. 17.
-- **Since Nov. 18:** **43-20-7** at home in the Remix, a .664 points percentage.
-- **Scoring:** teams score 3.31 goals a game at home in the Remix and allow 3.14. In regular home sweaters they score 3.25 and allow 3.16.
-- **On the road:** **4-3-4** in 11 games.
+- **Hometown Remix record at home:** **62-41-9** in 112 games, a .594 points percentage.
+- **Regular home sweater record:** **215-159-47** in 421 games, a .567 points percentage. The Remix is now ahead, after trailing by about sixteen hundredths on Nov. 17.
+- **Since Nov. 18:** **47-20-7** at home in the Remix, a .682 points percentage.
+- **Scoring:** teams score 3.33 goals a game at home in the Remix and allow 3.10. In regular home sweaters they score 3.24 and allow 3.18.
+- **On the road:** **4-4-4** in 12 games.
 - **Best Remix records:** the Hurricanes, **4-0-0** at home, and the Capitals, **3-0-0**. The Kings (2-0-0) and Red Wings (1-0-0) have not lost in theirs either.
-- **Worst Remix records:** the Canadiens, **0-3-1** at home in white (but 2-0-0 on the road), and the Bruins, **1-4-0** in brown after going 11-5-0 at home in their regular black.
+- **Worst Remix records:** the Canadiens, **0-3-1** at home in white (but 2-0-0 on the road), and the Bruins, **1-5-0** in brown overall (1-4-0 at home) after going 11-5-0 at home in their regular black.
 - **Teams that have worn it:** all 32. The Red Wings and Rangers were the last two, both on Sunday, Dec. 20. Detroit beat Tampa Bay 4-1 in red, and the Rangers lost 4-3 in overtime at the Islanders, the first time both New York teams wore Remix sweaters in the same game.
 - **Our take (opinion):** the early slump was a small-sample story. The Remix has caught the regular home sweaters. Boston and Montreal are the exceptions.
 
@@ -148,7 +148,7 @@ These are home records, sorted from best to worst. Road games are noted where a 
 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:600px;margin:1em auto 0.4em;"><img src="/images/posts/nhl-daily-tracker/hurricanes-remix.jpg" alt="Carolina Hurricanes gray Hometown Remix jersey" style="display:block;width:100%;height:auto;border-radius:10px;" loading="lazy" decoding="async" /><img src="/images/posts/nhl-daily-tracker/capitals-remix.jpg" alt="Washington Capitals blue Hometown Remix jersey" style="display:block;width:100%;height:auto;border-radius:10px;" loading="lazy" decoding="async" /><img src="/images/posts/nhl-daily-tracker/kings-remix.jpg" alt="Los Angeles Kings purple Hometown Remix jersey" style="display:block;width:100%;height:auto;border-radius:10px;" loading="lazy" decoding="async" /></div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Unbeaten at home: the Hurricanes' gray (4-0-0), the Capitals' blue (3-0-0) and the Kings' purple (2-0-0). Studio photos: NHL, via the teams</p>
 
-Twenty-eight teams have won at least once in their Remix. Four have not: the Blackhawks, Stars, Lightning and Rangers. The Hurricanes, Capitals, Kings and Red Wings have not lost in it.
+Through Tuesday, Dec. 22, twenty-nine teams have won at least once in their Remix. Three have not: the Blackhawks, Stars and Lightning. The Rangers got their first win Tuesday, 3-2 over the Devils. The Hurricanes, Capitals, Kings and Red Wings have not lost in it.
 
 ## Finding 4: Good Teams Still Lose In It, And Bad Teams Win
 
@@ -165,7 +165,7 @@ You could argue the Remix record just follows how good each team is. Some teams 
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/canucks-uniform-schedule-2026-27">Vancouver Canucks</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">0-9-0</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">1-2-0</td></tr>
 </tbody></table></div>
 
-**The Bruins** are 11-5-0 at home in their regular black sweater. In the brown Varsity Sweater they are 1-4-0, and they have scored 14 goals in the five games. The one win was 6-3 over Detroit on Dec. 5. See the [Bruins 2026-27 uniform schedule](/stories/bruins-uniform-schedule-2026-27) for every remaining brown night; the next is Tuesday, Dec. 22 at the Islanders.
+**The Bruins** are 11-5-0 at home in their regular black sweater. In the brown Varsity Sweater they are 1-4-0, and they have scored 14 goals in the five games. The one win was 6-3 over Detroit on Dec. 5. See the [Bruins 2026-27 uniform schedule](/stories/bruins-uniform-schedule-2026-27) for every remaining brown night. They wore it again on Tuesday, Dec. 22, and lost 5-2 at the Islanders.
 
 **The Lightning** are 11-4-1 at home in their blue sweater and 0-1-1 in the black Remix: a 2-0 loss to Detroit on Nov. 14 and a shootout loss to Pittsburgh on Dec. 12. **The Golden Knights** are 9-2-5 at home in gold and 1-1-0 in their black Remix: a 6-3 loss to Vancouver and a 4-1 win over Carolina on Dec. 21. **The Canadiens** are 7-5-3 at home in red and 0-3-1 at home in white.
 
@@ -202,7 +202,7 @@ The Canadiens are still the strangest case. In their white Remix they are 0-3-1 
 
 ## Who Is Next To Wear The Remix?
 
-On Tuesday, Dec. 22, the Bruins wear brown at the Islanders, who wear their white Fisherman, the next Remix-against-Remix game. The Blue Jackets (against Montreal) and Ducks (against Vegas) wear theirs at home the same night. On Saturday, Dec. 26, the Predators, Hurricanes, Panthers and Wild all wear theirs at home. Every date is in our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
+On Saturday, Dec. 26, the Predators, Hurricanes, Panthers and Wild all wear theirs at home. Every date is in our [Hometown Remix schedule](/stories/nhl-hometown-remix-jersey-schedule-debut-dates). We add every game to the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27) and will rerun these numbers.
 
 ## Our Take
 
@@ -246,7 +246,7 @@ All 32. The last two debuted on Sunday, Dec. 20: the Red Wings beat Tampa Bay 4-
 
 **What is the Rangers' Hometown Remix record?**
 
-0-0-1. The Rangers wore their navy Remix for the first time on Dec. 20 at UBS Arena, with the Islanders in their white Fisherman Remix, and lost 4-3 in overtime. The Rangers had not posted any Remix dates before that game.
+1-0-1. The Rangers wore their navy Remix for the first time on Dec. 20 at UBS Arena, with the Islanders in their white Fisherman Remix, and lost 4-3 in overtime. They wore it again at Madison Square Garden on Dec. 22 and beat the Devils 3-2.
 
 **Who makes the Hometown Remix jerseys?**
 

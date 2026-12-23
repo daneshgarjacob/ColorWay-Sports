@@ -2,8 +2,8 @@
 title: "Lakers Jersey Schedule 2026-27: What The Lakers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-22"
-excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-23"
+excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated December 23: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #552583 0%, #FDB927 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["los-angeles-lakers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 22.** The Lakers wore the black Specter Edition jersey with purple streaks in their last game, a 109-108 win over the Pacers on Monday, December 21. Next is Wednesday, December 23 at home against the Nuggets, in the black Specter Edition jersey with purple streaks, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 23.** The Lakers wore the black Specter Edition jersey with purple streaks in their last game, a 109-108 win over the Pacers on Monday, December 21. Next is Wednesday, December 23 at home against the Nuggets, in the black Specter Edition jersey with purple streaks, with the Nuggets in the white Association Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

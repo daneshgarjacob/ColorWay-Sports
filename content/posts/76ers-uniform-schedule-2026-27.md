@@ -2,8 +2,8 @@
 title: "76ers Jersey Schedule 2026-27: What The 76ers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-22"
-excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-23"
+excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 23: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["philadelphia-76ers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 22.** The 76ers wore the royal blue Icon Edition jersey in their last game, a 107-96 loss at the Hornets on Monday, December 21. Next is Wednesday, December 23 at home against the Rockets, in the red Statement Edition jersey with Phila script, with the Rockets in the white Association Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 23.** The 76ers wore the royal blue Icon Edition jersey in their last game, a 107-96 loss at the Hornets on Monday, December 21. Next is Wednesday, December 23 at home against the Rockets, in the red Statement Edition jersey with Phila script, with the Rockets in the white Association Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

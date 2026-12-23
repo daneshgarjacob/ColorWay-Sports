@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys On The Court: How The Knicks, Pistons, Warriors, Kings, 76ers, Celtics, Hawks And Lakers Looked In Their First Games"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-12-14"
+updatedDate: "2026-12-23"
 excerpt: "All eight NBA teams have now worn their Nike Specter Edition jerseys: the Knicks, Pistons, Warriors and Kings on November 29, the 76ers on December 1, the Celtics (a 105-99 win over the Hornets) and Hawks (a 127-119 loss to the Pacers) on December 2, and the Lakers last, a 111-103 win over the Pelicans on December 14. Teams are 5-8 in them through December 14, after the 76ers lost to the Magic on December 12, and the Celtics beat the Wizards and the Pistons lost to the Nets on December 14. Jake's on-court grade for the Lakers' jersey is an F. What each jersey looks like by color, the final scores, what every opponent wore, how each one read on the floor, our final grades and ranking, and the dated list of who wears theirs next."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -12,6 +12,8 @@ logoSrc: "/logos/leagues/nba.png"
 league: "nba"
 teams: ["new-york-knicks", "detroit-pistons", "golden-state-warriors", "sacramento-kings", "philadelphia-76ers", "boston-celtics", "atlanta-hawks", "los-angeles-lakers"]
 ---
+
+**Update, December 23: four Specter jerseys are scheduled for tonight.** The Hawks (vs. Pistons), Knicks (vs. Jazz), Kings (vs. Mavericks) and Lakers (vs. Nuggets) all have theirs on the schedule, and the Hawks' game graphic shows the black jersey with the blue and teal streaks. Teams are **9-9** in the Specter through December 22. Since December 14, the 76ers beat the Mavericks 111-108, the Pistons beat the Cavaliers 118-109, the Celtics beat the Pistons 118-115 and the Lakers beat the Pacers 109-108. The Warriors lost to the Mavericks 128-118 on Tuesday in the last one on their schedule and finished 1-2.
 
 **Update, December 14: all eight have now been worn.** The Lakers debuted theirs on Monday night, December 14, and beat the Pelicans 111-103 at Crypto.com Arena. Jake watched it on TV and gave it an F on the court; it was a C from the reveal photos. [The Lakers section is below](#los-angeles-lakers-purple-streaks-on-black). Three more Specter games have been played since December 2. The 76ers wore theirs for the second time on Saturday, December 12, and lost 118-100 to the Magic. On December 14 the Celtics wore theirs for the second time and beat the Wizards 134-103, and the Pistons wore theirs for the second time and lost 108-106 to the Nets on a Julius Randle jumper at the buzzer. That makes teams **5-8** in the Specter through December 14.
 

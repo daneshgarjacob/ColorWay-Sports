@@ -2,8 +2,8 @@
 title: "Sacramento Kings Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-22"
-excerpt: "What are the Kings wearing tonight? Their 2026-27 jersey schedule, updated December 22: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-23"
+excerpt: "What are the Kings wearing tonight? Their 2026-27 jersey schedule, updated December 23: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #5A2D81 0%, #63727A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["sacramento-kings"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 22.** The Kings wore the black Icon Edition jersey in their last game, a 136-103 loss at the Magic on Monday, December 21. Next is Wednesday, December 23 at home against the Mavericks, in the black Specter Edition jersey with a purple glow, with the Mavericks in the white Association Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 23.** The Kings wore the black Icon Edition jersey in their last game, a 136-103 loss at the Magic on Monday, December 21. Next is Wednesday, December 23 at home against the Mavericks, in the black Specter Edition jersey with a purple glow, with the Mavericks in the white Association Edition jersey. This page has every jersey in the Kings closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

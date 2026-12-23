@@ -3,12 +3,13 @@ title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bea
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-23"
 excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debut their Rivalries uniform against the Packers on Christmas Day, the Bills wear red helmets at the Broncos' Midnight Navy, the Rams and Seahawks both wear Rivalries uniforms, and the Colts go Indiana Nights and the Vikings Winter Warrior on Saturday, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
 coverImagePosition: "50% 8%"
 coverImageFit: "cover"
+homepageHero: "2026-12-23"
 coverCredit:
   author: "Chicago Bears"
   url: "https://x.com/ChicagoBears"

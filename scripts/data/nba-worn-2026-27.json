@@ -6120,6 +6120,34 @@
       },
       "confirmed": true,
       "source": "NBC highlight frames and ESPN game photo (Warriors black Specter with the royal blue streaks down one side and gold trim, their third game in it; Mavericks white Association; https://www.espn.com/nba/game/_/gameId/401910171)"
+    },
+    "2026-12-22 DET@OKC": {
+      "score": {
+        "away": 127,
+        "home": 117
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "NBC highlight frames and ESPN photo (Pistons blue Icon with DETROIT; Thunder red-orange Statement; https://www.espn.com/nba/game/_/gameId/401910170)"
+    },
+    "2026-12-22 TOR@WAS": {
+      "score": {
+        "away": 102,
+        "home": 109
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Monumental Sports Network highlight frames and ESPN photo (Raptors black Statement with red; Wizards white Association with red and navy; https://www.espn.com/nba/game/_/gameId/401910169)"
     }
   }
 }
