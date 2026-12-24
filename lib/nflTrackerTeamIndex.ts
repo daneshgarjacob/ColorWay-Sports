@@ -141,6 +141,7 @@ const COLOR_WORDS: Record<string, string> = {
 // [nickname, label pattern, photo file] for specials the color matcher can't name.
 export const NAMED_SPECIAL_PHOTOS: [string, RegExp, string][] = [
   ["ravens", /darkness/, "ravens-black-alternate.jpg"],
+  ["eagles", /kelly green/, "eagles-kelly-green-alternate.jpg"], // Wk 9 and Wk 16
   ["jets", /black on black/, "jets-black-alternate.jpg"],
   ["panthers", /panther blue/, "panthers-blue-alternate.jpg"],
   ["broncos", /midnight navy/, "broncos-navy-alternate.jpg"],
