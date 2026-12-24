@@ -3,7 +3,7 @@ topViewsRank: 10
 title: "Jets Uniform Schedule 2026: What The Jets Wear This Week"
 category: NFL
 date: "2026-08-10"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-24"
 excerpt: "The Jets uniform this week and every 2026 game: the all-white White Out, the Classic throwback and the Gotham City Rivalries jersey."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 60%, #1f7a55 130%)"
 coverImage: "/images/posts/jets-uniform-schedule-2026/cover.jpg"
@@ -110,6 +110,8 @@ The Gotham City Football uniform is the Jets' entry in the NFL x Nike Rivalries 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2135499388264853954"></a></blockquote>
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Rivalries week," the Jets' Gotham City poster, December 22, via <a href="https://x.com/nyjets" target="_blank" rel="noopener">@nyjets</a></p>
+
+**Update, December 24:** the Jets practiced in the Gotham City helmet this week. The [team's practice gallery](https://www.newyorkjets.com/photos/gallery-jets-practice-photos-in-gotham-city-football-rivalries-helmets-tuesday-12-23-2026), published December 23, shows the black helmet with the slanted JETS wordmark, worn with green practice jerseys.
 
 Closing the home schedule with it is the right call. A Jets-Patriots December date at MetLife is the exact matchup the program was built to dress up, and there is a Rivalries giveaway attached. For the wider background, see our [explainer on the NFL Rivalries uniform program](/stories/what-is-the-nfl-rivalries-uniform-program).
 
