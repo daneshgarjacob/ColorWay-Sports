@@ -3,7 +3,7 @@ title: "Tulane Uniform Schedule 2026: Every Jersey and When the Green Wave Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-23"
 excerpt: "What Tulane wears every game in 2026: the green home jersey, the white road set, the sky blue alternate, the Mardi Gras City Edition, and every date."
 gradient: "linear-gradient(135deg, #006747 0%, #0a4f3a 55%, #418FDE 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Tulane has more fun with uniforms than anyone else in the American Conference, and the fans have the receipts to prove it. This is the full Tulane 2026 uniform schedule: the green home jersey, the white road set, the sky blue alternate, the one-night Mardi Gras City Edition the Green Wave already burned in Week 2, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 23:** Tulane posted its uniform for the New Mexico Bowl against Wyoming on Thursday, December 24, at 2:30 p.m. ET on ESPN. ★ Confirmed by Tulane: **a white helmet with a green, blue and white patterned center stripe, a green jersey and white pants**, with the New Mexico Bowl patch on the chest. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GreenWaveFB/status/2135861209748636005"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Tulane's New Mexico Bowl uniform, December 23, via <a href="https://x.com/GreenWaveFB" target="_blank" rel="noopener">@GreenWaveFB</a></p>
 
 **Update, November 21:** Tulane wore a **white helmet, green jersey and white pants** against North Texas on Senior Day, confirmed from the game broadcast, and won **28-24**. North Texas wore a green helmet, white jersey and green pants.
 

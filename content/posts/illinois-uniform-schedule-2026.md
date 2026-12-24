@@ -3,7 +3,7 @@ title: "Illinois Uniform Schedule 2026: Every Jersey and When the Illini Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-23"
 excerpt: "What Illinois wears every game in 2026: navy home jerseys, the white road set, the orange alternate, every helmet, and the full Fighting Illini uniform schedule."
 gradient: "linear-gradient(135deg, #13294B 0%, #1f3b66 55%, #E84A27 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Illinois has three jersey colors, a rack of orange helmets and a navy one, and a home crowd that picks a color theme for the big games. This is the full Illinois 2026 uniform schedule: the navy home set, the white road set, the orange alternate, the helmets, and a week-by-week outlook for all twelve games in Bret Bielema's sixth season. Six games in, the Fighting Illini are 3-3: navy over orange in all three early home games, with a patriotic helmet for Duke, white at Ohio State, all orange for Homecoming against Purdue and white again in the overtime win at Michigan State. We update this page as each combination is confirmed.
+
+**Update, December 23:** Illinois posted its uniform for the Duke's Mayo Bowl against North Carolina on Saturday, December 26, captioned "Script helmets. White uniforms. Enough said." ★ Confirmed by Illinois: **an orange helmet with the Illinois script, a white jersey and white pants**. The helmet has a white facemask and a navy and white center stripe, the jersey has orange numbers outlined in navy, and a close-up shows the Duke's Mayo Bowl patch on the chest above the Nike logo.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/IlliniFootball/status/2135881192905793742"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Illinois' Duke's Mayo Bowl uniform, December 23, via <a href="https://x.com/IlliniFootball" target="_blank" rel="noopener">@IlliniFootball</a></p>
 
 **Update, November 28:** Illinois wore an **orange helmet, white jersey and orange pants** at Northwestern, confirmed from Northwestern's in-game photos, and lost **31-17**. Northwestern wore all black Gothic uniforms. The regular season is complete, and Illinois finishes 6-6. Illinois' bowl game is the **Duke's Mayo Bowl** against **North Carolina** on Saturday, December 26, 3:30 p.m. ET on ABC, at Bank of America Stadium in Charlotte, N.C. Illinois is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
@@ -99,7 +106,7 @@ Illinois wore the same base look in its first three home games, orange helmet, n
 
 **What jersey is Illinois wearing this week?**
 
-Illinois wore an orange helmet, white jersey and orange pants at Northwestern on Saturday, November 28, confirmed from Northwestern's in-game photos, and lost 31-17. Northwestern wore its all black Gothic set. That was the regular season finale; Illinois finishes 6-6 and plays North Carolina in the Duke's Mayo Bowl on Saturday, December 26. The week-by-week grid above lists every game and what was worn.
+Illinois wore an orange helmet, white jersey and orange pants at Northwestern on Saturday, November 28, confirmed from Northwestern's in-game photos, and lost 31-17. Northwestern wore its all black Gothic set. That was the regular season finale; Illinois finishes 6-6 and plays North Carolina in the Duke's Mayo Bowl on Saturday, December 26, in an orange helmet with the Illinois script, a white jersey and white pants, as the team posted on December 23. The week-by-week grid above lists every game and what was worn.
 
 **What are Illinois's football uniforms for 2026?**
 

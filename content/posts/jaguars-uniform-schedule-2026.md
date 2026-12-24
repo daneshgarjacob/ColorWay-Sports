@@ -2,7 +2,7 @@
 title: "Jaguars Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-23"
 excerpt: "The Jaguars uniform this week and every 2026 game: the Bold City Rivalries jersey vs. the Colts, two London home games and every teal and white game."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 coverImage: "/images/posts/jaguars-uniform-schedule-2026/cover-prowler-gameday.jpg"
@@ -20,6 +20,13 @@ teams: ["jacksonville-jaguars"]
 ---
 
 Jacksonville has named a uniform for exactly one game in 2026, and it is the right one: the brand-new Bold City Rivalries jersey, revealed August 25, against Indianapolis in Week 8. The rest of the schedule is teal at home and white on the road, with the Prowler throwback back for Week 14 against Pittsburgh, the black alternate at Dallas in Week 16, and one genuine oddity in the middle, back-to-back home games played in London. Here is the full Jacksonville Jaguars 2026 uniform schedule: the confirmed date first, then a week-by-week outlook for the teal home set and the white road set.
+
+**Update, December 23:** Jacksonville posted a photo of a **black jersey** on a hanger, tagged for Sunday night's game at Dallas. It shows the back of the jersey, with the name and number in white and teal at the collar and the sleeve ends. The helmet and pants are not shown, so the black jersey is the only part of the Week 16 look the team has shown so far.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2135871631981461958"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The black jersey Jacksonville posted on December 23, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
 **Update, December 20: what the Jaguars wore in Week 15.** Jacksonville beat the **Houston Texans 16-10** on the road in **the black helmet, white jersey and black pants**, as ESPN's game photos show. The Texans wore the navy helmet, Deep Steel Blue jersey and white pants. Josh Hines-Allen's strip-sack led to a Bhayshul Tuten touchdown run, and the Jaguars played without Trevor Lawrence, according to ESPN's game recap. The win clinched a second straight AFC South title. The Jaguars are 10-4. Next up is Week 16 at Dallas on Sunday, December 27, at 8:20 p.m. ET on NBC, in the black alternate. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
