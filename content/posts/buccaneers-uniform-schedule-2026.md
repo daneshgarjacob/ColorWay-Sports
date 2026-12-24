@@ -22,7 +22,7 @@ teams: ["tampa-bay-buccaneers"]
 
 The creamsicle is the best throwback in football, and it's back December 6 against the Chargers. Two weeks later, December 20, the Bucs go all pewter, which is their worst look. Every Bucs game is below, with what they wore and what's next.
 
-**Update, December 23: Week 16 is confirmed, all white.** The Buccaneers posted their look for Atlanta, captioned "Wearing all white in ATL." It is the **pewter helmet, white jersey and white pants**. Tampa Bay is **0-4** in white with white pants this season and 3-3 in white with pewter pants. The Falcons are scheduled in red. Kickoff is Sunday, December 27, at 1:00 p.m. ET on CBS.
+**Update, December 23: Week 16 is confirmed, all white.** The Buccaneers posted their look for Atlanta, captioned "Wearing all white in ATL." It is the **pewter helmet, white jersey and white pants**. Tampa Bay is **0-4** in white with white pants this season and 3-3 in white with pewter pants. The Falcons are scheduled in red. Kickoff is Sunday, December 27, at 1:00 p.m. ET on CBS. Every all-white game this season is in [why are the Buccaneers wearing all white](/stories/why-are-the-buccaneers-wearing-all-white-falcons-week-16).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Buccaneers/status/2135797591883591773"></a></blockquote>

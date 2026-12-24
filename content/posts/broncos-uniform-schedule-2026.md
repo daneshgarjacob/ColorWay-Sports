@@ -16,7 +16,7 @@ teams: ["denver-broncos"]
 
 The Broncos did the thing more teams should do: they published the whole uniform schedule at once, all 17 games, jersey by jersey, before the season starts. No week-of guessing, no waiting for a Wednesday practice photo. Here is the complete Denver Broncos 2026 uniform schedule, and one honest complaint about how they spent their alternates.
 
-**Why the Broncos wear navy on Christmas:** what Midnight Navy is, why navy and Denver's 3-0 record in it are in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills).
+**Why the Broncos wear navy on Christmas:** what Midnight Navy is, why navy and Denver's 3-0 record in it are in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). The helmet has its own story in [why are the Broncos wearing white helmets](/stories/why-are-the-broncos-wearing-white-helmets-christmas-day-bills).
 
 **Update, December 24: the full Christmas uniform is confirmed.** Denver wears the **Summit White helmet, Midnight Navy jersey, Summit White pants and Midnight Navy socks** against the Bills, according to [the team's release](https://www.denverbroncos.com/news/broncos-to-wear-midnight-navy-jerseys-summit-white-pants-on-christmas-day-vs-bills). The Broncos say it is the first time they have worn this combination since the Mile High Collection debuted in 2024, and the first time they have put white pants with this navy jersey. They are 3-0 in the jersey and 2-1 in the white helmet since 2024, per the team. Kickoff is Friday, December 25, at 4:30 p.m. ET on Netflix.
 
