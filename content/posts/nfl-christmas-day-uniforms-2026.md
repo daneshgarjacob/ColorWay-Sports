@@ -3,7 +3,7 @@ title: "NFL Christmas Day Uniforms 2026: What The Bears, Packers, Bills, Broncos
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-05"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "Every NFL Christmas uniform for 2026: the Bears debut their navy and burnt orange Rivalries set against the Packers, the Bills wear the red helmet with white at Denver against Midnight Navy, and the Rams' all-black Midnight Mode meets Seattle's Rivalries uniform at night. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
 gradient: "linear-gradient(135deg, #0B162A 0%, #1b1b1b 55%, #C83803 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -22,7 +22,7 @@ Every look below comes from the team's own announcement where one exists, and ea
 - **What NFL games are on Christmas Day 2026?** Packers at Bears (1 p.m. ET, Netflix), Bills at Broncos (4:30 p.m. ET, Netflix) and Rams at Seahawks (8:15 p.m. ET, Fox).
 - **Are the Bears wearing a special uniform on Christmas?** Yes. Chicago debuts its Nike Rivalries uniform, navy with burnt orange numbers, the GSH patch and orange pants, and wears it only that day.
 - **What helmet are the Bills wearing on Christmas?** The red helmet, with the white jersey, white pants and red socks. Buffalo announced it on August 25 and confirmed the full combination on December 22.
-- **What are the Broncos wearing on Christmas?** The white helmet with the Midnight Navy alternate jersey. The pants and socks have not been announced.
+- **What are the Broncos wearing on Christmas?** The white helmet, the Midnight Navy alternate jersey, white pants and navy socks.
 - **Rams vs. Seahawks uniforms on Christmas?** Both teams wear their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet.
 - **Is there a Christmas Eve game?** Yes. Texans at Eagles, Thursday, December 24, 8:15 p.m. ET on Prime Video. Philadelphia wears Kelly Green.
 
@@ -32,7 +32,7 @@ Every look below comes from the team's own announcement where one exists, and ea
 |---|---|---|---|---|
 | Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (confirmed) | Kelly Green (confirmed) | Prime Video |
 | Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (confirmed) | Rivalries (confirmed) | Netflix |
-| Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | White helmet, Midnight Navy jersey (confirmed) | Netflix |
+| Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | White helmet, Midnight Navy jersey, white pants (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
 
 Records are through Thursday, December 3, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago is 9-2 and holds the NFC's No. 2 seed, Buffalo is 10-1 and holds the AFC's No. 1 seed, and Denver is 8-3. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
@@ -62,7 +62,7 @@ Bears and Packers each get a Rivalries game against the other this season, in di
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2092243238748852239"></a></blockquote>
 </div>
 
-**Broncos, confirmed:** **Midnight Navy**, one of two Midnight Navy dates on Denver's published 17-game schedule (the other was the Rams in Week 3). Denver confirmed the **white helmet** on December 22 and [said the pants and socks will be announced before the game](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills). It wore the navy helmet with this jersey in Week 3 and the white helmet with it in 2024 against the Browns. Every game is in our [Broncos uniform schedule](/stories/broncos-uniform-schedule-2026).
+**Broncos, confirmed:** **Midnight Navy**, one of two Midnight Navy dates on Denver's published 17-game schedule (the other was the Rams in Week 3). Denver confirmed the **white helmet** on December 22 and the **white pants and navy socks** [on December 24](https://www.denverbroncos.com/news/broncos-to-wear-midnight-navy-jerseys-summit-white-pants-on-christmas-day-vs-bills). The team says it has not worn white pants with this jersey before. Denver wore the navy helmet with this jersey in Week 3 and the white helmet with it in 2024 against the Browns. Every game is in our [Broncos uniform schedule](/stories/broncos-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Broncos/status/2135451606103585134"></a></blockquote>
@@ -133,7 +133,7 @@ Yes. Buffalo confirmed the red helmet with the white jersey, white pants and red
 
 **What jersey are the Broncos wearing against the Bills?**
 
-Midnight Navy, with the white helmet. The Broncos confirmed the helmet on December 22 and said the pants and socks will be announced before the game.
+Midnight Navy, with the white helmet, white pants and navy socks. The Broncos confirmed the helmet on December 22 and the pants and socks on December 24.
 
 **What are the Rams wearing on Christmas?**
 

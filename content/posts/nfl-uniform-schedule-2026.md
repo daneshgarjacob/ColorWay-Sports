@@ -3,7 +3,7 @@ topViewsRank: 5
 title: "NFL Uniform Schedule 2026: Every Team's Uniforms This Week"
 category: "NFL"
 date: "2026-08-18"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "The 2026 NFL uniform schedule, updated December 23: uniforms for all 32 NFL teams, what every team wears in Week 16, each club's next game and every alternate, throwback and Rivalries date left."
 gradient: "linear-gradient(135deg, #13294B 0%, #0B1A2F 52%, #2f6bed 100%)"
 coverImage: "/images/posts/nfl-uniform-schedule-2026/cover.jpg"
@@ -21,7 +21,7 @@ teams: []
 ---
 
 <!-- nfl-hub-answer:start -->
-**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **21 of them still to come**. Week 16 has 16 games starting Thursday, December 24 with Texans at Eagles, and 13 teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Wednesday, December 23.
+**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **21 of them still to come**. Week 16 has 16 games starting Thursday, December 24 with Texans at Eagles, and 13 teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Thursday, December 24.
 <!-- nfl-hub-answer:end -->
 
 ## This Week's NFL Uniforms
@@ -35,7 +35,7 @@ teams: []
 |---|---|---|---|
 | Thu 12/24, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Eagles](/stories/eagles-uniform-schedule-2026) | White, red pants (confirmed) | Kelly Green (confirmed) |
 | Fri 12/25, 1:00 p.m. | [Packers](/stories/packers-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White, white pants (confirmed) | Rivalries (confirmed) |
-| Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet, White (confirmed) | Midnight Navy, white helmet (confirmed) |
+| Fri 12/25, 4:30 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Broncos](/stories/broncos-uniform-schedule-2026) | Red Helmet, White (confirmed) | Midnight Navy, white helmet, white pants (confirmed) |
 | Fri 12/25, 8:15 p.m. | [Rams](/stories/rams-uniform-schedule-2026) at [Seahawks](/stories/seahawks-uniform-schedule-2026) | Midnight Mode (confirmed) | Rivalries (confirmed) |
 | Sat 12/26, 4:30 p.m. | [Bengals](/stories/bengals-uniform-schedule-2026) at [Colts](/stories/colts-uniform-schedule-2026) | White, orange pants (confirmed) | Indiana Nights (confirmed) |
 | Sat 12/26, 8:00 p.m. | [Commanders](/stories/commanders-uniform-schedule-2026) at [Vikings](/stories/vikings-uniform-schedule-2026) | Burgundy (confirmed) | Winter Warrior (confirmed) |
@@ -71,7 +71,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Cincinnati Bengals](/stories/bengals-uniform-schedule-2026) | Black (4 of 8) | 4 (all played) | Wk 16, Sat 12/26 at Colts: White, orange pants (confirmed) |
 | [Cleveland Browns](/stories/browns-uniform-schedule-2026) | Brown (5 of 8) | 3 (all played) | Wk 16, Sun 12/27 at Ravens: White (schedule) |
 | [Dallas Cowboys](/stories/cowboys-uniform-schedule-2026) | White (6 of 9) | 4 (1 left) | Wk 16, Sun 12/27 vs Jaguars: Arctic White (confirmed) |
-| [Denver Broncos](/stories/broncos-uniform-schedule-2026) | Sunset Orange (4 of 8) | 4 (2 left) | Wk 16, Fri 12/25 vs Bills: Midnight Navy, white helmet (confirmed) |
+| [Denver Broncos](/stories/broncos-uniform-schedule-2026) | Sunset Orange (4 of 8) | 4 (2 left) | Wk 16, Fri 12/25 vs Bills: Midnight Navy, white helmet, white pants (confirmed) |
 | [Detroit Lions](/stories/lions-uniform-schedule-2026) | Honolulu Blue (5 of 9) | 4 (1 left) | Wk 16, Mon 12/28 vs Giants: Black (schedule) |
 | [Green Bay Packers](/stories/packers-uniform-schedule-2026) | Green (7 of 9) | 2 (all played) | Wk 16, Fri 12/25 at Bears: White, white pants (confirmed) |
 | [Houston Texans](/stories/texans-uniform-schedule-2026) | Deep Steel Blue (3 of 8) | 3 (1 left) | Wk 16, Thu 12/24 at Eagles: White, red pants (confirmed) |

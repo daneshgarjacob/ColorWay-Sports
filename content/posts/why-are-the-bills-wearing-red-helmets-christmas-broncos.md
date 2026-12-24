@@ -3,7 +3,7 @@ title: "Why Are The Bills Wearing Red Helmets? The 1984 To 2011 Helmet Returns F
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "Why are the Bills wearing red helmets on Christmas? Buffalo wore a red helmet from 1984 until its 2011 rebrand, the era of four straight Super Bowl trips, and the team announced in August that it would bring the red shell back with white jerseys and white pants for Christmas Day at Denver. Here is the history and the Bills' record in it."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 cardStyle: words
@@ -61,7 +61,7 @@ This is the second straight season the Bills have brought the red helmet back, t
 
 ## What Are The Broncos Wearing?
 
-**Midnight Navy**, Denver's alternate, as the Broncos announced on August 12, with the **white helmet** [the team confirmed on December 22](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills). Why Denver picked navy, and its 3-0 record in it, is in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). It is a rematch of last season's divisional playoff game, which Denver won 33-30 in overtime, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772982).
+**Midnight Navy**, Denver's alternate, as the Broncos announced on August 12, with the **white helmet** [the team confirmed on December 22](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills) and the white pants and navy socks [it confirmed on December 24](https://www.denverbroncos.com/news/broncos-to-wear-midnight-navy-jerseys-summit-white-pants-on-christmas-day-vs-bills). Why Denver picked navy, and its 3-0 record in it, is in [why are the Broncos wearing navy](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). It is a rematch of last season's divisional playoff game, which Denver won 33-30 in overtime, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401772982).
 
 Every Bills game and uniform is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026), and Denver's is on the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026). All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026), and our ranking of every Buffalo look is in [Bills jerseys 2026, ranked](/stories/bills-jerseys-2026-ranked).
 
