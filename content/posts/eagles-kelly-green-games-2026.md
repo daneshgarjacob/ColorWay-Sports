@@ -2,8 +2,9 @@
 title: "Eagles Kelly Green 2026 Dates: Next Game Is Christmas Eve Vs. The Texans"
 author: "colorway-sports-staff"
 category: "NFL"
+homepageHero: "2026-12-24"
 date: "2026-11-11"
-updatedDate: "2026-11-11"
+updatedDate: "2026-12-24"
 excerpt: "When do the Eagles wear Kelly Green in 2026? Twice: Week 9 against the Giants (worn, a 19-11 loss) and Week 16 against the Texans on Thursday, December 24. Every Kelly Green game since the 2023 return, with results, and what the uniform looks like."
 gradient: "linear-gradient(135deg, #00563F 0%, #007A33 55%, #A5ACAF 130%)"
 coverImage: "/images/jersey-of-the-day/eagles-kelly-green-2026-11-08.jpg"
@@ -20,7 +21,7 @@ league: "nfl"
 teams: ["philadelphia-eagles", "houston-texans", "new-york-giants"]
 ---
 
-**The Eagles have two Kelly Green games in 2026, and one is left.** Philadelphia wore Kelly Green in **Week 9 against the Giants on November 8**, a 19-11 loss with New York in its Vintage White throwback. The next and last one is **Week 16 against the Houston Texans on Thursday, December 24**, a Christmas Eve home game at Lincoln Financial Field. Both dates were announced by the club in early September.
+**The Eagles have two Kelly Green games in 2026, and one is left.** Philadelphia wore Kelly Green in **Week 9 against the Giants on November 8**, a 19-11 loss with New York in its Vintage White throwback. The last one is tonight: **Week 16 against the Houston Texans on Thursday, December 24**, a Christmas Eve home game at Lincoln Financial Field, 8:15 p.m. ET on Prime Video. Both dates were announced by the club in early September.
 
 <div style="margin: 1.5em 0; padding: 14px 18px; background: #f6f7f9; border: 1px solid #e3e7ec; border-radius: 12px;"><strong>Next Kelly Green game:</strong> Week 16 vs. Houston Texans, Thursday, December 24, 2026, at Lincoln Financial Field.</div>
 
@@ -46,9 +47,9 @@ The first one is done. The Eagles wore the **Kelly Green helmet with silver wing
 
 ### Week 16 vs. Houston Texans, Thursday, December 24: Next
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green jersey, scheduled for Christmas Eve against the Texans" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles · Kelly Green</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans · White (Expected)</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green jersey, scheduled for Christmas Eve against the Texans" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles · Kelly Green</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans · White (Confirmed)</figcaption></figure></div>
 
-The second Kelly Green date is **Thursday, December 24, against the Texans** at the Linc, a standalone Christmas Eve game. Philadelphia confirmed it on September 4. Our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026) has Houston in white for the trip, which is what the visitors almost always wear when the home team is in color. We will confirm both teams' full combinations from their own posts in game week.
+The second Kelly Green date is **Thursday, December 24, against the Texans** at the Linc, a standalone Christmas Eve game. Philadelphia confirmed it on September 4. Houston confirmed its look on December 22: the **navy helmet, white jersey, red pants and white socks**. More in [why the Texans are wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles), and every Houston game is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
@@ -77,7 +78,7 @@ Kelly Green came back as an alternate in 2023, and the Eagles have now scheduled
 </div>
 <p style="font-size: 0.75em; color: #8892a0; margin: -0.5em 0 2em; line-height: 1.5;">*Announced as a Kelly Green game on August 28, 2025. The Eagles had already clinched the NFC East and rested starters; we could not find a team photo from the game to confirm the uniform. Results from the Eagles, the Commanders, the Associated Press and CBS Philadelphia.</p>
 
-The record tells a clear story. Philadelphia won its first five Kelly Green games, the Dolphins and Bills in 2023, the Jaguars and Cowboys in 2024 and the Giants in October 2025. It has lost the three since: at Dallas in November 2025, the Week 18 finale against Washington with backups playing, and this month against the Giants. That is 5-3 across all eight games, or 5-2 if you only count the seven we can confirm from photos.
+The record tells a clear story. Philadelphia won its first five Kelly Green games, the Dolphins and Bills in 2023, the Jaguars and Cowboys in 2024 and the Giants in October 2025. It has lost the three since: at Dallas in November 2025, the Week 18 finale against Washington with backups playing, and in November against the Giants. That is 5-3 across all eight games, or 5-2 if you only count the seven we can confirm from photos.
 
 The Dallas game in 2025 is the only road Kelly Green game since the uniform came back. It was possible because the Cowboys wear white at home, and a visiting team can only wear a colored jersey when the home team is in white.
 
@@ -111,7 +112,7 @@ Yes. In Week 9 on November 8 the Eagles wore Kelly Green helmets, Kelly Green je
 
 **What will the Texans wear against the Eagles on Christmas Eve?**
 
-White is expected, since Houston is the road team and Philadelphia is in color. The Texans' road white is the Liberty White set. We will confirm it from the team's game-week post.
+The navy helmet, white jersey, red pants and white socks, from the team's December 22 post. It is the first time this season Houston has worn red pants with the white jersey.
 
 **What is the Eagles' record in Kelly Green?**
 

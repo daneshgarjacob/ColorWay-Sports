@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -14,6 +14,8 @@ teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-stat
 ---
 
 This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
+
+**Update, Thursday, December 24:** final scores and what was worn are in for Wednesday's four bowls. Louisiana 31, Jacksonville State 25, with Louisiana in white and Jacksonville State in black. Air Force 31, UTSA 7, with Air Force in blue and UTSA in white. Stanford 50, Oregon State 35, with Stanford in all white and Oregon State in all black. New Mexico 34, Liberty 20, with New Mexico in all red and Liberty in all white. Two bowls are on today: Wyoming vs. Tulane at 2:30 p.m. ET and San Diego State vs. UNLV at 7 p.m. ET, both on ESPN.
 
 **Update, Wednesday, December 23, evening:** **Illinois** will wear an orange helmet with the Illinois script, a white jersey and white pants against North Carolina in the Duke's Mayo Bowl on Saturday. **Tulane** showed its full uniform for Thursday's New Mexico Bowl against Wyoming: the white helmet with the patterned stripe, a green jersey and white pants. Both posts are in their game sections below.
 
@@ -80,10 +82,10 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/puerto-rico-bowl-2026">Puerto Rico Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Delaware vs. Miami (Ohio)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">1:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Miami (Ohio) 28, Delaware 9. Worn: Miami (Ohio) red, Delaware white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cure-bowl-2026">Cure Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Toledo vs. Georgia Southern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Georgia Southern 21, Toledo 13. Worn: Georgia Southern navy, Toledo white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Tue., Dec. 22</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/independence-bowl-2026">Independence Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Arizona State vs. Washington</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Washington 41, Arizona State 23. Worn: Washington purple, Arizona State white</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/new-orleans-bowl-2026">New Orleans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Louisiana vs. Jacksonville State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Louisiana: red helmet, white jersey, white pants (Confirmed). Jacksonville State: not posted yet</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/armed-forces-bowl-2026">Armed Forces Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UTSA vs. Air Force</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UTSA: white helmet, white jersey, white pants (Confirmed). Air Force: blue (Expected)</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/poinsettia-bowl-2026">Poinsettia Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Stanford vs. Oregon State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Stanford: white (Expected). Oregon State: black helmet, black jersey, black pants (Confirmed)</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-bowl-2026">Frisco Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Liberty vs. New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Liberty: white helmet, white jersey, white pants (Confirmed). New Mexico: red helmet, red jersey (Confirmed)</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/new-orleans-bowl-2026">New Orleans Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Louisiana vs. Jacksonville State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Louisiana 31, Jacksonville State 25. Worn: Louisiana white, Jacksonville State black</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/armed-forces-bowl-2026">Armed Forces Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">UTSA vs. Air Force</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">5:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Air Force 31, UTSA 7. Worn: Air Force blue, UTSA white</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/poinsettia-bowl-2026">Poinsettia Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Stanford vs. Oregon State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: Stanford 50, Oregon State 35. Worn: Stanford white, Oregon State black</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Wed., Dec. 23</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/frisco-bowl-2026">Frisco Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Liberty vs. New Mexico</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">9 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Final: New Mexico 34, Liberty 20. Worn: New Mexico red, Liberty white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 24</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/new-mexico-bowl-2026">New Mexico Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wyoming vs. Tulane</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">2:30 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Wyoming: not posted yet. Tulane: white helmet with a patterned stripe, green jersey, white pants</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Dec. 24</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/hawaii-bowl-2026">Hawai'i Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">San Diego State vs. UNLV</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">San Diego State: white (Expected). UNLV: white helmet with floral UNLV letters (helmet only)</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Dec. 26</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/pinstripe-bowl-2026">Pinstripe Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Virginia vs. Northwestern</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Virginia: white (Expected). Northwestern: purple helmet, purple jersey, white pants (Confirmed)</td></tr>
@@ -397,14 +399,16 @@ Game page: [Independence Bowl](/bowl-games/independence-bowl-2026).
 
 *AWM New Orleans Bowl. Wednesday, December 23, 2 p.m. ET on ESPN, Caesars Superdome, New Orleans.*
 
-**Louisiana: red helmet, white jersey, white pants (Confirmed).** Louisiana posted its uniform from the streets of New Orleans on December 22: the red helmet, a white jersey with red numbers and white pants with a red stripe. The round New Orleans Bowl patch, black with purple, yellow and a street lamp, is on the chest. Louisiana is the visiting team in ESPN's listing. [Louisiana 2026 uniform schedule](/stories/louisiana-uniform-schedule-2026).
+**Louisiana: red helmet, white jersey, white pants (Worn).** Worn as posted, confirmed from ESPN's game highlights. Louisiana posted its uniform from the streets of New Orleans on December 22: the red helmet, a white jersey with red numbers and white pants with a red stripe. The round New Orleans Bowl patch, black with purple, yellow and a street lamp, is on the chest. Louisiana is the visiting team in ESPN's listing. [Louisiana 2026 uniform schedule](/stories/louisiana-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RaginCajunsFB/status/2135520900103708842"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Louisiana's New Orleans Bowl uniform: red helmet, white jersey, white pants, via @RaginCajunsFB</p>
 
-**Jacksonville State: not posted yet.** Jacksonville State is the home team in ESPN's listing, so it gets first choice of jersey color.
+**Jacksonville State: white helmet, black jersey, black pants (Worn).** Confirmed from ESPN's game highlights: a white helmet with a black Gamecock logo and a black center stripe, a black jersey with white numbers and red and white sleeve stripes, and black pants. The New Orleans Bowl patch is on the chest. Jacksonville State was the home team in ESPN's listing.
+
+**Final: Louisiana 31, Jacksonville State 25.**
 
 Game page: [New Orleans Bowl](/bowl-games/new-orleans-bowl-2026).
 
@@ -412,14 +416,16 @@ Game page: [New Orleans Bowl](/bowl-games/new-orleans-bowl-2026).
 
 *Lockheed Martin Armed Forces Bowl. Wednesday, December 23, 5:30 p.m. ET on ESPN, Amon G. Carter Stadium, Fort Worth, Texas.*
 
-**UTSA: white helmet, white jersey, white pants (Confirmed).** UTSA posted "Bowl game threads" on December 22: a white helmet with "San Antonio" in script on the side, filled with a stars and stripes pattern, a navy stripe with white stars and red lines down the middle and "210" on the front bumper; a white jersey with UTSA in navy across the chest; and white pants with a navy and orange stripe. The Armed Forces Bowl patch is on the chest, opposite the American Conference logo. UTSA is the visiting team in ESPN's listing. [UTSA 2026 uniform schedule](/stories/utsa-uniform-schedule-2026).
+**UTSA: white helmet, white jersey, white pants (Worn).** Worn as posted, confirmed from ESPN's game highlights. UTSA posted "Bowl game threads" on December 22: a white helmet with "San Antonio" in script on the side, filled with a stars and stripes pattern, a navy stripe with white stars and red lines down the middle and "210" on the front bumper; a white jersey with UTSA in navy across the chest; and white pants with a navy and orange stripe. The Armed Forces Bowl patch is on the chest, opposite the American Conference logo. UTSA is the visiting team in ESPN's listing. [UTSA 2026 uniform schedule](/stories/utsa-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UTSAFTBL/status/2135520375215931739"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">UTSA's Armed Forces Bowl uniform: white helmet with a stars and stripes San Antonio script, white jersey, white pants, via @UTSAFTBL</p>
 
-**Air Force: blue jersey (Expected).** Air Force has not announced a combination, but its game day graphic on December 23 shows a player in a blue helmet, blue jersey and blue pants. Air Force is the home team in ESPN's listing, and blue is its home jersey this season. [Air Force 2026 uniform schedule](/stories/air-force-uniform-schedule-2026).
+**Air Force: white helmet, blue jersey, white pants (Worn).** Confirmed from ESPN's game highlights. Air Force's game day graphic had shown a player in all blue, but on the field only the jersey was blue. Air Force was the home team in ESPN's listing. [Air Force 2026 uniform schedule](/stories/air-force-uniform-schedule-2026).
+
+**Final: Air Force 31, UTSA 7.**
 
 Game page: [Armed Forces Bowl](/bowl-games/armed-forces-bowl-2026).
 
@@ -427,14 +433,16 @@ Game page: [Armed Forces Bowl](/bowl-games/armed-forces-bowl-2026).
 
 *San Diego County Credit Union Poinsettia Bowl. Wednesday, December 23, 7:30 p.m. ET on The CW, Snapdragon Stadium, San Diego.*
 
-**Stanford: white jersey (Expected).** Stanford has not announced a combination, but its game day graphic on December 23 shows two players in white helmets and white jerseys. Stanford is the visiting team in ESPN's listing. [Stanford 2026 uniform schedule](/stories/stanford-uniform-schedule-2026).
+**Stanford: white helmet, white jersey, white pants (Worn).** Confirmed from ESPN's game highlights: a white helmet with the red block S, a white jersey with cardinal numbers and white pants, with the Poinsettia Bowl patch on the chest. Stanford was the visiting team in ESPN's listing. [Stanford 2026 uniform schedule](/stories/stanford-uniform-schedule-2026).
 
-**Oregon State: black helmet, black jersey, black pants (Confirmed).** Oregon State posted "Classic black for the Poinsettia Bowl" on December 22: the black helmet with the orange Beaver logo, a black jersey with BEAVS in orange and white numbers, and black pants with an orange and white stripe. The Poinsettia Bowl patch is on the chest, next to the Pac-12 logo. Oregon State is the home team in ESPN's listing. [Oregon State 2026 uniform schedule](/stories/oregon-state-uniform-schedule-2026).
+**Oregon State: black helmet, black jersey, black pants (Worn).** Worn as posted, confirmed from ESPN's game highlights. Oregon State posted "Classic black for the Poinsettia Bowl" on December 22: the black helmet with the orange Beaver logo, a black jersey with BEAVS in orange and white numbers, and black pants with an orange and white stripe. The Poinsettia Bowl patch is on the chest, next to the Pac-12 logo. Oregon State is the home team in ESPN's listing. [Oregon State 2026 uniform schedule](/stories/oregon-state-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BeaverFootball/status/2135480540509987126"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Oregon State's Poinsettia Bowl uniform: black helmet, black jersey, black pants, via @BeaverFootball</p>
+
+**Final: Stanford 50, Oregon State 35.**
 
 Game page: [Poinsettia Bowl](/bowl-games/poinsettia-bowl-2026).
 
@@ -442,19 +450,21 @@ Game page: [Poinsettia Bowl](/bowl-games/poinsettia-bowl-2026).
 
 *Frisco Bowl. Wednesday, December 23, 9 p.m. ET on ESPN, Ford Center at The Star, Frisco, Texas.*
 
-**Liberty: white helmet, white jersey, white pants (Confirmed).** Liberty posted "the perfect combo" on December 22, with players photographed at Dude Perfect's headquarters: a white helmet with a cartoon eagle in a red sweater and a red facemask, a white jersey with Liberty in red script and red numbers, and white pants. The Frisco Bowl patch is on the chest, under the Conference USA logo. Liberty is the visiting team in ESPN's listing. [Liberty 2026 uniform schedule](/stories/liberty-uniform-schedule-2026).
+**Liberty: white helmet, white jersey, white pants (Worn).** Worn as posted, confirmed from ESPN's game highlights. Liberty posted "the perfect combo" on December 22, with players photographed at Dude Perfect's headquarters: a white helmet with a cartoon eagle in a red sweater and a red facemask, a white jersey with Liberty in red script and red numbers, and white pants. The Frisco Bowl patch is on the chest, under the Conference USA logo. Liberty is the visiting team in ESPN's listing. [Liberty 2026 uniform schedule](/stories/liberty-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/LibertyFootball/status/2135436494227558670"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Liberty's Frisco Bowl uniform: white helmet, white jersey, white pants, via @LibertyFootball</p>
 
-**New Mexico: red helmet, red jersey (Confirmed), pants not shown.** New Mexico posted a "24 hours out" graphic on December 22 with a player in the red helmet and a red jersey with LOBOS and white numbers, with the Frisco Bowl patch on the chest. The graphic is cropped above the pants. New Mexico is the home team in ESPN's listing.
+**New Mexico: red helmet, red jersey, red pants (Worn).** All red, confirmed from ESPN's game highlights. New Mexico posted a "24 hours out" graphic on December 22 with a player in the red helmet and a red jersey with LOBOS and white numbers, with the Frisco Bowl patch on the chest. The graphic is cropped above the pants. New Mexico is the home team in ESPN's listing.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UNMLoboFB/status/2135543248110186875"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">New Mexico's red helmet and red jersey with the Frisco Bowl patch, via @UNMLoboFB</p>
+
+**Final: New Mexico 34, Liberty 20.**
 
 Game page: [Frisco Bowl](/bowl-games/frisco-bowl-2026).
 

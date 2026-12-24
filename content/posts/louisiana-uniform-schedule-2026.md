@@ -3,7 +3,7 @@ title: "Louisiana Uniform Schedule 2026: Every Jersey and When the Ragin' Cajuns
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-10-01"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-24"
 excerpt: "What Louisiana wears every game in 2026: the red home set, the white road jersey, the 337 helmet and the week-by-week Ragin' Cajuns uniform schedule."
 gradient: "linear-gradient(135deg, #CE181E 0%, #8a0f14 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Louisiana wore two helmets and two jerseys through its first six games, with most of the variety coming from the pants, then went all black for Louisiana Salutes on November 7. This is the full Louisiana Ragin' Cajuns 2026 uniform schedule: the red home set, the white road jersey, the red helmet with 337 on the bumper, every game played so far and the expected look for the rest of the season, starting with Georgia State on November 28. We update this page as each combination is confirmed.
+
+**Update, December 24:** Louisiana beat Jacksonville State **31-25** in the New Orleans Bowl on December 23, in the **red helmet, white jersey and white pants** it posted, confirmed from ESPN's game highlights. Jacksonville State wore a white helmet, black jersey and black pants.
 
 **Update, December 22:** Louisiana will wear a **red helmet, white jersey and white pants** in the New Orleans Bowl against Jacksonville State on Wednesday, December 23, from photos the team posted on the streets of New Orleans. The bowl patch is on the chest. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
@@ -82,7 +84,7 @@ Six games into Michael Desormeaux's fifth season, the pattern is simple. Red jer
 
 **November 28 at Georgia State.** White expected. The regular season finale at Center Parc Stadium in Atlanta, kickoff time still to be set. **Worn: black helmet, white jersey, black pants**, confirmed from ESPN's game highlights. **Final: Louisiana 40, Georgia State 38.**
 
-**December 23 vs. Jacksonville State, New Orleans Bowl**, Caesars Superdome, New Orleans, 2 p.m. Eastern on ESPN. ★ Confirmed by Louisiana: **red helmet, white jersey, white pants**.
+**December 23 vs. Jacksonville State, New Orleans Bowl**, Caesars Superdome, New Orleans, 2 p.m. Eastern on ESPN. **Won 31-25.** Worn: **red helmet, white jersey, white pants**.
 
 ## Will Louisiana Wear an Alternate in 2026?
 

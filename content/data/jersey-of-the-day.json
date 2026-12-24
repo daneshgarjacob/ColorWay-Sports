@@ -2337,12 +2337,12 @@
    "worn": {
     "date": "2026-12-23",
     "matchup": "vs. San Antonio Spurs, 7:30 p.m. ET on YES, Barclays Center",
-    "status": "Announced",
-    "note": "On the Nets' Classic Edition schedule, and the team's game day graphic shows it. The Spurs are scheduled to wear their black Icon Edition jersey."
+    "status": "Confirmed",
+    "note": "Worn as scheduled, confirmed from ESPN's game highlights: the white Classic Edition with the red Nets script. The Spurs wore their black Icon Edition. Final: Spurs 94, Nets 90."
    },
    "why": "A red script, red, white and blue piping and an ABA ball in the team's own photo. We gave it an A-, and the piping is our favorite part.",
    "whyPlaceholder": true,
-   "story": "The Nets wear their white Classic Edition at home against the Spurs tonight. It goes back to the team's ABA days for the 50th anniversary of the ABA-NBA merger: white with a red Nets script underlined across the chest, red numbers outlined in navy, and red, white and blue piping around the collar, the armholes and down the sides. Brooklyn has it scheduled for 17 games, more than any of the other three former ABA teams, and tonight is the eighth. The Nets are 2-5 in it so far. Both wins came on the road, 98-90 over the Pacers on November 1 and 118-116 over the Hornets on November 28, and they are 0-4 in it at Barclays Center. The Spurs are a former ABA team too, but tonight they are scheduled to wear their regular black jersey. We graded the Nets' Classic an A-.",
+   "story": "The Nets wore their white Classic Edition at home against the Spurs on Wednesday night and lost 94-90. It goes back to the team's ABA days for the 50th anniversary of the ABA-NBA merger: white with a red Nets script underlined across the chest, red numbers outlined in navy, and red, white and blue piping around the collar, the armholes and down the sides. Brooklyn has it scheduled for 17 games, more than any of the other three former ABA teams, and this was the eighth. The Nets are 2-6 in it. Both wins came on the road, 98-90 over the Pacers on November 1 and 118-116 over the Hornets on November 28, and they are 0-5 in it at Barclays Center. The Spurs are a former ABA team too, but they wore their regular black jersey. We graded the Nets' Classic an A-.",
    "scheduleSlug": "nets-uniform-schedule-2026-27",
    "scheduleLabel": "Nets 2026-27 uniform schedule",
    "related": [
@@ -2352,7 +2352,51 @@
     }
    ],
    "shopQuery": "Brooklyn Nets Classic Edition jersey",
-   "_editorNote": "Added by the Wed 12/23 scheduled morning run; NOT yet seen by Jake. Picked over the four Specter jerseys on tonight's schedule because Tuesday's pick was a Specter. Grade A- is the existing grade in nba-classic-edition-jerseys-courts-2026-27. Image and tweet are the Nets' Dec. 23 game day post, read in Chrome and the graphic viewed 12/23. Record 2-5 (0-4 home, 2-1 road) counted from scripts/data/nba-worn-2026-27.json. Why-line is a placeholder. Needs tonight's final and a game-photo check for both teams."
+   "_editorNote": "Added by the Wed 12/23 scheduled morning run; NOT yet seen by Jake. Picked over the four Specter jerseys on tonight's schedule because Tuesday's pick was a Specter. Grade A- is the existing grade in nba-classic-edition-jerseys-courts-2026-27. Image and tweet are the Nets' Dec. 23 game day post, read in Chrome and the graphic viewed 12/23. Record 2-5 (0-4 home, 2-1 road) counted from scripts/data/nba-worn-2026-27.json. Why-line is a placeholder. Final and both jerseys confirmed from ESPN highlight frames 12/24."
+  },
+  "2026-12-24": {
+   "team": "Houston Texans",
+   "teamShort": "Texans",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "White jersey with red pants (first time this season)",
+   "jerseyName": "White Jersey, Red Pants (Navy Helmet, White Jersey, Red Pants, White Socks)",
+   "colorwayGrade": "B",
+   "image": "/images/jersey-of-the-day/texans-white-2026-12-24.jpg",
+   "imageAlt": "Texans players in navy helmets and the white jersey with a red HOUSTON wordmark and navy numbers outlined in red, from the team's Week 1 graphic",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Houston Texans",
+    "url": "https://x.com/HoustonTexans",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/HoustonTexans/status/2135469547323035810",
+    "label": "\"TNF FIT,\" the Texans' post showing the white jersey with the red pants, December 22"
+   },
+   "worn": {
+    "date": "2026-12-24",
+    "matchup": "at Philadelphia Eagles, 8:15 p.m. ET on Prime Video, Lincoln Financial Field",
+    "status": "Confirmed",
+    "note": "Confirmed by the Texans on December 22: navy helmet, white jersey, red pants and white socks. The Eagles are scheduled to wear Kelly Green."
+   },
+   "why": "Houston's white jersey gets the red pants for the first time this season, on Christmas Eve against Kelly Green. We gave the white jersey a B, and the red pants make it better.",
+   "whyPlaceholder": true,
+   "story": "The Texans wear their white jersey with red pants tonight in Philadelphia. The red pants normally go with the all-red Battle Red uniform, and Houston last wore them on October 25 against the Giants. This is the first time this season they are paired with the white jersey, which has a red HOUSTON wordmark, navy numbers outlined in red and navy and red horn stripes on the shoulders. Houston is 3-6 in the regular white jersey this season, with white or navy pants every time. The Eagles wear Kelly Green, so it is red, white and navy against green on Christmas Eve. The B is our grade for the white jersey. The photo is from the team's Week 1 graphic and shows the jersey; the team's post below shows it with the red pants.",
+   "scheduleSlug": "texans-uniform-schedule-2026",
+   "scheduleLabel": "Texans 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "why-are-the-texans-wearing-red-pants-christmas-eve-eagles",
+     "label": "Why are the Texans wearing red pants on Christmas Eve?"
+    },
+    {
+     "slug": "texans-jerseys-2026-ranked",
+     "label": "Texans jerseys, ranked and graded"
+    }
+   ],
+   "shopQuery": "Houston Texans white jersey",
+   "_editorNote": "Added by the Thu 12/24 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade for the white jersey (Liberty White) in texans-jerseys-2026-ranked; the red-pants combination itself has no grade. X showed a bot check this morning, so the photo is a crop of the team's Week 1 graphic already on the site. Why-line is a placeholder. Needs tonight's final and a game-photo check."
   }
  }
 }

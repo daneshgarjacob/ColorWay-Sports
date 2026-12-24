@@ -2,7 +2,7 @@
 title: "NBA Specter Edition Jerseys On The Court: How The Knicks, Pistons, Warriors, Kings, 76ers, Celtics, Hawks And Lakers Looked In Their First Games"
 category: "NBA"
 date: "2026-11-30"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "All eight NBA teams have now worn their Nike Specter Edition jerseys: the Knicks, Pistons, Warriors and Kings on November 29, the 76ers on December 1, the Celtics (a 105-99 win over the Hornets) and Hawks (a 127-119 loss to the Pacers) on December 2, and the Lakers last, a 111-103 win over the Pelicans on December 14. Teams are 5-8 in them through December 14, after the 76ers lost to the Magic on December 12, and the Celtics beat the Wizards and the Pistons lost to the Nets on December 14. Jake's on-court grade for the Lakers' jersey is an F. What each jersey looks like by color, the final scores, what every opponent wore, how each one read on the floor, our final grades and ranking, and the dated list of who wears theirs next."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1a4a 55%, #6b2fb3 130%)"
 author: "colorway-sports-staff"
@@ -13,7 +13,7 @@ league: "nba"
 teams: ["new-york-knicks", "detroit-pistons", "golden-state-warriors", "sacramento-kings", "philadelphia-76ers", "boston-celtics", "atlanta-hawks", "los-angeles-lakers"]
 ---
 
-**Update, December 23: four Specter jerseys are scheduled for tonight.** The Hawks (vs. Pistons), Knicks (vs. Jazz), Kings (vs. Mavericks) and Lakers (vs. Nuggets) all have theirs on the schedule, and the Hawks' game graphic shows the black jersey with the blue and teal streaks. Teams are **9-9** in the Specter through December 22. Since December 14, the 76ers beat the Mavericks 111-108, the Pistons beat the Cavaliers 118-109, the Celtics beat the Pistons 118-115 and the Lakers beat the Pacers 109-108. The Warriors lost to the Mavericks 128-118 on Tuesday in the last one on their schedule and finished 1-2.
+**Update, December 24: four teams wore the Specter on Wednesday, and one won.** The Hawks beat the Pistons 129-102. The Knicks lost to the Jazz 127-114, the Lakers lost to the Nuggets 132-110 and the Kings lost to the Mavericks 117-111. All four visitors wore white, confirmed from ESPN's game highlights. Teams are **10-12** in the Specter through December 23. The Lakers finished 2-1 in it and the Kings finished 0-3. Two Specter games are left: the Knicks against the Nets on December 27 and the Hawks against the Bulls on December 29.
 
 **Update, December 14: all eight have now been worn.** The Lakers debuted theirs on Monday night, December 14, and beat the Pelicans 111-103 at Crypto.com Arena. Jake watched it on TV and gave it an F on the court; it was a C from the reveal photos. [The Lakers section is below](#los-angeles-lakers-purple-streaks-on-black). Three more Specter games have been played since December 2. The 76ers wore theirs for the second time on Saturday, December 12, and lost 118-100 to the Magic. On December 14 the Celtics wore theirs for the second time and beat the Wizards 134-103, and the Pistons wore theirs for the second time and lost 108-106 to the Nets on a Julius Randle jumper at the buzzer. That makes teams **5-8** in the Specter through December 14.
 
@@ -116,7 +116,7 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Our grade: B-** on court (B+ from the official photos). The most team color of the eight, and the stripes are a smart nod to Knicks pinstripes, but the spray texture gets muddy from a distance. No. 4 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked), down from No. 1, and ahead of the 76ers, also a B-. The full game story and the jersey breakdown are in [the Knicks Specter Edition jersey](/stories/knicks-specter-edition-jersey-2026-27).
 
-**Next Knicks Specter nights:** December 23 vs the Jazz and December 27 vs the Nets, both at Madison Square Garden. Every Knicks game is in our [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27).
+**Second night, Wednesday, December 23:** the Jazz, in white, won 127-114 at Madison Square Garden. That makes the Knicks 0-2 in it. **Next Knicks Specter night:** December 27 vs the Nets at Madison Square Garden. Every Knicks game is in our [Knicks uniform schedule](/stories/knicks-uniform-schedule-2026-27).
 
 ## Sacramento Kings: Purple Glow On Black
 
@@ -140,7 +140,7 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Our grade: C+** on court (B- from the official photos). A good idea, the Light the Beam purple, that turns into a mostly black jersey on the court. No. 6 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked).
 
-**Second night, Monday, November 30:** the Kings wore the Specter again at home against the Pelicans, who wore their white Association Edition and won 113-105, confirmed from ESPN's game highlights. That makes the Kings 0-2 in it. **Next Kings Specter night:** December 23 vs the Mavericks at Golden 1 Center. Every Kings game is in our [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
+**Second night, Monday, November 30:** the Kings wore the Specter again at home against the Pelicans, who wore their white Association Edition and won 113-105, confirmed from ESPN's game highlights. That makes the Kings 0-2 in it. **Third and last night, Wednesday, December 23:** the Mavericks, in white, won 117-111 at Golden 1 Center, with 39 points and 15 assists from Cooper Flagg. The Kings finished 0-3 in the Specter. Every Kings game is in our [Kings uniform schedule](/stories/sacramento-kings-uniform-schedule-2026-27).
 
 ## Philadelphia 76ers: Red Stars On Black
 
@@ -193,9 +193,9 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Update, December 2:** after seeing it on court, we lowered the Hawks' grade from an A- to a B.
 
-**Our grade: B** on court (A- from the official photos). No. 2 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked), behind the Pistons and ahead of the Celtics, all three at B. The Hawks are 0-1 in it.
+**Our grade: B** on court (A- from the official photos). No. 2 of 8 in [our ranking](/stories/nba-specter-edition-jerseys-ranked), behind the Pistons and ahead of the Celtics, all three at B. The Hawks are 1-1 in it.
 
-**Next Hawks Specter nights:** December 23 vs the Pistons and December 29 vs the Bulls, both at State Farm Arena. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
+**Second night, Wednesday, December 23:** the Hawks beat the Pistons, in white, 129-102. **Next Hawks Specter night:** December 29 vs the Bulls at State Farm Arena. Every Hawks game is in our [Hawks uniform schedule](/stories/hawks-uniform-schedule-2026-27).
 
 ## Los Angeles Lakers: Purple Streaks On Black
 
@@ -212,9 +212,9 @@ On the floor, the Pistons' flames were the easiest graphic to read, though the n
 
 **Jake's Take:** I watched the Lakers play in the Specter jersey on TV and absolutely hated it. It is way too dark, with no contrast, and the Lakers wordmark in the center of the chest is way too small, which is the same problem on all the Specter jerseys. On the court it gets an F.
 
-**Reveal grade: C. On-court grade: F.** Jake gave it a C from the official photos, and it is No. 8 of 8, last, in [our ranking](/stories/nba-specter-edition-jerseys-ranked). The Lakers are 1-0 in it.
+**Reveal grade: C. On-court grade: F.** Jake gave it a C from the official photos, and it is No. 8 of 8, last, in [our ranking](/stories/nba-specter-edition-jerseys-ranked). The Lakers finished 2-1 in it.
 
-**Next Lakers Specter nights:** December 21 vs the Pacers and December 23 vs the Nuggets, both at home. Every Lakers game is in our [Lakers uniform schedule](/stories/lakers-uniform-schedule-2026-27), and the full breakdown of the design is in [the Lakers Specter Edition jersey](/stories/lakers-specter-edition-jersey-2026-27).
+**The other two nights:** the Lakers beat the Pacers 109-108 on December 21 and lost to the Nuggets, in white, 132-110 on December 23. That was the last Lakers Specter game on the schedule. Every Lakers game is in our [Lakers uniform schedule](/stories/lakers-uniform-schedule-2026-27), and the full breakdown of the design is in [the Lakers Specter Edition jersey](/stories/lakers-specter-edition-jersey-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2124946654470226085"></a></blockquote>
@@ -272,11 +272,11 @@ Yes. The 76ers beat the Grizzlies 103-97 in their debut on December 1, closing t
 
 **What is the record in the Specter Edition jerseys?**
 
-5-8 through December 14. The Celtics (2-0), Lakers (1-0), Warriors (1-1) and 76ers (1-1) have won in it. The Knicks (0-1), Hawks (0-1), Pistons (0-2) and Kings (0-2) have not.
+10-12 through December 23. The Celtics finished 3-0, the 76ers and Lakers 2-1, the Pistons and Warriors 1-2 and the Kings 0-3. The Hawks are 1-1 and the Knicks 0-2, with one game left each.
 
 **When do the Lakers wear the Specter jersey?**
 
-Three home games: December 14 vs the Pelicans (their first, a 111-103 win), December 21 vs the Pacers and December 23 vs the Nuggets. The Lakers were the last of the eight to wear theirs.
+Three home games: December 14 vs the Pelicans (their first, a 111-103 win), December 21 vs the Pacers (a 109-108 win) and December 23 vs the Nuggets (a 132-110 loss). The Lakers were the last of the eight to wear theirs.
 
 **When do the 76ers wear the Specter jersey?**
 
@@ -284,11 +284,11 @@ December 1 vs the Grizzlies (a 103-97 win in their debut), December 12 vs the Ma
 
 **When do the Celtics and Hawks wear the Specter jersey?**
 
-Both debuted on Wednesday, December 2: the Celtics beat the Hornets 105-99, and the Hawks lost 127-119 to the Pacers. The Celtics wore it again on December 14, a 134-103 win over the Wizards, and wear it once more on December 20. The Hawks wear it December 23 and 29.
+Both debuted on Wednesday, December 2: the Celtics beat the Hornets 105-99, and the Hawks lost 127-119 to the Pacers. The Celtics wore it again on December 14, a 134-103 win over the Wizards, and wear it once more on December 20. The Hawks wore it again on December 23, a 129-102 win over the Pistons, and wear it once more on December 29.
 
 **Did the Kings wear the Specter jersey two nights in a row?**
 
-Yes. They wore it November 29 against the Timberwolves and again November 30 against the Pelicans, losing both, and wear it once more on December 23 against the Mavericks.
+Yes. They wore it November 29 against the Timberwolves and again November 30 against the Pelicans, losing both, and lost in it again on December 23 against the Mavericks, 117-111.
 
 **Which Specter Edition jersey looked best on the court?**
 

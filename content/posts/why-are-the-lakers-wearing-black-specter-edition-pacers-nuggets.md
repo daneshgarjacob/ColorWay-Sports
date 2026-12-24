@@ -3,8 +3,8 @@ title: "Why Are The Lakers Wearing Black? The Specter Edition, Nike's Jersey For
 author: "colorway-sports-staff"
 category: NBA
 date: "2026-12-21"
-updatedDate: "2026-12-22"
-excerpt: "Why are the Lakers wearing black? It is the Specter Edition, a jersey Nike made only for eight of the NBA's oldest franchises. It is black with purple light streaks and gold trim, and the Lakers wear it at home against the Pacers on December 21 and the Nuggets on December 23. They are 2-0 in it after beating the Pacers 109-108."
+updatedDate: "2026-12-24"
+excerpt: "Why are the Lakers wearing black? It is the Specter Edition, a jersey Nike made only for eight of the NBA's oldest franchises. It is black with purple light streaks and gold trim, and the Lakers wear it at home against the Pacers on December 21 and the Nuggets on December 23. They finished 2-1 in it after losing to the Nuggets 132-110."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #2a1250 55%, #552583 100%)"
 coverImage: "/images/posts/why-are-the-lakers-wearing-black-specter-edition-pacers-nuggets/cover.jpg"
 coverImagePosition: "40% 35%"
@@ -46,13 +46,13 @@ Three games, all at home:
 
 - **Monday, December 14 vs. the New Orleans Pelicans:** worn, a 111-103 win.
 - **Monday, December 21 vs. the Indiana Pacers:** worn, a 109-108 win.
-- **Wednesday, December 23 vs. the Denver Nuggets.**
+- **Wednesday, December 23 vs. the Denver Nuggets.** Lost 132-110.
 
-The Lakers' reveal post named December 14 as the debut. The other two dates are on the NBA's game-by-game uniform schedule, and every Lakers game is on our [Lakers jersey schedule](/stories/lakers-uniform-schedule-2026-27). After Wednesday, the Specter is done for the season.
+The Lakers' reveal post named December 14 as the debut. The other two dates are on the NBA's game-by-game uniform schedule, and every Lakers game is on our [Lakers jersey schedule](/stories/lakers-uniform-schedule-2026-27). December 23 was the last one on the schedule this season.
 
 ## The Lakers' Record In The Specter Jersey
 
-**2-0.** The Lakers beat the Pacers 109-108 on Monday, December 21, according to [ESPN](https://www.espn.com/nba/game/_/gameId/401910167). They beat the Pelicans 111-103 on December 14 without Luka Doncic, behind 31 points and 10 assists from Austin Reaves, according to [ESPN's box score](https://www.espn.com/nba/game/_/gameId/401910114).
+**2-1.** The Lakers lost to the Nuggets 132-110 on Wednesday, December 23, according to [ESPN](https://www.espn.com/nba/game/_/gameId/401910184). They beat the Pacers 109-108 on Monday, December 21, according to [ESPN](https://www.espn.com/nba/game/_/gameId/401910167). They beat the Pelicans 111-103 on December 14 without Luka Doncic, behind 31 points and 10 assists from Austin Reaves, according to [ESPN's box score](https://www.espn.com/nba/game/_/gameId/401910114).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lakers/status/2132709972391940471"></a></blockquote>
@@ -101,6 +101,6 @@ Three, all at home: December 14, December 21 and December 23.
 
 **What is the Lakers' record in the black jersey?**
 
-2-0: a 111-103 win over the Pelicans on December 14 and a 109-108 win over the Pacers on December 21.
+2-1: a 111-103 win over the Pelicans on December 14, a 109-108 win over the Pacers on December 21 and a 132-110 loss to the Nuggets on December 23.
 
 *Sources: the Los Angeles Lakers' posts on X (November 23 and December 14, 2026), ESPN's report on the Specter Edition announcement, the NBA's uniform schedule, and ESPN's box score and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Los Angeles Lakers, Nike or the NBA.*
