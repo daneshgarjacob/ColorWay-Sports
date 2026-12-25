@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants, and the Chiefs just lost in red over white for the first time. The Dolphins are 0-11 in white. Every unbeaten and winless NFL uniform combination through Week 15, from our own game-by-game log of 448 team-games, plus every record on the line in Week 16: the Broncos' 1-0 Midnight Navy, the Cowboys' 2-0 Arctic White, the Lions' 2-0 black and the Eagles' 0-1 Kelly Green."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -110,12 +110,12 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 1. **Bills at Broncos, Christmas Day.** Denver's **Midnight Navy** (confirmed) is **1-0**, a 30-26 win over the Rams in Week 3, and the Broncos are 6-0 at home. Buffalo is confirmed in the **red helmet** with the white jersey and white pants. The red helmet is 1-0 this season, but that win came over a blue jersey, so this exact combination has not been worn in 2026.
 2. **Jaguars at Cowboys, Sunday night.** Dallas is **2-0 in the Arctic White Color Rush** (confirmed) and 1-7 in its regular white. Jacksonville is expected in its black alternate, which it has not worn this season.
 3. **Giants at Lions, Monday night.** Detroit's **black** alternate (expected) is **2-0**, wins over Green Bay and Tampa Bay, both at home. The Giants are confirmed in white, 2-2.
-4. **Texans at Eagles, Thursday night.** The one winless jersey on the schedule. Philadelphia's **Kelly Green** (confirmed) is **0-1**, a 19-11 loss to the Giants in Week 9, and the Eagles are 2-6 at home. Houston, confirmed in the white jersey with the navy helmet and red pants, is 3-6 in white.
+4. **Texans at Eagles, Thursday night. Final: Texans 17, Eagles 13.** The one winless jersey on the schedule stayed winless. Philadelphia's **Kelly Green** (worn) was 0-1, a 19-11 loss to the Giants in Week 9, and is now **0-2**. Houston wore the white jersey with the navy helmet and red pants, and went from 3-6 to **4-6** in white.
 5. **Commanders at Vikings, Saturday night.** Washington is confirmed in burgundy, **4-3** in the jersey. The pants decide what is at stake: 3-0 with burgundy pants, 1-3 with anything else. Minnesota's all-white Winter Warrior (confirmed) has not been worn this season.
 
 ### Every Week 16 Game
 
-- **Texans at Eagles (Thursday):** Texans white (confirmed), **3-6**. Eagles Kelly Green (confirmed), **0-1**.
+- **Texans at Eagles (Thursday, final: Texans 17-13):** Texans white (worn), now **4-6**. Eagles Kelly Green (worn), now **0-2**.
 - **Packers at Bears (Friday):** Packers white (confirmed), **2-2**. Bears Rivalries (confirmed), **first game of 2026**. Chicago is 6-1 at home.
 - **Bills at Broncos (Friday):** Bills white with the red helmet and white pants (confirmed), **5-1** in the regular white jersey. Broncos Midnight Navy (confirmed), **1-0**.
 - **Rams at Seahawks (Friday):** Rams Midnight Mode (confirmed), **first game of 2026**. Seahawks Rivalries (confirmed), **first game of 2026**.

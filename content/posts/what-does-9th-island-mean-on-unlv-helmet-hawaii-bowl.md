@@ -14,7 +14,7 @@ league: "college"
 teams: ["unlv-rebels", "mountain-west"]
 ---
 
-**"9th Island" is a nickname for Las Vegas. Hawaii has eight main islands, and so many people from Hawaii visit or have moved to Las Vegas that it gets called the ninth.** UNLV put the name on the back of the helmet it made for the Hawai'i Bowl against San Diego State on Thursday, December 24, in Honolulu, according to [ESPN](https://www.espn.com/college-football/game/_/gameId/401874416).
+**"9th Island" is a nickname for Las Vegas. Hawaii has eight main islands, and so many people from Hawaii visit or have moved to Las Vegas that it gets called the ninth.** UNLV put the name on the back of the helmet it made for the Hawai'i Bowl against San Diego State on Thursday, December 24, in Honolulu. UNLV wore the helmet with a red jersey and red pants, as ESPN's game photo shows, and [won 47-25](https://www.espn.com/college-football/game/_/gameId/401874416).
 
 ## Quick Answers
 
@@ -22,6 +22,7 @@ teams: ["unlv-rebels", "mountain-west"]
 - **Where is it on the helmet?** On the back bumper.
 - **What is the flower pattern?** A red and white floral print inside the UNLV letters.
 - **What is the sign on the back?** The "Welcome to Fabulous Las Vegas" sign.
+- **Did UNLV win in it?** Yes, 47-25 over San Diego State, to finish 9-4.
 - **Is it UNLV's regular helmet?** No. The team showed it on December 22 for the bowl.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -45,6 +46,8 @@ So the helmet puts both places on one shell. The flowers are for Hawaii, the sig
 
 ## What Else Is On The Helmet?
 
+This is the helmet as the team showed it on December 22.
+
 - **Shell:** white.
 - **Facemask:** red.
 - **Letters:** UNLV, filled with the red and white floral print.
@@ -66,6 +69,10 @@ Las Vegas, Nevada. The nickname comes from its popularity with visitors and tran
 
 "9th Island," on the bumper, under a "Welcome to Fabulous Las Vegas" sign.
 
+**What did UNLV wear in the Hawai'i Bowl?**
+
+The white Hawai'i Bowl helmet with the red facemask and floral UNLV letters, a red jersey and red pants. UNLV beat San Diego State 47-25.
+
 **What are the eight main Hawaiian islands?**
 
 Hawaii, Maui, Oahu, Kauai, Molokai, Lanai, Niihau and Kahoolawe.
@@ -74,4 +81,4 @@ Hawaii, Maui, Oahu, Kauai, Molokai, Lanai, Niihau and Kahoolawe.
 
 The Island Showdown Trophy, a gold pineapple that dates to 2017.
 
-*Sources: UNLV football's post on X (December 22, 2026), UNLV Athletics' 2017 trophy announcement, Clark County's history of the California Hotel, CNN's October 2026 story as carried by KEYT, and ESPN's schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by UNLV, San Diego State, the University of Hawaii or the Hawai'i Bowl.*
+*Sources: UNLV football's post on X (December 22, 2026), UNLV Athletics' 2017 trophy announcement, Clark County's history of the California Hotel, CNN's October 2026 story as carried by KEYT, and ESPN's score and game photo. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by UNLV, San Diego State, the University of Hawaii or the Hawai'i Bowl.*

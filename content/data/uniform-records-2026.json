@@ -1,13 +1,13 @@
 {
  "league": "nfl",
  "season": 2026,
- "throughWeek": 15,
- "built": "2026-12-24",
+ "throughWeek": 16,
+ "built": "2026-12-25",
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 224,
-  "teamGamesCounted": 448,
+  "gamesPlayed": 225,
+  "teamGamesCounted": 450,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -3314,9 +3314,9 @@
    "key": "texans",
    "name": "Houston Texans",
    "nickname": "Texans",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 5,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 6,
    "l": 9,
    "t": 0,
    "missing": [],
@@ -3541,6 +3541,35 @@
        "home": true,
        "teamScore": 26,
        "oppScore": 3,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "white-navy-red",
+     "helmet": "Navy",
+     "jersey": "White",
+     "jerseyName": "White",
+     "jerseyKey": "texans-white-liberty",
+     "pants": "Red",
+     "hexes": [
+      "#03202F",
+      "#FFFFFF",
+      "#A71930"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-24",
+       "opponent": "Philadelphia Eagles",
+       "home": false,
+       "teamScore": 17,
+       "oppScore": 13,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -6690,10 +6719,10 @@
    "key": "eagles",
    "name": "Philadelphia Eagles",
    "nickname": "Eagles",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 4,
-   "l": 10,
+   "l": 11,
    "t": 0,
    "missing": [],
    "combos": [
@@ -6875,6 +6904,45 @@
      ]
     },
     {
+     "id": "kelly-green-kelly-green-silver",
+     "helmet": "Kelly Green",
+     "jersey": "Kelly Green",
+     "jerseyName": "Kelly Green",
+     "jerseyKey": "eagles-kelly-green-alternate",
+     "pants": "Silver",
+     "hexes": [
+      "#007A33",
+      "#007A33",
+      "#A5ACAF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg",
+     "w": 0,
+     "l": 2,
+     "t": 0,
+     "games": [
+      {
+       "week": 9,
+       "date": "2026-11-08",
+       "opponent": "New York Giants",
+       "home": true,
+       "teamScore": 11,
+       "oppScore": 19,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-24",
+       "opponent": "Houston Texans",
+       "home": true,
+       "teamScore": 13,
+       "oppScore": 17,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "black-alternate-black-black",
      "helmet": "Black",
      "jersey": "Black",
@@ -6898,35 +6966,6 @@
        "home": true,
        "teamScore": 17,
        "oppScore": 25,
-       "result": "L",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "kelly-green-kelly-green-silver",
-     "helmet": "Kelly Green",
-     "jersey": "Kelly Green",
-     "jerseyName": "Kelly Green",
-     "jerseyKey": "eagles-kelly-green-alternate",
-     "pants": "Silver",
-     "hexes": [
-      "#007A33",
-      "#007A33",
-      "#A5ACAF"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg",
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "week": 9,
-       "date": "2026-11-08",
-       "opponent": "New York Giants",
-       "home": true,
-       "teamScore": 11,
-       "oppScore": 19,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

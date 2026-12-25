@@ -1,9 +1,10 @@
 ---
-title: "NFL Teams Are 16-11 In Throwback Uniforms In 2026: Every Team's Record, Game By Game"
+title: "NFL Teams Are 16-12 In Throwback Uniforms In 2026: Every Team's Record, Game By Game"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-18"
-excerpt: "NFL teams wearing a throwback uniform in 2026 are 16-11 through the 49ers' 31-21 win at the Chargers on Thursday in the white 1994 throwback. Seventeen teams have worn one, in 27 team games. The 49ers and Jaguars are 2-0, the Seahawks 2-1 and the Giants 2-2 across two throwbacks. Fifteen teams have no throwback game counted. Every game, every score and the three throwback dates left."
+updatedDate: "2026-12-24"
+excerpt: "NFL teams wearing a throwback uniform in 2026 are 16-12 through the Eagles' 17-13 loss to the Texans on Christmas Eve in Kelly Green. Seventeen teams have worn one, in 28 team games. The 49ers and Jaguars are 2-0, the Seahawks 2-1 and the Giants 2-2 across two throwbacks. Fifteen teams have no throwback game counted. Every game, every score and the two throwback dates left."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #AA0000 45%, #041E42 100%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -29,24 +30,24 @@ teams:
   - green-bay-packers
 ---
 
-**NFL teams wearing a throwback uniform in 2026 are 16-11. That means 16 wins and 11 losses in 27 games.**
+**NFL teams wearing a throwback uniform in 2026 are 16-12. That means 16 wins and 12 losses in 28 games.**
 
-We log the uniform every NFL team wears in every game, then match it to the final score. Through Week 15's Sunday afternoon games on December 20, 17 of the 32 teams have worn a throwback at least once. The latest was the San Francisco 49ers, who won **31-21 at the Los Angeles Chargers** on Thursday night in the white 1994 throwback with the gold helmet.
+We log the uniform every NFL team wears in every game, then match it to the final score. Through Thursday, December 24, 17 of the 32 teams have worn a throwback at least once. The latest was the Philadelphia Eagles, who lost **17-13 to the Houston Texans** on Christmas Eve in Kelly Green.
 
 ## Quick Answers
 
-- **What is the record of NFL teams in throwback uniforms in 2026?** 16-11 (16 wins, 11 losses, no ties) through Sunday afternoon, December 20.
-- **How many games is that?** 27 team games, by 17 teams. Two games had a throwback on both sides, so they came in 25 NFL games.
+- **What is the record of NFL teams in throwback uniforms in 2026?** 16-12 (16 wins, 12 losses, no ties) through Thursday, December 24.
+- **How many games is that?** 28 team games, by 17 teams. Two games had a throwback on both sides, so they came in 26 NFL games.
 - **Which teams are unbeaten in throwbacks?** The 49ers (2-0) and Jaguars (2-0), plus five teams at 1-0: the Bears, Broncos, Buccaneers, Steelers and Vikings.
-- **Which teams have not won in a throwback?** Five teams at 0-1: the Cowboys, Dolphins, Eagles, Jets and Packers.
+- **Which teams have not won in a throwback?** Five teams: the Eagles are 0-2, and the Cowboys, Dolphins, Jets and Packers are 0-1.
 - **Which team has worn throwbacks the most?** The Giants, four times in two throwbacks: 1-1 in Legacy Blue and 1-1 in Vintage White.
-- **At home or on the road?** Throwback teams are 13-10 at home and 3-1 on the road.
+- **At home or on the road?** Throwback teams are 13-11 at home and 3-1 on the road.
 - **Which teams have not had a throwback game?** Fifteen: the Cardinals, Ravens, Bills, Panthers, Bengals, Browns, Lions, Texans, Colts, Chiefs, Raiders, Chargers, Saints, Titans and Commanders.
-- **How many throwback games are left?** Three on our team pages: the Eagles in Kelly Green against the Texans on December 24, the 49ers in the red 1994 throwback against the Eagles on January 3 and the Broncos in the Orange Crush throwback against the Chargers on January 10.
+- **How many throwback games are left?** Two on our team pages: the 49ers in the red 1994 throwback against the Eagles on January 3 and the Broncos in the Orange Crush throwback against the Chargers on January 10.
 
 ## How We Count
 
-Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Records run through Week 14 plus Week 15's games through Sunday afternoon, December 20. The only throwback in Week 15 so far was the 49ers' at the Chargers on Thursday, December 17; none of the 26 teams that played on Saturday or Sunday afternoon wore one.
+Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Records run through Week 15 plus the Thursday game of Week 16, December 24. The only throwback in Week 15 was the 49ers' at the Chargers on Thursday, December 17.
 
 A **throwback game** is any game where a team wore a uniform that its own ColorWay Sports uniform schedule page calls a throwback. That includes the Giants' Vintage White, the Eagles' Kelly Green, the Rams' Classic Sol and the Jets' Classic. Not counted:
 
@@ -54,7 +55,7 @@ A **throwback game** is any game where a team wore a uniform that its own ColorW
 - **The Texans' 25th Season game** against Dallas in Week 4, which our Texans page describes as a throwback color scheme, not a full throwback uniform.
 - **The Raiders at New England in Week 5.** Our Raiders page had it as the date for the classic white throwback, but our log recorded the silver helmet, white jersey and silver pants, so it is not counted.
 
-Counting the two Chargers games would make the total 16-13.
+Counting the two Chargers games would make the total 16-14.
 
 ## Every NFL Throwback Game In 2026
 
@@ -88,6 +89,7 @@ Counting the two Chargers games would make the total 16-13.
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">14</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"><a href="/stories/packers-uniform-schedule-2026">Green Bay Packers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">1923 Classic throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">vs. Buffalo Bills</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">37-40</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">14</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"><a href="/stories/jaguars-uniform-schedule-2026">Jacksonville Jaguars</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Prowler teal throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">vs. Pittsburgh Steelers</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">27-9</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">15</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"><a href="/stories/49ers-uniform-schedule-2026">San Francisco 49ers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White 1994 throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">at Los Angeles Chargers</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">31-21</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">16</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"><a href="/stories/eagles-uniform-schedule-2026">Philadelphia Eagles</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Kelly Green throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">vs. Houston Texans</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">13-17</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
 </tbody>
 </table></div>
 
@@ -112,14 +114,14 @@ Counting the two Chargers games would make the total 16-13.
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/packers-uniform-schedule-2026">Green Bay Packers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">1923 Classic throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0-1</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Wk 14 vs. Bills, L 37-40</td></tr>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/dolphins-uniform-schedule-2026">Miami Dolphins</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0-1</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Wk 14 vs. Bears, L 23-29</td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/jets-uniform-schedule-2026">New York Jets</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Classic throwback, all white</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0-1</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Wk 7 vs. Dolphins, L 25-28</td></tr>
-<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/eagles-uniform-schedule-2026">Philadelphia Eagles</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Kelly Green throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0-1</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Wk 9 vs. Giants, L 11-19</td></tr>
-<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><strong>All 17 teams</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>16-11</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">27 team games in 25 NFL games</td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/eagles-uniform-schedule-2026">Philadelphia Eagles</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Kelly Green throwback</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0-2</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Wk 9 vs. Giants, L 11-19; Wk 16 vs. Texans, L 13-17</td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><strong>All 17 teams</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;"></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>16-12</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">28 team games in 26 NFL games</td></tr>
 </tbody>
 </table></div>
 
 ## The Unbeaten Teams
 
-- **49ers, 2-0, in two versions of the 1994 throwback.** The red version won **46-40 at Dallas** on November 15, and the white version won **31-21 at the Chargers** on Thursday. Both were road games. More on the first one: [the 49ers' 1994 throwback at Dallas](/stories/49ers-1994-throwback-uniform-cowboys-2026).
+- **49ers, 2-0, in two versions of the 1994 throwback.** The red version won **46-40 at Dallas** on November 15, and the white version won **31-21 at the Chargers** on December 17. Both were road games. More on the first one: [the 49ers' 1994 throwback at Dallas](/stories/49ers-1994-throwback-uniform-cowboys-2026).
 - **Jaguars, 2-0, in the Prowler throwback.** A 35-6 win over New England on September 27 and a 27-9 win over Pittsburgh on Monday night, December 14. Jacksonville outscored opponents 62-15 in it.
 - **Seahawks, 2-1, in the royal blue throwback.** Seattle lost the first, 17-14 at Denver, then beat Kansas City 20-3 and Dallas 36-10.
 - **Five teams at 1-0:** the Vikings (Classic, 39-22 over Green Bay in Week 1), Broncos (Orange Crush, 17-14 over Seattle), Bears (1936 Classic, 27-9 over Jacksonville), Buccaneers (1976 creamsicle, 20-12 over the Chargers) and Steelers (1933 throwback, 13-10 over Houston).
@@ -127,7 +129,7 @@ Counting the two Chargers games would make the total 16-13.
 ## The Teams Still Looking For A Throwback Win
 
 - **Cowboys, 0-1:** the 1960s Classic on Thanksgiving, a 39-38 loss to Philadelphia.
-- **Eagles, 0-1:** Kelly Green against the Giants on November 8, a 19-11 loss. Kelly Green is back on December 24 against Houston.
+- **Eagles, 0-2:** Kelly Green against the Giants on November 8, a 19-11 loss, and against the Texans on December 24, a 17-13 loss.
 - **Jets, 0-1:** the all-white Classic against Miami on October 25, a 28-25 loss.
 - **Packers, 0-1:** the 1923 Classic against Buffalo on Sunday night, December 13, a 40-37 loss.
 - **Dolphins, 0-1:** the white throwback against Chicago on December 13, a 29-23 loss.
@@ -141,7 +143,7 @@ Two games this season had a throwback on both sides:
 - **Week 6, Thursday, October 15:** the Broncos in the Orange Crush throwback beat the Seahawks in the royal blue throwback, 17-14, in Denver.
 - **Week 9, Sunday, November 8:** the Giants in Vintage White beat the Eagles in Kelly Green, 19-11, in Philadelphia.
 
-Each of those games adds one win and one loss to the league total, which is why 27 team games came in 25 NFL games.
+Each of those games adds one win and one loss to the league total, which is why 28 team games came in 26 NFL games.
 
 ## Week 13 Was The Biggest Throwback Week
 
@@ -151,7 +153,6 @@ Seven teams wore a throwback in Week 13, December 3 to 7, more than in any other
 
 These are the throwback dates left on our team pages:
 
-- **Week 16, Thursday, December 24:** the Eagles in Kelly Green against the Houston Texans. See the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026).
 - **Week 17, Sunday, January 3:** the 49ers in the red 1994 throwback against the Philadelphia Eagles. See the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
 - **Week 18, Sunday, January 10:** the Broncos in the Orange Crush throwback against the Los Angeles Chargers. See the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026).
 
@@ -161,7 +162,7 @@ We will add each result the morning after. Every alternate, throwback and Rivalr
 
 **What is the record of NFL teams in throwback uniforms in 2026?**
 
-16-11 through Sunday afternoon, December 20: 16 wins and 11 losses in 27 team games, by 17 teams.
+16-12 through Thursday, December 24: 16 wins and 12 losses in 28 team games, by 17 teams.
 
 **Which NFL team has the best record in throwbacks in 2026?**
 
@@ -173,7 +174,7 @@ The 49ers and Jaguars are both 2-0. The 49ers won in the red 1994 throwback at D
 
 **Do NFL teams win more in throwbacks?**
 
-In 2026, throwback teams have won 16 of 27 games. Most of those games were at home, where throwback teams are 13-10. The sample is small, and a uniform does not decide a game.
+In 2026, throwback teams have won 16 of 28 games. Most of those games were at home, where throwback teams are 13-11. The sample is small, and a uniform does not decide a game.
 
 ## More Uniform Records Coverage
 
@@ -183,4 +184,4 @@ In 2026, throwback teams have won 16 of 27 games. Most of those games were at ho
 - [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026)
 - [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
 
-*Records from ColorWay Sports' game-by-game NFL uniform log, with final scores from ESPN, through Week 14 and Week 15's games through Sunday afternoon (December 20, 2026). Throwback designations from each team's ColorWay Sports uniform schedule page. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any team.*
+*Records from ColorWay Sports' game-by-game NFL uniform log, with final scores from ESPN, through Week 15 and the Thursday game of Week 16 (December 24, 2026). Throwback designations from each team's ColorWay Sports uniform schedule page. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any team.*

@@ -3,7 +3,7 @@ title: "San Diego State Uniform Schedule 2026: Every Jersey and When the Aztecs 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-24"
 excerpt: "What San Diego State wears every game in 2026: the black home set, the white road set, the new Age of the Jaguar red alternate, and every date."
 gradient: "linear-gradient(135deg, #000000 0%, #2b2b2b 50%, #A6192E 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 San Diego State opened its first Pac-12 season in black on black, followed it with white on white, and then announced a red jersey with red pants for the first time in program history. This is the full San Diego State 2026 uniform schedule: the black home set, the white road set, the new Age of the Jaguar alternate that debuted against James Madison on September 19, and a week-by-week outlook for all twelve games plus the Pac-12 flex date. We update this page as each combination is confirmed.
+
+**Update, December 24:** San Diego State lost the **Hawai'i Bowl** to **UNLV**, **47-25**, in Honolulu. The Aztecs wore a **black helmet, white jersey and red pants**, as ESPN's game photo shows. UNLV wore a white bowl helmet with floral UNLV letters, a red jersey and red pants. San Diego State led by 11 in the second quarter, and UNLV scored the final 33 points. Jackson Arnold threw four first-half touchdown passes. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 5:** San Diego State lost the **Pac-12 Championship Game** to **Boise State**, **28-17**, at Albertsons Stadium on Friday, December 4, two weeks after beating the Broncos 22-20 on the same blue turf. We had the Aztecs down for a white jersey and white pants. They wore **all red** instead: a **red helmet, a red jersey with black numbers and red pants**, confirmed from ESPN's game highlights. Boise State wore all blue, as posted. The Aztecs had lost the Pac-12 flex game at Washington State 20-14 on November 28 and are 6-6. Our [Boise State vs. San Diego State uniform preview](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026) has both teams' records by uniform, and every title game is in our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
@@ -105,6 +107,8 @@ The look is a black helmet with the red and black Ocelotl glyph on one side, out
 
 **December 4 at Boise State, Pac-12 Championship Game**, Albertsons Stadium, 8 p.m. Eastern on CBS. White expected; Boise State is confirmed in all blue. In the 22-20 win at Boise on November 21, San Diego State wore the red and black Glyphs helmet, the white jersey and red pants. **Worn: red helmet, red jersey with black numbers, red pants**, all red, confirmed from ESPN's game highlights. We had white; it was red. Boise State wore a blue helmet, blue jersey and blue pants. **Final: Boise State 28, San Diego State 17.** Preview: [Boise State vs. San Diego State uniforms](/stories/boise-state-san-diego-state-pac-12-championship-uniforms-2026).
 
+**December 24 vs. UNLV, Hawai'i Bowl**, Honolulu, 7 p.m. Eastern on ESPN. **Worn: black helmet, white jersey, red pants**, as ESPN's game photo shows. UNLV wore a white bowl helmet, red jersey and red pants. **Final: UNLV 47, San Diego State 25.** More: [UNLV uniform schedule](/stories/unlv-uniform-schedule-2026).
+
 ## The Bottom Line
 
 Through five games, San Diego State had used three combinations and two helmets, and the first two of those were about as disciplined as a season start gets. Then the Aztecs went and built a third uniform out of a jaguar. The Age of the Jaguar red is the headline of this season and the first red over red the program has ever worn, and it landed in Week 3 against James Madison exactly as announced. Since then the pattern has settled, white at Toledo, black at home against Texas State and white again under the scarlet helmet in a 66-14 loss at Oregon State, and it should hold: black at home, white on the road, with Halloween against Washington State as the date most likely to produce something else. The grid above has every game, and we add a star as each combination is confirmed.
@@ -113,7 +117,7 @@ Through five games, San Diego State had used three combinations and two helmets,
 
 **What is San Diego State wearing this week?**
 
-San Diego State wore the red and black Glyphs helmet, a white jersey and red pants at Boise State on Saturday, November 21, confirmed from San Diego State's game photos, and won 22-20 to clinch a spot in the Pac-12 Championship Game. The week before it beat Utah State 30-13 at home, a uniform we have not confirmed. Before that, the last look we confirmed was a red helmet, white jersey and white pants with a red side panel at Colorado State on October 24, a 56-49 loss. The flex game at Washington State on November 28 was a 20-14 loss in a red helmet, white jersey and black pants. Then in the Pac-12 Championship Game at Boise State on Friday, December 4, San Diego State wore all red, a red helmet, a red jersey with black numbers and red pants, confirmed from ESPN's game highlights, where we had expected white, and lost 28-17. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+The season is over. In the Hawai'i Bowl on Thursday, December 24, San Diego State wore a black helmet, white jersey and red pants, as ESPN's game photo shows, and lost 47-25 to UNLV. Earlier, San Diego State wore the red and black Glyphs helmet, a white jersey and red pants at Boise State on Saturday, November 21, confirmed from San Diego State's game photos, and won 22-20 to clinch a spot in the Pac-12 Championship Game. The week before it beat Utah State 30-13 at home, a uniform we have not confirmed. Before that, the last look we confirmed was a red helmet, white jersey and white pants with a red side panel at Colorado State on October 24, a 56-49 loss. The flex game at Washington State on November 28 was a 20-14 loss in a red helmet, white jersey and black pants. Then in the Pac-12 Championship Game at Boise State on Friday, December 4, San Diego State wore all red, a red helmet, a red jersey with black numbers and red pants, confirmed from ESPN's game highlights, where we had expected white, and lost 28-17. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
 
 **What are San Diego State's football uniforms for 2026?**
 

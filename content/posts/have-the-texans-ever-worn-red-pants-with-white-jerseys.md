@@ -14,13 +14,14 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
-**Not before Christmas Eve 2026, as far as the records show. We went through every Texans season from 2002 to now, and the white jersey was always worn with navy or white pants. Red pants only came out with the red jersey.** The mix is Houston's announced look for Thursday, December 24, at Philadelphia, an [8:15 p.m. ET game](https://www.espn.com/nfl/game/_/gameId/401873140) on Prime Video.
+**Not before Christmas Eve 2026, as far as the records show. We went through every Texans season from 2002 to now, and the white jersey was always worn with navy or white pants. Red pants only came out with the red jersey.** Houston wore the mix on Thursday, December 24, at Philadelphia, as ESPN's game photos show, and [won 17-13](https://www.espn.com/nfl/game/_/gameId/401873140).
 
 ## Quick Answers
 
-- **Is this the first time?** Yes, by the season sheets in the Gridiron Uniform Database and our own 2026 log.
+- **Was this the first time?** Yes, by the season sheets in the Gridiron Uniform Database and our own 2026 log.
 - **Has the team said so?** We have not found a team statement either way.
 - **When did the Texans first wear red pants?** December 13, 2007, against Denver.
+- **How did it go?** The Texans beat the Eagles 17-13, so they are 1-0 in white with red pants.
 - **What do they usually wear with the white jersey?** Navy pants or white pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -30,7 +31,7 @@ teams: ["houston-texans"]
 
 ## How We Checked
 
-A commenter on our TikTok told us the Texans had never worn this combination. We did not want to repeat that without looking.
+A commenter on our TikTok told us before the game that the Texans had never worn this combination. We did not want to repeat that without looking.
 
 The [Gridiron Uniform Database](https://www.gridiron-uniforms.com/GUD/controller/controller.php?action=teams&team_id=HOU) draws what every NFL team wore, season by season. We read all 24 Texans seasons from 2002 through 2025. For 2026 we used our own [log of every game](/uniform-records).
 
@@ -38,7 +39,7 @@ The commenter was right.
 
 | Jersey | Pants It Has Been Worn With |
 |---|---|
-| White | Navy, white |
+| White | Navy, white, and red for the first time on December 24, 2026 |
 | Red | Navy, white, red |
 
 ESPN makes a smaller claim. Its [Week 16 uniform story](https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms) says it is the first time since the 2024 redesign.
@@ -52,7 +53,7 @@ ESPN makes a smaller claim. Its [Week 16 uniform story](https://www.espn.com/nfl
 - **2007 to 2010:** at least once each season, with the red jersey.
 - **2011 to 2022:** none.
 - **2023 to 2025:** back each season, with the red jersey.
-- **2026:** once with the red jersey, on October 25 against the Giants, before the Eagles game.
+- **2026:** once with the red jersey, on October 25 against the Giants, and once with the white jersey, on December 24 at the Eagles.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2113285597376725033"></a></blockquote>
@@ -80,7 +81,7 @@ It is strange that it took this long. Red is the best color the Texans have, and
 
 **Have the Texans ever worn white jerseys with red pants?**
 
-Not before December 24, 2026, going by the Gridiron Uniform Database's season sheets from 2002 through 2025 and our own log for 2026.
+Yes, once. They wore them on December 24, 2026, in a 17-13 win at Philadelphia. There was no earlier game, going by the Gridiron Uniform Database's season sheets from 2002 through 2025 and our own log for 2026.
 
 **When did the Texans first wear red pants?**
 
@@ -92,6 +93,6 @@ Yes. The red jersey has been worn with navy, white and red pants.
 
 **What pants do the Texans wear with white jerseys?**
 
-Navy or white in every season before this game.
+Navy or white in every game before December 24, 2026, when they wore red.
 
-*Sources: the Gridiron Uniform Database's Texans season sheets (2002 to 2025), the Houston Texans' website and posts on X, ESPN's Week 16 uniform story, schedule and scores, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Houston Texans or the NFL.*
+*Sources: the Gridiron Uniform Database's Texans season sheets (2002 to 2025), the Houston Texans' website and posts on X, ESPN's Week 16 uniform story, game photos and scores, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Houston Texans or the NFL.*

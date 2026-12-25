@@ -1,11 +1,11 @@
 ---
-title: "Eagles Kelly Green 2026 Dates: Next Game Is Christmas Eve Vs. The Texans"
+title: "Eagles Kelly Green 2026 Dates: Both Games, The Results And The Record"
 author: "colorway-sports-staff"
 category: "NFL"
 homepageHero: "2026-12-24"
 date: "2026-11-11"
 updatedDate: "2026-12-24"
-excerpt: "When do the Eagles wear Kelly Green in 2026? Twice: Week 9 against the Giants (worn, a 19-11 loss) and Week 16 against the Texans on Thursday, December 24. Every Kelly Green game since the 2023 return, with results, and what the uniform looks like."
+excerpt: "When do the Eagles wear Kelly Green in 2026? Twice: Week 9 against the Giants (worn, a 19-11 loss) and Week 16 against the Texans on Christmas Eve (worn, a 17-13 loss). Every Kelly Green game since the 2023 return, with results, and what the uniform looks like."
 gradient: "linear-gradient(135deg, #00563F 0%, #007A33 55%, #A5ACAF 130%)"
 coverImage: "/images/jersey-of-the-day/eagles-kelly-green-2026-11-08.jpg"
 coverImagePosition: "center 25%"
@@ -21,9 +21,9 @@ league: "nfl"
 teams: ["philadelphia-eagles", "houston-texans", "new-york-giants"]
 ---
 
-**The Eagles have two Kelly Green games in 2026, and one is left.** Philadelphia wore Kelly Green in **Week 9 against the Giants on November 8**, a 19-11 loss with New York in its Vintage White throwback. The last one is tonight: **Week 16 against the Houston Texans on Thursday, December 24**, a Christmas Eve home game at Lincoln Financial Field, 8:15 p.m. ET on Prime Video. Both dates were announced by the club in early September.
+**The Eagles had two Kelly Green games in 2026, and both have been played.** Philadelphia wore Kelly Green in **Week 9 against the Giants on November 8**, a 19-11 loss with New York in its Vintage White throwback. The last one was **Week 16 against the Houston Texans on Thursday, December 24**, a 17-13 loss at Lincoln Financial Field on Christmas Eve. Both dates were announced by the club in early September.
 
-<div style="margin: 1.5em 0; padding: 14px 18px; background: #f6f7f9; border: 1px solid #e3e7ec; border-radius: 12px;"><strong>Next Kelly Green game:</strong> Week 16 vs. Houston Texans, Thursday, December 24, 2026, at Lincoln Financial Field.</div>
+<div style="margin: 1.5em 0; padding: 14px 18px; background: #f6f7f9; border: 1px solid #e3e7ec; border-radius: 12px;"><strong>Last Kelly Green game:</strong> Week 16 vs. Houston Texans, Thursday, December 24, 2026. Final: Texans 17, Eagles 13. No Kelly Green games are left on the 2026 schedule.</div>
 
 That is two Kelly Green games this year, down from three in 2025. Every other Eagles game is midnight green at home or white on the road, apart from one black alternate night, Week 15 against Seattle on December 19. The full week-by-week list is in our [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026).
 
@@ -45,11 +45,11 @@ The first one is done. The Eagles wore the **Kelly Green helmet with silver wing
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Kelly green jerseys and silver pants in the first quarter, via <a href="https://x.com/Eagles" target="_blank" rel="noopener">@Eagles</a></p>
 
-### Week 16 vs. Houston Texans, Thursday, December 24: Next
+### Week 16 vs. Houston Texans, Thursday, December 24: Worn
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green jersey, scheduled for Christmas Eve against the Texans" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles · Kelly Green</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans · White (Confirmed)</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green jersey, worn on Christmas Eve against the Texans" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles · Kelly Green</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans Liberty White road jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans · White</figcaption></figure></div>
 
-The second Kelly Green date is **Thursday, December 24, against the Texans** at the Linc, a standalone Christmas Eve game. Philadelphia confirmed it on September 4. Houston confirmed its look on December 22: the **navy helmet, white jersey, red pants and white socks**. More in [why the Texans are wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles), and every Houston game is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+The second Kelly Green date was **Thursday, December 24, against the Texans** at the Linc, a standalone Christmas Eve game Philadelphia confirmed on September 4. The Eagles wore the **kelly green helmet and kelly green jersey**, and Houston wore the **navy helmet, white jersey and red pants**, as ESPN's game photos show. **Final: Texans 17, Eagles 13.** We grade the matchup a B+: the red, white and green read as Christmas colors. More in [why the Texans are wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles), and every Houston game is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
@@ -58,7 +58,7 @@ The second Kelly Green date is **Thursday, December 24, against the Texans** at 
 
 ## Every Eagles Kelly Green Game Since The 2023 Return
 
-Kelly Green came back as an alternate in 2023, and the Eagles have now scheduled it for nine games over four seasons. Every one has been a home game except the 2025 trip to Dallas.
+Kelly Green came back as an alternate in 2023, and the Eagles have now had nine Kelly Green games over four seasons. Every one has been a home game except the 2025 trip to Dallas.
 
 <div style="overflow-x: auto; margin: 1.5em 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
@@ -72,13 +72,13 @@ Kelly Green came back as an alternate in 2023, and the Eagles have now scheduled
 <tr style="border-bottom: 1px solid #e3e7ec;"><td style="padding: 8px;">2025</td><td style="padding: 8px;">Week 12 at Cowboys</td><td style="padding: 8px;">Sun., Nov. 23, 2025</td><td style="padding: 8px;">L 24-21</td></tr>
 <tr style="border-bottom: 1px solid #e3e7ec;"><td style="padding: 8px;">2025</td><td style="padding: 8px;">Week 18 vs. Commanders*</td><td style="padding: 8px;">Sun., Jan. 4, 2026</td><td style="padding: 8px;">L 24-17</td></tr>
 <tr style="border-bottom: 1px solid #e3e7ec;"><td style="padding: 8px;">2026</td><td style="padding: 8px;">Week 9 vs. Giants</td><td style="padding: 8px;">Sun., Nov. 8, 2026</td><td style="padding: 8px;">L 19-11</td></tr>
-<tr><td style="padding: 8px;"><strong>2026</strong></td><td style="padding: 8px;"><strong>Week 16 vs. Texans</strong></td><td style="padding: 8px;"><strong>Thu., Dec. 24, 2026</strong></td><td style="padding: 8px;"><strong>Next</strong></td></tr>
+<tr><td style="padding: 8px;">2026</td><td style="padding: 8px;">Week 16 vs. Texans</td><td style="padding: 8px;">Thu., Dec. 24, 2026</td><td style="padding: 8px;">L 17-13</td></tr>
 </tbody>
 </table>
 </div>
 <p style="font-size: 0.75em; color: #8892a0; margin: -0.5em 0 2em; line-height: 1.5;">*Announced as a Kelly Green game on August 28, 2025. The Eagles had already clinched the NFC East and rested starters; we could not find a team photo from the game to confirm the uniform. Results from the Eagles, the Commanders, the Associated Press and CBS Philadelphia.</p>
 
-The record tells a clear story. Philadelphia won its first five Kelly Green games, the Dolphins and Bills in 2023, the Jaguars and Cowboys in 2024 and the Giants in October 2025. It has lost the three since: at Dallas in November 2025, the Week 18 finale against Washington with backups playing, and in November against the Giants. That is 5-3 across all eight games, or 5-2 if you only count the seven we can confirm from photos.
+The record tells a clear story. Philadelphia won its first five Kelly Green games, the Dolphins and Bills in 2023, the Jaguars and Cowboys in 2024 and the Giants in October 2025. It has lost the four since: at Dallas in November 2025, the Week 18 finale against Washington with backups playing, in November against the Giants and on Christmas Eve against the Texans. That is 5-4 across all nine games, or 5-3 if you only count the eight we can confirm from photos.
 
 The Dallas game in 2025 is the only road Kelly Green game since the uniform came back. It was possible because the Cowboys wear white at home, and a visiting team can only wear a colored jersey when the home team is in white.
 
@@ -96,11 +96,11 @@ The Eagles could not bring it back for years because of the NFL's one-helmet rul
 
 **When do the Eagles wear Kelly Green in 2026?**
 
-Twice. Week 9 against the Giants on Sunday, November 8 (worn, a 19-11 loss) and Week 16 against the Houston Texans on Thursday, December 24, both at Lincoln Financial Field.
+Twice. Week 9 against the Giants on Sunday, November 8 (worn, a 19-11 loss) and Week 16 against the Houston Texans on Thursday, December 24 (worn, a 17-13 loss), both at Lincoln Financial Field.
 
 **When is the next Eagles Kelly Green game?**
 
-Thursday, December 24, 2026, against the Texans at Lincoln Financial Field. It is the last Kelly Green game of the 2026 season.
+There are none left on the 2026 schedule. The last one was Thursday, December 24, 2026, against the Texans at Lincoln Financial Field, a 17-13 loss.
 
 **How many Kelly Green games do the Eagles have in 2026?**
 
@@ -110,13 +110,13 @@ Two, down from three in 2025 and the same as 2023 and 2024.
 
 Yes. In Week 9 on November 8 the Eagles wore Kelly Green helmets, Kelly Green jerseys and silver pants, and the Giants wore their Vintage White throwbacks. The Giants won 19-11.
 
-**What will the Texans wear against the Eagles on Christmas Eve?**
+**What did the Texans wear against the Eagles on Christmas Eve?**
 
-The navy helmet, white jersey, red pants and white socks, from the team's December 22 post. It is the first time this season Houston has worn red pants with the white jersey.
+The navy helmet, white jersey and red pants, as ESPN's game photos show. It was the first time this season Houston has worn red pants with the white jersey.
 
 **What is the Eagles' record in Kelly Green?**
 
-Since the uniform returned in 2023, the Eagles are 5-3 in their eight scheduled Kelly Green games: 5-0 through October 2025, then losses at Dallas, against Washington in Week 18 and against the Giants on November 8, 2026.
+Since the uniform returned in 2023, the Eagles are 5-4 in their nine scheduled Kelly Green games: 5-0 through October 2025, then losses at Dallas, against Washington in Week 18, against the Giants on November 8, 2026, and against the Texans on December 24, 2026. They are 0-2 in it this season.
 
 **Why did the Eagles stop wearing Kelly Green?**
 
@@ -144,4 +144,4 @@ Our [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) lists 
 
 ## The Bottom Line
 
-One Kelly Green game is left in 2026: **Thursday, December 24, against the Texans.** The Eagles are 5-3 in it since the 2023 return, and they have lost the last three. Get your grade in when it's our [Jersey of the Day](/jersey-of-the-day).
+Both 2026 Kelly Green games are done, and the Eagles lost both. They are 5-4 in it since the 2023 return, and they have lost the last four. Get your grade in when it's our [Jersey of the Day](/jersey-of-the-day).

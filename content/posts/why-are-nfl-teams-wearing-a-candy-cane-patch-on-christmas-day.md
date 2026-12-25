@@ -3,7 +3,7 @@ title: "Why Are NFL Teams Wearing A Candy Cane Patch On Christmas Day?"
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-23"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "Why are NFL teams wearing a candy cane patch on Christmas Day? It is the league's holiday jersey patch, a tradition that started in 2024 for teams that play on December 25. What the 2026 patch looks like, where it sits on the jersey, which teams are playing and what all six are wearing."
 gradient: "linear-gradient(135deg, #B3121D 0%, #203731 60%, #0b1220 130%)"
 cardStyle: words
@@ -71,9 +71,9 @@ Both teams wear Rivalries uniforms. The Rams are in [Midnight Mode](/stories/why
 
 Photos of each uniform are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026). The rest of the week is in the [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
-## Will The Eagles And Texans Wear It On Christmas Eve?
+## Did The Eagles And Texans Wear It On Christmas Eve?
 
-We do not know. They play Thursday, December 24, at 8:15 p.m. ET on Prime Video. The NFL tied the patch to Christmas Day teams in 2024 and 2025, and we found no post from either team showing it. The Eagles wear [Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans) that night.
+**Yes, both teams did.** The Texans beat the Eagles 17-13 on Thursday, December 24, and ESPN's game photos show the crossed candy cane patch on the chest of Houston's white jersey and of Philadelphia's [Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans) jersey. The NFL tied the patch to Christmas Day teams in 2024 and 2025, so this year it reached the Christmas Eve game too. Neither team posted about it before the game.
 
 ## Our Take
 

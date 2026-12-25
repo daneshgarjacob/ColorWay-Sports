@@ -13,7 +13,7 @@ league: nfl
 teams: ["chicago-bears", "green-bay-packers", "buffalo-bills", "denver-broncos", "los-angeles-rams", "seattle-seahawks", "philadelphia-eagles", "houston-texans"]
 ---
 
-The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debut theirs against the Packers at noon Central, the Bills bring back the red helmet at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, the Eagles host the Texans in Kelly Green on Christmas Eve.
+The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debut theirs against the Packers at noon Central, the Bills bring back the red helmet at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, on Christmas Eve, the Texans beat the Eagles 17-13, with Philadelphia in Kelly Green.
 
 Every look below comes from the team's own announcement where one exists, and each section says plainly whether a uniform is **confirmed** by the club or **expected** from the standard home-and-road rotation. Game times and networks are from [Sports Illustrated's Christmas schedule](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) and [Netflix](https://www.netflix.com/tudum/articles/nfl-games-on-netflix). The full season, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
@@ -24,13 +24,13 @@ Every look below comes from the team's own announcement where one exists, and ea
 - **What helmet are the Bills wearing on Christmas?** The red helmet, with the white jersey, white pants and red socks. Buffalo announced it on August 25 and confirmed the full combination on December 22.
 - **What are the Broncos wearing on Christmas?** The white helmet, the Midnight Navy alternate jersey, white pants and navy socks.
 - **Rams vs. Seahawks uniforms on Christmas?** Both teams wear their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet.
-- **Is there a Christmas Eve game?** Yes. Texans at Eagles, Thursday, December 24, 8:15 p.m. ET on Prime Video. Philadelphia wears Kelly Green.
+- **Is there a Christmas Eve game?** Yes. The Texans won 17-13 at the Eagles on Thursday, December 24. Philadelphia wore Kelly Green.
 
 ## Every Christmas Uniform At A Glance
 
 | Date And Time (ET) | Game | Road Team | Home Team | TV |
 |---|---|---|---|---|
-| Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (confirmed) | Kelly Green (confirmed) | Prime Video |
+| Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (worn) | Kelly Green (worn) | Prime Video, Final: Texans 17-13 |
 | Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (confirmed) | Rivalries (confirmed) | Netflix |
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | White helmet, Midnight Navy jersey, white pants (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
@@ -87,19 +87,21 @@ Buffalo's full year is in the [Bills uniform schedule](/stories/bills-uniform-sc
 
 The rest of each season: [Rams uniform schedule](/stories/rams-uniform-schedule-2026) and [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026). New to the program? Our [Rivalries uniform explainer](/stories/what-is-the-nfl-rivalries-uniform-program) covers how it works.
 
-## Christmas Eve: Texans At Eagles, 8:15 p.m. ET (Prime Video)
+## Christmas Eve: Texans At Eagles (Final: Texans 17, Eagles 13)
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white jersey, confirmed at the Eagles on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, confirmed against the Texans on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white jersey, worn at the Eagles on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-kelly-green-alternate.jpg" alt="Philadelphia Eagles Kelly Green throwback jersey, worn against the Texans on Christmas Eve 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Worn</figcaption></figure></div>
 
-Week 16 opens on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on Prime Video ([NBC Philadelphia](https://www.nbcphiladelphia.com/news/sports/nfl/nfl-christmas-schedule-games-2026-rams-seahawks/4401922/)).
+Week 16 opened on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on Prime Video ([NBC Philadelphia](https://www.nbcphiladelphia.com/news/sports/nfl/nfl-christmas-schedule-games-2026-rams-seahawks/4401922/)).
 
-**Eagles, confirmed:** **Kelly Green**, the second of Philadelphia's two Kelly Green dates in 2026, announced by the club on September 4 with the Week 9 Giants game. Every Kelly Green game since the 2023 return is in [Eagles Kelly Green games](/stories/eagles-kelly-green-games-2026).
+**Final: Texans 17, Eagles 13.** We grade the matchup a B+: the red, white and green read as Christmas colors.
+
+**Eagles, worn:** **Kelly Green**, the kelly green helmet and kelly green jersey, as ESPN's game photos show. It was the second of Philadelphia's two Kelly Green dates in 2026, announced by the club on September 4 with the Week 9 Giants game. Every Kelly Green game since the 2023 return is in [Eagles Kelly Green games](/stories/eagles-kelly-green-games-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2095874540547043704"></a></blockquote>
 </div>
 
-**Texans, confirmed:** the **navy helmet, white jersey, red pants and white socks**, from Houston's Week 16 Threads graphic on December 22, captioned "TNF FIT." More in [why the Texans are wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). Houston's season is in our [Texans uniform schedule](/stories/texans-uniform-schedule-2026).
+**Texans, worn:** the **navy helmet, white jersey and red pants**, as ESPN's game photos show. Houston announced the look, with white socks, in its Week 16 Threads graphic on December 22, captioned "TNF FIT." More in [why the Texans are wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). Houston's season is in our [Texans uniform schedule](/stories/texans-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
@@ -149,7 +151,7 @@ The gold helmet, white jersey and white pants. The Packers posted the look on De
 
 **Is there an NFL game on Christmas Eve 2026?**
 
-Yes. The Texans play at the Eagles on Thursday, December 24 at 8:15 p.m. ET on Prime Video, with Philadelphia in Kelly Green.
+Yes. The Texans beat the Eagles 17-13 in Philadelphia on Thursday, December 24, with the Eagles in Kelly Green.
 
 **Where can I see every NFL team's uniforms for the rest of the season?**
 

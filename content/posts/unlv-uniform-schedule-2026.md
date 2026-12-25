@@ -3,7 +3,7 @@ title: "UNLV Uniform Schedule 2026: Every Jersey and When the Rebels Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-24"
 excerpt: "UNLV uniform schedule 2026: the red home jersey, white road set, silver and red helmets, and every Rebels game with the jersey worn or expected."
 gradient: "linear-gradient(135deg, #CF0A2C 0%, #a3081f 55%, #8a8d8f 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Five games into 2026, UNLV has worn five different combinations and two different helmets, and the Rebels tell you exactly what is coming every week with a row of colored dots. This is the full UNLV 2026 uniform schedule: the red home jersey, the white road set, the silver and red helmets, the gray alternate sitting in the closet, and a week-by-week outlook for all twelve games, including a Halloween night game and the 52nd Battle for the Fremont Cannon. We update this page as each combination is confirmed.
+
+**Update, December 24:** UNLV beat San Diego State **47-25** in the Hawai'i Bowl in Honolulu, in the **white Hawai'i Bowl helmet with the red facemask and floral UNLV letters, a red jersey and red pants**, as ESPN's game photo shows. San Diego State wore a black helmet, white jersey and red pants. San Diego State led by 11 in the second quarter, and UNLV scored the final 33 points. Jackson Arnold threw four first-half touchdown passes. UNLV finishes the season 9-4.
 
 **Update, December 22:** UNLV showed its Hawai'i Bowl helmet for Thursday, December 24, against San Diego State: a **white helmet with a red facemask and a red and white floral print inside the UNLV letters**. The back has a "Welcome to Fabulous Las Vegas" sign decal, and the rear bumper reads "9th Island." The jersey and pants were not shown. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27). The nickname is explained in [what does 9th Island mean on UNLV's helmet](/stories/what-does-9th-island-mean-on-unlv-helmet-hawaii-bowl).
 
@@ -94,7 +96,7 @@ UNLV announces every combination a couple of days before kickoff in a post the p
 
 **November 28 vs. Nevada.** Red expected. The 52nd Battle for the Fremont Cannon, 6 p.m. Pacific at Allegiant Stadium on CBS Sports Network, with the senior class recognized before kickoff. The cannon gets painted in the winner's color, so red is the obvious call at home. **Worn: red helmet, red jersey, red pants**, confirmed from the game broadcast. Nevada wore a navy helmet, white jersey and white pants. **Final: UNLV 34, Nevada 14.**
 
-**December 24 vs. San Diego State, Hawai'i Bowl**, Honolulu, 4 p.m. Pacific (7 p.m. ET) on ESPN. ★ Helmet confirmed by UNLV: **white helmet with floral UNLV letters and a red facemask**. The jersey and pants have not been shown; red is expected. More: [San Diego State uniform schedule](/stories/san-diego-state-uniform-schedule-2026).
+**December 24 vs. San Diego State, Hawai'i Bowl**, Honolulu, 4 p.m. Pacific (7 p.m. ET) on ESPN. ★ **Won 47-25.** Worn: **white Hawai'i Bowl helmet with floral UNLV letters and a red facemask, red jersey, red pants**, as ESPN's game photo shows. San Diego State wore a black helmet, white jersey and red pants. UNLV finishes 9-4. More: [San Diego State uniform schedule](/stories/san-diego-state-uniform-schedule-2026).
 
 UNLV put the full schedule out in March.
 
@@ -132,7 +134,7 @@ Five games, five combinations and two helmets tells you UNLV is not a program th
 
 **What jersey is UNLV wearing this week?**
 
-UNLV wore a white helmet and white jersey at San Jose State on Saturday, November 21, confirmed from the game broadcast (the pants were not visible in any frame we could check), and won 24-22. The regular season ended against Nevada at Allegiant Stadium on November 28, a 34-14 win for the Fremont Cannon in a red helmet, red jersey and red pants, confirmed from the game broadcast. The week-by-week grid above lists every game with the expected set.
+The season is over. In the Hawai'i Bowl on Thursday, December 24, UNLV wore the white bowl helmet with floral UNLV letters, a red jersey and red pants, as ESPN's game photo shows, and beat San Diego State 47-25 to finish 9-4. Earlier, UNLV wore a white helmet and white jersey at San Jose State on Saturday, November 21, confirmed from the game broadcast (the pants were not visible in any frame we could check), and won 24-22. The regular season ended against Nevada at Allegiant Stadium on November 28, a 34-14 win for the Fremont Cannon in a red helmet, red jersey and red pants, confirmed from the game broadcast. The week-by-week grid above lists every game with the expected set.
 
 **What are UNLV's football uniforms for 2026?**
 

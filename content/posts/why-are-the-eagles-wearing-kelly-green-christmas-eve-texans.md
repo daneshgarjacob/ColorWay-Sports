@@ -3,6 +3,7 @@ title: "Why Are The Eagles Wearing Kelly Green? The Randall Cunningham Era Throw
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
+updatedDate: "2026-12-24"
 excerpt: "Why are the Eagles wearing Kelly Green against the Texans? It is Philadelphia's throwback to the uniforms of the 1985 to 1995 era, brought back as an alternate in 2023 after the NFL let teams use a second helmet. Here is what the uniform is, why it was gone for so long and the Eagles' record in it this season."
 gradient: "linear-gradient(135deg, #007A33 0%, #004C54 55%, #A5ACAF 130%)"
 cardStyle: words
@@ -13,7 +14,7 @@ league: nfl
 teams: ["philadelphia-eagles", "houston-texans"]
 ---
 
-**The Eagles are wearing Kelly Green on Christmas Eve because it is their throwback alternate, a copy of the uniform Philadelphia wore from 1985 to 1995, and the team picked the Texans game as one of its two Kelly Green dates this season.** The Eagles host the Houston Texans on Thursday, December 24, at 8:15 p.m. ET on Prime Video at Lincoln Financial Field, according to [the Eagles' announcement](https://www.philadelphiaeagles.com/news/eagles-announce-kelly-green-and-black-uniform-games-2026-season-giants-seahawks-texans) and [ESPN's schedule](https://www.espn.com/nfl/game/_/gameId/401873140).
+**The Eagles wore Kelly Green on Christmas Eve because it is their throwback alternate, a copy of the uniform Philadelphia wore from 1985 to 1995, and the team picked the Texans game as one of its two Kelly Green dates this season.** **Final: Texans 17, Eagles 13.** Philadelphia wore the kelly green helmet and kelly green jersey at Lincoln Financial Field on Thursday, December 24, as [ESPN's game photos](https://www.espn.com/nfl/game/_/gameId/401873140) show and as [the Eagles announced](https://www.philadelphiaeagles.com/news/eagles-announce-kelly-green-and-black-uniform-games-2026-season-giants-seahawks-texans) in September.
 
 ## What Kelly Green Is
 
@@ -53,18 +54,18 @@ The Eagles announced the two 2026 dates on September 4: Week 9 against the Giant
 
 ## The Eagles' Record In Kelly Green This Season
 
-**0-1.** Philadelphia wore Kelly Green against the New York Giants on November 8 and lost 19-11, according to [ESPN's box score](https://www.espn.com/nfl/game/_/gameId/401873044), whose game photos show the Kelly Green jerseys and gray striped pants. The Giants wore white.
+**0-2.** Philadelphia wore Kelly Green against the New York Giants on November 8 and lost 19-11, according to [ESPN's box score](https://www.espn.com/nfl/game/_/gameId/401873044), whose game photos show the Kelly Green jerseys and gray striped pants. The Giants wore white. It wore Kelly Green again on Christmas Eve and lost 17-13 to the Texans.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2119489946058883319"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Eagles in Kelly Green before kickoff against the Giants on November 8, via <a href="https://x.com/Eagles" target="_blank" rel="noopener">@Eagles</a></p>
 
-Christmas Eve is the second and last Kelly Green game of 2026. The Eagles come in 4-10 and the Texans 5-9, according to ESPN.
+Christmas Eve was the second and last Kelly Green game of 2026. The Eagles are now 4-11 and the Texans 6-9, according to ESPN. We grade the matchup a B+: the red, white and green read as Christmas colors.
 
-## What Are The Texans Wearing?
+## What Did The Texans Wear?
 
-Houston wears the **navy helmet, white jersey, red pants and white socks**, from the team's Week 16 Threads graphic on December 22. More in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). The season is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+Houston wore the **navy helmet, white jersey and red pants**, as ESPN's game photos show. The team's Week 16 Threads graphic on December 22 showed the look with white socks. More in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). The season is in our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2135469547323035810"></a></blockquote>
 
@@ -94,7 +95,7 @@ In 2023. The uniform was revealed on July 29, 2023, and first worn in Week 7 aga
 
 **How many times do the Eagles wear Kelly Green in 2026?**
 
-Twice: against the Giants on November 8, a 19-11 loss, and against the Texans on Thursday, December 24.
+Twice: against the Giants on November 8, a 19-11 loss, and against the Texans on Thursday, December 24, a 17-13 loss.
 
 **What is the difference between Kelly Green and midnight green?**
 
@@ -102,6 +103,6 @@ Kelly Green is brighter and grassier. Midnight green is darker and leans toward 
 
 **What are the Texans wearing against the Eagles?**
 
-The navy helmet, white jersey, red pants and white socks, as the Texans posted on December 22.
+The navy helmet, white jersey and red pants, as ESPN's game photos show.
 
 *Sources: the Philadelphia Eagles' 2026 alternate uniform announcement (September 4, 2026) and "How the Kelly Green uniforms became reality" (October 17, 2023), NFL.com's 2023 Kelly Green reveal, the Eagles' posts on X, and ESPN's box score, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Philadelphia Eagles, the Houston Texans or the NFL.*
