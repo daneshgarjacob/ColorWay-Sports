@@ -14,7 +14,7 @@ league: nba
 teams: ["philadelphia-76ers", "los-angeles-lakers"]
 ---
 
-**LeBron James's jersey against the Lakers on Christmas is the 76ers' royal blue No. 23, if he plays. Philadelphia is scheduled to wear its royal blue Icon jersey, with the Lakers in white.** ESPN listed him as day to day with a back injury on Friday, after he missed Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
+**LeBron James's jersey against the Lakers on Christmas is the 76ers' royal blue No. 23. Philadelphia is scheduled to wear its royal blue Icon jersey, with the Lakers in white.** The 76ers list him as probable with a lower back issue, so he is expected to play after missing Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2104626229345431904"></a></blockquote>
@@ -26,7 +26,7 @@ teams: ["philadelphia-76ers", "los-angeles-lakers"]
 - **What color are the 76ers wearing?** Royal blue is scheduled, with PHILA across the chest.
 - **What number is LeBron?** 23.
 - **What are the Lakers wearing?** White is scheduled.
-- **Is LeBron playing?** He was listed as day to day on Friday, before the game.
+- **Is LeBron playing?** He is expected to. The 76ers list him as probable. Joel Embiid and Luka Doncic are both out.
 - **Is there a Christmas patch?** Yes. Teams that play on Christmas wear a snowflake on the back, above the name.
 - **Has he faced the Lakers on Christmas before?** Yes, three times. His teams won all three.
 
@@ -90,7 +90,7 @@ The 76ers are scheduled to wear their royal blue Icon jersey at the Lakers. LeBr
 
 **Is LeBron James playing on Christmas?**
 
-ESPN listed him as day to day with a back injury on Friday, before the game. He sat out Wednesday against the Rockets.
+He is expected to. The 76ers list him as probable on the NBA's injury report with a lower back issue. He sat out Wednesday against the Rockets. Joel Embiid is out for Philadelphia and Luka Doncic is out for the Lakers.
 
 **What number does LeBron wear on the 76ers?**
 
