@@ -3,7 +3,7 @@ title: "Chicago Bears Logo And Jersey History: Every Look Since The 1920 Staleys
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-02"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-25"
 excerpt: "Every Chicago Bears logo and jersey since the 1920 Decatur Staleys: the red-to-navy switch, the striped 1936 look, the 1962 white wishbone C and its turn to orange, the bear head, GSH on the sleeve since 1984, the orange alternate, the 1940s and 1936 throwbacks, the 2022 orange helmet, the 2026 Rivalries set and the white 1936 throwback the Bears just posted for Jaguars week."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0B162A 55%, #C83803 130%)"
 cardStyle: words
@@ -33,7 +33,7 @@ That throwback is one stop in a history that goes back to 1920 and a team that d
 - **What does GSH mean?** George Stanley Halas. His initials have been on the left sleeve since 1984.
 - **What is the white throwback?** A recreation of the 1936 uniform, first brought back for the team's 100th season in 2019.
 - **When did the Bears get an orange helmet?** 2022, the first time the main color of a Bears helmet was something other than navy, per the team.
-- **What is new in 2026?** The navy and orange Rivalries uniform, for one game, Christmas Day against Green Bay.
+- **What is new in 2026?** The navy and orange Rivalries uniform, for one game, a 21-19 win over Green Bay on Christmas Day.
 
 ## Chicago Bears Logo And Jersey Timeline
 
@@ -157,7 +157,7 @@ On July 24, 2022, the Bears announced an orange alternate helmet with a navy C o
 
 ### Rivalries (2026)
 
-The newest Bears uniform was unveiled August 25, 2026, as part of Nike's Rivalries program. The navy jersey has orange numbers outlined in white, based on the 1948 numerals, and vertical stripes on the sleeves in place of the usual bands. A replica of the 1983 football-shaped GSH patch sits on the chest. It is worn with the orange helmet, which adds a new BEARS mark on the front bumper and four Chicago flag stars on the back, and with orange pants, which the Sun-Times notes the Bears had never worn in their 106-year history. "Monsters of the Midway" is stitched inside the collar. Team brand executive John Conroy called it "an evolution rather than a reinvention." It debuts on Christmas Day against Green Bay.
+The newest Bears uniform was unveiled August 25, 2026, as part of Nike's Rivalries program. The navy jersey has orange numbers outlined in white, based on the 1948 numerals, and vertical stripes on the sleeves in place of the usual bands. A replica of the 1983 football-shaped GSH patch sits on the chest. It is worn with the orange helmet, which adds a new BEARS mark on the front bumper and four Chicago flag stars on the back, and with orange pants, which the Sun-Times notes the Bears had never worn in their 106-year history. "Monsters of the Midway" is stitched inside the collar. Team brand executive John Conroy called it "an evolution rather than a reinvention." It debuted on Christmas Day in a 21-19 win over Green Bay.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2092705721678709024"></a></blockquote>
@@ -177,7 +177,7 @@ Here is what the Bears own in 2026 and when each piece is on the field:
 - **Navy home:** navy helmet with the orange C, navy jersey, white or navy pants. Worn at Soldier Field, and on the road at Miami in Week 14 because the Dolphins wear white.
 - **White road:** navy helmet, white jersey, navy or white pants. Worn on the road.
 - **1936 Classic:** navy striped helmet, white striped jersey, navy pants, striped socks. Confirmed for Week 13 against Jacksonville on December 6.
-- **Rivalries:** orange helmet, navy jersey, orange pants. Once, Christmas Day against Green Bay.
+- **Rivalries:** orange helmet, navy jersey, orange pants. Worn once, Christmas Day against Green Bay.
 - **Orange alternate and orange helmet:** still in the closet, no 2026 date announced.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -239,7 +239,7 @@ According to the Chicago Tribune, yes: the 1920 Decatur Staleys wore red jerseys
 
 **What is the Bears Rivalries uniform?**
 
-A navy jersey with orange numbers based on the 1948 style, a replica 1983 GSH chest patch, orange pants and the orange helmet with a BEARS bumper and Chicago flag stars. It debuts on Christmas Day 2026 against Green Bay.
+A navy jersey with orange numbers based on the 1948 style, a replica 1983 GSH chest patch, orange pants and the orange helmet with a BEARS bumper and Chicago flag stars. It debuted on Christmas Day 2026 in a 21-19 win over Green Bay.
 
 ## More Bears Coverage
 

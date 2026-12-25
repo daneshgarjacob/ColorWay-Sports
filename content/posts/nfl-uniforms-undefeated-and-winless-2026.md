@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-24"
+updatedDate: "2026-12-25"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants, and the Chiefs just lost in red over white for the first time. The Dolphins are 0-11 in white. Every unbeaten and winless NFL uniform combination through Week 15, from our own game-by-game log of 448 team-games, plus every record on the line in Week 16: the Broncos' 1-0 Midnight Navy, the Cowboys' 2-0 Arctic White, the Lions' 2-0 black and the Eagles' 0-1 Kelly Green."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -116,7 +116,7 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 ### Every Week 16 Game
 
 - **Texans at Eagles (Thursday, final: Texans 17-13):** Texans white (worn), now **4-6**. Eagles Kelly Green (worn), now **0-2**.
-- **Packers at Bears (Friday):** Packers white (confirmed), **2-2**. Bears Rivalries (confirmed), **first game of 2026**. Chicago is 6-1 at home.
+- **Packers at Bears (Friday, final: Bears 21-19):** Packers white (worn), now **2-3**. Bears Rivalries (worn), now **1-0**. Chicago is 7-1 at home.
 - **Bills at Broncos (Friday):** Bills white with the red helmet and white pants (confirmed), **5-1** in the regular white jersey. Broncos Midnight Navy (confirmed), **1-0**.
 - **Rams at Seahawks (Friday):** Rams Midnight Mode (confirmed), **first game of 2026**. Seahawks Rivalries (confirmed), **first game of 2026**.
 - **Bengals at Colts (Saturday):** Bengals white with orange pants (confirmed), **4-4** in the jersey and 1-0 in this combination, a 34-17 win over Atlanta in Week 9. Colts Indiana Nights (confirmed), **first game of 2026**.

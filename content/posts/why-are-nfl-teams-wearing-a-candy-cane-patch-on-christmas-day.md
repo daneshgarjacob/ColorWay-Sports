@@ -59,7 +59,7 @@ All three games are on Friday, December 25. The matchups, times and channels are
 
 ### Packers At Bears
 
-Green Bay goes with [white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears) in place of its usual gold. Chicago wears its [Rivalries uniform](/stories/what-is-the-nfl-rivalries-uniform-program) for the first time, and it already has a patch on the chest: the orange football with [GSH for George Halas](/stories/why-bears-wear-gsh-on-sleeves). The Bears have not shown where a Christmas patch would go with it. See the [Packers schedule](/stories/packers-uniform-schedule-2026) and the [Bears schedule](/stories/bears-uniform-schedule-2026).
+**Final: Bears 21, Packers 19.** Green Bay went with [white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears) in place of its usual gold. Chicago wore its [Rivalries uniform](/stories/what-is-the-nfl-rivalries-uniform-program) for the first time, and it already has another patch on the chest: the orange football with [GSH for George Halas](/stories/why-bears-wear-gsh-on-sleeves). The candy cane patch was on the navy jersey too, as ESPN's game photos show. See the [Packers schedule](/stories/packers-uniform-schedule-2026) and the [Bears schedule](/stories/bears-uniform-schedule-2026).
 
 ### Bills At Broncos
 

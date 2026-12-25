@@ -3,7 +3,7 @@ title: "Hidden Details in NFL Jerseys You've Never Noticed: 12 Secrets Inside 20
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-23"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-25"
 excerpt: "A line of Edgar Allan Poe inside a collar, Jacksonville neighborhoods hidden in a pair of pants, a sword at the bottom of a stripe and a sleeve that honors USC. The 12 best hidden details on 2026 NFL uniforms, every one confirmed by the team or Nike."
 gradient: "linear-gradient(135deg, #013369 0%, #0B1A2F 60%, #D50A0A 140%)"
 coverImage: "/images/posts/ravens-uniforms-2026-reveal/HGEI6gtbQAAk1cx.jpg"
@@ -130,7 +130,7 @@ The Titans' new uniforms are full of Tennessee. Three navy stars sit on the back
 
 The oldest hidden detail on this list is on the sleeve of the Bears' regular jerseys. GSH are the initials of George Stanley Halas, who founded the team, played for it, coached it and owned it. After he died in 1983, the Bears wore a football-shaped memorial patch, then moved his initials into the stripes on the left sleeve, where they still are. Most memorial patches come off after a season. This one has been on the jersey for more than 40 years.
 
-The Bears' new "Return of the Monsters" Rivalries uniform brings the original back, too: the team says the football-shaped GSH patch on the front replicates the one they wore in 1983. It debuts on Christmas Day against the Packers. [Chicago Bears uniform schedule 2026](/stories/bears-uniform-schedule-2026)
+The Bears' new "Return of the Monsters" Rivalries uniform brings the original back, too: the team says the football-shaped GSH patch on the front replicates the one they wore in 1983. It debuted on Christmas Day against the Packers. [Chicago Bears uniform schedule 2026](/stories/bears-uniform-schedule-2026)
 
 ## Frequently Asked Questions
 

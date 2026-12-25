@@ -3,7 +3,7 @@ topViewsRank: 1
 title: "Bears Uniform Schedule 2026: What The Bears Wear This Week"
 category: NFL
 date: "2026-08-12"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-25"
 excerpt: "The Bears uniform this week and every 2026 game: the 1936 Classic throwback and the navy and orange Rivalries uniform on Christmas Day vs. Green Bay."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/cover.jpg"
@@ -15,16 +15,18 @@ league: nfl
 teams: ["chicago-bears"]
 ---
 
-The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it, so they barely touch it. The one date to circle is Christmas Day: the new navy and burnt orange Rivalries uniform against the Packers at Soldier Field. They wear it once. Every Bears game is below, with what they wore, updated after every game.
+The Bears' navy home jersey is the best uniform in the NFL, and Chicago knows it, so they barely touch it. The one date to circle was Christmas Day: the new navy and burnt orange Rivalries uniform in a 21-19 win over the Packers at Soldier Field. It is the only game for it in 2026. Every Bears game is below, with what they wore, updated after every game.
 
-**Update, December 22: Week 16 is confirmed.** The Bears posted the Rivalries uniform for Christmas Day against Green Bay, captioned "The Return of the Monsters." The graphic reads "Green Bay vs Chicago, December 25, 2026, Soldier Field," with the NFL Rivalries logo, and shows the **orange helmet with the navy C** and the **navy jersey with orange numbers and orange and white sleeve stripes**, with an orange football-shaped GSH patch on the chest. The pants are visible on one player, and they are orange. Kickoff is Friday, December 25, at 1:00 p.m. ET on Netflix. Every game the Bears have worn an orange helmet is in [why are the Bears wearing orange helmets](/stories/why-are-the-bears-wearing-orange-helmets-christmas-day-packers).
+**Final, December 25: what the Bears wore in Week 16.** Chicago beat the **Green Bay Packers 21-19** at Soldier Field on Christmas Day in **the Rivalries uniform, the orange helmet, navy jersey with burnt orange numbers and orange pants**, as ESPN's game photos show. The Packers wore the gold helmet, white jersey and white pants. It was the uniform's first game and its only one of 2026. The Bears are 12-3, 1-0 in the Rivalries uniform and 2-4 all-time in orange helmets. Next up is Week 17 against Detroit at home on Sunday, January 3, at 4:25 p.m. ET, projected in navy. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 22: Week 16 is confirmed.** The Bears posted the Rivalries uniform for Christmas Day against Green Bay, captioned "The Return of the Monsters." The graphic reads "Green Bay vs Chicago, December 25, 2026, Soldier Field," with the NFL Rivalries logo, and shows the **orange helmet with the navy C** and the **navy jersey with orange numbers and orange and white sleeve stripes**, with an orange football-shaped GSH patch on the chest. The pants are visible on one player, and they are orange. Kickoff was Friday, December 25, at 1:00 p.m. ET on Netflix. Every game the Bears have worn an orange helmet is in [why are the Bears wearing orange helmets](/stories/why-are-the-bears-wearing-orange-helmets-christmas-day-packers).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2135375248837288195"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"The Return of the Monsters," the Christmas Day graphic against Green Bay, December 22, via <a href="https://x.com/ChicagoBears" target="_blank" rel="noopener">@ChicagoBears</a></p>
 
-**Update, December 19: what the Bears wore in Week 15.** Chicago lost **34-28 at the Buffalo Bills** in **the navy helmet, white jersey and navy pants**, as ESPN's game photos show. The Bears' gameday graphic had shown the navy helmet and white jersey, and the photos show the navy pants with orange and white stripes. Buffalo wore the red helmet, blue jersey and white pants it posted on December 15. The Bears led 14-0 in the first quarter on touchdown runs by Kyle Monangai and Caleb Williams, and Josh Allen threw four touchdown passes for Buffalo, according to ESPN's play by play. The Bears are 11-3. Next up is Week 16 against Green Bay at home on Christmas Day, Friday, December 25, in the Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Update, December 19: what the Bears wore in Week 15.** Chicago lost **34-28 at the Buffalo Bills** in **the navy helmet, white jersey and navy pants**, as ESPN's game photos show. The Bears' gameday graphic had shown the navy helmet and white jersey, and the photos show the navy pants with orange and white stripes. Buffalo wore the red helmet, blue jersey and white pants it posted on December 15. The Bears led 14-0 in the first quarter on touchdown runs by Kyle Monangai and Caleb Williams, and Josh Allen threw four touchdown passes for Buffalo, according to ESPN's play by play. The loss dropped the Bears to 11-3. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 13: what the Bears wore in Week 14.** Chicago won **29-23 at the Miami Dolphins** in **the navy helmet, navy jersey and white pants**, as ESPN's game photos show. The Dolphins wore their white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants, as they posted on December 9. Next up is Week 15 at Buffalo on Saturday, December 19, at 8:20 p.m. ET. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -90,7 +92,7 @@ What keeps it off an A is the ceiling the concept sets for itself. This is a her
 <img src="/images/posts/bears-uniform-schedule-2026/rivalries-gsh-patch.jpg" alt="The Bears Rivalries GSH football-shaped patch next to the original 1983 version" style="width: 100%; border-radius: 10px; margin-bottom: 0.5em;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 2em;">via the Chicago Bears</p>
 
-Chicago wears the set **one time**: Friday, December 25, at noon Central, at home against Green Bay on Netflix. Like every Rivalries set, it stays in the rotation for three seasons.
+Chicago wore the set **one time** in 2026: Friday, December 25, at home against Green Bay, a 21-19 win. Like every Rivalries set, it stays in the rotation for three seasons.
 
 
 Rivalries jerseys and the rest of the collection go on sale **Tuesday, September 1**, at NFLShop.com, Nike, Fanatics, team stores and select retail locations.
@@ -102,7 +104,7 @@ The scheduling here is close to perfect. Rivalries jerseys are supposed to be wo
 
 Here is the part that makes the 2026 NFC North schedule unusual. Green Bay is also in this year's Rivalries class, and the Packers are debuting **their** set against the Bears in Week 5 at Lambeau Field on October 11.
 
-So the same rivalry produces two Rivalries uniforms in two different games, and neither team wears its set in the other's game. Chicago is in white at Lambeau in Week 5 while Green Bay debuts. Green Bay is in white at Soldier Field in Week 16 while Chicago debuts. Each club gets its own moment at home, which is the sensible way to split it, and it means Bears-Packers is worth watching twice this year for reasons that have nothing to do with the standings. Our [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) has the other half of it.
+So the same rivalry produces two Rivalries uniforms in two different games, and neither team wears its set in the other's game. Chicago is in white at Lambeau in Week 5 while Green Bay debuts. Green Bay wore white at Soldier Field in Week 16 while Chicago debuted, and the Bears won 21-19. Each club gets its own moment at home, which is the sensible way to split it, and it means Bears-Packers is worth watching twice this year for reasons that have nothing to do with the standings. Our [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) has the other half of it.
 
 ## Navy at Soldier Field (7 Games)
 
@@ -139,7 +141,7 @@ Chicago has an orange alternate in the closet and has used it in recent seasons,
 
 The Bears are running one of the smallest closets in the NFL and it does not cost them a thing, because the thing they own is already great. Navy and orange, the wishbone C, and sixty years of not messing with it.
 
-The one swing they are taking is well placed. A brand-new Rivalries uniform, debuting against Green Bay, on Christmas Day, at Soldier Field, on Netflix. That is the biggest stage the franchise will have this season and they are using it on the rivalry that defines them. And now that we have seen the uniform, navy and burnt orange with the 1983 GSH patch and orange pants, the design deserves the stage. The scheduling was always an A, and the uniform earns an **A-**, the best set in the entire 2026 Rivalries class.
+The one swing they took was well placed. A brand-new Rivalries uniform, debuting against Green Bay, on Christmas Day, at Soldier Field, on Netflix. That is the biggest stage the franchise had this season, they used it on the rivalry that defines them, and they won 21-19. And now that we have seen the uniform, navy and burnt orange with the 1983 GSH patch and orange pants, the design deserves the stage. The scheduling was always an A, and the uniform earns an **A-**, the best set in the entire 2026 Rivalries class.
 
 How does every one of these jerseys stack up? See our [Bears jerseys 2026 ranking](/stories/bears-jerseys-2026-ranked), every uniform in the closet graded from best to worst.
 
@@ -151,11 +153,11 @@ The three letters on the left sleeve of the navy and white jerseys, and on the c
 
 **What jersey are the Bears wearing today?**
 
-Week 14 at Miami, December 13, worn: the navy helmet, navy jersey and white pants, as ESPN's game photos show. The Dolphins wore their white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Buffalo, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Bills wore the red helmet, blue jersey and white pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 against the Packers at home on Friday, December 25, Christmas Day, in the Rivalries uniform, as the team posted on December 22: the orange helmet and the navy jersey with orange numbers. This answer updates every week. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
+Week 16 against Green Bay at home on Christmas Day, Friday, December 25, worn: the Rivalries uniform, the orange helmet, navy jersey and orange pants, as ESPN's game photos show. The Packers wore the gold helmet, white jersey and white pants. Final: Bears 21, Packers 19. Week 14 at Miami, December 13, worn: the navy helmet, navy jersey and white pants, as ESPN's game photos show. The Dolphins wore their white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Buffalo, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Bills wore the red helmet, blue jersey and white pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 17 against Detroit at home on Sunday, January 3, at 4:25 p.m. ET, projected in navy. This answer updates every week. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wore their classic throwback in white at home, Week 14 in Miami, where the Dolphins wore their white throwback so the Bears wore navy, and Week 16 on Christmas Day against the Packers, when the Bears debuted their Rivalries uniform.
 
 **What jerseys are the Bears wearing this week?**
 
-Week 14 at Miami, December 13, worn: the navy helmet, navy jersey and white pants, as ESPN's game photos show. The Dolphins wore their white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Buffalo, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Bills wore the red helmet, blue jersey and white pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 16 against the Packers at home on Friday, December 25, Christmas Day, in the Rivalries uniform, as the team posted on December 22: the orange helmet and the navy jersey with orange numbers. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wear their classic throwback in white at home, Week 14 in Miami, where the Dolphins wear their white throwback so the Bears wear navy, and Week 16 on Christmas Day against the Packers, when the Bears debut their Rivalries uniform.
+Week 16 against Green Bay at home on Christmas Day, Friday, December 25, worn: the Rivalries uniform, the orange helmet, navy jersey and orange pants, as ESPN's game photos show. The Packers wore the gold helmet, white jersey and white pants. Final: Bears 21, Packers 19. Week 14 at Miami, December 13, worn: the navy helmet, navy jersey and white pants, as ESPN's game photos show. The Dolphins wore their white throwback, the white helmet with the leaping dolphin, white jersey with aqua numbers outlined in orange and white pants. Final: Bears 29, Dolphins 23. We grade the matchup a B+. Week 15 at Buffalo, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as ESPN's game photos show. The Bills wore the red helmet, blue jersey and white pants. Final: Bills 34, Bears 28. We grade the matchup a B+. Next up is Week 17 against Detroit at home on Sunday, January 3, at 4:25 p.m. ET, projected in navy. For the rest of the season: Navy if Chicago is at Soldier Field, white if they are on the road. Three exceptions on the 2026 schedule: Week 13 against Jacksonville, when the Bears wore their classic throwback in white at home, Week 14 in Miami, where the Dolphins wore their white throwback so the Bears wore navy, and Week 16 on Christmas Day against the Packers, when the Bears debuted their Rivalries uniform.
 
 **What uniform did the Bears wear last week?**
 
@@ -163,15 +165,15 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Bears wearing next week?**
 
-The Rivalries uniform against Green Bay at home on Christmas Day in Week 16, Friday, December 25, at noon Central on Netflix, confirmed by the team's December 22 post. In Week 15 at Buffalo on Saturday, December 19, the Bears wore the navy helmet, white jersey and navy pants, against the Bills' red helmet, blue jersey and white pants, and lost 34-28. In Week 14 at Miami the Bears wore navy over white pants, because the Dolphins wore their white throwback, and won 29-23. Otherwise navy at home and white on the road.
+Navy is our projection, for Week 17 against the Detroit Lions at Soldier Field on Sunday, January 3, at 4:25 p.m. ET. In Week 16 on Christmas Day the Bears wore the Rivalries uniform, the orange helmet, navy jersey and orange pants, and beat the Packers 21-19. In Week 15 at Buffalo on Saturday, December 19, the Bears wore the navy helmet, white jersey and navy pants, against the Bills' red helmet, blue jersey and white pants, and lost 34-28. In Week 14 at Miami the Bears wore navy over white pants, because the Dolphins wore their white throwback, and won 29-23. Otherwise navy at home and white on the road.
 
 **What jerseys do the Bears have in 2026?**
 
-Four with games on the calendar. The navy home jersey with the burnt orange numbers draws seven dates at Soldier Field, and the white road set covers seven trips. The classic throwback comes out in white at home in Week 13 against Jacksonville. The one new uniform for 2026 is the Nike Rivalries set, revealed August 25 and worn exactly once, Christmas Day at home against the Packers: a navy jersey with 1948-era burnt orange numbers trimmed in white, 1930s three-stripe sleeve trim, the football-shaped GSH patch for George Halas, orange pants and an orange helmet carrying a revamped BEARS wordmark. The one road game where Chicago stays in navy is Week 14 at Miami, because the Dolphins have confirmed their white throwback and two teams cannot both wear white. The orange alternate is still in the closet but has no 2026 date announced.
+Four with games on the calendar. The navy home jersey with the burnt orange numbers draws seven dates at Soldier Field, and the white road set covers seven trips. The classic throwback comes out in white at home in Week 13 against Jacksonville. The one new uniform for 2026 is the Nike Rivalries set, revealed August 25 and worn exactly once, Christmas Day at home in a 21-19 win over the Packers: a navy jersey with 1948-era burnt orange numbers trimmed in white, 1930s three-stripe sleeve trim, the football-shaped GSH patch for George Halas, orange pants and an orange helmet carrying a revamped BEARS wordmark. The one road game where Chicago stays in navy is Week 14 at Miami, because the Dolphins have confirmed their white throwback and two teams cannot both wear white. The orange alternate is still in the closet but has no 2026 date announced.
 
 **When do the Bears wear their Rivalries uniform in 2026?**
 
-Once, in Week 16 on Christmas Day, Friday, December 25 at noon Central, at home against the Green Bay Packers on Netflix.
+Once, in Week 16 on Christmas Day, Friday, December 25, at home against the Green Bay Packers. The Bears won 21-19.
 
 **Have the Bears revealed their Rivalries uniform?**
 
@@ -187,11 +189,11 @@ Four on the current schedule: the navy home set, the white road set, the classic
 
 **What are the Bears wearing on Christmas Day 2026?**
 
-Their new Nike Rivalries uniform, against the Green Bay Packers at Soldier Field, at noon Central on Netflix. The team's December 22 post shows the orange helmet with the navy C and the navy jersey with orange numbers, and orange pants on the one player whose pants are visible.
+Their new Nike Rivalries uniform, against the Green Bay Packers at Soldier Field: the orange helmet with the navy C, the navy jersey with orange numbers and orange pants, as ESPN's game photos show. The Bears won 21-19.
 
 **Why do the Bears wear GSH on their jerseys?**
 
-GSH are the initials of George Stanley Halas, the Bears' founder, longtime owner and coach, who died in 1983. The team wore a memorial patch for him that season and then moved his initials to the left sleeve, where they have stayed ever since. The Rivalries uniform the Bears debut on Christmas Day against the Packers also carries a replica of the 1983 football-shaped GSH patch on the front.
+GSH are the initials of George Stanley Halas, the Bears' founder, longtime owner and coach, who died in 1983. The team wore a memorial patch for him that season and then moved his initials to the left sleeve, where they have stayed ever since. The Rivalries uniform the Bears debuted on Christmas Day against the Packers also carries a replica of the 1983 football-shaped GSH patch on the front.
 
 **Why are the Bears wearing a VMH patch?**
 

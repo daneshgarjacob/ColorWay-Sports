@@ -3,7 +3,7 @@ title: "Why Do The Bears Wear GSH On Their Sleeves? George Halas, The 1983 Patch
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-19"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-25"
 excerpt: "GSH on the Bears jersey stands for George Stanley Halas, the man who started the team, coached it and owned it until he died on Oct. 31, 1983. The Bears wore a football-shaped patch for him that season and put his initials on the left sleeve in 1984. They have never come off."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
 cardStyle: words
@@ -59,7 +59,7 @@ Since then:
 
 - **2012:** Nike took over the NFL uniform contract, and the Bears' Nike update made the GSH larger, according to the team's 2012 uniform release as cited by Wikipedia. We have not seen that release directly.
 - **2024:** The Bears added GSH to the throwback jersey, which had gone without it. With that change, every jersey the team wore at the time carried the memorial on the sleeve.
-- **2026:** The Rivalries uniform debuts on Christmas Day against Green Bay with a replica of the 1983 football patch on the chest. The Chicago Sun-Times reports the initials come off the sleeve on that jersey, so the chest patch takes their place.
+- **2026:** The Rivalries uniform debuted on Christmas Day against Green Bay with a replica of the 1983 football patch on the chest. The Chicago Sun-Times reports the initials come off the sleeve on that jersey, so the chest patch takes their place.
 
 Most teams wear a memorial patch for one season and then retire it. The Bears have worn this one for more than 40 years.
 
@@ -134,7 +134,7 @@ All but one. The navy home, white road and throwback jerseys carry GSH on the sl
 
 **What was the 1983 Bears patch?**
 
-An orange football-shaped patch on the front of the jersey with Halas's initials, a large H between the G and the S. The Bears are bringing a replica back on their Rivalries uniform on Christmas Day.
+An orange football-shaped patch on the front of the jersey with Halas's initials, a large H between the G and the S. The Bears brought a replica back on their Rivalries uniform on Christmas Day 2026.
 
 **What does VMH mean on the Bears jersey?**
 

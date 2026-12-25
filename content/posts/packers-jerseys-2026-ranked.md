@@ -2,7 +2,7 @@
 title: "Every Green Bay Packers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-25"
 excerpt: "Green Bay Packers jerseys 2026, ranked: Vintage Green, Classic White and the new Rivalries set, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 author: "colorway-sports-staff"
@@ -46,7 +46,7 @@ It grades an F, the grade we gave it at the reveal, and it ranked fourteenth of 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2006825255491502287"></a></blockquote>
 </div>
 
-Classic White is the road jersey, with green numbers and green and gold sleeve stripes, worn with the gold helmet and gold pants. That is exactly how Green Bay opened the season at Minnesota, against the Vikings in their purple throwback, in a 39-22 loss. It projects to six of the eight road games: at the Vikings, Buccaneers, Lions, Patriots and Saints, and on Christmas Day at the Bears, where Chicago debuts its own Rivalries set. The two other road trips, Week 2 at the Jets and Week 12 at the Rams, are white games for the home team, so the Packers wear green.
+Classic White is the road jersey, with green numbers and green and gold sleeve stripes, worn with the gold helmet and gold pants. That is exactly how Green Bay opened the season at Minnesota, against the Vikings in their purple throwback, in a 39-22 loss. It projects to six of the eight road games: at the Vikings, Buccaneers, Lions, Patriots and Saints, and on Christmas Day at the Bears, where Green Bay wore it with white pants and lost 21-19 to Chicago's new Rivalries set. The two other road trips, Week 2 at the Jets and Week 12 at the Rams, are white games for the home team, so the Packers wear green.
 
 The gold pants are what make this jersey work. White between a gold shell and gold pants reads as three clean bands, and it is the brightest look in a closet built on dark green. Very few road uniforms in the league are as instantly identifiable from a wide camera shot.
 

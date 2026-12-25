@@ -104,6 +104,7 @@ const JERSEY_NAMES = {
   "49ers-white-throwback": "1994 White Throwback", // worn Week 15 at the Chargers (49ers uniform schedule; ESPN game photos)
   "eagles-black-alternate": "Black Alternate", // all black, worn Week 15 vs. Seattle
   "buccaneers-pewter-alternate": "Pewter Alternate", // all pewter, worn Week 15 vs. New Orleans
+  "bears-navy-rivalries": "Rivalries Navy", // Bears Rivalries uniform, worn once, Week 16 vs. Green Bay on Christmas Day (tracker; ESPN game photos)
   "49ers-black-rivalries": "Rivalries Black", // all-black Rivalries uniform, worn Week 14 vs. the Rams (49ers uniform schedule; ESPN game photos)
 };
 // Photos that show the same jersey as another photo: count them as one jersey.

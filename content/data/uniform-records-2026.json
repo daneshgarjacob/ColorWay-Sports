@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 225,
-  "teamGamesCounted": 450,
+  "gamesPlayed": 226,
+  "teamGamesCounted": 452,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -1426,9 +1426,9 @@
    "key": "bears",
    "name": "Chicago Bears",
    "nickname": "Bears",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 11,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 12,
    "l": 3,
    "t": 0,
    "missing": [],
@@ -1625,6 +1625,35 @@
        "home": true,
        "teamScore": 27,
        "oppScore": 9,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "rivalries-navy-orange-orange",
+     "helmet": "Orange",
+     "jersey": "Navy",
+     "jerseyName": "Rivalries Navy",
+     "jerseyKey": "bears-navy-rivalries",
+     "pants": "Orange",
+     "hexes": [
+      "#C83803",
+      "#0B162A",
+      "#C83803"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "Green Bay Packers",
+       "home": true,
+       "teamScore": 21,
+       "oppScore": 19,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -3085,10 +3114,10 @@
    "key": "packers",
    "name": "Green Bay Packers",
    "nickname": "Packers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0,
    "missing": [],
    "combos": [
@@ -3303,6 +3332,35 @@
        "home": true,
        "teamScore": 37,
        "oppScore": 40,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "white-gold-white",
+     "helmet": "Gold",
+     "jersey": "White",
+     "jerseyName": "White",
+     "jerseyKey": "packers-white-road",
+     "pants": "White",
+     "hexes": [
+      "#FFB612",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/packers-white-road.jpg",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "Chicago Bears",
+       "home": false,
+       "teamScore": 19,
+       "oppScore": 21,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

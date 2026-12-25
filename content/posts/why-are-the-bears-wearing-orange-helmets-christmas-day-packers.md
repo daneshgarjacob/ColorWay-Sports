@@ -3,8 +3,8 @@ title: "Why Are The Bears Wearing Orange Helmets On Christmas Day?"
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-24"
-updatedDate: "2026-12-24"
-excerpt: "Why are the Bears wearing orange helmets on Christmas Day? The orange helmet is part of Chicago's new Rivalries uniform, worn once this season, against the Packers. What is on the helmet, every game the Bears have worn it and their 1-4 record in it."
+updatedDate: "2026-12-25"
+excerpt: "Why are the Bears wearing orange helmets on Christmas Day? The orange helmet is part of Chicago's new Rivalries uniform, worn once this season, in a 21-19 win over the Packers. What is on the helmet, every game the Bears have worn it and their 2-4 record in it."
 gradient: "linear-gradient(135deg, #0B162A 0%, #1b2f55 50%, #C83803 130%)"
 cardStyle: words
 kicker: "Close Look"
@@ -14,15 +14,16 @@ league: nfl
 teams: ["chicago-bears", "green-bay-packers"]
 ---
 
-**The Bears are wearing orange helmets because the helmet is part of their new Nike Rivalries uniform, and Christmas Day against the Packers is the one game they wear it this season.** Kickoff is Friday, December 25, at 1:00 p.m. ET at Soldier Field, on Netflix, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401873141).
+**The Bears wore orange helmets because the helmet is part of their new Nike Rivalries uniform, and Christmas Day against the Packers was the one game for it this season.** **Final: Bears 21, Packers 19.** Chicago wore the orange helmet, navy jersey and orange pants on Friday, December 25, at Soldier Field, as [ESPN's game photos](https://www.espn.com/nfl/game/_/gameId/401873141) show.
 
 ## Quick Answers
 
-- **What are the Bears wearing?** An orange helmet, a navy jersey with orange numbers, and orange pants.
+- **What did the Bears wear?** An orange helmet, a navy jersey with orange numbers, and orange pants.
+- **Did they win?** Yes, 21-19.
 - **Is the orange helmet new?** The color is not. The Bears first wore an orange helmet in 2022. The bumpers are new.
-- **What is the Bears' record in orange helmets?** 1-4.
-- **When did they last wear one?** September 15, 2024, at Houston.
-- **What are the Packers wearing?** The gold helmet, white jersey and white pants.
+- **What is the Bears' record in orange helmets?** 2-4.
+- **When did they last wear one before that?** September 15, 2024, at Houston.
+- **What did the Packers wear?** The gold helmet, white jersey and white pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2135375248837288195"></a></blockquote>
@@ -52,7 +53,7 @@ The pants are the bigger surprise. The Bears had not worn **orange pants** in 10
 
 ## Every Game The Bears Have Worn Orange Helmets
 
-Five so far, all with the orange jersey and white pants.
+Six so far. The first five were with the orange jersey and white pants.
 
 | Date | Game | Result |
 |---|---|---|
@@ -61,8 +62,9 @@ Five so far, all with the orange jersey and white pants.
 | Sept. 17, 2023 | at Buccaneers | [L, 27-17](https://www.espn.com/nfl/game/_/gameId/401547420) |
 | Nov. 9, 2023 | vs. Panthers | [W, 16-13](https://www.espn.com/nfl/game/_/gameId/401547525) |
 | Sept. 15, 2024 | at Texans | [L, 19-13](https://www.espn.com/nfl/game/_/gameId/401671786) |
+| Dec. 25, 2026 | vs. Packers | [W, 21-19](https://www.espn.com/nfl/game/_/gameId/401873141) |
 
-**That is 1-4.** Christmas is the sixth game, the first since 2024 and the first with a navy jersey under the orange helmet. The uniforms come from the Gridiron Uniform Database and the scores from ESPN.
+**That is 2-4.** Christmas was the sixth game, the first since 2024 and the first with a navy jersey under the orange helmet. The first five uniforms come from the Gridiron Uniform Database, the Christmas one from ESPN's game photos, and the scores from ESPN.
 
 ## When Did The Bears First Wear An Orange Helmet?
 
@@ -70,23 +72,23 @@ Five so far, all with the orange jersey and white pants.
 
 ## Will The Bears Wear It Again This Season?
 
-Christmas is the only date for the Rivalries uniform in 2026. The NFL and Nike run the program for four seasons, and the Bears joined in year two. [What is the NFL Rivalries uniform program](/stories/what-is-the-nfl-rivalries-uniform-program) has the details.
+No game is scheduled. Christmas was the only date for the Rivalries uniform in 2026. The NFL and Nike run the program for four seasons, and the Bears joined in year two. [What is the NFL Rivalries uniform program](/stories/what-is-the-nfl-rivalries-uniform-program) has the details.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ChicagoBears/status/2092705721678709024"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rivalries uniform and orange helmet on display, August 2026, via <a href="https://x.com/ChicagoBears" target="_blank" rel="noopener">@ChicagoBears</a></p>
 
-## What Are The Packers Wearing?
+## What Did The Packers Wear?
 
-**All white with the gold helmet.** Green Bay posted it on December 22. The reason for the pants is in [why are the Packers wearing white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears).
+**All white with the gold helmet**, as ESPN's game photos show. Green Bay posted it on December 22. The reason for the pants is in [why are the Packers wearing white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135495609385951257"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Packers' look for Chicago, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
-The Bears come in 11-3 and the Packers 8-6. Every game is on the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) and the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026). The other two games on Friday are in the [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026).
+The Bears are now 12-3 and the Packers 8-7. Every game is on the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) and the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026). The other two games on Friday are in the [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026).
 
 ## Our Take
 
@@ -100,14 +102,14 @@ They are part of the Nike Rivalries uniform Chicago unveiled on August 25, 2026.
 
 **Are the Bears wearing orange pants on Christmas?**
 
-Yes. The Rivalries uniform has orange pants with navy and white stripes.
+Yes. They wore the Rivalries uniform, which has orange pants with navy and white stripes.
 
 **What is the Bears' record in orange helmets?**
 
-1-4. The win was 16-13 over the Panthers on November 9, 2023.
+2-4. The wins are 16-13 over the Panthers on November 9, 2023, and 21-19 over the Packers on Christmas Day 2026.
 
-**What time is the Packers vs. Bears game on Christmas?**
+**Who won the Packers vs. Bears game on Christmas?**
 
-Friday, December 25, 2026, at 1:00 p.m. ET on Netflix.
+The Bears, 21-19, on Friday, December 25, 2026.
 
-*Sources: the Chicago Bears' uniform stories (2022 and 2026) and posts on X, the Green Bay Packers' post on X, the Chicago Sun-Times, the Gridiron Uniform Database, and ESPN's schedule, scores and records. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears, the Green Bay Packers or the NFL.*
+*Sources: the Chicago Bears' uniform stories (2022 and 2026) and posts on X, the Green Bay Packers' post on X, the Chicago Sun-Times, the Gridiron Uniform Database, and ESPN's game photos, scores and records. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Chicago Bears, the Green Bay Packers or the NFL.*

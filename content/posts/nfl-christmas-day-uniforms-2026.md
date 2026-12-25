@@ -13,14 +13,14 @@ league: nfl
 teams: ["chicago-bears", "green-bay-packers", "buffalo-bills", "denver-broncos", "los-angeles-rams", "seattle-seahawks", "philadelphia-eagles", "houston-texans"]
 ---
 
-The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debut theirs against the Packers at noon Central, the Bills bring back the red helmet at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, on Christmas Eve, the Texans beat the Eagles 17-13, with Philadelphia in Kelly Green.
+The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debuted theirs in a 21-19 win over the Packers, the Bills bring back the red helmet at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, on Christmas Eve, the Texans beat the Eagles 17-13, with Philadelphia in Kelly Green.
 
 Every look below comes from the team's own announcement where one exists, and each section says plainly whether a uniform is **confirmed** by the club or **expected** from the standard home-and-road rotation. Game times and networks are from [Sports Illustrated's Christmas schedule](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) and [Netflix](https://www.netflix.com/tudum/articles/nfl-games-on-netflix). The full season, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
 ## Quick Answers
 
-- **What NFL games are on Christmas Day 2026?** Packers at Bears (1 p.m. ET, Netflix), Bills at Broncos (4:30 p.m. ET, Netflix) and Rams at Seahawks (8:15 p.m. ET, Fox).
-- **Are the Bears wearing a special uniform on Christmas?** Yes. Chicago debuts its Nike Rivalries uniform, navy with burnt orange numbers, the GSH patch and orange pants, and wears it only that day.
+- **What NFL games are on Christmas Day 2026?** Packers at Bears (final: Bears 21, Packers 19), Bills at Broncos (4:30 p.m. ET, Netflix) and Rams at Seahawks (8:15 p.m. ET, Fox).
+- **Are the Bears wearing a special uniform on Christmas?** Yes. Chicago wore its Nike Rivalries uniform for the first time, the orange helmet, navy jersey with burnt orange numbers and the GSH patch, and orange pants, and beat Green Bay 21-19. It is the only game for it in 2026.
 - **What helmet are the Bills wearing on Christmas?** The red helmet, with the white jersey, white pants and red socks. Buffalo announced it on August 25 and confirmed the full combination on December 22.
 - **What are the Broncos wearing on Christmas?** The white helmet, the Midnight Navy alternate jersey, white pants and navy socks.
 - **Rams vs. Seahawks uniforms on Christmas?** Both teams wear their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet.
@@ -31,26 +31,28 @@ Every look below comes from the team's own announcement where one exists, and ea
 | Date And Time (ET) | Game | Road Team | Home Team | TV |
 |---|---|---|---|---|
 | Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (worn) | Kelly Green (worn) | Prime Video, Final: Texans 17-13 |
-| Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (confirmed) | Rivalries (confirmed) | Netflix |
+| Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (worn) | Rivalries (worn) | Netflix, Final: Bears 21-19 |
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | White helmet, Midnight Navy jersey, white pants (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
 
-Records are through Thursday, December 24, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago is 11-3 and holds the NFC's No. 2 seed, Buffalo is 12-2 and holds the AFC's No. 1 seed, and Denver is 11-3 and holds the AFC's No. 2 seed. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
+Records are through Thursday, December 24, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago was 11-3 and held the NFC's No. 2 seed before its win on Friday, which makes it 12-3, Buffalo is 12-2 and holds the AFC's No. 1 seed, and Denver is 11-3 and holds the AFC's No. 2 seed. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
 
-## Packers At Bears, 1:00 p.m. ET (Netflix)
+## Packers At Bears (Final: Bears 21, Packers 19)
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, confirmed with white pants at the Bears on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with burnt orange numbers, confirmed for Christmas Day 2026 against the Packers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-white-road.jpg" alt="Green Bay Packers white road jersey, worn with white pants at the Bears on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-rivalries.jpg" alt="Chicago Bears navy Rivalries jersey with burnt orange numbers, worn on Christmas Day 2026 against the Packers" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Worn</figcaption></figure></div>
 
-**Bears, confirmed:** the Nike Rivalries uniform Chicago revealed on August 25 and wears one time in 2026, on Christmas Day at Soldier Field. It is a navy jersey with burnt orange numbers trimmed in white from the 1948 era, three-stripe sleeve trim from the 1930s, and the football-shaped GSH patch for George Halas, a replica of the memorial patch from 1983. The pants are orange and the orange helmet carries a revamped BEARS wordmark on the bumper. The Bears posted it for this game on December 22, captioned ["The Return of the Monsters"](https://x.com/ChicagoBears/status/2135375248837288195): the orange helmet with the navy C, the navy jersey with orange numbers and orange and white sleeve stripes, and the orange football-shaped GSH patch. The pants are visible on one player in that graphic, and they are orange.
+**Final: Bears 21, Packers 19.** Chicago is now 12-3 and Green Bay 8-7.
 
-**Packers, confirmed:** the gold helmet, white jersey and white pants. Green Bay posted it on December 22, captioned "It's a white Christmas." The video opens on the white jersey with the usual gold pants, and the gold pants then turn white, with white socks. Green Bay's road look this season has been the white jersey with gold pants. The history is in [why the Packers are wearing white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears). Every Green Bay game is in our [Packers uniform schedule](/stories/packers-uniform-schedule-2026).
+**Bears, worn:** the orange helmet, navy jersey and orange pants, as ESPN's game photos show. It is the Nike Rivalries uniform Chicago revealed on August 25, and this was its first game and its only one of 2026. It is a navy jersey with burnt orange numbers trimmed in white from the 1948 era, three-stripe sleeve trim from the 1930s, and the football-shaped GSH patch for George Halas, a replica of the memorial patch from 1983. The pants are orange and the orange helmet carries a revamped BEARS wordmark on the bumper. The Bears posted it for this game on December 22, captioned ["The Return of the Monsters"](https://x.com/ChicagoBears/status/2135375248837288195): the orange helmet with the navy C, the navy jersey with orange numbers and orange and white sleeve stripes, and the orange football-shaped GSH patch. The pants are visible on one player in that graphic, and they are orange.
+
+**Packers, worn:** the gold helmet, white jersey and white pants, as ESPN's game photos show. Green Bay posted it on December 22, captioned "It's a white Christmas." The video opens on the white jersey with the usual gold pants, and the gold pants then turn white, with white socks. Green Bay's road look before Friday had been the white jersey with gold pants. The history is in [why the Packers are wearing white pants](/stories/why-are-the-packers-wearing-white-pants-christmas-day-bears). Every Green Bay game is in our [Packers uniform schedule](/stories/packers-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/packers/status/2135389903093366842"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"It's a white Christmas." Green Bay's look at Chicago, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
-Bears and Packers each get a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026). Chicago's 1-4 record in orange helmets is in [why are the Bears wearing orange helmets](/stories/why-are-the-bears-wearing-orange-helmets-christmas-day-packers).
+Bears and Packers each got a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026). Chicago's record in orange helmets, now 2-4, is in [why are the Bears wearing orange helmets](/stories/why-are-the-bears-wearing-orange-helmets-christmas-day-packers).
 
 ## Bills At Broncos, 4:30 p.m. ET (Netflix)
 
@@ -130,11 +132,11 @@ Six: the Packers at the Bears, the Bills at the Broncos, and the Rams at the Sea
 
 **What time are the NFL Christmas games in 2026?**
 
-1 p.m. ET (Packers at Bears, Netflix), 4:30 p.m. ET (Bills at Broncos, Netflix) and 8:15 p.m. ET (Rams at Seahawks, Fox).
+1 p.m. ET (Packers at Bears, Netflix, a 21-19 Bears win), 4:30 p.m. ET (Bills at Broncos, Netflix) and 8:15 p.m. ET (Rams at Seahawks, Fox).
 
 **What are the Bears wearing on Christmas Day?**
 
-Their new Rivalries uniform: navy jersey with burnt orange numbers, the GSH patch, orange pants and the orange helmet with the BEARS wordmark. It is the only game Chicago wears it in 2026, and the team posted it for the game on December 22.
+Their new Rivalries uniform: navy jersey with burnt orange numbers, the GSH patch, orange pants and the orange helmet with the BEARS wordmark. They wore it against the Packers, as ESPN's game photos show, and won 21-19. It is the only game for it in 2026.
 
 **Are the Bills wearing the red helmet on Christmas?**
 
@@ -154,7 +156,7 @@ Their Rivalries uniform: the grey jersey with the green chrome helmet, at home a
 
 **What are the Packers wearing at Chicago on Christmas?**
 
-The gold helmet, white jersey and white pants. The Packers posted the look on December 22, captioned "It's a white Christmas," in a video where the usual gold pants turn white.
+The gold helmet, white jersey and white pants, as ESPN's game photos show. They lost 21-19. The Packers posted the look on December 22, captioned "It's a white Christmas," in a video where the usual gold pants turn white.
 
 **Is there an NFL game on Christmas Eve 2026?**
 
