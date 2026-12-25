@@ -3,7 +3,7 @@ title: "Virginia Uniform Schedule 2026: Every Jersey and When the Cavaliers Wear
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-25"
 excerpt: "What Virginia wears every game in 2026: the orange home set, the all navy look, the white road jersey, and the full Cavaliers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #232D4B 0%, #2f3b63 55%, #F84C1E 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Virginia has three jersey colors, two helmets and a staff that treats every Saturday as a fresh decision. This is the full Virginia 2026 uniform schedule: the orange home set, the all navy look, the white road jersey, the helmet rotation, and a week by week outlook for all twelve games, including a Duke's Mayo Classic trip to Charlotte in a combination straight out of the 1980s. We update this page as each uniform is confirmed.
+
+**Update, December 25:** Virginia will wear **all white** in the Pinstripe Bowl. The team posted "All white in New York" on Christmas Day with a photo of a white helmet that has a V on the side, one arm navy with white stars and the other red, and a graphic of a player in a white jersey in front of a sign that reads "All White." Northwestern has confirmed a purple helmet, purple jersey and white pants. The game is Saturday, December 26, at noon ET on ABC at Yankee Stadium. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UVAFootball/status/2136584130209157129"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">★ Confirmed: Virginia's Pinstripe Bowl uniform, via <a href="https://x.com/UVAFootball" target="_blank" rel="noopener">@UVAFootball</a></p>
 
 **Update, November 28:** Virginia wore a **navy helmet, white jersey and navy pants** at Virginia Tech, confirmed from the CW broadcast highlights, and won the Commonwealth Clash **37-13**. Virginia Tech wore a maroon helmet, maroon jersey and maroon pants. The regular season is complete at 7-5. Virginia's bowl game is the **Pinstripe Bowl** against **Northwestern** on Saturday, December 26, noon ET on ABC, at Yankee Stadium in the Bronx, N.Y. Virginia is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

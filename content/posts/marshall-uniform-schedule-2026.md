@@ -3,7 +3,7 @@ title: "Marshall Uniform Schedule 2026: Every Jersey and When the Thundering Her
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-25"
 excerpt: "What Marshall wears every game in 2026: the kelly green home jersey, the white road set, three helmet shells, the new chest patch, and the week-by-week schedule."
 gradient: "linear-gradient(135deg, #00B140 0%, #049c3c 55%, #111111 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Marshall has three helmet shells, one of the best greens in college football, and a brand new logo on the chest. This is the full Marshall 2026 uniform schedule: the kelly green home jersey, the white road set, the green pants that traveled to Penn State, the Marshall Health Network patch that is now on every Herd jersey, and a week-by-week outlook for all twelve games. Six are already confirmed. We update this page as each combination is locked in.
+
+**Update, December 25:** Marshall posted its uniform for the 68 Ventures Bowl in a video called "Bowl Fits," with a caption that reads **black, green, black**: a black helmet, green jersey and black pants. The video opens on a close-up of the black helmet, which has a white center stripe with a green stripe on each side and "LLTB" in green on the front bumper. Marshall plays Central Michigan on Saturday, December 26, at 5:30 p.m. ET on ESPN in Mobile, Ala. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HerdFB/status/2136570114627736030"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">★ Confirmed: Marshall's 68 Ventures Bowl uniform, via <a href="https://x.com/HerdFB" target="_blank" rel="noopener">@HerdFB</a></p>
 
 **Update, November 21:** Marshall wore a **white helmet, green jersey and white pants** against Georgia State on Senior Day, confirmed from the game broadcast, and won **28-27**. Georgia State wore white jerseys and white pants.
 

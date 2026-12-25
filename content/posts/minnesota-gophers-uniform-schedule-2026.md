@@ -15,7 +15,12 @@ resurfaceOnUpdate: true
 
 Minnesota plays its colors straight: maroon, gold and white, mixed and matched across helmet, jersey and pants. This is the full Minnesota Gophers 2026 uniform schedule: the maroon home set, the gold jersey that came out for the Gold Out, the white road set, the chrome gold helmet that is back for 2026, and a week-by-week outlook for all twelve games in P.J. Fleck's tenth season. Through their first four games the Gophers wore maroon over gold pants twice and gold over maroon pants once under the maroon helmet, and the chrome gold helmet finally came out on October 3 in the 20-14 win over Michigan. We update this page as each combination is confirmed.
 
-**Update, December 25:** UCF posted its Cactus Bowl uniform on Christmas morning with a **white jersey**, a black helmet and black pants. Minnesota had been expected in white as the visiting team, so its jersey color is open until the team posts. Minnesota has not shown its uniform yet. The game is Saturday, December 26, at 7:30 p.m. ET on ABC.
+**Update, December 25:** Minnesota will wear a **maroon helmet, maroon jersey and maroon pants** in the Cactus Bowl. The team posted its "Gameday Threads" graphic on Christmas afternoon, showing the maroon jersey with gold numbers and gold shoulder stripes and "ROW" on the helmet's front bumper. UCF posted a black helmet, white jersey and black pants the same morning. The game is Saturday, December 26, at 7:30 p.m. ET on ABC in Tempe. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GopherFootball/status/2136567919953768715"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">★ Confirmed: Minnesota's Cactus Bowl uniform, via <a href="https://x.com/GopherFootball" target="_blank" rel="noopener">@GopherFootball</a></p>
 
 **Update, November 28:** Minnesota wore the **chrome gold helmet, white jersey and white pants** at Wisconsin on Black Friday night, confirmed from Wisconsin's game photos, and lost **28-5**. Wisconsin wore the white helmet, red jersey and red pants. The regular season is complete, and Minnesota finishes 6-6. Minnesota's bowl game is the **Cactus Bowl** against **UCF** on Saturday, December 26, 7:30 p.m. ET on ABC, at Mountain America Stadium in Tempe, Ariz. Minnesota is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
