@@ -6,7 +6,7 @@ import { SHARE_IMAGE } from "@/lib/articleMeta";
 import { getPostBySlug } from "@/lib/posts";
 import { buildNflTeamIndex } from "@/lib/nflTrackerTeamIndex";
 import { getNflLatestFromTracker } from "@/lib/nflTeamLatest";
-import { slotAfterGroup } from "@/components/MvSlot";
+import MvSlot, { slotAfterGroup } from "@/components/MvSlot";
 
 // The /nfl-tracker hub: all 32 clubs by division, each linking to its week-by-week
 // uniform calendar, the football counterpart to /mlb-tracker and /nhl-tracker.
@@ -112,7 +112,10 @@ export default async function NflTrackerHub() {
                   })}
                 </div>
               </div>
-              {slotAfterGroup(di, divs.length)}
+              {/* 12/24: the first phone-only spot moved up from after the second division
+                  to after the first, so a phone
+                  visitor meets one in-page ad before tapping through to a team. */}
+              {di === 0 ? <MvSlot device="mobile" className="mb-9" /> : di === 1 ? null : slotAfterGroup(di, divs.length)}
               </div>
             );
           })}

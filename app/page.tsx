@@ -404,6 +404,11 @@ export default async function Home() {
           </section>
         )}
 
+        {/* 12/24: phone-only ad spot right under the lead. The first spot used to
+            sit a third of the way down, so most phone visitors left before any
+            in-page ad loaded (Mediavine: about 2 ads per homepage view). */}
+        <div className="max-w-[1200px] mx-auto px-5 pt-6"><MvSlot device="mobile" /></div>
+
         {/* Latest stories grid */}
         {gridPosts.length > 0 && (
           <section className="max-w-[1200px] mx-auto px-5 pt-8 pb-2">
@@ -433,13 +438,14 @@ export default async function Home() {
           </section>
         )}
 
+        {/* Mediavine in-feed spots (11/6): desktop after Top Stories, all devices
+            after the schedules and after Find Your Team. 12/24: the desktop spot
+            moved up from under The Wire to directly under Top Stories. */}
+        <div className="max-w-[1200px] mx-auto px-5 pt-6"><MvSlot device="desktop" /></div>
+
         {/* Jake 11/13: the newest uniform posts from team and league accounts
             (The Wire, fed by the X sweep every two hours). */}
         <FromTheTeams items={recentNewsWithThumbs(4, 8, pagePhotos)} />
-
-        {/* Mediavine in-feed spots (11/6): desktop after Top Stories, all devices
-            after the schedules and after Find Your Team. */}
-        <div className="max-w-[1200px] mx-auto px-5 pt-6"><MvSlot device="desktop" /></div>
 
         {/* Jake 11/4: a rule between Latest Stories and Tonight's Uniforms. */}
         <div className="max-w-[1200px] mx-auto px-5 pt-8"><hr className="border-black/15" /></div>
