@@ -3,7 +3,7 @@ title: "NFL Christmas Day Uniforms 2026: What The Bears, Packers, Bills, Broncos
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-05"
-updatedDate: "2026-12-24"
+updatedDate: "2026-12-25"
 excerpt: "Every NFL Christmas uniform for 2026: the Bears debut their navy and burnt orange Rivalries set against the Packers, the Bills wear the red helmet with white at Denver against Midnight Navy, and the Rams' all-black Midnight Mode meets Seattle's Rivalries uniform at night. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
 gradient: "linear-gradient(135deg, #0B162A 0%, #1b1b1b 55%, #C83803 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -35,7 +35,7 @@ Every look below comes from the team's own announcement where one exists, and ea
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (confirmed) | White helmet, Midnight Navy jersey, white pants (confirmed) | Netflix |
 | Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
 
-Records are through Thursday, December 3, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago is 9-2 and holds the NFC's No. 2 seed, Buffalo is 10-1 and holds the AFC's No. 1 seed, and Denver is 8-3. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
+Records are through Thursday, December 24, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago is 11-3 and holds the NFC's No. 2 seed, Buffalo is 12-2 and holds the AFC's No. 1 seed, and Denver is 11-3 and holds the AFC's No. 2 seed. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
 
 ## Packers At Bears, 1:00 p.m. ET (Netflix)
 
@@ -111,7 +111,7 @@ Week 16 opened on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on 
 ## What Else To Know
 
 - **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wear Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
-- **A candy cane patch.** The Packers showed the NFL's Christmas patch on their jersey for this game: the league shield over two crossed candy canes. [Why NFL teams wear the candy cane patch](/stories/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day).
+- **A candy cane patch.** The Packers showed the NFL's Christmas patch on their jersey for this game: the league shield over two crossed candy canes. The Bears' [locker room photos](https://x.com/ChicagoBears/status/2136485505441108477) on Christmas morning show it on the navy Rivalries jersey too. [Why NFL teams wear the candy cane patch](/stories/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day).
 - **Two streaming games, one broadcast game.** Netflix carries the two afternoon games; Fox has the night game.
 - **The rest of Week 16** is played the weekend after Christmas and ends with the Giants at the Lions on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
 

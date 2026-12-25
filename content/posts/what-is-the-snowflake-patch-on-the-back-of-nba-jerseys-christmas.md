@@ -3,8 +3,8 @@ title: "What Is The Snowflake Patch On The Back Of NBA Jerseys On Christmas?"
 author: "colorway-sports-staff"
 category: NBA
 date: "2026-12-23"
-updatedDate: "2026-12-23"
-excerpt: "What is the snowflake patch on the back of NBA jerseys? It is the league's Christmas Day patch, a snowflake with the NBA logo in the middle, worn above the player's name. When it started, why it moved from the chest to the back, and what we know about Christmas Day 2026."
+updatedDate: "2026-12-25"
+excerpt: "What is the snowflake patch on the back of NBA jerseys? It is the league's Christmas Day patch, a snowflake with the NBA logo in the middle, worn above the player's name. When it started, why it moved from the chest to the back, and the first look at the 2026 patch, on the Knicks' white jerseys."
 gradient: "linear-gradient(135deg, #0b1220 0%, #1D428A 60%, #C8102E 130%)"
 cardStyle: words
 logoSrc: "/logos/leagues/nba.png"
@@ -13,7 +13,7 @@ league: nba
 teams: ["boston-celtics", "san-antonio-spurs", "golden-state-warriors", "minnesota-timberwolves", "new-york-knicks", "miami-heat", "los-angeles-lakers", "philadelphia-76ers", "oklahoma-city-thunder", "denver-nuggets"]
 ---
 
-**The snowflake is the NBA's Christmas Day patch: a white and silver snowflake with the NBA logo in the middle, sewn on the back of the jersey above the player's name. Teams that played on December 25 wore it in 2023, 2024 and 2025. Expect it again on Christmas Day 2026. As of Wednesday, December 23, no team has shown this year's version yet.**
+**The snowflake is the NBA's Christmas Day patch: a white and silver snowflake with the NBA logo in the middle, sewn on the back of the jersey above the player's name. Teams that played on December 25 wore it in 2023, 2024 and 2025, and it is back for Christmas Day 2026. The Knicks showed it on their white jerseys on Friday morning, December 25.**
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/1739364958788317636"></a></blockquote>
@@ -26,7 +26,7 @@ teams: ["boston-celtics", "san-antonio-spurs", "golden-state-warriors", "minneso
 - **Where is it?** On the back, between the collar and the name. The regular NBA logo sits in that spot in other games.
 - **Who wears it?** Teams that play on Christmas Day.
 - **When did it start?** The league first used a snowflake in 2008, on the front of the jersey. It came back in 2023, on the back.
-- **Will teams wear it on Christmas Day 2026?** Expect it. It has been on the back of every Christmas Day jersey for three straight seasons. The NBA and the 10 teams have not shown this year's version yet.
+- **Will teams wear it on Christmas Day 2026?** Yes. The Knicks posted photos of it on their white jerseys on Christmas morning. That makes four straight seasons with the patch on the back.
 - **Are there Christmas jerseys this year?** No. All 10 teams are scheduled to wear [regular jerseys](/stories/nba-christmas-day-jerseys-2026).
 
 ## Why Is It On The Back?
@@ -73,9 +73,14 @@ Some end up in trading cards. On December 24, 2025, [Topps said](https://x.com/T
 
 ## Will We See It On Christmas Day 2026?
 
-We think so, but nobody has shown it. The patch has appeared three years in a row. The Celtics, Warriors and Timberwolves all posted theirs on Christmas Day itself, so a first look on Friday would be normal.
+Yes. The Knicks showed it first. On Christmas morning they [posted photos](https://x.com/nyknicks/status/2136484803390415128) from their locker room at Madison Square Garden: white jerseys on hangers, and a close look at the patch above Jalen Brunson's name. It is a white snowflake with silver lines and the red, white and blue NBA logo in the middle, the same idea as the last three years.
 
-Here is where to look. Tip times are Eastern.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyknicks/status/2136484803390415128"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 2026 snowflake patch on the Knicks' white jerseys, December 25, 2026, via <a href="https://x.com/nyknicks" target="_blank" rel="noopener">@nyknicks</a></p>
+
+The other nine teams had not shown theirs as of Friday morning. Here is where to look. Tip times are Eastern.
 
 | Time | Game | Road Jersey | Home Jersey |
 |---|---|---|---|
@@ -109,10 +114,10 @@ No. It is for teams that play on December 25. In 2026 that is the Spurs, Knicks,
 
 **Is the NBA wearing a Christmas patch in 2026?**
 
-It had not been shown as of Wednesday, December 23. Teams wore one in 2023, 2024 and 2025.
+Yes. The Knicks showed the snowflake patch on their white jerseys on Christmas morning. Teams also wore one in 2023, 2024 and 2025.
 
 **Why did the NBA stop making Christmas jerseys?**
 
 The full Christmas uniforms ended after 2016, when the league's jerseys moved from adidas to Nike.
 
-*Sources: the Boston Celtics, Minnesota Timberwolves, Golden State Warriors, San Antonio Spurs and Topps on X; Sotheby's; NBC Sports; Yahoo Sports; and the NBA's uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA or its teams.*
+*Sources: the Boston Celtics, Minnesota Timberwolves, Golden State Warriors, San Antonio Spurs, New York Knicks and Topps on X; Sotheby's; NBC Sports; Yahoo Sports; and the NBA's uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA or its teams.*

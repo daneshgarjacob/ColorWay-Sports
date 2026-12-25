@@ -3,7 +3,8 @@ title: "Why Do The Lakers Wear White On Christmas?"
 author: "colorway-sports-staff"
 category: NBA
 date: "2026-12-23"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-25"
+homepageHero: "2026-12-25"
 excerpt: "Why do the Lakers wear white on Christmas? The white jersey debuted on Christmas Day 2002 and the team saves it for Sundays and holidays. The Lakers have worn white in 20 of their last 24 Christmas games. Every game, every jersey, the four exceptions and their record in each color."
 gradient: "linear-gradient(135deg, #552583 0%, #2a1250 55%, #FDB927 130%)"
 coverImage: "/images/posts/why-do-the-lakers-wear-white-on-christmas/matt-barnes-lakers-white-christmas-2010.jpg"
@@ -156,7 +157,7 @@ The last win in white came at Golden State in 2024, 115-113.
 
 ## What Are The Lakers Wearing This Christmas?
 
-**White is scheduled, with the 76ers in royal blue.** The Lakers have not posted their Christmas uniform yet as of Wednesday, December 23. White would make it seven Christmas games in a row, and 21 of 25 since 2002.
+**White is scheduled, with the 76ers in royal blue.** The Lakers had not posted their Christmas uniform as of Friday morning, December 25. White would make it seven Christmas games in a row, and 21 of 25 since 2002.
 
 Every game is on the [Lakers uniform schedule](/stories/lakers-uniform-schedule-2026-27) and the [76ers uniform schedule](/stories/76ers-uniform-schedule-2026-27). All five games are in our guide to [NBA Christmas Day uniforms](/stories/nba-christmas-day-jerseys-2026), and the [NBA uniform tracker](/nba-tracker) logs what every team wears. For this season's numbers, see the [Lakers' record in every jersey](/stories/lakers-record-in-every-jersey-2026-27).
 

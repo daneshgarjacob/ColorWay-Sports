@@ -2380,9 +2380,9 @@
     "status": "Confirmed",
     "note": "Worn as announced, confirmed from ESPN's game photos: the navy helmet, white jersey and red pants. The Eagles wore the Kelly Green throwback. Final: Texans 17, Eagles 13."
    },
-   "why": "Houston's white jersey gets the red pants for the first time this season, on Christmas Eve against Kelly Green. We gave the white jersey a B, and the red pants make it better.",
+   "why": "Houston's white jersey got the red pants for the first time, on Christmas Eve against Kelly Green. We gave the white jersey a B, and the red pants make it better.",
    "whyPlaceholder": true,
-   "story": "The Texans wear their white jersey with red pants tonight in Philadelphia. The red pants normally go with the all-red Battle Red uniform, and Houston last wore them on October 25 against the Giants. This is the first time this season they are paired with the white jersey, which has a red HOUSTON wordmark, navy numbers outlined in red and navy and red horn stripes on the shoulders. Houston is 3-6 in the regular white jersey this season, with white or navy pants every time. The Eagles wear Kelly Green, so it is red, white and navy against green on Christmas Eve. The B is our grade for the white jersey. The photo is from the team's Week 1 graphic and shows the jersey; the team's post below shows it with the red pants.",
+   "story": "The Texans wore their white jersey with red pants on Christmas Eve in Philadelphia and won 17-13. The red pants normally go with the all-red Battle Red uniform, and Houston last wore them on October 25 against the Giants. This was the first time they were paired with the white jersey, which has a red HOUSTON wordmark, navy numbers outlined in red and navy and red horn stripes on the shoulders. Before Thursday, Houston was 3-6 in the regular white jersey this season, with white or navy pants every time. The Eagles wore Kelly Green, so it was red, white and navy against green on Christmas Eve. The B is our grade for the white jersey. The photo is from the team's Week 1 graphic and shows the jersey; the team's post below shows it with the red pants.",
    "scheduleSlug": "texans-uniform-schedule-2026",
    "scheduleLabel": "Texans 2026 uniform schedule",
    "related": [
@@ -2396,7 +2396,51 @@
     }
    ],
    "shopQuery": "Houston Texans white jersey",
-   "_editorNote": "Added by the Thu 12/24 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade for the white jersey (Liberty White) in texans-jerseys-2026-ranked; the red-pants combination itself has no grade. X showed a bot check this morning, so the photo is a crop of the team's Week 1 graphic already on the site. Why-line is a placeholder. Needs tonight's final and a game-photo check."
+   "_editorNote": "Added by the Thu 12/24 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade for the white jersey (Liberty White) in texans-jerseys-2026-ranked; the red-pants combination itself has no grade. X showed a bot check this morning, so the photo is a crop of the team's Week 1 graphic already on the site. Why-line is a placeholder. Needs tonight's final and a game-photo check. Story and why-line moved to past tense by the Fri 12/25 morning run."
+  },
+  "2026-12-25": {
+   "team": "Chicago Bears",
+   "teamShort": "Bears",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "Rivalries uniform, \"Return of the Monsters\" (first time worn)",
+   "jerseyName": "Navy Rivalries Jersey (Orange Helmet, Navy Jersey With Burnt Orange Numbers, Orange Pants, Striped Socks)",
+   "colorwayGrade": "A-",
+   "image": "/images/jersey-of-the-day/bears-rivalries-2026-12-25.jpg",
+   "imageAlt": "Two Bears players in the Return of the Monsters Rivalries uniform: navy jerseys with burnt orange numbers and the football-shaped GSH patch, orange pants, navy and orange striped socks and an orange helmet, in the team's graphic dated 12.25.26",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Chicago Bears",
+    "url": "https://x.com/ChicagoBears",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/ChicagoBears/status/2136485505441108477",
+    "label": "\"The jerseys were hung in the lockers with care,\" the Bears' Christmas morning post"
+   },
+   "worn": {
+    "date": "2026-12-25",
+    "matchup": "vs. Green Bay Packers, 1:00 p.m. ET on Netflix, Soldier Field",
+    "status": "Confirmed",
+    "note": "Confirmed by the Bears. The team posted the uniform for this game on December 22, and its Christmas morning photos show the orange helmet and the navy jerseys with burnt orange numbers hanging in the lockers. The Packers posted a white jersey with white pants."
+   },
+   "why": "Chicago's new Rivalries uniform is on the field for the first time, and only this once in 2026. We gave it an A-, the best grade of all 16 Rivalries sets.",
+   "whyPlaceholder": true,
+   "story": "The Bears wear their Rivalries uniform for the first time today, at home against the Packers. The team calls it Return of the Monsters. The jersey is navy with burnt orange numbers trimmed in white, a style from 1948, and three stripes on the sleeves from the 1930s. The football-shaped GSH patch for George Halas is a copy of the memorial patch from 1983. The pants are orange, the socks are navy and orange stripes, and the orange helmet has a BEARS wordmark on the front bumper and the four stars of the Chicago flag on the back stripe. Chicago revealed the uniform on August 25 and wears it one time this season. The Bears are 1-4 in orange helmets, and this is the first time they have worn one with a navy jersey. The Packers wear white jerseys with white pants, and both teams have the NFL's candy cane Christmas patch. We graded the uniform an A- and ranked it first of the 16 Rivalries sets.",
+   "scheduleSlug": "bears-uniform-schedule-2026",
+   "scheduleLabel": "Bears 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "why-are-the-bears-wearing-orange-helmets-christmas-day-packers",
+     "label": "Why are the Bears wearing orange helmets on Christmas Day?"
+    },
+    {
+     "slug": "nfl-rivalries-uniforms-2026-ranked",
+     "label": "All 16 Rivalries uniforms, ranked and graded"
+    }
+   ],
+   "shopQuery": "Chicago Bears Rivalries jersey",
+   "_editorNote": "Added by the Fri 12/25 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in nfl-rivalries-uniforms-2026-ranked and bears-jerseys-2026-ranked. Image is the team's reveal graphic already on the site (rivalries-monsters-group.jpg). Tweet is the Bears' Dec. 25 locker room post, opened in Chrome and all four photos viewed 12/25. 1-4 in orange helmets is from our orange helmets story. Why-line is a placeholder. Needs the final score."
   }
  }
 }
