@@ -50,7 +50,7 @@ Records are through Thursday, December 3, from [ESPN's standings](https://www.es
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"It's a white Christmas." Green Bay's look at Chicago, December 22, via <a href="https://x.com/packers" target="_blank" rel="noopener">@packers</a></p>
 
-Bears and Packers each get a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026).
+Bears and Packers each get a Rivalries game against the other this season, in different weeks: Green Bay's Rivalries game was Week 5 at Lambeau Field on October 11, with Chicago in white. Every Bears date is in the [Bears uniform schedule](/stories/bears-uniform-schedule-2026). Chicago's 1-4 record in orange helmets is in [why are the Bears wearing orange helmets](/stories/why-are-the-bears-wearing-orange-helmets-christmas-day-packers).
 
 ## Bills At Broncos, 4:30 p.m. ET (Netflix)
 

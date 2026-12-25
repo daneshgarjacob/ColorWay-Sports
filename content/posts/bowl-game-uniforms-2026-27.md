@@ -494,7 +494,7 @@ Game page: [New Mexico Bowl](/bowl-games/new-mexico-bowl-2026).
 
 **San Diego State: white jersey (Expected).** Not posted yet. San Diego State is the visiting team in ESPN's listing. [San Diego State 2026 uniform schedule](/stories/san-diego-state-uniform-schedule-2026).
 
-**UNLV: white helmet with floral UNLV letters (Helmet Confirmed), red jersey (Expected).** UNLV showed the helmet on December 22: a white shell with a red facemask and a red and white floral print inside the UNLV letters. The back has a "Welcome to Fabulous Las Vegas" sign decal, and the rear bumper reads "9th Island," a nickname for Las Vegas among people from Hawaii. The jersey and pants were not shown. UNLV is the home team in ESPN's listing, and red is its home jersey this season. [UNLV 2026 uniform schedule](/stories/unlv-uniform-schedule-2026).
+**UNLV: white helmet with floral UNLV letters (Helmet Confirmed), red jersey (Expected).** UNLV showed the helmet on December 22: a white shell with a red facemask and a red and white floral print inside the UNLV letters. The back has a "Welcome to Fabulous Las Vegas" sign decal, and the rear bumper reads "9th Island," a nickname for Las Vegas among people from Hawaii. The jersey and pants were not shown. UNLV is the home team in ESPN's listing, and red is its home jersey this season. [UNLV 2026 uniform schedule](/stories/unlv-uniform-schedule-2026). The nickname has its own story: [what does 9th Island mean on UNLV's helmet](/stories/what-does-9th-island-mean-on-unlv-helmet-hawaii-bowl).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/unlvfootball/status/2135495900835483786"></a></blockquote>

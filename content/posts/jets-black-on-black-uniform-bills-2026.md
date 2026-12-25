@@ -32,7 +32,7 @@ The Jets announced the look on Wednesday night, November 11, with a short post: 
 
 ## What The Jets Wore
 
-The black set is the alternate from the Jets' 2024 rebrand, which brought back the green-and-white look of the New York Sack Exchange era and added a black version alongside it. The **black helmet** carries the JETS wordmark in green and a **green facemask**. The **black jersey** has white numbers trimmed in green and green stripes on the shoulders, and the **black pants** complete the set. It is one color from top to bottom, broken up only by the green.
+The black set is the alternate from the Jets' 2024 rebrand, which brought back the green-and-white look of the New York Sack Exchange era and added a black version alongside it. The **black helmet** carries the JETS wordmark in green and a **green facemask**. The **black jersey** has white numbers trimmed in green and green stripes on the shoulders, and the **black pants** complete the set. It is one color from top to bottom, broken up only by the green. The Jets have a second black helmet for their Rivalries uniform, explained in [why are the Jets wearing black helmets against the Patriots](/stories/why-are-the-jets-wearing-black-helmets-gotham-city-patriots).
 
 The Jets wore this all-black alternate on Thursday Night Football against Houston on Halloween 2024, a 21-13 win. The franchise also had a black alternate in its previous uniform set, before the 2024 rebrand.
 

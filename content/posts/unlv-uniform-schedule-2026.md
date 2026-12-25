@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Five games into 2026, UNLV has worn five different combinations and two different helmets, and the Rebels tell you exactly what is coming every week with a row of colored dots. This is the full UNLV 2026 uniform schedule: the red home jersey, the white road set, the silver and red helmets, the gray alternate sitting in the closet, and a week-by-week outlook for all twelve games, including a Halloween night game and the 52nd Battle for the Fremont Cannon. We update this page as each combination is confirmed.
 
-**Update, December 22:** UNLV showed its Hawai'i Bowl helmet for Thursday, December 24, against San Diego State: a **white helmet with a red facemask and a red and white floral print inside the UNLV letters**. The back has a "Welcome to Fabulous Las Vegas" sign decal, and the rear bumper reads "9th Island." The jersey and pants were not shown. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
+**Update, December 22:** UNLV showed its Hawai'i Bowl helmet for Thursday, December 24, against San Diego State: a **white helmet with a red facemask and a red and white floral print inside the UNLV letters**. The back has a "Welcome to Fabulous Las Vegas" sign decal, and the rear bumper reads "9th Island." The jersey and pants were not shown. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27). The nickname is explained in [what does 9th Island mean on UNLV's helmet](/stories/what-does-9th-island-mean-on-unlv-helmet-hawaii-bowl).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/unlvfootball/status/2135495900835483786"></a></blockquote>

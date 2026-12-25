@@ -87,7 +87,7 @@ The navy helmet, white jersey, red pants and white socks, from the team's Decemb
 
 **Is this the first time the Texans have worn red pants with a white jersey?**
 
-It is the first time this season. We have not checked every game since 2002, so we are not calling it the first time ever.
+Yes, as far as the records show. The Gridiron Uniform Database has no white jersey with red pants in any Texans season from 2002 through 2025, and there was none earlier in 2026. The full check is in [have the Texans ever worn red pants with white jerseys](/stories/have-the-texans-ever-worn-red-pants-with-white-jerseys).
 
 **What time is the Texans vs. Eagles game?**
 
@@ -97,4 +97,4 @@ Thursday, December 24, at 8:15 p.m. ET on Prime Video.
 
 Kelly Green, with the kelly green helmet and gray pants.
 
-*Sources: the Houston Texans' posts on X (October 22 and December 22, 2026), NFL.com's story on the 2024 redesign, ESPN's schedule and records, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Houston Texans, the Philadelphia Eagles or the NFL.*
+*Sources: the Houston Texans' posts on X (October 22 and December 22, 2026), NFL.com's story on the 2024 redesign, ESPN's schedule and records, the Gridiron Uniform Database, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Houston Texans, the Philadelphia Eagles or the NFL.*

@@ -15,7 +15,7 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
-**Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans). Houston's side is in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles).
+**Christmas Eve at Philadelphia:** why the Eagles are in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans). Houston's side is in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). Whether Houston had ever done it before is in [have the Texans ever worn red pants with white jerseys](/stories/have-the-texans-ever-worn-red-pants-with-white-jerseys).
 
 **Update, December 22: Week 16 is confirmed, white jersey and red pants.** The Texans posted their Week 16 Threads graphic for Christmas Eve at Philadelphia, captioned "TNF FIT." It shows Tank Dell in the **navy helmet, white jersey, red pants and white socks**, with the 25th season patch on the chest. The Eagles wear Kelly Green. Kickoff is Thursday, December 24, at 8:15 p.m. ET on Prime Video.
 
