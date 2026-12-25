@@ -3,7 +3,7 @@ title: "Wyoming Uniform Schedule 2026: Every Jersey and When the Cowboys Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-10-01"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-24"
 excerpt: "What Wyoming wears every game in 2026: the brown and gold home set, the white road look, the Homecoming Gold Out and the week-by-week Cowboys uniform schedule."
 gradient: "linear-gradient(135deg, #492F24 0%, #2b1b14 55%, #FFC425 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wyoming wore three different jerseys in its first six games, every one of them under the same white helmet with the brown and gold Steamboat on the side, then went all black, helmet included, against Air Force on October 23. This is the full Wyoming 2026 uniform schedule: the brown home jersey, the white road set, the gold jersey from the Homecoming Gold Out, every game logged so far, most recently brown over gold pants in a 24-17 home loss to New Mexico on Friday, November 20, and the expected look for the rest of the season. We update this page as each combination is confirmed.
+
+**Update, December 24:** Wyoming beat Tulane **34-26** in the **New Mexico Bowl** in Albuquerque, in a **white helmet, gold jersey and white pants**, as ESPN's game highlights show. Tulane wore a white helmet, green jersey and white pants. The Cowboys finished 8-5. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 7:** Wyoming wore a **white helmet, white jersey and white pants** at UNLV, confirmed from the game broadcast, and won **41-35**. The Cowboys then won 27-15 at UTEP on November 14.
 

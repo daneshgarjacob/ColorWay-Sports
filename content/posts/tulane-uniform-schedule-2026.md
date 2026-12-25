@@ -3,7 +3,7 @@ title: "Tulane Uniform Schedule 2026: Every Jersey and When the Green Wave Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-24"
 excerpt: "What Tulane wears every game in 2026: the green home jersey, the white road set, the sky blue alternate, the Mardi Gras City Edition, and every date."
 gradient: "linear-gradient(135deg, #006747 0%, #0a4f3a 55%, #418FDE 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Tulane has more fun with uniforms than anyone else in the American Conference, and the fans have the receipts to prove it. This is the full Tulane 2026 uniform schedule: the green home jersey, the white road set, the sky blue alternate, the one-night Mardi Gras City Edition the Green Wave already burned in Week 2, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 24:** Tulane lost the **New Mexico Bowl** to Wyoming, **34-26**, in the **white helmet with the patterned stripe, green jersey and white pants** it posted, as ESPN's game highlights show. Wyoming wore a white helmet, gold jersey and white pants. The Green Wave finished 6-7.
 
 **Update, December 23:** Tulane posted its uniform for the New Mexico Bowl against Wyoming on Thursday, December 24, at 2:30 p.m. ET on ESPN. ★ Confirmed by Tulane: **a white helmet with a green, blue and white patterned center stripe, a green jersey and white pants**, with the New Mexico Bowl patch on the chest. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
