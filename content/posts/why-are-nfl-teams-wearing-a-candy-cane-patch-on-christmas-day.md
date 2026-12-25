@@ -3,7 +3,7 @@ title: "Why Are NFL Teams Wearing A Candy Cane Patch On Christmas Day?"
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-23"
-updatedDate: "2026-12-24"
+updatedDate: "2026-12-25"
 excerpt: "Why are NFL teams wearing a candy cane patch on Christmas Day? It is the league's holiday jersey patch, a tradition that started in 2024 for teams that play on December 25. What the 2026 patch looks like, where it sits on the jersey, which teams are playing and what all six are wearing."
 gradient: "linear-gradient(135deg, #B3121D 0%, #203731 60%, #0b1220 130%)"
 cardStyle: words
@@ -20,7 +20,7 @@ teams: ["green-bay-packers", "chicago-bears", "buffalo-bills", "denver-broncos",
 - **What is the patch?** The NFL shield over two crossed red and white candy canes, with "2026" below.
 - **Where is it on the jersey?** On the player's left chest, above the number, in the Packers' graphic.
 - **Which teams play on Christmas Day?** The Packers, Bears, Bills, Broncos, Rams and Seahawks.
-- **Are all six confirmed to wear it?** Only the Packers have shown it so far, from what we found. In 2025 the NFL gave it to every team playing on Christmas Day, so we expect the other five to have it too.
+- **Are all six wearing it?** The Bears had it on their navy jersey in the first Christmas Day game, as ESPN's game photos show, and the Packers showed it on theirs before the game. The Bills, Broncos, Rams and Seahawks play later on Friday, and we expect the same, since the NFL gave it to every Christmas Day team in 2025.
 - **Is it new?** No. This is the third season in a row with a Christmas patch.
 
 ## What The 2026 Patch Looks Like
@@ -87,7 +87,7 @@ It is the league's holiday patch for Christmas Day games. It shows the NFL shiel
 
 **Which NFL teams are wearing the Christmas patch in 2026?**
 
-The Packers have shown it on their jersey. The Bears, Bills, Broncos, Rams and Seahawks also play on Christmas Day, and we expect them to wear it based on what the NFL did in 2025.
+The Bears wore it in the first game on Christmas Day, the Packers showed it on their jersey before that game, and the Texans and Eagles wore it on Christmas Eve. The Bills, Broncos, Rams and Seahawks play later on Christmas Day, and we expect them to wear it based on what the NFL did in 2025.
 
 **When did NFL teams start wearing a Christmas patch?**
 

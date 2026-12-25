@@ -26,7 +26,7 @@ teams: ["boston-celtics", "san-antonio-spurs", "golden-state-warriors", "minneso
 - **Where is it?** On the back, between the collar and the name. The regular NBA logo sits in that spot in other games.
 - **Who wears it?** Teams that play on Christmas Day.
 - **When did it start?** The league first used a snowflake in 2008, on the front of the jersey. It came back in 2023, on the back.
-- **Will teams wear it on Christmas Day 2026?** Yes. The Knicks posted photos of it on their white jerseys on Christmas morning. That makes four straight seasons with the patch on the back.
+- **Will teams wear it on Christmas Day 2026?** Yes. The Knicks and Celtics posted photos of it on Christmas Day, and the Spurs wore it on their black jerseys. That makes four straight seasons with the patch on the back.
 - **Are there Christmas jerseys this year?** No. All 10 teams are scheduled to wear [regular jerseys](/stories/nba-christmas-day-jerseys-2026).
 
 ## Why Is It On The Back?
@@ -80,7 +80,16 @@ Yes. The Knicks showed it first. On Christmas morning they [posted photos](https
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 2026 snowflake patch on the Knicks' white jerseys, December 25, 2026, via <a href="https://x.com/nyknicks" target="_blank" rel="noopener">@nyknicks</a></p>
 
-The other nine teams had not shown theirs as of Friday morning. Here is where to look. Tip times are Eastern.
+The Spurs wore it in that game too. ESPN's game photos show the snowflake above Victor Wembanyama's name on San Antonio's black jersey. The Celtics then posted Jayson Tatum's green jersey with the patch before their game against the Heat.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2136529127046078711"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Jayson Tatum's Celtics jersey with the 2026 snowflake patch, December 25, 2026, via <a href="https://x.com/celtics" target="_blank" rel="noopener">@celtics</a></p>
+
+It is much easier to see on a dark jersey. On the Spurs' black and the Celtics' green the white snowflake jumps out. On the Knicks' white it blends in, and you need a close-up to find it.
+
+Here is the full Christmas Day slate. Tip times are Eastern.
 
 | Time | Game | Road Jersey | Home Jersey |
 |---|---|---|---|
@@ -90,7 +99,7 @@ The other nine teams had not shown theirs as of Friday morning. Here is where to
 | 8:00 p.m. | Thunder at Timberwolves | Blue | Black |
 | 10:30 p.m. | Nuggets at Warriors | Royal Blue | White |
 
-If the patch matches past years, it will stand out most on the black, green and blue jerseys. Season schedules: [Spurs](/stories/spurs-uniform-schedule-2026-27), [Knicks](/stories/knicks-uniform-schedule-2026-27), [Heat](/stories/miami-heat-uniform-schedule-2026-27), [Celtics](/stories/celtics-uniform-schedule-2026-27), [76ers](/stories/76ers-uniform-schedule-2026-27), [Lakers](/stories/lakers-uniform-schedule-2026-27), [Thunder](/stories/oklahoma-city-thunder-uniform-schedule-2026-27), [Timberwolves](/stories/timberwolves-uniform-schedule-2026-27), [Nuggets](/stories/nuggets-uniform-schedule-2026-27) and [Warriors](/stories/warriors-uniform-schedule-2026-27).
+The patch stands out most on the black, green and blue jerseys. Season schedules: [Spurs](/stories/spurs-uniform-schedule-2026-27), [Knicks](/stories/knicks-uniform-schedule-2026-27), [Heat](/stories/miami-heat-uniform-schedule-2026-27), [Celtics](/stories/celtics-uniform-schedule-2026-27), [76ers](/stories/76ers-uniform-schedule-2026-27), [Lakers](/stories/lakers-uniform-schedule-2026-27), [Thunder](/stories/oklahoma-city-thunder-uniform-schedule-2026-27), [Timberwolves](/stories/timberwolves-uniform-schedule-2026-27), [Nuggets](/stories/nuggets-uniform-schedule-2026-27) and [Warriors](/stories/warriors-uniform-schedule-2026-27).
 
 ## What Is The Small Gold Tab Above The Snowflake?
 
@@ -120,4 +129,4 @@ Yes. The Knicks showed the snowflake patch on their white jerseys on Christmas m
 
 The full Christmas uniforms ended after 2016, when the league's jerseys moved from adidas to Nike.
 
-*Sources: the Boston Celtics, Minnesota Timberwolves, Golden State Warriors, San Antonio Spurs, New York Knicks and Topps on X; Sotheby's; NBC Sports; Yahoo Sports; and the NBA's uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA or its teams.*
+*Sources: ESPN game photos; the Boston Celtics, Minnesota Timberwolves, Golden State Warriors, San Antonio Spurs, New York Knicks and Topps on X; Sotheby's; NBC Sports; Yahoo Sports; and the NBA's uniform schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NBA or its teams.*
