@@ -14,7 +14,7 @@ league: nba
 teams: ["philadelphia-76ers", "los-angeles-lakers"]
 ---
 
-**LeBron James's jersey against the Lakers on Christmas is the 76ers' royal blue No. 23. Philadelphia is scheduled to wear its royal blue Icon jersey, with the Lakers in white.** He is in the starting lineup, per ESPN's box score, after missing Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
+**LeBron James's jersey against the Lakers on Christmas is the 76ers' royal blue No. 23. Philadelphia is wearing its royal blue Icon jersey and the Lakers are in white, as ESPN's game video shows.** He is in the starting lineup, per ESPN's box score, after missing Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2104626229345431904"></a></blockquote>
@@ -23,9 +23,9 @@ teams: ["philadelphia-76ers", "los-angeles-lakers"]
 
 ## Quick Answers
 
-- **What color are the 76ers wearing?** Royal blue is scheduled, with PHILA across the chest.
+- **What color are the 76ers wearing?** Royal blue, with PHILA across the chest.
 - **What number is LeBron?** 23.
-- **What are the Lakers wearing?** White is scheduled.
+- **What are the Lakers wearing?** White.
 - **Is LeBron playing?** Yes. He started. Joel Embiid and Luka Doncic are both out.
 - **Is there a Christmas patch?** Yes. Teams that play on Christmas wear a snowflake on the back, above the name.
 - **Has he faced the Lakers on Christmas before?** Yes, three times. His teams won all three.

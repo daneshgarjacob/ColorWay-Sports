@@ -20,7 +20,7 @@ teams: ["boston-celtics", "miami-heat"]
 - **Where is it?** On the padding that wraps the arm holding up the basket, behind the baseline. The NBA logo is at about head height.
 - **What is around the logo?** A string of colored Christmas lights, drawn in a ring around the red, white and blue logo.
 - **What else is on the pad?** White snowflakes in different sizes, top to bottom.
-- **Which game shows it?** We saw it in ESPN's video of Heat at Celtics in Boston, where the pad is Celtics green.
+- **Which games show it?** We saw it in ESPN's video of Heat at Celtics in Boston, where the pad is Celtics green, and of 76ers at Lakers in Los Angeles, where the pad is Lakers gold.
 - **Is it there all season?** No. On a normal night the pad has the plain NBA logo.
 
 ## Where To Look On Your TV
@@ -41,7 +41,7 @@ It is a small thing and it works. The lights around the logo are the best part, 
 
 ## What We Have Checked
 
-We have seen the Christmas pad in the Heat at Celtics game. We will add the other four arenas as we see them: New York, Los Angeles, Minneapolis and San Francisco.
+We have seen the Christmas pad in two games so far. In Boston it was on a green pad for Heat at Celtics. In Los Angeles it was on a gold pad for 76ers at Lakers, with the same ring of lights around the logo and snowflakes down the pad. The pad takes the home team's color, and the Christmas art is the same. We will add New York, Minneapolis and San Francisco as we see them.
 
 ## The Five Christmas Games
 
@@ -55,4 +55,4 @@ We have seen the Christmas pad in the Heat at Celtics game. We will add the othe
 
 More on Christmas Day: [why the Celtics are wearing green at home](/stories/why-are-the-celtics-wearing-green-at-home-on-christmas), [why the Lakers wear white on Christmas](/stories/why-do-the-lakers-wear-white-on-christmas) and [what jersey LeBron James is wearing against the Lakers](/stories/what-jersey-is-lebron-james-wearing-against-the-lakers-on-christmas).
 
-*Sources: ESPN game video, Heat at Celtics, December 25, 2026; NBA uniform schedule.*
+*Sources: ESPN game video, Heat at Celtics and 76ers at Lakers, December 25, 2026; NBA uniform schedule.*
