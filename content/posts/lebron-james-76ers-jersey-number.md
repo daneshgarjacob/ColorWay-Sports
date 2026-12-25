@@ -34,6 +34,8 @@ On September 28, 2026, NBA Media Day, LeBron wore the Sixers jersey for the firs
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2104626229345431904"></a></blockquote>
 </div>
 
+On Christmas Day the 76ers play the Lakers: [what jersey LeBron is wearing against the Lakers](/stories/what-jersey-is-lebron-james-wearing-against-the-lakers-on-christmas).
+
 ## Why LeBron Can't Wear No. 6 in Philadelphia
 
 Here is the wrinkle that made this simple. LeBron has worn only two numbers in his entire NBA career: **23 and 6**. The 6 is off the table now for everyone, because the NBA **retired No. 6 league-wide in honor of Bill Russell** in 2022. On top of that, the 76ers have their own **No. 6 retired for Julius Erving**, the franchise icon known as Dr. J. So even setting the league-wide honor aside, 6 was never going to hang in Philadelphia. With his only two career numbers narrowed to one, 23 was the natural and only choice.
@@ -89,6 +91,6 @@ No. The 76ers have not retired No. 23, which is why LeBron was able to take his 
 ## More NBA Coverage
 
 - [2026 NBA Free Agency Tracker: Every New Signing in Their New Jersey](/stories/nba-free-agency-tracker-2026) — every offseason move, logged in the new uniform
-- [Philadelphia 76ers 2026 Christmas Jersey, Reviewed](/stories/sixers-christmas-jersey-2026) — the design LeBron will wear on Christmas Day, graded
+- [Philadelphia 76ers 2026 Christmas Jersey, Reviewed](/stories/sixers-christmas-jersey-2026) — the leaked black design, graded. The 76ers are scheduled for royal blue on Christmas Day
 
 *ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Philadelphia 76ers or the National Basketball Association.*

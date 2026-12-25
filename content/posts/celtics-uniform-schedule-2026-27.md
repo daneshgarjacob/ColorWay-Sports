@@ -66,6 +66,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 
 ## More Celtics Coverage
 
+- [Why Are The Celtics Wearing Green At Home On Christmas?](/stories/why-are-the-celtics-wearing-green-at-home-on-christmas)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the Celtics are one of the eight oldest franchises, founded in 1946 as an original BAA team
 - [NBA Playoffs Logo on the Stanchion: Lakers-Rockets Series Tracker](/stories/nba-playoffs-stanchion-logo-2026)
 - [2026 NBA Playoffs and NBA Finals Crowd Giveaways: Every T-Shirt, Towel, and Rally Giveaway Graded](/stories/nba-playoffs-crowd-giveaway-tracker-2026)

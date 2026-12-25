@@ -66,6 +66,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 
 ## More 76ers Coverage
 
+- [What Jersey Is LeBron James Wearing Against The Lakers On Christmas?](/stories/what-jersey-is-lebron-james-wearing-against-the-lakers-on-christmas)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the 76ers are one of the eight oldest franchises, founded in 1946 as the Syracuse Nationals
 - [2026 NBA Playoffs Round 2 Jersey Tracker: Every Matchup Graded](/stories/nba-playoffs-2026-round-2-jersey-tracker)
 - [NBA Playoffs Logo on the Stanchion: Lakers-Rockets Series Tracker](/stories/nba-playoffs-stanchion-logo-2026)

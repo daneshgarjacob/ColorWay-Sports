@@ -1,6 +1,6 @@
 ---
 title: "The NBA's Snowflake Patch Is Back On Christmas Day Jerseys"
-at: "2026-12-25T11:30:00-08:00"
+at: "2026-12-25T10:30:00-08:00"
 tag: "NBA"
 league: "nba"
 source: "New York Knicks"
