@@ -58,6 +58,13 @@ Bears and Packers each get a Rivalries game against the other this season, in di
 
 **Bills, confirmed:** the **red helmet** with the white jersey, white pants and red socks. Buffalo announced the helmet, jersey and pants on August 25 and posted the full combination on December 22, captioned ["Christmas fits."](https://x.com/BuffaloBills/status/2135418941203771836) It is the second of two red-helmet games in eight days: on December 15 the Bills also moved their Week 15 home game against the Bears to the red helmet, with the blue jersey and white pants, in place of Nickel City. The red alternate jersey is a separate piece, saved for the Week 18 home finale against the Jets.
 
+**Update, December 25:** the Bills posted their locker room in Denver on Friday morning, with the red helmet hanging in each stall and the white jersey laid out on top. A close-up of Josh Allen's jersey shows the candy cane patch on the chest, on the opposite side from his captain's patch.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2136528659511169034"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Bills' locker room in Denver on Christmas Day, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2092243238748852239"></a></blockquote>
 </div>

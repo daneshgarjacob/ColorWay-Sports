@@ -49,7 +49,14 @@ He has worn only two numbers in the NBA, 23 and 6. The league retired No. 6 for 
 
 ## What Is On The Back?
 
-Above his name there should be a snowflake with the NBA logo inside it. That is the league's Christmas Day patch. The Knicks and Celtics both showed the 2026 version on Friday. Here is [what the snowflake patch is](/stories/what-is-the-snowflake-patch-on-the-back-of-nba-jerseys-christmas).
+Above his name there is a snowflake with the NBA logo inside it. That is the league's Christmas Day patch. The NBA posted a video of his royal blue jersey on Friday morning, captioned "LeBron's jersey for his 21st NBA Xmas game!", and it shows the white snowflake on the back, between the collar and the lettering.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NBA/status/2136537592891908174"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">LeBron James's 76ers jersey for Christmas Day, with the snowflake patch, via <a href="https://x.com/NBA" target="_blank" rel="noopener">@NBA</a></p>
+
+ The Knicks and Celtics both showed the 2026 version on Friday. Here is [what the snowflake patch is](/stories/what-is-the-snowflake-patch-on-the-back-of-nba-jerseys-christmas).
 
 ## Why Are The Lakers In White?
 
