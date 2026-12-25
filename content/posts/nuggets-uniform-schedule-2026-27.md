@@ -77,6 +77,7 @@ Denver wears it seven times, all at Ball Arena: December 27 vs Indiana, January 
 
 ## More Nuggets Coverage
 
+- [Why Are The Nuggets Wearing Royal Blue On Christmas Against The Warriors?](/stories/why-are-the-nuggets-wearing-royal-blue-on-christmas-against-the-warriors)
 - [NBA Classic Edition Jerseys 2026-27 Ranked: All 4 ABA Throwbacks and Their New Courts, Graded](/stories/nba-classic-edition-jerseys-courts-2026-27)
 - [Denver Nuggets New Court for 2026-27: Every Change From Last Season's Floor, Graded C](/stories/nuggets-court-2026-27)
 - [2026 NBA Playoffs and NBA Finals Crowd Giveaways: Every T-Shirt, Towel, and Rally Giveaway Graded](/stories/nba-playoffs-crowd-giveaway-tracker-2026)

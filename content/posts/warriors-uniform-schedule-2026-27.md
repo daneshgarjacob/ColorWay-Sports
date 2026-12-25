@@ -68,6 +68,7 @@ The big number is how many games each jersey is scheduled for this season; the l
 
 ## More Warriors Coverage
 
+- [Why Are The Nuggets Wearing Royal Blue On Christmas Against The Warriors?](/stories/why-are-the-nuggets-wearing-royal-blue-on-christmas-against-the-warriors)
 - [Warriors Specter Edition Jersey: What The Black And Blue Uniform Looks Like And Every Game They Wear It](/stories/warriors-specter-edition-jersey-2026-27)
 - [Why Did Only 8 NBA Teams Get Specter Edition Jerseys?](/stories/why-only-8-nba-teams-got-specter-edition-jerseys): the Warriors are one of the eight oldest franchises, founded in 1946 as the Philadelphia Warriors
 - [NBA Play-In 2026 Night 2 Uniform Review: Magic vs Sixers and Warriors vs Clippers Jerseys Graded](/stories/nba-play-in-2026-night-2-jersey-review)
