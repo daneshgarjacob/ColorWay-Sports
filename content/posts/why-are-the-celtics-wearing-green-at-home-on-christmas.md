@@ -14,7 +14,7 @@ league: nba
 teams: ["boston-celtics", "miami-heat"]
 ---
 
-**The Celtics are wearing green at home on Christmas because NBA home teams pick their own jersey, and Boston's pick for this game is its kelly green Icon jersey. White at home has not been a rule since 2017.** The team has not given a reason for choosing green. It showed the jersey on Friday, with the Christmas patch on the back. The Celtics host the Heat on December 25 at 2:30 p.m. ET on ABC and ESPN.
+**The Celtics are wearing green at home on Christmas because NBA home teams pick their own jersey, and Boston's pick for this game is its kelly green Icon jersey. White at home has not been a rule since 2017.** The team has not given a reason for choosing green. It showed the jersey on Friday, with the Christmas patch on the back. **Final: Celtics 131, Heat 85**, on December 25 in Boston.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/celtics/status/2136529127046078711"></a></blockquote>
@@ -24,10 +24,11 @@ teams: ["boston-celtics", "miami-heat"]
 ## Quick Answers
 
 - **What are the Celtics wearing?** The kelly green Icon Edition jersey.
-- **What are the Heat wearing?** The black Icon Edition jersey is scheduled.
+- **What are the Heat wearing?** The black Icon Edition jersey. They wore it, as ESPN's game video shows.
+- **Who won?** The Celtics, 131-85.
 - **Is it a special Christmas jersey?** No. It is the regular green one with a snowflake patch.
 - **How often do they wear green at home?** Eight times this season.
-- **What is their record in green?** 5-2 this season, and 2-0 at home.
+- **What is their record in green?** 6-2 this season after the Christmas win, and 3-0 at home.
 
 ## Home Teams Do Not Have To Wear White
 
@@ -37,12 +38,12 @@ Teams like to use home games to show off more than one jersey, because that is w
 
 ## How Often Do The Celtics Wear Green In Boston?
 
-Less than you might think. White is still the most common home jersey. This is the home schedule by jersey, with records from our own log through December 23.
+Less than you might think. White is still the most common home jersey. This is the home schedule by jersey, with records from our own log through December 23, plus the Christmas win in green.
 
 | Jersey | Home Games | Home Record So Far |
 |---|---|---|
 | White (Association) | 15 | 5-1 |
-| **Kelly green (Icon)** | **8** | **2-0** |
+| **Kelly green (Icon)** | **8** | **3-0** |
 | Black (Statement) | 8 | 2-1 |
 | Green City Edition | 6 | Debuts January 20 |
 | Specter Edition | 3 | 3-0 |
