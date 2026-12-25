@@ -3,7 +3,7 @@ title: "Oregon Uniform Schedule 2026: Every Combination and When the Ducks Wear 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-25"
 excerpt: "What Oregon wears every game in 2026, starting with the confirmed yellow-green-yellow opener against Boise State. The most unpredictable closet in college football, tracked week by week."
 gradient: "linear-gradient(135deg, #154733 0%, #0a2c1f 55%, #FEE123 130%)"
 cardStyle: words
@@ -12,6 +12,13 @@ league: "college"
 teams: ["oregon-ducks", "big-ten"]
 resurfaceOnUpdate: true
 ---
+
+**Update, December 25:** Oregon showed its Alamo Bowl uniform for Tuesday's game against Houston: **black helmet, black jersey with silver numbers outlined in green, and black pants**, with the Valero Alamo Bowl patch on the chest, from the team's December 24 video. Kickoff is 9 p.m. ET on ESPN in San Antonio. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/oregonfootball/status/2136190180394774537"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Oregon's Alamo Bowl uniform, December 24, via <a href="https://x.com/oregonfootball" target="_blank" rel="noopener">@oregonfootball</a></p>
 
 **Update, November 28:** Oregon wore its posted Game 12 look against Washington, a **chrome helmet with apple green wings, apple green jersey with yellow numbers and apple green pants**, with a **plain silver facemask: no gold chain facemask appeared in the game**, from Oregon's own in-game photos. Washington won **33-27 in two overtimes**, wearing a gold helmet, white jersey and white pants. The loss kept Oregon out of the Big Ten Championship Game. Oregon's bowl game is the **Alamo Bowl** against **Houston** on Tuesday, December 29, 9 p.m. ET on ESPN, at the Alamodome in San Antonio. Oregon is the home team in ESPN's listing: **a color jersey, green or black (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

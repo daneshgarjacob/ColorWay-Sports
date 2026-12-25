@@ -3,7 +3,7 @@ title: "North Carolina Uniform Schedule 2026: Every Jersey, Starting With Dublin
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-25"
 excerpt: "What North Carolina wears every game in 2026, starting with the Dublin opener against TCU, plus the 1980 throwbacks for Notre Dame and the Kenan 100 season."
 gradient: "linear-gradient(135deg, #4B9CD3 0%, #13294B 60%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 North Carolina opens the 2026 season in Dublin, and it is the first game of the entire college football season. This is the full North Carolina 2026 uniform schedule: the opener combination, the Carolina blue and white sets, the 100th season of Kenan Stadium, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 25:** North Carolina showed its Duke's Mayo Bowl uniform for Saturday's game against Illinois: **Carolina blue helmet, Carolina blue jersey and Carolina blue pants**, with the bowl's mayonnaise jar patch on the chest above the ACC logo, from the team's December 24 post. Kickoff is 3:30 p.m. ET on ABC in Charlotte. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UNCFootball/status/2136205877585629270"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">North Carolina's Duke's Mayo Bowl uniform, December 24, via <a href="https://x.com/UNCFootball" target="_blank" rel="noopener">@UNCFootball</a></p>
 
 **Update, November 28:** North Carolina wore **Carolina blue head to toe**, helmet, jersey and pants, against NC State on Senior Day, confirmed from ESPN's game highlights, and won **35-6**. NC State wore a red helmet, white jersey and red pants. The regular season is complete, and North Carolina finishes 6-6. North Carolina's bowl game is the **Duke's Mayo Bowl** against **Illinois** on Saturday, December 26, 3:30 p.m. ET on ABC, at Bank of America Stadium in Charlotte, N.C. North Carolina is the home team in ESPN's listing: **Carolina blue jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
