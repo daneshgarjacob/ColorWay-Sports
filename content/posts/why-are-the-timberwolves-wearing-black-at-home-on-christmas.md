@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: NBA
 date: "2026-12-25"
 updatedDate: "2026-12-25"
-excerpt: "Why are the Timberwolves wearing black at home on Christmas? Black is the jersey Minnesota wears most at Target Center this season, and NBA home teams no longer have to wear white. What the pine tree jersey is, the record in it, and what the Thunder are wearing."
+excerpt: "Why are the Timberwolves wearing black at home on Christmas? Black is the jersey Minnesota wears most at Target Center this season, and NBA home teams no longer have to wear white. What the pine tree jersey is, the record in it, and the result: Thunder 114, Timberwolves 107."
 gradient: "linear-gradient(135deg, #0b0b12 0%, #0C2340 55%, #78BE20 130%)"
 coverImage: "/images/posts/official-wolves-rebrand-2026/HKPA3yjXoAAUC1R-1.jpg"
 coverImagePosition: "center 35%"
@@ -20,7 +20,9 @@ league: nba
 teams: ["minnesota-timberwolves", "oklahoma-city-thunder"]
 ---
 
-**The Timberwolves are scheduled to wear black at home on Christmas because black is their main home jersey this season. It is on the schedule for 17 of their 41 home games, more than any other jersey, and NBA home teams do not have to wear white.** The team has not given a reason for this game. The Wolves host the Thunder on Friday, December 25, at 8:00 p.m. ET on ABC and ESPN.
+**Final: Thunder 114, Timberwolves 107.** Minnesota wore black and Oklahoma City wore blue, as ESPN's game video shows.
+
+**The Timberwolves wore black at home on Christmas because black is their main home jersey this season. It is on the schedule for 17 of their 41 home games, more than any other jersey, and NBA home teams do not have to wear white.** The team has not given a reason for this game. The Wolves hosted the Thunder on Friday, December 25.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Timberwolves/status/2136492619291070469"></a></blockquote>
@@ -29,10 +31,10 @@ teams: ["minnesota-timberwolves", "oklahoma-city-thunder"]
 
 ## Quick Answers
 
-- **What are the Timberwolves wearing?** The black Statement Edition jersey is scheduled.
-- **What are the Thunder wearing?** The blue Icon Edition jersey is scheduled.
+- **What did the Timberwolves wear?** The black Statement Edition jersey.
+- **What did the Thunder wear?** The blue Icon Edition jersey.
 - **Is black new this year?** Yes. It is part of the uniform set that came out in June.
-- **What is their record in black?** 5-2 this season, all at home.
+- **What is their record in black?** 5-3 this season, all at home, after the Christmas loss.
 - **Have the Wolves hosted on Christmas before?** No. This is the first time.
 
 ## Home Teams Do Not Have To Wear White
@@ -43,11 +45,11 @@ Selling jerseys is a big part of why teams wear color at home. An NBA team execu
 
 ## Black Is Minnesota's Home Jersey
 
-Here is every Timberwolves home game this season by jersey, from the NBA's schedule. The records are from our own log, through December 23.
+Here is every Timberwolves home game this season by jersey, from the NBA's schedule. The records are from our own log, through December 25.
 
 | Jersey | Home Games | Home Record So Far |
 |---|---|---|
-| **Black (Statement)** | **17** | **5-2** |
+| **Black (Statement)** | **17** | **5-3** |
 | Blue (Icon) | 11 | 5-1 |
 | White (Association) | 9 | 0-4 |
 | White City Edition | 4 | Debuts January 20 |
@@ -69,7 +71,7 @@ The Timberwolves have [never hosted a Christmas Day game](https://www.nba.com/ne
 
 ## What Are The Thunder Wearing?
 
-**Blue.** It is Oklahoma City's Icon jersey, the one it wears most. The Thunder are 8-5 in it this season, and 3-5 on the road.
+**Blue.** It is Oklahoma City's Icon jersey, the one it wears most. The Thunder are 9-5 in it this season, and 4-5 on the road, after winning 114-107 on Christmas.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/thunder-icon.jpg" alt="Oklahoma City Thunder blue Icon Edition jersey, scheduled for Christmas Day 2026 at Minnesota" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Thunder · Blue</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nba-daily-tracker/timberwolves-statement.jpg" alt="Minnesota Timberwolves black Statement Edition jersey, scheduled for Christmas Day 2026 against Oklahoma City" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Timberwolves · Black</figcaption></figure></div>
 
@@ -81,7 +83,7 @@ Every game is on the [Timberwolves uniform schedule](/stories/timberwolves-unifo
 
 ## Our Take
 
-Good pick. The tree jersey is the best thing this team wears, and the first Christmas game in Minnesota should look like Minnesota. A white snowflake on black will be easy to see too.
+Good pick. The tree jersey is the best thing this team wears, and the first Christmas game in Minnesota should look like Minnesota. The white snowflake on black was easy to see too.
 
 ## Frequently Asked Questions
 
@@ -91,7 +93,7 @@ Black is their most common home jersey this season, with 17 home games. NBA home
 
 **What are the Timberwolves wearing on Christmas?**
 
-The black Statement Edition jersey with the pine tree trim is scheduled, against the Thunder in blue.
+The black Statement Edition jersey with the pine tree trim, against the Thunder in blue. The Thunder won 114-107.
 
 **Do the Timberwolves ever wear white at home?**
 
@@ -103,6 +105,6 @@ Not before 2026. The Thunder game is their first Christmas Day home game.
 
 **What time is Thunder vs. Timberwolves on Christmas?**
 
-Friday, December 25, at 8:00 p.m. ET on ABC and ESPN. That is 7:00 p.m. in Minneapolis.
+They played Friday, December 25, at 8:00 p.m. ET and lost 114-107 to the Thunder.
 
 *Sources: the NBA's 2026-27 uniform schedule and Christmas Day preview, the NBA's 2017 uniform announcement, ESPN's scores, schedule and story on the new uniforms, the Minnesota Timberwolves on X, and our own jersey log. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Minnesota Timberwolves, the Oklahoma City Thunder or the NBA.*
