@@ -3,7 +3,7 @@ title: "What Did The Steelers Wear On Black Friday 2026? The All-Black Color Rus
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-27"
-updatedDate: "2026-11-27"
+updatedDate: "2026-12-25"
 excerpt: "The Steelers wore the all-black Color Rush on Black Friday 2026: black helmet, black jersey with gold numbers and gold sleeve stripes, black pants, in front of end zones painted black. The Broncos wore the navy helmet, Summit White jersey and orange pants. Pittsburgh won 27-5. From our own log: the Steelers are 5-0 at home and 6-1 in a black jersey, and all three Denver losses came in Summit White."
 gradient: "linear-gradient(135deg, #FFB612 0%, #101820 55%, #FB4F14 130%)"
 cardStyle: words
@@ -92,7 +92,7 @@ We record the helmet, jersey and pants every NFL team actually wears in every ga
 | Black helmet, black Color Rush jersey, black pants | **1-0** |
 | Black helmet, white jersey, black pants | **1-0** |
 
-**Denver is 3-3 in Summit White and 5-0 in everything else.** All three Broncos losses came in the white jersey: at San Francisco in Week 4, at Kansas City in the all-white opener, and on Friday at Pittsburgh. In Sunset Orange, Midnight Navy and the Orange Crush throwback, Denver has not lost.
+**Denver is 3-3 in Summit White and 5-0 in everything else.** All three Broncos losses came in the white jersey: at San Francisco in Week 4, at Kansas City in the all-white opener, and on Friday at Pittsburgh. Through Black Friday, Denver had not lost in Sunset Orange, Midnight Navy or the Orange Crush throwback. The first loss in one of those came on Christmas Day, 24-20 to the Bills in Midnight Navy.
 
 | Broncos look | Record |
 |---|---|

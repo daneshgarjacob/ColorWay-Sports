@@ -3,7 +3,7 @@ title: "NFL Week 15 Uniforms 2026: What Every Team Is Wearing, Including The 49e
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-11"
-updatedDate: "2026-12-21"
+updatedDate: "2026-12-25"
 excerpt: "NFL Week 15 uniforms (Dec. 17-21): the 49ers wear the white 1994 throwback at the Chargers on Thursday night, the Eagles go all black against the Seahawks on Saturday, the Bills switch from Nickel City to the red helmet with blue jerseys and white pants against the Bears, and the Vikings debut their purple Rivalries uniform against the Lions on Sunday night, plus the Commanders' black Hail Raiser, the Buccaneers in all pewter, the Cowboys in navy at the Rams and every other game."
 gradient: "linear-gradient(135deg, #4F2683 0%, #0C1526 55%, #AA0000 130%)"
 coverImage: "/images/posts/nfl-week-15-uniforms-2026/vikings-rivalries-reveal.jpg"
@@ -95,7 +95,7 @@ Black on black against navy, white and action green in a December Saturday game 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Christmas is coming early to Highmark Stadium," the Bears game graphic, December 15, via <a href="https://x.com/BuffaloBills" target="_blank" rel="noopener">@BuffaloBills</a></p>
 
-**Saturday, 8:20 p.m. ET, CBS. Final: Bills 34, Bears 28.** Buffalo's look is **confirmed**: the **red helmet**, worn from 1984 until the 2011 rebrand and brought back last season for the Week 18 finale against the Jets, with the **royal blue home jersey and white pants**. It is the first of two red-helmet games in eight days; the second is Christmas Day at Denver, with the white jersey and white pants. Nickel City now has one game this season, the Week 3 debut against the Chargers. The Bills wore the red helmet, royal blue jersey and white pants on Saturday, as ESPN's game photos show.
+**Saturday, 8:20 p.m. ET, CBS. Final: Bills 34, Bears 28.** Buffalo's look is **confirmed**: the **red helmet**, worn from 1984 until the 2011 rebrand and brought back last season for the Week 18 finale against the Jets, with the **royal blue home jersey and white pants**. It was the first of two red-helmet games in a row; the second was Christmas Day at Denver, a 24-20 win with the white jersey and white pants. Nickel City now has one game this season, the Week 3 debut against the Chargers. The Bills wore the red helmet, royal blue jersey and white pants on Saturday, as ESPN's game photos show.
 
 Chicago is **confirmed** in the **navy helmet and white jersey**. The Bears' gameday graphic on Saturday morning, December 19, shows three players in the navy helmet with the orange C and the white road jersey; it does not show the pants. Chicago wore the navy helmet and white jersey with **navy pants** on Saturday, as ESPN's game photos show. Chicago's one navy road date this season was Week 14 at Miami, where the Dolphins wore their white throwback at home.
 

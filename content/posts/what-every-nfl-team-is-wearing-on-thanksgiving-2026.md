@@ -3,7 +3,7 @@ title: "What Every NFL Team Is Wearing On Thanksgiving 2026: All Six Uniforms Fo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-21"
-updatedDate: "2026-11-27"
+updatedDate: "2026-12-25"
 excerpt: "What every NFL team is wearing on Thanksgiving 2026, in plain colors: the Cowboys in their 1960s Classic throwback (white helmet, navy jersey, white pants) against the Eagles in white, the Lions in Honolulu blue against the Bears in white, and the Bills in royal blue over royal blue pants, confirmed, against the Chiefs in white. Which looks the teams have put on their own schedules, which are our projections, kickoff times and TV."
 gradient: "linear-gradient(135deg, #013369 0%, #0C1526 55%, #B0B7BC 130%)"
 cardStyle: words
@@ -101,7 +101,7 @@ The full game page, with the Cowboys' Thanksgiving history and our grade: [What 
 
 ### What The Bills Wore (Worn)
 
-**White helmet with the red charging buffalo, royal blue jersey, royal blue pants, white socks.** Buffalo published the jersey for every 2026 home game before the season, and Thanksgiving night is the royal blue primary. On November 24 the Bills posted the full combination as "Thanksgiving Threads," labeled "Blue Blue White." It was the first Thanksgiving game at the new Highmark Stadium, and Buffalo wore exactly what it posted. Buffalo's red helmet is saved for Christmas Day at Denver. Every date is in our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
+**White helmet with the red charging buffalo, royal blue jersey, royal blue pants, white socks.** Buffalo published the jersey for every 2026 home game before the season, and Thanksgiving night is the royal blue primary. On November 24 the Bills posted the full combination as "Thanksgiving Threads," labeled "Blue Blue White." It was the first Thanksgiving game at the new Highmark Stadium, and Buffalo wore exactly what it posted. Buffalo saved its red helmet for December, against the Bears and on Christmas Day at Denver. Every date is in our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
 
 <div style="display: flex; justify-content: center; margin: 2em 0;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BuffaloBills/status/2125279230502265049"></a></blockquote>

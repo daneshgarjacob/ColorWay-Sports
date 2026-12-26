@@ -3,7 +3,7 @@ title: "Why Can NFL Teams Wear Alternate Helmets Now? The One-Helmet Rule, Expla
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-16"
-updatedDate: "2026-12-16"
+updatedDate: "2026-12-25"
 excerpt: "Why do NFL teams have more than one helmet now? From 2013 through 2021 the league allowed one helmet shell per team, for player safety. In 2021 it approved a second helmet starting in 2022, a third starting in 2024 and 2025, and in 2025 it let teams wear an alternate helmet with their regular uniform. How the rule works, with the Bills, Jets and Commanders as this season's examples."
 gradient: "linear-gradient(135deg, #5A1414 0%, #0b0b0f 55%, #FFB612 130%)"
 coverImage: "/images/posts/commanders-reveal-2026/mzv4ydujezipigvcu2e9.webp"
@@ -21,7 +21,7 @@ teams: ["buffalo-bills", "new-york-jets", "washington-commanders", "dallas-cowbo
 
 **NFL teams can wear alternate helmets because the league changed its rules: from 2013 through 2021 each team was allowed one helmet shell for the whole season, for player safety, and in 2021 the NFL approved a second helmet starting with the 2022 season.** It has loosened the rule twice since, adding a third helmet and, in 2025, letting teams pair an alternate helmet with their regular uniform.
 
-That is why the Bills will wear red helmets against the Bears on Saturday, why the Commanders' all-black Hail Raiser comes with its own black helmet on Sunday, and why throwbacks like the Cowboys' white-helmet Thanksgiving uniform are back. Here is how the rule worked, why it ended, and what teams are allowed to do now.
+That is why the Bills wore red helmets against the Bears and on Christmas Day at Denver, why the Commanders' all-black Hail Raiser comes with its own black helmet, and why throwbacks like the Cowboys' white-helmet Thanksgiving uniform are back. Here is how the rule worked, why it ended, and what teams are allowed to do now.
 
 ## Quick Answers
 
@@ -65,7 +65,7 @@ At the league meeting in the spring of 2025, owners approved a change that let t
 
 ## What It Looks Like In 2026
 
-- **The Bills have three helmets.** The primary white helmet; The Charge, a royal blue shell with a single red stripe, worn with the gray Nickel City set; and the red helmet Buffalo wore from 1984 until its 2011 rebrand. Against the Bears on Saturday, December 19, the Bills wear the red helmet with their blue home jersey and white pants. The team's schedule lists it as "Red Helmets with primary home uniform." More in [the Bills' red helmet switch](/stories/bills-red-helmets-bears-week-15-2026).
+- **The Bills have three helmets.** The primary white helmet; The Charge, a royal blue shell with a single red stripe, worn with the gray Nickel City set; and the red helmet Buffalo wore from 1984 until its 2011 rebrand. Against the Bears on Saturday, December 19, the Bills wore the red helmet with their blue home jersey and white pants, and on Christmas Day at Denver they wore it with the white jersey and white pants. The team's schedule lists the Bears game as "Red Helmets with primary home uniform." More in [the Bills' red helmet switch](/stories/bills-red-helmets-bears-week-15-2026).
 - **The Jets wore a White Out.** In Week 2 against the Packers on September 20, the Jets debuted a white helmet with a white facemask and wore it with their white jersey and white pants.
 - **The Commanders go back in black.** Washington's all-black Hail Raiser comes with its own black helmet with the Spear W logo. The Commanders posted "Back in black this weekend" for Sunday's home game against the Falcons.
 
@@ -95,7 +95,7 @@ Four times a season, up from three, under the change approved in 2025.
 
 **Why are the Bills wearing red helmets?**
 
-Buffalo is wearing the red helmet with its blue home jersey and white pants against the Bears on December 19, and with its white jersey and white pants on Christmas Day at Denver. The team did not give a reason for switching the Bears game from Nickel City.
+Buffalo wore the red helmet with its blue home jersey and white pants against the Bears on December 19, and with its white jersey and white pants on Christmas Day at Denver, and won both games. The team did not give a reason for switching the Bears game from Nickel City.
 
 **Why couldn't the Cowboys wear their Thanksgiving throwback from 2013 to 2021?**
 

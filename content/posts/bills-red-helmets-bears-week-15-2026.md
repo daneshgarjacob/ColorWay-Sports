@@ -3,7 +3,7 @@ title: "Bills Drop Nickel City For Red Helmets, Blue Jerseys And White Pants Aga
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-15"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-25"
 excerpt: "The Bills changed their Week 15 uniform: against the Bears on Saturday, December 19, Buffalo wears the red helmet with the blue home jersey and white pants instead of the gray Nickel City set it had scheduled. The team posted it on December 15. Here is what changed, the history of the red helmet and the Bills' record by uniform this season."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 coverImage: "/images/posts/bills-red-helmets-bears-week-15-2026/cover.jpg"
@@ -21,7 +21,7 @@ league: nfl
 teams: ["buffalo-bills", "chicago-bears"]
 ---
 
-**Final: Bills 34, Bears 28.** Buffalo wore the red helmet, royal blue jersey and white pants it posted, and Chicago wore the navy helmet, white jersey and navy pants, all confirmed from ESPN's game photos. Josh Allen threw four touchdown passes, two to DJ Moore, and Buffalo came back from 14-0 down in the first quarter, according to ESPN's play by play. The win clinched the AFC East, according to ESPN's game recap, and Buffalo is 12-2.
+**Final: Bills 34, Bears 28.** Buffalo wore the red helmet, royal blue jersey and white pants it posted, and Chicago wore the navy helmet, white jersey and navy pants, all confirmed from ESPN's game photos. Josh Allen threw four touchdown passes, two to DJ Moore, and Buffalo came back from 14-0 down in the first quarter, according to ESPN's play by play. The win clinched the AFC East, according to ESPN's game recap, and it made Buffalo 12-2.
 
 **The Bills changed their Week 15 uniform.** Against the Chicago Bears on **Saturday, December 19, at 8:20 p.m. ET on CBS** at Highmark Stadium, Buffalo wears the **red helmet, the blue home jersey and white pants**. The game had been scheduled for the gray **Nickel City** set since before the season.
 
@@ -50,15 +50,16 @@ When Buffalo published the jersey for every 2026 home game before the season, We
 - Buffalo began play in the AFL in 1960 in white helmets and **changed to a red shell in 1984**, per NFL.com.
 - The Bills **wore the red helmet from 1984 until their 2011 rebrand**, when they went back to white, per NFL.com. That span includes Buffalo's four straight Super Bowl trips, after the 1990 to 1993 seasons.
 - It came back for one game last season: the **Week 18 home finale against the Jets**, the last regular-season game at the old Highmark Stadium, worn with the blue jersey and white pants, the same combination as Saturday.
-- On August 25 the Bills announced the red helmet for this year's **Christmas Day game at Denver**, with the white jersey and white pants. The team has not announced any change to that game.
+- On August 25 the Bills announced the red helmet for this year's **Christmas Day game at Denver**, with the white jersey and white pants. Buffalo wore it and won 24-20.
 
-That makes the Bears game the **first time the Bills wear the red helmet at the new Highmark Stadium**, and the first of two red-helmet games in eight days.
+That makes the Bears game the **first time the Bills wear the red helmet at the new Highmark Stadium**, and the first of two red-helmet games in a row.
 
 ## The Bills' 2026 Record By Uniform
 
-Buffalo is **12-2** this season. By the combination it wore, from our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026):
+Buffalo is **13-2** this season, through Christmas Day. By the combination it wore, from our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026):
 
 - **Red helmet, blue jersey, white pants:** 1-0 (Bears).
+- **Red helmet, white jersey, white pants:** 1-0 (at the Broncos on Christmas Day).
 - **White helmet, white jersey, white pants:** 4-0 (at the Rams, Vikings, Jets and Packers).
 - **White helmet, blue jersey, white pants:** 2-1 (Lions, Patriots, Ravens, all at home).
 - **White helmet, blue jersey, blue pants:** 2-0 (at the Texans, and the Chiefs on Thanksgiving).
@@ -66,7 +67,7 @@ Buffalo is **12-2** this season. By the combination it wore, from our [NFL unifo
 - **Cold Front:** 1-0 (Dolphins).
 - **Nickel City:** 1-0 (Chargers).
 
-The blue jersey over white pants is the same body the Bills have worn at home three times this season. The red helmet was the only new piece on Saturday, and Buffalo is 1-0 in the red helmet this season.
+The blue jersey over white pants is the same body the Bills have worn at home three times this season. The red helmet was the only new piece on Saturday, and Buffalo is now 2-0 in the red helmet this season.
 
 **Jake's Take:** I love the red helmet, blue jersey and white pants look, and I am very happy the Bills made this change. It also shows why we keep adjusting: more teams are changing what they wear after the uniform schedule comes out.
 
@@ -88,13 +89,13 @@ No. Week 15 had been scheduled for the gray Nickel City set, and the Bills chang
 
 Once: Week 3 against the Chargers on September 27, a 24-16 win.
 
-**Are the Bills wearing red helmets on Christmas?**
+**Did the Bills wear red helmets on Christmas?**
 
-Yes, as announced on August 25: the red helmet with the white jersey and white pants at Denver on Christmas Day. The team confirmed it again on December 22, with red socks.
+Yes. They wore the red helmet with the white jersey and white pants at Denver on Christmas Day and won 24-20. The story is in [why are the Bills wearing red helmets](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos).
 
 **When did the Bills wear red helmets?**
 
-From 1984 until their 2011 rebrand, per NFL.com, again in last season's Week 18 home finale against the Jets, and in the 34-28 win over the Bears on December 19, 2026.
+From 1984 until their 2011 rebrand, per NFL.com, again in last season's Week 18 home finale against the Jets, in the 34-28 win over the Bears on December 19, 2026, and in the 24-20 win at Denver on Christmas Day 2026.
 
 **Who won Bears vs. Bills in Week 15?**
 

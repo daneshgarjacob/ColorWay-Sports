@@ -2,7 +2,7 @@
 title: "Every Buffalo Bills Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-22"
+updatedDate: "2026-12-25"
 excerpt: "Buffalo Bills jerseys 2026, ranked: royal blue, white, the red alternate, Cold Front and the new Nickel City gray, graded with every date each one is worn."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 author: "colorway-sports-staff"
@@ -80,7 +80,7 @@ It grades a B+. What keeps it out of the A range is that red is Buffalo's third 
 
 The white road jersey has royal blue numbers outlined in red and blue and red sleeve stripes, worn under the white helmet with blue or white pants depending on the week. It projects to eight of nine road games: at the Rams, Raiders, Vikings, Jets, Patriots, Packers, Broncos and Dolphins. The Bills have not announced the road half week by week, so those follow the standard rule. The one road game in color was the opener at Houston, where the Texans wore white and Buffalo won 36-31 in royal blue.
 
-This is also the jersey behind the Christmas Day look. For Week 16 at Denver on Friday, December 25, Buffalo pairs it with white pants, red socks and the red helmet, the shell the team wore from 1984 to 2010. The team confirmed the full combination on December 22. We graded that combination an A+ in the schedule post, and it is the best way this franchise can dress: a white jersey and white pants with the red shell on top. Week 17 at Miami, against the Dolphins' near-black Dark Water, should also be one of the better pictures of the season.
+This is also the jersey behind the Christmas Day look. For Week 16 at Denver on Friday, December 25, Buffalo paired it with white pants and the red helmet, the shell the team wore from 1984 until its 2011 rebrand, and won 24-20. The team confirmed the full combination on December 22, and its own game photos show it. We graded that combination an A+ in the schedule post, and it is the best way this franchise can dress: a white jersey and white pants with the red shell on top. Week 17 at Miami, against the Dolphins' near-black Dark Water, should also be one of the better pictures of the season.
 
 It grades an A-. The sleeve stripes are clean and the red outline gives the numbers real weight on white. The Christmas combination is an A+, but that is the helmet doing the work, not a new jersey.
 
@@ -105,7 +105,7 @@ It grades an A, the top mark in the closet. Nothing Buffalo has added since, fro
 
 <div style="margin: 1.5em 0; padding: 1.5em 1.8em; background: #eef2f7; border: 1px solid #d6e0ec; border-radius: 14px;">
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Royal Blue Home</strong> · A · four home games plus Week 1 at Houston</p>
-  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. White Road</strong> · A- · eight road games, including the red-helmet Christmas game</p>
+  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. White Road</strong> · A- · eight road games, including the red-helmet Christmas win at Denver</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. Red Alternate</strong> · B+ · Week 18 vs. Jets</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>4. Cold Front</strong> · B- · Week 11 vs. Dolphins</p>
   <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>5. Nickel City</strong> · C+ · Week 3 vs. Chargers</p>
@@ -139,7 +139,7 @@ Yes. Nickel City, a gray jersey and gray pants set worn with the new royal blue 
 
 **When do the Bills wear the red jersey in 2026?**
 
-Once, at home against the New York Jets in Week 18. The NFL has not set the date yet. The red helmet is separate: it comes out with the white jersey on Christmas Day at Denver.
+Once, at home against the New York Jets in Week 18. The NFL has not set the date yet. The red helmet is separate: it came out with the blue jersey against the Bears on December 19 and with the white jersey on Christmas Day at Denver, and the Bills won both games.
 
 **When do the Bills wear the Nickel City and Cold Front uniforms in 2026?**
 

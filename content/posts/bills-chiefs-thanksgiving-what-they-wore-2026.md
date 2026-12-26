@@ -3,7 +3,7 @@ title: "What Did The Bills Wear On Thanksgiving 2026? Blue Over Blue Vs. The Chi
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-25"
 excerpt: "The Bills wore blue over blue on Thanksgiving night 2026: the white helmet, royal blue jersey, royal blue pants and white socks, exactly as their Thanksgiving Threads post showed. The Chiefs wore the red helmet, white jersey and red pants. Tyler Bass won it 13-10 with a 57-yard field goal as time expired. From our own log: Buffalo is 2-0 in blue over blue, and Kansas City is 6-0 in red and 2-3 in white."
 gradient: "linear-gradient(135deg, #00338D 0%, #0C1526 55%, #E31837 130%)"
 cardStyle: words
@@ -130,7 +130,7 @@ Yes. Royal blue pants with the royal blue jersey, not the white pants Buffalo wo
 
 **Did the Bills wear the red helmet on Thanksgiving?**
 
-No. Buffalo's red helmet is set for the Christmas Day game at Denver.
+No. Buffalo wore the red helmet later in the season, against the Bears on December 19 and on Christmas Day at Denver.
 
 **Do the Chiefs have an alternate uniform in 2026?**
 

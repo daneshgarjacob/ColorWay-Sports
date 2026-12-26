@@ -20,7 +20,7 @@ teams: ["green-bay-packers", "chicago-bears", "buffalo-bills", "denver-broncos",
 - **What is the patch?** The NFL shield over two crossed red and white candy canes, with "2026" below.
 - **Where is it on the jersey?** On the player's left chest, above the number, in the Packers' graphic.
 - **Which teams play on Christmas Day?** The Packers, Bears, Bills, Broncos, Rams and Seahawks.
-- **Are all six wearing it?** The Bears had it on their navy jersey in the first Christmas Day game, as ESPN's game photos show, and the Packers showed it on theirs before the game. The Bills, Broncos, Rams and Seahawks play later on Friday, and we expect the same, since the NFL gave it to every Christmas Day team in 2025.
+- **Are all six wearing it?** The Bears had it on their navy jersey in the first Christmas Day game, as ESPN's game photos show, and the Packers showed it on theirs before the game. The Bills and Broncos both had it on the chest in the second game, as each team's own game photos show. The Rams and Seahawks play Friday night, and we expect the same, since the NFL gave it to every Christmas Day team in 2025.
 - **Is it new?** No. This is the third season in a row with a Christmas patch.
 
 ## What The 2026 Patch Looks Like
@@ -54,7 +54,7 @@ All three games are on Friday, December 25. The matchups, times and channels are
 | Game | Time And TV | Road Team | Home Team |
 |---|---|---|---|
 | Packers at Bears | 1:00 p.m. ET, Netflix | Gold helmet, white jersey, white pants | Rivalries: orange helmet, navy jersey, orange pants |
-| Bills at Broncos | 4:30 p.m. ET, Netflix | Red helmet, white jersey, white pants, red socks | White helmet, Midnight Navy jersey |
+| Bills at Broncos | 4:30 p.m. ET, Netflix | Red helmet, white jersey, white pants | White helmet, Midnight Navy jersey, white pants |
 | Rams at Seahawks | 8:15 p.m. ET, FOX | Midnight Mode: near-black helmet, jersey and pants | Rivalries: green chrome helmet, wolf grey jersey and pants |
 
 ### Packers At Bears
@@ -63,7 +63,7 @@ All three games are on Friday, December 25. The matchups, times and channels are
 
 ### Bills At Broncos
 
-Buffalo wears the [red helmet](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos) for the second game in a row. Denver wears its [Midnight Navy alternate](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). The Broncos [confirmed the white helmet](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills) for this game on December 22. See the [Bills schedule](/stories/bills-uniform-schedule-2026) and the [Broncos schedule](/stories/broncos-uniform-schedule-2026).
+**Final: Bills 24, Broncos 20.** Buffalo wore the [red helmet](/stories/why-are-the-bills-wearing-red-helmets-christmas-broncos) for the second game in a row. Denver wore its [Midnight Navy alternate](/stories/why-are-the-broncos-wearing-navy-midnight-navy-christmas-bills). The Broncos [confirmed the white helmet](https://www.denverbroncos.com/news/broncos-to-wear-summit-white-helmets-for-week-16-christmas-day-matchup-vs-bills) for this game on December 22. The candy cane patch was on the chest of both jerseys, as each team's own game photos show. See the [Bills schedule](/stories/bills-uniform-schedule-2026) and the [Broncos schedule](/stories/broncos-uniform-schedule-2026).
 
 ### Rams At Seahawks
 
@@ -87,7 +87,7 @@ It is the league's holiday patch for Christmas Day games. It shows the NFL shiel
 
 **Which NFL teams are wearing the Christmas patch in 2026?**
 
-The Bears wore it in the first game on Christmas Day, the Packers showed it on their jersey before that game, and the Texans and Eagles wore it on Christmas Eve. The Bills, Broncos, Rams and Seahawks play later on Christmas Day, and we expect them to wear it based on what the NFL did in 2025.
+The Bears wore it in the first game on Christmas Day, the Packers showed it on their jersey before that game, the Bills and Broncos both wore it in the second game, and the Texans and Eagles wore it on Christmas Eve. The Rams and Seahawks play on Christmas night, and we expect them to wear it based on what the NFL did in 2025.
 
 **When did NFL teams start wearing a Christmas patch?**
 
@@ -101,4 +101,4 @@ On the player's left chest, above the number, in the Packers' graphic.
 
 Packers at Bears at 1:00 p.m. ET on Netflix, Bills at Broncos at 4:30 p.m. ET on Netflix, and Rams at Seahawks at 8:15 p.m. ET on FOX.
 
-*Sources: the Green Bay Packers (December 22, 2026) and NFL Media (December 10, 2025) on X, NFL.com, the Denver Broncos' December 22 helmet release, and the team posts linked in our Week 16 guide. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or its teams.*
+*Sources: the Green Bay Packers (December 22, 2026) and NFL Media (December 10, 2025) on X, NFL.com, the Denver Broncos' December 22 helmet release, the Bills' and Broncos' Christmas Day game photos on X, and the team posts linked in our Week 16 guide. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or its teams.*
