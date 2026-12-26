@@ -20,7 +20,7 @@ teams: ["boston-celtics", "miami-heat"]
 - **Where is it?** On the padding that wraps the arm holding up the basket, behind the baseline. The NBA logo is at about head height.
 - **What is around the logo?** A string of colored Christmas lights, drawn in a ring around the red, white and blue logo.
 - **What else is on the pad?** White snowflakes in different sizes, top to bottom.
-- **Which games show it?** We saw it in ESPN's video of Heat at Celtics in Boston, where the pad is Celtics green, and of 76ers at Lakers in Los Angeles, where the pad is Lakers gold.
+- **Which games show it?** We saw it in ESPN's video of Heat at Celtics in Boston, where the pad is Celtics green, and of 76ers at Lakers in Los Angeles, where the pad is Lakers gold. In San Francisco, the yellow pad for Nuggets at Warriors had the snowflakes on it.
 - **Is it there all season?** No. On a normal night the pad has the plain NBA logo.
 
 ## Where To Look On Your TV
@@ -41,7 +41,7 @@ It is a small thing and it works. The lights around the logo are the best part, 
 
 ## What We Have Checked
 
-We have seen the Christmas pad in two games so far. In Boston it was on a green pad for Heat at Celtics. In Los Angeles it was on a gold pad for 76ers at Lakers, with the same ring of lights around the logo and snowflakes down the pad. The pad takes the home team's color, and the Christmas art is the same. We will add New York, Minneapolis and San Francisco as we see them.
+We have seen the Christmas pad in three games. In Boston it was on a green pad for Heat at Celtics. In Los Angeles it was on a gold pad for 76ers at Lakers, with the same ring of lights around the logo and snowflakes down the pad. The pad takes the home team's color, and the Christmas art is the same. In San Francisco it was on a yellow pad for Nuggets at Warriors. ESPN's video there shows the snowflakes on the lower part of the pad, and the shot cuts off the logo above it. We did not get a clear look at the pad in New York or Minneapolis.
 
 ## The Five Christmas Games
 
