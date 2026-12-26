@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: NBA
 date: "2026-12-25"
 updatedDate: "2026-12-25"
-excerpt: "What jersey is LeBron James wearing against the Lakers on Christmas? The 76ers are scheduled for royal blue, and his number is 23. The Lakers are scheduled for white. The snowflake patch, his injury status, and what he wore the other three times he faced the Lakers on Christmas."
+excerpt: "What jersey is LeBron James wearing against the Lakers on Christmas? The 76ers wore royal blue, and his number is 23. The Lakers wore white, and the 76ers won 126-104. The snowflake patch and what he wore the other three times he faced the Lakers on Christmas."
 gradient: "linear-gradient(135deg, #006BB6 0%, #0a1a3a 55%, #ED174C 130%)"
 cardStyle: words
 kicker: "Explained"
@@ -14,7 +14,7 @@ league: nba
 teams: ["philadelphia-76ers", "los-angeles-lakers"]
 ---
 
-**LeBron James's jersey against the Lakers on Christmas is the 76ers' royal blue No. 23. Philadelphia is wearing its royal blue Icon jersey and the Lakers are in white, as ESPN's game video shows.** He is in the starting lineup, per ESPN's box score, after missing Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
+**LeBron James's jersey against the Lakers on Christmas was the 76ers' royal blue No. 23. Philadelphia wore its royal blue Icon jersey and the Lakers wore white, as ESPN's game video shows.** **Final: 76ers 126, Lakers 104.** LeBron had 24 points, 12 rebounds and 6 assists, per ESPN's box score, after missing Wednesday's game against the Rockets. The game is Friday, December 25, at 5:00 p.m. ET on ABC and ESPN.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/sixers/status/2104626229345431904"></a></blockquote>
@@ -28,7 +28,8 @@ teams: ["philadelphia-76ers", "los-angeles-lakers"]
 - **What are the Lakers wearing?** White.
 - **Is LeBron playing?** Yes. He started. Joel Embiid and Luka Doncic are both out.
 - **Is there a Christmas patch?** Yes. Teams that play on Christmas wear a snowflake on the back, above the name.
-- **Has he faced the Lakers on Christmas before?** Yes, three times. His teams won all three.
+- **Has he faced the Lakers on Christmas before?** Yes, three times before this. His teams have won all four.
+- **Who won?** The 76ers, 126-104.
 
 ## What The 76ers Are Wearing
 
@@ -64,17 +65,18 @@ White is the Lakers' jersey for Sundays and holidays. They have worn it in 20 of
 
 ## LeBron Against The Lakers On Christmas
 
-**He is 3-0.** He did it with two teams and two numbers.
+**He is 4-0.** He has done it with three teams and two numbers.
 
 | Year | Team | Number | Result | LeBron's Line |
 |---|---|---|---|---|
 | 2009 | Cavaliers | 23 | [Won 102-87](https://www.espn.com/nba/boxscore/_/gameId/291225013) | 26 points, 9 assists |
 | 2010 | Heat | 6 | [Won 96-80](https://www.espn.com/nba/boxscore/_/gameId/301225013) | 27 points, 11 rebounds, 10 assists |
 | 2013 | Heat | 6 | [Won 101-95](https://www.espn.com/nba/boxscore/_/gameId/400489293) | 19 points, 8 rebounds |
+| 2026 | 76ers | 23 | [Won 126-104](https://www.espn.com/nba/boxscore/_/gameId/401909099) | 24 points, 12 rebounds, 6 assists |
 
-All three were in Los Angeles, with the Lakers in white.
+All four were in Los Angeles, with the Lakers in white.
 
-This would be his [21st Christmas game](https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27), according to the NBA. No player has more points (525) or wins (11) on the holiday. It would also be his [first game against the Lakers](https://bleacherreport.com/articles/25548232-lebron-james-talks-1st-game-vs-lakers-exit-names-favorite-christmas-game-historic-career) since he left them.
+This was his [21st Christmas game](https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27), according to the NBA. No player had more points (525) or wins (11) on the holiday coming in, and he added 24 points and another win. It was also his [first game against the Lakers](https://bleacherreport.com/articles/25548232-lebron-james-talks-1st-game-vs-lakers-exit-names-favorite-christmas-game-historic-career) since he left them.
 
 ## When Do They Play Again?
 
@@ -86,7 +88,7 @@ Every game is on the [76ers uniform schedule](/stories/76ers-uniform-schedule-20
 
 **What jersey is LeBron James wearing on Christmas 2026?**
 
-The 76ers are scheduled to wear their royal blue Icon jersey at the Lakers. LeBron's number is 23.
+The 76ers wore their royal blue Icon jersey at the Lakers and won 126-104. LeBron's number is 23.
 
 **Is LeBron James playing on Christmas?**
 
@@ -98,7 +100,7 @@ No. 23. He wore 23 and 6 with the Lakers.
 
 **Are the 76ers wearing a special Christmas jersey?**
 
-No. They are scheduled for a regular jersey. The holiday touch is the snowflake patch on the back.
+No. They wore a regular jersey. The holiday touch was the snowflake patch on the back.
 
 **What time is 76ers vs. Lakers on Christmas?**
 
