@@ -41,7 +41,7 @@ The team unveiled the Winter Warrior in June 2024. From [the Vikings' unveiling]
 
 The uniform is built around winter in Minnesota. The team says the metallic gray "is a nod to ancient Vikings armor, as well as to ice," and the white and the icicle numbers finish the idea. It grew out of the white "Winter Whiteout" uniforms the Vikings wore in 2022, which the team treated as a test of whether fans wanted an all-white look. They did, and the white helmet followed.
 
-NFL home teams usually wear their color jersey, but the home team chooses, so Minnesota can wear white whenever it wants. The Vikings **confirmed** the uniform in a [December 24 video](https://x.com/Vikings/status/2136936082256314506) that asks fans to wear white "while the team wears their Winter Warrior uniforms." The Commanders are scheduled in burgundy on their published season schedule and had not posted their helmet and pants as of Saturday morning.
+NFL home teams usually wear their color jersey, but the home team chooses, so Minnesota can wear white whenever it wants. The Vikings **confirmed** the uniform in a [December 24 video](https://x.com/Vikings/status/2136212822434668679) that asks fans to wear white "while the team wears their Winter Warrior uniforms." The Commanders are scheduled in burgundy on their published season schedule and had not posted their helmet and pants as of Saturday morning.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vikings/status/1798701377209630911"></a></blockquote>
