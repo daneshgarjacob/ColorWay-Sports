@@ -2499,14 +2499,14 @@
   ],
   "16": [
    {
-    "id": "401873142",
+    "id": "401873143",
     "week": 16,
     "date": "2026-12-25",
-    "kickoff": "2026-12-25T21:30Z",
-    "home": "Denver Broncos",
-    "away": "Buffalo Bills",
+    "kickoff": "2026-12-26T01:15Z",
+    "home": "Seattle Seahawks",
+    "away": "Los Angeles Rams",
     "homeScore": 20,
-    "awayScore": 24,
+    "awayScore": 13,
     "final": true
    },
    {
@@ -2521,15 +2521,15 @@
     "final": true
    },
    {
-    "id": "401873143",
+    "id": "401873142",
     "week": 16,
     "date": "2026-12-25",
-    "kickoff": "2026-12-26T01:15Z",
-    "home": "Seattle Seahawks",
-    "away": "Los Angeles Rams",
-    "homeScore": 0,
-    "awayScore": 0,
-    "final": false
+    "kickoff": "2026-12-25T21:30Z",
+    "home": "Denver Broncos",
+    "away": "Buffalo Bills",
+    "homeScore": 20,
+    "awayScore": 24,
+    "final": true
    },
    {
     "id": "401873140",

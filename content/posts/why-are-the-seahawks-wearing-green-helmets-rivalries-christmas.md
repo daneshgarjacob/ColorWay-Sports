@@ -3,7 +3,8 @@ title: "Why Are The Seahawks Wearing Green Helmets? The Iridescent Rivalries Hel
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-excerpt: "Why are the Seahawks wearing green helmets on Christmas? It is Seattle's Rivalries uniform, worn once a season for a home division game: an iridescent green helmet with a chrome finish, wolf grey jerseys and pants, a soundwave pattern for the crowd noise and 12 As One on the back of the helmet. Here is what every detail means and the Seahawks' record in it."
+updatedDate: "2026-12-25"
+excerpt: "Why are the Seahawks wearing green helmets on Christmas? It is Seattle's Rivalries uniform, worn once a season for a home division game: an iridescent green helmet with a chrome finish, wolf grey jerseys and pants, a soundwave pattern for the crowd noise and 12 As One on the back of the helmet. Seattle wore it in a 20-13 win over the Rams. Here is what every detail means and the Seahawks' record in it."
 gradient: "linear-gradient(135deg, #69BE28 0%, #002244 55%, #A5ACAF 130%)"
 cardStyle: words
 kicker: "Close Look"
@@ -13,9 +14,9 @@ league: nfl
 teams: ["seattle-seahawks", "los-angeles-rams"]
 ---
 
-**The Seahawks wear green helmets on Christmas Day because it is their Rivalries uniform, the special set Seattle wears once a season for a home game against a division rival.** The helmet is iridescent green with a metallic chrome finish, so it shifts color as the light hits it, and it goes with wolf grey jerseys and pants. Seattle wears it against the Los Angeles Rams on Friday, December 25, at Lumen Field, at 5:15 p.m. PT (8:15 p.m. ET) on FOX, according to [the Seahawks](https://www.seahawks.com/news/seahawks-to-wear-rivalries-uniforms-against-rams-during-first-head-to-head-rivalries-game-in-week-16).
+**The Seahawks wore green helmets on Christmas Day because it is their Rivalries uniform, the special set Seattle wears once a season for a home game against a division rival.** The helmet is iridescent green with a metallic chrome finish, so it shifts color as the light hits it, and it goes with wolf grey jerseys and pants. **Final: Seahawks 20, Rams 13.** Seattle wore the green helmet, light grey jersey and light grey pants against the Los Angeles Rams on Friday, December 25, as the Seahawks' own game photos show. The game was at Lumen Field, at 5:15 p.m. PT (8:15 p.m. ET) on FOX, according to [the Seahawks](https://www.seahawks.com/news/seahawks-to-wear-rivalries-uniforms-against-rams-during-first-head-to-head-rivalries-game-in-week-16).
 
-## What The Seahawks Are Wearing
+## What The Seahawks Wore
 
 The team revealed the uniform in August 2025. From [the Seahawks' announcement](https://www.seahawks.com/news/2025-seahawks-nike-rivalries-uniform-announcement) and the team's [Rivalries page](https://rivalries.seahawks.com/):
 
@@ -50,9 +51,9 @@ They are soundwaves. The team says the pattern "represents the noise and reverbe
 
 Wolf grey is a Seahawks color with a history. The team wore a wolf grey alternate until it was shelved in 2022 to make room for the throwback uniforms, and the Rivalries set brought the color back, according to the team's Rivalries page.
 
-## Why The Rams Are Wearing Black
+## Why The Rams Wore Black
 
-Christmas night is the first game in which both teams wear their Rivalries uniforms, according to the Seahawks. The Rams wear theirs too: **Midnight Mode**, their all-black set. Both teams announced it on August 14. What Midnight Mode is and what its details mean are in [why are the Rams wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
+Christmas night was the first game in which both teams wore their Rivalries uniforms, according to the Seahawks. The Rams wore theirs too: **Midnight Mode**, their all-black set. Both teams announced it on August 14. What Midnight Mode is and what its details mean are in [why are the Rams wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
@@ -66,9 +67,9 @@ Christmas night is the first game in which both teams wear their Rivalries unifo
 
 ## The Seahawks' Record In The Green Helmet
 
-**1-0.** Seattle wore the Rivalries uniform for the first time on Thursday Night Football against the Rams on December 18, 2025, and won 38-37 in overtime, according to [ESPN's box score](https://www.espn.com/nfl/game/_/gameId/401772949). The Seahawks say the game ended with a two-point conversion, and that both the Seahawks and the Rams won the games they played in their Rivalries uniforms last season.
+**2-0, and 1-0 this season.** Seattle wore the Rivalries uniform for the first time on Thursday Night Football against the Rams on December 18, 2025, and won 38-37 in overtime, according to [ESPN's box score](https://www.espn.com/nfl/game/_/gameId/401772949). The Seahawks say the game ended with a two-point conversion, and that both the Seahawks and the Rams won the games they played in their Rivalries uniforms last season.
 
-Christmas is the uniform's second game and its only date in 2026. Seattle comes in 9-5 and the Rams 8-6, according to ESPN.
+Christmas was the uniform's second game and its only date in 2026, and the Seahawks won 20-13. Seattle is now 10-5 and the Rams are 8-7.
 
 Every Seahawks game and uniform is on our [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026), and the Rams' side is on the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026). All three Christmas games are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026). How the program works is in [what is the NFL Rivalries program](/stories/what-is-the-nfl-rivalries-uniform-program), and how this set stacks up is in [every NFL Rivalries uniform, ranked](/stories/nfl-rivalries-uniforms-2026-ranked), where we have it second of 16.
 
@@ -80,7 +81,7 @@ This is the best helmet the Rivalries program has made. A chrome-green shell sou
 
 **Why are the Seahawks wearing green helmets?**
 
-It is their Rivalries uniform, which Seattle wears once a season at home against a division rival. In 2026 that game is Christmas Day against the Rams.
+It is their Rivalries uniform, which Seattle wears once a season at home against a division rival. In 2026 that game was Christmas Day against the Rams, a 20-13 win.
 
 **What color is the Seahawks Rivalries helmet?**
 
@@ -100,10 +101,10 @@ A soundwave pattern for the crowd noise at Lumen Field, on the shoulders and dow
 
 **Have the Seahawks worn the green helmet before?**
 
-Once, on December 18, 2025, against the Rams on Thursday Night Football. Seattle won 38-37 in overtime.
+Twice, both against the Rams: a 38-37 overtime win on Thursday Night Football on December 18, 2025, and a 20-13 win on Christmas Day 2026.
 
-**What are the Rams wearing on Christmas?**
+**What did the Rams wear on Christmas?**
 
-Their own Rivalries uniform, the all-black Midnight Mode. It is the first game in which both teams wear their Rivalries sets.
+Their own Rivalries uniform, the all-black Midnight Mode. It was the first game in which both teams wore their Rivalries sets.
 
-*Sources: the Seattle Seahawks' Rivalries announcement (2025), the team's Rivalries page and its Christmas Day announcement (August 14, 2026), the Seahawks' and Rams' posts on X, and ESPN's box score and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Seattle Seahawks, the Los Angeles Rams or the NFL.*
+*Sources: the Seattle Seahawks' Rivalries announcement (2025), the team's Rivalries page and its Christmas Day announcement (August 14, 2026), the Seahawks' and Rams' posts on X, including the Christmas night game photos, and ESPN's box score and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Seattle Seahawks, the Los Angeles Rams or the NFL.*

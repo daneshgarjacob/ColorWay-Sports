@@ -2,7 +2,7 @@
 title: "Every Seattle Seahawks Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-25"
 excerpt: "Seahawks jerseys 2026, ranked: all four Seattle uniforms graded, from the white road set up to the royal blue throwback, plus when each one is worn."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a6b 55%, #69BE28 130%)"
 coverImage: "/images/posts/seahawks-jerseys-2026-ranked/cover.jpg"
@@ -22,7 +22,7 @@ teams:
   - seattle-seahawks
 ---
 
-Seattle's closet is a strange one to rank, because the best jersey in it is the oldest one. The modern college navy and white set carries the ordinary weeks, the Rivalries uniform gets Christmas Day, and the royal blue throwback gets two primetime nights. The throwback is the jersey everybody wants the team to wear every week, and the defending Super Bowl LX champions only bring it out twice.
+Seattle's closet is a strange one to rank, because the best jersey in it is the oldest one. The modern college navy and white set carries the ordinary weeks, the Rivalries uniform got Christmas Day, and the royal blue throwback gets two primetime nights. The throwback is the jersey everybody wants the team to wear every week, and the defending Super Bowl LX champions only bring it out twice.
 
 Looking for dates? Here is [the full 2026 Seattle Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026), with every jersey and when it is worn.
 
@@ -69,7 +69,7 @@ The jersey itself is wolf grey numbers with an action green outline on navy, wol
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 </div>
 
-The Rivalries uniform gets one wearing in 2026, and it is the best slot any team has given the program: Week 16 at home against the Rams on Friday, December 25, Christmas Day. The Rams confirmed they are wearing their all-black Midnight Mode Rivalries set for the same game, so it is the first Rivalries-on-Rivalries matchup the program has had. This is the uniform's second season, since Seattle joined with the NFC West wave in 2025.
+The Rivalries uniform got one wearing in 2026, and it was the best slot any team has given the program: Week 16 at home against the Rams on Friday, December 25, Christmas Day, a 20-13 win. The Rams wore their all-black Midnight Mode Rivalries set for the same game, so it was the first Rivalries-on-Rivalries matchup the program has had. Seattle is 2-0 in the uniform. This is the uniform's second season, since Seattle joined with the NFC West wave in 2025.
 
 The helmet is the star. The iridescent green shell with the chrome hawk shifts color as the light moves, and it is the one finish that makes action green look expensive instead of loud. The jersey is built around the 12s: a soundwave pattern radiating from the collar across the shoulders for the noise at Lumen Field, and a 12 worked into the number fill and the back of the neck, all on a wolf grey base with navy trim. We ranked it second in our [NFL Rivalries uniform ranking](/stories/nfl-rivalries-uniforms-2026-ranked) and it keeps its B+ here. What holds it back is the body: strip the shoulders and it is a plain grey jersey, and the helmet can drift toward oil slick under the wrong lights.
 
@@ -94,7 +94,7 @@ It grades an A-, and it is the clearest signal that the current set needs a refr
 
 <div style="margin: 1.5em 0; padding: 1.5em 1.8em; background: #eef2f7; border: 1px solid #d6e0ec; border-radius: 14px;">
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Royal Blue Throwback</strong> · A- · Weeks 7 and 13, both primetime</p>
-  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Rivalries</strong> · B+ · Christmas Day vs. Rams</p>
+  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Rivalries</strong> · B+ · Christmas Day win over the Rams</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. College Navy Home</strong> · B · six home games</p>
   <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>4. White Road</strong> · B- · all eight road games</p>
 </div>
@@ -133,8 +133,8 @@ No. Every 2026 uniform is a returning set, and the Rivalries jersey is in its se
 
 Twice in 2026, both at Lumen Field and both in primetime: Week 7 against the Chiefs on Sunday, October 25 on Sunday Night Football, and Week 13 against the Cowboys on Monday, December 7 on Monday Night Football.
 
-**When do the Seahawks wear the Rivalries uniform?**
+**When did the Seahawks wear the Rivalries uniform?**
 
-Once, on Christmas Day, Friday, December 25, at home against the Los Angeles Rams. The Rams wear their Rivalries uniform in the same game.
+Once in 2026, on Christmas Day, Friday, December 25, at home against the Los Angeles Rams, a 20-13 win. The Rams wore their Rivalries uniform in the same game.
 
 *Uniform dates via the Seattle Seahawks 2026 home game themes announcement. Home navy and road white assignments are our projection, not team confirmations. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Seattle Seahawks or the National Football League.*

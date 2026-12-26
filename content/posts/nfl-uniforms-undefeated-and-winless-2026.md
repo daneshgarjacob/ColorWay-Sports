@@ -118,7 +118,7 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Texans at Eagles (Thursday, final: Texans 17-13):** Texans white (worn), now **4-6**. Eagles Kelly Green (worn), now **0-2**.
 - **Packers at Bears (Friday, final: Bears 21-19):** Packers white (worn), now **2-3**. Bears Rivalries (worn), now **1-0**. Chicago is 7-1 at home.
 - **Bills at Broncos (Friday, final: Bills 24-20):** Bills white with the red helmet and white pants (worn), now **6-1** in the regular white jersey and 1-0 in this combination. Broncos Midnight Navy (worn), now **1-1**. Denver is 6-1 at home.
-- **Rams at Seahawks (Friday):** Rams Midnight Mode (confirmed), **first game of 2026**. Seahawks Rivalries (confirmed), **first game of 2026**.
+- **Rams at Seahawks (Friday, final: Seahawks 20-13):** Rams Midnight Mode (worn), now **0-1**. Seahawks Rivalries (worn), now **1-0**. Seattle is 7-2 at home.
 - **Bengals at Colts (Saturday):** Bengals white with orange pants (confirmed), **4-4** in the jersey and 1-0 in this combination, a 34-17 win over Atlanta in Week 9. Colts Indiana Nights (confirmed), **first game of 2026**.
 - **Commanders at Vikings (Saturday):** Commanders burgundy (confirmed), **4-3**. Vikings Winter Warrior (confirmed), **first game of 2026**.
 - **Buccaneers at Falcons:** Buccaneers white with white pants (confirmed), **3-7** in the jersey and 0-4 in this combination. Falcons red (confirmed), **1-6**.

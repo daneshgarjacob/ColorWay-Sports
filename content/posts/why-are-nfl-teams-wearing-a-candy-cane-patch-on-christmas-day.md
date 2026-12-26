@@ -20,7 +20,7 @@ teams: ["green-bay-packers", "chicago-bears", "buffalo-bills", "denver-broncos",
 - **What is the patch?** The NFL shield over two crossed red and white candy canes, with "2026" below.
 - **Where is it on the jersey?** On the player's left chest, above the number, in the Packers' graphic.
 - **Which teams play on Christmas Day?** The Packers, Bears, Bills, Broncos, Rams and Seahawks.
-- **Are all six wearing it?** The Bears had it on their navy jersey in the first Christmas Day game, as ESPN's game photos show, and the Packers showed it on theirs before the game. The Bills and Broncos both had it on the chest in the second game, as each team's own game photos show. The Rams and Seahawks play Friday night, and we expect the same, since the NFL gave it to every Christmas Day team in 2025.
+- **Are all six wearing it?** The Bears had it on their navy jersey in the first Christmas Day game, as ESPN's game photos show, and the Packers showed it on theirs before the game. The Bills and Broncos both had it on the chest in the second game, as each team's own game photos show. The Rams and Seahawks played the third game on Friday night. The NFL gave the patch to every Christmas Day team in 2025.
 - **Is it new?** No. This is the third season in a row with a Christmas patch.
 
 ## What The 2026 Patch Looks Like
@@ -67,7 +67,7 @@ All three games are on Friday, December 25. The matchups, times and channels are
 
 ### Rams At Seahawks
 
-Both teams wear Rivalries uniforms. The Rams are in [Midnight Mode](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks) and the Seahawks wear wolf grey with [green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas). See the [Rams schedule](/stories/rams-uniform-schedule-2026) and the [Seahawks schedule](/stories/seahawks-uniform-schedule-2026).
+**Final: Seahawks 20, Rams 13.** Both teams wore Rivalries uniforms. The Rams were in [Midnight Mode](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks) and the Seahawks wore wolf grey with [green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas). See the [Rams schedule](/stories/rams-uniform-schedule-2026) and the [Seahawks schedule](/stories/seahawks-uniform-schedule-2026).
 
 Photos of each uniform are in our [NFL Christmas Day uniforms guide](/stories/nfl-christmas-day-uniforms-2026). The rest of the week is in the [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
@@ -87,7 +87,7 @@ It is the league's holiday patch for Christmas Day games. It shows the NFL shiel
 
 **Which NFL teams are wearing the Christmas patch in 2026?**
 
-The Bears wore it in the first game on Christmas Day, the Packers showed it on their jersey before that game, the Bills and Broncos both wore it in the second game, and the Texans and Eagles wore it on Christmas Eve. The Rams and Seahawks play on Christmas night, and we expect them to wear it based on what the NFL did in 2025.
+The Bears wore it in the first game on Christmas Day, the Packers showed it on their jersey before that game, the Bills and Broncos both wore it in the second game, and the Texans and Eagles wore it on Christmas Eve. The Rams and Seahawks played on Christmas night. The NFL gave the patch to every Christmas Day team in 2025.
 
 **When did NFL teams start wearing a Christmas patch?**
 

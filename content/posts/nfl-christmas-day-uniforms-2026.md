@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-05"
 updatedDate: "2026-12-25"
-excerpt: "Every NFL Christmas uniform for 2026: the Bears debuted their navy and burnt orange Rivalries set in a 21-19 win over the Packers, the Bills wore the red helmet with white in a 24-20 win at Denver against Midnight Navy, and the Rams' all-black Midnight Mode meets Seattle's Rivalries uniform at night. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
+excerpt: "Every NFL Christmas uniform for 2026: the Bears debuted their navy and burnt orange Rivalries set in a 21-19 win over the Packers, the Bills wore the red helmet with white in a 24-20 win at Denver against Midnight Navy, and the Seahawks beat the Rams 20-13 at night in green chrome helmets, against the Rams' all-black Midnight Mode. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
 gradient: "linear-gradient(135deg, #0B162A 0%, #1b1b1b 55%, #C83803 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 cardStyle: words
@@ -13,17 +13,17 @@ league: nfl
 teams: ["chicago-bears", "green-bay-packers", "buffalo-bills", "denver-broncos", "los-angeles-rams", "seattle-seahawks", "philadelphia-eagles", "houston-texans"]
 ---
 
-The NFL plays three games on **Friday, December 25, 2026**, and three of the six teams on the field wear a Rivalries uniform. The Bears debuted theirs in a 21-19 win over the Packers, the Bills brought back the red helmet and won 24-20 at Denver against the Broncos' Midnight Navy, and the night game in Seattle puts the Rams' all-black Midnight Mode against the Seahawks' Rivalries set. One night earlier, on Christmas Eve, the Texans beat the Eagles 17-13, with Philadelphia in Kelly Green.
+The NFL played three games on **Friday, December 25, 2026**, and three of the six teams on the field wore a Rivalries uniform. The Bears debuted theirs in a 21-19 win over the Packers, the Bills brought back the red helmet and won 24-20 at Denver against the Broncos' Midnight Navy, and the Seahawks won the night game 20-13 in their Rivalries set, against the Rams' all-black Midnight Mode. One night earlier, on Christmas Eve, the Texans beat the Eagles 17-13, with Philadelphia in Kelly Green.
 
-Every look below comes from the team's own announcement where one exists, and each section says plainly whether a uniform is **confirmed** by the club or **expected** from the standard home-and-road rotation. Game times and networks are from [Sports Illustrated's Christmas schedule](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) and [Netflix](https://www.netflix.com/tudum/articles/nfl-games-on-netflix). The full season, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+Every look below comes from the team's own announcement where one exists, and each section says what was **worn**. All three Christmas Day games and the Christmas Eve game are final. Game times and networks are from [Sports Illustrated's Christmas schedule](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) and [Netflix](https://www.netflix.com/tudum/articles/nfl-games-on-netflix). The full season, week by week, is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
 ## Quick Answers
 
-- **What NFL games are on Christmas Day 2026?** Packers at Bears (final: Bears 21, Packers 19), Bills at Broncos (final: Bills 24, Broncos 20) and Rams at Seahawks (8:15 p.m. ET, Fox).
+- **What NFL games were on Christmas Day 2026?** Packers at Bears (final: Bears 21, Packers 19), Bills at Broncos (final: Bills 24, Broncos 20) and Rams at Seahawks (final: Seahawks 20, Rams 13).
 - **Are the Bears wearing a special uniform on Christmas?** Yes. Chicago wore its Nike Rivalries uniform for the first time, the orange helmet, navy jersey with burnt orange numbers and the GSH patch, and orange pants, and beat Green Bay 21-19. It is the only game for it in 2026.
 - **What helmet did the Bills wear on Christmas?** The red helmet, with the white jersey and white pants, in a 24-20 win at Denver. Buffalo announced it on August 25 and confirmed the full combination on December 22.
 - **What did the Broncos wear on Christmas?** The white helmet, the Midnight Navy alternate jersey and white pants.
-- **Rams vs. Seahawks uniforms on Christmas?** Both teams wear their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet.
+- **Rams vs. Seahawks uniforms on Christmas?** Both teams wore their Rivalries uniforms: the Rams in all-black Midnight Mode, Seattle in its grey Rivalries jersey with the green chrome helmet. Seattle won 20-13.
 - **Is there a Christmas Eve game?** Yes. The Texans won 17-13 at the Eagles on Thursday, December 24. Philadelphia wore Kelly Green.
 
 ## Every Christmas Uniform At A Glance
@@ -33,9 +33,9 @@ Every look below comes from the team's own announcement where one exists, and ea
 | Thu., Dec. 24, 8:15 p.m. | Texans at Eagles | White, Red Pants (worn) | Kelly Green (worn) | Prime Video, Final: Texans 17-13 |
 | Fri., Dec. 25, 1:00 p.m. | Packers at Bears | White, White Pants (worn) | Rivalries (worn) | Netflix, Final: Bears 21-19 |
 | Fri., Dec. 25, 4:30 p.m. | Bills at Broncos | Red helmet, white jersey, white pants (worn) | White helmet, Midnight Navy jersey, white pants (worn) | Netflix, Final: Bills 24-20 |
-| Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (confirmed) | Rivalries (confirmed) | Fox |
+| Fri., Dec. 25, 8:15 p.m. | Rams at Seahawks | Midnight Mode (worn) | Rivalries (worn) | Fox, Final: Seahawks 20-13 |
 
-Records are through Thursday, December 24, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago was 11-3 and held the NFC's No. 2 seed before its win on Friday, which makes it 12-3, Buffalo was 12-2 and held the AFC's No. 1 seed before its win, which makes it 13-2, and Denver was 11-3 and held the AFC's No. 2 seed before its loss, which makes it 11-4. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
+Records are through Thursday, December 24, from [ESPN's standings](https://www.espn.com/nfl/standings): Chicago was 11-3 and held the NFC's No. 2 seed before its win on Friday, which makes it 12-3, Buffalo was 12-2 and held the AFC's No. 1 seed before its win, which makes it 13-2, and Denver was 11-3 and held the AFC's No. 2 seed before its loss, which makes it 11-4. Seattle was 9-5 before its win, which makes it 10-5, and the Rams were 8-6 before their loss, which makes them 8-7. Our [NFL playoff uniforms guide](/stories/nfl-playoff-uniforms-2026-27) has every team in playoff position.
 
 ## Packers At Bears (Final: Bears 21, Packers 19)
 
@@ -86,17 +86,23 @@ Bears and Packers each got a Rivalries game against the other this season, in di
 
 Buffalo's full year is in the [Bills uniform schedule](/stories/bills-uniform-schedule-2026).
 
-## Rams At Seahawks, 8:15 p.m. ET (Fox)
+## Rams At Seahawks (Final: Seahawks 20, Rams 13)
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg" alt="Los Angeles Rams black Midnight Mode Rivalries jersey, confirmed at Seattle on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks grey Rivalries jersey, confirmed against the Rams on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg" alt="Los Angeles Rams black Midnight Mode Rivalries jersey, worn at Seattle on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Rams &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks grey Rivalries jersey, worn against the Rams on Christmas Day 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Worn</figcaption></figure></div>
 
-**Both confirmed:** the Rams and Seahawks announced together on August 14 that both teams wear their Rivalries uniforms for this game. Los Angeles is in **Midnight Mode**, its all-black Rivalries set, worn once this season. Seattle wears its **grey Rivalries jersey with the green chrome helmet**, the uniform's second season after the NFC West joined the program in 2025.
+**Final: Seahawks 20, Rams 13.** Seattle is now 10-5 and Los Angeles 8-7.
+
+**Rams, worn:** **Midnight Mode**, the near-black helmet, black jersey and black pants, as the Seahawks' own game photos show. It is the Rams' all-black Rivalries set, and this was its only game of 2026. The Rams are 1-1 in it since 2025. More in [why the Rams wear black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
+
+**Seahawks, worn:** the **green chrome helmet, light grey Rivalries jersey and light grey pants**, as the Seahawks' own game photos show. It is the uniform's second season after the NFC West joined the program in 2025, and Seattle is 2-0 in it. More in [why the Seahawks wear green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas).
+
+The teams announced together on August 14 that both would wear their Rivalries uniforms for this game, the first time that has happened.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 
-**Update, December 25, pregame:** both teams posted warmup photos from Seattle. The Rams are in the **near-black helmet with yellow horns, near-black jersey and near-black pants**, and the Seahawks are in the **green chrome helmet, light grey jersey and light grey pants** with navy socks. Both jerseys carry the NFL's candy cane patch on the chest.
+**Update, December 25, pregame:** both teams posted warmup photos from Seattle. The Rams were in the **near-black helmet with yellow horns, near-black jersey and near-black pants**, and the Seahawks were in the **green chrome helmet, light grey jersey and light grey pants** with navy socks. Both jerseys carry the NFL's candy cane patch on the chest.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2136629186962026565"></a></blockquote>
@@ -133,20 +139,20 @@ Week 16 opened on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on 
 
 ## What Else To Know
 
-- **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wear Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
+- **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wore Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
 - **A candy cane patch.** The Packers showed the NFL's Christmas patch on their jersey for this game: the league shield over two crossed candy canes. The Bears' [locker room photos](https://x.com/ChicagoBears/status/2136485505441108477) on Christmas morning show it on the navy Rivalries jersey too, and the Bills and Broncos both had it on the chest in their game photos. [Why NFL teams wear the candy cane patch](/stories/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day).
-- **Two streaming games, one broadcast game.** Netflix carries the two afternoon games; Fox has the night game.
+- **Two streaming games, one broadcast game.** Netflix carried the two afternoon games; Fox had the night game.
 - **The rest of Week 16** is played the weekend after Christmas and ends with the Giants at the Lions on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
 
 ## Frequently Asked Questions
 
-**What NFL teams play on Christmas Day 2026?**
+**What NFL teams played on Christmas Day 2026?**
 
 Six: the Packers at the Bears, the Bills at the Broncos, and the Rams at the Seahawks, all on Friday, December 25.
 
-**What time are the NFL Christmas games in 2026?**
+**What time were the NFL Christmas games in 2026?**
 
-1 p.m. ET (Packers at Bears, Netflix, a 21-19 Bears win), 4:30 p.m. ET (Bills at Broncos, Netflix, a 24-20 Bills win) and 8:15 p.m. ET (Rams at Seahawks, Fox).
+1 p.m. ET (Packers at Bears, Netflix, a 21-19 Bears win), 4:30 p.m. ET (Bills at Broncos, Netflix, a 24-20 Bills win) and 8:15 p.m. ET (Rams at Seahawks, Fox, a 20-13 Seahawks win).
 
 **What are the Bears wearing on Christmas Day?**
 
@@ -160,13 +166,13 @@ Yes. Buffalo wore the red helmet with the white jersey and white pants at Denver
 
 Midnight Navy, with the white helmet and white pants, as the Broncos' own game photos show. They lost 24-20. The team confirmed the helmet on December 22 and the pants and navy socks on December 24.
 
-**What are the Rams wearing on Christmas?**
+**What did the Rams wear on Christmas?**
 
-Midnight Mode, their all-black Rivalries uniform, at Seattle.
+Midnight Mode, their all-black Rivalries uniform, at Seattle, as the Seahawks' own game photos show. They lost 20-13.
 
-**What are the Seahawks wearing on Christmas?**
+**What did the Seahawks wear on Christmas?**
 
-Their Rivalries uniform: the grey jersey with the green chrome helmet, at home against the Rams.
+Their Rivalries uniform: the green chrome helmet, light grey jersey and light grey pants, at home against the Rams, as their own game photos show. They won 20-13.
 
 **What are the Packers wearing at Chicago on Christmas?**
 
@@ -180,6 +186,6 @@ Yes. The Texans beat the Eagles 17-13 in Philadelphia on Thursday, December 24, 
 
 In our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026), with links to all 32 team pages.
 
-We update this page as each team posts its Christmas uniform, and again with what was worn after each game.
+All four games on this page are final, and every look is the one the team wore.
 
 <!-- JAKE'S TAKE: -->

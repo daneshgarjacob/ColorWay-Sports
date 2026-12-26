@@ -105,6 +105,8 @@ const JERSEY_NAMES = {
   "eagles-black-alternate": "Black Alternate", // all black, worn Week 15 vs. Seattle
   "buccaneers-pewter-alternate": "Pewter Alternate", // all pewter, worn Week 15 vs. New Orleans
   "bears-navy-rivalries": "Rivalries Navy", // Bears Rivalries uniform, worn once, Week 16 vs. Green Bay on Christmas Day (tracker; ESPN game photos)
+  "rams-midnight-rivalries": "Midnight Mode", // Rams Rivalries uniform, worn once in 2026, Week 16 at Seattle on Christmas night (tracker; team game photos)
+  "seahawks-gray-rivalries": "Rivalries Wolf Grey", // Seahawks Rivalries uniform, worn once in 2026, Week 16 vs. the Rams on Christmas night (tracker; team game photos)
   "49ers-black-rivalries": "Rivalries Black", // all-black Rivalries uniform, worn Week 14 vs. the Rams (49ers uniform schedule; ESPN game photos)
 };
 // Photos that show the same jersey as another photo: count them as one jersey.

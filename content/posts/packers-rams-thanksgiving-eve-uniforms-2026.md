@@ -3,7 +3,7 @@ title: "What Are The Rams Wearing On Thanksgiving Eve 2026? Fearsome White Vs. T
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-16"
-updatedDate: "2026-11-25"
+updatedDate: "2026-12-25"
 homepageHero: "2026-11-25"
 excerpt: "The Rams wear Fearsome White against the Packers on Thanksgiving Eve, Wednesday, November 25 at 8:00 p.m. ET on Netflix: a white jersey with royal blue numbers, a royal helmet with white horns and a white facemask. It is the uniform's only game of 2026, and the Rams confirmed it on November 24 with a Fearsome White look book: white jersey, white pants, white-horn helmet. The Packers confirmed their look on November 23: green jersey, gold pants, gold helmet. Every detail and our grade."
 gradient: "linear-gradient(135deg, #003594 0%, #0C1526 55%, #203731 130%)"
@@ -88,7 +88,7 @@ The matchup gets an **A-** too. Royal and white against green and gold is four s
 
 ## When You Can See It Again
 
-Not in 2026. After Wednesday, the Rams are back in white on the road and royal at home, with Classic Sol against the Chiefs on December 3 and the black Midnight Mode Rivalries set at Seattle on Christmas Day. Every Thanksgiving week look, all five games, is in our [NFL Thanksgiving uniforms 2026](/stories/nfl-thanksgiving-uniforms-2026) guide, and we log what both teams actually wear in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+Not in 2026. After Wednesday, the Rams went back to white on the road and royal at home, with Classic Sol against the Chiefs on December 3 and the black Midnight Mode Rivalries set at Seattle on Christmas Day, a 20-13 loss. Every Thanksgiving week look, all five games, is in our [NFL Thanksgiving uniforms 2026](/stories/nfl-thanksgiving-uniforms-2026) guide, and we log what both teams actually wear in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
 ## Frequently Asked Questions
 

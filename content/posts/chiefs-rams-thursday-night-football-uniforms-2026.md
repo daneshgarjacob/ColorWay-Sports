@@ -3,7 +3,7 @@ title: "Chiefs Vs. Rams Uniforms: What Both Teams Are Wearing On Thursday Night 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-25"
 excerpt: "Chiefs vs. Rams uniforms for Thursday Night Football, December 3, 2026: the Rams wore the gold Classic Sol throwback at SoFi Stadium and Kansas City wore white over red pants. Final: Chiefs 17, Rams 10. Each team's record in these looks."
 gradient: "linear-gradient(135deg, #FFD100 0%, #003594 55%, #E31837 130%)"
 cardStyle: words
@@ -96,7 +96,7 @@ Twice, and it is done for the year: a 28-6 win over the Giants on September 21 a
 
 **What do the Rams wear after this game?**
 
-White at San Francisco in Week 14 and white again at home against Dallas in Week 15, which puts the Cowboys in navy. Then the all-black Midnight Mode Rivalries jersey comes out at Seattle on Christmas Day.
+White at San Francisco in Week 14 and white again at home against Dallas in Week 15, which puts the Cowboys in navy. Then the all-black Midnight Mode Rivalries jersey came out at Seattle on Christmas Day, a 20-13 loss.
 
 ## More For Week 13
 

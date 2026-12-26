@@ -62,7 +62,7 @@ The league published the full wearing schedule alongside the reveal, and this is
   <p style="font-size: 0.98em; color: #ffffff; margin: 0.45em 0; line-height: 1.5;"><strong style="color:#9ec5ff;">Week 17</strong> &middot; Dolphins vs. Bills &middot; January 3</p>
 </div>
 
-Two things jump out of that calendar. **Christmas Day carries three Rivalries uniforms**, including the Seahawks and Rams wearing theirs against each other, the first time the program has put both teams in their sets in the same game. And **Buffalo appears in three different Rivalries games**, wearing its own Cold Front in Week 11 and then standing across from New England's Nor'easter and Miami's Dark Water in the closing month. No team is more central to the program's 2026 calendar without being in this year's class.
+Two things jump out of that calendar. **Christmas Day carried three Rivalries uniforms**, including the Seahawks and Rams wearing theirs against each other, the first time the program has put both teams in their sets in the same game. And **Buffalo appears in three different Rivalries games**, wearing its own Cold Front in Week 11 and then standing across from New England's Nor'easter and Miami's Dark Water in the closing month. No team is more central to the program's 2026 calendar without being in this year's class.
 
 ## What the Rivalries Program Is
 
@@ -72,7 +72,7 @@ Each set is built to reflect the specific team and city rather than a league-wid
 
 ## The One-Game Rule
 
-Here is the part that makes them feel like an event: each participating team wears its Rivalries uniform for just one game a year, against a division opponent and almost always at home. The Rams are the exception in 2026: they wear theirs on the road at Seattle on December 25. One appearance, one stage, and then it goes back in the closet until next season.
+Here is the part that makes them feel like an event: each participating team wears its Rivalries uniform for just one game a year, against a division opponent and almost always at home. The Rams were the exception in 2026: they wore theirs on the road at Seattle on December 25. One appearance, one stage, and then it goes back in the closet until next season.
 
 That scarcity is the entire hook. A uniform you only see once a season carries far more weight than one a team rotates through every few weeks, and it turns a single divisional Sunday into a marked date on the calendar. It also means the matchup is the statement. Saving your best alternate for a particular rival says that is the game your season is measured against.
 
@@ -92,11 +92,11 @@ It is worth understanding why the league is in no hurry to stop. The 2025 launch
 
 ## The First Rivalries-on-Rivalries Game: Seahawks vs. Rams on Christmas Day
 
-The program gets its biggest stage yet on **Friday, December 25**, when Seattle hosts the Rams in Week 16 and, as both teams confirmed on August 14, **both wear their Rivalries uniforms.**
+The program got its biggest stage yet on **Friday, December 25**, when Seattle hosted the Rams in Week 16 and, as both teams confirmed on August 14, **both wore their Rivalries uniforms. Final: Seahawks 20, Rams 13.** Seattle wore the green chrome helmet, light grey jersey and light grey pants, and the Rams wore the near-black helmet, black jersey and black pants, as the Seahawks' own game photos show. All 16 teams' records are in [every NFL team's record in its Rivalries uniform](/stories/nfl-rivalries-uniform-records-2026).
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 
-Every previous Rivalries game has been one team in a special uniform against an opponent in its normal set. This is the first time both sides show up in theirs, and it happens to land on Christmas Day, one of the few regular-season windows the league treats like a holiday event.
+Every previous Rivalries game had been one team in a special uniform against an opponent in its normal set. This was the first time both sides showed up in theirs, and it landed on Christmas Day, one of the few regular-season windows the league treats like a holiday event.
 
 The reason this matters beyond the novelty is that it fixes the program's core weakness. One team in a special jersey looks like a merchandise drop that the other team is standing next to. Two rivals in matching-concept uniforms looks like the thing the program was pitched as: a designated grudge match with its own visual identity. Seattle's set against the Rams' all-black Midnight Mode is also a genuinely strong color pairing, which does not hurt.
 
@@ -114,7 +114,7 @@ It is a Nike initiative that gives select NFL teams a special alternate uniform 
 
 **How often do teams wear their Rivalries uniforms?**
 
-Once per season, in a single game against a division opponent. It is almost always a home game, though the Rams wear theirs at Seattle in 2026. The one-game limit is what makes the uniforms feel like an event.
+Once per season, in a single game against a division opponent. It is almost always a home game, though the Rams wore theirs at Seattle in 2026. The one-game limit is what makes the uniforms feel like an event.
 
 **Which teams have Rivalries uniforms?**
 

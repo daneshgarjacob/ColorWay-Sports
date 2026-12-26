@@ -2,7 +2,7 @@
 title: "Every Los Angeles Rams Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-25"
 excerpt: "Los Angeles Rams jerseys 2026, ranked: all five graded, from Primary White to Midnight Mode, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 author: "colorway-sports-staff"
@@ -29,11 +29,11 @@ Here are all five Los Angeles Rams jerseys for 2026, ranked worst to first and g
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
 </div>
 
-Midnight Mode is the Rams' entry in the NFL x Nike Rivalries program: a matte near-black jersey with white numbers outlined in blue, and shoulder horns in sol yellow and royal over a halftone fade. It is worn under a matte midnight blue helmet, a blue so dark it reads almost black, with a single yellow horn and a white RAMS bumper. Its one 2026 date is Week 16 at Seattle on Friday, December 25, with both teams in their Rivalries uniforms.
+Midnight Mode is the Rams' entry in the NFL x Nike Rivalries program: a matte near-black jersey with white numbers outlined in blue, and shoulder horns in sol yellow and royal over a halftone fade. It is worn under a matte midnight blue helmet, a blue so dark it reads almost black, with a single yellow horn and a white RAMS bumper. Its one 2026 date was Week 16 at Seattle on Friday, December 25, a 20-13 loss with both teams in their Rivalries uniforms. The Rams are 1-1 in it since it came out in 2025.
 
 The helmet is the good part. A matte midnight blue shell with one bright yellow horn is clean. The jersey is a dark alternate for a team whose best asset is royal and yellow in Southern California daylight, the dotted fade under the horns is the modern treatment most fans wanted gone, and the thin blue outline lets the white numbers sit flat on the black body.
 
-It grades a C-, where we placed it, twelfth of sixteen, in our [Rivalries uniforms ranking](/stories/nfl-rivalries-uniforms-2026-ranked). Christmas Day at Seattle is a great stage, but it puts Midnight Mode next to the set we ranked second in the whole program.
+It grades a C-, where we placed it, thirteenth of sixteen, in our [Rivalries uniforms ranking](/stories/nfl-rivalries-uniforms-2026-ranked). Christmas Day at Seattle was a great stage, but it put Midnight Mode next to the set we ranked second in the whole program.
 
 ## 4. Primary Royal
 
@@ -145,4 +145,4 @@ Twice, both at home in prime time: Week 2 against the Giants on Monday, Septembe
 
 **When do the Rams wear Fearsome White and Midnight Mode in 2026?**
 
-Fearsome White is worn once, at home against the Packers on Wednesday, November 25. Midnight Mode is worn once, at Seattle on Friday, December 25.
+Fearsome White is worn once, at home against the Packers on Wednesday, November 25. Midnight Mode was worn once, at Seattle on Friday, December 25, a 20-13 loss.

@@ -3,7 +3,7 @@ title: "Seattle Seahawks Logo And Jersey History: Every Look Since 1976, From Ro
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-02"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-25"
 excerpt: "Every Seattle Seahawks logo and jersey since 1976: the original hawk based on a Kwakwaka'wakw mask, the royal blue and silver Kingdome look, the 2002 Seahawks Blue redesign, the one-game lime green jersey, the 2012 Nike College Navy set, Action Green, the 2023 royal blue throwback, Rivalries and the white throwback coming in 2027. Plus the throwback for Monday Night Football against Dallas."
 gradient: "linear-gradient(135deg, #002244 0%, #002244 50%, #69BE28 130%)"
 cardStyle: words
@@ -152,7 +152,7 @@ The Seahawks were in the first wave of the NFL and Nike's Rivalries program in 2
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Seahawks and Rams in Rivalries uniforms on Christmas Day, announced August 14, 2026, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
 
-In 2026 it is worn on Christmas Day, Friday, December 25, against the Rams, and both teams wear Rivalries uniforms. Seahawks.com says it is the first game with two teams in Rivalries uniforms.
+In 2026 Seattle wore it on Christmas Day, Friday, December 25, in a 20-13 win over the Rams, and both teams wore Rivalries uniforms. Seahawks.com says it is the first game with two teams in Rivalries uniforms.
 
 ### The White Throwback (2027)
 
@@ -171,7 +171,7 @@ Seattle has four jerseys under the league limit, plus the Rivalries set, which d
 - **White (road):** navy helmet, white jersey, worn with white or navy pants.
 - **Royal blue throwback:** silver helmet, royal blue jersey, silver pants. Three games in 2026.
 - **Action Green alternate:** no announced date in 2026.
-- **Rivalries:** chrome and Iridescent Green helmet, Wolf Grey jersey and pants. Christmas Day vs. the Rams.
+- **Rivalries:** chrome and Iridescent Green helmet, Wolf Grey jersey and pants. One game in 2026, a 20-13 win over the Rams on Christmas Day.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-navy-home.jpg" alt="Seattle Seahawks College Navy home jersey with gray numbers outlined in Action Green, gray shoulder panels and green trim" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">College Navy &middot; Home</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-white-road.jpg" alt="Seattle Seahawks white road jersey with navy numbers outlined in Action Green and navy shoulder panels" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">White &middot; Road</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-royal-throwback.jpg" alt="Seattle Seahawks royal blue throwback jersey with white numbers, the original hawk logo on the sleeves over blue and green stripes, and a green and white collar" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Royal Blue &middot; Throwback</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks Wolf Grey Rivalries jersey with iridescent green numbers and green sound-wave graphics across the shoulders" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Wolf Grey &middot; Rivalries</figcaption></figure></div>
 

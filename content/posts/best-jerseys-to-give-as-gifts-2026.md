@@ -3,7 +3,7 @@ title: "The Best Jerseys To Give As Gifts In 2026: Our Picks For Every League"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-17"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-25"
 excerpt: "The best jerseys to give as gifts this Black Friday and Christmas, picked from our own rankings and our game-by-game uniform records: the Chargers powder blue, the 7-0 Timberwolves blue, the 8-0-0 Lightning home sweater, UCLA powder blue, the Dodgers home white and more, league by league."
 gradient: "linear-gradient(135deg, #0B1F4A 0%, #1a2f5e 55%, #C8102E 130%)"
 cardStyle: words
@@ -172,7 +172,7 @@ A lighter blue sweater with RANGERS in cream, made for the club's 100th season. 
 
 <div style="display:grid;grid-template-columns:1fr;gap:16px;max-width:220px;margin:1em auto 1.2em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg" alt="Seattle Seahawks gray Rivalries jersey" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks · Rivalries</figcaption></figure></div>
 
-Our No. 2 Rivalries uniform, a B+: wolf gray with a soundwave across the shoulders for the noise at Lumen Field. Seattle wears it on **Christmas Day against the Rams**, so the gift shows up on TV the same day it is opened. [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
+Our No. 2 Rivalries uniform, a B+: wolf gray with a soundwave across the shoulders for the noise at Lumen Field. Seattle wore it on **Christmas Day against the Rams** and won 20-13. [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
 
 ## How We Picked
 
@@ -200,7 +200,7 @@ The Tampa Bay Lightning blue home sweater, at 8-0-0 through Nov. 16. In the NBA,
 
 **What jersey should I buy for a fan who has everything?**
 
-The New York Rangers Centennial jersey, worn on the club's 100th birthday on Nov. 16, 2026. The Seattle Seahawks Rivalries jersey is another good pick, because Seattle wears it on Christmas Day.
+The New York Rangers Centennial jersey, worn on the club's 100th birthday on Nov. 16, 2026. The Seattle Seahawks Rivalries jersey is another good pick, because Seattle wore it on Christmas Day.
 
 **What is a Swingman jersey?**
 

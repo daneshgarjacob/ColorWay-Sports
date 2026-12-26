@@ -3,7 +3,7 @@ title: "Los Angeles Rams Logo And Jersey History: Every Rams Uniform From Clevel
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-04"
-updatedDate: "2026-12-04"
+updatedDate: "2026-12-25"
 excerpt: "Every Rams logo and jersey since Cleveland: the gold leather helmets of the 1930s, Fred Gehrke's painted horns in 1948, the 1951 champions' gold, the blue and white Fearsome Foursome years, royal and yellow from 1973, Millennium Blue and New Century Gold in St. Louis, the yellow Color Rush, the 2020 LA logo and bone, and the 2026 refresh. Plus the gold Classic Sol throwback the Rams wore Thursday night against the Chiefs."
 gradient: "linear-gradient(135deg, #003594 0%, #003594 50%, #FFD100 130%)"
 cardStyle: words
@@ -186,7 +186,7 @@ The Rams' Color Rush uniform was all yellow with blue numbers. They first wore i
 
 ### Midnight Mode (2025-Present)
 
-When the NFL and Nike started their Rivalries program in 2025, the Rams were in the first group. Their uniform, revealed August 28, 2025, is a midnight blue so dark it reads as black, with Sol and royal horns on the sleeves fading into the midnight through a pattern taken from SoFi Stadium's roof, perforated white numbers and a matte midnight helmet with a yellow horn. It debuted on November 16, 2025, against Seattle at SoFi Stadium. Its 2026 date is Christmas Day at Seattle, with both teams in their Rivalries uniforms. More in [what the NFL Rivalries program is](/stories/what-is-the-nfl-rivalries-uniform-program).
+When the NFL and Nike started their Rivalries program in 2025, the Rams were in the first group. Their uniform, revealed August 28, 2025, is a midnight blue so dark it reads as black, with Sol and royal horns on the sleeves fading into the midnight through a pattern taken from SoFi Stadium's roof, perforated white numbers and a matte midnight helmet with a yellow horn. It debuted on November 16, 2025, against Seattle at SoFi Stadium. Its 2026 date was Christmas Day at Seattle, a 20-13 loss with both teams in their Rivalries uniforms. More in [what the NFL Rivalries program is](/stories/what-is-the-nfl-rivalries-uniform-program).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2088295799931441481"></a></blockquote>
@@ -221,7 +221,7 @@ The Rams carry five jerseys in 2026, more than almost anyone in the league:
 - **Primary White (road):** royal helmet, white jersey, white or royal pants. Eight games, including Week 15 at home against Dallas.
 - **Classic Sol:** gold throwback, two games, now done for the year.
 - **Fearsome White:** white-horn helmet, one game, won.
-- **Midnight Mode:** the Rivalries uniform, Christmas Day at Seattle.
+- **Midnight Mode:** the Rivalries uniform, one game, a 20-13 loss at Seattle on Christmas Day.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-royal-home.jpg" alt="Los Angeles Rams royal home jersey with yellow numbers and yellow horns over the shoulders" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Royal &middot; Home</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-white-road.jpg" alt="Los Angeles Rams white road jersey with royal numbers, yellow sleeves and royal horns over the shoulders" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">White &middot; Road</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-classic-sol.jpg" alt="Los Angeles Rams gold Classic Sol throwback jersey with royal numbers and royal sleeve stripes, honoring the 1951 champions" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Classic Sol &middot; Throwback</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-fearsome-white.jpg" alt="Los Angeles Rams Fearsome White alternate jersey, white with royal blue numbers and blue horns over the shoulders" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Fearsome White &middot; Alternate</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg" alt="Los Angeles Rams Midnight Mode Rivalries jersey, near-black with white numbers outlined in blue and Sol and royal horns on the sleeves" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.8em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Midnight Mode &middot; Rivalries</figcaption></figure></div>
 
@@ -271,7 +271,7 @@ The primary helmet stayed the same: royal with yellow horns, now with the new it
 
 **What do the Rams wear next?**
 
-White at San Francisco in Week 14 and white at home against Dallas in Week 15, then Midnight Mode at Seattle on Christmas Day.
+White at Tampa Bay in Week 17, then royal at home against Seattle in Week 18. They wore Midnight Mode at Seattle on Christmas Day and lost 20-13.
 
 ## More Rams Coverage
 

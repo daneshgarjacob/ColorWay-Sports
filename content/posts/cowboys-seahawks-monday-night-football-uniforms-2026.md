@@ -3,7 +3,7 @@ title: "Cowboys Vs. Seahawks Uniforms: Royal Blue Throwback Vs. White On Monday 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-29"
-updatedDate: "2026-12-08"
+updatedDate: "2026-12-25"
 excerpt: "Cowboys vs. Seahawks uniforms for Monday Night Football, December 7, 2026: Seattle's royal blue throwback with the silver helmet and silver pants against Dallas in the silver star helmet, white jersey and silver pants. We grade the matchup an A+. Kickoff, TV, each team's record in these looks and what to watch for."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0b1a33 55%, #869397 130%)"
 cardStyle: words
@@ -80,7 +80,7 @@ Both looks were worn as announced, confirmed from ESPN's game photos. Dallas wor
 
 - **Two silver helmets.** Both teams should be in silver shells, with Seattle's royal blue jersey and Dallas's white jersey doing the work of telling them apart.
 - **Shades of blue and silver.** Seattle's royal blue against the Cowboys' navy star and navy trim, and three silver pieces on each side. Silver-green has been the Cowboys' road pants; plain silver would match the Seahawks' throwback pants almost exactly.
-- **Seattle's third throwback night.** It is the last royal blue game of 2026, per the team. Christmas Day against the Rams is the gray Rivalries uniform.
+- **Seattle's third throwback night.** It is the last royal blue game of 2026, per the team. Christmas Day against the Rams was the gray Rivalries uniform, a 20-13 win.
 
 ## Frequently Asked Questions
 

@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 227,
-  "teamGamesCounted": 454,
+  "gamesPlayed": 228,
+  "teamGamesCounted": 456,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -4947,10 +4947,10 @@
    "key": "rams",
    "name": "Los Angeles Rams",
    "nickname": "Rams",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0,
    "missing": [],
    "combos": [
@@ -5185,6 +5185,35 @@
        "teamScore": 26,
        "oppScore": 13,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "midnight-mode-black-black",
+     "helmet": "Black",
+     "jersey": "Black",
+     "jerseyName": "Midnight Mode",
+     "jerseyKey": "rams-midnight-rivalries",
+     "pants": "Black",
+     "hexes": [
+      "#101820",
+      "#101820",
+      "#101820"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/rams-midnight-rivalries.jpg",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "Seattle Seahawks",
+       "home": false,
+       "teamScore": 13,
+       "oppScore": 20,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -7589,9 +7618,9 @@
    "key": "seahawks",
    "name": "Seattle Seahawks",
    "nickname": "Seahawks",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 9,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 10,
    "l": 5,
    "t": 0,
    "missing": [],
@@ -7845,6 +7874,35 @@
        "home": false,
        "teamScore": 31,
        "oppScore": 7,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "rivalries-wolf-grey-green-wolf-grey",
+     "helmet": "Green",
+     "jersey": "Wolf Grey",
+     "jerseyName": "Rivalries Wolf Grey",
+     "jerseyKey": "seahawks-gray-rivalries",
+     "pants": "Wolf Grey",
+     "hexes": [
+      "#69BE28",
+      "#A2AAAD",
+      "#A2AAAD"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/seahawks-gray-rivalries.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "Los Angeles Rams",
+       "home": true,
+       "teamScore": 20,
+       "oppScore": 13,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

@@ -3,8 +3,8 @@ topViewsRank: 9
 title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-22"
-excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Christmas Day Rivalries jersey and the navy and white sets."
+updatedDate: "2026-12-25"
+excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Rivalries uniform in a 20-13 win over the Rams on Christmas Day, and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,9 +15,11 @@ league: nfl
 teams: ["seattle-seahawks"]
 ---
 
-The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know is Christmas Day: the grey Rivalries jersey with the green chrome helmet against the Rams, who go all black. Every Seahawks game is below, with what they wore and what's next. Why the helmet is green, and what 12 As One on the back means, is in [why are the Seahawks wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas).
+The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know was Christmas Day: the grey Rivalries jersey with the green chrome helmet, in a 20-13 win over the Rams, who went all black. Every Seahawks game is below, with what they wore and what's next. Why the helmet is green, and what 12 As One on the back means, is in [why are the Seahawks wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas).
 
-**Update, December 19: what the Seahawks wore in Week 15.** Seattle won **25-17 at the Philadelphia Eagles** in the **navy helmet, white jersey and navy pants** from its "Saturday fit check" post, as ESPN's game photos show. Philadelphia wore its all-black set, the black helmet, black jersey and black pants. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, according to ESPN's play by play, and Seattle is 9-5. Next up is Week 16 against the Rams at home on Christmas Day, Friday, December 25, in the Rivalries uniform. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Final, December 25: what the Seahawks wore in Week 16.** Seattle beat the **Los Angeles Rams 20-13** at home on Christmas night in **the Rivalries uniform, the green chrome helmet, light grey jersey and light grey pants**, as the team announced and as the Seahawks' own game photos show. The Rams wore Midnight Mode, the near-black helmet, black jersey and black pants. The Seahawks are 10-5, 1-0 in the Rivalries uniform this season and 2-0 in it since it came out in 2025. Next up is Week 17 at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, projected in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 19: what the Seahawks wore in Week 15.** Seattle won **25-17 at the Philadelphia Eagles** in the **navy helmet, white jersey and navy pants** from its "Saturday fit check" post, as ESPN's game photos show. Philadelphia wore its all-black set, the black helmet, black jersey and black pants. Sam Darnold threw second half touchdown passes to Jaxon Smith-Njigba and Cooper Kupp, according to ESPN's play by play, and the win made Seattle 9-5. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 16:** Seattle confirmed **white jerseys with navy pants** for Week 15 at the Eagles on Saturday, December 19, at 5:00 p.m. ET on FOX. The team's "Saturday fit check" graphic reads "Week Fifteen, White, Navy" and shows the **navy helmet, the white jersey with navy numbers outlined in action green and navy pants with the green stripe**. It is the second white-over-navy game of 2026, after Week 12 at San Francisco. The Eagles wear their all-black set.
 
@@ -84,13 +86,13 @@ This is the best decision on the schedule. The royal blue and silver set, with t
 Three wearings is also the right direction. Seattle spent years treating this uniform as a once-a-season novelty, and giving it three national windows is the closest the team has come to admitting what everyone already thinks: this should be the primary. Denver in its orange throwback, Kansas City in red and Dallas in white are all clean contrasts for it.
 
 
-## Rivalries on Christmas Day (Week 16 vs. Rams, Confirmed)
+## Rivalries On Christmas Day (Week 16, Final: Seahawks 20, Rams 13)
 
-Seattle wears its Rivalries uniform against the Rams on Friday, December 25. Christmas Day, at home, against a division rival, in the slot the league reserves for its biggest audiences of the regular season. That is the best placement any team has given a Rivalries jersey in the program's short history.
+Seattle wore its Rivalries uniform against the Rams on Friday, December 25, the green chrome helmet, light grey jersey and light grey pants, and won 20-13. Christmas Day, at home, against a division rival, in the slot the league reserves for its biggest audiences of the regular season. That is the best placement any team has given a Rivalries jersey in the program's short history.
 
 The Seahawks came into the program with the first wave in 2025 alongside the rest of the NFC West and the AFC East, so this is the uniform's second season rather than a debut. The rule across the program is one wearing per year at a home game against a division rival, and Seattle used its single wearing on the most-watched date available to it. Compare that with the teams that spend theirs on a one o'clock afternoon game in November and the difference in staging is obvious.
 
-**Update, August 14:** the Rams confirmed they are wearing their Rivalries uniform for this game too. Both teams announced it together, so Christmas Day is a full Rivalries-on-Rivalries matchup, Seattle's set against the Rams' all-black Midnight Mode.
+**Update, August 14:** the Rams confirmed they would wear their Rivalries uniform for this game too. Both teams announced it together, so Christmas Day was a full Rivalries-on-Rivalries matchup, Seattle's set against the Rams' all-black Midnight Mode.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 
@@ -106,7 +108,7 @@ The Seahawks came into the program with the first wave in 2025 alongside the res
 
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The coldest Christmas fits," Seattle's Rivalries uniform photos, December 22, via <a href="https://x.com/Seahawks" target="_blank" rel="noopener">@Seahawks</a></p>
 
-That has not happened before in the program, and it is the version of Rivalries the league presumably wanted all along. A single team in a special uniform reads as a merchandise drop. Two rivals in matching-concept uniforms on the biggest regular-season stage of the year reads as an event. Whatever you think of the jerseys individually, the staging here is the best the program has managed. See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) for their side of it.
+That had never happened before in the program, and it is the version of Rivalries the league presumably wanted all along. A single team in a special uniform reads as a merchandise drop. Two rivals in matching-concept uniforms on the biggest regular-season stage of the year reads as an event. Whatever you think of the jerseys individually, the staging here is the best the program has managed. See the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026) for their side of it.
 
 For the background on how the waves and the rules work, see our [Rivalries program explainer](/stories/what-is-the-nfl-rivalries-uniform-program).
 
@@ -143,11 +145,11 @@ How does every one of these jerseys stack up? See our [Seahawks jerseys 2026 ran
 
 **What jersey are the Seahawks wearing today?**
 
-Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. We grade the matchup a B-. Next up is Week 16 against the Rams at home on Friday, December 25, Christmas Day, in the Rivalries uniform. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 16 against the Rams at home on Christmas Day, Friday, December 25, worn: the Rivalries uniform, the green chrome helmet, light grey jersey and light grey pants, as the team announced and as the Seahawks' own game photos show. The Rams wore the near-black helmet, black jersey and black pants. Final: Seahawks 20, Rams 13. Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. We grade the matchup a B-. Next up is Week 17 at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, projected in white. This answer updates every week. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 **What jerseys are the Seahawks wearing this week?**
 
-Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. We grade the matchup a B-. Next up is Week 16 against the Rams at home on Friday, December 25, Christmas Day, in the Rivalries uniform. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
+Week 16 against the Rams at home on Christmas Day, Friday, December 25, worn: the Rivalries uniform, the green chrome helmet, light grey jersey and light grey pants, as the team announced and as the Seahawks' own game photos show. The Rams wore the near-black helmet, black jersey and black pants. Final: Seahawks 20, Rams 13. Week 15 at Philadelphia, Saturday, December 19, worn: the navy helmet, white jersey and navy pants, as the team posted on December 16 and as ESPN's game photos show. The Eagles wore the black helmet, black jersey and black pants. Final: Seahawks 25, Eagles 17. We grade the matchup a B-. Next up is Week 17 at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, projected in white. For the rest of the season: College Navy at home and white on the road, with three confirmed exceptions: the royal blue throwback in Week 7 against Kansas City and Week 13 against Dallas, and the Rivalries uniform in Week 16 against the Rams on Christmas Day. Seattle also wore the royal blue throwback on the road in Week 6 at Denver, with the Broncos in their orange classic throwback.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2115587643509723630"></a></blockquote>
@@ -161,19 +163,19 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Seahawks wearing next week?**
 
-Week 16 against the Rams at home on Friday, December 25, Christmas Day: the Rivalries uniform, confirmed by the team. Seattle wore the navy helmet, white jersey and navy pants at the Eagles in Week 15 and won 25-17. After that, College Navy at Lumen Field and white on the road, unless the week is one of the three confirmed alternate dates or Week 6 at Denver, where Seattle wears the royal blue throwback.
+White is our projection, for Week 17 at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, and for Week 18 at the Rams. In Week 16 against the Rams on Christmas Day, Seattle wore the Rivalries uniform and won 20-13. In Week 15 at the Eagles, it wore the navy helmet, white jersey and navy pants and won 25-17. All of Seattle's alternate dates for 2026 have been played.
 
 **What jerseys do the Seahawks have in 2026?**
 
-Four looks with dates, plus one sitting idle. College navy with the action green numerals is the home base and projects to the six home dates not claimed by a confirmed uniform, the Patriots in Week 1, the Chargers in Week 4, the 49ers in Week 5, the Bears in Week 8, the Cardinals in Week 9 and the Giants in Week 14. The white road set projects to six of the eight away games. Two navy games are confirmed: the Wednesday opener against New England, played in the full monochrome combination, navy helmet over the navy jersey and navy pants, for the Super Bowl LX banner game, and Week 2 at Arizona, navy helmet, navy jersey and wolf grey pants, opposite the Cardinals' desert Rivalries set. The royal blue throwback, the royal and silver set with the green trim and the original logo, gets two primetime home nights, the Chiefs on Sunday, October 25 and the Cowboys on Monday, December 7, plus a Thursday night road game at Denver in Week 6, opposite the Broncos' orange classic throwback. The Rivalries uniform gets Christmas Day against the Rams, its second season rather than a debut, with Los Angeles in Midnight Mode for it. The action green alternate has no 2026 date.
+Four looks with dates, plus one sitting idle. College navy with the action green numerals is the home base and projects to the six home dates not claimed by a confirmed uniform, the Patriots in Week 1, the Chargers in Week 4, the 49ers in Week 5, the Bears in Week 8, the Cardinals in Week 9 and the Giants in Week 14. The white road set projects to six of the eight away games. Two navy games are confirmed: the Wednesday opener against New England, played in the full monochrome combination, navy helmet over the navy jersey and navy pants, for the Super Bowl LX banner game, and Week 2 at Arizona, navy helmet, navy jersey and wolf grey pants, opposite the Cardinals' desert Rivalries set. The royal blue throwback, the royal and silver set with the green trim and the original logo, gets two primetime home nights, the Chiefs on Sunday, October 25 and the Cowboys on Monday, December 7, plus a Thursday night road game at Denver in Week 6, opposite the Broncos' orange classic throwback. The Rivalries uniform got Christmas Day against the Rams, a 20-13 win in its second season, with Los Angeles in Midnight Mode for it. The action green alternate has no 2026 date.
 
 **When do the Seahawks wear the royal blue throwback in 2026?**
 
 Three times, all in primetime: Week 6 at the Denver Broncos on Thursday Night Football, with Denver in its orange classic throwback, Week 7 against the Kansas City Chiefs on Sunday, October 25 on Sunday Night Football, and Week 13 against the Dallas Cowboys on Monday, December 7 on Monday Night Football.
 
-**When do the Seahawks wear the Rivalries uniform in 2026?**
+**When did the Seahawks wear the Rivalries uniform in 2026?**
 
-Once, on Christmas Day, Friday, December 25 at home against the Los Angeles Rams. Seattle entered the Rivalries program with the 2025 NFC West wave, so this is the uniform's second season.
+Once, on Christmas Day, Friday, December 25, at home against the Los Angeles Rams, a 20-13 win. Seattle is 2-0 in it since 2025. Seattle entered the Rivalries program with the 2025 NFC West wave, so this is the uniform's second season.
 
 **What do the Seahawks wear for the Super Bowl LX banner game?**
 

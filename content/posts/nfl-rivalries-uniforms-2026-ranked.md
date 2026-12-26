@@ -2,7 +2,7 @@
 title: "Every NFL Rivalries Uniform, Ranked and Graded: All 16 From Worst to Best"
 category: NFL
 date: "2026-08-25"
-updatedDate: "2026-09-16"
+updatedDate: "2026-12-25"
 excerpt: "All 16 NFL Rivalries uniforms ranked and graded, the 2025 class and the 2026 class together. Four of them failed, one is the best alternate in the league, and the gap is enormous."
 gradient: "linear-gradient(135deg, #0B162A 0%, #006778 55%, #C83803 130%)"
 coverImage: "/images/posts/nfl-rivalries-uniforms-2026-ranked/cover-v5.jpg"
@@ -52,7 +52,7 @@ The details make it worse rather than better. Putting the horseshoe on a Colts j
 
 Midnight Mode is built on SoFi Stadium at night, a matte near-black base with a hint of royal, the sol yellow horn on a black shell, and the shoulder horns rendered in yellow and blue over a halftone fade. The helmet is the good part. A black shell with a single bright yellow horn is clean, and the RAMS bumper in white finishes it properly.
 
-The rest is a dark alternate for a team whose best asset is royal blue and sol yellow in Southern California daylight, and the Rams already carry more uniforms than any club in the league. The dotted gradient under the shoulder horns is the modern treatment most people wanted gone, the white numbers with a thin blue outline sit flat on the black body, and the whole thing lands closer to a Color Rush leftover than a rivalry uniform. It gets its one date on Christmas Day at Seattle, across from the set ranked second on this list, which will not help it. [More in the Rams schedule post](/stories/rams-uniform-schedule-2026).
+The rest is a dark alternate for a team whose best asset is royal blue and sol yellow in Southern California daylight, and the Rams already carry more uniforms than any club in the league. The dotted gradient under the shoulder horns is the modern treatment most people wanted gone, the white numbers with a thin blue outline sit flat on the black body, and the whole thing lands closer to a Color Rush leftover than a rivalry uniform. It got its one date on Christmas Day at Seattle, a 20-13 loss across from the set ranked second on this list. [More in the Rams schedule post](/stories/rams-uniform-schedule-2026).
 
 ## 12. New England Patriots, Nor'easter — C
 
@@ -151,7 +151,7 @@ One decision keeps it off the top two. The first white helmet in franchise histo
 
 The best set of the 2025 class and the best helmet the whole program has produced. The iridescent green shell with the chrome hawk shifts colour as the light moves, which sounds like a gimmick and turns out to be the one finish that makes Seattle's action green look expensive instead of loud. The uniform is built around the 12s: a soundwave pattern radiating out from the ears and across the shoulders for the noise at Lumen Field, and a 12 worked into the number fill and the back of the neck.
 
-The reason it works where so many concept uniforms on this list fail is that the concept is visible. The soundwave reads from the upper deck as movement across the shoulders, and the white-and-wolf-grey base gives the helmet a clean stage. What keeps it under Chicago is the body: strip the shoulders and it is a white jersey, and an iridescent helmet can drift toward oil slick under certain lights. It gets Christmas Day against the Rams, both teams in their Rivalries sets, and it will be the best-dressed team on the field by a distance. [More in the Seahawks schedule post](/stories/seahawks-uniform-schedule-2026).
+The reason it works where so many concept uniforms on this list fail is that the concept is visible. The soundwave reads from the upper deck as movement across the shoulders, and the white-and-wolf-grey base gives the helmet a clean stage. What keeps it under Chicago is the body: strip the shoulders and it is a white jersey, and an iridescent helmet can drift toward oil slick under certain lights. It got Christmas Day against the Rams, both teams in their Rivalries sets, and Seattle won 20-13. [More in the Seahawks schedule post](/stories/seahawks-uniform-schedule-2026).
 
 ## 1. Chicago Bears, Return of the Monsters — A-
 
