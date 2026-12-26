@@ -49,7 +49,7 @@ Week 16 runs from Thursday, December 24 to Monday, December 28, with no byes. It
 
 ### Green Bay Packers at Chicago Bears
 
-What the Packers and Bears wore, helmet to pants, confirmed from ESPN's game photos at Soldier Field on Christmas Day. Chicago wore its Nike Rivalries uniform for the first time, and its only time in 2026: the orange helmet, navy jersey with burnt orange numbers and the GSH patch, and orange pants. Green Bay wore the gold helmet, white jersey and white pants, the "white Christmas" look the team posted on December 22. The Bears won 21-19.
+What the Packers and Bears wore, helmet to pants, confirmed from ESPN's game photos at Soldier Field on Christmas Day. Chicago wore its Nike Rivalries uniform for the first time, and its only time in 2026: the orange helmet, navy jersey with burnt orange numbers and the GSH patch, and orange pants. Green Bay wore the gold helmet, white jersey and white pants, the "white Christmas" look the team posted on December 22. The Bears won 21-19. We grade the matchup an A-.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -57,7 +57,7 @@ What the Packers and Bears wore, helmet to pants, confirmed from ESPN's game pho
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 16</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Christmas Day</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="A-" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">A-</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -75,7 +75,7 @@ What the Packers and Bears wore, helmet to pants, confirmed from ESPN's game pho
 
 ### Buffalo Bills at Denver Broncos
 
-What the Bills and Broncos wore, helmet to pants, confirmed from both teams' own game photos in Denver on Christmas Day. Buffalo wore the red helmet, white jersey and white pants, the combination it posted on December 22. Denver wore the white helmet, Midnight Navy jersey and Summit White pants, as the team announced on December 24. Both teams had the NFL's candy cane Christmas patch on the chest. The Bills won 24-20.
+What the Bills and Broncos wore, helmet to pants, confirmed from both teams' own game photos in Denver on Christmas Day. Buffalo wore the red helmet, white jersey and white pants, the combination it posted on December 22. Denver wore the white helmet, Midnight Navy jersey and Summit White pants, as the team announced on December 24. Both teams had the NFL's candy cane Christmas patch on the chest. The Bills won 24-20. We grade the matchup a B+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -83,7 +83,7 @@ What the Bills and Broncos wore, helmet to pants, confirmed from both teams' own
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 16</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Christmas Day</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="B+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">B+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
@@ -101,7 +101,7 @@ What the Bills and Broncos wore, helmet to pants, confirmed from both teams' own
 
 ### Los Angeles Rams at Seattle Seahawks
 
-What the Rams and Seahawks wore, helmet to pants, confirmed from the Seahawks' own game photos and the Rams' warmup photos in Seattle on Christmas night. Both teams wore their Nike Rivalries uniform, as both announced in August. The Rams wore Midnight Mode for the first and only scheduled time in 2026: the near-black helmet, black jersey and black pants. Seattle wore the green chrome helmet, light grey jersey and light grey pants, also its one Rivalries game of 2026. The Seahawks won 20-13.
+What the Rams and Seahawks wore, helmet to pants, confirmed from the Seahawks' own game photos and the Rams' warmup photos in Seattle on Christmas night. Both teams wore their Nike Rivalries uniform, as both announced in August. The Rams wore Midnight Mode for the first and only scheduled time in 2026: the near-black helmet, black jersey and black pants. Seattle wore the green chrome helmet, light grey jersey and light grey pants, also its one Rivalries game of 2026. The Seahawks won 20-13. We grade the matchup a C+.
 
 <div style="margin: 1.4em 0 0.6em;">
 <div data-card="nfl-d5" style="position: relative; background: radial-gradient(120% 90% at 100% 0%, rgba(47,107,237,0.38) 0%, rgba(47,107,237,0) 55%), linear-gradient(160deg, #142a52 0%, #0b1a2f 55%, #08121f 100%); border-radius: 16px; padding: clamp(12px, 3.5vw, 20px); box-shadow: 0 1px 2px rgba(8,18,31,0.10), 0 10px 28px rgba(8,18,31,0.18);">
@@ -109,7 +109,7 @@ What the Rams and Seahawks wore, helmet to pants, confirmed from the Seahawks' o
     <div style="min-width: 0; flex: 1 1 auto; display: flex; align-items: center; gap: 10px;"><img src="/logos/leagues/nfl.png" alt="NFL logo" title="via NFL" style="display: block; height: clamp(30px, 8vw, 40px); width: auto; max-width: 100%; margin: 0; border-radius: 0; box-shadow: none; " /><span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25;"><span style="display: block; color: #ffffff; font-size: clamp(10px, 2.6vw, 11.5px); letter-spacing: 1.4px;">Week 16</span><span style="display: block; color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 1px;">Christmas Night</span></span></div>
     <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; margin-left: auto;">
       <span style="color: rgba(255,255,255,0.78); font-size: clamp(8px, 2.2vw, 9.5px); font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; line-height: 1.25; text-align: right;">Matchup<br>Grade</span>
-      <span data-grade="" style="background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.35);color:rgba(255,255,255,0.7);font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:800;line-height:1;padding:6px 9px;min-width:44px;text-align:center;border-radius:8px;box-sizing:border-box;letter-spacing:-.5px;">&ndash;</span>
+      <span data-grade="C+" style="background:linear-gradient(160deg, #2f6bed 0%, #1d4fc4 100%);color:#ffffff;font-family:var(--font-display, 'Hanken Grotesk', Inter, sans-serif);font-size:clamp(17px, 4.4vw, 22px);font-weight:900;line-height:1;padding:7px 10px;min-width:44px;text-align:center;border-radius:8px;box-shadow:0 2px 10px rgba(47,107,237,0.35);letter-spacing:-.5px;">C+</span>
     </div>
   </div>
   <div style="display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(4px, 2vw, 12px);">
