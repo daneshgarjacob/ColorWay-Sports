@@ -96,6 +96,18 @@ Buffalo's full year is in the [Bills uniform schedule](/stories/bills-uniform-sc
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2088295574114390256"></a></blockquote>
 
+**Update, December 25, pregame:** both teams posted warmup photos from Seattle. The Rams are in the **near-black helmet with yellow horns, near-black jersey and near-black pants**, and the Seahawks are in the **green chrome helmet, light grey jersey and light grey pants** with navy socks. Both jerseys carry the NFL's candy cane patch on the chest.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2136629186962026565"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Rams in Midnight Mode before kickoff in Seattle, December 25, via @RamsNFL</p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2136629158528909315"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Seahawks in their Rivalries uniform before kickoff, December 25, via @Seahawks</p>
+
 The rest of each season: [Rams uniform schedule](/stories/rams-uniform-schedule-2026) and [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026). New to the program? Our [Rivalries uniform explainer](/stories/what-is-the-nfl-rivalries-uniform-program) covers how it works.
 
 ## Christmas Eve: Texans At Eagles (Final: Texans 17, Eagles 13)
