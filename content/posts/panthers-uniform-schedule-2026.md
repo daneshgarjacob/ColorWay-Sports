@@ -2,7 +2,7 @@
 title: "Panthers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-26"
 excerpt: "The Panthers uniform this week and every 2026 game: black six times at home, Panther blue three and white on every road trip."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 coverImage: "/images/posts/panthers-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ teams: ["carolina-panthers"]
 ---
 
 Carolina was the hardest team in the NFL to predict week to week, and now it is not. The Panthers spent years treating **black and Panther blue as co-primaries**, wearing both at home and announcing the choice a few days out, which made them the one club nobody could schedule around. On September 4 they [published the whole thing](https://www.panthers.com/news/carolina-panthers-release-the-2026-jersey-schedule-uniforms-alternates): every jersey, every week, all seventeen games.
+
+**Update, December 26:** Carolina posted its "Game Threads" graphic for Week 16 at Pittsburgh: the **silver helmet, white jersey, white pants and black socks**. Kickoff is Sunday, December 27, at 1:00 p.m. ET on FOX.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Panthers/status/2136547874729304448"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Carolina's "Game Threads" graphic for Week 16, December 25, via <a href="https://x.com/Panthers" target="_blank" rel="noopener">@Panthers</a></p>
 
 **Update, December 20: what the Panthers wore in Week 15.** Carolina beat the **Cincinnati Bengals 45-20** at home in **the silver helmet, black jersey and silver pants**, as the team posted on December 18 and as ESPN's game photos show. The new **blue end zones** are visible at the goal line in ESPN's photo of a Chuba Hubbard touchdown run. The Bengals wore the striped orange helmet, white jersey and white pants. Bryce Young threw four touchdown passes and Hubbard ran for two, according to ESPN's game recap, and the win clinched a second straight NFC South title. The Panthers are 8-6. Next up is Week 16 at Pittsburgh on Sunday, December 27, at 1:00 p.m. ET on FOX, in white. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
