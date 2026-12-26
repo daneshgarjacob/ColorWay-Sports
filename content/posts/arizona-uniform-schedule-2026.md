@@ -3,7 +3,7 @@ title: "Arizona Uniform Schedule 2026: Every Jersey and When the Wildcats Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-26"
 excerpt: "Arizona football uniforms for 2026: Sandstorm with red pants at West Virginia, navy at home, white on the road, and every Wildcats jersey week by week."
 gradient: "linear-gradient(135deg, #0C234B 0%, #1a3566 55%, #AB0520 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Arizona wears a navy jersey under a white helmet at home and goes all white on the road, and both of those looks are already on the board in 2026. This is the full Arizona 2026 uniform schedule: the navy home set, the white road set, the all-red Red Out look, the Sandstorm alternate that gets its own themed game against TCU, and a week-by-week outlook for all twelve games, including the 100th Territorial Cup. We update this page as each combination is confirmed.
+
+**Update, December 26:** Arizona posted its uniform for the **Holiday Bowl** against **Duke** on Monday, December 28 (5 p.m. ET, The CW): a **white helmet, navy jersey and white pants**, which the team called a "classic look." ★ Confirmed. The Onion Holiday Bowl patch is on the chest, above the Big 12 logo. It is the combination Arizona wore against Arizona State on November 28. Every bowl matchup is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ArizonaFBall/status/2136873930485084594"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Arizona's Holiday Bowl uniform, December 26, via <a href="https://x.com/ArizonaFBall" target="_blank" rel="noopener">@ArizonaFBall</a></p>
 
 **Update, November 28:** Arizona wore its posted **white helmet, navy jersey and white pants** against Arizona State, confirmed from ESPN's game highlights, and won the 100th Territorial Cup **42-21**. The regular season is complete at 9-3. Arizona's bowl game is the **Holiday Bowl** against **Duke** on Monday, December 28, 5 p.m. ET on The CW, at Snapdragon Stadium in San Diego. Arizona is the home team in ESPN's listing: **navy jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

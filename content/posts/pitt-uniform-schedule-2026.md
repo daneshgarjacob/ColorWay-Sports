@@ -3,7 +3,7 @@ title: "Pitt Uniform Schedule 2026: Every Jersey and When the Panthers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-26"
 excerpt: "What Pitt wears every game in 2026: royal blue at home, white on the road, the gold script helmet, and the full Panthers uniform schedule."
 gradient: "linear-gradient(135deg, #003594 0%, #1a4aa8 55%, #FFB81C 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Pitt has one of the cleanest looks in college football: royal blue, gold, and the Pitt script on a gold helmet. The Panthers do not change much from week to week, which makes the uniform schedule easier to call than most, but there are still a few questions on the calendar, from blue pants to the all-white set to a 1976 anniversary game against North Carolina. This is the full Pitt 2026 uniform schedule, with every jersey, all twelve games, and what the Panthers have actually worn so far. We update this page as each combination is confirmed.
+
+**Update, December 26:** Pitt posted its uniform for the **Fenway Bowl** against **James Madison** on Saturday, December 26 (2 p.m. ET, ESPN): a **gold helmet, royal blue jersey and gold pants**, with gold, blue and gold circles in the caption. ★ Confirmed. Every bowl matchup is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Pitt_FB/status/2136867223339983163"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Pitt's Fenway Bowl uniform at Fenway Park, December 26, via <a href="https://x.com/Pitt_FB" target="_blank" rel="noopener">@Pitt_FB</a></p>
 
 **Update, November 21:** Pitt wore a **white helmet, white jersey and royal pants** at Louisville, confirmed from the game broadcast, and lost **42-10**. Louisville wore a black helmet, red jersey and black pants.
 

@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-26"
 excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["arizona-cardinals"]
 ---
 
 Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey came out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
+
+**Update, December 26:** Arizona posted its "Gameday Threads" graphic for Week 16 at the Saints, captioned "Reds for the road": the **white helmet, Cardinal Red jersey and red pants**, as the team's September schedule listed. ★ Confirmed. Kickoff in New Orleans is Sunday, December 27, at 1:00 p.m. ET on FOX. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AZCardinals/status/2136854551336563152"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Reds for the road," Arizona's Week 16 Gameday Threads, December 26, via <a href="https://x.com/AZCardinals" target="_blank" rel="noopener">@AZCardinals</a></p>
 
 **Update, December 20: what the Cardinals wore in Week 15.** Arizona lost **35-14 to the New York Jets** at home in **the white helmet, white jersey and white pants** it posted on December 18, as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Geno Smith passed for 261 yards and two touchdowns for New York, according to ESPN's game recap. The Cardinals are 4-10. Next up is Week 16 at New Orleans on Sunday, December 27, at 1:00 p.m. ET on FOX, in Cardinal red, as the team scheduled. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
