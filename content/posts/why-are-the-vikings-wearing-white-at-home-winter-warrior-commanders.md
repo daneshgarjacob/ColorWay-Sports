@@ -3,9 +3,17 @@ title: "Why Are The Vikings Wearing White At Home? The Winter Warrior Uniform An
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
+updatedDate: "2026-12-26"
+homepageHero: "2026-12-26"
 excerpt: "Why are the Vikings wearing white at home against the Commanders? It is the Winter Warrior, Minnesota's all-white alternate with the first white helmet in team history, worn in December since 2024. Here is what every detail means, from the icicle numbers to the metal stripe on the helmet, and the Vikings' 2-0 record in it."
 gradient: "linear-gradient(135deg, #f4f5f7 0%, #A5ACAF 55%, #4F2683 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-are-the-vikings-wearing-white-at-home-winter-warrior-commanders/cover.jpg"
+coverImagePosition: "center 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Minnesota Vikings"
+  url: "https://x.com/Vikings/status/2136212822434668679"
+  license: "via the team"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-minnesota-vikings.png"
@@ -33,7 +41,7 @@ The team unveiled the Winter Warrior in June 2024. From [the Vikings' unveiling]
 
 The uniform is built around winter in Minnesota. The team says the metallic gray "is a nod to ancient Vikings armor, as well as to ice," and the white and the icicle numbers finish the idea. It grew out of the white "Winter Whiteout" uniforms the Vikings wore in 2022, which the team treated as a test of whether fans wanted an all-white look. They did, and the white helmet followed.
 
-NFL home teams usually wear their color jersey, but the home team chooses, so Minnesota can wear white whenever it wants. The Commanders' combination for the game is posted by Washington during game week.
+NFL home teams usually wear their color jersey, but the home team chooses, so Minnesota can wear white whenever it wants. The Vikings **confirmed** the uniform in a [December 24 video](https://x.com/Vikings/status/2136212822434668679) that asks fans to wear white "while the team wears their Winter Warrior uniforms." The Commanders are scheduled in burgundy on their published season schedule and had not posted their helmet and pants as of Saturday morning.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vikings/status/1798701377209630911"></a></blockquote>

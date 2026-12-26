@@ -3,7 +3,7 @@ title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bea
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, and the Colts go Indiana Nights and the Vikings Winter Warrior on Saturday, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
@@ -153,7 +153,7 @@ White, orange and black against blue and black. See the [Colts 2026 uniform sche
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Winter Warrior unveiling, June 2024, via <a href="https://x.com/Vikings" target="_blank" rel="noopener">@Vikings</a></p>
 
-**Saturday, 8:00 p.m. ET, NFL Network.** Minnesota attached a uniform to every 2026 home game in July, and this one is the **Winter Warrior**, **scheduled**: a **matte white helmet with a metallic stripe and a gray facemask, a white jersey with purple icicle numbers and white pants**. The Vikings are 2-0 in it since 2024, against the Bears and the Lions, and call the game Winter Whiteout. They have it on the schedule again next week at the Jets.
+**Saturday, 8:00 p.m. ET, NFL Network.** Minnesota attached a uniform to every 2026 home game in July, and this one is the **Winter Warrior**, **confirmed** in the team's [December 24 video](https://x.com/Vikings/status/2136212822434668679), which asks fans to wear white "while the team wears their Winter Warrior uniforms": a **matte white helmet with a metallic stripe and a gray facemask, a white jersey with purple icicle numbers and white pants**. The Vikings are 2-0 in it since 2024, against the Bears and the Lions, and call the game Winter Whiteout. They have it on the schedule again next week at the Jets.
 
 White at home leaves Washington free to wear color, and the Commanders are **scheduled** in **burgundy** on their published season schedule. They are 4-3 in the burgundy jersey, and the pants split it: 3-0 with burgundy pants and 1-3 with white or gold. The helmet and pants come with the team's game-week post.
 
@@ -300,7 +300,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 ### Saturday, December 26
 
 - **Cincinnati Bengals at Indianapolis Colts**, 4:30 p.m. ET, NFL Network. Bengals: striped orange helmet, white jersey, orange pants (confirmed). Colts: Indiana Nights, black helmet, blue jersey with black trim (confirmed).
-- **Washington Commanders at Minnesota Vikings**, 8:00 p.m. ET, NFL Network. Commanders: burgundy jersey (scheduled). Vikings: Winter Warrior, white helmet, white jersey, white pants (scheduled).
+- **Washington Commanders at Minnesota Vikings**, 8:00 p.m. ET, NFL Network. Commanders: burgundy jersey (scheduled). Vikings: Winter Warrior, white helmet, white jersey, white pants (confirmed).
 
 ### Sunday, December 27
 

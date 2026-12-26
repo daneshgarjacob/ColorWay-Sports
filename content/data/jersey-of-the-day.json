@@ -2441,6 +2441,50 @@
    ],
    "shopQuery": "Chicago Bears Rivalries jersey",
    "_editorNote": "Added by the Fri 12/25 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in nfl-rivalries-uniforms-2026-ranked and bears-jerseys-2026-ranked. Image is the team's reveal graphic already on the site (rivalries-monsters-group.jpg). Tweet is the Bears' Dec. 25 locker room post, opened in Chrome and all four photos viewed 12/25. 1-4 in orange helmets is from our orange helmets story. Why-line is a placeholder. Final Bears 21, Packers 19 added 12/25 with both looks confirmed from ESPN game photos; story and why-line moved to past tense, orange helmet record now 2-4."
+  },
+  "2026-12-26": {
+   "team": "Indianapolis Colts",
+   "teamShort": "Colts",
+   "league": "NFL",
+   "season": "2026",
+   "edition": "Indiana Nights alternate (its only game this season)",
+   "jerseyName": "Blue Indiana Nights Jersey (Black Helmet, Heathered Blue Jersey With Black Trim, Blue Pants)",
+   "colorwayGrade": "A-",
+   "image": "/images/jersey-of-the-day/colts-indiana-nights-2026-12-26.jpg",
+   "imageAlt": "The Colts' Indiana Nights graphic for the Bengals game: a Colts player, No. 28, running in the black helmet, heathered blue jersey with black trim and blue pants, in front of close-ups of the Indiana C logo, the black helmet and the blue and white stripes",
+   "imagePosition": "center 60%",
+   "credit": {
+    "text": "Indianapolis Colts",
+    "url": "https://x.com/Colts/status/2135847113594646903",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/Colts/status/2135847113594646903",
+    "label": "\"Saturday's uni deets,\" the Colts' Indiana Nights post, December 23"
+   },
+   "worn": {
+    "date": "2026-12-26",
+    "matchup": "vs. Cincinnati Bengals, 4:30 p.m. ET on NFL Network, Lucas Oil Stadium",
+    "status": "Confirmed",
+    "note": "Confirmed by the Colts' December 23 post. It is the only Indiana Nights game on the 2026 schedule. The Bengals are confirmed in the striped orange helmet, white jersey and orange pants."
+   },
+   "why": "A black helmet on a team that always wears white ones, and the jersey still stays Colts blue. We gave it an A-, the best grade in the Colts' closet.",
+   "whyPlaceholder": true,
+   "story": "The Colts wear Indiana Nights against the Bengals on Saturday at Lucas Oil Stadium, the only game it is scheduled for this season. The team says the uniform is inspired by the blue and black of the Indiana night sky. The helmet is black with a heather blue stripe, and the Colts' regular helmet is white, so it is the first thing most people notice. The jersey is the Colts' blue in a heathered texture with black trim around the numbers and sleeves and two stripes across the shoulders, and the pants are blue. The logo is a C with the outline of Indiana cut out of it. Indiana Nights debuted in 2023 and this is its fourth season. Last year the Colts wore it on Monday Night Football against the 49ers and lost 48-27. The Bengals are in the striped orange helmet, white jersey and orange pants. We graded Indiana Nights an A- and ranked it first of the four Colts jerseys.",
+   "scheduleSlug": "colts-uniform-schedule-2026",
+   "scheduleLabel": "Colts 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "why-are-the-colts-wearing-black-helmets-indiana-nights-bengals",
+     "label": "Why are the Colts wearing black helmets?"
+    },
+    {
+     "slug": "colts-jerseys-2026-ranked",
+     "label": "Colts jerseys, ranked and graded"
+    }
+   ],
+   "shopQuery": "Indianapolis Colts Indiana Nights jersey",
+   "_editorNote": "Added by the Sat 12/26 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in colts-jerseys-2026-ranked. Image and tweet are the Colts' Dec. 23 Indiana Nights post, opened in Chrome and the graphic viewed 12/26. Facts are from our Colts black helmets story. Why-line is a placeholder. Needs tonight's final and a game-photo check."
   }
  }
 }
