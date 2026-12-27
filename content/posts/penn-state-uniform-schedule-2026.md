@@ -3,7 +3,7 @@ title: "Penn State Uniform Schedule 2026: Every Jersey and When the Nittany Lion
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-26"
 excerpt: "What Penn State wears every game in 2026: the plain white helmet, no names on the jerseys, and the navy and white sets week by week."
 gradient: "linear-gradient(135deg, #041E42 0%, #14336b 55%, #ffffff 130%)"
 cardStyle: words
@@ -69,6 +69,13 @@ The no-names rule is the part people ask about. Penn State leaves the back of th
 **November 21 vs. Rutgers.** Navy expected. **Worn: white helmet, navy jersey, white pants**, confirmed from the team's game photos, in the final home game of the season. Rutgers wore a black helmet, white jersey and black pants. **Final: Rutgers 25, Penn State 24.**
 
 **November 28 at Maryland.** White expected. **Worn: white helmet, white jersey, white pants**, confirmed from Maryland's game photography. **Final: Penn State 27, Maryland 26.**
+
+**December 30 vs. Kentucky, Music City Bowl (Nashville).** ★ Confirmed: **white jersey.** **Update, December 26:** Penn State posted a "Wear White" graphic that shows the white jersey with navy numbers and the Liberty Mutual Music City Bowl patch on the chest, next to the Big Ten logo. The helmet and pants were not shown. Kickoff is 3 p.m. ET on ESPN at Nissan Stadium. Every bowl is on the [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/PennStateFball/status/2136879246895464952"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Penn State's Music City Bowl jersey, December 26, via <a href="https://x.com/PennStateFball" target="_blank" rel="noopener">@PennStateFball</a></p>
 
 ## The Bottom Line
 

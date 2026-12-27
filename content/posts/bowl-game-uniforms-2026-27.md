@@ -15,6 +15,8 @@ teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-stat
 
 This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
 
+**Update, Saturday, December 26, night:** **Penn State** posted a white jersey with the Music City Bowl patch for Wednesday's game against Kentucky and asked its fans to wear white. The post is in the Music City Bowl section below.
+
 **Update, Saturday, December 26, evening:** **Duke** showed a white helmet, white jersey and blue pants for the Holiday Bowl against Arizona on Monday, in a video filmed in San Diego. **Wake Forest** posted a video of the Rose Bowl patch being sewn onto a black jersey, six days before the quarterfinal against Texas. Both posts are in their game sections below.
 
 **Update, Saturday, December 26, afternoon:** **Central Michigan** posted a maroon helmet and a maroon jersey for the 68 Ventures Bowl against Marshall, a few hours before kickoff. Marshall posted a green jersey on Friday, so neither team posted white. The post is in the 68 Ventures Bowl section below.
@@ -707,7 +709,12 @@ Game page: [Gator Bowl](/bowl-games/gator-bowl-2026).
 
 *Liberty Mutual Music City Bowl. Wednesday, December 30, 3 p.m. ET on ESPN, Nissan Stadium, Nashville.*
 
-**Penn State: white jersey (Expected).** Not posted yet. Penn State is the visiting team in ESPN's listing. [Penn State 2026 uniform schedule](/stories/penn-state-uniform-schedule-2026).
+**Penn State: white jersey (Confirmed).** Penn State posted a "Wear White" graphic on December 26 that asks fans to wear white to the game. It shows a **white jersey** with navy numbers and the gold and navy Liberty Mutual Music City Bowl patch on the chest, next to the Big Ten logo. The helmet and pants were not shown. Penn State wore the white jersey with its white helmet and white pants at Temple, Michigan, Washington and Maryland this season. [Penn State 2026 uniform schedule](/stories/penn-state-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/PennStateFball/status/2136879246895464952"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Penn State's Music City Bowl jersey, December 26, via <a href="https://x.com/PennStateFball" target="_blank" rel="noopener">@PennStateFball</a></p>
 
 **Kentucky: blue jersey (Expected).** Not posted yet. Kentucky is the home team in ESPN's listing, and blue is its home jersey this season. [Kentucky 2026 uniform schedule](/stories/kentucky-uniform-schedule-2026).
 
