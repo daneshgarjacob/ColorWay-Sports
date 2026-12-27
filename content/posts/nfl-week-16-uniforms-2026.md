@@ -3,7 +3,7 @@ title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bea
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, the Bengals won 41-23 against the Colts in Indiana Nights, and the Commanders won 17-10 at the Vikings in the all-white Winter Warrior, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
@@ -170,7 +170,7 @@ Burgundy and gold against white, gray and purple. See the [Vikings 2026 uniform 
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Saints' all-white alternate for Week 12 at Cincinnati, November 26, via <a href="https://x.com/Saints" target="_blank" rel="noopener">@Saints</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX.** New Orleans published its jersey and helmet plan on September 7, and this is the third and last date for the **white alternate**, **scheduled**: the **white helmet with a white jersey and gold numbers**. The Saints wore white pants with it both times this season and are 1-1, a win at the Giants and a loss at Cincinnati. The captains pick the pants the week of the game.
+**Sunday, 1:00 p.m. ET, FOX.** New Orleans published its jersey and helmet plan on September 7, and this is the third and last date for the **white alternate**, now **confirmed**: the **white helmet with a white jersey and gold numbers**, as [the Saints' locker room photos on Sunday morning](https://x.com/Saints/status/2137199098843332916) show. The Saints wore white pants with it both times this season and are 1-1, a win at the Giants and a loss at Cincinnati. The captains pick the pants the week of the game.
 
 Arizona took the opening. The Cardinals are **confirmed** in the **white helmet, Cardinal red jersey and red pants**, one of two red road dates on the schedule they published September 1. They are 2-2 in red this season, every time with the white helmet and red pants.
 
@@ -288,9 +288,9 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Cleveland Browns At Baltimore Ravens
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-white-road.jpg" alt="Cleveland Browns white road jersey, expected at the Ravens in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg" alt="Baltimore Ravens purple home jersey, expected against the Browns in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-white-road.jpg" alt="Cleveland Browns white road jersey, confirmed at the Ravens in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg" alt="Baltimore Ravens purple home jersey, expected against the Browns in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Expected</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, CBS.** Baltimore is **expected** in **purple** with the black helmet, its standard home jersey. The Ravens are 2-2 in it this season. Cleveland is **expected** in **white** with the orange helmet, and the Browns are 1-5 in white against 7-1 in brown. See the [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
+**Sunday, 1:00 p.m. ET, CBS.** Baltimore is **expected** in **purple** with the black helmet, its standard home jersey. The Ravens are 2-2 in it this season. Cleveland is **confirmed** in **white** with the orange helmet, as [the Browns' locker room photos on Sunday morning](https://x.com/Browns/status/2137189270469447972) show, and the Browns are 1-5 in white against 7-1 in brown. See the [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) and the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
 
 ### Tennessee Titans At Las Vegas Raiders
 
@@ -326,9 +326,9 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Tampa Bay Buccaneers at Atlanta Falcons**, 1:00 p.m. ET, CBS. Buccaneers: pewter helmet, white jersey, white pants (confirmed). Falcons: black helmet, red jersey, white pants (confirmed).
 - **Carolina Panthers at Pittsburgh Steelers**, 1:00 p.m. ET, FOX. Panthers: silver helmet, white jersey, white pants (confirmed). Steelers: black helmet, black jersey (expected).
 - **Los Angeles Chargers at Miami Dolphins**, 1:00 p.m. ET, FOX. Chargers: white jersey, gold pants (scheduled). Dolphins: white helmet, aqua jersey (expected).
-- **Arizona Cardinals at New Orleans Saints**, 1:00 p.m. ET, FOX. Cardinals: white helmet, Cardinal red jersey, red pants (confirmed). Saints: white helmet, white alternate jersey (scheduled).
+- **Arizona Cardinals at New Orleans Saints**, 1:00 p.m. ET, FOX. Cardinals: white helmet, Cardinal red jersey, red pants (confirmed). Saints: white helmet, white alternate jersey (confirmed).
 - **New England Patriots at New York Jets**, 1:00 p.m. ET, CBS. Patriots: silver helmet, white jersey (expected). Jets: Gotham City Rivalries, black helmet, dark green jersey (confirmed).
-- **Cleveland Browns at Baltimore Ravens**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Ravens: black helmet, purple jersey (expected).
+- **Cleveland Browns at Baltimore Ravens**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (confirmed). Ravens: black helmet, purple jersey (expected).
 - **Tennessee Titans at Las Vegas Raiders**, 4:05 p.m. ET, FOX. Titans: white helmet, white jersey (expected). Raiders: silver helmet, black jersey (expected).
 - **San Francisco 49ers at Kansas City Chiefs**, 4:25 p.m. ET, CBS. 49ers: gold helmet, white jersey (scheduled). Chiefs: red helmet, red jersey (expected).
 - **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black helmet, black jersey, black pants (confirmed). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (scheduled).

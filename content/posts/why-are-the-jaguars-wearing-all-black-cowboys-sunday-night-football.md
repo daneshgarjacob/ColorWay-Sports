@@ -3,7 +3,8 @@ title: "Why Are The Jaguars Wearing All Black Against The Cowboys? Dark Mode On 
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-26"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
+homepageHero: "2026-12-27"
 excerpt: "Why are the Jaguars wearing all black against the Cowboys? Dallas is in white at home, so Jacksonville can wear a dark jersey on the road, and the team picked black from helmet to socks. The Jaguars call it Dark Mode, and it is the first time they wear the black jersey in 2026."
 gradient: "linear-gradient(135deg, #101820 0%, #101820 55%, #006778 130%)"
 coverImage: "/images/posts/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football/cover.jpg"

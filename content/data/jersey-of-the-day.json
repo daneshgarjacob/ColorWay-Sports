@@ -2485,6 +2485,50 @@
    ],
    "shopQuery": "Indianapolis Colts Indiana Nights jersey",
    "_editorNote": "Added by the Sat 12/26 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in colts-jerseys-2026-ranked. Image and tweet are the Colts' Dec. 23 Indiana Nights post, opened in Chrome and the graphic viewed 12/26. Facts are from our Colts black helmets story. Why-line is a placeholder. Final Bengals 41, Colts 23 added 12/26 with both looks confirmed from the Colts' in-game photo (X post 2136959780266873052); story moved to past tense."
+  },
+  "2026-12-27": {
+   "team": "Denver Nuggets",
+   "teamShort": "Nuggets",
+   "league": "NBA",
+   "season": "2026-27",
+   "edition": "Classic Edition, Denver Rockets throwback (first time worn)",
+   "jerseyName": "Orange Denver Rockets Throwback (Orange Jersey, Black DENVER With White Outline, Orange Shorts)",
+   "colorwayGrade": "B",
+   "image": "/images/posts/why-are-the-nuggets-wearing-orange-denver-rockets-pacers/cover.jpg",
+   "imageAlt": "Two Nuggets players in the orange Denver Rockets throwback: an orange jersey with DENVER arched in black with a white outline, black numbers 11 and 14, black and white trim and orange shorts, in the team's graphic",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Denver Nuggets",
+    "url": "https://x.com/nuggets",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/nuggets/status/2109680726677520839",
+    "label": "\"50 years later, honoring our ABA roots,\" the Nuggets' reveal post, October 12"
+   },
+   "worn": {
+    "date": "2026-12-27",
+    "matchup": "vs. Indiana Pacers, 8:00 p.m. ET, Ball Arena",
+    "status": "Scheduled",
+    "note": "On the NBA's game-by-game uniform schedule for tonight. The Pacers are listed in their blue ABA throwback."
+   },
+   "why": "Denver trades navy and gold for Rockets orange for the first time tonight, against another ABA team in its own throwback. We gave it a B.",
+   "whyPlaceholder": true,
+   "story": "The Nuggets wear orange for the first time tonight, at home against the Pacers. It is a throwback to the Denver Rockets, the team's name from 1967 until 1974, and it marks 50 years since the ABA and NBA merged. The jersey is orange with DENVER arched across the chest in black with a white outline, numbers to match and black and white trim, and the shorts are orange. There is no navy or gold on it. Indiana is scheduled in its blue ABA throwback, so it is orange against blue between two teams that came out of the same league. Denver has nine games in orange this season. We graded the jersey a B when it came out because it looks nothing like the rest of what Denver wears.",
+   "scheduleSlug": "nuggets-uniform-schedule-2026-27",
+   "scheduleLabel": "Nuggets 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "why-are-the-nuggets-wearing-orange-denver-rockets-pacers",
+     "label": "Why are the Nuggets wearing orange against the Pacers?"
+    },
+    {
+     "slug": "nba-classic-edition-jerseys-courts-2026-27",
+     "label": "The four ABA throwbacks and their courts, graded"
+    }
+   ],
+   "shopQuery": "Denver Nuggets Classic Edition jersey",
+   "_editorNote": "Added by the Sun 12/27 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade in nuggets-uniform-schedule-2026-27 and the Nuggets orange story. Image is that story's cover (the team's graphic). Tweet URL is the Oct. 12 reveal post already embedded in the story; not re-opened this run. Facts are from our Nuggets orange story. Why-line is a placeholder. Needs tonight's final and a game-photo check, then move to past tense."
   }
  }
 }

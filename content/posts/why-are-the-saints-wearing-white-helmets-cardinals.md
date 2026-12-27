@@ -3,7 +3,7 @@ title: "Why Are The Saints Wearing White Helmets Against The Cardinals?"
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-24"
-updatedDate: "2026-12-24"
+updatedDate: "2026-12-27"
 excerpt: "Why are the Saints wearing white helmets against the Cardinals? It is the helmet that goes with their all-white alternate, and Sunday is its first game in the Superdome. Every white helmet game so far, the Saints' 2-2 record and what is on the helmet."
 gradient: "linear-gradient(135deg, #101820 0%, #4a4335 55%, #D3BC8D 130%)"
 cardStyle: words
@@ -14,7 +14,7 @@ league: nfl
 teams: ["new-orleans-saints", "arizona-cardinals"]
 ---
 
-**The Saints are wearing white helmets because they scheduled their white alternate uniform for this game, and the white helmet goes with it. It is the first time they wear it in the Superdome.** New Orleans hosts Arizona on Sunday, December 27, at 1:00 p.m. ET on FOX, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401873148).
+**The Saints are wearing white helmets because they scheduled their white alternate uniform for this game, and the white helmet goes with it. It is the first time they wear it in the Superdome.** New Orleans hosts Arizona on Sunday, December 27, at 1:00 p.m. ET on FOX, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401873148). The team confirmed it on Sunday morning: [the Saints' locker room photos on Sunday morning](https://x.com/Saints/status/2137199098843332916) show the white helmet with the gold facemask and the white jerseys with gold numbers hanging in the lockers.
 
 ## Quick Answers
 

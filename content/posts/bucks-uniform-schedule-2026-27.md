@@ -2,7 +2,7 @@
 title: "Bucks Jersey Schedule 2026-27: What The Bucks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-24"
+updatedDate: "2026-12-27"
 excerpt: "What are the Bucks wearing tonight? Every 2026-27 game's jersey, last game and next: 29 Association, 21 Icon, 19 Statement and 11 City nights."
 gradient: "linear-gradient(135deg, #00471B 0%, #EEE1C6 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["milwaukee-bucks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Thursday, December 24.** The Bucks wore the green Icon Edition jersey in their last game, a 104-96 loss to the Timberwolves on Wednesday, December 23. Next is Sunday, December 27 at the Magic, in the green Icon Edition jersey, with the Magic in the white pinstriped Association Edition jersey.
+**Updated Sunday, December 27.** The Bucks wore the green Icon Edition jersey in their last game, a 104-96 loss to the Timberwolves on Wednesday, December 23. Next is Sunday, December 27 at the Magic, in the green Icon Edition jersey, with the Magic in the white pinstriped Association Edition jersey.
 
 **Season so far:** 32 games played, 5-27. They have worn the Association Edition 14 times, the Icon Edition ten times and the Statement Edition eight times, every game as scheduled. For the full season the Association Edition is scheduled most, 31 games. The next special night is **Thursday, January 28 vs the Heat**: the cream City Edition jersey with green and blue stripes, its first game of the season, the first of 11 City Edition games left. Every game is in the table below.
 <!-- nba-now:end -->
