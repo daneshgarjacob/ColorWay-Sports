@@ -2,7 +2,7 @@
 title: "Chargers Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-27"
 excerpt: "The Chargers uniform this week and every 2026 game: powder blue at home, the navy Super Chargers nights and every jersey and pants combo."
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #001a37 130%)"
 coverImage: "/images/posts/chargers-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["los-angeles-chargers"]
 ---
 
 The Chargers did the thing we wish every team would do: on September 1 they published the entire 2026 uniform schedule, jersey and pants, for all 17 games. No projections needed anymore. Powder blue gets five of the eight home dates, the white road set covers eight of the nine away games, and the four alternate games we already knew about hold their spots: three all-navy Super Chargers nights at SoFi and the gold Charger Power trip to Tampa. Even the pants are locked in, and the pants are where this schedule gets interesting, because Los Angeles runs three different pant colors under each of its base jerseys. Here is the full Los Angeles Chargers 2026 uniform schedule, week by week, combo by combo.
+
+**Update, December 27:** the Chargers are **confirmed** in the **white helmet, white jersey and gold pants** at Miami. The team posted four locker room photos on Sunday morning captioned "unis check," showing the white helmet with the gold facemask, the white jersey with powder blue numbers outlined in gold, and gold pants. It matches the September 1 schedule. Kickoff is 1:00 p.m. ET on FOX.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/chargers/status/2137219190373454209"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Unis check," the Chargers' locker room in Miami, December 27, via <a href="https://x.com/chargers" target="_blank" rel="noopener">@chargers</a></p>
 
 **Update, December 18: what the Chargers wore in Week 15.** Los Angeles lost **31-21 to the San Francisco 49ers** on Thursday Night Football in **the white helmet, powder blue jersey, gold pants and powder blue socks**, as the team confirmed on December 16 and as ESPN's game photos show. The 49ers wore the white 1994 throwback, the gold helmet, white jersey and white pants. Next up is Week 16 at Miami on Sunday, December 27, at 1:00 p.m. ET on FOX. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
