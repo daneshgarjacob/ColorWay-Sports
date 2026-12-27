@@ -2,7 +2,7 @@
 title: "Every Philadelphia Eagles Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Eagles jerseys 2026, ranked and graded: Kelly Green, midnight green, the white road set and the black alternate, plus the dates for all four Philadelphia uniforms."
 gradient: "linear-gradient(135deg, #004C54 0%, #06282c 55%, #007A33 130%)"
@@ -125,7 +125,7 @@ We rank Kelly Green first with an A. The bright kelly green body, white numbers 
 
 **What jersey are the Eagles wearing this week?**
 
-In Week 2, Philadelphia visits the Tennessee Titans on Sunday, September 20, at 1:00 ET. The Eagles are projected in the white road jersey under the midnight green helmet, with midnight green pants our read. That is a projection until game day. In Week 1 against Washington, they wore the midnight green helmet, midnight green jersey and white pants.
+Week 17 is at the San Francisco 49ers on Sunday, January 3, at 4:25 p.m. ET, and Philadelphia is projected in white against the 49ers' red 1994 throwback. In Week 16, on Christmas Eve, the Eagles wore the Kelly Green throwback and lost 17-13 to the Texans. Every week is on our [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026).
 
 **Do the Eagles have a new jersey in 2026?**
 

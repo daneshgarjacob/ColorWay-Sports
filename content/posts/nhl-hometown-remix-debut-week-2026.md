@@ -2,7 +2,7 @@
 title: "Hometown Remix Debut Week: How All 10 NHL Teams Did In Their New Jerseys"
 category: "NHL"
 date: "2026-11-03"
-updatedDate: "2026-11-09"
+updatedDate: "2026-12-26"
 excerpt: "The best Hometown Remix jersey in the NHL debuts tonight against the team with the worst one. Penguins, Canadiens, Flyers and Blue Jackets on Tuesday, Sabres, Kings and Kraken on Wednesday, Oilers, Islanders and Utah on Thursday."
 gradient: "linear-gradient(135deg, #1E4FA0 0%, #0A1733 60%, #9ACD32 130%)"
 author: "jake-daneshgar"
@@ -205,6 +205,6 @@ No. Vegas is the road team, so it wears white. Its Remix is for home games.
 The Penguins', our No. 1 of all 32. The Sabres (No. 4) and Kings (No. 6) are next.
 
 **Which team wears its Remix jersey the most?**
-The Blue Jackets and Flyers, with 13 games each.
+The Flyers, with 13 games. The Blue Jackets started with 13 on their list and now have 11.
 
 *ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NHL or any of its teams.*

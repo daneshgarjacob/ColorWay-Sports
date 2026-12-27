@@ -2,7 +2,7 @@
 title: "Every Houston Texans Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Texans jerseys 2026, ranked and graded: Battle Red, the HOUSTON/US Rivalries set, Liberty White, Deep Steel Blue and the H-Town Blue alternate, plus when each of these uniforms appears."
 gradient: "linear-gradient(135deg, #03202F 0%, #12405c 55%, #A71930 130%)"
@@ -144,7 +144,7 @@ We rank Battle Red first with a B+. The red body with navy numbers outlined in w
 
 **What jersey are the Texans wearing this week?**
 
-In Week 2, Houston hosts the Cincinnati Bengals at NRG Stadium on Sunday, September 20, at 1:00 ET, and the Texans are expected in the Deep Steel Blue home jersey under the navy helmet, with white pants our read. That is a projection until game day. In Week 1 against Buffalo they wore the navy helmet, Liberty White jersey and white pants.
+Week 17 is at the Green Bay Packers on Monday Night Football, January 4, at 8:15 p.m. ET, and Houston is projected in white. In Week 16 at Philadelphia, on Christmas Eve, the Texans wore the navy helmet, white jersey and red pants and won 17-13. Every week is on our [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 **Do the Texans have a new jersey in 2026?**
 

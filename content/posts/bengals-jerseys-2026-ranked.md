@@ -106,7 +106,7 @@ We rank the orange alternate first and grade it an A-. It puts Cincinnati's defi
 
 **What jersey are the Bengals wearing this week?**
 
-Week 2 is at the Houston Texans on Sunday, September 20 at 1:00 p.m. ET. The Bengals are projected in the white jersey with the orange helmet and white pants, and Houston is projected in its Deep Steel Blue home jersey. Neither team has confirmed, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 17 is at home against the Baltimore Ravens on Thursday, December 31, at 8:15 p.m. ET, the White Bengal Stripe night, and Cincinnati is projected in the standard white jersey. In Week 16 at Indianapolis, on Saturday, December 26, the Bengals wore the striped orange helmet, white jersey and orange pants and won 41-23. Every week is on our [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
 
 **Do the Bengals have a new jersey in 2026?**
 

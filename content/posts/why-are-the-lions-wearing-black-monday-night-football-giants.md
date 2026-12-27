@@ -33,9 +33,9 @@ From the photos the team posted:
 
 - **Helmet:** blue, with a black stripe down the middle, a black lion on each side and a black facemask.
 - **Jersey:** black, with blue numbers outlined in silver, LIONS across the chest, and blue and silver stripes on the sleeves.
-- **Pants:** black.
+- **Pants:** not confirmed yet for this game. The earlier photos show black pants, and Detroit has worn black pants with this jersey both times this season.
 
-The photos are from earlier games in the uniform, and none of them shows the socks. [ESPN's Week 16 uniform story](https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms) also has Detroit in the blue helmet and black jersey, and lists the pants as TBA. Both times the Lions wore the black jersey this season, the pants were black too.
+The photos are from earlier games in the uniform, and none of them shows the socks. [ESPN's Week 16 uniform story](https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms) also has Detroit in the blue helmet and black jersey, and lists the pants as TBA.
 
 ## What Is Detroit's Record In Black This Season?
 
@@ -81,7 +81,7 @@ They are at home, so they choose the jersey, and they chose the black alternate 
 
 **What are the Lions wearing on Monday Night Football?**
 
-The blue helmet, black jersey and black pants, as shown in the photos the team posted on December 26.
+The blue helmet and black jersey, as shown in the photos the team posted on December 26. The pants are not confirmed yet. Detroit wore black pants with this jersey both times this season.
 
 **What is the Lions' record in black this season?**
 

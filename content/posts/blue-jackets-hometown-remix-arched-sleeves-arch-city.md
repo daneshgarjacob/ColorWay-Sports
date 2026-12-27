@@ -3,7 +3,7 @@ title: "Why Do The Blue Jackets' Hometown Remix Jerseys Have Arched Sleeves? The
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-05"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-26"
 excerpt: "The Columbus Blue Jackets' gray Hometown Remix sweater has an arched sleeve design for the Arch City, Columbus's old nickname. What the arches were, why they first went up in 1888 for a reunion of Union Civil War veterans, how that ties to the Blue Jackets name, and when Columbus wears the jersey next, against the Wild on December 10."
 gradient: "linear-gradient(135deg, #5f6670 0%, #002654 60%, #CE1126 135%)"
 cardStyle: words
@@ -92,7 +92,7 @@ Thursday, December 10 against the Minnesota Wild at Nationwide Arena. The Wild a
 
 **How many times will Columbus wear the Hometown Remix jersey?**
 
-The team says 13 times this season, from November 3 through December 31.
+The team's list now has 11 dates, from November 3 through December 27. An earlier version had 13, with December 19 against the Kings and December 31 against the Capitals.
 
 **What is Columbus's record in the Hometown Remix jersey?**
 

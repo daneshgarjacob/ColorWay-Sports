@@ -107,7 +107,7 @@ We rank the Hail Raiser first with an A. Its black jersey keeps burgundy and gol
 
 **What jersey are the Commanders wearing this week?**
 
-In Week 2, Washington visits the Dallas Cowboys on Sunday, September 20, at 4:25 ET. Dallas has confirmed its all-white Color Rush, so Washington is projected in the burgundy jersey under the burgundy helmet, with gold pants our read. That is a projection until kickoff. In Week 1 at Philadelphia, the Commanders wore the burgundy helmet, white jersey and white pants.
+Week 17 is at the Jacksonville Jaguars on Saturday, January 2, at 4:30 p.m. ET on NBC, and Washington is scheduled in white on the uniform schedule the team published. The pants come with the team's game-week post. In Week 16 at Minnesota, on Saturday, December 26, the Commanders wore the burgundy helmet, burgundy jersey and gold pants and won 17-10. Every week is on our [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026).
 
 **Do the Commanders have a new jersey in 2026?**
 

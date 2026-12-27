@@ -2,6 +2,7 @@
 title: "NHL Hometown Remix Jerseys Ranked: All 32 From Worst To Best (Vegas Is Last)"
 category: NHL
 date: "2026-11-02"
+updatedDate: "2026-12-26"
 excerpt: "All 32 NHL Hometown Remix jerseys, ranked by Jake Daneshgar from worst to best. The Penguins' pop-art sweater is No. 1, the Capitals are No. 2, and the Golden Knights' casino jersey is dead last. We also rank the Panthers' coral near the bottom and the Blackhawks' green in the middle."
 gradient: "linear-gradient(135deg, #1b2733 0%, #111a24 55%, #5ec8f0 130%)"
 author: "jake-daneshgar"
@@ -134,7 +135,7 @@ New Jersey did the dark-base-with-a-pop look the best of this group. The big red
 
 A gray sweater with the Stadium Series cannon on the chest. We do not like gray as a base, and a team called the Blue Jackets wearing a gray jacket is a strange choice.
 
-**First worn Tuesday, Nov. 3 vs. Colorado. 13 games, the most in the league.** [Blue Jackets uniform schedule](/stories/blue-jackets-uniform-schedule-2026-27)
+**First worn Tuesday, Nov. 3 vs. Colorado. 11 games on the team's list.** [Blue Jackets uniform schedule](/stories/blue-jackets-uniform-schedule-2026-27)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BlueJacketsNHL/status/2117279050406248936"></a></blockquote>

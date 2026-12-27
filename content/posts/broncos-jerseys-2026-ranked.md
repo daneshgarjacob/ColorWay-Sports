@@ -2,7 +2,7 @@
 title: "Every Denver Broncos Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Broncos jerseys 2026, ranked and graded: Sunset Orange, Summit White, Midnight Navy and the Orange Crush throwback uniforms, with every date Denver wears them."
 gradient: "linear-gradient(135deg, #0C2340 0%, #16345c 55%, #FB4F14 130%)"
@@ -122,7 +122,7 @@ We rank the Orange Crush throwback first with an A. The royal blue helmet with t
 
 **What jersey are the Broncos wearing this week?**
 
-In Week 2, Denver hosts the Jacksonville Jaguars at Empower Field on Sunday, September 20, at 4:05 ET, in Sunset Orange, which the team published before the season. The navy helmet and white pants are our read until game day. In Week 1 at Kansas City, the Broncos wore the white helmet, white jersey and white pants.
+Week 17 is at the New England Patriots on Sunday Night Football, January 3, at 8:20 p.m. ET, and Denver is scheduled in Summit White, which the team published before the season. In Week 16, on Christmas Day, the Broncos wore the white helmet, Midnight Navy jersey and white pants and lost 24-20 to the Bills. Every week is on our [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026).
 
 **Do the Broncos have a new jersey in 2026?**
 

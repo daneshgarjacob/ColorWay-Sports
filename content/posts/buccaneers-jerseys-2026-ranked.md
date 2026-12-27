@@ -2,7 +2,7 @@
 title: "Every Tampa Bay Buccaneers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "Tampa Bay Buccaneers jerseys 2026, ranked: the Creamsicle throwback, red home, white road and the new All-Pewter set, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #34302B 0%, #1a1815 55%, #D50A0A 130%)"
 author: "colorway-sports-staff"
@@ -115,7 +115,7 @@ We rank the Creamsicle throwback first and grade it an A+. Orange and red on whi
 
 **What jersey are the Buccaneers wearing this week?**
 
-Week 2 is at home against the Cleveland Browns on Sunday, September 20 at 1:00 p.m. ET. Tampa Bay is projected in the red home jersey under the pewter helmet, with pewter pants as our read, and Cleveland is projected in white under the orange helmet. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at the Atlanta Falcons on Sunday, December 27, at 1:00 p.m. ET, and Tampa Bay has confirmed the pewter helmet, white jersey and white pants. Week 17 is at home against the Rams on Sunday, January 3, at 1:00 p.m. ET, and the Buccaneers are projected in red. Every week is on our [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
 
 **Do the Buccaneers have a new jersey in 2026?**
 

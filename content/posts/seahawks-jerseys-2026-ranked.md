@@ -2,7 +2,7 @@
 title: "Every Seattle Seahawks Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "Seahawks jerseys 2026, ranked: all four Seattle uniforms graded, from the white road set up to the royal blue throwback, plus when each one is worn."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a6b 55%, #69BE28 130%)"
 coverImage: "/images/posts/seahawks-jerseys-2026-ranked/cover.jpg"
@@ -123,7 +123,7 @@ We rank the royal blue throwback first and grade it an A-. Its white block numbe
 
 **What jersey are the Seahawks wearing this week?**
 
-Week 2 is at the Arizona Cardinals on Sunday, September 20 at 4:25 ET. Seattle is projected in the white road jersey under the navy helmet, with navy pants as our read, against Arizona's confirmed desert Rivalries uniform. The [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) logs the real combination once the game is played.
+Week 17 is at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, and Seattle is projected in white. In Week 16, on Christmas Day, the Seahawks wore the Rivalries uniform, the green helmet, light grey jersey and light grey pants, and beat the Rams 20-13. Every week is on our [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
 
 **Do the Seahawks have a new jersey in 2026?**
 

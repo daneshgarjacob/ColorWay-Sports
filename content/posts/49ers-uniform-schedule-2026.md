@@ -2,7 +2,7 @@
 title: "49ers Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-26"
 excerpt: "The 49ers uniform this week and every 2026 game: the 1994 throwbacks three times and the all-black Rivalries uniform in Week 14 vs. the Rams."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
 coverImage: "/images/posts/49ers-uniform-schedule-2026/cover.jpg"
@@ -62,7 +62,7 @@ Want them graded instead? Here is [every San Francisco 49ers jersey ranked](/sto
 
 The 1994 throwbacks are widely considered some of the best throwbacks in NFL history, and for good reason. They pull straight from the team that won Super Bowl XXIX, deep brick-red jerseys, the drop-shadow "49ers" wordmark treatment, and that unmistakable oversized striping, and every detail feels earned rather than manufactured. When San Francisco wears these, it is not a costume, it is a callback to the greatest era in franchise history.
 
-The 49ers are giving them a real run in 2026: the red version comes out on the road at Dallas in Week 10 and again at home in a Week 17 primetime spot against the Eagles, and the white version gets a single Thursday-night appearance against the Chargers in Week 15. We grade the set an A-, and the only thing keeping it from a flat A is that the modern helmet does not quite match the vintage feel of the rest of the kit. Everything below the neck is perfect.
+The 49ers are giving them a real run in 2026: the red version comes out on the road at Dallas in Week 10 and again at home in Week 17 against the Eagles, and the white version gets a single Thursday-night appearance against the Chargers in Week 15. We grade the set an A-, and the only thing keeping it from a flat A is that the modern helmet does not quite match the vintage feel of the rest of the kit. Everything below the neck is perfect.
 
 
 ## The Black Rivalries: The One That Divides the Faithful
@@ -89,7 +89,7 @@ The 49ers wear their standard scarlet and white for most of the season, includin
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: #AA0000;"><span style="font-weight: 800; color: #ffffff;">Week 10 &middot; at Cowboys</span><span style="color: #ffe3e3; font-weight: 700;">Red 1994 throwback</span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: #1d1d1d;"><span style="font-weight: 800; color: #ffffff;">Week 14 &middot; vs. Rams</span><span style="color: #d8b45a; font-weight: 700;">Black Rivalries</span></div>
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: #f6f6f8;"><span style="font-weight: 800; color: #1a1a1a;">Week 15 &middot; at Chargers (TNF)</span><span style="color: #6b7180; font-weight: 700;">White 1994 throwback</span></div>
-<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: #AA0000;"><span style="font-weight: 800; color: #ffffff;">Week 17 &middot; vs. Eagles (primetime)</span><span style="color: #ffe3e3; font-weight: 700;">Red 1994 throwback</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: #AA0000;"><span style="font-weight: 800; color: #ffffff;">Week 17 &middot; vs. Eagles</span><span style="color: #ffe3e3; font-weight: 700;">Red 1994 throwback</span></div>
 </div>
 
 ## The Full 2026 49ers Uniform Schedule, Week by Week
@@ -155,7 +155,7 @@ Four looks. The scarlet home jersey carries most of the season, the white road s
 
 **When do the 49ers wear the 1994 throwbacks in 2026?**
 
-Three times. The red 1994 throwback comes out on the road at Dallas in Week 10 and at home against the Eagles in a Week 17 primetime game, and the white 1994 throwback gets one Thursday-night appearance against the Chargers in Week 15.
+Three times. The red 1994 throwback comes out on the road at Dallas in Week 10 and at home against the Eagles in Week 17, and the white 1994 throwback gets one Thursday-night appearance against the Chargers in Week 15.
 
 **When do the 49ers wear the black Rivalries uniform in 2026?**
 

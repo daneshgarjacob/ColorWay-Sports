@@ -2,7 +2,7 @@
 title: "Every San Francisco 49ers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "49ers jerseys 2026, ranked and graded: scarlet, white, both 1994 throwback uniforms and the all-black Rivalries set, with every date San Francisco wears them."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
@@ -115,7 +115,7 @@ The red 1994 throwback is the best thing the 49ers own. It is the home jersey of
 
 Scarlet is the franchise's best color, and the drop-shadow numbers give it the contrast the modern scarlet set lacks. It carries the same A- as the white version, held back only by the modern gold helmet, and it ranks first because it is the one San Francisco trusts with its biggest dates.
 
-When it is worn in 2026: twice, both confirmed. Week 10 at the Cowboys on Sunday, November 15, where Dallas wears white at home and leaves the 49ers free to wear color, and Week 17 at home against the Eagles in primetime.
+When it is worn in 2026: twice, both confirmed. Week 10 at the Cowboys on Sunday, November 15, where Dallas wears white at home and leaves the 49ers free to wear color, and Week 17 at home against the Eagles on Sunday, January 3.
 
 ## Every San Francisco 49ers Jersey in 2026, at a Glance
 
@@ -147,7 +147,7 @@ We rank the red 1994 throwback first with an A-. The scarlet body, white numbers
 
 **What jersey are the 49ers wearing this week?**
 
-In Week 2, San Francisco hosts the Miami Dolphins at Levi's Stadium on Sunday, September 20, at 4:25 ET, and is projected in the scarlet home jersey with the gold helmet and gold pants. That is our read, not a team announcement. In Week 1 against the Rams in Melbourne, the 49ers wore the gold helmet, white jersey and gold pants.
+Week 16 is at the Kansas City Chiefs on Sunday, December 27, at 4:25 p.m. ET, and San Francisco is scheduled in white with the gold helmet. Week 17 is at home against the Eagles on Sunday, January 3, at 4:25 p.m. ET, in the red 1994 throwback, which the team has announced. Every week is on our [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
 
 **Do the 49ers have a new jersey in 2026?**
 

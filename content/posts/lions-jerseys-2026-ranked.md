@@ -2,7 +2,7 @@
 title: "Every Detroit Lions Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Lions jerseys 2026, ranked and graded: the Honolulu blue home and white road uniforms, plus the silver Rivalries set Detroit wears once, on November 1."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
@@ -104,7 +104,7 @@ We rank the Honolulu blue home jersey first with an A-. It pairs white numbers a
 
 **What jersey are the Lions wearing this week?**
 
-In Week 2, Detroit plays at the Buffalo Bills on Thursday, September 17, on Thursday Night Football, the first regular-season game at the new Highmark Stadium. The Lions are projected in the white road jersey under the silver helmet, with silver pants as our read, against Buffalo's confirmed white helmet, royal blue jersey and white pants. That is a projection until kickoff. In Week 1 against the Saints, Detroit wore the silver helmet, blue jersey and blue pants.
+Week 16 is at home against the New York Giants on Monday Night Football, December 28, at 8:15 p.m. ET, and Detroit has confirmed the blue helmet and black alternate jersey. The pants are not confirmed yet. Week 17 is at the Bears on Sunday, January 3, at 4:25 p.m. ET, and the Lions are projected in white. Every week is on our [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
 
 **Do the Lions have a new jersey in 2026?**
 

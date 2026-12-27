@@ -2,7 +2,7 @@
 title: "Every Tennessee Titans Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "Tennessee Titans jerseys 2026, ranked: the new white and Titans Blue sets and the Music City Rivalries uniform, graded with the helmet, pants and every date."
 gradient: "linear-gradient(135deg, #4B92DB 0%, #2b6ea8 55%, #0C2340 130%)"
 author: "colorway-sports-staff"
@@ -97,7 +97,7 @@ We rank the white road jersey first with an A-. TENNESSEE across the chest in li
 
 **What jersey are the Titans wearing this week?**
 
-Week 2 is at home against the Philadelphia Eagles on Sunday, September 20 at 1:00 p.m. ET, and Tennessee is projected in Titans Blue under the white helmet with the white pants it wore in Week 1. Philadelphia is projected in white. That is a projection until kickoff, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after the game.
+Week 16 is at the Las Vegas Raiders on Sunday, December 27, at 4:05 p.m. ET, and Tennessee is projected in the white helmet and white jersey. Week 17 is at home against the Steelers on Sunday, January 3, at 1:00 p.m. ET, and the Titans are projected in Titans Blue. Every week is on our [Titans 2026 uniform schedule](/stories/titans-uniform-schedule-2026).
 
 **Do the Titans have a new jersey in 2026?**
 

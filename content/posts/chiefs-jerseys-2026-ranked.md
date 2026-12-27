@@ -2,7 +2,7 @@
 title: "Every Kansas City Chiefs Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-26"
 excerpt: "Kansas City Chiefs jerseys 2026, ranked: red at home and white on the road, both graded, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 author: "colorway-sports-staff"
@@ -77,7 +77,7 @@ We rank the red home jersey first and grade it an A. The red is rich without bei
 
 **What jersey are the Chiefs wearing this week?**
 
-Week 2 is at home against the Indianapolis Colts on Sunday, September 20 on Sunday Night Football. Kansas City is projected in the red helmet, red jersey and white pants, the same look it wore in Week 1, and Indianapolis is projected in white. Neither team has confirmed, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at home against the San Francisco 49ers on Sunday, December 27, at 4:25 p.m. ET, and Kansas City is projected in the red helmet and red jersey. Week 17 is at the Chargers on Saturday, January 2, at 8:00 p.m. ET, and the Chiefs are projected in white. Every week is on our [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026).
 
 **Do the Chiefs have a new jersey in 2026?**
 

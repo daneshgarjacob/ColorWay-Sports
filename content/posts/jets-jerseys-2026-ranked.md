@@ -2,7 +2,7 @@
 title: "Every New York Jets Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "New York Jets jerseys 2026, ranked: Legacy Green, Legacy White, the Classic throwback and Gotham City, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 55%, #1f7a55 130%)"
 author: "colorway-sports-staff"
@@ -115,7 +115,7 @@ We rank Legacy Green first and grade it an A-. No other NFL team wears that shad
 
 **What jersey are the Jets wearing this week?**
 
-Week 2 is at home against the Green Bay Packers on Sunday, September 20 at 1:00 p.m. ET, and the Jets have confirmed the White Out: the new white helmet with a white facemask, the white jersey and white pants. Green Bay has confirmed a gold helmet, green jersey and gold pants. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at home against the New England Patriots on Sunday, December 27, at 1:00 p.m. ET, and the Jets have confirmed the Gotham City Rivalries uniform, with a black helmet and a dark green jersey. Week 17 is at home against the Vikings on Sunday, January 3, at 1:00 p.m. ET, and New York is projected in green. Every week is on our [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026).
 
 **Do the Jets have a new jersey in 2026?**
 

@@ -3,7 +3,7 @@ title: "Commanders White Jersey With Gold Pants: Every Game In The Look In 2026,
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-07"
-updatedDate: "2026-12-08"
+updatedDate: "2026-12-26"
 excerpt: "The Washington Commanders wore the burgundy helmet, white jersey and gold pants in a 27-20 loss at Tennessee on December 6, 2026, the same combination as Week 6 at San Francisco. We love this look. Every game Washington has worn it, the record, the history of the gold pants since 1937 and what the Commanders wear next."
 gradient: "linear-gradient(135deg, #5A1414 0%, #FFFFFF 55%, #FFB612 120%)"
 coverImage: "/images/posts/commanders-white-jersey-gold-pants-2026/cover.jpg"
@@ -44,9 +44,9 @@ When a fan account asked whether the white-on-gold look was a thumbs up or a thu
 - **What did the Commanders wear against the Titans?** The burgundy helmet with the gold facemask, the white jersey, gold pants and white socks, as the team posted on December 4 and as ESPN's game photos show.
 - **Have the Commanders worn white with gold pants before this season?** Yes, once: Week 6 at the San Francisco 49ers on Monday Night Football, October 19.
 - **What is Washington's record in white with gold pants in 2026?** 0-2: a 23-17 loss at San Francisco and a 27-20 loss at Tennessee.
-- **What is Washington's record in gold pants overall in 2026?** 1-3, counting the two burgundy-and-gold home games.
+- **What is Washington's record in gold pants overall in 2026?** 2-3 through Week 16: 2-1 with the burgundy jersey and 0-2 with the white one.
 - **When did Washington bring the gold pants back?** In 2024, for the first time as a regular part of the uniform since 2018, per the team.
-- **What do the Commanders wear next?** Burgundy at home against Houston on Sunday, December 13, on the schedule the team published. The next white game is Week 17 at Jacksonville.
+- **What do the Commanders wear next?** White at Jacksonville in Week 17, on Saturday, January 2, on the schedule the team published. The pants come with the game-week post.
 
 ## The Look: Burgundy Helmet, White Jersey, Gold Pants
 
@@ -85,15 +85,17 @@ The white jersey became Washington's primary in 2026, after only three games as 
 
 ## Washington's Record In Every Combination This Season
 
-Washington is 5-6-1 through Week 13. In the **white jersey**, the team is **1-3-1**:
+Washington is 7-7-1 through Week 16. In the **white jersey**, the team is **1-3-1**:
 
 - **White over white pants:** 0-1, a 24-22 loss at Philadelphia in Week 1.
 - **White over burgundy pants:** 1-0-1, a 27-27 overtime tie with the Giants in Week 5 and a 27-17 win at Arizona in Week 12.
 - **White over gold pants:** 0-2, at San Francisco in Week 6 and at Tennessee in Week 13.
 
-In **gold pants** overall, Washington is **1-3**: the two white games plus two burgundy home games, a 27-10 win over the Eagles on Sunday Night Football in Week 8 and a 20-13 loss to the Rams in Week 9.
+In **gold pants** overall, Washington is **2-3**: the two white games plus three with the burgundy jersey, a 27-10 win over the Eagles on Sunday Night Football in Week 8, a 20-13 loss to the Rams in Week 9 and a 17-10 win at the Vikings in Week 16.
 
-The other results: all burgundy beat Seattle 33-31 in Week 3 and won 24-21 at the Giants in Week 10, burgundy over white pants lost 37-20 at Dallas in Week 2 and 30-13 to Indianapolis in London in Week 4, and the all-black Hail Raiser beat Cincinnati 22-20 on Monday Night Football in Week 11. Every game is logged, helmet to pants, in our [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+In the **burgundy jersey**, Washington is **5-3**: 3-0 with burgundy pants, 2-1 with gold pants and 0-2 with white pants.
+
+The other results: all burgundy beat Seattle 33-31 in Week 3, won 24-21 at the Giants in Week 10 and beat Houston 22-19 in overtime in Week 14, burgundy over white pants lost 37-20 at Dallas in Week 2 and 30-13 to Indianapolis in London in Week 4, and the all-black Hail Raiser beat Cincinnati 22-20 on Monday Night Football in Week 11 and lost 22-21 to Atlanta in Week 15. Every game is logged, helmet to pants, in our [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
 ## A Short History Of Washington's Gold Pants
 
@@ -103,17 +105,16 @@ The gold pants go back almost to the start of the franchise in Washington. Per t
 - **1979 to 2009:** burgundy or white pants for the next 31 years, with gold returning only for special occasions in **1994, 2002** (the 70th anniversary), **2003 and 2007**.
 - **2010 to 2018:** gold came back as a primary color in 2010, debuting in a Week 1 home win over the Dallas Cowboys on Sunday Night Football, and stayed for eight seasons. The last game before the break was Week 17 of 2018 against the Eagles.
 - **2024:** the team announced the return of the gold pants on July 9, 2024, the first time since 2018 they were a regular part of the uniform.
-- **2026:** the redesigned uniforms keep them. Washington has worn gold pants in four games this season, two with burgundy and two with white.
+- **2026:** the redesigned uniforms keep them. Washington has worn gold pants in five games this season, three with burgundy and two with white.
 
 Source: the Commanders' [July 9, 2024 announcement](https://www.commanders.com/news/commanders-bring-back-gold-pants-for-2024-season) on Commanders.com.
 
 ## What The Commanders Wear Next
 
-- **Week 14, Sunday, December 13:** Houston at home, 1:00 p.m. ET on CBS. **Burgundy** on the schedule the team published; the pants come with the game-week post.
-- **Week 15, Sunday, December 20:** Atlanta at home. The **Hail Raiser**, all black, its second and last game of 2026.
-- **Week 16, Sunday, December 27:** at Minnesota, **burgundy**.
-- **Week 17, Sunday, January 3:** at Jacksonville, **white**, the last white game of the regular season.
-- **Week 18, Sunday, January 10:** Dallas at home, **burgundy**.
+- **Week 17, Saturday, January 2:** at Jacksonville, 4:30 p.m. ET on NBC. **White** on the schedule the team published, the last white game of the regular season. The pants come with the game-week post.
+- **Week 18:** Dallas at home, **burgundy**. The NFL sets the date after Week 17.
+
+In the last game, Week 16 at Minnesota on Saturday, December 26, Washington wore the **burgundy helmet, burgundy jersey and gold pants**, as ESPN's game photos show, and won 17-10. The Vikings wore the all-white Winter Warrior.
 
 Week 17 at Jacksonville is the next chance to see white with gold pants. We will post the combination when Washington does.
 
@@ -153,15 +154,15 @@ The team dropped them after the 1978 season and wore burgundy or white pants for
 
 **What is the Commanders' record in gold pants this season?**
 
-1-3. The only win is 27-10 over the Eagles on Sunday Night Football in Week 8, in burgundy with gold pants.
+2-3 through Week 16. Both wins came with the burgundy jersey: 27-10 over the Eagles on Sunday Night Football in Week 8 and 17-10 at the Vikings on December 26.
 
 **What are the Commanders wearing next week?**
 
-Burgundy at home against the Houston Texans on Sunday, December 13, at 1:00 p.m. ET on CBS, per the schedule Washington published.
+White at the Jacksonville Jaguars in Week 17, on Saturday, January 2, at 4:30 p.m. ET on NBC, per the schedule Washington published.
 
 **When do the Commanders wear white again?**
 
-Week 17 at Jacksonville on Sunday, January 3, the last of the white jersey's six scheduled games.
+Week 17 at Jacksonville on Saturday, January 2, the last of the white jersey's six scheduled games.
 
 **What is the Commanders' white jersey?**
 

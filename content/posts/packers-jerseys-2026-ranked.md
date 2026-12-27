@@ -2,7 +2,7 @@
 title: "Every Green Bay Packers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "Green Bay Packers jerseys 2026, ranked: Vintage Green, Classic White and the new Rivalries set, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 author: "colorway-sports-staff"
@@ -97,7 +97,7 @@ We rank Vintage Green first and grade it an A. The dark green with the gold helm
 
 **What jersey are the Packers wearing this week?**
 
-Week 2 is at the New York Jets on Sunday, September 20 at 1:00 p.m. ET. The Packers have confirmed a gold helmet, green jersey and gold pants, because the Jets are wearing their all-white White Out. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 17 is at home against the Houston Texans on Monday Night Football, January 4, at 8:15 p.m. ET, and Green Bay is projected in green. In Week 16 at Chicago, on Christmas Day, the Packers wore the gold helmet, white jersey and white pants and lost 21-19. Every week is on our [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026).
 
 **Do the Packers have a new jersey in 2026?**
 

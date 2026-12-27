@@ -2,7 +2,7 @@
 title: "Every Arizona Cardinals Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "Arizona Cardinals jerseys 2026, ranked: the desert Rivalries jersey, cardinal red, white and black, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-jerseys-2026-ranked/cover.jpg"
@@ -118,7 +118,7 @@ We rank the Rivalries jersey first and grade it a C+. Its cream and red design i
 
 **What jersey are the Cardinals wearing this week?**
 
-Week 2 is at home against the Seattle Seahawks on Sunday, September 20 at 4:25 p.m. ET, and Arizona has confirmed the Rivalries uniform: the cream helmet with a red facemask, the sand-cream jersey and red pants. Seattle is projected in white. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at the New Orleans Saints on Sunday, December 27, at 1:00 p.m. ET, and Arizona has confirmed the white helmet, red jersey and red pants. Week 17 is at home against the Raiders on Sunday, January 3, at 4:05 p.m. ET, and the team's published schedule has red. Every week is on our [Cardinals 2026 uniform schedule](/stories/arizona-cardinals-uniform-schedule-2026).
 
 **Do the Cardinals have a new jersey in 2026?**
 

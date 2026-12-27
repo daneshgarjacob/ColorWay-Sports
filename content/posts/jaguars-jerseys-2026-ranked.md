@@ -2,7 +2,7 @@
 title: "Every Jacksonville Jaguars Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-26"
 excerpt: "Jacksonville Jaguars jerseys 2026, ranked: teal, white and the new Bold City Rivalries uniform, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 author: "colorway-sports-staff"
@@ -97,7 +97,7 @@ We rank teal first with a B-. It is the one color in the NFL that belongs to Jac
 
 **What jersey are the Jaguars wearing this week?**
 
-Week 2 is at the Denver Broncos on Sunday, September 20 at 4:05 p.m. ET, and Jacksonville is projected in the white road jersey under the black helmet, with white pants our read. Denver is projected in orange. That is a projection until kickoff, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after the game.
+Week 16 is at the Dallas Cowboys on Sunday Night Football, December 27, at 8:20 p.m. ET, and Jacksonville has confirmed all black: black helmet, black jersey and black pants. Week 17 is at home against the Commanders on Saturday, January 2, at 4:30 p.m. ET, and the Jaguars are projected in teal. Every week is on our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026).
 
 **Do the Jaguars have a new jersey in 2026?**
 

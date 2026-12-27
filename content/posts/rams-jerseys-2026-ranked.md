@@ -2,7 +2,7 @@
 title: "Every Los Angeles Rams Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "Los Angeles Rams jerseys 2026, ranked: all five graded, from Primary White to Midnight Mode, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 author: "colorway-sports-staff"
@@ -133,7 +133,7 @@ We rank Primary White first and grade it an A. Fearsome White is a close second 
 
 **What jersey are the Rams wearing this week?**
 
-Week 2 is at home against the New York Giants on Monday Night Football, Monday, September 21. The Rams have confirmed the Classic Sol debut: the gold jersey with the multi-striped white pants and the standard royal helmet. The Giants are projected in white. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 17 is at the Tampa Bay Buccaneers on Sunday, January 3, at 1:00 p.m. ET, and the Rams are scheduled in white, from the jersey schedule the team published on September 1. In Week 16 at Seattle, on Christmas Day, they wore the black Midnight Mode Rivalries uniform and lost 20-13. Every week is on our [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026).
 
 **Do the Rams have a new jersey in 2026?**
 

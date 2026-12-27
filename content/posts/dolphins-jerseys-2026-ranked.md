@@ -2,7 +2,7 @@
 title: "Every Miami Dolphins Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-30"
+updatedDate: "2026-12-26"
 excerpt: "Miami Dolphins jerseys 2026, ranked: the white throwback, aqua home, white road and Dark Water Rivalries set, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 author: "colorway-sports-staff"
@@ -115,7 +115,7 @@ We rank the throwback first and grade it an A. Aqua and orange on white, under t
 
 **What jersey are the Dolphins wearing this week?**
 
-Week 2 is at the San Francisco 49ers on Sunday, September 20 at 4:25 p.m. ET. Miami is projected in white on the road, and the white-over-aqua look it wore in Las Vegas is our read. San Francisco is projected in its scarlet home jersey with the gold helmet and gold pants. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at home against the Chargers on Sunday, December 27, at 1:00 p.m. ET, and Miami is projected in the white helmet and aqua jersey. Week 17 is at home against the Bills on Sunday, January 3, at 1:00 p.m. ET, in the Dark Water Rivalries uniform, which the team has confirmed. Every week is on our [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
 
 **Do the Dolphins have a new jersey in 2026?**
 

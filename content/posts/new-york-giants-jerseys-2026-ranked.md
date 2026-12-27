@@ -2,7 +2,7 @@
 title: "Every New York Giants Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "New York Giants jerseys 2026, ranked: all four uniforms graded from the Legacy Blue throwback to the white road set, with every date each one is worn."
 gradient: "linear-gradient(135deg, #0B2265 0%, #14224a 55%, #A71930 130%)"
 coverImage: "/images/posts/new-york-giants-jerseys-2026-ranked/cover.jpg"
@@ -124,7 +124,7 @@ We rank Legacy Blue first and grade it an A. It is the 1980 to 1999 uniform, wit
 
 **What jersey are the Giants wearing this week?**
 
-Week 2 is at the Los Angeles Rams on Monday Night Football, September 21. The Giants are scheduled for the white road jersey with white pants and the blue NY helmet, and the Rams have confirmed their gold Classic Sol jersey. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff for what was actually worn.
+Week 16 is at the Detroit Lions on Monday Night Football, December 28, at 8:15 p.m. ET, and the Giants are scheduled in white. Week 17 is at the Dallas Cowboys on Sunday, January 3, at 1:00 p.m. ET, and the schedule the team published has blue, because Dallas wears white at home. Every week is on our [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026).
 
 **Do the Giants have a new jersey in 2026?**
 

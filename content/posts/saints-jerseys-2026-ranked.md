@@ -2,7 +2,7 @@
 title: "Every New Orleans Saints Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "New Orleans Saints jerseys 2026, ranked: black, white, the all-white alternate and gold, graded with the helmet each wears and every date on the calendar."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 author: "colorway-sports-staff"
@@ -115,7 +115,7 @@ We rank the White Alternate first and grade it a B-. Gold numbers on an all-whit
 
 **What jersey are the Saints wearing this week?**
 
-Week 2 is at the Baltimore Ravens on Sunday, September 20 at 1:00 p.m. ET. With Baltimore confirmed in its all-white White Noise set, New Orleans wears black under the gold helmet, as its own schedule confirms, and gold pants are our read since the captains pick the pants during game week. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 16 is at home against the Arizona Cardinals on Sunday, December 27, at 1:00 p.m. ET, and New Orleans is scheduled in the white alternate with the white helmet. Week 17 is at the Falcons on Sunday, January 3, at 1:00 p.m. ET, and the schedule the team published has white. Every week is on our [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026).
 
 **Do the Saints have a new jersey in 2026?**
 

@@ -2,7 +2,7 @@
 title: "Every Los Angeles Chargers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Chargers jerseys 2026, ranked and graded: powder blue, the white road set, the Super Chargers navy and the gold Charger Power alternate, with dates for all four uniforms."
 gradient: "linear-gradient(135deg, #0080C6 0%, #002A5E 55%, #FFC20E 130%)"
@@ -118,7 +118,7 @@ We rank powder blue first with an A, and we consider it the best uniform in the 
 
 **What jersey are the Chargers wearing this week?**
 
-In Week 2, the Chargers host the Las Vegas Raiders at SoFi Stadium on Sunday, September 20, at 4:05 ET. The team's schedule has powder blue with gold pants, and the white helmet it wore in Week 1 is expected again. The Raiders are projected in white. In Week 1 against Arizona, Los Angeles wore the white helmet, powder blue jersey and white pants.
+Week 16 is at the Miami Dolphins on Sunday, December 27, at 1:00 p.m. ET, and the Chargers are scheduled in the white jersey with gold pants, from the uniform schedule the team published on September 1. Week 17 is at home against the Chiefs on Saturday, January 2, at 8:00 p.m. ET, in the all-navy Super Chargers uniform on the same schedule. Every week is on our [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026).
 
 **Do the Chargers have a new jersey in 2026?**
 

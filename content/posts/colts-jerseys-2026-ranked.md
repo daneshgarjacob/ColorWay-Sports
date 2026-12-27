@@ -122,7 +122,7 @@ We rank Indiana Nights first and grade it an A-. The black helmet and deep blue 
 
 **What jersey are the Colts wearing this week?**
 
-Week 2 is at the Kansas City Chiefs on Sunday Night Football, Sunday, September 20. The Colts are projected in the white jersey with the white helmet and white pants, and the Chiefs are projected in red. Neither team has confirmed, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 17 is at the Cleveland Browns on Sunday, January 3, at 1:00 p.m. ET, and Indianapolis is projected in white. In Week 16, on Saturday, December 26, the Colts wore Indiana Nights, the black helmet, heathered blue jersey and blue pants, and lost 41-23 to the Bengals. Every week is on our [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026).
 
 **Do the Colts have a new jersey in 2026?**
 

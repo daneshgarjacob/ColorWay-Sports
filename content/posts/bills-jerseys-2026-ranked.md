@@ -2,7 +2,7 @@
 title: "Every Buffalo Bills Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "Buffalo Bills jerseys 2026, ranked: royal blue, white, the red alternate, Cold Front and the new Nickel City gray, graded with every date each one is worn."
 gradient: "linear-gradient(135deg, #00338D 0%, #0a1a3a 55%, #C60C30 130%)"
 author: "colorway-sports-staff"
@@ -131,7 +131,7 @@ We rank the royal blue home jersey first and grade it an A. It puts Buffalo's be
 
 **What jersey are the Bills wearing this week?**
 
-Week 2 is at home against the Detroit Lions on Thursday, September 17, the first regular-season game at the new Highmark Stadium. Buffalo has confirmed the white helmet, royal blue jersey and white pants, and Detroit is projected in white. Check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after kickoff.
+Week 17 is at the Miami Dolphins on Sunday, January 3, at 1:00 p.m. ET, and Buffalo is projected in white, with the Dolphins in their Dark Water Rivalries uniform. In Week 16 at Denver, on Christmas Day, the Bills wore the red helmet, white jersey and white pants and won 24-20. Every week is on our [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026).
 
 **Do the Bills have a new jersey in 2026?**
 

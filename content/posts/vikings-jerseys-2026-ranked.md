@@ -133,7 +133,7 @@ We rank the Classic first with an A-. The deeper purple, slab-serif numbers and 
 
 **What jersey are the Vikings wearing this week?**
 
-Week 2 is at the Chicago Bears on Sunday, September 20 at 1:00 p.m. ET, and Minnesota is projected in the white road jersey under the purple helmet, with purple pants our read. Chicago is projected in navy. That is a projection until kickoff, so check the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after the game.
+Week 17 is at the New York Jets on Sunday, January 3, at 1:00 p.m. ET, and Minnesota is projected in the all-white Winter Warrior again: white helmet, white jersey and white pants. In Week 16 against Washington, on Saturday, December 26, the Vikings wore the Winter Warrior and lost 17-10. Every week is on our [Vikings 2026 uniform schedule](/stories/vikings-uniform-schedule-2026).
 
 **Do the Vikings have a new jersey in 2026?**
 

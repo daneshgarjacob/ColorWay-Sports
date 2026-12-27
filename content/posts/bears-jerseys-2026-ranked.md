@@ -2,7 +2,7 @@
 title: "Bears Jerseys 2026: Every Chicago Bears Uniform Ranked, Worst To Best"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Chicago Bears jerseys 2026, ranked and graded: the navy home, the white road and the Christmas Day Rivalries set, with every date each one is worn."
 gradient: "linear-gradient(135deg, #0B162A 0%, #16273f 55%, #C83803 130%)"
@@ -104,7 +104,7 @@ We rank the navy home jersey first with an A. The white numbers outlined in oran
 
 **What jersey are the Bears wearing this week?**
 
-In Week 2, Chicago hosts the Minnesota Vikings at Soldier Field on Sunday, September 20, at 1:00 ET, and the Bears are expected in the navy home jersey under the navy helmet, with white pants our read. That is a projection until game day. In Week 1 at Carolina they wore the navy helmet, white jersey and navy pants.
+Week 17 is at home against the Detroit Lions on Sunday, January 3, at 4:25 p.m. ET, and Chicago is projected in navy. In Week 16, on Christmas Day, the Bears wore the Rivalries uniform, the orange helmet, navy jersey and orange pants, and beat the Packers 21-19. Every week is on our [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026).
 
 **Do the Bears have a new jersey in 2026?**
 

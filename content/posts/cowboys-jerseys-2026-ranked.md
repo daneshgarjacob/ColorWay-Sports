@@ -2,7 +2,7 @@
 title: "Every Dallas Cowboys Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Cowboys jerseys 2026, ranked and graded: the white home set, the navy road jersey, the all-white Color Rush and the Thanksgiving Classic uniforms, plus every date."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
@@ -129,7 +129,7 @@ We rank the Thanksgiving Classic first with an A. The white helmet, navy jersey,
 
 **What jersey are the Cowboys wearing this week?**
 
-In Week 2, Dallas hosts the Washington Commanders at AT&T Stadium on Sunday, September 20, at 4:25 ET, in the all-white Arctic White Color Rush: white helmet, white jersey with the navy twin-star shoulders, white pants and white socks. The team has confirmed it on its gameday graphic. In Week 1 at the Giants, the Cowboys wore the silver helmet, white jersey and silver pants.
+Week 16 is at home against the Jacksonville Jaguars on Sunday Night Football, December 27, at 8:20 p.m. ET, and Dallas is scheduled in the all-white Arctic White Color Rush: white helmet, white jersey and white pants. Week 17 is at home against the Giants on Sunday, January 3, at 1:00 p.m. ET, in the regular white jersey on the schedule the team published September 2. Every week is on our [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026).
 
 **Do the Cowboys have a new jersey in 2026?**
 
