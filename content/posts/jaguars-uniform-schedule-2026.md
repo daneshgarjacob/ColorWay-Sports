@@ -21,6 +21,8 @@ teams: ["jacksonville-jaguars"]
 
 Jacksonville has named a uniform for exactly one game in 2026, and it is the right one: the brand-new Bold City Rivalries jersey, revealed August 25, against Indianapolis in Week 8. The rest of the schedule is teal at home and white on the road, with the Prowler throwback back for Week 14 against Pittsburgh, the black alternate at Dallas in Week 16, and one genuine oddity in the middle, back-to-back home games played in London. Here is the full Jacksonville Jaguars 2026 uniform schedule: the confirmed date first, then a week-by-week outlook for the teal home set and the white road set.
 
+**Update, December 26: Week 16 is confirmed.** The Jaguars posted their full uniform for Sunday night's game at Dallas: the **black helmet, black jersey, black pants and black socks**, a look the team's [video](https://x.com/Jaguars/status/2136958214931423232) calls Dark Mode. It is the first game for the black jersey in 2026. More in [why the Jaguars are wearing all black](/stories/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football).
+
 **Update, December 23:** Jacksonville posted a photo of a **black jersey** on a hanger, tagged for Sunday night's game at Dallas. It shows the back of the jersey, with the name and number in white and teal at the collar and the sleeve ends. The helmet and pants are not shown, so the black jersey is the only part of the Week 16 look the team has shown so far.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">

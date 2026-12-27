@@ -903,6 +903,15 @@
    ]
   ]
  },
+ "/images/posts/bengals-jerseys-2026-ranked/cover.jpg": {
+  "w": 1500,
+  "v": [
+   [
+    800,
+    "/images/posts/bengals-jerseys-2026-ranked/cover.w800.webp"
+   ]
+  ]
+ },
  "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg": {
   "w": 1500,
   "v": [
@@ -1228,6 +1237,15 @@
    [
     800,
     "/images/posts/golden-knights-logo-and-jersey-history/cover.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/have-the-avalanche-ever-worn-burgundy-helmets-winter-classic/cover.jpg": {
+  "w": 1080,
+  "v": [
+   [
+    800,
+    "/images/posts/have-the-avalanche-ever-worn-burgundy-helmets-winter-classic/cover.w800.webp"
    ]
   ]
  },
@@ -2165,12 +2183,30 @@
    ]
   ]
  },
+ "/images/posts/why-are-the-cowboys-wearing-white-helmets-jaguars-arctic-white/cover.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    800,
+    "/images/posts/why-are-the-cowboys-wearing-white-helmets-jaguars-arctic-white/cover.w800.webp"
+   ]
+  ]
+ },
  "/images/posts/why-are-the-islanders-wearing-a-fisherman-jersey-hometown-remix/cover.jpg": {
   "w": 1080,
   "v": [
    [
     800,
     "/images/posts/why-are-the-islanders-wearing-a-fisherman-jersey-hometown-remix/cover.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football/cover.jpg": {
+  "w": 1344,
+  "v": [
+   [
+    800,
+    "/images/posts/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football/cover.w800.webp"
    ]
   ]
  },

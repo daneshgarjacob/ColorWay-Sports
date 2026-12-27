@@ -209,14 +209,14 @@ White, red and navy against dark green and black. See the [Jets 2026 uniform sch
 
 **Sunday, 8:20 p.m. ET, NBC.** Dallas published all 17 of its uniforms on September 2, and this is the third and last date for the **Arctic White Color Rush**, **scheduled**: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-0** in it this season and 1-7 in their regular white jersey.
 
-With Dallas in white, Jacksonville can wear color, and the Jaguars are **expected** in the **black alternate**, the jersey our Jaguars page has for this trip. On December 23 the team posted a photo of a black jersey on a hanger, tagged for this game. The helmet and pants are not shown. Jacksonville has not worn the black jersey in 2026.
+With Dallas in white, Jacksonville can wear color, and the Jaguars are **confirmed** in all black: the **black helmet, black jersey, black pants and black socks**, from the [uniform video the team posted on Saturday, December 26](https://x.com/Jaguars/status/2136958214931423232), which calls the look Dark Mode. On December 23 the team had posted a photo of the black jersey on a hanger, tagged for this game. Jacksonville has not worn the black jersey in 2026. More in [why the Jaguars are wearing all black](/stories/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2135871631981461958"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The black jersey Jacksonville posted on December 23, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-black-alternate.jpg" alt="Jacksonville Jaguars black alternate jersey with teal sleeves, expected at the Cowboys on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-arctic-white-alternate.jpg" alt="Dallas Cowboys Arctic White Color Rush jersey with navy shoulders, scheduled against the Jaguars on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-black-alternate.jpg" alt="Jacksonville Jaguars black alternate jersey with teal sleeves, confirmed at the Cowboys on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-arctic-white-alternate.jpg" alt="Dallas Cowboys Arctic White Color Rush jersey with navy shoulders, scheduled against the Jaguars on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure></div>
 
 Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026), the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) and [why the Cowboys wear white at home](/stories/why-do-the-cowboys-wear-white-at-home).
 
@@ -326,7 +326,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Cleveland Browns at Baltimore Ravens**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey (expected). Ravens: black helmet, purple jersey (expected).
 - **Tennessee Titans at Las Vegas Raiders**, 4:05 p.m. ET, FOX. Titans: white helmet, white jersey (expected). Raiders: silver helmet, black jersey (expected).
 - **San Francisco 49ers at Kansas City Chiefs**, 4:25 p.m. ET, CBS. 49ers: gold helmet, white jersey (scheduled). Chiefs: red helmet, red jersey (expected).
-- **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black alternate jersey (expected). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (scheduled).
+- **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black helmet, black jersey, black pants (confirmed). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (scheduled).
 
 ### Monday, December 28
 
@@ -338,7 +338,7 @@ None. All 32 teams play in Week 16.
 
 ## The Bottom Line
 
-Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours, including the Jaguars and Lions in black, until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours, including the Lions in black, until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
 Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
 
@@ -376,7 +376,7 @@ The black helmet is part of Indiana Nights, the alternate inspired by the blue a
 
 **What are the Cowboys wearing on Sunday Night Football?**
 
-The Arctic White Color Rush, on the schedule Dallas published September 2: a white helmet, white jersey with navy shoulders and white pants. The Cowboys are 2-0 in it this season. We expect the Jaguars in their black alternate.
+The Arctic White Color Rush, on the schedule Dallas published September 2: a white helmet, white jersey with navy shoulders and white pants. The Cowboys are 2-0 in it this season. The Jaguars are confirmed in all black, from the video the team posted on December 26.
 
 **What are the Lions wearing on Monday Night Football?**
 

@@ -149,7 +149,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Cowboys wearing next week?**
 
-The Arctic White Color Rush against Jacksonville at home in Week 16, Sunday, December 27, at 8:20 p.m. ET on NBC, on the schedule the team published September 2. In Week 15 at the Rams on Sunday, December 20, Dallas wore the white helmet, navy jersey and white pants, against the Rams' royal helmet, white jersey and white pants, and lost 30-23. Every other week is in the grid above.
+The Arctic White Color Rush against Jacksonville at home in Week 16, Sunday, December 27, at 8:20 p.m. ET on NBC, on the schedule the team published September 2. The white helmet is explained in [why the Cowboys are wearing white helmets](/stories/why-are-the-cowboys-wearing-white-helmets-jaguars-arctic-white). In Week 15 at the Rams on Sunday, December 20, Dallas wore the white helmet, navy jersey and white pants, against the Rams' royal helmet, white jersey and white pants, and lost 30-23. Every other week is in the grid above.
 
 **What jerseys do the Cowboys have in 2026?**
 
