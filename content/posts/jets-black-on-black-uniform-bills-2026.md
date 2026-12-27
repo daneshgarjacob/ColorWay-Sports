@@ -3,7 +3,7 @@ title: "Jets Wear Black On Black Vs. Bills: The All-Black Uniform For Salute To 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-15"
-updatedDate: "2026-11-15"
+updatedDate: "2026-12-27"
 excerpt: "The Jets wore Black on Black against the Bills on Sunday: black helmet, black jersey and black pants for the Salute to Service game at MetLife Stadium. Buffalo wore all white and won 31-12. What the uniform is, where it came from, and our matchup grade: B-."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #115740 130%)"
 cardStyle: words
@@ -76,7 +76,7 @@ Yes. The black alternate came with the 2024 rebrand, and the Jets wore it agains
 
 **When do the Jets wear their other special uniforms in 2026?**
 
-The White Out was Week 2 against Green Bay, the Classic throwback was Week 7 against Miami, and the Gotham City Football Rivalries uniform comes out against New England on Sunday, December 27.
+The White Out was Week 2 against Green Bay, the Classic throwback was Week 7 against Miami, and the Gotham City Football Rivalries uniform was Week 16 against New England on Sunday, December 27, a 34-0 win.
 
 ## More Jets, Bills And NFL Uniform Coverage
 

@@ -16,14 +16,16 @@ teams: ["los-angeles-chargers"]
 
 The Chargers did the thing we wish every team would do: on September 1 they published the entire 2026 uniform schedule, jersey and pants, for all 17 games. No projections needed anymore. Powder blue gets five of the eight home dates, the white road set covers eight of the nine away games, and the four alternate games we already knew about hold their spots: three all-navy Super Chargers nights at SoFi and the gold Charger Power trip to Tampa. Even the pants are locked in, and the pants are where this schedule gets interesting, because Los Angeles runs three different pant colors under each of its base jerseys. Here is the full Los Angeles Chargers 2026 uniform schedule, week by week, combo by combo.
 
-**Update, December 27:** the Chargers are **confirmed** in the **white helmet, white jersey and gold pants** at Miami. The team posted four locker room photos on Sunday morning captioned "unis check," showing the white helmet with the gold facemask, the white jersey with powder blue numbers outlined in gold, and gold pants. It matches the September 1 schedule. Kickoff is 1:00 p.m. ET on FOX.
+**Final, December 27: what the Chargers wore in Week 16.** Los Angeles won **22-20 at the Miami Dolphins** in **the white helmet, white jersey, gold pants and powder blue socks**, as ESPN's game highlights show. The Dolphins wore the white helmet, aqua jersey and white pants. Cameron Dicker kicked the go-ahead field goal after Derwin James Jr. deflected a pass that Justin Eboigbe intercepted, according to ESPN's game recap. The Chargers are 3-12, and 1-1 in white with gold pants this season. Next up is Week 17 against the Kansas City Chiefs at home on Saturday, January 2, at 8:00 p.m. ET on Peacock, in the all-navy Super Chargers uniform on the team's September 1 schedule. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 27:** the Chargers are **confirmed** in the **white helmet, white jersey and gold pants** at Miami. The team posted four locker room photos on Sunday morning captioned "unis check," showing the white helmet with the gold facemask, the white jersey with powder blue numbers outlined in gold, and gold pants. It matches the September 1 schedule. Kickoff was 1:00 p.m. ET on FOX.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/chargers/status/2137219190373454209"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Unis check," the Chargers' locker room in Miami, December 27, via <a href="https://x.com/chargers" target="_blank" rel="noopener">@chargers</a></p>
 
-**Update, December 18: what the Chargers wore in Week 15.** Los Angeles lost **31-21 to the San Francisco 49ers** on Thursday Night Football in **the white helmet, powder blue jersey, gold pants and powder blue socks**, as the team confirmed on December 16 and as ESPN's game photos show. The 49ers wore the white 1994 throwback, the gold helmet, white jersey and white pants. Next up is Week 16 at Miami on Sunday, December 27, at 1:00 p.m. ET on FOX. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Update, December 18: what the Chargers wore in Week 15.** Los Angeles lost **31-21 to the San Francisco 49ers** on Thursday Night Football in **the white helmet, powder blue jersey, gold pants and powder blue socks**, as the team confirmed on December 16 and as ESPN's game photos show. The 49ers wore the white 1994 throwback, the gold helmet, white jersey and white pants. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 16:** Los Angeles confirmed **powder blue with gold pants** for Week 15 against the 49ers on Thursday, December 17, at 8:15 p.m. ET on Prime Video. The team's "Threads" post, captioned "classic combo," reads "Powder Jersey, Gold Pants, Powder Socks" and shows the **white helmet with the gold facemask, the powder blue jersey, gold pants with the bolt down the side and powder blue socks**, the combination on the schedule the team published on September 1. The 49ers wear their white 1994 throwback. **Jake's take:** the powder blue jersey with gold pants is my least favorite Chargers combination. Where the pairing comes from: [why the Chargers wear gold pants with powder blue](/stories/why-do-the-chargers-wear-gold-pants-with-powder-blue). Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -54,7 +56,7 @@ The four alternate dates the team announced over the summer are unchanged in the
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC20E;">Super Chargers Navy</strong> &middot; Week 9 vs. Texans &middot; Sunday, November 8</p>
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC20E;">Super Chargers Navy</strong> &middot; Week 12 vs. Patriots &middot; Sunday, November 29 &middot; 4:05 ET</p>
   <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC20E;">Charger Power Gold</strong> &middot; Week 13 at Buccaneers &middot; Sunday, December 6</p>
-  <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC20E;">Super Chargers Navy</strong> &middot; Week 17 vs. Chiefs &middot; Date to be set</p>
+  <p style="font-size: 1em; color: #ffffff; margin: 0.5em 0; line-height: 1.5;"><strong style="color:#FFC20E;">Super Chargers Navy</strong> &middot; Week 17 vs. Chiefs &middot; Saturday, January 2</p>
 </div>
 
 ## The Full 2026 Chargers Uniform Schedule, Week by Week
@@ -96,12 +98,12 @@ Here is the whole season at a glance, jersey and pants, exactly as the team anno
   <div style="background: #FFC20E; color: #002A5E; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #002A5E;">at Buccaneers</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Charger Power</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White &middot; White Pants</div></div>
   <div style="background: #0080C6; color: #FFC20E; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Powder Blue &middot; Gold Pants</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White &middot; Gold Pants</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White &middot; Gold Pants (Worn)</div></div>
   <div style="background: #002A5E; color: #FFC20E; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Chiefs</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Super Chargers</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Broncos</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White &middot; Powder Pants</div></div>
 </div>
 
-<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Every combo above is the team's own announcement, released September 1 with the full uniform schedule at chargers.com/schedule/uniform. The only things still open are kickoff details: the Week 17 Chiefs game and the Week 18 trip to Denver do not have dates or times set yet.</p>
+<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Every combo above is the team's own announcement, released September 1 with the full uniform schedule at chargers.com/schedule/uniform. The Week 17 Chiefs game is Saturday, January 2, at 8:00 p.m. ET on Peacock. The Week 18 trip to Denver does not have a date or time set yet.</p>
 
 ## Super Chargers Navy (Weeks 9, 12, and 17, Confirmed)
 
@@ -142,7 +144,7 @@ The white road uniform covers eight of the nine away games, every road date exce
 <img src="/images/posts/chargers-uniform-schedule-2026/white-games.jpg" alt="Los Angeles Chargers 2026 white road games graphic, three players wearing the white jersey with powder blue pants, white pants, and gold pants, listing the eight away games from the Bills through the Broncos" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Credit: Los Angeles Chargers</p>
 
-The road pants split three ways, and the best version got the most dates it could. White over powder blue pants, the strongest look in the entire Chargers closet, runs three times: Week 4 in Seattle, the Week 10 Monday nighter in Baltimore, and the Week 18 finale in Denver. The all-white monochrome also runs three times, in Week 3 at Buffalo, Week 8 against the Rams, and Week 14 in Las Vegas. The white-over-gold combination is held to two games, Week 6 in Kansas City and Week 16 in Miami.
+The road pants split three ways, and the best version got the most dates it could. White over powder blue pants, the strongest look in the entire Chargers closet, runs three times: Week 4 in Seattle, the Week 10 Monday nighter in Baltimore, and the Week 18 finale in Denver. The all-white monochrome also runs three times, in Week 3 at Buffalo, Week 8 against the Rams, and Week 14 in Las Vegas. The white-over-gold combination is held to two games, Week 6 in Kansas City, a 22-6 loss, and Week 16 in Miami, a 22-20 win.
 
 Three of those dates are worth flagging on the opponent's side. Baltimore has since named the Week 10 Monday nighter its Darkness Falls game, black to the floor with the matte black helmet, per the [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026), so the Chargers' white jersey and powder pants were the only light thing on the field that night. Los Angeles won it 23-20. Week 3 at Buffalo is the Bills' Nickel City game, their new all-gray set with the metallic blue helmet, which we broke down in the [Bills 2026 uniform schedule](/stories/bills-uniform-schedule-2026). And Week 8 at the Rams is the strangest road game in football: the Chargers walk into their own stadium as the visitors, so they are in white at SoFi while the [Rams wear their royal home set](/stories/rams-uniform-schedule-2026).
 
@@ -159,11 +161,11 @@ How does every one of these jerseys stack up? See our [Chargers jerseys 2026 ran
 
 **What jersey are the Chargers wearing today?**
 
-Week 15 against the 49ers, Thursday, December 17, worn: the white helmet, powder blue jersey, gold pants and powder blue socks, as the team confirmed and as ESPN's game photos show. The 49ers wore the white 1994 throwback with the gold helmet and white pants. Final: 49ers 31, Chargers 21. We grade the matchup a B. Next up is Week 16 at Miami on Sunday, December 27, at 1:00 p.m. ET on FOX, with the white jersey and gold pants on the team's September 1 schedule. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 16 at Miami, Sunday, December 27, worn: the white helmet, white jersey, gold pants and powder blue socks, as ESPN's game highlights show. The Dolphins wore the white helmet, aqua jersey and white pants. Final: Chargers 22, Dolphins 20. We grade the matchup a B+. Next up is Week 17 against the Kansas City Chiefs at home on Saturday, January 2, at 8:00 p.m. ET on Peacock, in the all-navy Super Chargers uniform on the team's September 1 schedule. This answer updates every week. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What jerseys are the Chargers wearing this week?**
 
-Week 15 against the 49ers, Thursday, December 17, worn: the white helmet, powder blue jersey, gold pants and powder blue socks, as the team confirmed and as ESPN's game photos show. The 49ers wore the white 1994 throwback with the gold helmet and white pants. Final: 49ers 31, Chargers 21. We grade the matchup a B. Next up is Week 16 at Miami on Sunday, December 27, at 1:00 p.m. ET on FOX, with the white jersey and gold pants on the team's September 1 schedule. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
+Week 16 at Miami, Sunday, December 27, worn: the white helmet, white jersey, gold pants and powder blue socks, as ESPN's game highlights show. The Dolphins wore the white helmet, aqua jersey and white pants. Final: Chargers 22, Dolphins 20. We grade the matchup a B+. Next up is Week 17 against the Kansas City Chiefs at home on Saturday, January 2, at 8:00 p.m. ET on Peacock, in the all-navy Super Chargers uniform on the team's September 1 schedule. For the rest of the season: Powder blue at home and white on the road, with four confirmed exceptions. The Super Chargers navy jersey comes out three times, Weeks 9, 12 and 17, all at SoFi Stadium, and the Charger Power gold set gets one road game in Week 13 at Tampa Bay.
 
 **What uniform did the Chargers wear last week?**
 
@@ -171,7 +173,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Chargers wearing next week?**
 
-Week 16 at Miami on Sunday, December 27: the white jersey with gold pants, on the team's September 1 schedule. The Chargers wore the powder blue jersey, gold pants and powder blue socks against the 49ers in Week 15. After that, powder blue at home and white away, unless the week lands on one of the four confirmed alternate dates in the grid above.
+The all-navy Super Chargers uniform, for Week 17 against the Chiefs at home on Saturday, January 2, at 8:00 p.m. ET on Peacock, on the team's September 1 schedule. In Week 16 at Miami on Sunday, December 27, the Chargers wore the white helmet, white jersey and gold pants and won 22-20. The last game is Week 18 at Denver, in the white jersey with powder blue pants.
 
 **What jerseys do the Chargers have in 2026?**
 
@@ -179,7 +181,7 @@ Four uniforms, and Los Angeles published the jersey and the pants for all 17 gam
 
 **When do the Chargers wear the Super Chargers navy uniform in 2026?**
 
-Three times, all at SoFi Stadium: Week 9 against the Houston Texans on Sunday, November 8, Week 12 against the New England Patriots on Sunday, November 29 at 4:05 p.m. Eastern, and Week 17 against the Kansas City Chiefs, whose kickoff time has not been set.
+Three times, all at SoFi Stadium: Week 9 against the Houston Texans on Sunday, November 8, Week 12 against the New England Patriots on Sunday, November 29 at 4:05 p.m. Eastern, and Week 17 against the Kansas City Chiefs on Saturday, January 2, at 8:00 p.m. Eastern.
 
 **When do the Chargers wear the gold Charger Power jersey in 2026?**
 
@@ -211,11 +213,11 @@ Eight at SoFi Stadium, in Weeks 1, 2, 5, 9, 11, 12, 15, and 17. The Week 8 game 
 
 **Is the full Chargers 2026 uniform schedule official?**
 
-Yes. The team released the complete schedule, jersey and pants for all 17 games, on September 1, 2026, at chargers.com/schedule/uniform. The only open items are the kickoff dates and times for Week 17 against the Chiefs and Week 18 at Denver.
+Yes. The team released the complete schedule, jersey and pants for all 17 games, on September 1, 2026, at chargers.com/schedule/uniform. The only open item is the kickoff date and time for Week 18 at Denver.
 
 **Why are the Chargers wearing navy?**
 
-The all-navy Super Chargers set is a modern throwback to the navy jerseys the franchise wore from 1992 to 2006, the era of the 1994 AFC Championship team. In 2026 it comes out three times at SoFi Stadium: Week 9 against the Texans on November 8, Week 12 against the Patriots on November 29, and Week 17 against the Chiefs, whose date is still to be set.
+The all-navy Super Chargers set is a modern throwback to the navy jerseys the franchise wore from 1992 to 2006, the era of the 1994 AFC Championship team. In 2026 it comes out three times at SoFi Stadium: Week 9 against the Texans on November 8, Week 12 against the Patriots on November 29, and Week 17 against the Chiefs on Saturday, January 2.
 
 **Why are the Chargers wearing yellow?**
 

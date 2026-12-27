@@ -3,7 +3,7 @@ title: "Why Do The Dolphins Wear White At Home? The Miami Heat Explained (And Ho
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-30"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-27"
 excerpt: "Why do the Miami Dolphins wear white at home? The South Florida sun, a shaded home sideline and a dark jersey for the visitors. Miami has worn white in all four home games so far in 2026, including all white against the Patriots, and plans white for six of eight home games."
 gradient: "linear-gradient(135deg, #008E97 0%, #00474d 60%, #0b1630 120%)"
 cardStyle: words
@@ -28,7 +28,7 @@ Most NFL teams wear their color at home. Miami's color is aqua, one of the best 
 - **Why do the Dolphins wear white at home?** The South Florida heat. A white jersey reflects sun, a dark one absorbs it, and in the NFL the home team picks its jersey, so wearing white puts the visitor in the hot dark one. We couldn't find a formal team explanation, but that's the reason given by beat writers and weather coverage.
 - **Is there more to it than the jersey?** Yes. Since Hard Rock Stadium's 2016 renovation, the canopy shades Miami's sideline while the visitors' sideline sits in direct sun.
 - **How often do the Dolphins wear white at home in 2026?** Six of eight home games, counting the white throwback against the Bears on December 13.
-- **Do the Dolphins ever wear aqua at home?** Once in 2026: the Chargers in Week 16 (our projection, not a team announcement). The other non-white home game is the near-black Dark Water Rivalries set against Buffalo on January 3.
+- **Do the Dolphins ever wear aqua at home?** Once in 2026: the Chargers in Week 16, a 22-20 loss on December 27. The other non-white home game is the near-black Dark Water Rivalries set against Buffalo on January 3.
 - **Who else does it?** The Dallas Cowboys, more than anyone: eight of nine home games in white in 2026. Tampa Bay wears white early in the season too.
 - **Our take (opinion):** white in September and October makes sense. One aqua home game all year is too few.
 
@@ -73,7 +73,7 @@ Miami plays eight home games at Hard Rock Stadium this season. Six are in white,
 
 The other two:
 
-- **Week 16 vs. Chargers:** aqua. Our projection.
+- **Week 16 vs. Chargers, December 27:** aqua with white pants. Worn, a 22-20 loss.
 - **Week 17 vs. Bills, January 3:** Dark Water, the near-black AFC East Rivalries uniform. Announced.
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:620px;margin:1.4em auto;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/dolphins-uniform-schedule-2026/white-throwback.jpg" alt="Miami Dolphins white throwback jersey with aqua numbers outlined in orange and aqua and orange sleeve stripes, set for December 13, 2026 against the Bears" style="display:block;width:100%;max-width:190px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">White throwback · Dec 13</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-aqua-home.jpg" alt="Miami Dolphins aqua home jersey with white numbers outlined in orange, projected for its only 2026 home game, against the Chargers in Week 16" style="display:block;width:100%;max-width:190px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Aqua · Week 16</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/dolphins-navy-rivalries.jpg" alt="Miami Dolphins Dark Water Rivalries jersey, near-black, set for January 3, 2027 against the Bills" style="display:block;width:100%;max-width:190px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Dark Water · Jan 3</figcaption></figure></div>
@@ -95,7 +95,7 @@ Those three warm-weather teams account for 19 of the league's 36 white home game
 
 **This is opinion.** The heat argument is real, and in September and October we'd do the same thing. If the rules let you put the other team in a dark jersey on a 90-degree afternoon while your sideline sits in the shade, you take it.
 
-But Miami takes it too far. Aqua is a color no other NFL team uses as its main color, and we rank it second of Miami's four jerseys, behind only the throwback, in [every Dolphins jersey, ranked](/stories/dolphins-jerseys-2026-ranked). Home fans see it once in 2026, in Week 16. Meanwhile the team found a home date for a near-black Rivalries uniform with no black anywhere in the Dolphins' palette.
+But Miami takes it too far. Aqua is a color no other NFL team uses as its main color, and we rank it second of Miami's four jerseys, behind only the throwback, in [every Dolphins jersey, ranked](/stories/dolphins-jerseys-2026-ranked). Home fans saw it once in 2026, in Week 16. Meanwhile the team found a home date for a near-black Rivalries uniform with no black anywhere in the Dolphins' palette.
 
 Keep white for the hot early-season afternoons. Once November hits, wear aqua at home. Hard Rock Stadium should look like the Dolphins more than once a year.
 
@@ -111,7 +111,7 @@ Because of the South Florida heat. White reflects sunlight and dark colors absor
 
 **Do the Dolphins ever wear aqua at home?**
 
-Yes, but rarely. In 2026 the aqua jersey is projected for one home game, the Chargers in Week 16. Miami also wore aqua on the road at the Jets in Week 7 and is expected in aqua at Buffalo in Week 11, both games where the host wore white.
+Yes, but rarely. In 2026 the aqua jersey was worn for one home game, the Chargers in Week 16, a 22-20 loss. Miami also wore aqua on the road at the Jets in Week 7 and is expected in aqua at Buffalo in Week 11, both games where the host wore white.
 
 **What did the Dolphins wear against the Patriots?**
 

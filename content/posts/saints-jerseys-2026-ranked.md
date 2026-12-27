@@ -2,7 +2,7 @@
 title: "Every New Orleans Saints Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "New Orleans Saints jerseys 2026, ranked: black, white, the all-white alternate and gold, graded with the helmet each wears and every date on the calendar."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 author: "colorway-sports-staff"
@@ -80,7 +80,7 @@ It grades a C+. With black pants and the black helmet, it is the best-looking ho
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Saints/status/1987581133928951929"></a></blockquote>
 </div>
 
-The White Alternate is the all-white set with gold numbers, and it always goes with the white helmet. It is confirmed for three games: at the New York Giants in Week 6, at the Cincinnati Bengals in Week 12, and at home against the Arizona Cardinals on Sunday, December 27 in Week 16, where the Cardinals wear red.
+The White Alternate is the all-white set with gold numbers, and it always goes with the white helmet. It is confirmed for three games: at the New York Giants in Week 6, at the Cincinnati Bengals in Week 12, and at home against the Arizona Cardinals on Sunday, December 27 in Week 16, a 41-16 win with the Cardinals in red.
 
 This is the one jersey where the Saints' gold does the talking. Gold numbers on a white body read from anywhere, and the white shell with the fleur-de-lis ties the whole look together instead of adding a third color on top. It is simple in a way the rest of the closet is not, and simple suits a team whose best asset is a single great logo. The knock is the same one every all-white set carries: on a bright afternoon, white on white can flatten out, and the gold has to carry a lot.
 
@@ -115,7 +115,7 @@ We rank the White Alternate first and grade it a B-. Gold numbers on an all-whit
 
 **What jersey are the Saints wearing this week?**
 
-Week 16 is at home against the Arizona Cardinals on Sunday, December 27, at 1:00 p.m. ET, and New Orleans is scheduled in the white alternate with the white helmet. Week 17 is at the Falcons on Sunday, January 3, at 1:00 p.m. ET, and the schedule the team published has white. Every week is on our [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026).
+Week 17 is at the Falcons on Sunday, January 3, at 1:00 p.m. ET, and the schedule the team published has white. In Week 16 at home against the Arizona Cardinals, on Sunday, December 27, New Orleans wore the white alternate with the white helmet and white pants and won 41-16. Every week is on our [Saints 2026 uniform schedule](/stories/saints-uniform-schedule-2026).
 
 **Do the Saints have a new jersey in 2026?**
 
@@ -127,4 +127,4 @@ Once: Week 9 at home against the Cleveland Browns on Sunday, November 8, paired 
 
 **When do the Saints wear the white helmet in 2026?**
 
-Three times, always with the White Alternate jersey: at the Giants in Week 6, at the Bengals in Week 12, and at home against the Cardinals on Sunday, December 27 in Week 16.
+Three times, always with the White Alternate jersey: at the Giants in Week 6, at the Bengals in Week 12, and at home against the Cardinals on Sunday, December 27 in Week 16, a 41-16 win.

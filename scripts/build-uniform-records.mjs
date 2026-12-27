@@ -110,6 +110,7 @@ const JERSEY_NAMES = {
   "colts-indiana-nights-alternate": "Indiana Nights", // Colts alternate, worn once in 2026, Week 16 vs. the Bengals (tracker; team game photos)
   "vikings-white-alternate": "Winter Warrior", // Vikings all-white alternate, first worn in 2026 in Week 16 vs. the Commanders (tracker; ESPN game photos)
   "49ers-black-rivalries": "Rivalries Black", // all-black Rivalries uniform, worn Week 14 vs. the Rams (49ers uniform schedule; ESPN game photos)
+  "jets-green-rivalries": "Gotham City", // Jets Rivalries uniform, worn once in 2026, Week 16 vs. the Patriots (tracker; ESPN game highlights)
 };
 // Photos that show the same jersey as another photo: count them as one jersey.
 const JERSEY_ALIASES = {

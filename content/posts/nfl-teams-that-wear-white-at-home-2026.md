@@ -3,7 +3,7 @@ title: "Which NFL Teams Wear White at Home? Every Team's 2026 Count, Ranked (One
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-23"
-updatedDate: "2026-10-23"
+updatedDate: "2026-12-27"
 excerpt: "We counted every NFL home game in 2026 to find out who wears white at home. The Cowboys do it eight times, the Dolphins six, the Buccaneers five, and 16 teams never do it at all. Full 32-team list, what has been worn so far, and why."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 coverImage: "/images/posts/nfl-teams-that-wear-white-at-home-2026/cover.jpg"
@@ -124,7 +124,7 @@ The Bucs have not said why, but the timing tells the story: white from September
 ## The Teams With Two
 
 - **[Houston Texans](/stories/texans-uniform-schedule-2026):** both already worn. The Liberty White against Buffalo in Week 1, then white with navy pants and red socks against Dallas in Week 4, the colors of the franchise's first game in 2002, for the Texans' 25th season. Wearing white that day also put the Cowboys in navy.
-- **[New Orleans Saints](/stories/saints-uniform-schedule-2026):** the Saints published a full plan built on black at home. White against Atlanta on Monday night in Week 4 is done, and the white alternate with the white helmet, which the Saints wore on the road at the Giants in Week 6, comes home against Arizona in Week 16.
+- **[New Orleans Saints](/stories/saints-uniform-schedule-2026):** the Saints published a full plan built on black at home. White against Atlanta on Monday night in Week 4 is done, and the white alternate with the white helmet, which the Saints wore on the road at the Giants in Week 6, came home against Arizona in Week 16, a 41-16 win.
 - **[New York Jets](/stories/jets-uniform-schedule-2026):** the all-white White Out against Green Bay in Week 2, and the all-white Classic against Miami this Sunday, October 25. That second one means the Dolphins, a white-at-home team, are expected in aqua on the road.
 - **[Los Angeles Rams](/stories/rams-uniform-schedule-2026):** the Fearsome White against Green Bay in Week 12, and the standard white jersey against Dallas in Week 15, from the schedule the Rams published on September 1, which puts the Cowboys in navy.
 - **[Cincinnati Bengals](/stories/bengals-uniform-schedule-2026):** the White Bengal alternate against Pittsburgh in Week 10 is announced. White against Baltimore in Week 17 is our projection.

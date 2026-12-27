@@ -3,8 +3,8 @@ title: "Why Are The Falcons Wearing Red Jerseys Again?"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-26"
-updatedDate: "2026-12-26"
-excerpt: "Why are the Falcons wearing red jerseys again? Atlanta made red its main home color in the 2026 redesign, the first red jerseys since 2019. They wear it Sunday against the Buccaneers, still looking for their first home win in red this season."
+updatedDate: "2026-12-27"
+excerpt: "Why are the Falcons wearing red jerseys again? Atlanta made red its main home color in the 2026 redesign, the first red jerseys since 2019. They wore it December 27 against the Buccaneers, lost 26-9 and are still looking for their first home win in red this season."
 gradient: "linear-gradient(135deg, #A71930 0%, #A71930 55%, #000000 130%)"
 coverImage: "/images/posts/why-are-the-falcons-wearing-red-jerseys-again-buccaneers/cover.jpg"
 coverImagePosition: "center"
@@ -20,9 +20,9 @@ league: "nfl"
 teams: ["atlanta-falcons", "tampa-bay-buccaneers"]
 ---
 
-**The Falcons are wearing red again because they made it their main home color when they changed uniforms in April 2026.** Before that, Atlanta had not had a red jersey since 2019, according to [CBS Sports](https://www.cbssports.com/nfl/news/falcons-uniforms-for-2026-season). The next one is Sunday, December 27, against the Buccaneers at 1:00 p.m. ET on CBS, according to [ESPN](https://www.espn.com/nfl/game/_/gameId/401873146).
+**The Falcons are wearing red again because they made it their main home color when they changed uniforms in April 2026.** Before that, Atlanta had not had a red jersey since 2019, according to [CBS Sports](https://www.cbssports.com/nfl/news/falcons-uniforms-for-2026-season). They wore it again on Sunday, December 27. **Final: Buccaneers 26, Falcons 9.** The look on the field was the one the team posted, as [ESPN's game highlights](https://www.espn.com/nfl/game/_/gameId/401873146) show.
 
-The team laid out the full uniform on Christmas Eve with the caption ["Back home in the red threads"](https://x.com/AtlantaFalcons/status/2136205277510934941): a **black helmet, red jersey, white pants and red socks**.
+The team had laid out the full uniform on Christmas Eve with the caption ["Back home in the red threads"](https://x.com/AtlantaFalcons/status/2136205277510934941): a **black helmet, red jersey, white pants and red socks**.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AtlantaFalcons/status/2136205277510934941"></a></blockquote>
@@ -42,27 +42,27 @@ Matt Ryan, now the team's president of football, also [backed the change](https:
 
 ## Has Red Worked This Season?
 
-No. Atlanta is **1-6 in red**, and the one win was on the road.
+No. Atlanta is **1-7 in red**, and the one win was on the road.
 
 | Jersey | Record in 2026 |
 |---|---|
-| Red | 1-6 |
+| Red | 1-7 |
 | White | 2-3 |
 | 1966 black throwback | 1-1 |
 
-The win was 45-24 at the Saints in Week 4. As the home team in red, the Falcons are **0-5**, counting the Bengals game in Madrid. Their only home win all season came in the black throwback, 29-20 over the 49ers in Week 7.
+The win was 45-24 at the Saints in Week 4. As the home team in red, the Falcons are **0-6**, counting the Bengals game in Madrid. Their only home win all season came in the black throwback, 29-20 over the 49ers in Week 7.
 
-Red also lost the first game against Tampa Bay, 16-0 on November 1. All of it is in our [2026 uniform records](/uniform-records).
+Red lost both games against Tampa Bay, 16-0 on November 1 and 26-9 on December 27. The Falcons did not score a touchdown in either one. All of it is in our [2026 uniform records](/uniform-records).
 
 ## How Many Times Do The Falcons Wear Red In 2026?
 
-Nine, on the [schedule the team published](https://www.atlantafalcons.com/news/falcons-2026-uniform-schedule) in September. Sunday is the eighth. The last is January 3 at home against the Saints.
+Nine, on the [schedule the team published](https://www.atlantafalcons.com/news/falcons-2026-uniform-schedule) in September. December 27 was the eighth. The last is January 3 at home against the Saints.
 
-## What Are The Buccaneers Wearing?
+## What Did The Buccaneers Wear?
 
-**A pewter helmet, white jersey and white pants.** Tampa Bay posted it on December 23. It has not worked either: the Buccaneers are 0-4 in that combination, and we wrote about [why they are wearing all white](/stories/why-are-the-buccaneers-wearing-all-white-falcons-week-16).
+**A pewter helmet, white jersey and white pants.** Tampa Bay posted it on December 23. It had not worked either: the Buccaneers were 0-4 in that combination and are now 1-4, and we wrote about [why they wore all white](/stories/why-are-the-buccaneers-wearing-all-white-falcons-week-16).
 
-So it is 1-6 against 0-4. One of these uniforms has to have a better day, unless they tie.
+It was 1-6 against 0-4 going in, so one of these uniforms was going to have a better day. It was Tampa Bay's.
 
 ## Our Take
 
@@ -80,16 +80,16 @@ Red became the main home jersey in the 2026 redesign. The team said its players 
 
 2019, before the 2020 redesign.
 
-**What are the Falcons wearing against the Buccaneers?**
+**What did the Falcons wear against the Buccaneers?**
 
 A black helmet, red jersey, white pants and red socks.
 
 **What is the Falcons' record in red this season?**
 
-1-6 going into Sunday, and 0-5 as the home team.
+1-7 after the loss to the Buccaneers on December 27, and 0-6 as the home team.
 
 **Do the Falcons still have a black jersey?**
 
 Yes, the 1966 throwback, which they wore twice in 2026 with the red helmet.
 
-*Sources: the Atlanta Falcons' post on X (December 24, 2026), AtlantaFalcons.com (April and September 2026), CBS Sports (April 2026), the Tampa Bay Buccaneers' post on X (December 23, 2026), ESPN's schedule, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Atlanta Falcons, the Tampa Bay Buccaneers or the NFL.*
+*Sources: the Atlanta Falcons' post on X (December 24, 2026), AtlantaFalcons.com (April and September 2026), CBS Sports (April 2026), the Tampa Bay Buccaneers' post on X (December 23, 2026), ESPN's game highlights and scores, and our own log of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Atlanta Falcons, the Tampa Bay Buccaneers or the NFL.*

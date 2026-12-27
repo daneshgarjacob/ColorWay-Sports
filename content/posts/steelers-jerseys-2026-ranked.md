@@ -2,7 +2,7 @@
 title: "Every Pittsburgh Steelers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Pittsburgh Steelers jerseys 2026, ranked: the black home and white road jerseys graded, plus where the 1933 throwback and Color Rush stand."
 gradient: "linear-gradient(135deg, #101820 0%, #2a2a2a 55%, #FFB612 130%)"
 author: "colorway-sports-staff"
@@ -85,7 +85,7 @@ We rank the black home jersey first and grade it an A. Gold numbers on black mat
 
 **What jersey are the Steelers wearing this week?**
 
-Week 16 is at home against the Carolina Panthers on Sunday, December 27, at 1:00 p.m. ET, and Pittsburgh is projected in the black helmet and black jersey. Week 17 is at the Titans on Sunday, January 3, at 1:00 p.m. ET, and the Steelers are projected in white. Every week is on our [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026).
+Week 17 is at the Titans on Sunday, January 3, at 1:00 p.m. ET, and the Steelers are projected in white. In Week 16 at home against the Carolina Panthers, on Sunday, December 27, Pittsburgh wore the black helmet, black jersey and gold pants and lost 16-6. Every week is on our [Steelers 2026 uniform schedule](/stories/steelers-uniform-schedule-2026).
 
 **Do the Steelers have a new jersey in 2026?**
 

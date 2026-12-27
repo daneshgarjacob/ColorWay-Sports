@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants, and the Chiefs just lost in red over white for the first time. The Dolphins are 0-11 in white. Every unbeaten and winless NFL uniform combination through Week 15, from our own game-by-game log of 448 team-games, plus every record on the line in Week 16: the Broncos' Midnight Navy, now 1-1, the Cowboys' 2-0 Arctic White, the Lions' 2-0 black and the Eagles' 0-1 Kelly Green."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -20,10 +20,10 @@ A combination here means all three pieces. The Bears in a navy jersey with white
 ## Quick Answers
 
 - **Which NFL uniforms are undefeated in 2026?** 49ers gold helmet, scarlet jersey, gold pants: **7-0**. Three are 4-0: Bills all white, Vikings white jersey with purple pants, Seahawks all navy. Four are 3-0: Broncos Summit White jersey with white pants, Browns brown jersey with orange pants, Lions all Honolulu blue, Commanders all burgundy.
-- **Which NFL uniforms have not won?** Dolphins white jersey: **0-6 with aqua pants and 0-5 with white pants**, 0-11 in all. Steelers white jersey with gold pants: **0-4**. Buccaneers white jersey with white pants: **0-4**.
+- **Which NFL uniforms have not won?** Dolphins white jersey: **0-6 with aqua pants and 0-5 with white pants**, 0-11 in all. Steelers white jersey with gold pants: **0-4**. Buccaneers white jersey with white pants: **0-4** through Week 15, before a win at Atlanta on December 27.
 - **What changed since Week 12?** The Chiefs' red over white (6-1) and the Rams' white over royal (3-1) lost for the first time. The Titans' light blue jersey with white pants won twice and is 2-4.
-- **Which unbeaten looks are on the line in Week 16?** The Broncos' **Midnight Navy** was 1-0 and lost 24-20 to the Bills on Christmas Day, so it is now 1-1. Still to come: the Cowboys' **Arctic White** Color Rush (2-0) and the Lions' **black** alternate (2-0, confirmed).
-- **What is the strangest split?** The Seahawks are 4-0 at home in all navy and 0-2 at home in navy with wolf grey pants. The Commanders are 3-0 in all burgundy and 1-3 in the burgundy jersey with any other pants. The Buccaneers are 3-3 in white with pewter pants and 0-4 in white with white pants. Same jersey, same helmet, every time.
+- **Which unbeaten looks are on the line in Week 16?** The Broncos' **Midnight Navy** was 1-0 and lost 24-20 to the Bills on Christmas Day, so it is now 1-1. The Buccaneers' white jersey with white pants, winless at 0-4 through Week 15, won 26-9 at Atlanta on Sunday. Still to come: the Cowboys' **Arctic White** Color Rush (2-0) and the Lions' **black** alternate (2-0, confirmed).
+- **What is the strangest split?** The Seahawks are 4-0 at home in all navy and 0-2 at home in navy with wolf grey pants. The Commanders are 3-0 in all burgundy and 1-3 in the burgundy jersey with any other pants. The Buccaneers are 3-3 in white with pewter pants and 1-4 in white with white pants. Same jersey, same helmet, every time.
 - **What about the Cowboys?** **1-7** in the white jersey, **4-2** in anything else. They are confirmed in the Arctic White Color Rush against Jacksonville on Sunday night.
 - **Does helmet color matter?** Teams in white helmets are **31-59**. Teams in navy helmets are **34-20**. That is mostly about which teams wear them.
 
@@ -67,7 +67,7 @@ Miami lost 28-7 at Green Bay on Sunday in white with aqua pants, which makes the
 
 [Tennessee](/uniform-records/tennessee-titans) got off the list. The Titans were 0-5 in the light blue jersey through Week 12, then beat Washington 27-20 in Week 13 and Indianapolis 20-14 in Week 15, both at home with white pants. They are now **2-4 in light blue with white pants** and 2-5 in the jersey. The worst jersey after Miami's white is now the Chargers' powder blue, **0-5** across three different pants, none of them worn often enough to make the table.
 
-Tampa Bay is the case for the pants. The Buccaneers are **3-3 in white with pewter pants** and **0-4 in white with white pants**, the same jersey and helmet. Four games is not proof of anything. But if you were a Bucs fan picking pants, you would pick pewter.
+Tampa Bay is the case for the pants. The Buccaneers are **3-3 in white with pewter pants** and **0-4 in white with white pants**, the same jersey and helmet. Four games is not proof of anything. But if you were a Bucs fan picking pants, you would pick pewter. (Those are the records through Week 15. Tampa Bay wore white pants again at Atlanta on December 27 and won 26-9, so that look is now 1-4.)
 
 ## The Steelers After The 13-13 Tie
 
@@ -103,7 +103,7 @@ The last version of this story put four jerseys on watch. Two are still unbeaten
 
 Here is what is at stake in each Week 16 game, December 24 to 28, using the look each team has confirmed, scheduled or is expected to wear on its own schedule page, all of them linked from our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026). Records in this section are by jersey, with all pants counted together. Expected looks are projections until the team posts its game-week uniform, and we log what is actually worn in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
-Most of the lists above get the week off. Miami is expected in aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination is confirmed: the Buccaneers' white jersey with white pants (0-4), at Atlanta. One unbeaten combination could have shown up, the Commanders' all burgundy (3-0), but Washington wore gold pants with the burgundy jersey at Minnesota.
+Most of the lists above get the week off. Miami wore aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination came out and won: the Buccaneers' white jersey with white pants was 0-4 and is now 1-4 after a 26-9 win at Atlanta on Sunday. One unbeaten combination could have shown up, the Commanders' all burgundy (3-0), but Washington wore gold pants with the burgundy jersey at Minnesota.
 
 ### The Five We Are Watching
 
@@ -121,12 +121,12 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Rams at Seahawks (Friday, final: Seahawks 20-13):** Rams Midnight Mode (worn), now **0-1**. Seahawks Rivalries (worn), now **1-0**. Seattle is 7-2 at home.
 - **Bengals at Colts (Saturday, final: Bengals 41-23):** Bengals white with orange pants (worn), now **5-4** in the jersey and 2-0 in this combination. Colts Indiana Nights (worn), now **0-1**. Indianapolis is 2-5 at home.
 - **Commanders at Vikings (Saturday, final: Commanders 17-10):** Commanders burgundy with gold pants (worn), now **5-3** in the jersey and 2-1 in this combination. Vikings Winter Warrior (worn), now **0-1**. Minnesota is 5-3 at home.
-- **Buccaneers at Falcons:** Buccaneers white with white pants (confirmed), **3-7** in the jersey and 0-4 in this combination. Falcons red (confirmed), **1-6**.
-- **Panthers at Steelers:** Panthers white (confirmed), **4-3**. Steelers black (expected), **5-1-1**. Pittsburgh is 6-0-1 at home.
-- **Chargers at Dolphins:** Chargers white with gold pants (confirmed), **2-4** in the jersey and 0-1 in this combination, a 22-6 loss at Kansas City in Week 6. Dolphins aqua (expected), **1-1**.
-- **Cardinals at Saints:** Cardinals Cardinal Red (confirmed), **2-2**. Saints white alternate with the white helmet (confirmed), **1-1**.
-- **Patriots at Jets:** Patriots white (expected), **3-4**. Jets Gotham City Rivalries (confirmed), **first game of 2026**.
-- **Browns at Ravens:** Browns white (expected), **1-5**. Ravens purple (expected), **2-2**.
+- **Buccaneers at Falcons (Sunday, final: Buccaneers 26-9):** Buccaneers white with white pants (worn), now **4-7** in the jersey and 1-4 in this combination. Falcons red with white pants (worn), now **1-7** in the jersey.
+- **Panthers at Steelers (Sunday, final: Panthers 16-6):** Panthers white with white pants (worn), now **5-3** in the jersey. Steelers black with gold pants (worn), now **5-2-1**. Pittsburgh is 6-1-1 at home.
+- **Chargers at Dolphins (Sunday, final: Chargers 22-20):** Chargers white with gold pants (worn), now **3-4** in the jersey and 1-1 in this combination. Dolphins aqua with white pants (worn), now **1-2** in the jersey. Miami is 0-7 at home.
+- **Cardinals at Saints (Sunday, final: Saints 41-16):** Cardinals Cardinal Red (worn), now **2-3**. Saints white alternate with the white helmet (worn), now **2-1**.
+- **Patriots at Jets (Sunday, final: Jets 34-0):** Patriots white with silver pants (worn), now **3-5** in the jersey and 1-2 in this combination. Jets Gotham City Rivalries (worn), now **1-0**.
+- **Browns at Ravens (Sunday, final: Ravens 23-20 in overtime):** Browns white with orange pants (worn), now **1-6** in the jersey and 0-2 in this combination. Ravens purple with black pants (worn), now **3-2** in the jersey and 2-0 in this combination.
 - **Titans at Raiders:** Titans white (expected), **1-5**. Raiders black (expected), **1-6**.
 - **49ers at Chiefs:** 49ers white (scheduled), **3-1**, the only jersey San Francisco has lost in. Chiefs red (expected), **6-1**.
 - **Jaguars at Cowboys (Sunday night):** Jaguars black (confirmed), **first game of 2026**. Cowboys Arctic White Color Rush (confirmed), **2-0**.
@@ -159,7 +159,7 @@ White. Miami is 0-6 in the white jersey with aqua pants and 0-5 in the white jer
 
 **What are the Dolphins wearing in Week 16?**
 
-Aqua is expected at home against the Chargers on Sunday, December 27. The Dolphins are 1-1 in aqua this season.
+They wore aqua over white pants at home against the Chargers on Sunday, December 27, and lost 22-20. The Dolphins are 1-2 in aqua this season.
 
 **What is the Chiefs' record in red jerseys in 2026?**
 
@@ -191,7 +191,7 @@ Aqua is expected at home against the Chargers on Sunday, December 27. The Dolphi
 
 **Do the Buccaneers win more in pewter pants?**
 
-In 2026, yes: 3-3 in the white jersey with pewter pants and 0-4 with white pants.
+In 2026, yes: 3-3 in the white jersey with pewter pants and 1-4 with white pants. The one win came at Atlanta on December 27.
 
 **Which helmet color has the worst record in the NFL?**
 

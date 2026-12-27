@@ -2,7 +2,7 @@
 title: "Every Los Angeles Chargers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 author: "colorway-sports-staff"
 excerpt: "Chargers jerseys 2026, ranked and graded: powder blue, the white road set, the Super Chargers navy and the gold Charger Power alternate, with dates for all four uniforms."
 gradient: "linear-gradient(135deg, #0080C6 0%, #002A5E 55%, #FFC20E 130%)"
@@ -53,7 +53,7 @@ Super Chargers is a modern take on the navy jerseys the franchise wore from 1992
 
 It pairs with a glossy navy helmet and navy pants, and the pants are the problem. Head-to-toe navy has the same missing waistline that held the gold set back. We graded Super Chargers an A- in our [full breakdown](/stories/chargers-super-chargers-2026) and said it would be an A+ with white pants. The team gave the gold jersey white pants this year and left the navy set alone, so the A- stands.
 
-When it is worn in 2026: three home games at SoFi Stadium. Week 9 against the Texans on Sunday, November 8, Week 12 against the Patriots on Sunday, November 29 on Sunday Night Football, and Week 17 against the Chiefs, whose date has not been set.
+When it is worn in 2026: three home games at SoFi Stadium. Week 9 against the Texans on Sunday, November 8, Week 12 against the Patriots on Sunday, November 29 on Sunday Night Football, and Week 17 against the Chiefs on Saturday, January 2.
 
 ## 2. White Road Uniform
 
@@ -70,7 +70,7 @@ The white road jersey takes the powder blue set and turns it inside out: powder 
 
 What lifts it to an A- is the pants. The team rotates three colors under it, and white over powder blue pants is the strongest version: a road uniform built only from the franchise's two signature colors, with a clean break at the waist. The all-white version is fine but loses that break, and white over gold pants is the loudest of the three. It ranks just behind powder blue because the home jersey carries the identity and the road set borrows it.
 
-When it is worn in 2026: eight games, every road date except Tampa Bay. White over powder pants goes three times, at Seattle (Week 4), at Baltimore on Monday night (Week 10) and at Denver in Week 18. All white goes three times, at Buffalo (Week 3), against the Rams at SoFi, where the Chargers are the visiting team (Week 8), and at Las Vegas (Week 14). White over gold pants goes twice, at Kansas City (Week 6) and at Miami (Week 16). The team's schedule lists jersey and pants only, so we log the helmet on the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after each game.
+When it is worn in 2026: eight games, every road date except Tampa Bay. White over powder pants goes three times, at Seattle (Week 4), at Baltimore on Monday night (Week 10) and at Denver in Week 18. All white goes three times, at Buffalo (Week 3), against the Rams at SoFi, where the Chargers are the visiting team (Week 8), and at Las Vegas (Week 14). White over gold pants goes twice, at Kansas City (Week 6) and at Miami (Week 16, a 22-20 win). The team's schedule lists jersey and pants only, so we log the helmet on the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) after each game.
 
 ## 1. Powder Blue Home Uniform
 
@@ -118,7 +118,7 @@ We rank powder blue first with an A, and we consider it the best uniform in the 
 
 **What jersey are the Chargers wearing this week?**
 
-Week 16 is at the Miami Dolphins on Sunday, December 27, at 1:00 p.m. ET, and the Chargers are scheduled in the white jersey with gold pants, from the uniform schedule the team published on September 1. Week 17 is at home against the Chiefs on Saturday, January 2, at 8:00 p.m. ET, in the all-navy Super Chargers uniform on the same schedule. Every week is on our [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026).
+Week 17 is at home against the Chiefs on Saturday, January 2, at 8:00 p.m. ET, and the team's September 1 schedule has the all-navy Super Chargers uniform. In Week 16 at the Miami Dolphins, on Sunday, December 27, the Chargers wore the white helmet, white jersey and gold pants and won 22-20. Every week is on our [Chargers 2026 uniform schedule](/stories/chargers-uniform-schedule-2026).
 
 **Do the Chargers have a new jersey in 2026?**
 
@@ -126,7 +126,7 @@ No. All four jerseys are returning sets. The change for 2026 is the pants: the g
 
 **When do the Chargers wear the Super Chargers navy uniform?**
 
-Three times, all at home: Week 9 against the Texans on Sunday, November 8, Week 12 against the Patriots on Sunday, November 29 on Sunday Night Football, and Week 17 against the Chiefs, whose date is still to be set.
+Three times, all at home: Week 9 against the Texans on Sunday, November 8, Week 12 against the Patriots on Sunday, November 29 on Sunday Night Football, and Week 17 against the Chiefs on Saturday, January 2.
 
 **What happened to the Chargers' royal blue alternate?**
 

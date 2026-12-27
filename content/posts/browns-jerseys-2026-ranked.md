@@ -2,7 +2,7 @@
 title: "Every Cleveland Browns Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Cleveland Browns jerseys 2026, ranked: the white road jersey and the brown home jersey, graded with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 author: "colorway-sports-staff"
@@ -77,7 +77,7 @@ We rank the white road jersey first and grade it a B-. Brown numbers on white ha
 
 **What jersey are the Browns wearing this week?**
 
-Week 16 is at the Baltimore Ravens on Sunday, December 27, at 1:00 p.m. ET, and Cleveland is projected in the orange helmet and white jersey. Week 17 is at home against the Colts on Sunday, January 3, at 1:00 p.m. ET, and the Browns are projected in brown. Every week is on our [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
+Week 17 is at home against the Colts on Sunday, January 3, at 1:00 p.m. ET, and the Browns are projected in brown. In Week 16 at the Baltimore Ravens, on Sunday, December 27, Cleveland wore the orange helmet, white jersey and orange pants and lost 23-20 in overtime. Every week is on our [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026).
 
 **Do the Browns have a new jersey in 2026?**
 

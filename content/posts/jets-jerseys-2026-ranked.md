@@ -2,7 +2,7 @@
 title: "Every New York Jets Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "New York Jets jerseys 2026, ranked: Legacy Green, Legacy White, the Classic throwback and Gotham City, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 55%, #1f7a55 130%)"
 author: "colorway-sports-staff"
@@ -29,7 +29,7 @@ Here are all four New York Jets jerseys for 2026, ranked worst to first and grad
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/1997652353298706550"></a></blockquote>
 </div>
 
-Gotham City Football is the Jets' entry in the NFL x Nike Rivalries program, a dark green jersey with UCLA-style shoulder stripes and gothic numbers, worn under a black gloss helmet with an italic JETS wordmark. It debuted in December 2025 with the AFC East wave and has one date in 2026: the home game against the New England Patriots on Sunday, December 27.
+Gotham City Football is the Jets' entry in the NFL x Nike Rivalries program, a dark green jersey with UCLA-style shoulder stripes and gothic numbers, worn under a black gloss helmet with an italic JETS wordmark. It debuted in December 2025 with the AFC East wave and had one date in 2026: the home game against the New England Patriots on Sunday, December 27, a 34-0 win.
 
 The shoulder stripes are the best Jets stripes in decades, a real piece of the franchise's 1960s and 1970s look, and the black helmet is a genuine idea rather than a color swap. The trouble is the base. The green is pushed so dark that under stadium lights it reads swamp rather than Jets green, and the comic book theme is doing work a franchise with a good nickname does not need.
 
@@ -92,7 +92,7 @@ It grades an A-, the top mark in the closet. This is the jersey that makes the J
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Legacy Green</strong> · A- · five home games plus Week 15 at Arizona</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Legacy White</strong> · B+ · eight road games plus the Week 2 White Out</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. The Classic</strong> · B · Week 7 vs. Dolphins</p>
-  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>4. Gotham City Football Rivalries</strong> · C+ · Week 16 vs. Patriots</p>
+  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>4. Gotham City Football Rivalries</strong> · C+ · Week 16, win over the Patriots</p>
 </div>
 
 For the week-by-week plan, the [New York Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026) marks which games the team has confirmed, and the [Jets uniform calendar](/nfl-tracker/jets) lays all 18 weeks out at a glance. Once a game is played, our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) logs what New York actually wore and grades the matchup.
@@ -115,7 +115,7 @@ We rank Legacy Green first and grade it an A-. No other NFL team wears that shad
 
 **What jersey are the Jets wearing this week?**
 
-Week 16 is at home against the New England Patriots on Sunday, December 27, at 1:00 p.m. ET, and the Jets have confirmed the Gotham City Rivalries uniform, with a black helmet and a dark green jersey. Week 17 is at home against the Vikings on Sunday, January 3, at 1:00 p.m. ET, and New York is projected in green. Every week is on our [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026).
+Week 17 is at home against the Vikings on Sunday, January 3, at 1:00 p.m. ET, and New York is projected in green. In Week 16 at home against the New England Patriots, on Sunday, December 27, the Jets wore the Gotham City Rivalries uniform, with the black helmet, dark green jersey and dark green pants, and won 34-0. Every week is on our [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026).
 
 **Do the Jets have a new jersey in 2026?**
 
@@ -127,4 +127,4 @@ Once, at home against the Miami Dolphins on Sunday, October 25, the team's First
 
 **When do the Jets wear the Gotham City jersey in 2026?**
 
-Once, at home against the New England Patriots on Sunday, December 27. Rivalries uniforms are almost always worn at home against a division rival.
+Once, at home against the New England Patriots on Sunday, December 27, a 34-0 win. Rivalries uniforms are almost always worn at home against a division rival.

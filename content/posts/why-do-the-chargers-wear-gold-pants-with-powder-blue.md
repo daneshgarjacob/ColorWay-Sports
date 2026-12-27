@@ -3,7 +3,7 @@ title: "Why Do The Chargers Wear Gold Pants With Powder Blue? The History Of The
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-16"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-27"
 excerpt: "Why do the Chargers wear gold pants with the powder blue jersey? The pairing goes back to the late 1960s and early 1970s, came back in the 2020 redesign, and returns against the 49ers on Thursday Night Football, December 17, in what the team calls a 'classic combo.'"
 gradient: "linear-gradient(135deg, #0080C6 0%, #00477e 55%, #FFC20E 140%)"
 cardStyle: words
@@ -83,7 +83,7 @@ The Chargers published the jersey and the pants for all 17 games on September 1.
 - **Week 2 vs. Raiders, September 20:** powder blue jersey, gold pants. The Chargers' game photos show the look, and the Raiders won 26-14, per ESPN.
 - **Week 6 at Chiefs, October 18:** white jersey, gold pants. The Chiefs won 22-6.
 - **Week 15 vs. 49ers, December 17:** powder blue jersey, gold pants, powder blue socks, confirmed by the team on December 16.
-- **Week 16 at Dolphins, December 27:** white jersey, gold pants, on the September 1 schedule.
+- **Week 16 at Dolphins, December 27:** white jersey, gold pants, as ESPN's game highlights show. The Chargers won 22-20.
 
 The other two powder blue looks get their own dates. Powder over white pants appeared once, on opening day against Arizona. Powder over powder blue pants appeared twice, against Denver in Week 5 and the Jets in Week 11.
 

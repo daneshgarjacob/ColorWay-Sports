@@ -2,7 +2,7 @@
 title: "Arizona Cardinals Uniform Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "The Cardinals uniform this week and every 2026 game: the desert Rivalries jersey once, black twice, red seven times and white seven."
 gradient: "linear-gradient(135deg, #97233F 0%, #5e1628 55%, #141414 130%)"
 coverImage: "/images/posts/arizona-cardinals-uniform-schedule-2026/cover.jpg"
@@ -16,14 +16,16 @@ teams: ["arizona-cardinals"]
 
 Arizona published its entire 2026 uniform schedule on September 1, and it is more interesting than the usual red-at-home, white-on-the-road plan. The desert Rivalries jersey came out once, against Seattle in Week 2 on the team's Hispanic Heritage game day. The black alternate, which we assumed would stay in the closet, gets two home dates. Cardinal red covers seven games, and two of them are on the road, in Dallas and New Orleans. And white covers seven, including one at home against the Jets. Here is the full Arizona Cardinals 2026 uniform schedule, week by week, exactly as the team announced it.
 
-**Update, December 26:** Arizona posted its "Gameday Threads" graphic for Week 16 at the Saints, captioned "Reds for the road": the **white helmet, Cardinal Red jersey and red pants**, as the team's September schedule listed. ★ Confirmed. Kickoff in New Orleans is Sunday, December 27, at 1:00 p.m. ET on FOX. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Final, December 27: what the Cardinals wore in Week 16.** Arizona lost **41-16 at the New Orleans Saints** in **the white helmet, Cardinal Red jersey and red pants**, as ESPN's game highlights show. The Saints wore the white alternate, the white helmet, white jersey with gold numbers and white pants. Tyler Allgeier scored on a 16-yard run, and Chad Ryland's 62-yard field goal tied the franchise record, according to ESPN's game recap. The Cardinals are 4-11, and 2-3 in red this season. Next up is Week 17 against the Las Vegas Raiders at home on Sunday, January 3, at 4:05 p.m. ET on CBS, in Cardinal red on the team's schedule. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 26:** Arizona posted its "Gameday Threads" graphic for Week 16 at the Saints, captioned "Reds for the road": the **white helmet, Cardinal Red jersey and red pants**, as the team's September schedule listed. ★ Confirmed. Kickoff in New Orleans was Sunday, December 27, at 1:00 p.m. ET on FOX. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/AZCardinals/status/2136854551336563152"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Reds for the road," Arizona's Week 16 Gameday Threads, December 26, via <a href="https://x.com/AZCardinals" target="_blank" rel="noopener">@AZCardinals</a></p>
 
-**Update, December 20: what the Cardinals wore in Week 15.** Arizona lost **35-14 to the New York Jets** at home in **the white helmet, white jersey and white pants** it posted on December 18, as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Geno Smith passed for 261 yards and two touchdowns for New York, according to ESPN's game recap. The Cardinals are 4-10. Next up is Week 16 at New Orleans on Sunday, December 27, at 1:00 p.m. ET on FOX, in Cardinal red, as the team scheduled. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Update, December 20: what the Cardinals wore in Week 15.** Arizona lost **35-14 to the New York Jets** at home in **the white helmet, white jersey and white pants** it posted on December 18, as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Geno Smith passed for 261 yards and two touchdowns for New York, according to ESPN's game recap. That left the Cardinals at 4-10. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
 **Update, December 18:** Arizona posted its "Gameday Threads" graphic for Week 15 against the Jets, captioned "white threads @ home": the **white helmet, white jersey and white pants**, as the team's September schedule listed for its one home game in white. Kickoff is Sunday, December 20, at 4:05 p.m. ET on FOX.
 
@@ -95,7 +97,7 @@ Here is the whole season at a glance, every game as the team announced it, so ev
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Red · Red Pants</div></div>
   <div style="background: #eceff3; color: #98a0ac; border: 1px dashed #cdd3db; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Bye</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Off</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Jets</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ All White</div></div>
-  <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">at Saints</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
+  <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">at Saints</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red (Worn)</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Raiders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
   <div style="background: #97233F; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Cardinal Red</div></div>
 </div>
@@ -131,7 +133,7 @@ Our position on the black jersey has not changed. It is the least Arizona-lookin
 <img src="/images/posts/arizona-cardinals-uniform-schedule-2026/red-games.jpg" alt="Arizona Cardinals 2026 uniform schedule graphic for the cardinal red jersey with the white helmet, assigned to the Broncos, Cowboys, Rams, Eagles, Saints, Raiders, and 49ers games" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Credit: Arizona Cardinals</p>
 
-The red home jersey gets five home dates, the Broncos in Week 7, the Rams in Week 10, the Eagles in Week 13, the Raiders in Week 17, and the 49ers in Week 18, and two road games. The first is the one we flagged in August: Week 8 at Dallas on Sunday, November 1, where the Cowboys wear white at home and the visitor gets to choose. Arizona chose red. The second is a surprise, Week 16 at New Orleans, where the Saints will be in white and the Cardinals travel in color.
+The red home jersey gets five home dates, the Broncos in Week 7, the Rams in Week 10, the Eagles in Week 13, the Raiders in Week 17, and the 49ers in Week 18, and two road games. The first is the one we flagged in August: Week 8 at Dallas on Sunday, November 1, where the Cowboys wear white at home and the visitor gets to choose. Arizona chose red. The second was a surprise, Week 16 at New Orleans, where the Saints were in white and the Cardinals traveled in color. They won at Dallas 33-30 and lost at New Orleans 41-16.
 
 Cardinal red is a genuinely good base and an underrated one, mostly because Arizona has spent a decade doing odd things around it. The 2023 redesign cleaned up the numerals and dropped the piping that used to clutter the shoulders, and what is left is a strong, saturated red that nobody else in the league quite matches. Red on the road in Dallas is the best road look the Cardinals can produce, and it is the game we would circle.
 
@@ -162,11 +164,11 @@ How does every one of these jerseys stack up? See our [Cardinals jerseys 2026 ra
 
 **What jersey are the Cardinals wearing today?**
 
-Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Week 14 was the bye. Week 15 against the Jets at home, Sunday, December 20, worn: the white helmet, white jersey and white pants, as the team posted on December 18 and as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Final: Jets 35, Cardinals 14. We grade the matchup a C+. Next up is Week 16 at New Orleans on Sunday, December 27, in Cardinal red. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
+Week 16 at New Orleans, Sunday, December 27, worn: the white helmet, Cardinal Red jersey and red pants, as ESPN's game highlights show. The Saints wore the white alternate, the white helmet, white jersey with gold numbers and white pants. Final: Saints 41, Cardinals 16. We grade the matchup a B. Next up is Week 17 against the Las Vegas Raiders at home on Sunday, January 3, at 4:05 p.m. ET on CBS, in Cardinal red on the team's schedule. This answer updates every week. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
 
 **What jerseys are the Cardinals wearing this week?**
 
-Week 13 against Philadelphia, December 6, worn: the white helmet, Cardinal Red jersey and red pants, as the team scheduled and as ESPN's game photos show. The Eagles wore the midnight green helmet, white jersey and white pants. Final: Cardinals 39, Eagles 38. We grade the matchup a B. Week 14 was the bye. Week 15 against the Jets at home, Sunday, December 20, worn: the white helmet, white jersey and white pants, as the team posted on December 18 and as ESPN's game photos show. The Jets wore the green helmet, Gotham Green jersey and green pants. Final: Jets 35, Cardinals 14. We grade the matchup a C+. Next up is Week 16 at New Orleans on Sunday, December 27, in Cardinal red. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
+Week 16 at New Orleans, Sunday, December 27, worn: the white helmet, Cardinal Red jersey and red pants, as ESPN's game highlights show. The Saints wore the white alternate, the white helmet, white jersey with gold numbers and white pants. Final: Saints 41, Cardinals 16. We grade the matchup a B. Next up is Week 17 against the Las Vegas Raiders at home on Sunday, January 3, at 4:05 p.m. ET on CBS, in Cardinal red on the team's schedule. For the rest of the season: Every game is assigned in the grid above. The short version: red in Weeks 7, 8, 10, 13, 16, 17 and 18, white in Weeks 1, 3, 4, 6, 9, 11 and 15, black in Weeks 5 and 12, and the desert Rivalries jersey in Week 2 against Seattle.
 
 **What uniform did the Cardinals wear last week?**
 
@@ -174,7 +176,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Cardinals wearing next week?**
 
-Check the grid above; the Cardinals published every game's jersey on September 1, 2026. Home is not automatically red this year (Weeks 5 and 12 are black, Week 15 is white) and away is not automatically white (Weeks 8 and 16 are red).
+Cardinal red, in Week 17 against the Raiders at home on Sunday, January 3, at 4:05 p.m. ET on CBS. The Cardinals published every game's jersey on September 1, 2026, and it is in the grid above. Home is not automatically red this year (Weeks 5 and 12 are black, Week 15 is white) and away is not automatically white (Weeks 8 and 16 are red).
 
 **What jerseys do the Cardinals have in 2026?**
 
@@ -193,7 +195,7 @@ Yes, twice, both at home with the black helmet: Week 5 against the Detroit Lions
 Cardinal red and white split the schedule evenly, seven games each. Red gets five home games plus the road trips to Dallas and New Orleans; white gets six road games plus the Week 15 home game against the Jets.
 
 **Do the Cardinals wear red on the road in 2026?**
-Yes, twice: Week 8 at Dallas on November 1, where the Cowboys wear white at home, and Week 16 at New Orleans, where the Saints go white as well. A visiting team can only wear a colored jersey when the host wears white, and Arizona took both openings.
+Yes, twice: Week 8 at Dallas on November 1, where the Cowboys wear white at home, and Week 16 at New Orleans, where the Saints went white as well. A visiting team can only wear a colored jersey when the host wears white, and Arizona took both openings.
 
 **How many home games do the Cardinals play in 2026?**
 Nine at State Farm Stadium, in Weeks 2, 5, 7, 10, 12, 13, 15, 17, and 18. The bye is Week 14.

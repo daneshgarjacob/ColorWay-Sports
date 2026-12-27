@@ -2,7 +2,7 @@
 title: "Every Atlanta Falcons Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Atlanta Falcons jerseys 2026, ranked: the new red home and white road jerseys and the 1966 throwback, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #A71930 0%, #6b0f1e 55%, #000000 130%)"
 author: "colorway-sports-staff"
@@ -97,7 +97,7 @@ We rank the 1966 throwback first and grade it an A-. The red helmet over a black
 
 **What jersey are the Falcons wearing this week?**
 
-Week 16 is at home against the Buccaneers on Sunday, December 27, at 1:00 p.m. ET, and Atlanta has confirmed the black helmet, red jersey and white pants. Week 17 is at home against the Saints on Sunday, January 3, at 1:00 p.m. ET, and the team's published schedule has red again. Every week is on our [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026).
+Week 17 is at home against the Saints on Sunday, January 3, at 1:00 p.m. ET, and the team's published schedule has red again. In Week 16 at home against the Buccaneers, on Sunday, December 27, Atlanta wore the black helmet, red jersey and white pants and lost 26-9. Every week is on our [Falcons 2026 uniform schedule](/stories/falcons-uniform-schedule-2026).
 
 **Do the Falcons have new jerseys in 2026?**
 

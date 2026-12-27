@@ -2,7 +2,7 @@
 title: "Every Miami Dolphins Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Miami Dolphins jerseys 2026, ranked: the white throwback, aqua home, white road and Dark Water Rivalries set, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #008E97 0%, #005e64 55%, #00272b 130%)"
 author: "colorway-sports-staff"
@@ -63,7 +63,7 @@ It grades a C+. Readable and correct, and a long way from what this palette can 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MiamiDolphins/status/2088446771852677469"></a></blockquote>
 </div>
 
-The aqua home jersey has white numbers outlined in orange, and in 2026 it is the rarest of Miami's regular looks: three games. The Dolphins wore it at the Jets in Week 7 (aqua jersey, white pants, against the Jets' all-white Classic set), and it projects to the Week 11 trip to Buffalo and one home game, the Los Angeles Chargers in Week 16. Aqua at home only once is our projection, not a team announcement, but it is how the season has gone so far.
+The aqua home jersey has white numbers outlined in orange, and in 2026 it is the rarest of Miami's regular looks: three games. The Dolphins wore it at the Jets in Week 7 (aqua jersey, white pants, against the Jets' all-white Classic set), and again on the Week 11 trip to Buffalo and at home against the Los Angeles Chargers in Week 16, a 22-20 loss. That was the only home game in aqua, and the Dolphins are 1-2 in it.
 
 Aqua is the point. Nobody else in the NFL owns this color, and on a bright South Florida afternoon it is the most distinctive base jersey in the league. The orange outline gives the numbers a second signal that reads from the upper deck. What holds it back is everything around the color. The striping and the modern logo feel dated, and the set looks like a team that has a great palette and is not quite sure what to do with it.
 
@@ -115,7 +115,7 @@ We rank the throwback first and grade it an A. Aqua and orange on white, under t
 
 **What jersey are the Dolphins wearing this week?**
 
-Week 16 is at home against the Chargers on Sunday, December 27, at 1:00 p.m. ET, and Miami is projected in the white helmet and aqua jersey. Week 17 is at home against the Bills on Sunday, January 3, at 1:00 p.m. ET, in the Dark Water Rivalries uniform, which the team has confirmed. Every week is on our [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
+Week 17 is at home against the Bills on Sunday, January 3, at 1:00 p.m. ET, in the Dark Water Rivalries uniform, which the team has confirmed. In Week 16 at home against the Chargers, on Sunday, December 27, Miami wore the white helmet, aqua jersey and white pants and lost 22-20. Every week is on our [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
 
 **Do the Dolphins have a new jersey in 2026?**
 

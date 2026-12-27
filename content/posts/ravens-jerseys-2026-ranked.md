@@ -2,7 +2,7 @@
 title: "Every Baltimore Ravens Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 author: "colorway-sports-staff"
 excerpt: "Ravens jerseys 2026, ranked and graded: all four Next Flight jerseys, from Purple Rising and Darkness Falls to purple and white, with White Noise and every date."
 gradient: "linear-gradient(135deg, #241773 0%, #1a1040 55%, #9E7C0C 130%)"
@@ -126,7 +126,7 @@ We rank Purple Rising first with an A-. Its metallic gold numbers, Talon Stripe 
 
 **What jersey are the Ravens wearing this week?**
 
-Week 16 is at home against the Cleveland Browns on Sunday, December 27, at 1:00 p.m. ET, and Baltimore is projected in the black helmet and purple jersey. Week 17 is at the Bengals on Thursday, December 31, at 8:15 p.m. ET, and the Ravens are projected in purple again, because we have Cincinnati in white at home. Every week is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026).
+Week 17 is at the Bengals on Thursday, December 31, at 8:15 p.m. ET, and the Ravens are projected in purple again, because we have Cincinnati in white at home. In Week 16 at home against the Cleveland Browns, on Sunday, December 27, Baltimore wore the black helmet, purple jersey and black pants and won 23-20 in overtime. Every week is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026).
 
 **Do the Ravens have a new jersey in 2026?**
 

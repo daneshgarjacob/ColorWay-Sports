@@ -2,7 +2,7 @@
 title: "Every NFL Rivalries Uniform, Ranked and Graded: All 16 From Worst to Best"
 category: NFL
 date: "2026-08-25"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 excerpt: "All 16 NFL Rivalries uniforms ranked and graded, the 2025 class and the 2026 class together. Four of them failed, one is the best alternate in the league, and the gap is enormous."
 gradient: "linear-gradient(135deg, #0B162A 0%, #006778 55%, #C83803 130%)"
 coverImage: "/images/posts/nfl-rivalries-uniforms-2026-ranked/cover-v5.jpg"
@@ -97,7 +97,7 @@ What holds it back is how much of it is black. San Francisco's identity is scarl
 
 The best Jets shoulder stripes in decades on a jersey that keeps getting darker. The UCLA stripes are the detail that carries this set, a real piece of the franchise's 1960s and 1970s look brought back with confidence, and the black gloss helmet with the italic JETS wordmark is a legitimate idea rather than a colour swap. The gothic numbers fit the theme without tipping into costume.
 
-The theme is the trouble. Gotham City Football leans on a comic book for a franchise that already has a perfectly good nickname, and the green is pushed so dark that under stadium lights it reads swamp rather than Jets green. Put the stripes and the helmet on the standard Gotham Green body and this is a B. As it stands it is a good uniform buried in its own lighting. It closes the home schedule against New England in Week 16. [More in the Jets schedule post](/stories/jets-uniform-schedule-2026).
+The theme is the trouble. Gotham City Football leans on a comic book for a franchise that already has a perfectly good nickname, and the green is pushed so dark that under stadium lights it reads swamp rather than Jets green. Put the stripes and the helmet on the standard Gotham Green body and this is a B. As it stands it is a good uniform buried in its own lighting. The Jets wore it against New England in Week 16 and won 34-0. [More in the Jets schedule post](/stories/jets-uniform-schedule-2026).
 
 ## 7. Arizona Cardinals — C+
 

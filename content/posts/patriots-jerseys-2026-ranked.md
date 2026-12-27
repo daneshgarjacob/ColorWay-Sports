@@ -2,7 +2,7 @@
 title: "Every New England Patriots Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "New England Patriots jerseys 2026, ranked: the Pat Patriot red throwback, white, navy and Nor'easter, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 author: "colorway-sports-staff"
@@ -113,7 +113,7 @@ We rank the Pat Patriot red throwback first and grade it an A. The red is bright
 
 **What jersey are the Patriots wearing this week?**
 
-Week 16 is at the New York Jets on Sunday, December 27, at 1:00 p.m. ET, and New England is projected in the silver helmet and white jersey. Week 17 is at home against the Broncos on Sunday Night Football, January 3, at 8:20 p.m. ET, and the Patriots are projected in navy. Every week is on our [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
+Week 17 is at home against the Broncos on Sunday Night Football, January 3, at 8:20 p.m. ET, and the Patriots are projected in navy. In Week 16 at the New York Jets, on Sunday, December 27, New England wore the silver helmet, white jersey and silver pants and lost 34-0. Every week is on our [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026).
 
 **Do the Patriots have a new jersey in 2026?**
 

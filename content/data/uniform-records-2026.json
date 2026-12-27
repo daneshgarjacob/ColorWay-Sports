@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 230,
-  "teamGamesCounted": 460,
+  "gamesPlayed": 236,
+  "teamGamesCounted": 472,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -15,10 +15,10 @@
    "key": "cardinals",
    "name": "Arizona Cardinals",
    "nickname": "Cardinals",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 4,
-   "l": 10,
+   "l": 11,
    "t": 0,
    "missing": [],
    "combos": [
@@ -125,7 +125,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/cardinals-cardinal-home.jpg",
      "w": 2,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "games": [
       {
@@ -166,6 +166,16 @@
        "teamScore": 39,
        "oppScore": 38,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "New Orleans Saints",
+       "home": false,
+       "teamScore": 16,
+       "oppScore": 41,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -244,10 +254,10 @@
    "key": "falcons",
    "name": "Atlanta Falcons",
    "nickname": "Falcons",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 4,
-   "l": 10,
+   "l": 11,
    "t": 0,
    "missing": [],
    "combos": [
@@ -265,7 +275,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/falcons-red-alternate.jpg",
      "w": 1,
-     "l": 4,
+     "l": 5,
      "t": 0,
      "games": [
       {
@@ -315,6 +325,16 @@
        "home": true,
        "teamScore": 17,
        "oppScore": 34,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Tampa Bay Buccaneers",
+       "home": true,
+       "teamScore": 9,
+       "oppScore": 26,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -492,9 +512,9 @@
    "key": "ravens",
    "name": "Baltimore Ravens",
    "nickname": "Ravens",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 4,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 5,
    "l": 9,
    "t": 1,
    "missing": [],
@@ -598,6 +618,45 @@
      ]
     },
     {
+     "id": "purple-black-black",
+     "helmet": "Black",
+     "jersey": "Purple",
+     "jerseyName": "Purple",
+     "jerseyKey": "ravens-purple-home",
+     "pants": "Black",
+     "hexes": [
+      "#000000",
+      "#241773",
+      "#000000"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg",
+     "w": 2,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 3,
+       "date": "2026-09-27",
+       "opponent": "Dallas Cowboys",
+       "home": false,
+       "teamScore": 34,
+       "oppScore": 31,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Cleveland Browns",
+       "home": true,
+       "teamScore": 23,
+       "oppScore": 20,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "purple-black-white",
      "helmet": "Black",
      "jersey": "Purple",
@@ -632,35 +691,6 @@
        "teamScore": 32,
        "oppScore": 33,
        "result": "L",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "purple-black-black",
-     "helmet": "Black",
-     "jersey": "Purple",
-     "jerseyName": "Purple",
-     "jerseyKey": "ravens-purple-home",
-     "pants": "Black",
-     "hexes": [
-      "#000000",
-      "#241773",
-      "#000000"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/ravens-purple-home.jpg",
-     "w": 1,
-     "l": 0,
-     "t": 0,
-     "games": [
-      {
-       "week": 3,
-       "date": "2026-09-27",
-       "opponent": "Dallas Cowboys",
-       "home": false,
-       "teamScore": 34,
-       "oppScore": 31,
-       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -1131,9 +1161,9 @@
    "key": "panthers",
    "name": "Carolina Panthers",
    "nickname": "Panthers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 8,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 9,
    "l": 6,
    "t": 0,
    "missing": [],
@@ -1151,7 +1181,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/panthers-white-road.jpg",
-     "w": 2,
+     "w": 3,
      "l": 1,
      "t": 0,
      "games": [
@@ -1182,6 +1212,16 @@
        "home": false,
        "teamScore": 20,
        "oppScore": 17,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Pittsburgh Steelers",
+       "home": false,
+       "teamScore": 16,
+       "oppScore": 6,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -2028,10 +2068,10 @@
    "key": "browns",
    "name": "Cleveland Browns",
    "nickname": "Browns",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0,
    "missing": [],
    "combos": [
@@ -2274,7 +2314,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/browns-white-road.jpg",
      "w": 0,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -2284,6 +2324,16 @@
        "home": false,
        "teamScore": 6,
        "oppScore": 27,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Baltimore Ravens",
+       "home": false,
+       "teamScore": 20,
+       "oppScore": 23,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -4681,9 +4731,9 @@
    "key": "chargers",
    "name": "Los Angeles Chargers",
    "nickname": "Chargers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 2,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 3,
    "l": 12,
    "t": 0,
    "missing": [],
@@ -4770,6 +4820,45 @@
        "opponent": "Baltimore Ravens",
        "home": false,
        "teamScore": 23,
+       "oppScore": 20,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "white-white-gold",
+     "helmet": "White",
+     "jersey": "White",
+     "jerseyName": "White",
+     "jerseyKey": "chargers-white-road",
+     "pants": "Gold",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFC20E"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/chargers-white-road.jpg",
+     "w": 1,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 6,
+       "date": "2026-10-18",
+       "opponent": "Kansas City Chiefs",
+       "home": false,
+       "teamScore": 6,
+       "oppScore": 22,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Miami Dolphins",
+       "home": false,
+       "teamScore": 22,
        "oppScore": 20,
        "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
@@ -4946,35 +5035,6 @@
        "home": true,
        "teamScore": 14,
        "oppScore": 26,
-       "result": "L",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "white-white-gold",
-     "helmet": "White",
-     "jersey": "White",
-     "jerseyName": "White",
-     "jerseyKey": "chargers-white-road",
-     "pants": "Gold",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFC20E"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/chargers-white-road.jpg",
-     "w": 0,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "week": 6,
-       "date": "2026-10-18",
-       "opponent": "Kansas City Chiefs",
-       "home": false,
-       "teamScore": 6,
-       "oppScore": 22,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -5263,10 +5323,10 @@
    "key": "dolphins",
    "name": "Miami Dolphins",
    "nickname": "Dolphins",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 1,
-   "l": 13,
+   "l": 14,
    "t": 0,
    "missing": [],
    "combos": [
@@ -5432,7 +5492,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/dolphins-aqua-home.jpg",
      "w": 1,
-     "l": 0,
+     "l": 1,
      "t": 0,
      "games": [
       {
@@ -5443,6 +5503,16 @@
        "teamScore": 28,
        "oppScore": 25,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Los Angeles Chargers",
+       "home": true,
+       "teamScore": 20,
+       "oppScore": 22,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -5807,10 +5877,10 @@
    "key": "patriots",
    "name": "New England Patriots",
    "nickname": "Patriots",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0,
    "missing": [],
    "combos": [
@@ -5859,6 +5929,55 @@
        "teamScore": 23,
        "oppScore": 20,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "white-silver-silver",
+     "helmet": "Silver",
+     "jersey": "White",
+     "jerseyName": "White",
+     "jerseyKey": "patriots-white-road",
+     "pants": "Silver",
+     "hexes": [
+      "#B0B7BC",
+      "#FFFFFF",
+      "#B0B7BC"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/patriots-white-road.jpg",
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "games": [
+      {
+       "week": 4,
+       "date": "2026-10-04",
+       "opponent": "Buffalo Bills",
+       "home": false,
+       "teamScore": 29,
+       "oppScore": 26,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 10,
+       "date": "2026-11-15",
+       "opponent": "Detroit Lions",
+       "home": false,
+       "teamScore": 10,
+       "oppScore": 35,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "New York Jets",
+       "home": false,
+       "teamScore": 0,
+       "oppScore": 34,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -5981,45 +6100,6 @@
      ]
     },
     {
-     "id": "white-silver-silver",
-     "helmet": "Silver",
-     "jersey": "White",
-     "jerseyName": "White",
-     "jerseyKey": "patriots-white-road",
-     "pants": "Silver",
-     "hexes": [
-      "#B0B7BC",
-      "#FFFFFF",
-      "#B0B7BC"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/patriots-white-road.jpg",
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "week": 4,
-       "date": "2026-10-04",
-       "opponent": "Buffalo Bills",
-       "home": false,
-       "teamScore": 29,
-       "oppScore": 26,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      },
-      {
-       "week": 10,
-       "date": "2026-11-15",
-       "opponent": "Detroit Lions",
-       "home": false,
-       "teamScore": 10,
-       "oppScore": 35,
-       "result": "L",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
      "id": "white-silver-white",
      "helmet": "Silver",
      "jersey": "White",
@@ -6093,9 +6173,9 @@
    "key": "saints",
    "name": "New Orleans Saints",
    "nickname": "Saints",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 4,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 5,
    "l": 10,
    "t": 0,
    "missing": [],
@@ -6160,6 +6240,55 @@
      ]
     },
     {
+     "id": "white-alternate-white-white",
+     "helmet": "White",
+     "jersey": "White",
+     "jerseyName": "White Alternate",
+     "jerseyKey": "saints-white-alternate",
+     "pants": "White",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/saints-white-alternate.jpg",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 6,
+       "date": "2026-10-18",
+       "opponent": "New York Giants",
+       "home": false,
+       "teamScore": 34,
+       "oppScore": 27,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-29",
+       "opponent": "Cincinnati Bengals",
+       "home": false,
+       "teamScore": 9,
+       "oppScore": 19,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Arizona Cardinals",
+       "home": true,
+       "teamScore": 41,
+       "oppScore": 16,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "white-gold-gold",
      "helmet": "Gold",
      "jersey": "White",
@@ -6194,45 +6323,6 @@
        "teamScore": 32,
        "oppScore": 20,
        "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "white-alternate-white-white",
-     "helmet": "White",
-     "jersey": "White",
-     "jerseyName": "White Alternate",
-     "jerseyKey": "saints-white-alternate",
-     "pants": "White",
-     "hexes": [
-      "#FFFFFF",
-      "#FFFFFF",
-      "#FFFFFF"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/saints-white-alternate.jpg",
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "week": 6,
-       "date": "2026-10-18",
-       "opponent": "New York Giants",
-       "home": false,
-       "teamScore": 34,
-       "oppScore": 27,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      },
-      {
-       "week": 12,
-       "date": "2026-11-29",
-       "opponent": "Cincinnati Bengals",
-       "home": false,
-       "teamScore": 9,
-       "oppScore": 19,
-       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -6665,9 +6755,9 @@
    "key": "jets",
    "name": "New York Jets",
    "nickname": "Jets",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 5,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 6,
    "l": 9,
    "t": 0,
    "missing": [],
@@ -6835,6 +6925,35 @@
        "teamScore": 22,
        "oppScore": 24,
        "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "gotham-city-black-dark-green",
+     "helmet": "Black",
+     "jersey": "Dark Green",
+     "jerseyName": "Gotham City",
+     "jerseyKey": "jets-green-rivalries",
+     "pants": "Dark Green",
+     "hexes": [
+      "#000000",
+      "#26352E",
+      "#26352E"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/jets-green-rivalries.jpg",
+     "w": 1,
+     "l": 0,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "New England Patriots",
+       "home": true,
+       "teamScore": 34,
+       "oppScore": 0,
+       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -7190,10 +7309,10 @@
    "key": "steelers",
    "name": "Pittsburgh Steelers",
    "nickname": "Steelers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 1,
    "missing": [],
    "combos": [
@@ -7211,7 +7330,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/steelers-black-home.jpg",
      "w": 5,
-     "l": 1,
+     "l": 2,
      "t": 1,
      "games": [
       {
@@ -7282,6 +7401,16 @@
        "teamScore": 13,
        "oppScore": 13,
        "result": "T",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Carolina Panthers",
+       "home": true,
+       "teamScore": 6,
+       "oppScore": 16,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -7982,9 +8111,9 @@
    "key": "buccaneers",
    "name": "Tampa Bay Buccaneers",
    "nickname": "Buccaneers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 5,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 6,
    "l": 9,
    "t": 0,
    "missing": [],
@@ -8081,7 +8210,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/buccaneers-white-road.jpg",
-     "w": 0,
+     "w": 1,
      "l": 4,
      "t": 0,
      "games": [
@@ -8123,6 +8252,16 @@
        "teamScore": 21,
        "oppScore": 31,
        "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Atlanta Falcons",
+       "home": false,
+       "teamScore": 26,
+       "oppScore": 9,
+       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]

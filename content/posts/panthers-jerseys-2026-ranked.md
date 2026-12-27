@@ -2,7 +2,7 @@
 title: "Every Carolina Panthers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Carolina Panthers jerseys 2026, ranked: Panther Blue, white and black, graded with the helmet, pants and every confirmed date each jersey is worn."
 gradient: "linear-gradient(135deg, #0085CA 0%, #08496e 55%, #101820 130%)"
 author: "colorway-sports-staff"
@@ -97,7 +97,7 @@ We rank Panther Blue first with a B+. It is the only jersey in the closet that n
 
 **What jersey are the Panthers wearing this week?**
 
-Week 16 is at the Pittsburgh Steelers on Sunday, December 27, at 1:00 p.m. ET, and Carolina has confirmed the silver helmet, white jersey and white pants. Week 17 is at home against the Seahawks on Sunday, January 3, at 1:00 p.m. ET, and the jersey schedule the team published has black. Every week is on our [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
+Week 17 is at home against the Seahawks on Sunday, January 3, at 1:00 p.m. ET, and the jersey schedule the team published has black. In Week 16 at the Pittsburgh Steelers, on Sunday, December 27, Carolina wore the silver helmet, white jersey and white pants and won 16-6. Every week is on our [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026).
 
 **Do the Panthers have a new jersey in 2026?**
 
