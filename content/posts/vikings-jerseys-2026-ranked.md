@@ -2,7 +2,7 @@
 title: "Every Minnesota Vikings Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-26"
 excerpt: "Minnesota Vikings jerseys 2026, ranked: purple, white, the Classic throwback, Winter Warrior and the new Rivalries set, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #4F2683 0%, #1a0d2e 55%, #FFC62F 130%)"
 author: "colorway-sports-staff"
@@ -46,7 +46,7 @@ It grades an F, the same mark we gave it in our [Rivalries uniforms ranking](/st
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Vikings/status/1798701377209630911"></a></blockquote>
 </div>
 
-Winter Warrior is Minnesota's all-white alternate: a white jersey and white pants accented with metallic gray and purple, worn under the first all-white helmet in franchise history. It is back for a third straight season, and it has one date in 2026, the Week 16 "Winter Whiteout" home game against the Washington Commanders, with the date and time still to be set. Winter Whiteout is the name of the game-day theme. Winter Warrior is the name of the uniform.
+Winter Warrior is Minnesota's all-white alternate: a white jersey and white pants accented with metallic gray and purple, worn under the first all-white helmet in franchise history. It is back for a third straight season, and it had its home date in Week 16, the "Winter Whiteout" game against the Washington Commanders on Saturday, December 26, a 17-10 loss. The Vikings are 0-1 in it this season, and we project it again at the Jets in Week 17. Winter Whiteout is the name of the game-day theme. Winter Warrior is the name of the uniform.
 
 We like the idea a lot. Minnesota is a cold-weather team that plays a December brand of football, and the metallic gray trim reads like frost on the sleeves. With the crowd in white to match, it plays as an event rather than a jersey swap. The purple horn on the white shell is the detail that keeps it from looking generic.
 
@@ -109,7 +109,7 @@ It grades an A-, the same as the purple home jersey, and it takes the top spot b
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Classic</strong> · A- · Week 1 vs. Packers (worn)</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Purple Home</strong> · A- · six home games, including the Week 7 game listed as All-Purple</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. White Road</strong> · B+ · eight road games</p>
-  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>4. Winter Warrior</strong> · B+ · Week 16 vs. Commanders</p>
+  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>4. Winter Warrior</strong> · B+ · Week 16, loss to the Commanders</p>
   <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>5. Rivalries</strong> · F · Week 15 vs. Lions</p>
 </div>
 
@@ -145,4 +145,4 @@ Once, at home against the Detroit Lions on Sunday, December 20 at 7:20 p.m. on S
 
 **When do the Vikings wear the Winter Warrior uniform in 2026?**
 
-Once, in the Week 16 Winter Whiteout home game against the Washington Commanders. The date and time are still to be set because the league holds late-season windows for flexible scheduling.
+They wore it in Week 16, the Winter Whiteout home game against the Washington Commanders on Saturday, December 26, a 17-10 loss. We project it again in Week 17 at the New York Jets on Sunday, January 3.

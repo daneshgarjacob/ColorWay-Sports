@@ -22,7 +22,7 @@ A combination here means all three pieces. The Bears in a navy jersey with white
 - **Which NFL uniforms are undefeated in 2026?** 49ers gold helmet, scarlet jersey, gold pants: **7-0**. Three are 4-0: Bills all white, Vikings white jersey with purple pants, Seahawks all navy. Four are 3-0: Broncos Summit White jersey with white pants, Browns brown jersey with orange pants, Lions all Honolulu blue, Commanders all burgundy.
 - **Which NFL uniforms have not won?** Dolphins white jersey: **0-6 with aqua pants and 0-5 with white pants**, 0-11 in all. Steelers white jersey with gold pants: **0-4**. Buccaneers white jersey with white pants: **0-4**.
 - **What changed since Week 12?** The Chiefs' red over white (6-1) and the Rams' white over royal (3-1) lost for the first time. The Titans' light blue jersey with white pants won twice and is 2-4.
-- **Which unbeaten looks are on the line in Week 16?** The Broncos' **Midnight Navy** was 1-0 and lost 24-20 to the Bills on Christmas Day, so it is now 1-1. Still to come: the Cowboys' **Arctic White** Color Rush (2-0) and the Lions' **black** alternate (2-0, expected).
+- **Which unbeaten looks are on the line in Week 16?** The Broncos' **Midnight Navy** was 1-0 and lost 24-20 to the Bills on Christmas Day, so it is now 1-1. Still to come: the Cowboys' **Arctic White** Color Rush (2-0) and the Lions' **black** alternate (2-0, confirmed).
 - **What is the strangest split?** The Seahawks are 4-0 at home in all navy and 0-2 at home in navy with wolf grey pants. The Commanders are 3-0 in all burgundy and 1-3 in the burgundy jersey with any other pants. The Buccaneers are 3-3 in white with pewter pants and 0-4 in white with white pants. Same jersey, same helmet, every time.
 - **What about the Cowboys?** **1-7** in the white jersey, **4-2** in anything else. They are confirmed in the Arctic White Color Rush against Jacksonville on Sunday night.
 - **Does helmet color matter?** Teams in white helmets are **31-59**. Teams in navy helmets are **34-20**. That is mostly about which teams wear them.
@@ -103,15 +103,15 @@ The last version of this story put four jerseys on watch. Two are still unbeaten
 
 Here is what is at stake in each Week 16 game, December 24 to 28, using the look each team has confirmed, scheduled or is expected to wear on its own schedule page, all of them linked from our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026). Records in this section are by jersey, with all pants counted together. Expected looks are projections until the team posts its game-week uniform, and we log what is actually worn in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
-Most of the lists above get the week off. Miami is expected in aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination is confirmed: the Buccaneers' white jersey with white pants (0-4), at Atlanta. One unbeaten combination could show up, depending on the pants: the Commanders' all burgundy (3-0).
+Most of the lists above get the week off. Miami is expected in aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination is confirmed: the Buccaneers' white jersey with white pants (0-4), at Atlanta. One unbeaten combination could have shown up, the Commanders' all burgundy (3-0), but Washington wore gold pants with the burgundy jersey at Minnesota.
 
 ### The Five We Are Watching
 
 1. **Bills at Broncos, Christmas Day. Final: Bills 24, Broncos 20.** Denver's **Midnight Navy** (worn) was 1-0, a 30-26 win over the Rams in Week 3, and is now **1-1**. The Broncos were 6-0 at home and are now 6-1. Buffalo wore the **red helmet** with the white jersey and white pants, the first time it has worn that exact combination in 2026. The red helmet is now **2-0** this season, once over a blue jersey and once over a white one.
-2. **Jaguars at Cowboys, Sunday night.** Dallas is **2-0 in the Arctic White Color Rush** (confirmed) and 1-7 in its regular white. Jacksonville is expected in its black alternate, which it has not worn this season.
-3. **Giants at Lions, Monday night.** Detroit's **black** alternate (expected) is **2-0**, wins over Green Bay and Tampa Bay, both at home. The Giants are confirmed in white, 2-2.
+2. **Jaguars at Cowboys, Sunday night.** Dallas is **2-0 in the Arctic White Color Rush** (confirmed) and 1-7 in its regular white. Jacksonville is confirmed in its black alternate, which it has not worn this season.
+3. **Giants at Lions, Monday night.** Detroit's **black** alternate (confirmed) is **2-0**, wins over Green Bay and Tampa Bay, both at home. The Giants are confirmed in white, 2-2.
 4. **Texans at Eagles, Thursday night. Final: Texans 17, Eagles 13.** The one winless jersey on the schedule stayed winless. Philadelphia's **Kelly Green** (worn) was 0-1, a 19-11 loss to the Giants in Week 9, and is now **0-2**. Houston wore the white jersey with the navy helmet and red pants, and went from 3-6 to **4-6** in white.
-5. **Commanders at Vikings, Saturday night.** Washington is confirmed in burgundy, **4-3** in the jersey. The pants decide what is at stake: 3-0 with burgundy pants, 1-3 with anything else. Minnesota's all-white Winter Warrior (confirmed) has not been worn this season.
+5. **Commanders at Vikings, Saturday night. Final: Commanders 17, Vikings 10.** Washington wore burgundy with gold pants, so its unbeaten all-burgundy look was not at stake. It was 4-3 in the burgundy jersey and is now **5-3**: 3-0 with burgundy pants and 2-3 with anything else. Minnesota's all-white **Winter Warrior** (worn) is **0-1** in its first game this season.
 
 ### Every Week 16 Game
 
@@ -120,7 +120,7 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Bills at Broncos (Friday, final: Bills 24-20):** Bills white with the red helmet and white pants (worn), now **6-1** in the regular white jersey and 1-0 in this combination. Broncos Midnight Navy (worn), now **1-1**. Denver is 6-1 at home.
 - **Rams at Seahawks (Friday, final: Seahawks 20-13):** Rams Midnight Mode (worn), now **0-1**. Seahawks Rivalries (worn), now **1-0**. Seattle is 7-2 at home.
 - **Bengals at Colts (Saturday, final: Bengals 41-23):** Bengals white with orange pants (worn), now **5-4** in the jersey and 2-0 in this combination. Colts Indiana Nights (worn), now **0-1**. Indianapolis is 2-5 at home.
-- **Commanders at Vikings (Saturday):** Commanders burgundy (confirmed), **4-3**. Vikings Winter Warrior (confirmed), **first game of 2026**.
+- **Commanders at Vikings (Saturday, final: Commanders 17-10):** Commanders burgundy with gold pants (worn), now **5-3** in the jersey and 2-1 in this combination. Vikings Winter Warrior (worn), now **0-1**. Minnesota is 5-3 at home.
 - **Buccaneers at Falcons:** Buccaneers white with white pants (confirmed), **3-7** in the jersey and 0-4 in this combination. Falcons red (confirmed), **1-6**.
 - **Panthers at Steelers:** Panthers white (confirmed), **4-3**. Steelers black (expected), **5-1-1**. Pittsburgh is 6-0-1 at home.
 - **Chargers at Dolphins:** Chargers white with gold pants (confirmed), **2-4** in the jersey and 0-1 in this combination, a 22-6 loss at Kansas City in Week 6. Dolphins aqua (expected), **1-1**.
@@ -129,8 +129,8 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Browns at Ravens:** Browns white (expected), **1-5**. Ravens purple (expected), **2-2**.
 - **Titans at Raiders:** Titans white (expected), **1-5**. Raiders black (expected), **1-6**.
 - **49ers at Chiefs:** 49ers white (scheduled), **3-1**, the only jersey San Francisco has lost in. Chiefs red (expected), **6-1**.
-- **Jaguars at Cowboys (Sunday night):** Jaguars black (expected), **first game of 2026**. Cowboys Arctic White Color Rush (confirmed), **2-0**.
-- **Giants at Lions (Monday night):** Giants white (confirmed), **2-2**. Lions black (expected), **2-0**.
+- **Jaguars at Cowboys (Sunday night):** Jaguars black (confirmed), **first game of 2026**. Cowboys Arctic White Color Rush (confirmed), **2-0**.
+- **Giants at Lions (Monday night):** Giants white (confirmed), **2-2**. Lions black (confirmed), **2-0**.
 - **Byes:** none.
 
 Our take before the week: the unbeaten jersey in the most trouble was Denver's Midnight Navy, and Buffalo beat it 24-20 on Christmas Day. The safest is Detroit's black, if the Lions wear it. Tell us we are wrong.

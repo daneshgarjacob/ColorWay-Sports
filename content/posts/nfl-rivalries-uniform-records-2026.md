@@ -52,11 +52,11 @@ Every record here is one game, because each of the 16 teams with a Rivalries uni
 
 ## What The Numbers Say
 
-**These teams win more in the special uniform than in their other home games, but it is a small sample.** The same 14 teams are **55-34** in the rest of their home games this season, about 62 percent. In Rivalries uniforms they are 10-4, about 71 percent. Two fewer wins and there would be nothing to write about.
+**These teams win more in the special uniform than in their other home games, but it is a small sample.** The same 14 teams are **55-36** in the rest of their home games this season, about 60 percent. In Rivalries uniforms they are 10-4, about 71 percent. Two fewer wins and there would be nothing to write about.
 
 **Bad teams have won in them.** The Colts are 4-11 and the Texans are 6-9. Each is 1-0 in its Rivalries uniform at home. In their other home games the Colts are 1-5 and the Texans are 1-5.
 
-**A good team lost in one.** Minnesota is 5-1 in its other home games and 0-1 in the deep purple.
+**A good team lost in one.** Minnesota is 5-2 in its other home games and 0-1 in the deep purple.
 
 **The Seahawks, Lions and Jaguars are 2-0 in Rivalries games.** Seattle beat Arizona's desert set in September, then beat the Rams with both teams in Rivalries uniforms. Detroit and Jacksonville each won in their own uniform, then beat a division rival wearing one: Detroit at Minnesota and Jacksonville at Tennessee. The Rams are 0-2: they lost to the 49ers in all black, then lost in Midnight Mode at Seattle. The Colts are the opposite. They won in theirs, then lost 42-7 and 26-3 to teams wearing one. The Bears and Packers split theirs: Green Bay won 31-7 in its uniform in October, and Chicago won 21-19 in its own on Christmas Day.
 

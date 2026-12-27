@@ -2499,6 +2499,17 @@
   ],
   "16": [
    {
+    "id": "401873147",
+    "week": 16,
+    "date": "2026-12-26",
+    "kickoff": "2026-12-27T01:00Z",
+    "home": "Minnesota Vikings",
+    "away": "Washington Commanders",
+    "homeScore": 10,
+    "awayScore": 17,
+    "final": true
+   },
+   {
     "id": "401873145",
     "week": 16,
     "date": "2026-12-26",
@@ -2508,17 +2519,6 @@
     "homeScore": 23,
     "awayScore": 41,
     "final": true
-   },
-   {
-    "id": "401873147",
-    "week": 16,
-    "date": "2026-12-26",
-    "kickoff": "2026-12-27T01:00Z",
-    "home": "Minnesota Vikings",
-    "away": "Washington Commanders",
-    "homeScore": 0,
-    "awayScore": 0,
-    "final": false
    },
    {
     "id": "401873140",

@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 229,
-  "teamGamesCounted": 458,
+  "gamesPlayed": 230,
+  "teamGamesCounted": 460,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -5511,10 +5511,10 @@
    "key": "vikings",
    "name": "Minnesota Vikings",
    "nickname": "Vikings",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 10,
-   "l": 4,
+   "l": 5,
    "t": 0,
    "missing": [],
    "combos": [
@@ -5767,6 +5767,35 @@
        "home": false,
        "teamScore": 10,
        "oppScore": 35,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
+     "id": "winter-warrior-white-white",
+     "helmet": "White",
+     "jersey": "White",
+     "jerseyName": "Winter Warrior",
+     "jerseyKey": "vikings-white-alternate",
+     "pants": "White",
+     "hexes": [
+      "#FFFFFF",
+      "#FFFFFF",
+      "#FFFFFF"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/vikings-white-alternate.jpg",
+     "w": 0,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-26",
+       "opponent": "Washington Commanders",
+       "home": true,
+       "teamScore": 10,
+       "oppScore": 17,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
@@ -8468,9 +8497,9 @@
    "key": "commanders",
    "name": "Washington Commanders",
    "nickname": "Commanders",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 6,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 7,
    "l": 7,
    "t": 1,
    "missing": [],
@@ -8525,6 +8554,55 @@
      ]
     },
     {
+     "id": "burgundy-burgundy-gold",
+     "helmet": "Burgundy",
+     "jersey": "Burgundy",
+     "jerseyName": "Burgundy",
+     "jerseyKey": "commanders-burgundy-home",
+     "pants": "Gold",
+     "hexes": [
+      "#5A1414",
+      "#5A1414",
+      "#FFB612"
+     ],
+     "img": "/images/posts/nfl-tracker-jerseys/commanders-burgundy-home.jpg",
+     "w": 2,
+     "l": 1,
+     "t": 0,
+     "games": [
+      {
+       "week": 8,
+       "date": "2026-11-01",
+       "opponent": "Philadelphia Eagles",
+       "home": true,
+       "teamScore": 27,
+       "oppScore": 10,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 9,
+       "date": "2026-11-08",
+       "opponent": "Los Angeles Rams",
+       "home": true,
+       "teamScore": 13,
+       "oppScore": 20,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-26",
+       "opponent": "Minnesota Vikings",
+       "home": false,
+       "teamScore": 17,
+       "oppScore": 10,
+       "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      }
+     ]
+    },
+    {
      "id": "black-black-black",
      "helmet": "Black",
      "jersey": "Black",
@@ -8558,45 +8636,6 @@
        "home": true,
        "teamScore": 21,
        "oppScore": 22,
-       "result": "L",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      }
-     ]
-    },
-    {
-     "id": "burgundy-burgundy-gold",
-     "helmet": "Burgundy",
-     "jersey": "Burgundy",
-     "jerseyName": "Burgundy",
-     "jerseyKey": "commanders-burgundy-home",
-     "pants": "Gold",
-     "hexes": [
-      "#5A1414",
-      "#5A1414",
-      "#FFB612"
-     ],
-     "img": "/images/posts/nfl-tracker-jerseys/commanders-burgundy-home.jpg",
-     "w": 1,
-     "l": 1,
-     "t": 0,
-     "games": [
-      {
-       "week": 8,
-       "date": "2026-11-01",
-       "opponent": "Philadelphia Eagles",
-       "home": true,
-       "teamScore": 27,
-       "oppScore": 10,
-       "result": "W",
-       "link": "/stories/nfl-uniform-tracker-2026"
-      },
-      {
-       "week": 9,
-       "date": "2026-11-08",
-       "opponent": "Los Angeles Rams",
-       "home": true,
-       "teamScore": 13,
-       "oppScore": 20,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

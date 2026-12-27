@@ -2,7 +2,7 @@
 title: "Every Washington Commanders Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 author: "colorway-sports-staff"
 excerpt: "Commanders jerseys 2026, ranked and graded: the black Hail Raiser, the burgundy heritage set and the new white primary, plus when Washington wears each of its uniforms."
 gradient: "linear-gradient(135deg, #5A1414 0%, #3a0d0d 55%, #FFB612 130%)"
@@ -60,7 +60,7 @@ This is the jersey that looks most like the franchise fans remember. Burgundy bo
 
 It grades higher than the white because the burgundy helmet finally has company. Helmet and jersey form one block of color, the gold pants give the uniform a warm floor, and the gloss on the shell catches the light instead of blending in. We graded the burgundy set an A at the April reveal. We have it one notch lower here for the same helmet question that held Washington to a B+ in our league ranking: the stripes and colors are right, but the logo on the side still is not the one this uniform was built around.
 
-When it is worn in 2026: nine games, the most of any Washington jersey. At home it goes against the Seahawks (Week 3), Eagles (Week 8), Rams (Week 9), Texans (Week 14) and Cowboys (Week 18), plus the Week 4 game against the Colts in London. On the road it goes to Dallas in Week 2, the Giants in Week 10 and Minnesota in Week 16. It pairs with the glossy burgundy helmet and gold facemask, and gold pants are the look it was revealed with, though Washington picks pants game by game.
+When it is worn in 2026: nine games, the most of any Washington jersey. At home it goes against the Seahawks (Week 3), Eagles (Week 8), Rams (Week 9), Texans (Week 14) and Cowboys (Week 18), plus the Week 4 game against the Colts in London. On the road it went to Dallas in Week 2, the Giants in Week 10 and Minnesota in Week 16, a 17-10 win with gold pants on December 26. The Commanders are 5-3 in the burgundy jersey this season, and 2-1 when it comes with gold pants. It pairs with the glossy burgundy helmet and gold facemask, and gold pants are the look it was revealed with, though Washington picks pants game by game.
 
 ## 1. "Hail Raiser" Black Alternate
 
