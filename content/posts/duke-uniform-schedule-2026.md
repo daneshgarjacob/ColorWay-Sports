@@ -3,7 +3,7 @@ title: "Duke Uniform Schedule 2026: Every Jersey and When the Blue Devils Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-26"
 excerpt: "Duke uniform schedule 2026: blue home jerseys, the all-white road set, the Gothic Duke helmet, black alternates, and every Blue Devils game's jersey week by week."
 gradient: "linear-gradient(135deg, #012169 0%, #00539B 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Duke keeps its jerseys simple and plays with its helmets. The blue home jersey and the white road jersey do most of the work, and the variety comes from the shell: a block D one week, Gothic Duke lettering the next, black when the night calls for it. This is the full Duke 2026 uniform schedule: the blue home set, the white road set, the black alternate, every helmet in the rotation, and a week-by-week outlook for all twelve games. Two games in, the defending ACC champions have worn two different helmets, and we update this page as each combination is confirmed.
+
+**Update, December 26:** Duke showed its **Holiday Bowl** uniform in a video filmed in San Diego: a **white helmet, white jersey and blue pants**, with a Holiday Bowl patch on the chest of the jersey. Arizona posted a white helmet, navy jersey and white pants. The game is Monday, December 28, at 5 p.m. ET on The CW.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DukeFOOTBALL/status/2136981274829217938"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Duke's Holiday Bowl uniform, December 26, via <a href="https://x.com/DukeFOOTBALL" target="_blank" rel="noopener">@DukeFOOTBALL</a></p>
 
 **Update, November 28:** Duke wore a **blue helmet, white jersey and white pants** at Wake Forest, confirmed from ESPN's game highlights, and lost **31-7**. The regular season is complete at 7-5. Duke's bowl game is the **Holiday Bowl** against **Arizona** on Monday, December 28, 5 p.m. ET on The CW, at Snapdragon Stadium in San Diego. Duke is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

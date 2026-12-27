@@ -227,7 +227,12 @@ Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"You know what time it is," December 21, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is **expected** in its **black alternate**, with the Honolulu blue helmet. The Lions have not shown a uniform for this game. What they have posted is a black graphic on December 21 with the logo as a glowing blue outline and the words "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants.
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2136990697857425674"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Tailored for Primetime," December 26, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
+
+**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**, **confirmed**: the blue helmet, black jersey and black pants. **Update, December 26:** the Lions posted six photos of the black uniform on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants.
 
 New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
 
@@ -330,7 +335,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Monday, December 28
 
-- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (expected).
+- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey, black pants (confirmed).
 
 ### Byes
 
@@ -338,7 +343,7 @@ None. All 32 teams play in Week 16.
 
 ## The Bottom Line
 
-Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours, including the Lions in black, until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
 Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
 
@@ -380,7 +385,7 @@ The Arctic White Color Rush, on the schedule Dallas published September 2: a whi
 
 **What are the Lions wearing on Monday Night Football?**
 
-We expect the black alternate with the Honolulu blue helmet, against the Giants in white. The Lions posted a black graphic on December 21 but have not shown a uniform. They are 2-0 in black this season.
+The black alternate: the blue helmet, black jersey and black pants, against the Giants in white. The Lions posted six photos of it on December 26 with the words "Tailored for Primetime." They are 2-0 in black this season.
 
 **Which NFL teams are on bye in Week 16?**
 

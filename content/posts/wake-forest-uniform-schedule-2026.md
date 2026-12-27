@@ -3,7 +3,7 @@ title: "Wake Forest Uniform Schedule 2026: Every Jersey and When the Demon Deaco
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-26"
 excerpt: "What Wake Forest wears every game in 2026: the black home jersey, the white road set, the gold pants, and the full Demon Deacons uniform schedule."
 gradient: "linear-gradient(135deg, #000000 0%, #2b2b2b 55%, #9E7E38 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Wake Forest owns one of the tidiest wardrobes in the ACC. Two jersey colors, four helmet looks so far, three pants, and a program identity built entirely around the color black. This is the full Wake Forest 2026 uniform schedule: the black home set, the white road set, the old gold that ties them together, the all black Dark Mode set the Demon Deacons wore against Miami, and a week by week outlook for all twelve games in Jake Dickert's second season. We update this page as each combination is confirmed.
+
+**Update, December 26:** Wake Forest posted a video captioned "Rose Bowl ready" that shows the Rose Bowl patch being sewn onto a **black jersey** with an old gold collar. The helmet and pants were not shown, so those stay expected as black.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2136976611333333480"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Wake Forest's Rose Bowl patch on the black jersey, December 26, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
 **Update, December 19:** Wake Forest's Rose Bowl opponent is **No. 5 Texas**, which beat Boise State 44-18 in the first round in Austin on Saturday in its white helmet, burnt orange jersey and white pants. Wake Forest is the designated home team, so black is expected, with Texas expected in its all-white icy whites. The game is Friday, January 1, at 8 p.m. Eastern on ESPN. Texas's season: our [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
 
