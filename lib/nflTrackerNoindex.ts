@@ -16,8 +16,14 @@
 // covers every /nfl-tracker/<team> page (the /nfl-tracker hub stays indexed).
 // To revert: set it to false (the two original test teams stay hidden) and
 // empty the list.
-export const NOINDEX_ALL_TEAMS = true;
-export const NOINDEX_TEST_TEAMS: readonly string[] = ["bengals", "49ers"];
+//
+// Reverted 2026-12-27 (Jake: "show them again"). One week in, trackers plus
+// schedule stories together had 4,739 Google clicks vs 5,263 the week before,
+// the schedule stories were flat, and tracker pages now earn about $10 per
+// 1,000 views with the ad slots added 12/22. All 32 are indexed and back in
+// the sitemap. Recheck around 1/3.
+export const NOINDEX_ALL_TEAMS = false;
+export const NOINDEX_TEST_TEAMS: readonly string[] = [];
 
 export const isNoindexTestTeam = (key: string) =>
   NOINDEX_ALL_TEAMS || NOINDEX_TEST_TEAMS.includes(key);
