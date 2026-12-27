@@ -17,7 +17,7 @@ teams: ["detroit-lions"]
 
 Honolulu blue and silver is one of the best color combos in sports, and the Lions' blue home jersey is still their best. The silver Rivalries uniform already came and went, on November 1 against the Vikings. Every Lions game is below, with what they wore and what's next.
 
-**Update, December 26:** Detroit will wear its **black alternate** against the Giants on Monday Night Football: the **blue helmet, black jersey and black pants**. The Lions posted six photos of the uniform on Saturday with the words "Tailored for Primetime." They are 2-0 in black this season.
+**Update, December 26:** Detroit will wear its **black alternate** against the Giants on Monday Night Football: the **blue helmet, black jersey and black pants**. The Lions posted six photos of the uniform on Saturday with the words "Tailored for Primetime." They are 2-0 in black this season. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2136990697857425674"></a></blockquote>

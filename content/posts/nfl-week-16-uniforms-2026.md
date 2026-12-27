@@ -232,7 +232,7 @@ Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Tailored for Primetime," December 26, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**, **confirmed**: the blue helmet, black jersey and black pants. **Update, December 26:** the Lions posted six photos of the black uniform on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants.
+**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**, **confirmed**: the blue helmet, black jersey and black pants. **Update, December 26:** the Lions posted six photos of the black uniform on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
 
