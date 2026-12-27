@@ -2,7 +2,7 @@
 title: "Every Cincinnati Bengals Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-10-13"
+updatedDate: "2026-12-26"
 excerpt: "Cincinnati Bengals jerseys 2026, ranked: all three jerseys graded, orange, black and white, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-jerseys-2026-ranked/cover.jpg"
@@ -42,7 +42,7 @@ The white jersey has black numbers outlined in orange, an orange BENGALS wordmar
 
 The shoulder stripes are the best part, and they are also the only part doing any work. On white, the orange is limited to a thin number outline, the wordmark, and the helmet, so the jersey itself reads mostly black and white, and the brightest color in the franchise ends up on the smallest details.
 
-It grades a B. It is clean and it is unmistakably Cincinnati, but it is the one jersey in the closet where the stripe is not the loudest thing on the field. The white helmet on the White Bengal night makes the whole look much stronger, but that is the helmet doing the work, not the jersey. The best road date is Week 16 at Indianapolis, where the Colts wear their black Indiana Nights alternate, which gives this jersey the dark opponent it needs.
+It grades a B. It is clean and it is unmistakably Cincinnati, but it is the one jersey in the closet where the stripe is not the loudest thing on the field. The white helmet on the White Bengal night makes the whole look much stronger, but that is the helmet doing the work, not the jersey. The best road date was Week 16 at Indianapolis, a 41-23 win with orange pants, where the Colts wore their black-helmet Indiana Nights alternate, which gave this jersey the dark opponent it needs. The Bengals are 5-4 in the white jersey this season.
 
 ## 2. Black Home
 

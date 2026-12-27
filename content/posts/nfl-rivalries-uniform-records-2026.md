@@ -3,7 +3,7 @@ title: "What Is Every NFL Team's Record In Its Rivalries Uniform? 10-4 So Far In
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "NFL teams are 10-4 in their Rivalries uniforms in 2026, and 6-2 in the brand-new ones. The Jaguars won by 35 in theirs, the Bears and Seahawks won on Christmas Day, the Vikings, Titans, Cardinals and Rams lost, and the Jets and Dolphins have not worn theirs yet. Every team's record, score and next date, from our own game-by-game log."
 gradient: "linear-gradient(135deg, #0B162A 0%, #013369 55%, #C83803 130%)"
 cardStyle: words
@@ -54,7 +54,7 @@ Every record here is one game, because each of the 16 teams with a Rivalries uni
 
 **These teams win more in the special uniform than in their other home games, but it is a small sample.** The same 14 teams are **55-34** in the rest of their home games this season, about 62 percent. In Rivalries uniforms they are 10-4, about 71 percent. Two fewer wins and there would be nothing to write about.
 
-**Bad teams have won in them.** The Colts are 4-10 and the Texans are 6-9. Each is 1-0 in its Rivalries uniform at home. In their other home games the Colts are 1-4 and the Texans are 1-5.
+**Bad teams have won in them.** The Colts are 4-11 and the Texans are 6-9. Each is 1-0 in its Rivalries uniform at home. In their other home games the Colts are 1-5 and the Texans are 1-5.
 
 **A good team lost in one.** Minnesota is 5-1 in its other home games and 0-1 in the deep purple.
 
@@ -119,7 +119,7 @@ The biggest win in any Rivalries uniform this season: **42-7 over the Colts** on
 <img src="/images/posts/colts-uniform-schedule-2026/rivalries-anvil-strike-group.jpg" alt="Indianapolis Colts Anvil Strike Rivalries uniform, anthracite jersey and pants with royal blue numbers" style="display:block;width:100%;max-width:460px;height:auto;margin:0 auto 0.5em;border-radius:10px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.6em;">via the Indianapolis Colts</p>
 
-**19-17 over the Texans** on September 27, in the metallic blue helmet, anthracite jersey and anthracite pants. It was the first of the 2026 sets to be worn in a game. See the [Colts uniform schedule](/stories/colts-uniform-schedule-2026). Their next alternate is a different one: [why the Colts are wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
+**19-17 over the Texans** on September 27, in the metallic blue helmet, anthracite jersey and anthracite pants. It was the first of the 2026 sets to be worn in a game. See the [Colts uniform schedule](/stories/colts-uniform-schedule-2026). Their last alternate of the season was a different one, Indiana Nights, in a 41-23 loss to the Bengals on December 26: [why the Colts are wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
 
 ### New England Patriots: 1-0 In Nor'easter
 

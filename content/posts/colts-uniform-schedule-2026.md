@@ -2,8 +2,8 @@
 title: "Colts Uniform Schedule 2026: What The Colts Wear This Week"
 category: "NFL"
 date: "2026-07-29"
-updatedDate: "2026-12-23"
-excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights."
+updatedDate: "2026-12-26"
+excerpt: "The Colts uniform this week and every 2026 game: the Anvil Strike Rivalries jersey, the White Out and Indiana Nights, a 41-23 loss to the Bengals in Week 16."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-indianapolis-colts.png"
@@ -16,16 +16,18 @@ teams: ["indianapolis-colts"]
 <img src="/images/posts/colts-uniform-schedule-2026/cover.jpg" alt="Indianapolis Colts 2026 game themes and promotions graphic announcing the alternate uniform schedule" style="width: 100%; border-radius: 10px; margin-bottom: 2.5em;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: -2em; margin-bottom: 2.5em;">via the Indianapolis Colts</p>
 
-**Update, December 23:** Indianapolis posted its uniform graphic for Saturday against the Bengals, captioned "Saturday's uni deets." It confirms **Indiana Nights: the black helmet with a blue stripe, the heathered blue jersey and matching blue pants with white striping**.
+**Final, December 26: what the Colts wore in Week 16.** Indianapolis lost **41-23 to the Cincinnati Bengals** at home in **Indiana Nights, the black helmet, heathered blue jersey and blue pants**, as the Colts' own game photos show. The Bengals wore the striped orange helmet, white jersey and orange pants. Joe Burrow threw four touchdown passes and Samaje Perine ran for 137 yards for Cincinnati, according to ESPN. The Colts are 4-11, and 0-1 in Indiana Nights this season, its only 2026 date. Next up is Week 17 at the **Cleveland Browns on Sunday, January 3, at 1:00 p.m. ET**, projected in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Update, December 23:** Indianapolis posted its uniform graphic for Saturday against the Bengals, captioned "Saturday's uni deets." It confirmed **Indiana Nights: the black helmet with a blue stripe, the heathered blue jersey and matching blue pants with white striping**.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2135847113594646903"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">The Colts' Week 16 uniform graphic: Indiana Nights, via @Colts</p>
 
-**Update, December 20: what the Colts wore in Week 15.** Indianapolis lost **20-14 at the Tennessee Titans** in **the white helmet, white jersey and white pants**, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. The Colts are 4-10. Next up is Week 16 against the **Cincinnati Bengals at home on Saturday, December 26, at 4:30 p.m. ET on NFL Network**, in Indiana Nights. The Bengals posted their combination for the game on December 21: the [striped orange helmet, white jersey and orange pants](https://x.com/Bengals/status/2135036916781187457). Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Update, December 20: what the Colts wore in Week 15.** Indianapolis lost **20-14 at the Tennessee Titans** in **the white helmet, white jersey and white pants**, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. The loss made the Colts 4-10. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
-**Why the Colts wear black helmets in Week 16:** what Indiana Nights is and what the Indiana C logo means are in [why are the Colts wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
+**Why the Colts wore black helmets in Week 16:** what Indiana Nights is and what the Indiana C logo means are in [why are the Colts wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
 
 **Update, December 13: what the Colts wore in Week 14.** Indianapolis won at the **Philadelphia Eagles 27-0** in the **white helmet, white jersey and white pants**, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. We grade the matchup a B-. Next up is Week 15 at the **Tennessee Titans on Sunday, December 20, at 1:00 p.m. ET on CBS**, where we expect white. Every Week 14 game is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026).
 
@@ -88,7 +90,7 @@ Rivalries jerseys and the rest of the collection go on sale **Tuesday, September
 The White Out is the Colts' all-white combination, the white jersey worn with white pants, and it returns in Week 9 for a marquee home date against the Dallas Cowboys on November 8. There is nothing fancy here, and that is the appeal. Indianapolis has one of the cleanest color palettes in football, and stripping it down to head-to-toe white with the royal-blue horseshoe doing all the accent work is a genuinely sharp, minimalist look. We grade it a **B**: it is crisp and it photographs beautifully, but an all-white kit is inherently a little safe, and it leans on the crowd and the opponent to bring the color.
 
 
-## Week 16 vs. Bengals: Indiana Nights
+## Week 16 vs. Bengals: Indiana Nights (Final: Bengals 41, Colts 23)
 
 <div style="background: linear-gradient(135deg, #0a1a2e 0%, #05386b 100%); border-radius: 14px; padding: 22px 24px; margin: 1.6em 0; border-left: 5px solid #A2AAAD;">
 <div style="font-size: 0.72em; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #A2AAAD;">Week 16 · Saturday, December 26 · Lucas Oil Stadium</div>
@@ -96,7 +98,7 @@ The White Out is the Colts' all-white combination, the white jersey worn with wh
 <div style="font-size: 0.95em; color: #cfe0f5;">vs. Cincinnati Bengals</div>
 </div>
 
-Saving the best for last: Indiana Nights returns for a fourth season in Week 16 against the Cincinnati Bengals. This is the set with the black helmet, a black-and-deep-blue color story inspired by the Indiana night sky, and the state-honoring "Indiana" C logo. In a league where a lot of "night" alternates end up as generic blackout jobs, this one actually has a point of view, the blue keeps it tied to the Colts' real identity instead of throwing the whole brand out for a black jersey. It is the strongest look on their 2026 slate and one of the better alternates in the conference. We grade it an **A-**, and the black helmet is what pushes it over the top.
+Saving the best for last: Indiana Nights returned for a fourth season in Week 16 against the Cincinnati Bengals, a 41-23 loss. This is the set with the black helmet, a black-and-deep-blue color story inspired by the Indiana night sky, and the state-honoring "Indiana" C logo. In a league where a lot of "night" alternates end up as generic blackout jobs, this one actually has a point of view, the blue keeps it tied to the Colts' real identity instead of throwing the whole brand out for a black jersey. It is the strongest look on their 2026 slate and one of the better alternates in the conference. We grade it an **A-**, and the black helmet is what pushes it over the top.
 
 Here is the Indiana Nights set up close, so you can see the black helmet and the heather-blue jersey:
 
@@ -146,11 +148,11 @@ How does every one of these jerseys stack up? See our [Colts jerseys 2026 rankin
 
 **What jersey are the Colts wearing today?**
 
-Week 14 at Philadelphia, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Week 15 at Tennessee, Sunday, December 20, worn: the white helmet, white jersey and white pants, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 20, Colts 14. We grade the matchup a B-. Next up is Week 16 against the Bengals at home on Saturday, December 26, at 4:30 p.m. ET on NFL Network, in Indiana Nights. This answer updates every week. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
+Week 16 against the Bengals at home on Saturday, December 26, worn: Indiana Nights, the black helmet, heathered blue jersey and blue pants, as the Colts' own game photos show. The Bengals wore the striped orange helmet, white jersey and orange pants. Final: Bengals 41, Colts 23. Week 15 at Tennessee, Sunday, December 20, worn: the white helmet, white jersey and white pants, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 20, Colts 14. We grade the matchup a B-. Next up is Week 17 at the Cleveland Browns on Sunday, January 3, at 1:00 p.m. ET, projected in white. This answer updates every week. The three alternate games, all at Lucas Oil Stadium, have been played: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What jerseys are the Colts wearing this week?**
 
-Week 14 at Philadelphia, December 13, worn: the white helmet, white jersey and white pants, confirmed from ESPN's game photos. The Eagles wore the midnight green helmet, midnight green jersey and white pants. Final: Colts 27, Eagles 0. We grade the matchup a B-. Week 15 at Tennessee, Sunday, December 20, worn: the white helmet, white jersey and white pants, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 20, Colts 14. We grade the matchup a B-. Next up is Week 16 against the Bengals at home on Saturday, December 26, at 4:30 p.m. ET on NFL Network, in Indiana Nights. For the rest of the season: Indianapolis has three confirmed alternate games, all at Lucas Oil Stadium: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
+Week 16 against the Bengals at home on Saturday, December 26, worn: Indiana Nights, the black helmet, heathered blue jersey and blue pants, as the Colts' own game photos show. The Bengals wore the striped orange helmet, white jersey and orange pants. Final: Bengals 41, Colts 23. Week 15 at Tennessee, Sunday, December 20, worn: the white helmet, white jersey and white pants, as ESPN's game photos show. The Titans wore the white helmet, Titans Blue jersey and white pants. Final: Titans 20, Colts 14. We grade the matchup a B-. Next up is Week 17 at the Cleveland Browns on Sunday, January 3, at 1:00 p.m. ET, projected in white. The three alternate games, all at Lucas Oil Stadium, have been played: the new Rivalries jersey in Week 3 against Houston, the all-white White Out in Week 9 against Dallas, and Indiana Nights in Week 16 against Cincinnati. Every other week is the standard royal blue at home and white on the road, except Week 8 at Jacksonville and Week 11 at Houston, where the Colts wore royal blue on the road.
 
 **What uniform did the Colts wear last week?**
 
@@ -158,19 +160,19 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Colts wearing next week?**
 
-Indiana Nights at home against Cincinnati in Week 16 on Saturday, December 26, at 4:30 p.m. ET on NFL Network. In Week 15 the Colts lost 20-14 at Tennessee in the white helmet, white jersey and white pants, against the Titans' white helmet, Titans Blue jersey and white pants. In Week 14 they won 27-0 at Philadelphia in the same all-white look. The two road exceptions this season were Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wore royal blue.
+White is our projection, for Week 17 at the Cleveland Browns on Sunday, January 3, at 1:00 p.m. ET. In Week 16 against Cincinnati, the Colts wore Indiana Nights, the black helmet, heathered blue jersey and blue pants, and lost 41-23. In Week 15 they lost 20-14 at Tennessee in the white helmet, white jersey and white pants. The two road exceptions this season were Week 8 at Jacksonville and Week 11 at Houston, where Indianapolis wore royal blue.
 
 **What jerseys do the Colts have in 2026?**
 
-Four jerseys. The royal blue home set takes the Lucas Oil Stadium dates that are not claimed by an alternate, plus two road games, Week 8 at Jacksonville and Week 11 at Houston, where both division rivals wear their Rivalries uniforms. The white road set covers the other away games, including Week 4 against Washington in London, where the Commanders are the designated home team and wear burgundy. Three alternate games are confirmed, all at home. Anvil Strike, the new Rivalries uniform for 2026, revealed August 25, debuts in Week 3 against the Texans on September 27: an Anvil Steel anthracite jersey and pants with royal blue numbers, an updated shoulder stripe with horseshoe-inspired grommets, the horseshoe stitched on the jersey in silver metallic for the first time in team history, and a metallic royal blue helmet with a silver horseshoe. The White Out, which is the white jersey worn with white pants, returns in Week 9 against the Cowboys on November 8. Indiana Nights, the black helmet over the black and deep blue set with the Indiana C logo, returns for a fourth season in Week 16 against the Bengals. Week 1 against Baltimore was the white helmet, blue jersey and white pants.
+Four jerseys. The royal blue home set takes the Lucas Oil Stadium dates that are not claimed by an alternate, plus two road games, Week 8 at Jacksonville and Week 11 at Houston, where both division rivals wear their Rivalries uniforms. The white road set covers the other away games, including Week 4 against Washington in London, where the Commanders are the designated home team and wear burgundy. Three alternate games are confirmed, all at home. Anvil Strike, the new Rivalries uniform for 2026, revealed August 25, debuts in Week 3 against the Texans on September 27: an Anvil Steel anthracite jersey and pants with royal blue numbers, an updated shoulder stripe with horseshoe-inspired grommets, the horseshoe stitched on the jersey in silver metallic for the first time in team history, and a metallic royal blue helmet with a silver horseshoe. The White Out, which is the white jersey worn with white pants, returns in Week 9 against the Cowboys on November 8. Indiana Nights, the black helmet over the black and deep blue set with the Indiana C logo, returned for a fourth season in Week 16 against the Bengals, a 41-23 loss. Week 1 against Baltimore was the white helmet, blue jersey and white pants.
 
 **When do the Colts wear alternate uniforms in 2026?**
 
-The Colts wear alternates for three home games at Lucas Oil Stadium in 2026: the new Rivalries jersey in Week 3 vs. the Houston Texans (September 27), the White Out in Week 9 vs. the Dallas Cowboys (November 8), and Indiana Nights in Week 16 vs. the Cincinnati Bengals (December 26).
+The Colts wore alternates for three home games at Lucas Oil Stadium in 2026: the new Rivalries jersey in Week 3 vs. the Houston Texans (September 27), the White Out in Week 9 vs. the Dallas Cowboys (November 8), and Indiana Nights in Week 16 vs. the Cincinnati Bengals (December 26, a 41-23 loss).
 
 **What is the Colts' Indiana Nights uniform?**
 
-Indiana Nights is the Colts' alternate set featuring a black helmet and a black-and-deep-blue design inspired by the blue and black of Indiana's night sky, with the state-honoring "Indiana" C logo. It returns for a fourth season in 2026 and is worn in Week 16 against the Bengals.
+Indiana Nights is the Colts' alternate set featuring a black helmet and a black-and-deep-blue design inspired by the blue and black of Indiana's night sky, with the state-honoring "Indiana" C logo. It returned for a fourth season in 2026 and was worn once, in Week 16 against the Bengals, a 41-23 loss.
 
 **What is the Colts' White Out uniform?**
 
@@ -182,7 +184,7 @@ Yes, on August 25. It is called Anvil Strike: a dark anthracite "Anvil Steel" je
 
 **Why are the Colts wearing black helmets?**
 
-The black helmet goes with Indiana Nights, the alternate inspired by the blue and black of Indiana's night sky. It is back for a fourth season in 2026 and gets one game, Week 16 at home against the Bengals on Saturday, December 26.
+The black helmet goes with Indiana Nights, the alternate inspired by the blue and black of Indiana's night sky. It was back for a fourth season in 2026 and got one game, Week 16 at home against the Bengals on Saturday, December 26, a 41-23 loss.
 
 **Why are the Colts wearing white at home?**
 

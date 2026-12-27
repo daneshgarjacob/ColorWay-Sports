@@ -3,7 +3,7 @@ title: "The NFL Uniforms That Haven't Lost In 2026, And The Ones That Haven't Wo
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-26"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-26"
 excerpt: "The 49ers are 7-0 in their scarlet jersey with gold pants, and the Chiefs just lost in red over white for the first time. The Dolphins are 0-11 in white. Every unbeaten and winless NFL uniform combination through Week 15, from our own game-by-game log of 448 team-games, plus every record on the line in Week 16: the Broncos' Midnight Navy, now 1-1, the Cowboys' 2-0 Arctic White, the Lions' 2-0 black and the Eagles' 0-1 Kelly Green."
 gradient: "linear-gradient(135deg, #E31837 0%, #0B1F4A 55%, #008E97 130%)"
 cardStyle: words
@@ -119,7 +119,7 @@ Most of the lists above get the week off. Miami is expected in aqua, not white. 
 - **Packers at Bears (Friday, final: Bears 21-19):** Packers white (worn), now **2-3**. Bears Rivalries (worn), now **1-0**. Chicago is 7-1 at home.
 - **Bills at Broncos (Friday, final: Bills 24-20):** Bills white with the red helmet and white pants (worn), now **6-1** in the regular white jersey and 1-0 in this combination. Broncos Midnight Navy (worn), now **1-1**. Denver is 6-1 at home.
 - **Rams at Seahawks (Friday, final: Seahawks 20-13):** Rams Midnight Mode (worn), now **0-1**. Seahawks Rivalries (worn), now **1-0**. Seattle is 7-2 at home.
-- **Bengals at Colts (Saturday):** Bengals white with orange pants (confirmed), **4-4** in the jersey and 1-0 in this combination, a 34-17 win over Atlanta in Week 9. Colts Indiana Nights (confirmed), **first game of 2026**.
+- **Bengals at Colts (Saturday, final: Bengals 41-23):** Bengals white with orange pants (worn), now **5-4** in the jersey and 2-0 in this combination. Colts Indiana Nights (worn), now **0-1**. Indianapolis is 2-5 at home.
 - **Commanders at Vikings (Saturday):** Commanders burgundy (confirmed), **4-3**. Vikings Winter Warrior (confirmed), **first game of 2026**.
 - **Buccaneers at Falcons:** Buccaneers white with white pants (confirmed), **3-7** in the jersey and 0-4 in this combination. Falcons red (confirmed), **1-6**.
 - **Panthers at Steelers:** Panthers white (confirmed), **4-3**. Steelers black (expected), **5-1-1**. Pittsburgh is 6-0-1 at home.

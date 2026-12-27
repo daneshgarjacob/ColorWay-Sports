@@ -2,7 +2,7 @@
 title: "Every Indianapolis Colts Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-26"
 excerpt: "Indianapolis Colts jerseys 2026, ranked: Indiana Nights, the royal blue home, the white and the new Anvil Strike, graded with every date each is worn."
 gradient: "linear-gradient(135deg, #002C5F 0%, #0a1a2e 55%, #A2AAAD 130%)"
 coverImage: "/images/posts/colts-jerseys-2026-ranked/cover.jpg"
@@ -87,16 +87,16 @@ It grades a B+. It is the identity, and it earns its spot, but it is so pared ba
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Colts/status/2003107235636093240"></a></blockquote>
 </div>
 
-Indiana Nights is the alternate inspired by the blue and black of the Indiana night sky, with a black-and-deep-blue jersey, a state-honoring logo, and a black helmet. It returns for a fourth season and has one 2026 date: Week 16 at home against the Cincinnati Bengals, on December 26 or 27.
+Indiana Nights is the alternate inspired by the blue and black of the Indiana night sky, with a black-and-deep-blue jersey, a state-honoring logo, and a black helmet. It returned for a fourth season and had one 2026 date: Week 16 at home against the Cincinnati Bengals on Saturday, December 26, a 41-23 loss.
 
-In a league where a lot of night alternates end up as generic blackout jobs, this one has a point of view. The deep blue keeps it tied to the real Colts identity instead of throwing the brand away for a black jersey, and the black helmet is the piece that pushes it over the top. Against the Bengals in their white road set, it should be one of the best-looking games on the late-season slate.
+In a league where a lot of night alternates end up as generic blackout jobs, this one has a point of view. The deep blue keeps it tied to the real Colts identity instead of throwing the brand away for a black jersey, and the black helmet is the piece that pushes it over the top. Against the Bengals in white jerseys and orange pants, it was one of the best-looking games on the late-season slate.
 
 It grades an A-, the grade we gave it on the Colts schedule post, and the top mark in the closet. It is the one Colts jersey that adds something without losing what makes Indianapolis look like Indianapolis, which is exactly what Anvil Strike fails to do.
 
 ## Every Indianapolis Colts Jersey in 2026, at a Glance
 
 <div style="margin: 1.5em 0; padding: 1.5em 1.8em; background: #eef2f7; border: 1px solid #d6e0ec; border-radius: 14px;">
-  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Indiana Nights</strong> · A- · Week 16 vs. Bengals</p>
+  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Indiana Nights</strong> · A- · Week 16 loss to the Bengals</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Royal Blue Home</strong> · B+ · five home games</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. White</strong> · B · eight road games, London, and the Week 9 White Out</p>
   <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>4. Anvil Strike</strong> · F · Week 3 vs. Texans</p>
@@ -128,9 +128,9 @@ Week 2 is at the Kansas City Chiefs on Sunday Night Football, Sunday, September 
 
 Yes, Anvil Strike, the Rivalries jersey revealed on August 25. It debuts in Week 3 against the Houston Texans on Sunday, September 27 and stays in the rotation for three seasons.
 
-**When do the Colts wear Indiana Nights in 2026?**
+**When did the Colts wear Indiana Nights in 2026?**
 
-Once, in Week 16 at home against the Cincinnati Bengals, on December 26 or 27.
+Once, in Week 16 at home against the Cincinnati Bengals on Saturday, December 26, a 41-23 loss.
 
 **When is the Colts White Out in 2026?**
 

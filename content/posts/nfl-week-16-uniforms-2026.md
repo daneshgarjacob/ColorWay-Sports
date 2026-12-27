@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
 updatedDate: "2026-12-26"
-excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, and the Colts go Indiana Nights and the Vikings Winter Warrior on Saturday, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
+excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, the Bengals won 41-23 against the Colts in Indiana Nights, and the Vikings go Winter Warrior on Saturday night, plus the Jets' Gotham City set, the Cowboys' Arctic White and every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
 coverImagePosition: "50% 8%"
@@ -21,7 +21,9 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wear Indiana Nights** with the black helmet and the **Vikings wear the all-white Winter Warrior**. On Sunday the **Jets wear their Gotham City Rivalries uniform**, the **Saints wear the white alternate** and the **Cowboys wear the Arctic White Color Rush**, and we expect the **Lions in black** on Monday night. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wore Indiana Nights** with the black helmet in a 41-23 loss to the Bengals, and the **Vikings wear the all-white Winter Warrior**. On Sunday the **Jets wear their Gotham City Rivalries uniform**, the **Saints wear the white alternate** and the **Cowboys wear the Arctic White Color Rush**, and we expect the **Lions in black** on Monday night. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+
+**Update, Saturday, December 26:** the first of Saturday's two games is final and logged. **Final: Bengals 41, Colts 23.** Indianapolis wore **Indiana Nights, the black helmet, heathered blue jersey and blue pants**, and Cincinnati wore **the striped orange helmet, white jersey and orange pants**, as the Colts' own game photos show. The Bengals are 10-5 and the Colts 4-11.
 
 **Update, Friday, December 25:** all three Christmas Day games are final and logged. **Final: Seahawks 20, Rams 13.** Seattle wore **the Rivalries uniform, the green chrome helmet, light grey jersey and light grey pants**, and Los Angeles wore **Midnight Mode, the near-black helmet, black jersey and black pants**, as the Seahawks' own game photos show. The Seahawks are 10-5 and the Rams 8-7. **Final: Bills 24, Broncos 20.** Buffalo wore **the red helmet, white jersey and white pants**, and Denver wore **the white helmet, Midnight Navy jersey and white pants**, as each team's own game photos show. The Bills are 13-2 and the Broncos 11-4. **Final: Bears 21, Packers 19.** Chicago wore **the Rivalries uniform, the orange helmet, navy jersey and orange pants**, and Green Bay wore **the gold helmet, white jersey and white pants**, as ESPN's game photos show. The Bears are 12-3 and the Packers 8-7.
 
@@ -126,7 +128,7 @@ The Rams wore **Midnight Mode**: a **matte, near-black helmet with yellow horns,
 
 Near-black and yellow against grey and chrome green. See the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026), the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026), [why the Seahawks are wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas) and [why the Rams are wearing black](/stories/why-are-the-rams-wearing-black-midnight-mode-christmas-seahawks).
 
-### Cincinnati Bengals At Indianapolis Colts: Black Helmets For Indiana Nights
+### Cincinnati Bengals At Indianapolis Colts: Black Helmets For Indiana Nights (Final: Bengals 41, Colts 23)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Bengals/status/2135036916781187457"></a></blockquote>
@@ -138,11 +140,11 @@ Near-black and yellow against grey and chrome green. See the [Seahawks 2026 unif
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Saturday's uni deets," the Colts' Indiana Nights graphic, December 23, via <a href="https://x.com/Colts" target="_blank" rel="noopener">@Colts</a></p>
 
-**Saturday, 4:30 p.m. ET, NFL Network.** Indianapolis wears **Indiana Nights**, **confirmed**, on its one date this season: a **black helmet with a heather blue stripe, a heathered blue jersey with black trim and matching blue pants**, and a C logo with the outline of Indiana inside it. The team posted the full look on December 23. The Colts' regular helmet is white, so the black shell is the part people will notice. The uniform is in its fourth season.
+**Saturday, 4:30 p.m. ET, NFL Network. Final: Bengals 41, Colts 23.** Indianapolis wore **Indiana Nights**, as the Colts' own game photos show, on its one date this season: a **black helmet with a heather blue stripe, a heathered blue jersey with black trim and matching blue pants**, and a C logo with the outline of Indiana inside it. The team posted the full look on December 23. The Colts' regular helmet is white, so the black shell is the part people will notice. The uniform is in its fourth season, and the Colts are **0-1** in it in 2026. They are 4-11 overall and 2-5 at home.
 
-Cincinnati is **confirmed** in the **striped orange helmet, white jersey and orange pants with black stripes**, with white socks, from its December 21 post. The Bengals are 1-0 in that exact combination this season, a 34-17 win over Atlanta in Week 9, and 4-4 in the white jersey.
+Cincinnati wore the **striped orange helmet, white jersey and orange pants with black stripes** from its December 21 post. The Bengals are now **2-0** in that exact combination this season, with the first win 34-17 over Atlanta in Week 9, and **5-4** in the white jersey. They are 10-5 overall.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white jersey, confirmed with orange pants at the Colts on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/colts-indiana-nights-alternate.jpg" alt="Indianapolis Colts Indiana Nights heathered blue jersey with black trim, confirmed with the black helmet against the Bengals on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Colts &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white jersey, worn with orange pants at the Colts on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/colts-indiana-nights-alternate.jpg" alt="Indianapolis Colts Indiana Nights heathered blue jersey with black trim, worn with the black helmet against the Bengals on Saturday in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Colts &middot; Worn</figcaption></figure></div>
 
 White, orange and black against blue and black. See the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026), the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026) and [why the Colts are wearing black helmets](/stories/why-are-the-colts-wearing-black-helmets-indiana-nights-bengals).
 
@@ -239,7 +241,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Friday, 1:00 p.m. ET, Netflix:** Packers at Bears, all white under the gold helmet against the navy Rivalries debut. Both worn as listed. Final: Bears 21, Packers 19.
 - **Friday, 4:30 p.m. ET, Netflix:** Bills at Broncos, red helmets and white against white helmets, Midnight Navy and white pants. Both worn as listed. Final: Bills 24, Broncos 20.
 - **Friday, 8:15 p.m. ET, FOX:** Rams at Seahawks, near-black Midnight Mode against wolf grey and chrome green. Both worn as listed. Final: Seahawks 20, Rams 13.
-- **Saturday, 4:30 p.m. ET, NFL Network:** Bengals at Colts, white and orange pants against Indiana Nights.
+- **Saturday, 4:30 p.m. ET, NFL Network:** Bengals at Colts, white and orange pants against Indiana Nights. Both worn as listed. Final: Bengals 41, Colts 23.
 - **Saturday, 8:00 p.m. ET, NFL Network:** Commanders at Vikings, burgundy against the all-white Winter Warrior.
 - **Sunday, 8:20 p.m. ET, NBC:** Jaguars at Cowboys, black against Arctic White.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Giants at Lions, white against black.
@@ -311,7 +313,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Saturday, December 26
 
-- **Cincinnati Bengals at Indianapolis Colts**, 4:30 p.m. ET, NFL Network. Bengals: striped orange helmet, white jersey, orange pants (confirmed). Colts: Indiana Nights, black helmet, blue jersey with black trim (confirmed).
+- **Cincinnati Bengals at Indianapolis Colts**, 4:30 p.m. ET, NFL Network. Bengals: striped orange helmet, white jersey, orange pants (worn). Colts: Indiana Nights, black helmet, blue jersey with black trim, blue pants (worn). Final: Bengals 41, Colts 23, both looks confirmed from the Colts' own game photos.
 - **Washington Commanders at Minnesota Vikings**, 8:00 p.m. ET, NFL Network. Commanders: burgundy jersey (scheduled). Vikings: Winter Warrior, white helmet, white jersey, white pants (confirmed).
 
 ### Sunday, December 27
@@ -346,7 +348,7 @@ Every unbeaten and winless uniform going into the week is in [the NFL uniforms t
 
 **What uniforms are NFL teams wearing in Week 16 of 2026?**
 
-The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wear Indiana Nights against the Bengals and the Vikings wear the all-white Winter Warrior against the Commanders. On Sunday the Jets wear their Gotham City Rivalries uniform against the Patriots, the Saints wear the white alternate against the Cardinals and the Cowboys wear the Arctic White Color Rush against the Jaguars.
+The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wore Indiana Nights against the Bengals, and the Vikings wear the all-white Winter Warrior against the Commanders. On Sunday the Jets wear their Gotham City Rivalries uniform against the Patriots, the Saints wear the white alternate against the Cardinals and the Cowboys wear the Arctic White Color Rush against the Jaguars.
 
 **What are the Eagles wearing on Christmas Eve?**
 
@@ -370,7 +372,7 @@ It is the Winter Warrior, their all-white alternate with a white helmet, and the
 
 **Why are the Colts wearing black helmets?**
 
-The black helmet is part of Indiana Nights, the alternate inspired by the blue and black of the Indiana night sky. The Colts wear it against the Bengals on Saturday, December 26.
+The black helmet is part of Indiana Nights, the alternate inspired by the blue and black of the Indiana night sky. The Colts wore it against the Bengals on Saturday, December 26, a 41-23 loss.
 
 **What are the Cowboys wearing on Sunday Night Football?**
 
