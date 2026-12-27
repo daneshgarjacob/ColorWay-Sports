@@ -1,6 +1,6 @@
 {
  "source": "ESPN week scoreboard",
- "fetched": "2026-12-08T04:08:20.558Z",
+ "fetched": "2026-12-27T04:20:50.311Z",
  "games": [
   {
    "week": 1,
@@ -1615,15 +1615,6 @@
   },
   {
    "week": 13,
-   "away": "Cowboys",
-   "home": "Seahawks",
-   "kickoff": "2026-12-08T01:15Z",
-   "timeSet": true,
-   "venue": "Lumen Field",
-   "neutral": false
-  },
-  {
-   "week": 13,
    "away": "Chiefs",
    "home": "Rams",
    "kickoff": "2026-12-04T01:15Z",
@@ -1737,6 +1728,15 @@
    "kickoff": "2026-12-07T01:20Z",
    "timeSet": true,
    "venue": "Acrisure Stadium",
+   "neutral": false
+  },
+  {
+   "week": 13,
+   "away": "Cowboys",
+   "home": "Seahawks",
+   "kickoff": "2026-12-08T01:15Z",
+   "timeSet": true,
+   "venue": "Lumen Field",
    "neutral": false
   },
   {
@@ -2020,6 +2020,24 @@
   },
   {
    "week": 16,
+   "away": "Bengals",
+   "home": "Colts",
+   "kickoff": "2026-12-26T21:30Z",
+   "timeSet": true,
+   "venue": "Lucas Oil Stadium",
+   "neutral": false
+  },
+  {
+   "week": 16,
+   "away": "Commanders",
+   "home": "Vikings",
+   "kickoff": "2026-12-27T01:00Z",
+   "timeSet": true,
+   "venue": "U.S. Bank Stadium",
+   "neutral": false
+  },
+  {
+   "week": 16,
    "away": "Texans",
    "home": "Eagles",
    "kickoff": "2026-12-25T01:15Z",
@@ -2065,33 +2083,6 @@
   },
   {
    "week": 16,
-   "away": "Bengals",
-   "home": "Colts",
-   "kickoff": "2026-12-26T21:30Z",
-   "timeSet": true,
-   "venue": "Lucas Oil Stadium",
-   "neutral": false
-  },
-  {
-   "week": 16,
-   "away": "Commanders",
-   "home": "Vikings",
-   "kickoff": "2026-12-27T01:00Z",
-   "timeSet": true,
-   "venue": "U.S. Bank Stadium",
-   "neutral": false
-  },
-  {
-   "week": 16,
-   "away": "Panthers",
-   "home": "Steelers",
-   "kickoff": "2026-12-27T18:00Z",
-   "timeSet": true,
-   "venue": "Acrisure Stadium",
-   "neutral": false
-  },
-  {
-   "week": 16,
    "away": "Chargers",
    "home": "Dolphins",
    "kickoff": "2026-12-27T18:00Z",
@@ -2115,6 +2106,15 @@
    "kickoff": "2026-12-27T18:00Z",
    "timeSet": true,
    "venue": "MetLife Stadium",
+   "neutral": false
+  },
+  {
+   "week": 16,
+   "away": "Panthers",
+   "home": "Steelers",
+   "kickoff": "2026-12-27T18:00Z",
+   "timeSet": true,
+   "venue": "Acrisure Stadium",
    "neutral": false
   },
   {
@@ -2173,38 +2173,20 @@
   },
   {
    "week": 17,
-   "away": "Broncos",
-   "home": "Patriots",
-   "kickoff": "2027-01-03T05:00Z",
-   "timeSet": false,
-   "venue": "Gillette Stadium",
+   "away": "Commanders",
+   "home": "Jaguars",
+   "kickoff": "2027-01-02T21:30Z",
+   "timeSet": true,
+   "venue": "EverBank Stadium",
    "neutral": false
   },
   {
    "week": 17,
    "away": "Chiefs",
    "home": "Chargers",
-   "kickoff": "2027-01-03T05:00Z",
-   "timeSet": false,
+   "kickoff": "2027-01-03T01:00Z",
+   "timeSet": true,
    "venue": "SoFi Stadium",
-   "neutral": false
-  },
-  {
-   "week": 17,
-   "away": "Rams",
-   "home": "Buccaneers",
-   "kickoff": "2027-01-03T05:00Z",
-   "timeSet": false,
-   "venue": "Raymond James Stadium",
-   "neutral": false
-  },
-  {
-   "week": 17,
-   "away": "Commanders",
-   "home": "Jaguars",
-   "kickoff": "2027-01-03T05:00Z",
-   "timeSet": false,
-   "venue": "EverBank Stadium",
    "neutral": false
   },
   {
@@ -2263,6 +2245,15 @@
   },
   {
    "week": 17,
+   "away": "Rams",
+   "home": "Buccaneers",
+   "kickoff": "2027-01-03T18:00Z",
+   "timeSet": true,
+   "venue": "Raymond James Stadium",
+   "neutral": false
+  },
+  {
+   "week": 17,
    "away": "Seahawks",
    "home": "Panthers",
    "kickoff": "2027-01-03T18:00Z",
@@ -2292,9 +2283,18 @@
    "week": 17,
    "away": "Eagles",
    "home": "49ers",
-   "kickoff": "2027-01-04T01:20Z",
+   "kickoff": "2027-01-03T21:25Z",
    "timeSet": true,
    "venue": "Levi's Stadium",
+   "neutral": false
+  },
+  {
+   "week": 17,
+   "away": "Broncos",
+   "home": "Patriots",
+   "kickoff": "2027-01-04T01:20Z",
+   "timeSet": true,
+   "venue": "Gillette Stadium",
    "neutral": false
   },
   {

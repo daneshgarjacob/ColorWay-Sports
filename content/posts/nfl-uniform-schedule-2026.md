@@ -21,7 +21,7 @@ teams: []
 ---
 
 <!-- nfl-hub-answer:start -->
-**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **13 of them still to come**. Week 16 is still being played with Buccaneers at Falcons: the Buccaneers in white and the Falcons in red, Panthers at Steelers: the Panthers in white and the Steelers in black, Chargers at Dolphins: the Chargers in white and the Dolphins in aqua, Cardinals at Saints: the Cardinals in cardinal red and the Saints in the white alternate, Patriots at Jets: the Patriots in white and the Jets in the Rivalries uniform, Browns at Ravens: the Browns in white and the Ravens in purple, Titans at Raiders: the Titans in white and the Raiders in black, 49ers at Chiefs: the 49ers in white and the Chiefs in red, Jaguars at Cowboys: the Jaguars in black and the Cowboys in the Arctic White and Giants at Lions: the Giants in white and the Lions in black. Week 17 has 16 games starting Thursday, December 31 with Ravens at Bengals, and four teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Saturday, December 26.
+**The 2026 NFL uniform schedule, in short:** the home team picks its jersey and the visitor wears the contrasting one, usually white, and on top of that the 32 clubs have **98 alternate, throwback and Rivalries games** on the 2026 calendar, **13 of them still to come**. Week 16 is still being played with Buccaneers at Falcons: the Buccaneers in white and the Falcons in red, Chargers at Dolphins: the Chargers in white and the Dolphins in aqua, Cardinals at Saints: the Cardinals in cardinal red and the Saints in the white alternate, Patriots at Jets: the Patriots in white and the Jets in the Rivalries uniform, Panthers at Steelers: the Panthers in white and the Steelers in black, Browns at Ravens: the Browns in white and the Ravens in purple, Titans at Raiders: the Titans in white and the Raiders in black, 49ers at Chiefs: the 49ers in white and the Chiefs in red, Jaguars at Cowboys: the Jaguars in black and the Cowboys in the Arctic White and Giants at Lions: the Giants in white and the Lions in black. Week 17 has 16 games starting Thursday, December 31 with Ravens at Bengals, and four teams wear an alternate. Every team's uniform for every game is below, from each club's own uniform schedule page, updated Saturday, December 26.
 <!-- nfl-hub-answer:end -->
 
 ## This Week's NFL Uniforms
@@ -32,10 +32,10 @@ teams: []
 | Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
 |---|---|---|---|
 | Sun 12/27, 1:00 p.m. | [Buccaneers](/stories/buccaneers-uniform-schedule-2026) at [Falcons](/stories/falcons-uniform-schedule-2026) | White, white pants (confirmed) | Red, white pants (confirmed) |
-| Sun 12/27, 1:00 p.m. | [Panthers](/stories/panthers-uniform-schedule-2026) at [Steelers](/stories/steelers-uniform-schedule-2026) | White (confirmed) | Black (schedule) |
 | Sun 12/27, 1:00 p.m. | [Chargers](/stories/chargers-uniform-schedule-2026) at [Dolphins](/stories/dolphins-uniform-schedule-2026) | White, gold pants (confirmed) | Aqua (schedule) |
 | Sun 12/27, 1:00 p.m. | [Cardinals](/stories/arizona-cardinals-uniform-schedule-2026) at [Saints](/stories/saints-uniform-schedule-2026) | Cardinal Red (confirmed) | White Alt, white helmet (confirmed) |
 | Sun 12/27, 1:00 p.m. | [Patriots](/stories/patriots-uniform-schedule-2026) at [Jets](/stories/jets-uniform-schedule-2026) | White (schedule) | Rivalries (confirmed) |
+| Sun 12/27, 1:00 p.m. | [Panthers](/stories/panthers-uniform-schedule-2026) at [Steelers](/stories/steelers-uniform-schedule-2026) | White (confirmed) | Black (schedule) |
 | Sun 12/27, 1:00 p.m. | [Browns](/stories/browns-uniform-schedule-2026) at [Ravens](/stories/ravens-uniform-schedule-2026) | White (schedule) | Purple (schedule) |
 | Sun 12/27, 4:05 p.m. | [Titans](/stories/titans-uniform-schedule-2026) at [Raiders](/stories/raiders-uniform-schedule-2026) | White (schedule) | Black (schedule) |
 | Sun 12/27, 4:25 p.m. | [49ers](/stories/49ers-uniform-schedule-2026) at [Chiefs](/stories/chiefs-uniform-schedule-2026) | White (schedule) | Red (schedule) |
@@ -51,20 +51,20 @@ The other six Week 16 games are final, with what both teams wore in each one, in
 | Day, Time (ET) | Game | Road Team Wears | Home Team Wears |
 |---|---|---|---|
 | Thu 12/31, 8:15 p.m. | [Ravens](/stories/ravens-uniform-schedule-2026) at [Bengals](/stories/bengals-uniform-schedule-2026) | Purple (schedule) | White (schedule) |
-| Sun 1/3 | [Broncos](/stories/broncos-uniform-schedule-2026) at [Patriots](/stories/patriots-uniform-schedule-2026) | Summit White (confirmed) | Navy (schedule) |
-| Sun 1/3 | [Chiefs](/stories/chiefs-uniform-schedule-2026) at [Chargers](/stories/chargers-uniform-schedule-2026) | White (schedule) | Super Chargers (confirmed) |
-| Sun 1/3 | [Rams](/stories/rams-uniform-schedule-2026) at [Buccaneers](/stories/buccaneers-uniform-schedule-2026) | White (confirmed) | Red (schedule) |
-| Sun 1/3 | [Commanders](/stories/commanders-uniform-schedule-2026) at [Jaguars](/stories/jaguars-uniform-schedule-2026) | White (confirmed) | Teal (schedule) |
+| Sat 1/2, 4:30 p.m. | [Commanders](/stories/commanders-uniform-schedule-2026) at [Jaguars](/stories/jaguars-uniform-schedule-2026) | White (confirmed) | Teal (schedule) |
+| Sat 1/2, 8:00 p.m. | [Chiefs](/stories/chiefs-uniform-schedule-2026) at [Chargers](/stories/chargers-uniform-schedule-2026) | White (schedule) | Super Chargers (confirmed) |
 | Sun 1/3, 1:00 p.m. | [Saints](/stories/saints-uniform-schedule-2026) at [Falcons](/stories/falcons-uniform-schedule-2026) | White (confirmed) | Red (confirmed) |
 | Sun 1/3, 1:00 p.m. | [Colts](/stories/colts-uniform-schedule-2026) at [Browns](/stories/browns-uniform-schedule-2026) | White (schedule) | Brown (schedule) |
 | Sun 1/3, 1:00 p.m. | [Giants](/stories/new-york-giants-uniform-schedule-2026) at [Cowboys](/stories/cowboys-uniform-schedule-2026) | Blue (confirmed) | White (confirmed) |
 | Sun 1/3, 1:00 p.m. | [Steelers](/stories/steelers-uniform-schedule-2026) at [Titans](/stories/titans-uniform-schedule-2026) | White (schedule) | Titans Blue (schedule) |
 | Sun 1/3, 1:00 p.m. | [Bills](/stories/bills-uniform-schedule-2026) at [Dolphins](/stories/dolphins-uniform-schedule-2026) | White (schedule) | Dark Water (confirmed) |
 | Sun 1/3, 1:00 p.m. | [Vikings](/stories/vikings-uniform-schedule-2026) at [Jets](/stories/jets-uniform-schedule-2026) | Winter Warrior (schedule) | Green (schedule) |
+| Sun 1/3, 1:00 p.m. | [Rams](/stories/rams-uniform-schedule-2026) at [Buccaneers](/stories/buccaneers-uniform-schedule-2026) | White (confirmed) | Red (schedule) |
 | Sun 1/3, 1:00 p.m. | [Seahawks](/stories/seahawks-uniform-schedule-2026) at [Panthers](/stories/panthers-uniform-schedule-2026) | White (schedule) | Black (confirmed) |
 | Sun 1/3, 4:05 p.m. | [Raiders](/stories/raiders-uniform-schedule-2026) at [Cardinals](/stories/arizona-cardinals-uniform-schedule-2026) | White (schedule) | Cardinal Red (confirmed) |
 | Sun 1/3, 4:25 p.m. | [Lions](/stories/lions-uniform-schedule-2026) at [Bears](/stories/bears-uniform-schedule-2026) | White (schedule) | Navy (schedule) |
-| Sun 1/3, 8:20 p.m. | [Eagles](/stories/eagles-uniform-schedule-2026) at [49ers](/stories/49ers-uniform-schedule-2026) | White (schedule) | Red 1994 Throwback (confirmed) |
+| Sun 1/3, 4:25 p.m. | [Eagles](/stories/eagles-uniform-schedule-2026) at [49ers](/stories/49ers-uniform-schedule-2026) | White (schedule) | Red 1994 Throwback (confirmed) |
+| Sun 1/3, 8:20 p.m. | [Broncos](/stories/broncos-uniform-schedule-2026) at [Patriots](/stories/patriots-uniform-schedule-2026) | Summit White (confirmed) | Navy (schedule) |
 | Mon 1/4, 8:15 p.m. | [Texans](/stories/texans-uniform-schedule-2026) at [Packers](/stories/packers-uniform-schedule-2026) | White (schedule) | Green (schedule) |
 
 **The Week 17 alternates:** the [Chargers](/stories/chargers-uniform-schedule-2026) in the Super Chargers against the Chiefs, the [Dolphins](/stories/dolphins-uniform-schedule-2026) in the Dark Water against the Bills, the [Vikings](/stories/vikings-uniform-schedule-2026) in the Winter Warrior at the Jets and the [49ers](/stories/49ers-uniform-schedule-2026) in the red 1994 throwback against the Eagles.
@@ -110,7 +110,7 @@ The NFL does not publish one league-wide uniform calendar. Each club announces i
 | [Seattle Seahawks](/stories/seahawks-uniform-schedule-2026) | Navy (6 of 9) | 4 (all played) | Wk 17, Sun 1/3 at Panthers: White (schedule) |
 | [Tampa Bay Buccaneers](/stories/buccaneers-uniform-schedule-2026) | White (5 of 9) | 2 (all played) | Wk 16, Sun 12/27 at Falcons: White, white pants (confirmed) |
 | [Tennessee Titans](/stories/titans-uniform-schedule-2026) | Titans Blue (7 of 8) | 1 (all played) | Wk 16, Sun 12/27 at Raiders: White (schedule) |
-| [Washington Commanders](/stories/commanders-uniform-schedule-2026) | Burgundy (6 of 9) | 2 (all played) | Wk 17, Sun 1/3 at Jaguars: White (confirmed) |
+| [Washington Commanders](/stories/commanders-uniform-schedule-2026) | Burgundy (6 of 9) | 2 (all played) | Wk 17, Sat 1/2 at Jaguars: White (confirmed) |
 <!-- nfl-hub-teams:end -->
 
 <div style="margin: 2em 0; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;"><div style="background: #f5f7fa; border: 1px solid #e3e6ec; border-radius: 12px; padding: 16px 18px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;"><div style="width: 44px; height: 44px; border-radius: 10px; background: #e8eefb; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2f6bed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><div style="flex: 1 1 160px; min-width: 0;"><div style="color: #14223f; font-size: 15px; font-weight: 700; line-height: 1.3;">Shop NFL Jerseys</div><div style="color: #6b7180; font-size: 13px; line-height: 1.4;">Every team, authentic and replica, from Fanatics</div></div></div></div>
@@ -122,7 +122,8 @@ The special uniforms are the reason most people look up the NFL uniform schedule
 <!-- nfl-hub-alts:start -->
 - **Sunday, December 27 (Week 16):** The [Saints](/stories/saints-uniform-schedule-2026) in the white alternate against the Cardinals, the [Jets](/stories/jets-uniform-schedule-2026) in the Rivalries uniform against the Patriots, the [Jaguars](/stories/jaguars-uniform-schedule-2026) in black at the Cowboys (schedule) and the [Cowboys](/stories/cowboys-uniform-schedule-2026) in the Arctic White against the Jaguars.
 - **Monday, December 28 (Week 16):** The [Lions](/stories/lions-uniform-schedule-2026) in black against the Giants.
-- **Sunday, January 3 (Week 17):** The [Chargers](/stories/chargers-uniform-schedule-2026) in the Super Chargers against the Chiefs, the [Dolphins](/stories/dolphins-uniform-schedule-2026) in the Dark Water against the Bills, the [Vikings](/stories/vikings-uniform-schedule-2026) in the Winter Warrior at the Jets (schedule) and the [49ers](/stories/49ers-uniform-schedule-2026) in the red 1994 throwback against the Eagles.
+- **Saturday, January 2 (Week 17):** The [Chargers](/stories/chargers-uniform-schedule-2026) in the Super Chargers against the Chiefs.
+- **Sunday, January 3 (Week 17):** The [Dolphins](/stories/dolphins-uniform-schedule-2026) in the Dark Water against the Bills, the [Vikings](/stories/vikings-uniform-schedule-2026) in the Winter Warrior at the Jets (schedule) and the [49ers](/stories/49ers-uniform-schedule-2026) in the red 1994 throwback against the Eagles.
 - **Sunday, January 10 (Week 18):** The [Bills](/stories/bills-uniform-schedule-2026) in the red alternate against the Jets, the [Broncos](/stories/broncos-uniform-schedule-2026) in the throwback against the Chargers, the [Ravens](/stories/ravens-uniform-schedule-2026) in the Darkness Falls against the Steelers (schedule) and the [Texans](/stories/texans-uniform-schedule-2026) in the blue alternate against the Titans (schedule).
 <!-- nfl-hub-alts:end -->
 
