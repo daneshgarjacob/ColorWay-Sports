@@ -1,10 +1,10 @@
 ---
-title: "How the NFL Picks Its Prime-Time Games in 2026, and Why the Jets and Four Other Teams Got None"
+title: "How The NFL Picks Its Prime-Time Games In 2026, And Why The Jets And Three Other Teams Got None"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-14"
-updatedDate: "2026-10-14"
-excerpt: "How the NFL picks Sunday Night Football, Monday Night Football and Thursday Night Football games, step by step. Plus the 2026 flex rules, the Netflix games, and why the Jets, Titans, Dolphins, Cardinals and Raiders got zero prime-time games."
+updatedDate: "2026-12-27"
+excerpt: "How the NFL picks Sunday Night Football, Monday Night Football and Thursday Night Football games, step by step. Plus the 2026 flex rules, the Netflix games, and why the Jets, Titans, Dolphins and Cardinals have zero prime-time games while the Raiders got one."
 gradient: "linear-gradient(135deg, #013369 0%, #020b1c 70%, #D50A0A 140%)"
 coverImage: "/images/posts/how-nfl-picks-prime-time-games-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,7 +15,7 @@ league: "nfl"
 teams: []
 ---
 
-The NFL, not the TV networks, picks which games go in prime time. A small team in the league's broadcasting department builds the whole schedule, and the networks get a say but no veto. In 2026 that process put the Rams in prime time seven times and the Chiefs six times. It also left five teams with **zero** prime-time games: the New York Jets, Tennessee Titans, Miami Dolphins, Arizona Cardinals and Las Vegas Raiders. That is the first time five teams were shut out since 2011.
+The NFL, not the TV networks, picks which games go in prime time. A small team in the league's broadcasting department builds the whole schedule, and the networks get a say but no veto. In 2026 the Chiefs and Rams lead with seven prime-time games each. Four teams have **zero** through Week 17: the New York Jets, Tennessee Titans, Miami Dolphins and Arizona Cardinals. The Las Vegas Raiders were shut out too when the schedule came out in May. Then the league [moved their Week 12 game in Cleveland to Sunday night](https://www.raiders.com/news/raiders-browns-week-12-matchup-flexed-to-sunday-night-football).
 
 Here is how the NFL picks its prime-time games, step by step: who makes the call, what each network gets, how flex scheduling works in 2026, and the rules that limit all of it. For the full count by team, see [how many prime-time games each NFL team has in 2026](/stories/nfl-prime-time-games-by-team-2026).
 
@@ -56,11 +56,11 @@ Each network has its own windows and its own flex rights. Here is the short vers
 
 NBC airs the Sunday night game every week, and it has the strongest flex rights of any network. In 2026 it also has:
 
-- **The Kickoff Game** on Wednesday, Sept. 9: Patriots at Seahawks, a Super Bowl LX rematch.
-- **Thanksgiving night:** Chiefs at Bills.
+- **The Kickoff Game** on Wednesday, Sept. 9: Patriots at Seahawks, a Super Bowl LX rematch. Seattle won 13-10.
+- **Thanksgiving night:** Chiefs at Bills. Buffalo won 13-10.
 - **A Peacock-exclusive game**, the fourth straight season with one.
 - **The Week 18 Sunday night finale**, chosen for its playoff stakes.
-- **A new Saturday, Jan. 2 doubleheader**: one game at 4:30 p.m. Eastern on NBC and Peacock, then a Peacock-exclusive game at 8 p.m. Eastern. Those games came from inventory ESPN gave back as part of its NFL Network deal.
+- **A new Saturday, Jan. 2 doubleheader**: one game at 4:30 p.m. Eastern on NBC and Peacock, then a Peacock-exclusive game at 8 p.m. Eastern. The league has now [set both](https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm): Commanders at Jaguars, then Chiefs at Chargers. Those games came from inventory ESPN gave back as part of its NFL Network deal.
 
 Does NBC get first pick? No published rule says so. In practice, NBC has the most flex freedom and gets the season's biggest tent-pole games: the opener, Thanksgiving night and the Week 18 finale.
 
@@ -72,18 +72,18 @@ Monday night flexing is fairly new. It arrived with the deals that started in 20
 
 ### Amazon Prime Video: Thursday Night Football and Black Friday
 
-Prime Video has had Thursday Night Football exclusively since 2023. It also has the **Black Friday game** for the fourth year: Broncos at Steelers, 3 p.m. Eastern. In 2026 it adds **Christmas Eve**, Thursday, Dec. 24: Texans at Eagles, 8:15 p.m. Eastern.
+Prime Video has had Thursday Night Football exclusively since 2023. It also has the **Black Friday game** for the fourth year: Broncos at Steelers on Nov. 27, which Pittsburgh won 27-5. In 2026 it added **Christmas Eve**, Thursday, Dec. 24. The Texans beat the Eagles 17-13 in Philadelphia.
 
 Thursday flexing is the most limited. Owners first approved it in 2023 by a 24-8 vote, with 28 days' notice. The notice was cut to 21 days in 2025.
 
 ### Netflix
 
-Netflix has five games a year through 2029, up from two in 2025. The 2026 games are:
+Netflix has five games a year through 2029, up from two in 2025. Four of the 2026 games have been played, and one is left:
 
-- **Week 1:** Rams vs. 49ers in Melbourne, Thursday, Sept. 10, the first NFL game in Australia.
-- **Thanksgiving Eve:** Packers at Rams, Wednesday, Nov. 25, 8 p.m. Eastern.
-- **Christmas Day:** Packers at Bears (1 p.m. Eastern) and Bills at Broncos (4:30 p.m. Eastern).
-- **Week 18:** a Saturday game at 1 p.m. Eastern.
+- **Week 1:** Rams vs. 49ers in Melbourne, Thursday, Sept. 10, the first NFL game in Australia. The 49ers won 27-7.
+- **Thanksgiving Eve:** Packers at Rams, Wednesday, Nov. 25. The Rams won 26-13.
+- **Christmas Day:** the Bears beat the Packers 21-19, then the Bills beat the Broncos 24-20 in Denver.
+- **Week 18:** a Saturday game at 1 p.m. Eastern. The matchup is set after Week 17 ends.
 
 There is no YouTube game in 2026. YouTube streamed Chiefs vs. Chargers in São Paulo for free in 2025, but reports say it balked at splitting a package with Netflix this year. That game went to FOX.
 
@@ -95,7 +95,7 @@ Since 2014, the league can **cross-flex** games between the two. That means CBS 
 
 CBS and FOX can reportedly "protect" some of their afternoon games from being flexed into prime time. The exact number of protections and the deadlines under the current deals have never been officially published.
 
-In 2026, CBS has Bears at Lions and FOX has Eagles at Cowboys on Thanksgiving afternoon. FOX also has Christmas night (Rams at Seahawks, 8:15 p.m. Eastern) and a Nov. 15 tripleheader that starts with a morning Lions game in Munich.
+On Thanksgiving afternoon in 2026, CBS had Bears at Lions (Chicago won 39-35) and FOX had Eagles at Cowboys (Philadelphia won 39-38). FOX also had Christmas night, when the Seahawks beat the Rams 20-13, and a Nov. 15 tripleheader. That one started with a morning game in Munich, where the Lions beat the Patriots 35-10.
 
 ## The 2026 NFL Flex Scheduling Rules
 
@@ -104,7 +104,15 @@ Flex scheduling lets the league move a better Sunday afternoon game into a night
 - **Sunday Night Football:** up to twice in Weeks 5-10, and any week from 11 to 17. In Weeks 5-13 the decision comes at least 12 days ahead. In Weeks 14-17 it is generally at least 6 days ahead. ProFootballTalk reports the league saves early flexes (before Week 11) for big changes, like a quarterback injury.
 - **Monday Night Football:** any week from 12 to 17, with at least 12 days' notice.
 - **Thursday Night Football:** at most twice, in Weeks 13-17, generally with at least 21 days' notice. That window is wider than 2025, when it was Weeks 14-16.
-- **Week 18:** the whole slate is set after Week 17. Saturday has Netflix at 1 p.m. and ESPN/ABC at 4:30 and 8 p.m. Eastern. Everyone else plays Sunday, ending with NBC's finale at 8:20 p.m. Eastern.
+- **Week 18:** the whole slate is set after Week 17. Saturday has Netflix at 1 p.m. and ESPN/ABC at 4:30 and 8 p.m. Eastern. Everyone else plays Sunday, ending with NBC's finale at 8:20 p.m. Eastern. As of December 27, no Week 18 game has a time.
+
+### How Flexing Worked In 2026: Two Real Examples
+
+**Week 12: Raiders at Browns in, Patriots at Chargers out.** On November 17, exactly 12 days ahead, the league [moved Raiders at Browns](https://www.raiders.com/news/raiders-browns-week-12-matchup-flexed-to-sunday-night-football) from 1 p.m. Eastern on FOX to 8:20 p.m. on NBC. Patriots at Chargers left Sunday night for 4:05 p.m. on CBS. The Browns were 6-4 and the Raiders were 4-6, [per NBC](https://www.nbcnewyork.com/news/sports/nfl/raiders-browns-sunday-night-football-patriots-chargers/). The Chargers were 1-8. The Raiders won 16-13 on November 29.
+
+**Week 17: Broncos at Patriots in, Eagles at 49ers out.** On December 22, the league [put Broncos at Patriots on Sunday night](https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm), January 3 at 8:20 p.m. Eastern on NBC. Eagles at 49ers moved to 4:25 p.m. on FOX. The Eagles were already out of the playoff race, [per CBS Sports](https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced). Denver was 11-3 and New England was 8-6. Broncos at Patriots had no kickoff time before that, so it was an easy game to move.
+
+Each swap also changes the team counts. The Raiders went from zero prime-time games to one. The Eagles and 49ers each went from five to four.
 
 Flex changes also move uniform plans around, so we track every one on our [NFL uniform schedule for 2026](/stories/nfl-uniform-schedule-2026).
 
@@ -122,25 +130,27 @@ Is there a limit on how many prime-time games one team can get? The NFL has not 
 
 ## What Is New in 2026
 
-The 2026 schedule has more special windows than ever:
+The 2026 schedule had more special windows than ever:
 
-- **A Wednesday opener**, Patriots at Seahawks on NBC, the first Wednesday opener since 2012. Netflix followed with Rams vs. 49ers in Melbourne on Thursday. Week 1 also had Cowboys at Giants on Sunday night and Broncos at Chiefs on Monday night.
+- **A Wednesday opener**, Patriots at Seahawks on NBC, the first Wednesday opener since 2012. Netflix followed with Rams vs. 49ers in Melbourne on Thursday. Week 1 also had Cowboys at Giants on Sunday night and Broncos at Chiefs on Monday night. The Giants and Chiefs won those.
 - **The first Thanksgiving Eve game ever**, Packers at Rams on Netflix. North said the league chose it after talks with its partners, and that Thanksgiving week is tough to fill while staying strong on Sunday and Monday.
 - **Thanksgiving Day:** Bears at Lions (CBS), Eagles at Cowboys (FOX) and Chiefs at Bills (NBC).
 - **Black Friday:** Broncos at Steelers on Prime Video.
 - **Christmas Eve:** Texans at Eagles on Prime Video.
 - **A Christmas tripleheader:** two Netflix games, then Rams at Seahawks on FOX.
-- **Saturday games late in the year**, including NBC's Jan. 2 doubleheader and the Week 18 Saturday games on Netflix and ESPN/ABC.
+- **Saturday games late in the year**, including two on December 19, two on December 26, NBC's Jan. 2 doubleheader and the Week 18 Saturday games on Netflix and ESPN/ABC.
 
-## Why Five Teams Got Zero Prime-Time Games
+## Why Four Teams Have Zero Prime-Time Games
 
-The Jets, Titans, Dolphins, Cardinals and Raiders have no prime-time games on the 2026 schedule. It is the first time five teams were shut out since 2011.
+The Jets, Titans, Dolphins and Cardinals have no prime-time games through Week 17. The list had five names in May, when the Raiders were on it too. NFL.com said then that, [barring a late flex](https://www.nfl.com/news/2026-nfl-schedule-weekday-openers-49ers-travel-mendoza-prime-time-rest-disparity), it would be the first season since 2011 with five teams shut out. The late flex came, and it went to the Raiders.
 
-The reason is simple. Night windows go to the games the league and its partners expect to draw the biggest audiences, and these five did not make the cut. Mike North put it this way to NFL.com: "we don't draft our way into prime time. We play our way into prime time."
+The reason teams get left out is simple. Night windows go to the games the league and its partners expect to draw the biggest audiences, and these teams did not make the cut in May. Mike North put it this way to NFL.com: "we don't draft our way into prime time. We play our way into prime time."
 
-At the top, the Rams have seven prime-time games and the Chiefs have six, per NFL.com. You can see every team's count in our [2026 NFL prime-time games by team](/stories/nfl-prime-time-games-by-team-2026) breakdown.
+The Raiders got in through flex scheduling. They were 4-6 when the league moved their Week 12 game at Cleveland to Sunday night. They won it 16-13.
 
-Our [Jets uniform schedule for 2026](/stories/jets-uniform-schedule-2026) has what they are wearing each week. The way back in is flex scheduling: if any of the five teams plays its way into a playoff race, one of its Sunday afternoon games could still move to a night window late in the season.
+At the top, the Chiefs and Rams have seven prime-time games each. The Chiefs had six until the league put their Week 17 game at the Chargers on Saturday night, January 2. The Cowboys, Bills, Packers and Seahawks have six each. That is our own count of games that kick off at 8 p.m. Eastern or later. You can see every team's count in our [2026 NFL prime-time games by team](/stories/nfl-prime-time-games-by-team-2026) breakdown.
+
+Our [Jets uniform schedule for 2026](/stories/jets-uniform-schedule-2026) has what they are wearing each week. No flex came for the Jets, Titans, Dolphins or Cardinals. Week 18 is their last chance, because [the league sets those times after Week 17](https://www.nfl.com/ways-to-watch/flexible-scheduling-procedures). The Jets play at Buffalo, the Titans at Houston and the Dolphins at New England, and the Cardinals host the 49ers.
 
 ## Frequently Asked Questions
 
@@ -186,15 +196,19 @@ No published rule says NBC picks first. NBC does have the most flex freedom, and
 
 **Why do some NFL teams get no prime-time games?**
 
-Night slots go to the games the league expects to draw the most viewers. In 2026, the Jets, Titans, Dolphins, Cardinals and Raiders got none, the first time five teams were shut out since 2011.
+Night slots go to the games the league expects to draw the most viewers. In 2026, the Jets, Titans, Dolphins and Cardinals have none through Week 17. The Raiders had none on the May schedule, then got a Sunday night game in Week 12.
 
 **Why don't the Jets have any prime-time games in 2026?**
 
-The Jets were one of five teams left out of every night window when the schedule came out in May. Flex scheduling could still move one of their late-season games to a night slot if they play their way into the race.
+The Jets were one of five teams left out of every night window when the schedule came out in May. Flex scheduling took the Raiders off that list, but no Jets game was moved to a night slot through Week 17. Only Week 18, at Buffalo, still has no set time.
+
+**Did any team get flexed into its first prime-time game in 2026?**
+
+Yes, the Raiders. The league moved Raiders at Browns to Sunday night, November 29, in place of Patriots at Chargers. The Raiders won 16-13.
 
 **Which NFL team has the most prime-time games in 2026?**
 
-The Los Angeles Rams, with seven, per NFL.com. The Chiefs have six.
+The Kansas City Chiefs and Los Angeles Rams, with seven each through Week 17. The Cowboys, Bills, Packers and Seahawks have six.
 
 **Is there a limit on prime-time games per NFL team?**
 
@@ -210,7 +224,7 @@ The Sports Broadcasting Act of 1961 blocks Friday night NFL games from the secon
 
 **Which NFL games are on Netflix in 2026?**
 
-Five: Rams vs. 49ers in Melbourne in Week 1, Packers at Rams on Thanksgiving Eve, Packers at Bears and Bills at Broncos on Christmas Day, and a Week 18 Saturday game.
+Five: Rams vs. 49ers in Melbourne in Week 1, Packers at Rams on Thanksgiving Eve, Packers at Bears and Bills at Broncos on Christmas Day, and a Week 18 Saturday game. The first four have been played. The Week 18 matchup is set after Week 17 ends.
 
 **Is there an NFL game on YouTube in 2026?**
 
@@ -218,7 +232,7 @@ No. YouTube streamed the 2025 São Paulo game, but there is no YouTube game in 2
 
 **What is the NFL Black Friday game in 2026?**
 
-Broncos at Steelers, 3 p.m. Eastern on Prime Video. It is the fourth year of the Black Friday game.
+Broncos at Steelers on Prime Video. The Steelers won 27-5 on November 27. It was the fourth year of the Black Friday game.
 
 **What is cross-flexing in the NFL?**
 
@@ -226,7 +240,7 @@ Since 2014, the league can move Sunday afternoon games between CBS and FOX. That
 
 ## The Bottom Line
 
-The NFL builds its schedule in-house, and the networks get a say but no veto. In 2026 that system left the Jets, Titans, Dolphins, Cardinals and Raiders without a single prime-time game. Flex scheduling is the only way that changes.
+The NFL builds its schedule in-house, and the networks get a say but no veto. In May that system left five teams without a single prime-time game. Flex scheduling got the Raiders in. The Jets, Titans, Dolphins and Cardinals are still at zero, with only Week 18 left to be set.
 
 ## More NFL Coverage
 
@@ -234,4 +248,4 @@ The NFL builds its schedule in-house, and the networks get a say but no veto. In
 - [NFL uniform schedule 2026: what every team is wearing this week](/stories/nfl-uniform-schedule-2026)
 - [New York Jets uniform schedule 2026](/stories/jets-uniform-schedule-2026)
 
-*Schedule-making process via NFL Football Operations, the Associated Press, AWS, The Athletic, Sports Illustrated and CBS Sports. Flex rules via NFL.com's 2026 flexible scheduling procedures and ProFootballTalk. 2026 schedule, network and holiday details via NFL.com, FOX Sports, NBC Sports, Awful Announcing, Front Office Sports, Sports Media Watch and the Associated Press.*
+*Schedule-making process via NFL Football Operations, the Associated Press, AWS, The Athletic, Sports Illustrated and CBS Sports. Flex rules via NFL.com's 2026 flexible scheduling procedures and ProFootballTalk. 2026 schedule, network and holiday details via NFL.com, FOX Sports, NBC Sports, Awful Announcing, Front Office Sports, Sports Media Watch and the Associated Press. Flex changes via Raiders.com, Patriots.com, NBC and CBS Sports. Final scores via ESPN. Updated December 27, 2026.*

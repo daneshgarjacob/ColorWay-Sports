@@ -1,9 +1,9 @@
 ---
-title: "How Networks Pick Prime-Time Games in Every Sport (2026): NFL, NBA, MLB, NHL, College Football and the Premier League"
+title: "How Networks Pick Prime-Time Games In Every Sport (2026): NFL, NBA, MLB, NHL, College Football And The Premier League"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-22"
-updatedDate: "2026-10-22"
+updatedDate: "2026-12-27"
 excerpt: "Who really picks the national TV games in every sport, explained: NFL flex rules, the NBA's new NBC, Amazon and ESPN windows, Sunday Night Baseball on NBC, NHL on TNT and ESPN, college football's 12-day and 6-day picks, and the Premier League in the US. Plus how prime time changes what teams wear."
 gradient: "linear-gradient(135deg, #0b1f3a 0%, #13294b 55%, #2f6bed 130%)"
 cardStyle: words
@@ -36,16 +36,16 @@ We covered this one in full in [how the NFL picks its prime-time games](/stories
 - **Every game is essentially a free agent.** Under the current deals, any game can land on any partner.
 - **Flex rules are written down.** Sunday Night Football can flex up to twice in Weeks 5-10 and in any week from 11 to 17. Monday Night Football can flex in Weeks 12-17. Thursday Night Football can flex at most twice in Weeks 13-17, generally with 21 days' notice.
 - **Week 18 is set last,** after Week 17 ends, with the Sunday night finale going to the game with the biggest playoff stakes.
-- **Stars and markets win.** In 2026 the Rams got seven prime-time games and the Chiefs got six. The Jets, Titans, Dolphins, Cardinals and Raiders got none. Full counts are in our [NFL prime-time games by team](/stories/nfl-prime-time-games-by-team-2026).
+- **Stars and markets win.** In 2026 the Chiefs and Rams lead with seven prime-time games each. Four teams, the Cardinals, Dolphins, Jets and Titans, have none through Week 17. The Raiders had none in May, until the league [flexed their Week 12 game at Cleveland](https://www.raiders.com/news/raiders-browns-week-12-matchup-flexed-to-sunday-night-football) to Sunday night. Full counts are in our [NFL prime-time games by team](/stories/nfl-prime-time-games-by-team-2026).
 
 ### What Prime Time Does to NFL Uniforms
 
 Prime time is where NFL teams stage their best looks.
 
 - **Color Rush was born on Thursday night.** It started as a limited Thursday Night Football trial in 2015 and expanded to all 32 teams in 2016. The pitch was that night games should look different. We think the head-to-toe single color mostly did not work, and we explain why in [why monochrome NFL uniforms look bad](/stories/monochrome-nfl-uniforms-why-they-look-bad).
-- **Seattle saves royal blue for the lights.** The Seahawks' royal blue throwback gets three games in 2026, all in prime time: Week 6 at Denver on Thursday night (already worn), Sunday, October 25 against the Chiefs on Sunday Night Football, and Monday, December 7 against the Cowboys. Every date is in our [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026).
-- **Cleveland used its only home night game for Alpha Dawg.** The Browns picked the all-brown Alpha Dawg set against the Steelers on Thursday, October 1, their only home prime-time date of the season.
-- **Not every alternate is a night uniform.** Detroit's black alternate, often worn in prime time in recent seasons, is confirmed for this Sunday's 4:25 p.m. Eastern game against Green Bay on FOX. See our [Lions uniform schedule](/stories/lions-uniform-schedule-2026).
+- **Seattle saves royal blue for the lights.** The Seahawks wore their royal blue throwback three times in 2026, all in prime time. They lost 17-14 at Denver on Thursday, October 15, beat the Chiefs 20-3 on Sunday, October 25 and beat the Cowboys 36-10 on Monday, December 7. Every date is in our [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026).
+- **Cleveland wore Alpha Dawg in both of its home night games.** The Browns picked the all-brown set against the Steelers on Thursday, October 1. They wore it again on Sunday, November 29, after the league flexed their Raiders game to Sunday night. They also wore it for a 1 p.m. game against the Texans on November 15. More in [why the Browns wore all brown on Sunday night](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026).
+- **Not every alternate is a night uniform.** Detroit's black alternate, often worn in prime time in recent seasons, came out for two Sunday afternoon games in 2026: a 20-17 win over Green Bay on October 25 and a 31-21 win over Tampa Bay on November 22. It gets a night game on Monday, December 28 against the Giants. See [why the Lions are wearing black](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 Flex moves can shift these plans, so we log every change in our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
@@ -58,7 +58,7 @@ The 2025-26 season started the NBA's 11-year, $76 billion deals with ESPN/ABC, N
 - **Wednesday:** ESPN doubleheaders all season
 - **Thursday:** Prime Video doubleheaders starting in January
 - **Friday:** Prime Video, plus select ESPN doubleheaders from January
-- **Saturday:** NBA Saturday Primetime on ABC (returns December 12), with Prime Video afternoon games from February
+- **Saturday:** NBA Saturday Primetime on ABC (returned December 12), with Prime Video afternoon games from February
 - **Sunday:** ABC afternoon showcases in February and March, and Sunday Night Basketball on NBC, which returns January 24, 2027 with Thunder at Warriors
 
 ### How NBA National Games Are Picked
@@ -73,10 +73,10 @@ Yes, the NBA flexes now. NBC said in December 2025 that the league "now uses a F
 
 ### The NBA Cup and Christmas
 
-- **NBA Cup group play** is 60 games on "Cup Nights": Fridays from October 30 through November 27, plus Tuesday, November 24 and Wednesday, November 25. Prime Video has five Friday doubleheaders, NBC has two games on November 24 and ESPN has three on November 25.
-- **The knockout rounds are all on Prime Video:** quarterfinals December 4 and 5, semifinals December 8 and/or 9, and the final on Friday, December 11 at Hinkle Fieldhouse in Indianapolis.
-- **Two games per team are left blank.** The schedule sets dates and opponents for 80 of 82 games. The last two are filled in from Cup results.
-- **Christmas Day** has five games on ABC/ESPN for the 19th straight year: Spurs at Knicks (noon Eastern), Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves and Nuggets at Warriors.
+- **NBA Cup group play** was 60 games on "Cup Nights": Fridays from October 30 through November 27, plus Tuesday, November 24 and Wednesday, November 25. Prime Video had five Friday doubleheaders, NBC had two games on November 24 and ESPN had three on November 25.
+- **The knockout rounds were all on Prime Video:** quarterfinals December 4 and 5, both semifinals December 8, and the final on Friday, December 11 at Hinkle Fieldhouse in Indianapolis. The [Celtics beat the Spurs 94-84](/stories/nba-cup-championship-2026-celtics-spurs-jerseys-court).
+- **Two games per team started blank.** The August schedule set dates and opponents for 80 of 82 games. The last two were filled in from Cup results.
+- **Christmas Day** had five games on ABC/ESPN for the 19th straight year. The Spurs won 93-91 at the Knicks, the Celtics beat the Heat 131-85, the 76ers won 126-104 at the Lakers, the Thunder won 114-107 at the Timberwolves and the Nuggets won 116-108 at the Warriors.
 
 ### What Prime Time Does to NBA Uniforms
 
@@ -118,7 +118,7 @@ The national schedule is set before the season. We found no public NHL flex rule
 
 The NHL builds its national TV showcases around one-off sweaters:
 
-- **The Heritage Classic** is this Sunday, October 25, at 7 p.m. Eastern on TNT. The Jets wear a white 1980s-style throwback and the Canadiens wear a red sweater with "Les Habitants" on it. Our grades are in [2026 Heritage Classic jerseys](/stories/2026-nhl-heritage-classic-jerseys).
+- **The Heritage Classic** was Sunday, October 25 on TNT. The Canadiens beat the Jets 2-1. The Jets wore a white 1980s-style throwback and the Canadiens wore a red sweater with "Les Habitants" on it. Our grades are in [2026 Heritage Classic jerseys](/stories/2026-nhl-heritage-classic-jerseys).
 - **The Winter Classic** airs on TNT. This season it is the Utah Mammoth against the Avalanche on New Year's Eve at Rice-Eccles Stadium. See our [Winter Classic logo history](/stories/nhl-winter-classic-2027-logo-history-ranked).
 - **The Stadium Series** gets prime time on ABC during its February and March Saturday run.
 
@@ -145,7 +145,7 @@ There are also hard limits. Most contracts bar kickoffs before 11 a.m. local tim
 
 ### The 2026 Saturday Windows
 
-- **FOX:** a Friday night game, then Big Noon Kickoff (the pregame show) at 10 a.m. Eastern and Big Noon Saturday at noon. FOX has Ohio State at Michigan on November 28 at noon and the Big Ten Championship.
+- **FOX:** a Friday night game, then Big Noon Kickoff (the pregame show) at 10 a.m. Eastern and Big Noon Saturday at noon. FOX also had Michigan at Ohio State on November 28 at noon, which the Buckeyes won 45-0, and the Big Ten Championship on December 5, where Indiana beat UCLA 31-21.
 - **CBS:** 14 Big Ten games in the 3:30 p.m. Eastern window.
 - **NBC:** Big Ten Saturday Night at 7:30 p.m. Eastern, which opened with Western Michigan at Michigan on September 5.
 - **ABC and ESPN:** SEC, ACC and Big 12 games across the day, including Saturday Night Football on ABC.
@@ -192,9 +192,9 @@ Generally Peacock on Monday, NBC/Peacock on Tuesday, ESPN on Wednesday, Prime Vi
 
 The Knicks, 76ers, Spurs and Lakers, with 34 each, per Yahoo Sports. Five teams have the minimum of two.
 
-**When is the 2026 NBA Cup final?**
+**When was the 2026 NBA Cup final?**
 
-Friday, December 11, 2026, at Hinkle Fieldhouse in Indianapolis, on Prime Video.
+It was Friday, December 11, 2026, at Hinkle Fieldhouse in Indianapolis, on Prime Video. The Celtics beat the Spurs 94-84.
 
 **What uniforms do NBA teams wear in NBA Cup games?**
 
@@ -238,7 +238,7 @@ Kickoff times are set for UK television. A 12:30 p.m. UK kickoff is 7:30 a.m. Ea
 
 **Why do teams wear special uniforms in prime time?**
 
-Night and national games bring the biggest audiences, so teams save their best alternates and throwbacks for them. The Seahawks' royal blue throwback is in prime time all three times this season.
+Night and national games bring the biggest audiences, so teams save their best alternates and throwbacks for them. The Seahawks' royal blue throwback was in prime time all three times this season.
 
 ## The Bottom Line
 
@@ -251,4 +251,4 @@ Of the major US leagues, the NFL publishes the most detailed prime-time flex rul
 - [NBA uniforms 2026-27](/stories/nba-uniforms-2026-27)
 - [Best throwback uniforms in sports 2026](/stories/best-throwback-uniforms-2026-every-sport)
 
-*NFL details via NFL.com, NFL Football Operations and our NFL prime-time explainer. NBA windows, Cup and Christmas details via NBA Communications; deal terms via the Associated Press; national game counts via Yahoo Sports; flex details via NBC Insider. MLB deals via MLB.com, CNBC and Apple; NBC schedule via NBCUniversal; FOX and TBS via FOX Sports and Awful Announcing. NHL details via Awful Announcing, ESPN and TSN. College football selection process via Sports Media Watch; 2026 windows via FOX Sports, CBS, NBC and Sports Video Group. Premier League details via NBC Sports, Variety and PremierLeague.com.*
+*NFL details via NFL.com, NFL Football Operations and our NFL prime-time explainer. NBA windows, Cup and Christmas details via NBA Communications; deal terms via the Associated Press; national game counts via Yahoo Sports; flex details via NBC Insider. MLB deals via MLB.com, CNBC and Apple; NBC schedule via NBCUniversal; FOX and TBS via FOX Sports and Awful Announcing. NHL details via Awful Announcing, ESPN and TSN. College football selection process via Sports Media Watch; 2026 windows via FOX Sports, CBS, NBC and Sports Video Group. Premier League details via NBC Sports, Variety and PremierLeague.com. Final scores via ESPN. Updated December 27, 2026.*
