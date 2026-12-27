@@ -2,7 +2,7 @@
 title: "Utah Mammoth And Avalanche Winter Classic Jerseys 2027: Every Detail And Our Grades"
 category: "NHL"
 date: "2026-11-18"
-updatedDate: "2026-12-09"
+updatedDate: "2026-12-26"
 excerpt: "The Mammoth and Avalanche revealed their 2027 Winter Classic jerseys for New Year's Eve at Rice-Eccles Stadium. Utah goes Mountain Blue and brown, with stripes from Hygeia Iceland, the state's first rink. Colorado goes cream with a burgundy Tuscan C and its first burgundy helmets. Every detail, the game info and our grades."
 gradient: "linear-gradient(135deg, #5fb4e5 0%, #4a2c1f 60%, #6F263D 120%)"
 author: "jake-daneshgar"
@@ -136,6 +136,8 @@ Every other night on both calendars: [Utah Mammoth uniform schedule 2026-27](/st
 ## Where To Buy The Winter Classic Jerseys
 
 Both jerseys went on sale the morning of the reveal. The NHL says they are available at the Mammoth and Avalanche team stores, the NHL Shop in New York and across the Fanatics network, including NHLShop.com and NHLShop.ca, along with Winter Classic hats, apparel and other gear.
+
+<p style="font-size: 0.92em; color: #3a4a68; margin: 1.2em 0 1.6em;">Where to get it: <a href="https://fanatics.93n6tx.net/5kZn3j?subId1=utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027&u=https%3A%2F%2Fwww.fanatics.com%2Fsearch%3Fquery%3DWinter%2520Classic" rel="sponsored noopener" target="_blank">Mammoth and Avalanche Winter Classic jerseys and gear at Fanatics</a>. That is an affiliate link and we earn a small commission if you buy.</p>
 
 **Update, November 24: a record launch.** Andrew Low Ah Kee, CEO of Fanatics Commerce, posted on Friday, November 20 that Mammoth and Avalanche fans made it **the biggest Winter Classic launch in history**, a record day at **more than double the previous best**. He added that **8 of the top 10 products across every league on Fanatics** were Winter Classic items, six weeks before the game.
 
