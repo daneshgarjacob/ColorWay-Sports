@@ -209,7 +209,14 @@ White and silver against dark green and black. See the [Jets 2026 uniform schedu
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Cowboys' 2026 uniform schedule, September 2, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
-**Sunday, 8:20 p.m. ET, NBC.** Dallas published all 17 of its uniforms on September 2, and this is the third and last date for the **Arctic White Color Rush**, **scheduled**: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-0** in it this season and 1-7 in their regular white jersey.
+**Sunday, 8:20 p.m. ET, NBC.** Dallas published all 17 of its uniforms on September 2, and this is the third and last date for the **Arctic White Color Rush**, **confirmed**: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-0** in it this season and 1-7 in their regular white jersey.
+
+**Update, December 27:** Dallas posted a photo before kickoff, captioned "arctic whites are on," of running back Javonte Williams walking out of the tunnel in the **white helmet with a white facemask, white jersey with navy numbers and white pants**, with teammates behind him in the same set.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/dallascowboys/status/2137347832193692068"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Javonte Williams in Arctic White before the Jaguars game, December 27, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
 With Dallas in white, Jacksonville can wear color, and the Jaguars are **confirmed** in all black: the **black helmet, black jersey, black pants and black socks**, from the [uniform video the team posted on Saturday, December 26](https://x.com/Jaguars/status/2136958214931423232), which calls the look Dark Mode. On December 23 the team had posted a photo of the black jersey on a hanger, tagged for this game. Jacksonville has not worn the black jersey in 2026. More in [why the Jaguars are wearing all black](/stories/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football).
 

@@ -2,7 +2,7 @@
 title: "Cowboys Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-05"
-updatedDate: "2026-12-20"
+updatedDate: "2026-12-27"
 excerpt: "The Cowboys uniform this week and every 2026 game: white ten times, navy three, the all-white Color Rush three and the Thanksgiving Classic."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
 coverImage: "/images/posts/cowboys-uniform-schedule-2026/cover.jpg"
@@ -20,6 +20,13 @@ teams: ["dallas-cowboys"]
 ---
 
 The Cowboys published their full 2026 uniform schedule on Wednesday, September 2, and it confirms the thing this page has argued from the start: Dallas is a white-jersey team. **White goes ten times**, at home by choice and on the road because the host almost always picks dark and leaves the visitor in white. The **navy primary gets three road dates**, each one a trip to a host that wears white at home. The **all-white Color Rush goes three times**, including a Monday night in Philadelphia. And the **Thanksgiving Classic is official**, Week 12 against the Eagles on November 26. Here is the whole schedule, game by game, with the seven dates that are not plain white marked.
+
+**Update, December 27:** Arctic White is confirmed for Week 16 against the Jaguars on Sunday Night Football. Dallas posted a photo before kickoff, captioned "arctic whites are on," of running back Javonte Williams walking out of the tunnel in the **white helmet with a white facemask, white jersey with navy numbers and white pants**. Jacksonville is wearing all black. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/dallascowboys/status/2137347832193692068"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Javonte Williams in Arctic White before the Jaguars game, December 27, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
 **Update, December 20: what the Cowboys wore in Week 15.** Dallas lost **30-23 at the Los Angeles Rams** in **the white helmet, navy jersey and white pants**, as ESPN's game photos show. The navy jersey was on the schedule the team published on September 2, but the helmet was the **white helmet** with the navy star and a white facemask, not the silver star helmet, and the pants were white with navy stripes. It is the white helmet and navy jersey pairing Dallas wore on Christmas Day 2025 at Washington. The Rams wore the royal helmet, white jersey and white pants they posted on December 17. Dak Prescott ran for three touchdowns, tying his career high, and the loss eliminated Dallas from playoff contention, according to ESPN's game recap. The Cowboys are 5-9. Next up is Week 16 against Jacksonville at home on Sunday Night Football, Sunday, December 27, at 8:20 p.m. ET on NBC, in the Arctic White Color Rush. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
@@ -109,7 +116,7 @@ The Cowboys call it **Arctic White**: that is the name on the team's Week 2 game
 
 - **Week 2 vs. the Commanders, Sunday, September 20.** The home opener, at 4:25 Eastern, and the team's gameday graphic confirms Arctic White head to toe, white socks included. Washington confirmed its side on September 17, burgundy helmet, burgundy jersey, white pants and burgundy socks, so this is white against burgundy with no overlap. See our [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026).
 - **Week 7 at the Eagles, Monday, October 26.** A Monday night in Philadelphia, and Dallas is in white, which means the Eagles are free to wear anything. Kelly Green has not been announced for this date, but a national-television home game against Dallas is exactly the kind of night Philadelphia picks for it. Our [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026) tracks it.
-- **Week 16 vs. the Jaguars, Sunday, December 27.** Sunday Night Football at AT&T Stadium in the last week of the calendar year, and the last of the three.
+- **Week 16 vs. the Jaguars, Sunday, December 27.** Sunday Night Football at AT&T Stadium in the last week of the calendar year, and the last of the three. Confirmed: the team posted a tunnel photo of the all-white set before kickoff.
 
 
 ## The Thanksgiving Classic (Week 12, Confirmed)

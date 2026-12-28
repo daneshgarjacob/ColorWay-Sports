@@ -3,7 +3,7 @@ title: "Bowl Game Uniforms 2026-27 Tracker: What Every Team Is Wearing In All 37
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Every 2026-27 bowl game and College Football Playoff game in date order, with the date, kickoff time, TV channel, stadium and what each team is wearing: Alabama vs. Cincinnati in the Gasparilla Bowl, Oklahoma State vs. Clemson in the Pop-Tarts Bowl, Houston vs. Oregon in the Alamo Bowl, USC vs. Ole Miss in the Las Vegas Bowl, Oklahoma vs. Wisconsin in the Citrus Bowl and the playoff first round on December 18 and 19. Updated every day as teams post their bowl uniforms, and after every game."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #1a2340 60%, #0025CC 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -16,6 +16,8 @@ teams: ["alabama-crimson-tide", "oregon-ducks", "clemson-tigers", "oklahoma-stat
 This is the 2026-27 bowl game uniform tracker: all **37 bowl games and 11 College Football Playoff games**, in date order, from the Celebration Bowl on **Saturday, December 12** to the national championship in Las Vegas on **Monday, January 25, 2027**. Each game has its date, kickoff time (Eastern), TV channel and stadium, and what both teams are wearing. When a school posts its bowl uniform, we embed the post and mark the look **Confirmed**. After each game, we mark what was actually worn.
 
 **Update, Saturday, December 26, night:** **Penn State** posted a white jersey with the Music City Bowl patch for Wednesday's game against Kentucky and asked its fans to wear white. The post is in the Music City Bowl section below.
+
+**Update, Sunday, December 27, evening:** **Wake Forest** showed its Rose Bowl helmet: a gloss black helmet with a red rose and green stem running through the old gold WF logo, and a "CFP Quarterfinal" decal with the Rose Bowl Game logo on the back. The photos are in the Rose Bowl section below.
 
 **Update, Saturday, December 26, evening:** **Duke** showed a white helmet, white jersey and blue pants for the Holiday Bowl against Arizona on Monday, in a video filmed in San Diego. **Wake Forest** posted a video of the Rose Bowl patch being sewn onto a black jersey, six days before the quarterfinal against Texas. Both posts are in their game sections below.
 
@@ -814,9 +816,14 @@ Game page: [Peach Bowl](/bowl-games/peach-bowl-2027).
 
 *Rose Bowl, College Football Playoff quarterfinal, No. 4 Wake Forest is the designated home team. Friday, January 1, 8 p.m. ET on ESPN, Rose Bowl, Pasadena, Calif.*
 
-**Wake Forest: black helmet, black jersey, black pants (Expected); black jersey with the Rose Bowl patch posted December 26.** Wake Forest posted a video captioned "Rose Bowl ready" that shows the round "Rose Bowl Game presented by Prudential" patch being sewn onto a **black jersey** with an old gold collar and old gold lettering. The helmet and pants were not shown. As the higher seed, Wake Forest is the home team and gets first choice of jersey color. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+**Wake Forest: black helmet with a rose on the WF logo (posted December 27), black jersey with the Rose Bowl patch (posted December 26), black pants (Expected).** On Sunday, December 27, Wake Forest posted four photos of a special Rose Bowl helmet, captioned "Will you accept this rose?": a **gloss black helmet with a black facemask**, with a **red rose, green stem and green leaves** running through the old gold WF on the side, and a "CFP Quarterfinal" decal with the Rose Bowl Game logo on the back, beside the American flag. The day before, Wake Forest posted a video captioned "Rose Bowl ready" that shows the round "Rose Bowl Game presented by Prudential" patch being sewn onto a **black jersey** with an old gold collar and old gold lettering. The pants have not been shown. As the higher seed, Wake Forest is the home team and gets first choice of jersey color. [Wake Forest 2026 uniform schedule](/stories/wake-forest-uniform-schedule-2026).
 
 **Texas: white helmet, white jersey, white pants (Expected).** Texas posted "Dressed for Pasadena" on Monday, December 21, with a close-up of the round "Rose Bowl Game presented by Prudential" patch on a **white jersey** with burnt orange stripes and lettering. The helmet and pants were not shown. Texas beat Boise State 44-18 in the first round and is the visiting team, so it is expected in the icy whites, the all-white set it wore on the road and at both neutral-site games this season, going 3-2, unless Wake Forest picks a white jersey. [Texas 2026 uniform schedule](/stories/texas-uniform-schedule-2026).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2137279714087587932"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Wake Forest's Rose Bowl helmet, December 27, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2135093936188506149"></a></blockquote>
