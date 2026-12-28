@@ -3,8 +3,8 @@ title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bea
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-27"
-excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, the Bengals won 41-23 against the Colts in Indiana Nights, and the Commanders won 17-10 at the Vikings in the all-white Winter Warrior, the Jets won 34-0 in their Gotham City set, plus the Cowboys' Arctic White and every other game."
+updatedDate: "2026-12-28"
+excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, the Bengals won 41-23 against the Colts in Indiana Nights, and the Commanders won 17-10 at the Vikings in the all-white Winter Warrior, the Jets won 34-0 in their Gotham City set, the Jaguars won 30-24 in all black against the Cowboys' Arctic White, plus every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
 coverImagePosition: "50% 8%"
@@ -21,11 +21,13 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wore Indiana Nights** with the black helmet in a 41-23 loss to the Bengals, and the **Vikings wore the all-white Winter Warrior** in a 17-10 loss to the Commanders. On Sunday the **Jets wore their Gotham City Rivalries uniform** and beat the Patriots 34-0, the **Saints wore the white alternate** and beat the Cardinals 41-16, and on Sunday night the **Cowboys wear the Arctic White Color Rush** against the **Jaguars in all black**. The **Lions wear black** on Monday night. The team has posted the uniform, but the pants are not confirmed yet. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wore Indiana Nights** with the black helmet in a 41-23 loss to the Bengals, and the **Vikings wore the all-white Winter Warrior** in a 17-10 loss to the Commanders. On Sunday the **Jets wore their Gotham City Rivalries uniform** and beat the Patriots 34-0, the **Saints wore the white alternate** and beat the Cardinals 41-16, and on Sunday night the **Cowboys wore the Arctic White Color Rush** in a 30-24 loss to the **Jaguars in all black**. The **Lions wear black** on Monday night. The team has posted the uniform, but the pants are not confirmed yet. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
 
 **Update, Sunday, December 27:** the six early games are final and logged, each look confirmed from ESPN's game highlights. **Final: Jets 34, Patriots 0.** **Final: Saints 41, Cardinals 16.** **Final: Buccaneers 26, Falcons 9.** **Final: Panthers 16, Steelers 6.** **Final: Chargers 22, Dolphins 20.** **Final: Ravens 23, Browns 20, in overtime.** What all 12 teams wore is in the game sections below.
 
 **Update, Sunday, December 27, evening:** both late afternoon games are final and logged, each look confirmed from ESPN's game highlights. **Final: Chiefs 20, 49ers 9.** Kansas City wore **the red helmet, red jersey and white pants**, and San Francisco wore **the gold helmet, white jersey and gold pants**. The Chiefs are 10-5 and the 49ers 13-2. **Final: Raiders 16, Titans 10.** Las Vegas wore **the silver helmet, black jersey and silver pants**, and Tennessee wore **the white helmet, white jersey and light blue pants**. The Raiders are 6-9 and the Titans 3-12.
+
+**Update, Sunday, December 27, night:** the Sunday night game is final and logged. **Final: Jaguars 30, Cowboys 24.** Jacksonville wore **the black helmet, black jersey and black pants**, and Dallas wore **the Arctic White Color Rush, the white helmet, white jersey and white pants**, as ESPN's game photos show. The Jaguars are 11-4 and the Cowboys 5-10.
 
 **Update, Saturday, December 26:** both Saturday games are final and logged. **Final: Commanders 17, Vikings 10.** Washington wore **the burgundy helmet, burgundy jersey and gold pants**, and Minnesota wore **the Winter Warrior, the white helmet, white jersey and white pants**, as ESPN's game photos show. The Commanders are 7-7-1 and the Vikings 10-5. **Final: Bengals 41, Colts 23.** Indianapolis wore **Indiana Nights, the black helmet, heathered blue jersey and blue pants**, and Cincinnati wore **the striped orange helmet, white jersey and orange pants**, as the Colts' own game photos show. The Bengals are 10-5 and the Colts 4-11.
 
@@ -204,14 +206,14 @@ The Patriots are 3-5 in white this season: 2-1 with navy pants, the look they wo
 
 White and silver against dark green and black. See the [Jets 2026 uniform schedule](/stories/jets-uniform-schedule-2026), the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and [every NFL Rivalries uniform, ranked](/stories/nfl-rivalries-uniforms-2026-ranked). More: [why the Jets wore black helmets](/stories/why-are-the-jets-wearing-black-helmets-gotham-city-patriots).
 
-### Jacksonville Jaguars At Dallas Cowboys: Arctic White On Sunday Night Football
+### Jacksonville Jaguars At Dallas Cowboys: Arctic White On Sunday Night Football (Final: Jaguars 30, Cowboys 24)
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/dallascowboys/status/2095278463485653498"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Cowboys' 2026 uniform schedule, September 2, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
-**Sunday, 8:20 p.m. ET, NBC.** Dallas published all 17 of its uniforms on September 2, and this is the third and last date for the **Arctic White Color Rush**, **confirmed**: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-0** in it this season and 1-7 in their regular white jersey.
+**Sunday, 8:20 p.m. ET, NBC. Final: Jaguars 30, Cowboys 24.** Dallas published all 17 of its uniforms on September 2, and this was the third and last date for the **Arctic White Color Rush**, worn as ESPN's game photos show: a **white helmet with a white facemask, a white jersey with navy shoulders and twin stars, and white pants with two navy stripes**. The Cowboys are **2-1** in it this season and 1-7 in their regular white jersey. They are 5-10 overall.
 
 **Update, December 27:** Dallas posted a photo before kickoff, captioned "arctic whites are on," of running back Javonte Williams walking out of the tunnel in the **white helmet with a white facemask, white jersey with navy numbers and white pants**, with teammates behind him in the same set.
 
@@ -220,14 +222,14 @@ White and silver against dark green and black. See the [Jets 2026 uniform schedu
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Javonte Williams in Arctic White before the Jaguars game, December 27, via <a href="https://x.com/dallascowboys" target="_blank" rel="noopener">@dallascowboys</a></p>
 
-With Dallas in white, Jacksonville can wear color, and the Jaguars are **confirmed** in all black: the **black helmet, black jersey, black pants and black socks**, from the [uniform video the team posted on Saturday, December 26](https://x.com/Jaguars/status/2136958214931423232), which calls the look Dark Mode. On December 23 the team had posted a photo of the black jersey on a hanger, tagged for this game. Jacksonville has not worn the black jersey in 2026. More in [why the Jaguars are wearing all black](/stories/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football).
+With Dallas in white, Jacksonville could wear color, and the Jaguars wore all black: the **black helmet, black jersey, black pants and black socks**, as ESPN's game photos show. The team had confirmed it in the [uniform video it posted on Saturday, December 26](https://x.com/Jaguars/status/2136958214931423232), which calls the look Dark Mode. On December 23 the team had posted a photo of the black jersey on a hanger, tagged for this game. It was Jacksonville's first game in the black jersey in 2026, and the Jaguars are **1-0** in it and 11-4 overall. More in [why the Jaguars wore all black](/stories/why-are-the-jaguars-wearing-all-black-cowboys-sunday-night-football).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2135871631981461958"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The black jersey Jacksonville posted on December 23, via <a href="https://x.com/Jaguars" target="_blank" rel="noopener">@Jaguars</a></p>
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-black-alternate.jpg" alt="Jacksonville Jaguars black alternate jersey with teal sleeves, confirmed at the Cowboys on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-arctic-white-alternate.jpg" alt="Dallas Cowboys Arctic White Color Rush jersey with navy shoulders, scheduled against the Jaguars on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-black-alternate.jpg" alt="Jacksonville Jaguars black alternate jersey with teal sleeves, worn with black pants at the Cowboys on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/cowboys-arctic-white-alternate.jpg" alt="Dallas Cowboys Arctic White Color Rush jersey with navy shoulders, worn against the Jaguars on Sunday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Cowboys &middot; Worn</figcaption></figure></div>
 
 Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026), the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) and [why the Cowboys wear white at home](/stories/why-do-the-cowboys-wear-white-at-home).
 
@@ -259,7 +261,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Friday, 8:15 p.m. ET, FOX:** Rams at Seahawks, near-black Midnight Mode against wolf grey and chrome green. Both worn as listed. Final: Seahawks 20, Rams 13.
 - **Saturday, 4:30 p.m. ET, NFL Network:** Bengals at Colts, white and orange pants against Indiana Nights. Both worn as listed. Final: Bengals 41, Colts 23.
 - **Saturday, 8:00 p.m. ET, NFL Network:** Commanders at Vikings, burgundy with gold pants against the all-white Winter Warrior. Both jerseys worn as listed. Final: Commanders 17, Vikings 10.
-- **Sunday, 8:20 p.m. ET, NBC:** Jaguars at Cowboys, black against Arctic White.
+- **Sunday, 8:20 p.m. ET, NBC:** Jaguars at Cowboys, black against Arctic White. Both worn as listed. Final: Jaguars 30, Cowboys 24.
 - **Monday, 8:15 p.m. ET, ESPN and ABC:** Giants at Lions, white against black.
 
 ## The Rest Of Week 16
@@ -342,7 +344,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Cleveland Browns at Baltimore Ravens**, 1:00 p.m. ET, CBS. Browns: orange helmet, white jersey, orange pants (worn). Ravens: black helmet, purple jersey, black pants (worn). Final: Ravens 23, Browns 20, in overtime, both looks confirmed from ESPN's game highlights.
 - **Tennessee Titans at Las Vegas Raiders**, 4:05 p.m. ET, FOX. Titans: white helmet, white jersey, light blue pants (worn). Raiders: silver helmet, black jersey, silver pants (worn). Final: Raiders 16, Titans 10, both looks confirmed from ESPN's game highlights.
 - **San Francisco 49ers at Kansas City Chiefs**, 4:25 p.m. ET, CBS. 49ers: gold helmet, white jersey, gold pants (worn). Chiefs: red helmet, red jersey, white pants (worn). Final: Chiefs 20, 49ers 9, both looks confirmed from ESPN's game highlights.
-- **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black helmet, black jersey, black pants (confirmed). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (scheduled).
+- **Jacksonville Jaguars at Dallas Cowboys**, 8:20 p.m. ET, NBC. Jaguars: black helmet, black jersey, black pants (worn). Cowboys: Arctic White Color Rush, white helmet, white jersey, white pants (worn). Final: Jaguars 30, Cowboys 24, both looks confirmed from ESPN's game photos.
 
 ### Monday, December 28
 
@@ -364,7 +366,7 @@ Every unbeaten and winless uniform going into the week is in [the NFL uniforms t
 
 **What uniforms are NFL teams wearing in Week 16 of 2026?**
 
-The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wore Indiana Nights against the Bengals, and the Vikings wore the all-white Winter Warrior against the Commanders, who wore burgundy with gold pants. On Sunday the Jets wore their Gotham City Rivalries uniform in a 34-0 win over the Patriots and the Saints wore the white alternate in a 41-16 win over the Cardinals. On Sunday night the Cowboys wear the Arctic White Color Rush against the Jaguars.
+The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wore Indiana Nights against the Bengals, and the Vikings wore the all-white Winter Warrior against the Commanders, who wore burgundy with gold pants. On Sunday the Jets wore their Gotham City Rivalries uniform in a 34-0 win over the Patriots and the Saints wore the white alternate in a 41-16 win over the Cardinals. On Sunday night the Cowboys wore the Arctic White Color Rush in a 30-24 loss to the Jaguars, who wore all black.
 
 **What are the Eagles wearing on Christmas Eve?**
 
@@ -392,7 +394,7 @@ The black helmet is part of Indiana Nights, the alternate inspired by the blue a
 
 **What are the Cowboys wearing on Sunday Night Football?**
 
-The Arctic White Color Rush, on the schedule Dallas published September 2: a white helmet, white jersey with navy shoulders and white pants. The Cowboys are 2-0 in it this season. The Jaguars are confirmed in all black, from the video the team posted on December 26.
+The Arctic White Color Rush, on the schedule Dallas published September 2: a white helmet, white jersey with navy shoulders and white pants. Dallas wore it on Sunday, December 27, a 30-24 loss to the Jaguars, and is 2-1 in it this season. The Jaguars wore all black, the look the team posted on December 26.
 
 **What are the Lions wearing on Monday Night Football?**
 

@@ -3,6 +3,7 @@ title: "Why Did The Cowboys Wear White Helmets Against The Rams? The White Helme
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-20"
+updatedDate: "2026-12-28"
 excerpt: "The Cowboys wore white helmets with their navy jerseys and white pants against the Rams on Sunday, December 20, instead of the silver helmet. It is a pairing Dallas first wore on Christmas Day 2025, and an NFL rule change in 2025 is what makes it legal. Here is what the Cowboys wore, how it differs from their other white helmet uniforms and when the white helmet comes out next."
 gradient: "linear-gradient(135deg, #041E42 0%, #041E42 55%, #869397 130%)"
 coverImage: "/images/posts/cowboys-white-helmet-navy-jersey-rams-week-15-2026/cover-pregame-wide.jpg"
@@ -51,14 +52,14 @@ That changed in the spring of 2025, when owners approved a rule that lets teams 
 Dallas has one white helmet shell and uses it three ways:
 
 - **With the navy jersey and white pants,** the look from Sunday. The helmet has the current star and a white facemask.
-- **Arctic White,** the all-white Color Rush: the same white helmet with a white jersey that has navy shoulders, and white pants. Dallas wore it in Week 2 against Washington and in Week 7 at Philadelphia.
+- **Arctic White,** the all-white Color Rush: the same white helmet with a white jersey that has navy shoulders, and white pants. Dallas wore it in Week 2 against Washington, in Week 7 at Philadelphia and in Week 16 against Jacksonville.
 - **The Thanksgiving Classic,** the 1960s throwback: the white helmet with the older star and a gray facemask, a navy jersey with stars on white shoulders, and white pants. Dallas wore it on Thanksgiving against the Eagles.
 
 The team swaps the decals between looks instead of carrying separate helmets.
 
 ## When The Cowboys Wear White Helmets Next
 
-Next week. The Arctic White Color Rush is scheduled for Week 16 against Jacksonville at AT&T Stadium on Sunday, December 27, at 8:20 p.m. ET on NBC. That will be the white helmet's fifth game of the season.
+It was the next week. Dallas wore the Arctic White Color Rush in Week 16 against Jacksonville at AT&T Stadium on Sunday, December 27, and lost 30-24. That was the white helmet's fifth game of the season. The last two games, against the Giants and at Washington, are in the regular white jersey on the schedule the team published September 2.
 
 Every game and every uniform is on our [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026). The Rams' side of Sunday's game is on the [Rams 2026 uniform schedule](/stories/rams-uniform-schedule-2026), and every game from the week is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
@@ -86,4 +87,4 @@ The silver helmet with the navy star.
 
 **When do the Cowboys wear white helmets again?**
 
-Week 16 against the Jaguars on Sunday, December 27, 2026, in the all-white Arctic White uniform.
+They wore them again in Week 16 against the Jaguars on Sunday, December 27, 2026, in the all-white Arctic White uniform, a 30-24 loss. The last two games are in the regular white jersey on the team's schedule.

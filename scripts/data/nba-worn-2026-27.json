@@ -6541,6 +6541,174 @@
       },
       "confirmed": true,
       "source": "Highlight frames via ESPN (Raptors white Association with red; Magic blue Icon; https://www.espn.com/nba/game/_/gameId/401910191)"
+    },
+    "2026-12-27 ATL@SAS": {
+      "score": {
+        "away": 96,
+        "home": 132
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Hawks red Icon; Spurs white Association; https://www.espn.com/nba/game/_/gameId/401910202)"
+    },
+    "2026-12-27 BKN@NYK": {
+      "score": {
+        "away": 106,
+        "home": 115
+      },
+      "away": {
+        "call": "Classic Edition"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Nets white Classic with red script; Knicks black and royal blue spray Specter with orange-outlined numbers; https://www.espn.com/nba/game/_/gameId/401910198)"
+    },
+    "2026-12-27 CHA@MIA": {
+      "score": {
+        "away": 129,
+        "home": 123
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Hornets teal Icon; Heat black Icon with MIAMI; https://www.espn.com/nba/game/_/gameId/401910197)"
+    },
+    "2026-12-27 IND@DEN": {
+      "score": {
+        "away": 102,
+        "home": 125
+      },
+      "away": {
+        "call": "Classic Edition"
+      },
+      "home": {
+        "call": "Classic Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Pacers royal blue Classic Threads; Nuggets orange Denver Rockets Classic; https://www.espn.com/nba/game/_/gameId/401910203)"
+    },
+    "2026-12-27 MEM@LAL": {
+      "score": {
+        "away": 98,
+        "home": 110
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Grizzlies light blue Statement; Lakers white Association; https://www.espn.com/nba/game/_/gameId/401910206)"
+    },
+    "2026-12-27 MIL@ORL": {
+      "score": {
+        "away": 92,
+        "home": 113
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Bucks green Icon; Magic white pinstripe Association; https://www.espn.com/nba/game/_/gameId/401910199)"
+    },
+    "2026-12-27 MIN@GSW": {
+      "score": {
+        "away": 104,
+        "home": 105
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Timberwolves white Association with WOLVES; Warriors black Statement with GOLDEN; https://www.espn.com/nba/game/_/gameId/401910204)"
+    },
+    "2026-12-27 OKC@HOU": {
+      "score": {
+        "away": 119,
+        "home": 102
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Thunder white Association; Rockets red Icon; https://www.espn.com/nba/game/_/gameId/401910195)"
+    },
+    "2026-12-27 PHI@LAC": {
+      "score": {
+        "away": 119,
+        "home": 117
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (76ers red Statement; Clippers white Association; https://www.espn.com/nba/game/_/gameId/401910205)"
+    },
+    "2026-12-27 POR@DET": {
+      "score": {
+        "away": 97,
+        "home": 104
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Trail Blazers white Association with the diagonal stripe; Pistons dark Statement; https://www.espn.com/nba/game/_/gameId/401910201)"
+    },
+    "2026-12-27 UTA@SAC": {
+      "score": {
+        "away": 122,
+        "home": 117
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Jazz white Association with purple mountain trim; Kings black fading to purple Statement; https://www.espn.com/nba/game/_/gameId/401910200)"
+    },
+    "2026-12-27 WAS@CLE": {
+      "score": {
+        "away": 104,
+        "home": 123
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Wizards navy Statement with red trim; Cavaliers white Association; https://www.espn.com/nba/game/_/gameId/401910196)"
     }
   }
 }

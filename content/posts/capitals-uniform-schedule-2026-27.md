@@ -2,7 +2,7 @@
 title: "Capitals Uniform Schedule 2026-27: Every Sweater and When They Wear It"
 category: "NHL"
 date: "2026-08-26"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-28"
 excerpt: "What the Capitals wore last game and wear next, how many times each sweater has been worn in 2026-27, and the sweater for all 84 games, checked against game photos."
 gradient: "linear-gradient(135deg, #041E42 0%, #C8102E 100%)"
 cardStyle: words
@@ -14,9 +14,9 @@ teams: ["washington-capitals"]
 ---
 
 <!-- nhl-top:start -->
-The Washington Capitals wore the red Screaming Eagle third jersey in their last game, a 6-4 win over the Columbus Blue Jackets at Capital One Arena on Saturday, December 26. Next up is Monday, December 28, at home against the Edmonton Oilers at Capital One Arena, and the Capitals are scheduled to wear the blue Hometown Remix sweater.
+The Washington Capitals wore the red Screaming Eagle third jersey in their last game, a 6-4 win over the Columbus Blue Jackets at Capital One Arena on Saturday, December 26. Next up is tonight, Monday, December 28, at home against the Edmonton Oilers at Capital One Arena, and the Capitals are scheduled to wear the blue Hometown Remix sweater.
 
-<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Capitals Sweater Check, Updated Sunday, December 27, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>15</strong>, the red home sweater <strong>11</strong>, the red Screaming Eagle third jersey <strong>5</strong>, the blue Hometown Remix sweater <strong>3</strong>, the Red on the Road <strong>1</strong> <span style="color: #8892a0;">(35 of 35 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Monday, December 28 vs. the Edmonton Oilers: the blue Hometown Remix sweater, its 4th night this season.</span></div></div>
+<div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Capitals Sweater Check, Updated Monday, December 28, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>15</strong>, the red home sweater <strong>12</strong>, the red Screaming Eagle third jersey <strong>5</strong>, the blue Hometown Remix sweater <strong>3</strong> <span style="color: #8892a0;">(35 of 35 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">Monday, December 28 vs. the Edmonton Oilers: the blue Hometown Remix sweater, its 4th night this season.</span></div></div>
 
 This is the full Washington Capitals uniform schedule for 2026-27: every sweater in the closet, what each one is for, and a game-by-game log of all 84 games with the sweater worn and the final score, updated the morning after every game.
 <!-- nhl-top:end -->
@@ -86,7 +86,7 @@ The home dark, the road white, and the Screaming Eagle third. The league-wide Ho
 
 **What are the Washington Capitals wearing tonight?**
 
-Next game, Monday, December 28, at home against the Edmonton Oilers: scheduled to wear the blue Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Capitals have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, at home against the Edmonton Oilers: scheduled to wear the blue Hometown Remix sweater. Expected calls follow the league default (dark at home, white on the road) unless the Capitals have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Washington Capitals Hometown Remix jersey look like?**
 
@@ -114,4 +114,4 @@ Right here. In their last game, on Saturday, December 26 against the Columbus Bl
 
 ## The Bottom Line
 
-Through 35 games the Capitals have worn 5 different sweaters, 3 of them special. The next special night is Monday, December 28 against the Edmonton Oilers, in the blue Hometown Remix sweater. This page is updated the morning after every game.
+Through 35 games the Capitals have worn 4 different sweaters, 2 of them special. The next special night is Monday, December 28 against the Edmonton Oilers, in the blue Hometown Remix sweater. This page is updated the morning after every game.

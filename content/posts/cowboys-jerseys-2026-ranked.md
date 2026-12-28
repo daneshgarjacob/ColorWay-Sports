@@ -2,7 +2,7 @@
 title: "Every Dallas Cowboys Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-28"
 author: "colorway-sports-staff"
 excerpt: "Cowboys jerseys 2026, ranked and graded: the white home set, the navy road jersey, the all-white Color Rush and the Thanksgiving Classic uniforms, plus every date."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
@@ -62,7 +62,7 @@ The navy shoulder yoke is what makes it work. It gives an all-white uniform a re
 
 It stops at a B+ because of what it gives up. The silver-blue pant is the best thing Dallas has, and the Color Rush drops it for plain white, while the white helmet takes away the silver shell that anchors every other Cowboys look. Everything below the shoulders is one value, and on a bright afternoon the uniform can wash out.
 
-When it is worn in 2026: three games, all confirmed. Week 2 against the Commanders on Sunday, September 20, the home opener; Week 7 at the Eagles on Monday, October 26; and Week 16 against the Jaguars on Sunday, December 27, on Sunday Night Football.
+When it is worn in 2026: three games, all confirmed. Week 2 against the Commanders on Sunday, September 20, the home opener; Week 7 at the Eagles on Monday, October 26; and Week 16 against the Jaguars on Sunday, December 27, on Sunday Night Football. Dallas won the first two and lost the third, 30-24.
 
 ## 2. White Home and Road
 
@@ -129,7 +129,7 @@ We rank the Thanksgiving Classic first with an A. The white helmet, navy jersey,
 
 **What jersey are the Cowboys wearing this week?**
 
-Week 16 is at home against the Jacksonville Jaguars on Sunday Night Football, December 27, at 8:20 p.m. ET, and Dallas is scheduled in the all-white Arctic White Color Rush: white helmet, white jersey and white pants. Week 17 is at home against the Giants on Sunday, January 3, at 1:00 p.m. ET, in the regular white jersey on the schedule the team published September 2. Every week is on our [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026).
+Week 17 is at home against the Giants on Sunday, January 3, at 1:00 p.m. ET, in the regular white jersey on the schedule the team published September 2. In Week 16 at home against the Jacksonville Jaguars, on Sunday Night Football, December 27, Dallas wore the all-white Arctic White Color Rush, the white helmet, white jersey and white pants, and lost 30-24. Every week is on our [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026).
 
 **Do the Cowboys have a new jersey in 2026?**
 
