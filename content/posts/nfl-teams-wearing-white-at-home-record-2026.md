@@ -1,10 +1,10 @@
 ---
-title: "NFL Teams Wearing White At Home Are 7-21-1 In 2026, But They Have Won 4 Of The Last 5"
+title: "NFL Teams Wearing White At Home Are 11-24-1 In 2026, But They Are 8-4 Since Week 11"
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-17"
-updatedDate: "2026-12-03"
-excerpt: "When an NFL team picks white for a home game in 2026, it has 7 wins, 21 losses and 1 tie. It was 3-20-1 through Week 10, then the Texans, Bills, Cowboys and Rams all won at home in white. The Dolphins are still 0-5 at home in white. Every white home game through Week 12, from our own game-by-game uniform log, the two white home games coming in Week 13, and what it does and does not prove."
+updatedDate: "2026-12-27"
+excerpt: "When an NFL team picks white for a home game in 2026, it has 11 wins, 24 losses and 1 tie. It was 3-20-1 through Week 10 and is 8-4 since. The Dolphins finished 0-6 at home in white. Every white home game through Week 16 so far, from our own game-by-game uniform log, and what it does and does not prove."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -24,30 +24,35 @@ teams:
   - washington-commanders
   - buffalo-bills
   - los-angeles-rams
+  - chicago-bears
+  - arizona-cardinals
+  - minnesota-vikings
 ---
 
-**NFL teams that wear white at home this season are 7-21-1. That means 7 wins, 21 losses and 1 tie in 29 games.**
+**NFL teams that wear white at home this season are 11-24-1. That means 11 wins, 24 losses and 1 tie in 36 games.**
 
-We log the uniform every NFL team wears in every game, then match it to the final score. Nobody else keeps this. Through Week 12, 13 teams have chosen white for a home game. Through Week 10 those games were 3-20-1. Then white at home went **4-1 in Weeks 11 and 12**: the Texans, Bills, Cowboys and Rams all won, and only the Dolphins lost. Even so, the same 13 teams still have a better record on the road than they do at home in white.
+We log the uniform every NFL team wears in every game, then match it to the final score. Nobody else keeps this. So far, 16 teams have worn white for a home game. Through Week 10 those games were 3-20-1. Since then white at home is **8-4**. Even so, the same 16 teams still have a better record on the road than they do at home in white.
+
+**Two Week 16 games are still to be played and are not counted here:** the Jaguars at the Cowboys on Sunday night, December 27, and the Giants at the Lions on Monday night, December 28. Dallas has confirmed its Arctic White set for Sunday night, so that game will join this list.
 
 ## Quick Answers
 
-- **What is the record of NFL teams wearing white at home in 2026?** 7-21-1 (7 wins, 21 losses, 1 tie) through Week 12.
-- **How many games is that?** 29 home games in white, by 13 teams.
-- **Which teams wear white at home the most?** The Cowboys (6 games), then the Dolphins (5) and Buccaneers (5). The Texans have done it three times and the Jets twice. The Ravens, Bills, Bengals, Colts, Rams, Saints, Giants and Commanders once each.
-- **Which teams won at home in white?** Seven: the Cowboys over the Commanders in Week 2 (37-20, in the Arctic White Color Rush), the Buccaneers over the Falcons in Week 8 (16-0), the Bengals over the Steelers in Week 10 (38-18), the Texans over the Colts (26-3), the Bills over the Dolphins (26-9) and the Cowboys over the Titans (51-30) in Week 11, and the Rams over the Packers in Week 12 (26-13, in Fearsome White). The Commanders tied the Giants 27-27 in Week 5.
-- **Is the streak over?** It has turned. White at home went 4-1 in Weeks 11 and 12, and three of the four wins came in special white sets: the Texans' Rivalries uniform, the Bills' Cold Front and the Rams' Fearsome White.
-- **How do those teams do in other games?** 22-24 at home in color and 36-35-1 on the road. So they still win more often on the road than at home in white.
-- **What about the rest of the league at home?** The other 19 teams are 62-42 at home.
+- **What is the record of NFL teams wearing white at home in 2026?** 11-24-1 (11 wins, 24 losses, 1 tie), with two Week 16 games still to be played.
+- **How many games is that?** 36 home games in white, by 16 teams.
+- **Which teams wear white at home the most?** The Cowboys, Dolphins and Buccaneers, with 6 games each. The Texans have done it three times. The Jets, Saints and Rams have done it twice. The Ravens, Commanders, Colts, Bengals, Giants, Bills, Bears, Cardinals and Vikings have done it once each.
+- **Which teams won at home in white?** Eight teams, 11 times: the Cowboys over the Commanders in Week 2 (37-20, in the Arctic White Color Rush), the Buccaneers over the Falcons in Week 8 (16-0), the Bengals over the Steelers in Week 10 (38-18), the Texans over the Colts (26-3), the Bills over the Dolphins (26-9) and the Cowboys over the Titans (51-30) in Week 11, the Rams over the Packers in Week 12 (26-13, in Fearsome White), the Bears over the Jaguars (27-9) and the Buccaneers over the Chargers (20-12) in Week 13, the Rams over the Cowboys in Week 15 (30-23) and the Saints over the Cardinals in Week 16 (41-16). The Commanders tied the Giants 27-27 in Week 5.
+- **Is the streak over?** Yes. White at home is 8-4 since Week 11, and six of the eight wins came in special white sets: the Texans' Rivalries uniform, the Bills' Cold Front, the Rams' Fearsome White, the Bears' 1936 Classic throwback, the Buccaneers' creamsicle throwback and the Saints' white alternate.
+- **How do those teams do in other games?** 40-42 at home in color and 59-59-2 on the road. So they still win more often on the road than at home in white.
+- **What about the rest of the league at home?** The other 16 teams are 71-48-1 at home.
 - **Is white at home cursed?** No. The sample is small and several of these teams are losing teams. But the split between home white and road games is hard to ignore.
-- **Which white home games are coming in Week 13?** Two: the Buccaneers' creamsicle throwback against the Chargers (confirmed) and the Bears' 1936 Classic throwback in white against the Jaguars (confirmed: the Bears posted it on December 2, and the Jaguars posted teal for the game on December 3).
-- **Our take (opinion):** a team that loses in white at home should try its color at home before it tries anything else.
+- **Which white home games are left?** The Cowboys have two on their own schedule: Arctic White against the Jaguars on Sunday night in Week 16 and the regular white against the Giants in Week 17. We also project the Bengals in white against the Ravens in Week 17.
+- **Our take (opinion):** save white at home for a special uniform. The everyday white jersey is where most of the losses are.
 
 ## How We Count
 
 Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Every team's full record in every uniform is on our [uniform records page](/uniform-records).
 
-A **white home game** is any game where the team is the designated home team and wears a white jersey. That includes white alternates, white throwbacks and all-white Color Rush sets. International games count for the designated home team, so the Cowboys' Week 3 game against the Ravens in Rio de Janeiro is a Dallas home game. Records run through Week 12, which ended Monday, Nov. 30.
+A **white home game** is any game where the team is the designated home team and wears a white jersey. That includes white alternates, white throwbacks and all-white Color Rush sets. International games count for the designated home team, so the Cowboys' Week 3 game against the Ravens in Rio de Janeiro is a Dallas home game. Records run through Sunday, December 27, with two Week 16 games still to be played: Jaguars at Cowboys and Giants at Lions.
 
 For which teams wear white at home and how often, see our full list: [which NFL teams wear white at home in 2026](/stories/nfl-teams-that-wear-white-at-home-2026).
 
@@ -85,55 +90,69 @@ For which teams wear white at home and how often, see our full list: [which NFL 
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">11</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/cowboys-uniform-schedule-2026">Dallas Cowboys</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Silver helmet, white jersey, silver-green pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Tennessee Titans</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">51-30</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/rams-uniform-schedule-2026">Los Angeles Rams</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Royal helmet, white jersey (Fearsome White), white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Green Bay Packers</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">26-13</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
 <tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/dolphins-uniform-schedule-2026">Miami Dolphins</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey, aqua pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">New York Jets</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">12-23</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">13</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/bears-uniform-schedule-2026">Chicago Bears</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Navy helmet, white jersey (1936 Classic throwback), navy pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Jacksonville Jaguars</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">27-9</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">13</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/buccaneers-uniform-schedule-2026">Tampa Bay Buccaneers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey (creamsicle throwback), white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Los Angeles Chargers</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">20-12</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">14</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/dolphins-uniform-schedule-2026">Miami Dolphins</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey (white throwback), white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Chicago Bears</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">23-29</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">15</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/arizona-cardinals-uniform-schedule-2026">Arizona Cardinals</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey, white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">New York Jets</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">14-35</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">15</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/rams-uniform-schedule-2026">Los Angeles Rams</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Royal helmet, white jersey, white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Dallas Cowboys</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">30-23</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">16</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/vikings-uniform-schedule-2026">Minnesota Vikings</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey (Winter Warrior), white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Washington Commanders</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">10-17</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#b42318;">L</strong></td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">16</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/saints-uniform-schedule-2026">New Orleans Saints</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">White helmet, white jersey (white alternate), white pants</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">Arizona Cardinals</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">41-16</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong style="color:#1a7f37;">W</strong></td></tr>
 </tbody>
 </table></div>
 
-## Finding 1: 7-21-1 Is Still The Worst Home Split We Track
+## Finding 1: 11-24-1 Is Still The Worst Home Split We Track
 
-Seven wins in 29 games is a winning percentage of .259 (counting the tie as half a win). For comparison:
+Eleven wins and a tie in 36 games is a winning percentage of .319 (counting the tie as half a win). For comparison:
 
-- **The other 19 NFL teams at home:** 62-42 (.596).
-- **The same 13 teams at home in color:** 22-24 (.478).
-- **The same 13 teams on the road:** 36-35-1 (.507).
-- **Every NFL road team in a white jersey:** 65-81 (.445).
+- **The other 16 NFL teams at home:** 71-48-1 (.596).
+- **The same 16 teams at home in color:** 40-42 (.488).
+- **The same 16 teams on the road:** 59-59-2 (.500).
+- **Every NFL road team in a white jersey:** 88-106-1 (.454).
 
-That last line matters. White jerseys are not losing everywhere. Road teams in white win a little less than half their games, about what you would expect from road teams. The problem is white at home, and it is a big one. The visiting teams in those 29 games, almost all of them in their color, went 21-7-1.
+That last line matters. White jerseys are not losing everywhere. Road teams in white win a little less than half their games, about what you would expect from road teams. The problem is white at home, and it is a big one. The visiting teams in those 36 games, all of them in color, went 24-11-1.
 
-## Finding 2: White At Home Went 4-1 In Weeks 11 And 12
+## Finding 2: White At Home Is 8-4 Since Week 11
 
-The two weeks after this story first ran were the best stretch for white at home all season:
+White at home was 3-20-1 when this story first ran after Week 10. It has been a different season since:
 
 - **Texans 26, Colts 3** (Week 11, Thursday night): Houston debuted its white-helmet Rivalries uniform.
 - **Bills 26, Dolphins 9** (Week 11): Buffalo in its all-white Cold Front Rivalries set.
 - **Cowboys 51, Titans 30** (Week 11): Dallas's first home win of the season in its regular white jersey, with the silver-green pants.
 - **Rams 26, Packers 13** (Week 12, Wednesday night): the Rams in Fearsome White, its only game of the year.
 - **Jets 23, Dolphins 12** (Week 12): Miami in white with aqua pants, its fifth home loss in white.
+- **Bears 27, Jaguars 9** (Week 13): Chicago in the white 1936 Classic throwback with navy pants.
+- **Buccaneers 20, Chargers 12** (Week 13): Tampa Bay in the creamsicle throwback, a white jersey with white pants.
+- **Bears 29, Dolphins 23** (Week 14): Miami in the white throwback, its sixth home loss in white.
+- **Jets 35, Cardinals 14** (Week 15): Arizona in all white, its only white home game so far.
+- **Rams 30, Cowboys 23** (Week 15): the Rams in the regular white jersey, which put Dallas in navy.
+- **Commanders 17, Vikings 10** (Week 16, Saturday): Minnesota in the all-white Winter Warrior.
+- **Saints 41, Cardinals 16** (Week 16): New Orleans in the white alternate with the white helmet.
 
-Three of the four wins came in special white sets, not a team's everyday white. Three of them also came against the Colts, Dolphins and Titans, who are a combined 5-29 this season. The one team that lost is the one that has lost every time: Miami.
+Six of the eight wins came in special white sets, not a team's everyday white. The other two were the Cowboys over the Titans and the Rams over the Cowboys. Two of the four losses belong to Miami, the team that has lost every time.
 
 ## Finding 3: These Teams Still Win More On The Road
 
 This is the part that is hard to explain with "they are just bad teams." A bad team should be worse on the road than at home, not better.
 
-Look at the three teams that wear white at home the most. Until Thanksgiving week, none of them had worn its color at home. Dallas wore the navy 1960s Classic throwback on Thanksgiving and lost 39-38 to the Eagles. Tampa Bay wore red on Monday night and lost 38-20 to Carolina. Miami still has not worn its color at home.
+Look at the three teams that have worn white at home the most. They have not done better at home in color. Dallas wore the navy 1960s Classic throwback on Thanksgiving and lost 39-38 to the Eagles. Tampa Bay wore red in Week 12 and lost 38-20 to Carolina, then wore all pewter in Week 15 and lost 32-20 to the Saints. Miami wore aqua at home for the first time in Week 16 and lost 22-20 to the Chargers.
 
 <div style="overflow-x:auto;margin:1.5em 0;border:1px solid #e3e7ec;border-radius:12px;"><table style="width:100%;border-collapse:collapse;min-width:520px;margin:0;">
 <thead><tr><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Team</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Home In White</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">On The Road</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Overall</th></tr></thead>
 <tbody>
-<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/dallas-cowboys">Dallas Cowboys</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">2-4</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">3-2</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">5-7</td></tr>
-<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/tampa-bay-buccaneers">Tampa Bay Buccaneers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">1-4</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">2-3</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">3-8</td></tr>
-<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/miami-dolphins">Miami Dolphins</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">0-5</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">1-5</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">1-10</td></tr>
-<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;">All three</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">3-13</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">6-10</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">9-25</td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/dallas-cowboys">Dallas Cowboys</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">2-4</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">3-4</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">5-9</td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/tampa-bay-buccaneers">Tampa Bay Buccaneers</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">2-4</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">4-3</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">6-9</td></tr>
+<tr style="background:#ffffff;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/uniform-records/miami-dolphins">Miami Dolphins</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">0-6</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">1-7</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">1-14</td></tr>
+<tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;">All three</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">4-14</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">8-14</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;font-weight:700;">12-32</td></tr>
 </tbody>
 </table></div>
 
-The Cowboys, Buccaneers and Dolphins are 3-13 at home in white and 0-2 at home in color. They are 6-10 on the road. Dallas has a winning record away from home (3-2) and a losing one in its own building (2-5).
+The Cowboys, Buccaneers and Dolphins are 4-14 at home in white and 0-4 at home in color. They are 8-14 on the road. Tampa Bay has a winning record away from home (4-3) and a losing one in its own building (2-6).
 
-The other ten teams (Texans, Jets, Ravens, Bills, Bengals, Colts, Rams, Saints, Giants and Commanders) have worn white at home one to three times each. They are 4-8-1 in those games and 22-22 at home in their color.
+The other 13 teams (Texans, Jets, Saints, Rams, Ravens, Commanders, Colts, Bengals, Giants, Bills, Bears, Cardinals and Vikings) have worn white at home one to three times each. They are 7-10-1 in those games and 40-38 at home in their color.
 
 ## Finding 4: The Cowboys Finally Won At Home In Their Regular White
 
-Dallas wears white at home more than any team in the league. Through Week 10 its one home win in white came in the Arctic White Color Rush, the all-white set, against Washington in Week 2, and it was 0-4 at home in the regular white jersey. That changed in Week 11. In the regular white, the Cowboys are now 1-4 at home:
+Dallas wears white at home more than any team in the league. Through Week 10 its one home win in white came in the Arctic White Color Rush, the all-white set, against Washington in Week 2, and it was 0-4 at home in the regular white jersey. That changed in Week 11. In the regular white, the Cowboys are 1-4 at home:
 
 - **Week 3** vs. Ravens in Rio de Janeiro, white over silver-green pants: lost 34-31.
 - **Week 5** vs. Buccaneers, white over silver-green: lost 24-16.
@@ -141,23 +160,23 @@ Dallas wears white at home more than any team in the league. Through Week 10 its
 - **Week 10** vs. 49ers, white over silver pants: lost 46-40.
 - **Week 11** vs. Titans, white over silver-green: won 51-30.
 
-All four losses were one-score games. On Thanksgiving, Dallas finally wore a color at home, the navy 1960s Classic throwback, and lost 39-38 to the Eagles. On Monday night, December 7, it is scheduled in white at Seattle; Dallas is 0-2 on the road in the white jersey and 3-0 on the road in everything else. Dallas has also won twice on the road in navy, at Houston in Week 4 and at Indianapolis in Week 9. Both of those hosts chose white, which is how the Cowboys end up in their regular navy jersey. See every Dallas look on the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026) and the [Cowboys uniform records](/uniform-records/dallas-cowboys).
+All four losses were one-score games. On Thanksgiving, Dallas finally wore a color at home, the navy 1960s Classic throwback, and lost 39-38 to the Eagles. On the road, Dallas is 0-3 in the regular white jersey after a 36-10 loss at Seattle in Week 13, and 3-1 in everything else. It won in navy at Houston in Week 4 and at Indianapolis in Week 9, then lost in navy at the Rams in Week 15, 30-23. All three of those hosts chose white, which is how the Cowboys end up in their regular navy jersey. See every Dallas look on the [Cowboys 2026 uniform schedule](/stories/cowboys-uniform-schedule-2026) and the [Cowboys uniform records](/uniform-records/dallas-cowboys).
 
-## Finding 5: The Dolphins Are 0-5 At Home In White
+## Finding 5: The Dolphins Went 0-6 At Home In White
 
-Miami has lost every home game this season, all five in white: Chiefs (24-10), Bengals (31-24), Patriots (24-19), Lions (19-9) and Jets (23-12). The Dolphins are 1-10 overall, so the jersey is not the main problem. But their only win came on the road in aqua, 28-25 at the Jets in Week 7, in a game where the Jets were the team in white at home. Counting road games, Miami is 0-9 in white this season; the full list is in [the NFL uniforms that haven't won in 2026](/stories/nfl-uniforms-undefeated-and-winless-2026). Miami's full plan is on the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
+Miami has lost every home game this season. Six were in white: Chiefs (24-10), Bengals (31-24), Patriots (24-19), Lions (19-9), Jets (23-12) and Bears (29-23, in the white throwback). The seventh was in aqua, 22-20 to the Chargers on December 27. The Dolphins are 1-14 overall, so the jersey is not the main problem. But their only win came on the road in aqua, 28-25 at the Jets in Week 7, in a game where the Jets were the team in white at home. Counting road games, Miami is 0-11 in the regular white jersey and 0-1 in the white throwback. More teams like that are in [the NFL uniforms that haven't won in 2026](/stories/nfl-uniforms-undefeated-and-winless-2026). Miami's last home game is January 3 against Buffalo in the near-black Dark Water set, so its white home games are done. The full plan is on the [Dolphins 2026 uniform schedule](/stories/dolphins-uniform-schedule-2026).
 
-## Finding 6: The Buccaneers Won Once, Then Switched To Red
+## Finding 6: The Buccaneers Lost Four Straight In White, Then Won Two
 
-Tampa Bay lost its first four home games in white: Browns, Vikings, Packers and Steelers, all by a touchdown or less. The streak ended in Week 8, when the Bucs shut out the Falcons 16-0 in white over pewter pants. That is the only shutout in the 29 games. In Week 12 the Bucs wore red at home for the first time this season and lost 38-20 to Carolina on Monday night, so they are 1-5 at home overall. On Sunday they host the Chargers in the creamsicle throwback, a white jersey with white pants, so Week 13 adds at least one more white home game to this list. The Bucs' remaining looks are on the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
+Tampa Bay lost its first four home games in white: Browns, Vikings, Packers and Steelers, all by a touchdown or less. The streak ended in Week 8, when the Bucs shut out the Falcons 16-0 in white over pewter pants. That is the only shutout in the 36 games. In Week 13 they beat the Chargers 20-12 in the creamsicle throwback, a white jersey with white pants. In between, they wore red at home and lost 38-20 to Carolina. In Week 15 they wore all pewter at home and lost 32-20 to the Saints. That makes them 2-4 at home in white and 0-2 at home in color. The Bucs' remaining looks are on the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-2026).
 
 ## Why Do Some NFL Teams Wear White At Home?
 
 In the NFL the home team picks its jersey, and the visitors wear the opposite. Most teams pick color. A few pick white, for a few reasons.
 
 - **Dallas: tradition.** Sports Illustrated's Cowboys site has reported that Tex Schramm, the club's original president and general manager, put Dallas in white at home so Cowboys fans would see visiting teams in their own colors. Mike McCord, the team's longtime equipment director, told Fox Sports in 2017 that it also "started with the heat," especially at Texas Stadium.
-- **Miami: the heat, most likely.** The Dolphins have not given an official reason. The explanation most often given is the South Florida sun: white stays cooler, and it puts the visitors in the dark jersey. Miami's color games in 2026 are bunched in December and January.
-- **Tampa Bay: probably the heat too.** The Bucs have not said why. But they wear white from September into November, the hottest part of the year in Tampa, and switch to red once it cools off.
+- **Miami: the heat, most likely.** The Dolphins have not given an official reason. The explanation most often given is the South Florida sun: white stays cooler, and it puts the visitors in the dark jersey. Miami's two home games in color in 2026 are the last two on the schedule, December 27 and January 3.
+- **Tampa Bay: probably the heat too.** The Bucs have not said why. But they wore white from September to the start of November, the hottest part of the season in Tampa. Since then they have worn red, the creamsicle throwback and all pewter at home.
 - **Everyone else: special looks.** Most of the one-off white home games were throwbacks or theme nights, like the Jets' White Out against Green Bay and the Giants' Vintage White against Washington.
 
 The full history is in our story on [which NFL teams wear white at home](/stories/nfl-teams-that-wear-white-at-home-2026).
@@ -175,32 +194,32 @@ NBA and NHL records run through Monday, Nov. 16. In all three leagues, the home 
 
 Be careful with this number.
 
-- **The sample is small.** 29 games is less than two weeks' worth of NFL games.
-- **Many of these teams are losing.** The Dolphins are 1-10, the Colts 3-9, the Buccaneers and Saints 3-8, the Jets 4-8, the Ravens 4-8, the Cowboys 5-7 and the Texans 5-6. Bad teams lose in any color.
-- **Some are winning.** The Bills (10-1), Bengals (8-3) and Rams (7-4) each wore white at home once and won.
+- **The sample is small.** 36 games is just over two weeks' worth of NFL games.
+- **Many of these teams are losing.** The Dolphins are 1-14, the Colts and Cardinals 4-11, the Saints 5-10, the Cowboys 5-9, the Ravens 5-9-1, and the Texans, Jets and Buccaneers 6-9. Bad teams lose in any color.
+- **Some are winning.** The Bills (13-2), Bears (12-3) and Bengals (10-5) each wore white at home once and won. The Rams (8-7) did it twice and won both.
 - **The schedule matters.** Some of these were tough opponents: the Chiefs, Packers, Lions and 49ers.
 
-What the record does show is the split. The same teams are 36-35-1 on the road and 7-21-1 at home in white. Team quality alone would not explain that. The heat could cut both ways, and so could luck. Our honest read: something is off for these teams in white at home this season, and we do not know yet whether it is the jersey, the schedule or chance.
+What the record does show is the split. The same teams are 59-59-2 on the road and 11-24-1 at home in white. Team quality alone would not explain that. The heat could cut both ways, and so could luck. The 8-4 run since Week 11 has already closed part of the gap, which is what you would expect if luck was a big part of it. Our honest read: we do not know yet whether it is the jersey, the schedule or chance.
 
 ## Our Take
 
 The home team gets to pick. That is a real edge, and these teams are giving it away. White at home made sense for Dallas in the Schramm era, when TV was new and fans wanted to see the other team's colors. It makes less sense now, when every fan can see every team, every week.
 
-We do not think a jersey wins or loses a football game. But if we ran the Cowboys or the Dolphins, 2-9 at home in white would be enough to try the color. Dallas has a navy jersey it is 2-0 in on the road. Miami has an aqua jersey that has its only win. There is no rule that says they cannot wear them at home.
+We do not think a jersey wins or loses a football game, and color has not saved these teams either. Dallas lost its one home game in navy by a point. Miami lost its one home game in aqua by two. But the Cowboys and Dolphins are 2-10 at home in white, and one aqua home game all year is not much of a test. The white that has worked is the special kind: a throwback, a Rivalries set or an alternate that fans get to see once. We would save white at home for those.
 
 ## Frequently Asked Questions
 
 **Do NFL teams win more at home in white or in color?**
 
-In color, by a lot, in 2026. Home teams in white are 7-21-1 (7 wins, 21 losses, 1 tie) through Week 12. Home teams in color are 84-66.
+In color, by a lot, in 2026. Home teams in white are 11-24-1 (11 wins, 24 losses, 1 tie), with two Week 16 games still to be played. Home teams in color are 111-90-1.
 
-**What does 7-21-1 mean?**
+**What does 11-24-1 mean?**
 
-7 wins, 21 losses and 1 tie. It is the combined record of every NFL team that wore a white jersey for a home game in 2026, through Week 12.
+11 wins, 24 losses and 1 tie. It is the combined record of every NFL team that wore a white jersey for a home game in 2026, through the Week 16 games final on December 27.
 
 **Which NFL teams wear white at home?**
 
-In 2026, through Week 12: the Cowboys (6 home games), Dolphins (5), Buccaneers (5), Texans (3), Jets (2), Ravens, Bills, Bengals, Colts, Rams, Saints, Giants and Commanders (1 each). Our full list, including games still to come, is [which NFL teams wear white at home](/stories/nfl-teams-that-wear-white-at-home-2026).
+In 2026, so far: the Cowboys, Dolphins and Buccaneers (6 home games each), Texans (3), Jets, Saints and Rams (2 each), and the Ravens, Commanders, Colts, Bengals, Giants, Bills, Bears, Cardinals and Vikings (1 each). For why teams do it, see [which NFL teams wear white at home](/stories/nfl-teams-that-wear-white-at-home-2026).
 
 **Why do the Cowboys wear white at home?**
 
@@ -208,7 +227,7 @@ It goes back to Tex Schramm, the team's original president and general manager, 
 
 **What is the Cowboys' record at home in white in 2026?**
 
-2-4 through Week 12. One win came in the all-white Arctic White Color Rush against Washington and the other in the regular white, 51-30 over Tennessee in Week 11. In the regular white jersey, Dallas is 1-4 at home.
+2-4 going into the Week 16 game against the Jaguars. One win came in the all-white Arctic White Color Rush against Washington and the other in the regular white, 51-30 over Tennessee in Week 11. In the regular white jersey, Dallas is 1-4 at home.
 
 **Why do the Dolphins wear white at home?**
 
@@ -216,23 +235,23 @@ The team has not given an official reason. The most common explanation is the So
 
 **What is the Dolphins' record at home in white?**
 
-0-5 in 2026. Miami has not won a home game this season. Its only win came at the Jets in aqua.
+0-6 in 2026, counting the white throwback against the Bears. Miami has not won a home game this season. Its only win came at the Jets in aqua.
 
 **Why do the Buccaneers wear white at home?**
 
-The Bucs have not said. They wear white at home early in the season, the hottest stretch in Tampa, and go to red later in the year, so the heat is the likely reason.
+The Bucs have not said. They wore the regular white jersey at home through Week 8, the hottest stretch in Tampa, and other looks after that, so the heat is the likely reason.
 
 **Did any NFL team win at home in white in 2026?**
 
-Six teams did, seven times: the Cowboys (37-20 over Washington in Week 2 and 51-30 over Tennessee in Week 11), the Buccaneers (16-0 over Atlanta, Week 8), the Bengals (38-18 over Pittsburgh, Week 10), the Texans (26-3 over Indianapolis, Week 11), the Bills (26-9 over Miami, Week 11) and the Rams (26-13 over Green Bay, Week 12). The Commanders tied the Giants 27-27 in Week 5.
+Eight teams did, 11 times: the Cowboys over the Commanders in Week 2 (37-20, in the Arctic White Color Rush), the Buccaneers over the Falcons in Week 8 (16-0), the Bengals over the Steelers in Week 10 (38-18), the Texans over the Colts (26-3), the Bills over the Dolphins (26-9) and the Cowboys over the Titans (51-30) in Week 11, the Rams over the Packers in Week 12 (26-13, in Fearsome White), the Bears over the Jaguars (27-9) and the Buccaneers over the Chargers (20-12) in Week 13, the Rams over the Cowboys in Week 15 (30-23) and the Saints over the Cardinals in Week 16 (41-16). The Commanders tied the Giants 27-27 in Week 5.
 
 **Is there a white jersey curse in the NFL?**
 
-No. A jersey does not decide a game. The 7-21-1 record is a small sample, white at home went 4-1 in Weeks 11 and 12, and several of these teams are losing teams in any uniform. But the same teams have done better on the road, which is why the number is worth watching.
+No. A jersey does not decide a game. The 11-24-1 record is a small sample, white at home is 8-4 since Week 11, and several of these teams are losing teams in any uniform. But the same teams have done better on the road, which is why the number is worth watching.
 
 **Do NBA and NHL teams also lose more at home in white?**
 
-A little. NBA home teams win 55 percent of the time in color and 46 percent in white. NHL home teams are 2-5 in white this season.
+A little. NBA home teams win 55 percent of the time in color and 46 percent in white. NHL home teams are 2-5 in white. Those records run through Nov. 16.
 
 **Where can I see every team's record in every uniform?**
 
@@ -242,11 +261,11 @@ On our [uniform records page](/uniform-records). Each team has its own page with
 
 - [Which NFL teams wear white at home in 2026](/stories/nfl-teams-that-wear-white-at-home-2026)
 - [The NFL uniforms that haven't lost, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026)
-- [NFL Week 13 uniforms](/stories/nfl-week-13-uniforms-2026)
+- [NFL Week 16 uniforms](/stories/nfl-week-16-uniforms-2026)
 - [The luckiest and unluckiest jerseys of 2026](/stories/luckiest-and-unluckiest-jerseys-2026)
 - [NFL, NBA and NHL uniform records](/uniform-records)
 - [NFL uniform tracker 2026](/stories/nfl-uniform-tracker-2026)
 - [Why do NHL teams wear dark jerseys at home?](/stories/why-do-nhl-teams-wear-dark-jerseys-at-home)
 - [Why NBA teams don't wear white at home](/stories/why-nba-teams-dont-wear-white-at-home)
 
-*Records from ColorWay Sports' game-by-game uniform logs, with final scores from ESPN. NFL through Week 12 (Nov. 30, 2026); NBA and NHL through Nov. 16, 2026. Cowboys history via Sports Illustrated and Fox Sports. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, NBA, NHL or any team.*
+*Records from ColorWay Sports' game-by-game uniform logs, with final scores from ESPN. NFL through the Week 16 games final on Dec. 27, 2026; NBA and NHL through Nov. 16, 2026. Cowboys history via Sports Illustrated and Fox Sports. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, NBA, NHL or any team.*

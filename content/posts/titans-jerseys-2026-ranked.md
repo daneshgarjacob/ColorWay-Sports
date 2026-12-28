@@ -1,5 +1,5 @@
 ---
-title: "Every Tennessee Titans Jersey Ranked, Worst to Best (2026)"
+title: "Every Tennessee Titans Jersey Ranked, Worst To Best (2026)"
 category: NFL
 date: "2026-09-16"
 updatedDate: "2026-12-27"
@@ -46,7 +46,7 @@ It grades a B-, the same mark we gave it in our [Rivalries uniforms ranking](/st
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Titans/status/2032272494963437636"></a></blockquote>
 </div>
 
-Titans Blue is the new home jersey: a lighter blue with TITANS across the chest in a clean block, white numbers outlined in red, a red and navy sleeve stripe, and three navy stars at the back of the collar for the state's three grand divisions. It goes under the white helmet with a white facemask and a light blue and red stripe, with white or light blue pants. It opened the season against the New York Jets with white pants and blue socks, and it projects to the other six home dates: the Philadelphia Eagles in Week 2, the Houston Texans, Cleveland Browns, Washington Commanders, Indianapolis Colts and Pittsburgh Steelers. It should also travel once, to Dallas in Week 11 on Sunday, November 22, because the Cowboys wear white at home. Only Week 1 is team-confirmed, so the rest is our projection.
+Titans Blue is the new home jersey: a lighter blue with TITANS across the chest in a clean block, white numbers outlined in red, a red and navy sleeve stripe, and three navy stars at the back of the collar for the state's three grand divisions. It goes under the white helmet with a white facemask and a light blue and red stripe, with white or light blue pants. It opened the season against the New York Jets with white pants and blue socks. Tennessee then wore it with white pants at home against the Philadelphia Eagles, Houston Texans, Cleveland Browns, Washington Commanders and Indianapolis Colts. It traveled once, to Dallas in Week 11 on Sunday, November 22, because the Cowboys wore white at home. That day it went with light blue pants in a 51-30 loss. The Titans are 2-5 in it, with wins over Washington (27-20) and Indianapolis (20-14). One home game is left, the Pittsburgh Steelers in Week 17, and Titans Blue is our projection for it.
 
 The color is the whole argument. The old navy went nearly black under stadium lights, and this blue holds its identity in the same conditions. It points back to the Oilers without dressing up as them, and almost nobody else in the league wears blue at that value. White pants are the way to wear it, because they break the blue up and make the jersey the loudest thing on the field. The light blue pants give you a monochrome version we would use sparingly.
 
@@ -63,9 +63,9 @@ It grades an A-, our grade on the rebrand. The one reason it sits second is the 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Titans/status/2088391668386980052"></a></blockquote>
 </div>
 
-The white road jersey has TENNESSEE across the chest in light blue and light blue numbers outlined in red, worn under the same white helmet with light blue or white pants. It projects to eight of the nine road games: at the Giants, Ravens, Colts, Bengals, Jaguars, Lions, Raiders and Texans. The Titans have not announced road jerseys game by game, so these follow the standard convention.
+The white road jersey has TENNESSEE across the chest in light blue and light blue numbers outlined in red, worn under the same white helmet with light blue or white pants. Tennessee has worn it in seven of its eight road games so far. It had light blue pants at the Ravens, Colts, Bengals, Jaguars and Raiders, and white pants at the Giants and Lions. The Titans are 1-6 in it, and the win was 26-20 at Indianapolis in Week 6. The last road game is at Houston in Week 18, where white is our projection.
 
-Putting the state name on the road jersey instead of the team name is a small idea done well, and the light blue numbers give it a warmth most white road sets never get near. With the light blue pants it is the best combination Tennessee owns, which was our favorite look at the March reveal and still is. The date to circle is Week 14 at Detroit, where light blue against Honolulu blue should be one of the prettier road pictures of the year.
+Putting the state name on the road jersey instead of the team name is a small idea done well, and the light blue numbers give it a warmth most white road sets never get near. With the light blue pants it is the best combination Tennessee owns, which was our favorite look at the March reveal and still is. The date we had circled was Week 14 at Detroit, for light blue pants against Honolulu blue. Tennessee wore white pants that day instead, with the white helmet and white jersey, and lost 31-24. The Lions wore Honolulu blue jerseys and pants. The light blue pants came back at Las Vegas in Week 16, a 16-10 loss.
 
 It grades an A-, level with Titans Blue, and it takes the top spot because it is the one Titans jersey with a real idea on its chest.
 
@@ -105,7 +105,7 @@ Yes, all of them. The Titans Blue and white sets are from the March rebrand, and
 
 **When do the Titans wear the Music City uniform in 2026?**
 
-Once, at home against the Jacksonville Jaguars on Sunday, November 15. It is worn with the Titans Blue helmet and stays in the rotation for three seasons.
+Once, at home against the Jacksonville Jaguars on Sunday, November 15, a 40-23 loss. It was worn with the Titans Blue helmet and stays in the rotation for three seasons.
 
 **Will the Titans wear an Oilers throwback in 2026?**
 
