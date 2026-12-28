@@ -2,7 +2,7 @@
 title: "Every Jacksonville Jaguars Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-28"
 excerpt: "Jacksonville Jaguars jerseys 2026, ranked: teal, white and the new Bold City Rivalries uniform, graded with the helmet, pants and every date each is worn."
 gradient: "linear-gradient(135deg, #006778 0%, #00404d 55%, #101820 130%)"
 author: "colorway-sports-staff"
@@ -14,7 +14,7 @@ league: nfl
 teams: ["jacksonville-jaguars"]
 ---
 
-The Jaguars have three jerseys on the 2026 schedule: teal at home, white on the road, and the new Bold City Rivalries uniform for one November game. The black alternate and the Prowler throwback are still in the closet, but neither has a 2026 date. Jacksonville owns the one color in the NFL nobody else has, and how much of it each jersey shows decides this entire ranking. We put the Jaguars thirty-first in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at a C, and that grade is mostly about how rarely the uniform leans on the teal.
+We rank three Jaguars jerseys here: teal at home, white on the road, and the new Bold City Rivalries uniform, worn for one November game. The Prowler throwback and the black alternate came out in 2026 too, the Prowler in Weeks 3 and 14 and the black once, in a 30-24 win at Dallas in Week 16. They are not in this ranking. Jacksonville owns the one color in the NFL nobody else has, and how much of it each jersey shows decides this entire ranking. We put the Jaguars thirty-first in our [best NFL uniforms of 2026](/stories/best-nfl-uniforms-2026-ranked) at a C, and that grade is mostly about how rarely the uniform leans on the teal.
 
 Here are all three Jacksonville Jaguars jerseys for 2026, ranked worst to first and graded, with the helmet and pants each one wears. For the week-by-week jersey schedule 2026, the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) has every game.
 
@@ -29,7 +29,7 @@ Here are all three Jacksonville Jaguars jerseys for 2026, ranked worst to first 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2088278784810033642"></a></blockquote>
 </div>
 
-White is the road jersey, worn under the black helmet. It projects to seven of the nine road games: at the Broncos in Week 2, the Bengals, Ravens, Titans, Giants and Texans, and the Week 18 finale at Indianapolis. The exceptions: the team confirmed teal, with the black helmet and teal pants, for Week 13 at Chicago on December 6, with the Bears in their white 1936 Classic throwback, and Week 16 at Dallas on Sunday, December 27, is open, because the Cowboys wear white at home.
+White is the road jersey, worn under the black helmet. It projects to seven of the nine road games: at the Broncos in Week 2, the Bengals, Ravens, Titans, Giants and Texans, and the Week 18 finale at Indianapolis. The exceptions: the team confirmed teal, with the black helmet and teal pants, for Week 13 at Chicago on December 6, with the Bears in their white 1936 Classic throwback, and Week 16 at Dallas on Sunday, December 27, was the black alternate with black pants, because the Cowboys were in white at home.
 
 The problem is what the white jersey does with the franchise's best asset. Black carries most of the design, and teal shows up only in small doses, so the jersey reads as black and white with a few shades of teal thrown in. The jaguar logo on the side of the jersey has not worked for years either. Put this set on a broadcast next to a team in color and it could belong to almost anyone.
 
@@ -63,7 +63,7 @@ It grades a C+, the same mark we gave it in our [Rivalries uniforms ranking](/st
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Jaguars/status/2093032638571274695"></a></blockquote>
 </div>
 
-Teal is the home jersey and the one Jacksonville actually wears. It opened the season against the Cleveland Browns under the black helmet with white pants, and the Jaguars won 34-10. It projects to the six other home dates not claimed by Bold City: the New England Patriots in Week 3, back-to-back London games against the Philadelphia Eagles on Sunday, October 11 and the Houston Texans on Sunday, October 18 (Jacksonville is the designated home team for both), the Tennessee Titans in Week 12, the Pittsburgh Steelers on Monday Night Football in Week 14, and the Washington Commanders in Week 17. It could also travel to Dallas in Week 16. Only Week 1 is confirmed by what was worn, so the rest is our projection.
+Teal is the home jersey and the one Jacksonville actually wears. It opened the season against the Cleveland Browns under the black helmet with white pants, and the Jaguars won 34-10. It projects to the six other home dates not claimed by Bold City: the New England Patriots in Week 3, back-to-back London games against the Philadelphia Eagles on Sunday, October 11 and the Houston Texans on Sunday, October 18 (Jacksonville is the designated home team for both), the Tennessee Titans in Week 12, the Pittsburgh Steelers on Monday Night Football in Week 14, and the Washington Commanders in Week 17. It did not travel to Dallas in Week 16, where the Jaguars wore black. Only Week 1 is confirmed by what was worn, so the rest is our projection.
 
 Teal is the only part of the Jaguars' identity nobody else in the NFL has, and the years Jacksonville leaned on black instead were the years the brand looked most anonymous. Gold trim gives it a second note, and the black shell keeps it from reading as one pastel block. White pants are the version to wear. Teal over teal is the monochrome option the team used last season, and it works better in small doses.
 
@@ -74,7 +74,7 @@ It grades a B-, the top of a thin closet. It is the right jersey, and it still d
 <div style="margin: 1.5em 0; padding: 1.5em 1.8em; background: #eef2f7; border: 1px solid #d6e0ec; border-radius: 14px;">
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Teal</strong> · B- · seven home games, including two in London</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Bold City Rivalries</strong> · C+ · Week 8 vs. Colts</p>
-  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>3. White</strong> · C · eight road games, with Week 16 at Dallas open</p>
+  <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>3. White</strong> · C · seven road games</p>
 </div>
 
 For the week-by-week plan, the [Jacksonville Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) marks which games the team has confirmed, and the [Jaguars uniform calendar](/nfl-tracker/jaguars) lays all 18 weeks out at a glance. Once a game is played, our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) logs what Jacksonville actually wore and grades the matchup.
@@ -89,7 +89,7 @@ This franchise has the rarest asset in the league and a closet that keeps hiding
 
 **What jerseys do the Jaguars have in 2026?**
 
-Three on the 2026 schedule: teal at home, white on the road, and the new Bold City Rivalries uniform. The black alternate and the Prowler throwback exist, but neither has an announced 2026 date.
+Five have been worn in 2026: teal at home, white on the road, the new Bold City Rivalries uniform in Week 8, the Prowler throwback in Weeks 3 and 14, and the black alternate at Dallas in Week 16.
 
 **What is the best Jaguars jersey?**
 
@@ -97,7 +97,7 @@ We rank teal first with a B-. It is the one color in the NFL that belongs to Jac
 
 **What jersey are the Jaguars wearing this week?**
 
-Week 16 is at the Dallas Cowboys on Sunday Night Football, December 27, at 8:20 p.m. ET, and Jacksonville has confirmed all black: black helmet, black jersey and black pants. Week 17 is at home against the Commanders on Saturday, January 2, at 4:30 p.m. ET, and the Jaguars are projected in teal. Every week is on our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026).
+Week 17 is at home against the Commanders on Saturday, January 2, at 4:30 p.m. ET, and the Jaguars are projected in teal. In Week 16 at the Dallas Cowboys, on Sunday, December 27, Jacksonville wore all black, the black helmet, black jersey and black pants, and won 30-24. Every week is on our [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026).
 
 **Do the Jaguars have a new jersey in 2026?**
 
@@ -109,4 +109,4 @@ Once, at home against the Indianapolis Colts on Sunday, November 1. It stays in 
 
 **Will the Jaguars wear the Prowler throwback in 2026?**
 
-Not announced. Jacksonville wore the Prowler throwback four times in 2025, but no 2026 game has it, including the two London home games where it would have made the most sense. If the team adds a date, we will add it to this ranking.
+Yes, twice. Jacksonville wore it in Week 3 against New England, a 35-6 win, and in Week 14 against Pittsburgh on Monday Night Football, a 27-9 win.

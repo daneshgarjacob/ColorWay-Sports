@@ -3,8 +3,8 @@ title: "Why Are The Nuggets Wearing Orange Against The Pacers?"
 author: "colorway-sports-staff"
 category: "NBA"
 date: "2026-12-26"
-updatedDate: "2026-12-26"
-excerpt: "Why are the Nuggets wearing orange? It is a throwback to the Denver Rockets, the team's name in its ABA days. Sunday against the Pacers is the first time Denver wears it, and Indiana is scheduled in its own ABA throwback."
+updatedDate: "2026-12-28"
+excerpt: "Why are the Nuggets wearing orange? It is a throwback to the Denver Rockets, the team's name in its ABA days. Denver wore it for the first time on Sunday, December 27 and beat the Pacers 125-102. Indiana wore its own blue ABA throwback."
 gradient: "linear-gradient(135deg, #E8591A 0%, #1a1a1a 70%, #ffffff 150%)"
 coverImage: "/images/posts/why-are-the-nuggets-wearing-orange-denver-rockets-pacers/cover.jpg"
 coverImagePosition: "center 45%"
@@ -21,6 +21,8 @@ teams: ["denver-nuggets", "indiana-pacers"]
 ---
 
 **The Nuggets are wearing orange because it was their color when they were the Denver Rockets, and this season marks 50 years since the ABA and NBA merged.** Sunday, December 27 is the first game in the new jersey. Denver hosts Indiana at Ball Arena at 8:00 p.m. ET, according to [ESPN](https://www.espn.com/nba/game/_/gameId/401910203), and the NBA's uniform site, [LockerVision](https://lockervision.nba.com/), lists both teams in their Classic Edition jerseys.
+
+**Update, December 28:** the Nuggets wore the orange jersey and orange shorts on Sunday and beat the Pacers **125-102**. Indiana wore its blue ABA throwback, so it was orange against blue. Both are confirmed from ESPN's game footage. Denver is 1-0 in orange.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nuggets/status/2109680726677520839"></a></blockquote>
@@ -78,7 +80,7 @@ Denver is 17-12. Here is the record by jersey, from our own log:
 | White | 7-6 |
 | Navy | 7-2 |
 | Royal blue | 3-4 |
-| Orange | First game Sunday |
+| Orange | 1-0 |
 
 The Nuggets already beat the Pacers once, 114-102 in Mexico City on November 7. They wore royal blue that night.
 
@@ -96,7 +98,7 @@ Orange was the color of the Denver Rockets, the team's name in the ABA. The jers
 
 **Is this the first time the Nuggets have worn this jersey?**
 
-Yes. The December 27 game against the Pacers is its first game.
+Yes. The December 27 game against the Pacers was its first game, a 125-102 win.
 
 **Why did the Denver Rockets change their name?**
 
@@ -104,7 +106,7 @@ The NBA already had the Houston Rockets. Denver became the Nuggets in 1974, two 
 
 **What are the Pacers wearing against the Nuggets?**
 
-They are scheduled in their blue ABA throwback, with INDIANA arched across the chest and yellow numbers.
+They wore their blue ABA throwback, with yellow numbers and a yellow stripe over one shoulder.
 
 **Are the Nuggets playing on a different court?**
 

@@ -2509,12 +2509,12 @@
    "worn": {
     "date": "2026-12-27",
     "matchup": "vs. Indiana Pacers, 8:00 p.m. ET, Ball Arena",
-    "status": "Scheduled",
-    "note": "On the NBA's game-by-game uniform schedule for tonight. The Pacers are listed in their blue ABA throwback."
+    "status": "Confirmed",
+    "note": "Worn as scheduled, confirmed from ESPN's game footage: the orange jersey with DENVER arched in black, black numbers and orange shorts, for the first time. The Pacers wore their blue ABA throwback. Final: Nuggets 125, Pacers 102."
    },
-   "why": "Denver trades navy and gold for Rockets orange for the first time tonight, against another ABA team in its own throwback. We gave it a B.",
+   "why": "Denver traded navy and gold for Rockets orange for the first time, against another ABA team in its own throwback. We gave it a B.",
    "whyPlaceholder": true,
-   "story": "The Nuggets wear orange for the first time tonight, at home against the Pacers. It is a throwback to the Denver Rockets, the team's name from 1967 until 1974, and it marks 50 years since the ABA and NBA merged. The jersey is orange with DENVER arched across the chest in black with a white outline, numbers to match and black and white trim, and the shorts are orange. There is no navy or gold on it. Indiana is scheduled in its blue ABA throwback, so it is orange against blue between two teams that came out of the same league. Denver has nine games in orange this season. We graded the jersey a B when it came out because it looks nothing like the rest of what Denver wears.",
+   "story": "The Nuggets wore orange for the first time on Sunday night and beat the Pacers 125-102 at home. It is a throwback to the Denver Rockets, the team's name from 1967 until 1974, and it marks 50 years since the ABA and NBA merged. The jersey is orange with DENVER arched across the chest in black with a white outline, numbers to match and black and white trim, and the shorts are orange. There is no navy or gold on it. Indiana wore its blue ABA throwback, so it was orange against blue between two teams that came out of the same league. Denver has nine games in orange this season. We graded the jersey a B when it came out because it looks nothing like the rest of what Denver wears.",
    "scheduleSlug": "nuggets-uniform-schedule-2026-27",
    "scheduleLabel": "Nuggets 2026-27 uniform schedule",
    "related": [
@@ -2528,7 +2528,50 @@
     }
    ],
    "shopQuery": "Denver Nuggets Classic Edition jersey",
-   "_editorNote": "Added by the Sun 12/27 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade in nuggets-uniform-schedule-2026-27 and the Nuggets orange story. Image is that story's cover (the team's graphic). Tweet URL is the Oct. 12 reveal post already embedded in the story; not re-opened this run. Facts are from our Nuggets orange story. Why-line is a placeholder. Needs tonight's final and a game-photo check, then move to past tense."
+   "_editorNote": "Added by the Sun 12/27 scheduled morning run; NOT yet seen by Jake. Grade B is the existing grade in nuggets-uniform-schedule-2026-27 and the Nuggets orange story. Image is that story's cover (the team's graphic). Tweet URL is the Oct. 12 reveal post already embedded in the story; not re-opened this run. Facts are from our Nuggets orange story. Why-line is a placeholder. 12/28 morning run: final and both jerseys confirmed from ESPN frames, moved to past tense."
+  },
+  "2026-12-28": {
+    "team": "Washington Capitals",
+    "teamShort": "Capitals",
+    "league": "NHL",
+    "season": "2026-27",
+    "edition": "Hometown Remix",
+    "jerseyName": "Blue Hometown Remix (Blue With White Marble Shoulders, Bronze Trim And The Capitol Dome Crest)",
+    "image": "/images/posts/why-are-the-capitals-wearing-blue-hometown-remix-oilers/cover.jpg",
+    "imageAlt": "A Capitals player, No. 43, in the blue Hometown Remix sweater: the Capitol Dome crest with crossed sticks and stars over the word CAPITALS, white marble shoulders, bronze and white sleeve stripes and dark pants with stars down the side, in the team's studio photo",
+    "imagePosition": "35% 30%",
+    "credit": {
+     "text": "Washington Capitals",
+     "url": "https://www.nhl.com/capitals/news/washington-capitals-nhl-and-fanatics-unveil-hometown-remix-uniform-apparel-and-headwear-collection-inspired-by-the-fans-fabric-and-culture-of-washington-d-c",
+     "license": "via the team"
+    },
+    "tweet": {
+     "url": "https://x.com/Capitals/status/2117285869866328262",
+     "label": "The details of the Hometown Remix sweater, from the Capitals, November 2"
+    },
+    "worn": {
+     "date": "2026-12-28",
+     "matchup": "vs. Edmonton Oilers, 7:00 p.m. ET, Capital One Arena",
+     "status": "Scheduled",
+     "note": "One of the 11 dates the Capitals listed for the blue Hometown Remix sweater when they revealed it on November 2."
+    },
+    "why": "No. 2 of 32 in our Hometown Remix ranking, and Washington has not lost in it. The Capitol Dome is the crest for the first time since 2007.",
+    "whyPlaceholder": true,
+    "story": "The Capitals are scheduled to wear their blue Hometown Remix sweater at home against the Oilers tonight. It looks back to the years when Washington wore blue, black and bronze. The sweater is blue with white marble shoulders for the city's monuments, bronze trim, the Screaming Eagle on both shoulders and the Capitol Dome on the chest, the first time the dome has been the crest since 2007, the team says. The numbers are white edged in bronze, and THE DMV is written inside the hem between cherry blossoms. Washington is 3-0 in it this season, all at home: 4-3 over the Panthers on November 7, 7-3 over the Flyers on November 25 and 3-0 over the Canucks on December 1. Tonight is the fourth of 11 dates. We ranked it No. 2 of the 32 Hometown Remix sweaters, behind only the Penguins.",
+    "scheduleSlug": "capitals-uniform-schedule-2026-27",
+    "scheduleLabel": "Capitals 2026-27 uniform schedule",
+    "related": [
+     {
+      "slug": "why-are-the-capitals-wearing-blue-hometown-remix-oilers",
+      "label": "Why are the Capitals wearing blue?"
+     },
+     {
+      "slug": "nhl-hometown-remix-jerseys-ranked",
+      "label": "Every Hometown Remix jersey, ranked"
+     }
+    ],
+    "shopQuery": "Washington Capitals Hometown Remix jersey",
+    "_editorNote": "Added by the Mon 12/28 scheduled morning run (ran late, about 6:30 p.m. ET); NOT yet seen by Jake. No colorwayGrade on purpose: no letter grade for this sweater exists in our stories (only the No. 2 ranking), so Jake needs to give one. Picked because the homepage lead is the Lions black story, so no team overlap. Facts, record and tweet URL are from our story why-are-the-capitals-wearing-blue-hometown-remix-oilers; the tweet was not re-opened this run. Image is that story's cover (team studio photo). Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
   }
  }
 }

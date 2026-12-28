@@ -3,8 +3,8 @@ title: "Why Are The Blue Jackets Wearing Gray?"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-26"
-updatedDate: "2026-12-26"
-excerpt: "Why are the Blue Jackets wearing gray against the Oilers? It is their Hometown Remix jersey, and the team says the silver stands for strength and its cannon. Sunday is the last date on the list the team has posted now."
+updatedDate: "2026-12-28"
+excerpt: "Why are the Blue Jackets wearing gray against the Oilers? It is their Hometown Remix jersey, and the team says the silver stands for strength and its cannon. Columbus wore it on Sunday, December 27 and lost to Edmonton 4-3 in overtime. That was the last date on the list the team has posted now."
 gradient: "linear-gradient(135deg, #8A9099 0%, #002654 65%, #2f7de1 135%)"
 coverImage: "/images/posts/why-are-the-blue-jackets-wearing-gray-hometown-remix-oilers/cover.jpg"
 coverImagePosition: "30% 40%"
@@ -21,6 +21,8 @@ teams: ["columbus-blue-jackets", "edmonton-oilers"]
 ---
 
 **The Blue Jackets are wearing gray because it is their Hometown Remix jersey, a special edition for this season, and the team picked the color to match its cannon.** Sunday, December 27 against the Edmonton Oilers is on [the team's list of dates](https://www.nhl.com/bluejackets/news/cbj-hometown-remix) for it. The game is at 6:00 p.m. ET at Nationwide Arena, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401893006).
+
+**Update, December 28:** the Blue Jackets wore the gray Hometown Remix on Sunday and lost to the Oilers **4-3 in overtime**. Edmonton wore white. Both are confirmed from ESPN's game footage. Columbus is now 5-4-2 in gray; the sections below were written before the game.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BlueJacketsNHL/status/2117279050406248936"></a></blockquote>
@@ -95,7 +97,7 @@ A cannon, like the one fired at home games when Columbus scores.
 
 **What is the Blue Jackets' record in gray?**
 
-5-4-1 going into Sunday's game against Edmonton.
+5-4-2 after Sunday's 4-3 overtime loss to Edmonton.
 
 **When is the last gray jersey game?**
 

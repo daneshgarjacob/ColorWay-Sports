@@ -2,8 +2,8 @@
 title: "Raptors Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-27"
-excerpt: "What are the Raptors wearing tonight? Their 2026-27 jersey schedule, updated December 27: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-28"
+excerpt: "What are the Raptors wearing tonight? Their 2026-27 jersey schedule, updated December 28: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["toronto-raptors"]
 ---
 
 <!-- nba-now:start -->
-**Updated Sunday, December 27.** The Raptors wore the white Association Edition jersey in their last game, a 94-84 loss at the Magic on Saturday, December 26. Next is Monday, December 28 at home against the Pelicans, in the white Association Edition jersey, with the Pelicans in the navy Icon Edition jersey. This page has every jersey in the Raptors closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Monday, December 28.** The Raptors wore the white Association Edition jersey in their last game, a 94-84 loss at the Magic on Saturday, December 26. Next is Monday, December 28 at home against the Pelicans, in the white Association Edition jersey, with the Pelicans in the navy Icon Edition jersey. This page has every jersey in the Raptors closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

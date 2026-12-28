@@ -3,8 +3,8 @@ title: "Why Are The Canadiens Wearing White At Home?"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-26"
-updatedDate: "2026-12-26"
-excerpt: "Why are the Canadiens wearing white at home against the Stars? It is their Hometown Remix jersey, a special edition built on the flag and the old stone buildings of Montreal. The Canadiens have not won at home in it yet."
+updatedDate: "2026-12-28"
+excerpt: "Why are the Canadiens wearing white at home against the Stars? It is their Hometown Remix jersey, a special edition built on the flag and the old stone buildings of Montreal. They beat Dallas 3-2 in overtime on Sunday, their first home win in it."
 gradient: "linear-gradient(135deg, #AF1E2D 0%, #7d0f1c 60%, #192168 130%)"
 coverImage: "/images/posts/why-are-the-canadiens-wearing-white-at-home-hometown-remix-stars/cover.jpg"
 coverImagePosition: "center 40%"
@@ -21,6 +21,8 @@ teams: ["montreal-canadiens", "dallas-stars"]
 ---
 
 **The Canadiens are wearing white at home because it is their Hometown Remix jersey, the special edition every NHL team got this season, and Montreal's happens to be white.** Sunday, December 27 against the Dallas Stars is one of 10 dates [the team listed](https://www.nhl.com/canadiens/news/canadiens-nhl-and-fanatics-unveil-hometown-remix-uniform-apparel-and-headwear-collection-inspired-by-the-fans-fabric-and-culture-of-montreal) when it unveiled the jersey in November. The game is at 7:00 p.m. ET at the Bell Centre, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401893008).
+
+**Update, December 28:** the Canadiens wore the white Hometown Remix on Sunday and beat the Stars **3-2 in overtime**, their first home win in it. Dallas wore its green home sweater with black helmets, so the visitor was in a dark color again. Both are confirmed from ESPN's game footage. Montreal is now 1-3-1 at home in the white sweater and 3-3-1 overall; the sections below were written before the game.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/CanadiensMTL/status/2117271956659585316"></a></blockquote>
@@ -64,7 +66,7 @@ The table tells the story. The Canadiens are **0-3-1 at home** in it. On the roa
 
 It is an odd split, and it is probably just that. A jersey does not lose games. But it is a strange thing for a team that is 19-12-8 to be winless in one uniform in its own building.
 
-After Sunday there are three dates left: January 6 against the Bruins, January 23 against the Flames and March 28 against the Red Wings. All three are at home.
+After Sunday's game there are three dates left: January 6 against the Bruins, January 23 against the Flames and March 28 against the Red Wings. All three are at home.
 
 ## Why Did The Canadiens Make A White One?
 
@@ -90,7 +92,7 @@ A white pine, a fleur-de-lys, a rose, a thistle and a clover. They come from the
 
 **What is the Canadiens' record in the Hometown Remix jersey?**
 
-2-3-1 going into Sunday. They are 0-3-1 at home and 2-0 on the road.
+3-3-1 after Sunday's 3-2 overtime win over Dallas. They are 1-3-1 at home and 2-0 on the road.
 
 **When do the Canadiens wear it again?**
 
