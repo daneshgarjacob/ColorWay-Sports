@@ -3,7 +3,7 @@ title: "Why Do The Dolphins Wear White At Home? The Miami Heat Explained (And Ho
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-30"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-28"
 excerpt: "Why do the Miami Dolphins wear white at home? The South Florida sun, a shaded home sideline and a dark jersey for the visitors. Miami wore white in its first six home games of 2026, then aqua against the Chargers in Week 16, a 22-20 loss."
 gradient: "linear-gradient(135deg, #008E97 0%, #00474d 60%, #0b1630 120%)"
 cardStyle: words
@@ -123,7 +123,7 @@ Six of eight: the Chiefs, Bengals, Patriots, Lions and Jets in the standard whit
 
 **What teams wear white at home in the NFL?**
 
-Sixteen teams have worn white for at least one home game so far in 2026. The Cowboys, Dolphins and Buccaneers have six each, and Dallas has eight on its full schedule. The Texans have three. The Jets, Saints and Rams have two each, and nine more teams have one, mostly special alternates. The other sixteen teams have not worn white at home this season.
+Sixteen teams have worn white for at least one home game so far in 2026. The Cowboys have seven, with an eighth scheduled for January 3, and the Dolphins and Buccaneers have six each. The Texans have three. The Jets, Saints and Rams have two each, and nine more teams have one, mostly special alternates. The other sixteen teams have not worn white at home this season.
 
 **Why do the Cowboys wear white at home?**
 

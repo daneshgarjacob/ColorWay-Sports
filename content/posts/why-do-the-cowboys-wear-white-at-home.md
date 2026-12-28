@@ -3,7 +3,7 @@ title: "Why Do The Cowboys Wear White At Home? Tex Schramm, The Texas Heat And T
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-10"
-updatedDate: "2026-11-10"
+updatedDate: "2026-12-28"
 excerpt: "Why do the Dallas Cowboys wear white at home? Tex Schramm wanted fans to see the visitors' colors, the Texas heat helped, and a Super Bowl V loss started the blue jersey jinx. Dallas wears white for eight of nine home games in 2026, including the 49ers on Sunday."
 gradient: "linear-gradient(135deg, #041E42 0%, #16305e 55%, #869397 130%)"
 coverImage: "/images/posts/why-do-the-cowboys-wear-white-at-home/cover.jpg"
@@ -106,7 +106,7 @@ That is eight of nine home games in white or all white. The only home game in co
 
 ## Which Other NFL Teams Wear White At Home?
 
-Dallas does it more than anyone. In 2026 the Cowboys wear white at home eight times, the Miami Dolphins six and the Tampa Bay Buccaneers five, all teams that play early-season games in the heat. We counted all 32 teams in [which NFL teams wear white at home](/stories/nfl-teams-that-wear-white-at-home-2026), and we explained Miami's version in [why the Dolphins wear white at home](/stories/why-do-the-dolphins-wear-white-at-home).
+Dallas does it more than anyone. In 2026 the Cowboys wear white at home eight times, and the Miami Dolphins and Tampa Bay Buccaneers six times each, all teams that play early-season games in the heat. We counted all 32 teams in [which NFL teams wear white at home](/stories/nfl-teams-that-wear-white-at-home-2026), and we explained Miami's version in [why the Dolphins wear white at home](/stories/why-do-the-dolphins-wear-white-at-home).
 
 ## Our Take
 
@@ -152,7 +152,7 @@ With the white home jersey, Dallas usually wears its metallic silver-blue pants.
 
 **What other NFL teams wear white at home?**
 
-In 2026, 15 teams wear white for at least one home game. The Cowboys lead with eight, then the Dolphins with six and the Buccaneers with five.
+In 2026, 16 teams wear white for at least one home game. The Cowboys lead with eight, then the Dolphins and Buccaneers with six each.
 
 ## More Cowboys Uniform Coverage
 
