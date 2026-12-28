@@ -14,7 +14,7 @@ teams: ["ottawa-senators"]
 ---
 
 <!-- nhl-top:start -->
-The Ottawa Senators wore the white road sweater in their last game, a 5-2 win over the Chicago Blackhawks at PSD Bank Dome on Sunday, December 20. Next up is tonight, Sunday, December 27, on the road against the New York Islanders at UBS Arena, and the Senators are expected in the white road sweater. The Islanders wear their white Hometown Remix Fisherman sweater that night, so the Senators are likely to wear a dark sweater instead; we confirm it from game photos.
+The Ottawa Senators wore the white road sweater in their last game, a 5-2 win over the Chicago Blackhawks at PSD Bank Dome on Sunday, December 20. Next up is tonight, Sunday, December 27, on the road against the New York Islanders at UBS Arena, and the Senators are in the black home sweater with black helmets. The team posted its warmup video from UBS Arena in black, because the Islanders are wearing their white Hometown Remix Fisherman sweater.
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 8px 18px 14px;"><p style="margin: 10px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #2f6bed;">Senators Sweater Check, Updated Sunday, December 27, 2026</p><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Season So Far</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">the white road sweater <strong>17</strong>, the black home sweater <strong>14</strong>, the red third jersey <strong>4</strong>, the black Hometown Remix sweater <strong>3</strong> <span style="color: #8892a0;">(38 of 38 games played, each checked against game photos)</span></span></div><div style="display: flex; align-items: baseline; gap: 12px; padding: 9px 4px; border-bottom: 1px solid #eef0f4;"><span style="flex: 0 0 132px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.4px; color: #8892a0;">Next Special Night</span><span style="flex: 1 1 auto; color: #14284b; font-weight: 600;">None announced yet. Third jersey nights go into the game log below as soon as the Senators announce them.</span></div></div>
 
@@ -76,7 +76,7 @@ The home dark, the road white, and the Red Alternate (Ignite the Red) third. The
 
 **What are the Ottawa Senators wearing tonight?**
 
-Tonight, on the road at the New York Islanders: expected to wear the white road sweater. Expected calls follow the league default (dark at home, white on the road) unless the Senators have announced a special, and every game is confirmed from game photos the morning after.
+Tonight, on the road at the New York Islanders: the black home sweater and black helmet, shown in the team's warmup video. The Islanders are in their white Hometown Remix Fisherman sweater. Expected calls follow the league default (dark at home, white on the road) unless the Senators have announced a special, and every game is confirmed from game photos the morning after.
 
 **What does the Ottawa Senators Hometown Remix jersey look like?**
 
