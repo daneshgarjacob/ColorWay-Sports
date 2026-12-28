@@ -245,7 +245,12 @@ Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Tailored for Primetime," December 26, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**. The blue helmet and black jersey are **confirmed**. The pants are not confirmed yet. Detroit has worn black pants with this jersey in both games this season. **Update, December 26:** the Lions posted six photos of the black uniform, from earlier games, on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. **Update, December 28:** the Lions' game-day ["Primetime Threads" graphic](https://x.com/Lions/status/2137670595831640435) shows the blue helmet and black jersey again. It does not settle the pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2137670595831640435"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The primetime threads," December 28, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
+
+**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**. The blue helmet and black jersey are **confirmed**. **Update, December 28:** the Lions posted their game-day graphic, captioned "the primetime threads," and the player in it wears the blue helmet, black jersey and **black pants**, the pants Detroit wore with this jersey in both games this season. **Update, December 26:** the Lions posted six photos of the black uniform, from earlier games, on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. **Update, December 28:** the Lions' game-day ["Primetime Threads" graphic](https://x.com/Lions/status/2137670595831640435) shows the blue helmet and black jersey again. It does not settle the pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
 
@@ -348,7 +353,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Monday, December 28
 
-- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (confirmed), pants not confirmed yet.
+- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (confirmed), black pants (shown in the team's game-day graphic).
 
 ### Byes
 
@@ -398,7 +403,7 @@ The Arctic White Color Rush, on the schedule Dallas published September 2: a whi
 
 **What are the Lions wearing on Monday Night Football?**
 
-The black alternate: the blue helmet and black jersey, against the Giants in white. The Lions posted six photos of it, from earlier games, on December 26 with the words "Tailored for Primetime." The pants are not confirmed yet. Detroit wore black pants with it both times this season. They are 2-0 in black this season.
+The black alternate: the blue helmet and black jersey, against the Giants in white. The Lions posted six photos of it, from earlier games, on December 26 with the words "Tailored for Primetime," and on game day posted a graphic that shows it with black pants. Detroit wore black pants with it both times this season. They are 2-0 in black this season.
 
 **Which NFL teams are on bye in Week 16?**
 

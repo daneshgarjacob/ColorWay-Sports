@@ -1,0 +1,15 @@
+---
+title: "BYU Will Wear A White Helmet, White Jersey And Royal Pants Against Georgia In The Peach Bowl"
+at: "2026-12-28T15:10:00-08:00"
+tag: "College"
+league: "college"
+source: "@BYUfootball"
+sourceUrl: "https://x.com/BYUfootball/status/2137578252478886097"
+link: "/stories/bowl-game-uniforms-2026-27"
+linkLabel: "Every bowl and playoff uniform"
+---
+**BYU** posted its "Gameday Threads" graphic for the Peach Bowl on Monday with the caption "had to go classic for the @CFAPeachBowl." It shows a **white helmet** with two royal blue stripes and a royal blue facemask, a **white jersey** with royal blue numbers and royal blue sleeve stripes, and **royal blue pants** with white stripes down the side.
+
+**The game:** No. 8 BYU plays No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on Friday, January 1, at 4 p.m. ET on ABC and ESPN. BYU beat Indiana 31-21 in the first round in the same white helmet with a royal jersey and white pants. Georgia has not posted its uniform.
+
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2137578252478886097"></a></blockquote>

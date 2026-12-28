@@ -3,7 +3,7 @@ title: "BYU Uniform Schedule 2026: Every Jersey and When the Cougars Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-18"
+updatedDate: "2026-12-28"
 excerpt: "What BYU wears every game in 2026: royal home jerseys, white road uniforms, navy looks, helmet swaps, and the full Cougars uniform schedule week by week."
 gradient: "linear-gradient(135deg, #002E5D 0%, #0062B8 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 BYU wears royal blue at home and white on the road, but the Cougars almost never wear the same full combination twice in a season. They pick a new pairing of helmet, jersey and pants every week and reveal it on the Monday of game week. This is the full BYU 2026 uniform schedule: the royal home set, the white road set, the navy accents, both helmets, and all twelve games week by week. BYU is 6-1, and the Arizona State look is already announced. We update this page every Monday when BYU reveals the next one.
+
+**Update, December 28:** BYU posted its "Gameday Threads" for the Peach Bowl against No. 1 Georgia, captioned "had to go classic": a **white helmet** with two royal blue stripes and a royal blue facemask, a **white jersey** with royal blue numbers and sleeve stripes, and **royal blue pants** with white stripes. The College Football Playoff quarterfinal is Friday, January 1, at 4 p.m. Eastern on ABC and ESPN in Atlanta. Every playoff look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2137578252478886097"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">BYU's Peach Bowl uniform, December 28, via @BYUfootball</p>
 
 **Update, December 18:** BYU beat defending national champion Indiana **31-21** in the College Football Playoff first round in the **white helmet with royal stripes and a royal facemask, royal jersey and white pants** it posted on December 14, confirmed from ESPN's game photos. Indiana wore the crimson helmet, white jersey and white pants. BYU is 3-0 in this exact look, 8-0 at home this season, and plays No. 1 Georgia in the Peach Bowl on January 1.
 

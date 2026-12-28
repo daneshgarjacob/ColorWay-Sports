@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-28"
 excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ teams: ["detroit-lions"]
 ---
 
 Honolulu blue and silver is one of the best color combos in sports, and the Lions' blue home jersey is still their best. The silver Rivalries uniform already came and went, on November 1 against the Vikings. Every Lions game is below, with what they wore and what's next.
+
+**Update, December 28:** The Lions posted their game-day graphic for the Giants, captioned "the primetime threads" and labeled Week 16 vs. N.Y. Giants. It shows a player in the **blue helmet, black jersey and black pants**, the same combination Detroit wore in both black games this season. Kickoff is Monday at 8:15 p.m. ET on ESPN and ABC.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2137670595831640435"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"The primetime threads," December 28, via @Lions</p>
 
 **Update, December 26:** Detroit will wear its **black alternate** against the Giants on Monday Night Football, with the **blue helmet and black jersey**. The Lions posted six photos of the uniform, from earlier games, on Saturday with the words "Tailored for Primetime." The pants are not confirmed yet. Detroit wore black pants with it both times this season. They are 2-0 in black this season. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 

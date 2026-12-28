@@ -3,7 +3,7 @@ title: "Houston Uniform Schedule 2026: Every Jersey and When the Cougars Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-28"
 excerpt: "What Houston wears every game in 2026: the red home set, the all-white road look, the Houston Blue alternate, and every week's uniform combination."
 gradient: "linear-gradient(135deg, #C8102E 0%, #d8233f 55%, #78BCE2 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Houston has three jerseys, three helmets and one alternate that the whole city plans a weekend around. This is the full Houston 2026 uniform schedule: the red home set, the white road set, the light blue Houston Blue alternate that came back on October 3, and a week-by-week outlook for all twelve games. The Icy Whites came out for Friday night in Lubbock, and a white set with light blue numbers came out for Friday night in Boulder. We update this page as each combination is confirmed.
+
+**Update, December 28:** Houston posted its "Alamo Bowl fit" for Tuesday's game against Oregon: a **red helmet** with a white UH logo and a white facemask and a **red jersey** with Houston in white script and white numbers, with the Valero Alamo Bowl patch on the chest, across from the Big 12 logo. The player is in red shorts in the photos, so the pants were not shown. Oregon posted all black on December 24. Kickoff is Tuesday, December 29, at 9 p.m. Eastern on ESPN at the Alamodome. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UHCougarFB/status/2137585436860055696"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Houston's Alamo Bowl helmet and jersey, December 28, via @UHCougarFB</p>
 
 **Update, November 21:** Houston wore a **red helmet, white jersey and red pants** at West Virginia, confirmed from both schools' game photos, and won **34-31** on a late field goal. West Virginia wore a navy helmet, navy jersey and gold pants.
 
