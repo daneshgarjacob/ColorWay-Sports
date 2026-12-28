@@ -83,7 +83,7 @@ The first Rose Bowl in Utah history got the right helmet. White is the best back
 
 **The rose:** woven through the black P on a gold helmet.
 
-Simple and smart. One letter and one flower. Purdue's [history of its uniforms](https://stories.purdue.edu/threads-of-old-gold-black-purdues-football-uniform-then-and-now/) names Drew Brees, Tim Stratton and Vinny Sutherland as players who wore it. [ESPN also lists it](https://www.espn.com/college-football/story/_/id/14461258/uni-watch-friday-flashback-rose-bowl-granddaddy-uniform-adornments) as the next rose helmet after Washington State's. Washington won 34-24.
+Simple and smart. One letter and one flower. Purdue's [history of its uniforms](https://stories.purdue.edu/threads-of-old-gold-black-purdues-football-uniform-then-and-now/) names Drew Brees, Tim Stratton and Vinny Sutherland as players who wore it. ESPN also lists it as the next rose helmet after Washington State's. Washington won 34-24.
 
 We did not find a team post that shows it, so there is no picture here.
 
@@ -97,7 +97,7 @@ The second try was better than the first. The Cougar logo already spells WSU, an
 
 **The rose:** set into the crimson Cougars script on a gray helmet.
 
-This is the one that started it. Teams had worn roses on their shoulders since 1978, and [ESPN's look back at Rose Bowl uniforms](https://www.espn.com/college-football/story/_/id/14461258/uni-watch-friday-flashback-rose-bowl-granddaddy-uniform-adornments) credits Washington State with moving one to the helmet. It was new and it was fun. But the script was already busy, and the flower gets a little lost in it. Michigan won 21-16.
+This is the one that started it. Teams had worn roses on their shoulders since 1978, and ESPN's look back at Rose Bowl uniforms credits Washington State with moving one to the helmet. It was new and it was fun. But the script was already busy, and the flower gets a little lost in it. Michigan won 21-16.
 
 The photo from that game is on [the same Helmet History page](https://www.helmethistory.com/washington-state.html).
 
