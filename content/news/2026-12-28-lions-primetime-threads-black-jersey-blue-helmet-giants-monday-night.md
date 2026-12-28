@@ -1,5 +1,5 @@
 ---
-title: "Lions Post Their "Primetime Threads" For Monday Night: Black Jersey And Blue Helmet Against The Giants"
+title: "Lions Post Their \"Primetime Threads\" For Monday Night: Black Jersey And Blue Helmet Against The Giants"
 at: "2026-12-28T15:16:00-08:00"
 tag: "NFL"
 league: "nfl"

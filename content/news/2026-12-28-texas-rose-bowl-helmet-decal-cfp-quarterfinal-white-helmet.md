@@ -1,5 +1,5 @@
 ---
-title: "Texas Puts The Rose Bowl Decal On Its White Helmet: "First Look""
+title: "Texas Puts The Rose Bowl Decal On Its White Helmet: \"First Look\""
 at: "2026-12-28T15:12:00-08:00"
 tag: "College"
 league: "college"
