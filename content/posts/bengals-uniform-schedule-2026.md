@@ -3,7 +3,7 @@ topViewsRank: 2
 title: "Bengals Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-28"
 excerpt: "The Bengals uniform this week and every 2026 game: what Cincinnati wore, each result, its record by uniform, White Bengal Stripe night on New Year's Eve."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-uniform-schedule-2026/cover-v2.jpg"
@@ -16,7 +16,7 @@ league: nfl
 teams: ["cincinnati-bengals"]
 ---
 
-**Final, December 26: what the Bengals wore in Week 16.** Cincinnati won **41-23 at the Indianapolis Colts** in **the striped orange helmet, white jersey and orange pants**, as the team posted on December 21 and as the Colts' own game photos show. The Colts wore Indiana Nights, the black helmet, heathered blue jersey and blue pants. Joe Burrow threw four touchdown passes and Samaje Perine ran for 137 yards, according to ESPN. The Bengals are 10-5, 2-0 in the white jersey with orange pants and 5-4 in the white jersey. Next up is Week 17 against the Baltimore Ravens at home on Thursday, December 31, at 8:15 p.m. ET, the White Bengal Stripe night, projected in the standard white jersey. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Final, December 26: what the Bengals wore in Week 16.** Cincinnati won **41-23 at the Indianapolis Colts** in **the striped orange helmet, white jersey and orange pants**, as the team posted on December 21 and as the Colts' own game photos show. The Colts wore Indiana Nights, the black helmet, heathered blue jersey and blue pants. Joe Burrow threw four touchdown passes and Samaje Perine ran for 137 yards, according to ESPN. The Bengals are 10-5, 2-0 in the white jersey with orange pants and 5-4 in the white jersey. Next up is Week 17 against the Baltimore Ravens at home on Thursday, December 31, at 8:15 p.m. ET, the White Bengal Stripe night, projected in the standard white jersey. The Ravens posted all black, their Darkness Falls uniform. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
 **Update, December 21: Week 16 is confirmed.** The Bengals posted their "Week 16 Uni Combo" for Saturday's game at Indianapolis: the **striped orange helmet, white jersey and orange pants with black stripes**, with white socks. It is the second time this season Cincinnati pairs the white jersey with orange pants; the first was the Week 9 win over Atlanta in Madrid. The Colts were scheduled in their black-helmet Indiana Nights alternate, so it was white and orange against black and blue.
 
@@ -39,7 +39,7 @@ The Bengals do something almost nobody in the NFL does: they wear white at home,
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #FB4F14;">Bengals Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 16 at Colts, Sat., Dec. 26):</strong> Worn: striped orange helmet, white jersey, orange pants, as the team posted on December 21 and as the Colts' own game photos show. Final: Bengals 41, Colts 23. <strong>Next:</strong> Week 17 vs. Ravens, Thu., Dec. 31, 8:15 p.m. ET. Our projection: the standard white jersey at home.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 16 at Colts, Sat., Dec. 26):</strong> Worn: striped orange helmet, white jersey, orange pants, as the team posted on December 21 and as the Colts' own game photos show. Final: Bengals 41, Colts 23. <strong>Next:</strong> Week 17 vs. Ravens, Thu., Dec. 31, 8:15 p.m. ET. Our projection: the standard white jersey at home. The Ravens posted all black, the Darkness Falls uniform.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Previous Game (Week 15 at Panthers, Dec. 20):</strong> Striped orange helmet, white jersey, white pants. Lost 45-20. The Panthers wore the silver helmet, black jersey and silver pants. We grade the matchup a B.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 5-4, Orange 3-0, Black 2-1. Full breakdown below.</p>
 </div>
@@ -130,7 +130,7 @@ The design is the reason it travels. Most white alternates are just a road unifo
 
 The Bengals host Baltimore on Thursday, December 31 at 8:15 p.m. for a New Year's Eve game the team has named White Bengal Stripe. The name belongs to the night and the crowd: the stadium is divided into sections of white and black so the stands themselves read as a tiger stripe, a one-night mashup of the White Bengal tradition and the Stripe The Jungle crowd effect.
 
-Worth being precise here, because the naming invites confusion. White Bengal Stripe is not a jersey. Our call is the standard white jersey at home, not the full White Bengal alternate, and that is our projection rather than a team announcement. Cincinnati in white at home still means Baltimore brings purple into Paycor Stadium, and white against purple under the lights on New Year's Eve is a strong way to close the home schedule.
+Worth being precise here, because the naming invites confusion. White Bengal Stripe is not a jersey. Our call is the standard white jersey at home, not the full White Bengal alternate, and that is our projection rather than a team announcement. Baltimore has shown its side. On December 28 the Ravens posted [Darkness Falls, all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football): the matte black Darkness helmet, black jersey, black pants and black socks. The Bengals have not posted their uniform. Their post that day asked fans to "White Bengal Stripe the stadium," which is about the crowd.
 
 ## Black at Home (The Base Set, Expected)
 

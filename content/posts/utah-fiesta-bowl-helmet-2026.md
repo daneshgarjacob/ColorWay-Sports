@@ -175,6 +175,7 @@ Yes. Utah has unveiled a new hand-painted helmet every season since 2016, except
 
 ## More On Utah
 
+- [The Best Rose Bowl Helmets Ever, Graded](/stories/best-rose-bowl-helmets-graded)
 - [Utah 2026 Uniform Schedule](/stories/utah-uniform-schedule-2026)
 - [Is Utah's Drum And Feather Logo Retired?](/stories/utah-circle-and-feather-helmet-big-12-championship-2026)
 - [Utah Vs. Texas Tech Big 12 Championship Uniforms](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026)

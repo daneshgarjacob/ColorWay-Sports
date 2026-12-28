@@ -2,7 +2,7 @@
 title: "Every Baltimore Ravens Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-28"
 author: "colorway-sports-staff"
 excerpt: "Ravens jerseys 2026, ranked and graded: all four Next Flight jerseys, from Purple Rising and Darkness Falls to purple and white, with White Noise and every date."
 gradient: "linear-gradient(135deg, #241773 0%, #1a1040 55%, #9E7C0C 130%)"
@@ -57,7 +57,7 @@ The purple home jersey is a small update rather than a redesign, and Baltimore w
 
 It shares the white jersey's B+ and the same flaw, the Raven Wings collar, which adds activity to a shirt that did not need any. It ranks above the white only because that pattern is far quieter on purple. We also said in our [best NFL uniforms ranking](/stories/best-nfl-uniforms-2026-ranked) that Baltimore owns the best color in the sport and changed mostly the collar, which is why the team as a whole landed at a B there. This is still a great purple jersey. It is just not the bold one.
 
-When it is worn in 2026: six games, all projections. Five are at M&T Bank Stadium, in Weeks 4 (Titans), 7 (Bengals), 14 (Buccaneers), 16 (Browns) and 18 (Steelers). The sixth is on the road in Week 17 at Cincinnati on Thursday night, New Year's Eve, because the Bengals are at home in white for their White Bengal Stripe night and the visitor wears color. The team has not said which helmet goes with the standard purple set, and the black primary shell is our read.
+When it is worn in 2026: five games so far, all with the black primary helmet. Four were at M&T Bank Stadium, in Weeks 4 (Titans), 7 (Bengals), 14 (Buccaneers) and 16 (Browns), and one was against Dallas in Rio in Week 3. The Ravens are 3-2 in it. We project it once more, in Week 18 at home against the Steelers. Week 17 at Cincinnati, which we had in purple, is the all-black Darkness Falls uniform.
 
 ## 2. Darkness Falls (Black Alternate)
 
@@ -76,7 +76,7 @@ The detail that earns the grade is inside the collar: "Darkness there and nothin
 
 It sits second because black is a color every team can reach for, and the red-eyed helmet, great as it is, carries more of the uniform than the jersey does. Purple Rising does something only Baltimore can do.
 
-When it is worn in 2026: once, in Week 10 on Monday, November 16, at 8:15 ET on Monday Night Football, at home against the Chargers. Los Angeles has confirmed white jerseys with powder blue pants for that game, so it is black to the floor against white and powder blue under the lights, the best-designed television game on Baltimore's schedule.
+When it is worn in 2026: twice. The first was Week 10 on Monday, November 16, at home against the Chargers, who wore white jerseys with powder blue pants and won 23-20. The second is Week 17 at the Bengals on Thursday, December 31, at 8:15 p.m. ET, which [the team confirmed on December 28](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
 
 ## 1. Purple Rising
 
@@ -101,7 +101,7 @@ When it is worn in 2026: once, in Week 9 on Thursday, November 5, at 8:15 ET on 
 
 <div style="margin: 1.5em 0; padding: 1.5em 1.8em; background: #eef2f7; border: 1px solid #d6e0ec; border-radius: 14px;">
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>1. Purple Rising</strong> · A- · Week 9, Thursday night vs. Jaguars</p>
-  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Darkness Falls</strong> · A- · Week 10, Monday night vs. Chargers</p>
+  <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>2. Darkness Falls</strong> · A- · Week 10 vs. Chargers, Week 17 at Bengals</p>
   <p style="margin: 0 0 10px; color: #000000; font-size: 0.98em;"><strong>3. Purple Home</strong> · B+ · 5 home games plus Week 17 at Cincinnati</p>
   <p style="margin: 0; color: #000000; font-size: 0.98em;"><strong>4. White</strong> · B+ · 7 road games plus White Noise, Week 2 vs. Saints; Week 3 in Rio open</p>
 </div>
@@ -112,7 +112,7 @@ For the week-by-week plan, the [Ravens uniform schedule](/stories/ravens-uniform
 
 Baltimore's alternates are better than its primaries, and that is the story of Next Flight. Purple Rising and Darkness Falls both grade an A-, each with its own helmet and its own national television stage. The purple and white jerseys are both B+ jerseys with cleaner numbers than before, held back by a Raven Wings collar that adds noise where none was needed. The white helmet makes White Noise the best-looking night the white jersey gets, but it is the same jersey underneath.
 
-The ranking also shows how well the Ravens scheduled it. Purple Rising, Darkness Falls and White Noise are spread across three different weeks, and none of them is wasted on a road game. If the team ever simplifies that collar, the everyday uniforms will catch up.
+The ranking also shows how well the Ravens scheduled it. Purple Rising, Darkness Falls and White Noise each debuted at home in a different week, and Darkness Falls gets a second night in Week 17 at Cincinnati. If the team ever simplifies that collar, the everyday uniforms will catch up.
 
 ## Frequently Asked Questions
 
@@ -126,7 +126,7 @@ We rank Purple Rising first with an A-. Its metallic gold numbers, Talon Stripe 
 
 **What jersey are the Ravens wearing this week?**
 
-Week 17 is at the Bengals on Thursday, December 31, at 8:15 p.m. ET, and the Ravens are projected in purple again, because we have Cincinnati in white at home. In Week 16 at home against the Cleveland Browns, on Sunday, December 27, Baltimore wore the black helmet, purple jersey and black pants and won 23-20 in overtime. Every week is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026).
+Week 17 is at the Bengals on Thursday, December 31, at 8:15 p.m. ET, and the Ravens posted Darkness Falls: the Darkness helmet, black jersey, black pants and black socks. In Week 16 at home against the Cleveland Browns, on Sunday, December 27, Baltimore wore the black helmet, purple jersey and black pants and won 23-20 in overtime. Every week is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026).
 
 **Do the Ravens have a new jersey in 2026?**
 
@@ -138,7 +138,7 @@ Once in 2026, in Week 2 against the New Orleans Saints on Sunday, September 20, 
 
 **When do the Ravens wear the Darkness Falls uniform?**
 
-Once in 2026, in Week 10 on Monday, November 16, at 8:15 ET on Monday Night Football, at home against the Los Angeles Chargers. Any page listing a Darkness Falls game against the Lions is from 2025. Baltimore does not play Detroit this season.
+Twice in 2026: in Week 10 on Monday, November 16, at home against the Los Angeles Chargers, and in Week 17 on Thursday, December 31, at 8:15 p.m. ET at the Cincinnati Bengals. Any page listing a Darkness Falls game against the Lions is from 2025. Baltimore does not play Detroit this season.
 
 **When do the Ravens wear Purple Rising?**
 

@@ -1,0 +1,194 @@
+---
+title: "The Best Rose Bowl Helmets Ever, Graded: TCU, Utah, Wake Forest And More"
+author: "colorway-sports-staff"
+category: "College"
+date: "2026-12-28"
+updatedDate: "2026-12-28"
+excerpt: "What is the best Rose Bowl helmet ever? TCU's from 2011, with a rose in the horned frog's mouth. We graded nine helmets with a rose on them, from Washington State in 1998 to Wake Forest on January 1, plus the Texas helmet with only a decal. Teams wearing a rose helmet are 3-6."
+gradient: "linear-gradient(135deg, #0b0b0b 0%, #7a0c1e 60%, #9E7E38 130%)"
+coverImage: "/images/posts/best-rose-bowl-helmets-graded/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Wake Forest Football"
+  url: "https://x.com/WakeFB/status/2137279714087587932"
+  license: "via the team"
+kicker: "Graded"
+logoSrc: "/logos/leagues/college-football.svg"
+league: "college"
+teams: ["wake-forest-demon-deacons", "texas-longhorns", "utah-utes", "tcu-horned-frogs", "ohio-state-buckeyes"]
+---
+
+**The best Rose Bowl helmet ever is TCU's from January 1, 2011: a purple helmet with a red rose in the horned frog's mouth.** We give it an A+. Wake Forest's new one, a black helmet with a rose growing through the gold WF, is right behind it with an A. The worst one with a rose on it is Wisconsin's from 2012, a C.
+
+Wake Forest wears its rose against Texas on Friday, January 1, at 8 p.m. ET on ESPN. It should know the history first: **teams wearing a rose on the helmet are 3-6 in the Rose Bowl**, counting every one we could confirm.
+
+## Every Rose Bowl Helmet, Graded
+
+| Helmet | Game | Result | Grade |
+|---|---|---|---|
+| TCU | January 1, 2011, vs. Wisconsin | [Won 21-19](https://www.espn.com/college-football/game/_/gameId/310012628) | **A+** |
+| Wake Forest | January 1, 2027, vs. Texas | Friday, 8 p.m. ET | **A** |
+| Utah, white | January 1, 2022, vs. Ohio State | [Lost 48-45](https://www.espn.com/college-football/game/_/gameId/401331239) | **A-** |
+| Purdue | January 1, 2001, vs. Washington | [Lost 34-24](https://www.espn.com/ncf/bowls00/rose.html) | **B+** |
+| Washington State, Cougar logo | January 1, 2003, vs. Oklahoma | [Lost 34-14](https://www.espn.com/college-football/game/_/gameId/230010265) | **B+** |
+| Washington State, Cougars script | January 1, 1998, vs. Michigan | [Lost 21-16](https://en.wikipedia.org/wiki/1998_Rose_Bowl) | **B** |
+| Ohio State, rose stripe | January 1, 2022, vs. Utah, and January 1, 2025, vs. Oregon | [Won 48-45](https://www.espn.com/college-football/game/_/gameId/401331239), [won 41-21](https://www.espn.com/college-football/game/_/gameId/401677183) | **B** |
+| Utah, red | January 2, 2023, vs. Penn State | [Lost 35-21](https://www.espn.com/college-football/game/_/gameId/401442014) | **B-** |
+| Wisconsin | January 2, 2012, vs. Oregon | [Lost 45-38](https://www.espn.com/college-football/game/_/gameId/320022483) | **C** |
+| Texas, decal only | January 1, 2027, vs. Wake Forest | Friday, 8 p.m. ET | **D** |
+
+This is every helmet we could confirm with a rose worked into the logo or the stripe. We are not calling it a complete list, because no official one exists. The standard bowl decal on the back does not count as a rose helmet. If we missed one, tell us.
+
+## TCU, 2011: A+
+
+**The rose:** in the horned frog's mouth, on the side of a purple helmet, under the white TCU.
+
+Nobody has topped it. The rose is not stuck on the logo. The mascot is using it, like a dancer in a tango. It is funny, it is clear from the stands, and only TCU could wear it.
+
+The school credited the idea to its equipment manager, Matt Lewis, in [a January 2011 column](https://gofrogs.com/news/2011/1/12/Notes_On_A_Scorecard). TCU beat Wisconsin 21-19, and it is still the only team we found that won the game with a rose in its helmet logo.
+
+TCU knows what it had. This year it brought the design back for its game in Ireland with a clover where the rose was, and called the 2011 original ["one of the greatest helmets in college football history."](https://gofrogs.com/news/2026/2/24/football-shop-the-look-frogs-to-ireland-gear-now-available) This is the 2026 Clover Frog, not the Rose Bowl helmet, but it shows how the idea works.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TCUFootball/status/2026341806712009156"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 2026 Clover Frog helmet, TCU's tribute to its Rose Bowl helmet, February 24, via <a href="https://x.com/TCUFootball" target="_blank" rel="noopener">@TCUFootball</a></p>
+
+## Wake Forest, 2027: A
+
+**The rose:** a red bloom above the old gold WF, with a green stem and leaves running down behind the letters, on a gloss black helmet with a black facemask.
+
+This is what a one-game helmet should be. The black shell makes the red and green jump, and the rose grows through the logo without hiding it. It loses the plus only because the frog did something nobody else can copy.
+
+The back has a decal with "CFP Quarterfinal" and the Rose Bowl Game logo. [ESPN says](https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet) Wake Forest has never played in the Rose Bowl before. Our first look is in [the Wire item on the helmet](/news/2026-12-27-wake-forest-rose-bowl-helmet-rose-on-wf-logo).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2137327797173456994"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"A special look for Pasadena," December 27, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
+
+## Utah, 2022: A-
+
+**The rose:** a red rose with a green stem and leaves at the bottom right of the red interlocking U's, on a white helmet.
+
+The first Rose Bowl in Utah history got the right helmet. White is the best background a red rose can have, and the black outline makes it look like part of the logo. Utah lost 48-45, but nobody blames the helmet.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Utah_Football/status/1475975210067120133"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The rose on Utah's white helmet, December 28, 2021, via <a href="https://x.com/Utah_Football" target="_blank" rel="noopener">@Utah_Football</a></p>
+
+## Purdue, 2001: B+
+
+**The rose:** woven through the black P on a gold helmet.
+
+Simple and smart. One letter and one flower. Purdue's [history of its uniforms](https://stories.purdue.edu/threads-of-old-gold-black-purdues-football-uniform-then-and-now/) names Drew Brees, Tim Stratton and Vinny Sutherland as players who wore it. [ESPN also lists it](https://www.espn.com/college-football/story/_/id/14461258/uni-watch-friday-flashback-rose-bowl-granddaddy-uniform-adornments) as the next rose helmet after Washington State's. Washington won 34-24.
+
+We did not find a team post that shows it, so there is no picture here.
+
+## Washington State, 2003: B+
+
+**The rose:** climbing through the crimson Cougar logo, with a green stem and leaves, on a gray helmet.
+
+The second try was better than the first. The Cougar logo already spells WSU, and the rose somehow fits in there too. It gets crowded up close, which costs it an A. You can see it on [Helmet History's Washington State page](https://www.helmethistory.com/washington-state.html). Oklahoma won 34-14.
+
+## Washington State, 1998: B
+
+**The rose:** set into the crimson Cougars script on a gray helmet.
+
+This is the one that started it. Teams had worn roses on their shoulders since 1978, and [ESPN's look back at Rose Bowl uniforms](https://www.espn.com/college-football/story/_/id/14461258/uni-watch-friday-flashback-rose-bowl-granddaddy-uniform-adornments) credits Washington State with moving one to the helmet. It was new and it was fun. But the script was already busy, and the flower gets a little lost in it. Michigan won 21-16.
+
+The photo from that game is on [the same Helmet History page](https://www.helmethistory.com/washington-state.html).
+
+## Ohio State, 2022 And 2025: B
+
+**The rose:** a pattern of roses printed inside the scarlet stripe down the middle of the silver helmet.
+
+This is the quiet one. From the seats it looks like the normal Ohio State helmet. Up close it is beautiful. We want a rose helmet to be louder than this, but we respect a team that knows how good its regular helmet is.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OhioStateFB/status/1477361962346377216"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"our helmets today tho," January 1, 2022, via <a href="https://x.com/OhioStateFB" target="_blank" rel="noopener">@OhioStateFB</a></p>
+
+Ohio State brought the stripe back three years later against Oregon. It is 2-0 in it. The last photo in this post shows the roses up close.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/rosebowlgame/status/1874522961740484859"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Oregon's and Ohio State's helmets in the locker rooms, January 1, 2025, via <a href="https://x.com/rosebowlgame" target="_blank" rel="noopener">@rosebowlgame</a></p>
+
+## Utah, 2023: B-
+
+**The rose:** the same idea as the year before, with the U's in white and the helmet in shiny red.
+
+A red rose on a red helmet. You see the problem. The white helmet let the flower stand out, and this one swallows it. It is still a nice helmet. It is just the weaker of the two. Penn State won 35-21.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Utah_Football/status/1606854873475317760"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Fit for the Rose," December 24, 2022, via <a href="https://x.com/Utah_Football" target="_blank" rel="noopener">@Utah_Football</a></p>
+
+Every special Utah helmet since then is in [our Utah bowl helmet story](/stories/utah-fiesta-bowl-helmet-2026).
+
+## Wisconsin, 2012: C
+
+**The rose:** a petal pattern inside the red W, on a white helmet. The jersey numbers had it too.
+
+This is the worst of the rose helmets, and it was not a bad idea. The trouble is that you cannot tell it is a rose. It looks like wood grain. The [Badger Herald](https://badgerherald.com/?p=47981) told readers about the pattern before the game. Without that, we would have missed it.
+
+Look at Russell Wilson's helmet in [the university's own Rose Bowl gallery](https://rosebowl.wisc.edu/photo-gallery-rose-bowls-through-the-years/index.html) and judge for yourself. Oregon won 45-38.
+
+## Texas, 2027: D
+
+**The rose:** only the small one inside the Rose Bowl Game logo, on a decal on the back.
+
+Texas is wearing its regular white helmet with a white oval that says "CFP Quarterfinal." We love the Texas helmet. It does not need much. But the other team turned its logo into a garden, and Texas brought a sticker. One rose on one horn would have been enough.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2137593982074998893"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"First look" at the Texas decal, December 28, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
+
+## Which Was The Best?
+
+**TCU in 2011, and it is not that close.** The best rose helmets make the flower do something. TCU's frog bites it. Wake Forest's grows through the letters. The weak ones use it as wallpaper.
+
+Our top three: TCU, Wake Forest, then Utah's white one. If Wake Forest wins on Friday, we will hear the argument for No. 1.
+
+## Does A Rose On The Helmet Bring Good Luck?
+
+No. The rose helmets are 3-6. In January 2022, both teams wore one, so somebody had to win.
+
+Take out Ohio State's stripe and it gets worse. Teams with a rose in the logo on the side are **1-6**. TCU is the one.
+
+Oregon had a small rose too. In the January 2025 game, the front of its chrome helmet had [a Duck holding a rose](https://www.yardbarker.com/general_sports/articles/oregon_football_provides_sneak_peek_at_rose_bowl_helmets/s1_17615_41492436). We left it out of the grades and the record because it was a nose bumper detail, not the logo. It lost 41-21.
+
+## Frequently Asked Questions
+
+**What is the best Rose Bowl helmet ever?**
+
+We say TCU's from January 1, 2011, with a rose in the horned frog's mouth. We grade it an A+.
+
+**Who was the first team to put a rose on its helmet?**
+
+Washington State, against Michigan on January 1, 1998, is the earliest one we could confirm. ESPN's history of Rose Bowl uniforms starts there too.
+
+**What helmet is Wake Forest wearing in the Rose Bowl?**
+
+A gloss black helmet with a black facemask and a red rose with a green stem running through the old gold WF. Wake Forest showed it on December 27, 2026.
+
+**Is Texas wearing a rose on its helmet?**
+
+Not in the logo. Texas showed its white helmet with a "CFP Quarterfinal" and Rose Bowl Game decal on the back.
+
+**What is the record of teams with a rose on their helmet in the Rose Bowl?**
+
+3-6 in the games we could confirm. TCU won in 2011, and Ohio State won in 2022 and 2025.
+
+**When is the Rose Bowl?**
+
+Friday, January 1, 2027, at 8 p.m. ET on ESPN. No. 4 Wake Forest plays No. 5 Texas in a College Football Playoff quarterfinal. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+*Sources: posts on X from Wake Forest, Texas, Utah, Ohio State, TCU and the Rose Bowl Game; ESPN's Rose Bowl uniform history, Wake Forest helmet story and scores; TCU Athletics; Purdue University; the University of Wisconsin-Madison; the Badger Herald; Helmet History; Yardbarker. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by any school, the Rose Bowl Game or the College Football Playoff.*

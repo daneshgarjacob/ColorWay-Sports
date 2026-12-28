@@ -128,7 +128,7 @@ Our take: white or gray. Something mute that lets the gold bolt and the powder b
 
 **When do the Ravens wear black again?**
 
-The black jersey is scheduled for Week 14 against Tampa Bay and Week 18 against Pittsburgh, both at home. Baltimore hasn't said which helmet goes with it.
+Thursday, December 31, in Week 17 at the Cincinnati Bengals, with the Darkness helmet. [Why the Ravens are wearing all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
 
 ## More Ravens And Chargers Coverage
 

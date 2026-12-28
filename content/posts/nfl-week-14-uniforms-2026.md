@@ -221,7 +221,7 @@ This one will actually look nice on the field. Our matchup grade: **B-**. Each t
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Back at the Bank," the Ravens' Gameday Threads post for Week 14, December 10, via <a href="https://x.com/Ravens" target="_blank" rel="noopener">@Ravens</a></p>
 
-**Sunday, 1:00 p.m. ET, FOX. Final: Buccaneers 33, Ravens 32.** We had Baltimore bringing back the black Darkness Falls jersey for this game. The Ravens' Gameday Threads post on December 10 says otherwise, **confirmed**: the **primary black helmet, purple jersey, white pants and purple socks**, the standard home look. Our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) is updated; we still expect the black jersey back for Week 18 against Pittsburgh.
+**Sunday, 1:00 p.m. ET, FOX. Final: Buccaneers 33, Ravens 32.** We had Baltimore bringing back the black Darkness Falls jersey for this game. The Ravens' Gameday Threads post on December 10 says otherwise, **confirmed**: the **primary black helmet, purple jersey, white pants and purple socks**, the standard home look. Our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) is updated; the black uniform is back in Week 17 at Cincinnati.
 
 Tampa Bay is **confirmed** too. The Buccaneers posted "Headed to Baltimore in white & pewter" on December 9, with a Week 14 graphic of the **pewter helmet, white jersey and pewter pants**. The Bucs have named two special games this season, the creamsicle throwback they wore to beat the Chargers on December 6 and the all-pewter set against the Saints on December 20.
 
