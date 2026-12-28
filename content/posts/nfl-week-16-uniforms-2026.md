@@ -250,7 +250,7 @@ Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The primetime threads," December 28, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**. The blue helmet and black jersey are **confirmed**. **Update, December 28:** the Lions posted their game-day graphic, captioned "the primetime threads," and the player in it wears the blue helmet, black jersey and **black pants**, the pants Detroit wore with this jersey in both games this season. **Update, December 26:** the Lions posted six photos of the black uniform, from earlier games, on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. **Update, December 28:** the Lions' game-day ["Primetime Threads" graphic](https://x.com/Lions/status/2137670595831640435) shows the blue helmet and black jersey again. It does not settle the pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
+**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**. The blue helmet and black jersey are **confirmed**. **Update, December 26:** the Lions posted six photos of the black uniform, from earlier games, on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. **Update, December 28:** the Lions posted their game-day graphic, captioned "the primetime threads." It shows the blue helmet and black jersey again, and the player pictured is in black pants, the pants Detroit wore with this jersey in both games this season. The graphic does not name the pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
 
@@ -353,7 +353,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Monday, December 28
 
-- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (confirmed), black pants (shown in the team's game-day graphic).
+- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (confirmed), black pants pictured in the team's game-day graphic.
 
 ### Byes
 
