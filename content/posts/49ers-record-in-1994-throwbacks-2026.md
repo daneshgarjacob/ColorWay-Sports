@@ -3,6 +3,7 @@ title: "49ers' Record In The 1994 Throwbacks: 2-0 In 2026 After Beating The Char
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-12-18"
+updatedDate: "2026-12-27"
 excerpt: "The 49ers beat the Chargers 31-21 on Thursday Night Football in the white 1994 throwback, which makes them 2-0 in the 1994 throwbacks this season, after a 46-40 win at Dallas in the red version. Their record in every uniform in 2026, game by game, and when the red throwback comes back."
 gradient: "linear-gradient(135deg, #AA0000 0%, #6b0000 55%, #B3995D 130%)"
 cardStyle: words
@@ -38,23 +39,23 @@ Both wins came on the road. The 1994 set recreates the uniforms from the season 
 
 ## The 49ers' Record In Every Uniform In 2026
 
-San Francisco is **13-1** through Week 15. Uniform by uniform, from our [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026) and the game-by-game log in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026):
+San Francisco is **13-2** through its Week 16 game at Kansas City. Uniform by uniform, from our [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026) and the game-by-game log in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026):
 
 - **Scarlet jersey, gold helmet, gold pants: 7-0.** Week 2 vs. Miami 35-13, Week 3 vs. Arizona 36-30, Week 4 vs. Denver 24-14, Week 6 vs. Washington 23-17, Week 9 vs. Las Vegas 38-17, Week 11 vs. Minnesota in Mexico City 35-10, Week 12 vs. Seattle 20-17.
-- **White jersey, gold helmet, gold pants: 3-1.** Week 1 against the Rams in Melbourne 27-7, Week 5 at Seattle 32-29, Week 13 at the New York Giants 33-23, and a 29-20 loss at Atlanta in Week 7.
+- **White jersey, gold helmet, gold pants: 3-2.** Week 1 against the Rams in Melbourne 27-7, Week 5 at Seattle 32-29, Week 13 at the New York Giants 33-23, and losses at Atlanta in Week 7, 29-20, and at Kansas City in Week 16, 20-9.
 - **Red 1994 throwback: 1-0.** Week 10 at Dallas 46-40.
 - **Black Rivalries uniform: 1-0.** Week 14 vs. the Rams 27-12, in the black helmet, black jersey and black pants.
 - **White 1994 throwback: 1-0.** Week 15 at the Chargers 31-21.
 
-The one loss this season came in the regular white road set, at Atlanta on October 25. In everything else, including all three alternate games, the 49ers have not lost.
+Both losses this season came in the regular white road set, at Atlanta on October 25 and at Kansas City on December 27. In everything else, including all three alternate games, the 49ers have not lost.
 
-By pants color, that is 10-1 in gold pants, 2-0 in the white pants of the two throwbacks, and 1-0 in the black pants of the Rivalries set.
+By pants color, that is 10-2 in gold pants, 2-0 in the white pants of the two throwbacks, and 1-0 in the black pants of the Rivalries set.
 
 ## When The Red 1994 Throwback Comes Back
 
-The red 1994 throwback is scheduled for one more game: **Week 17, Sunday, January 3, at home against the Philadelphia Eagles**, in a primetime spot, per the 49ers' July uniform schedule. It is the first time this season the 49ers wear a 1994 throwback at Levi's Stadium.
+The red 1994 throwback is scheduled for one more game: **Week 17, Sunday, January 3, at home against the Philadelphia Eagles**, per the 49ers' July uniform schedule. The game was first set for Sunday night, and the NFL moved it to 4:25 p.m. ET on FOX. It is the first time this season the 49ers wear a 1994 throwback at Levi's Stadium.
 
-Before that, San Francisco plays **Week 16 at Kansas City on Sunday, December 27, at 4:25 p.m. ET on CBS**, with the white road jersey on the team's schedule. Week 18 at Arizona is also listed as white.
+Before that, San Francisco lost **20-9 at Kansas City in Week 16 on Sunday, December 27**, in the white road jersey with the gold helmet and gold pants, as ESPN's game highlights show. Week 18 at Arizona is also listed as white.
 
 ## More 49ers And Chargers Uniform Coverage
 

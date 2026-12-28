@@ -6,8 +6,8 @@
  "note": "Built by scripts/build-uniform-records.mjs from the ColorWay Sports NFL uniform tracker (worn looks only, logged from game photos) and ESPN final scores. Do not hand-edit.",
  "totals": {
   "teams": 32,
-  "gamesPlayed": 236,
-  "teamGamesCounted": 472,
+  "gamesPlayed": 238,
+  "teamGamesCounted": 476,
   "teamGamesUnlogged": 0
  },
  "teams": [
@@ -4311,9 +4311,9 @@
    "key": "chiefs",
    "name": "Kansas City Chiefs",
    "nickname": "Chiefs",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 9,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 10,
    "l": 5,
    "t": 0,
    "missing": [],
@@ -4331,7 +4331,7 @@
       "#FFFFFF"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/chiefs-red-home.jpg",
-     "w": 6,
+     "w": 7,
      "l": 1,
      "t": 0,
      "games": [
@@ -4403,6 +4403,16 @@
        "teamScore": 20,
        "oppScore": 23,
        "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "San Francisco 49ers",
+       "home": true,
+       "teamScore": 20,
+       "oppScore": 9,
+       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -4521,9 +4531,9 @@
    "key": "raiders",
    "name": "Las Vegas Raiders",
    "nickname": "Raiders",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
-   "w": 5,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
+   "w": 6,
    "l": 9,
    "t": 0,
    "missing": [],
@@ -4541,7 +4551,7 @@
       "#A5ACAF"
      ],
      "img": "/images/posts/nfl-tracker-jerseys/raiders-black-home.jpg",
-     "w": 1,
+     "w": 2,
      "l": 6,
      "t": 0,
      "games": [
@@ -4613,6 +4623,16 @@
        "teamScore": 30,
        "oppScore": 31,
        "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Tennessee Titans",
+       "home": true,
+       "teamScore": 16,
+       "oppScore": 10,
+       "result": "W",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -7567,10 +7587,10 @@
    "key": "49ers",
    "name": "San Francisco 49ers",
    "nickname": "49ers",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 13,
-   "l": 1,
+   "l": 2,
    "t": 0,
    "missing": [],
    "combos": [
@@ -7677,7 +7697,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/49ers-white-road.jpg",
      "w": 3,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "games": [
       {
@@ -7718,6 +7738,16 @@
        "teamScore": 33,
        "oppScore": 23,
        "result": "W",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Kansas City Chiefs",
+       "home": false,
+       "teamScore": 9,
+       "oppScore": 20,
+       "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }
      ]
@@ -8388,10 +8418,10 @@
    "key": "titans",
    "name": "Tennessee Titans",
    "nickname": "Titans",
-   "gamesPlayed": 14,
-   "gamesCounted": 14,
+   "gamesPlayed": 15,
+   "gamesCounted": 15,
    "w": 3,
-   "l": 11,
+   "l": 12,
    "t": 0,
    "missing": [],
    "combos": [
@@ -8488,7 +8518,7 @@
      ],
      "img": "/images/posts/nfl-tracker-jerseys/titans-white-road.jpg",
      "w": 1,
-     "l": 3,
+     "l": 4,
      "t": 0,
      "games": [
       {
@@ -8528,6 +8558,16 @@
        "home": false,
        "teamScore": 20,
        "oppScore": 37,
+       "result": "L",
+       "link": "/stories/nfl-uniform-tracker-2026"
+      },
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "Las Vegas Raiders",
+       "home": false,
+       "teamScore": 10,
+       "oppScore": 16,
        "result": "L",
        "link": "/stories/nfl-uniform-tracker-2026"
       }

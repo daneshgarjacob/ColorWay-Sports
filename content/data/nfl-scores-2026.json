@@ -2499,28 +2499,6 @@
   ],
   "16": [
    {
-    "id": "401873152",
-    "week": 16,
-    "date": "2026-12-27",
-    "kickoff": "2026-12-27T21:05Z",
-    "home": "Las Vegas Raiders",
-    "away": "Tennessee Titans",
-    "homeScore": 0,
-    "awayScore": 0,
-    "final": false
-   },
-   {
-    "id": "401873153",
-    "week": 16,
-    "date": "2026-12-27",
-    "kickoff": "2026-12-27T21:25Z",
-    "home": "Kansas City Chiefs",
-    "away": "San Francisco 49ers",
-    "homeScore": 0,
-    "awayScore": 0,
-    "final": false
-   },
-   {
     "id": "401873146",
     "week": 16,
     "date": "2026-12-27",
@@ -2584,6 +2562,28 @@
     "away": "Cleveland Browns",
     "homeScore": 23,
     "awayScore": 20,
+    "final": true
+   },
+   {
+    "id": "401873152",
+    "week": 16,
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T21:05Z",
+    "home": "Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "homeScore": 16,
+    "awayScore": 10,
+    "final": true
+   },
+   {
+    "id": "401873153",
+    "week": 16,
+    "date": "2026-12-27",
+    "kickoff": "2026-12-27T21:25Z",
+    "home": "Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "homeScore": 20,
+    "awayScore": 9,
     "final": true
    },
    {

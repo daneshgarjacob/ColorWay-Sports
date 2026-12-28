@@ -42,9 +42,9 @@ A combination here means all three pieces. The Bears in a navy jersey with white
 
 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:440px;margin:1em auto 1.4em;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-scarlet-home.jpg" alt="San Francisco 49ers scarlet home jersey, 7-0 in 2026 with the gold helmet and gold pants" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; 7-0</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/chiefs-red-home.jpg" alt="Kansas City Chiefs red home jersey, 6-1 in 2026 with the red helmet and white pants" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Chiefs &middot; 6-1, off the list</figcaption></figure></div>
 
-San Francisco has not worn scarlet and gold since it beat Seattle 20-17 on November 29. All seven games have been at home. The 49ers are **10-0 in everything except their regular white jersey**, counting one win each in the red 1994 throwback, the white 1994 throwback and the black Rivalries uniform, and **3-1 in the regular white** on the road. Their only loss of the season came in white, 29-20 at Atlanta, on the day the Falcons wore their 1966 throwback.
+San Francisco has not worn scarlet and gold since it beat Seattle 20-17 on November 29. All seven games have been at home. The 49ers are **10-0 in everything except their regular white jersey**, counting one win each in the red 1994 throwback, the white 1994 throwback and the black Rivalries uniform, and **3-1 in the regular white** on the road. Their only loss through Week 15 came in white, 29-20 at Atlanta, on the day the Falcons wore their 1966 throwback. (San Francisco wore the regular white again at Kansas City on December 27 and lost 20-9, so that jersey is now 3-2. Everything else is still 10-0.)
 
-Kansas City is off the list. The [Chiefs](/uniform-records/kansas-city-chiefs) won their first six games in red, five at home and one at Miami, where the Dolphins wore white, and then lost 23-20 to New England at home on Monday night. The Chiefs are **6-1 in red and 3-4 in white**: 3-3 in white over red pants and 0-1 in white over white pants. The [Rams](/uniform-records/los-angeles-rams) are off it too. Their white jersey with royal pants was 3-0 before a 27-12 loss at San Francisco in Week 14.
+Kansas City is off the list. The [Chiefs](/uniform-records/kansas-city-chiefs) won their first six games in red, five at home and one at Miami, where the Dolphins wore white, and then lost 23-20 to New England at home on Monday night. The Chiefs are **6-1 in red and 3-4 in white**: 3-3 in white over red pants and 0-1 in white over white pants. (Those are the records through Week 15. Kansas City wore red over white again on December 27 and beat the 49ers 20-9, so red is now 7-1.) The [Rams](/uniform-records/los-angeles-rams) are off it too. Their white jersey with royal pants was 3-0 before a 27-12 loss at San Francisco in Week 14.
 
 The 4-0 and 3-0 groups are where the pants matter. Buffalo is 4-0 in **all white**, every one of them on the road, and 1-1 in the same helmet and jersey with royal pants. Minnesota is 4-0 on the road in white with **purple pants**. Seattle has the sharpest split in the league: **4-0 in all navy** at home, against the Patriots, Chargers, Cardinals and Giants, and **0-2 in the navy jersey with wolf grey pants** at home, against the 49ers and Bears.
 
@@ -103,7 +103,7 @@ The last version of this story put four jerseys on watch. Two are still unbeaten
 
 Here is what is at stake in each Week 16 game, December 24 to 28, using the look each team has confirmed, scheduled or is expected to wear on its own schedule page, all of them linked from our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026). Records in this section are by jersey, with all pants counted together. Expected looks are projections until the team posts its game-week uniform, and we log what is actually worn in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
-Most of the lists above get the week off. Miami wore aqua, not white. San Francisco is scheduled in white, not scarlet. One winless combination came out and won: the Buccaneers' white jersey with white pants was 0-4 and is now 1-4 after a 26-9 win at Atlanta on Sunday. One unbeaten combination could have shown up, the Commanders' all burgundy (3-0), but Washington wore gold pants with the burgundy jersey at Minnesota.
+Most of the lists above get the week off. Miami wore aqua, not white. San Francisco wore white, not scarlet. One winless combination came out and won: the Buccaneers' white jersey with white pants was 0-4 and is now 1-4 after a 26-9 win at Atlanta on Sunday. One unbeaten combination could have shown up, the Commanders' all burgundy (3-0), but Washington wore gold pants with the burgundy jersey at Minnesota.
 
 ### The Five We Are Watching
 
@@ -127,8 +127,8 @@ Most of the lists above get the week off. Miami wore aqua, not white. San Franci
 - **Cardinals at Saints (Sunday, final: Saints 41-16):** Cardinals Cardinal Red (worn), now **2-3**. Saints white alternate with the white helmet (worn), now **2-1**.
 - **Patriots at Jets (Sunday, final: Jets 34-0):** Patriots white with silver pants (worn), now **3-5** in the jersey and 1-2 in this combination. Jets Gotham City Rivalries (worn), now **1-0**.
 - **Browns at Ravens (Sunday, final: Ravens 23-20 in overtime):** Browns white with orange pants (worn), now **1-6** in the jersey and 0-2 in this combination. Ravens purple with black pants (worn), now **3-2** in the jersey and 2-0 in this combination.
-- **Titans at Raiders:** Titans white (expected), **1-5**. Raiders black (expected), **1-6**.
-- **49ers at Chiefs:** 49ers white (scheduled), **3-1**, the only jersey San Francisco has lost in. Chiefs red (expected), **6-1**.
+- **Titans at Raiders (Sunday, final: Raiders 16-10):** Titans white with light blue pants (worn), now **1-6** in the jersey and 1-4 in this combination. Raiders black with silver pants (worn), now **2-6**. That is all eight Raiders home games.
+- **49ers at Chiefs (Sunday, final: Chiefs 20-9):** 49ers white with gold pants (worn), now **3-2**, the only jersey San Francisco has lost in. Chiefs red with white pants (worn), now **7-1**. Kansas City is 6-1 at home.
 - **Jaguars at Cowboys (Sunday night):** Jaguars black (confirmed), **first game of 2026**. Cowboys Arctic White Color Rush (confirmed), **2-0**.
 - **Giants at Lions (Monday night):** Giants white (confirmed), **2-2**. Lions black (confirmed), **2-0**.
 - **Byes:** none.
@@ -175,7 +175,7 @@ They wore aqua over white pants at home against the Chargers on Sunday, December
 
 **What is the Titans' record in their light blue jersey?**
 
-2-5 in 2026: 2-4 with white pants and 0-1 with light blue pants. The wins came over Washington in Week 13 and Indianapolis in Week 15. Tennessee is 1-5 in white.
+2-5 in 2026: 2-4 with white pants and 0-1 with light blue pants. The wins came over Washington in Week 13 and Indianapolis in Week 15. Tennessee is 1-6 in white.
 
 **What is the Browns' record in brown jerseys?**
 

@@ -2,7 +2,7 @@
 title: "Every San Francisco 49ers Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 author: "colorway-sports-staff"
 excerpt: "49ers jerseys 2026, ranked and graded: scarlet, white, both 1994 throwback uniforms and the all-black Rivalries set, with every date San Francisco wears them."
 gradient: "linear-gradient(135deg, #AA0000 0%, #1d1d1d 55%, #B3995D 130%)"
@@ -147,7 +147,7 @@ We rank the red 1994 throwback first with an A-. The scarlet body, white numbers
 
 **What jersey are the 49ers wearing this week?**
 
-Week 16 is at the Kansas City Chiefs on Sunday, December 27, at 4:25 p.m. ET, and San Francisco is scheduled in white with the gold helmet. Week 17 is at home against the Eagles on Sunday, January 3, at 4:25 p.m. ET, in the red 1994 throwback, which the team has announced. Every week is on our [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
+Week 17 is at home against the Eagles on Sunday, January 3, at 4:25 p.m. ET, in the red 1994 throwback, which the team has announced. In Week 16 at the Kansas City Chiefs, on Sunday, December 27, San Francisco wore the gold helmet, white jersey and gold pants and lost 20-9. Every week is on our [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026).
 
 **Do the 49ers have a new jersey in 2026?**
 

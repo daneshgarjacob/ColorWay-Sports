@@ -105,7 +105,7 @@ The biggest win in any Rivalries uniform this season: **42-7 over the Colts** on
 <img src="/images/posts/nfl-rivalries-uniforms-2026-ranked/rivalries-2025-49ers.jpg" alt="San Francisco 49ers Rivalries jersey, all black with red numbers outlined in gold and a gold Faithful script" style="display:block;width:100%;height:auto;margin:0 auto 0.5em;border-radius:10px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0 0 1.6em;">via Nike</p>
 
-**27-12 over the Rams** on December 13, in the black helmet, black jersey and black pants. The 49ers are 13-1 and 7-0 in their other home games, so this one proves the least of the 11. See the [49ers uniform schedule](/stories/49ers-uniform-schedule-2026).
+**27-12 over the Rams** on December 13, in the black helmet, black jersey and black pants. The 49ers are 13-2 and 7-0 in their other home games, so this one proves the least of the 11. See the [49ers uniform schedule](/stories/49ers-uniform-schedule-2026).
 
 ### Seattle Seahawks: 1-0 In Wolf Grey
 

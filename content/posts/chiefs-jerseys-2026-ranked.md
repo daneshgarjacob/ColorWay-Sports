@@ -2,7 +2,7 @@
 title: "Every Kansas City Chiefs Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Kansas City Chiefs jerseys 2026, ranked: red at home and white on the road, both graded, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #E31837 0%, #7d0d1f 55%, #FFB81C 130%)"
 author: "colorway-sports-staff"
@@ -44,7 +44,7 @@ It grades an A-. It is one of the better road uniforms in the league. It sits se
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Chiefs/status/2098003568456241573"></a></blockquote>
 </div>
 
-The red home jersey has white numbers with gold trim, the same striped sleeves and the AFL patch, worn under the red helmet, usually with white pants. It is the jersey for all eight home games at Arrowhead: the Denver Broncos, Indianapolis Colts, Los Angeles Chargers, New York Jets, Arizona Cardinals, New England Patriots, San Francisco 49ers and Las Vegas Raiders. It opened the season on Monday night against Denver with white pants, and Kansas City won 31-10. The December pair, the Patriots on Monday, December 21 and the 49ers the following Sunday, is the best stretch on the calendar.
+The red home jersey has white numbers with gold trim, the same striped sleeves and the AFL patch, worn under the red helmet, usually with white pants. It is the jersey for all eight home games at Arrowhead: the Denver Broncos, Indianapolis Colts, Los Angeles Chargers, New York Jets, Arizona Cardinals, New England Patriots, San Francisco 49ers and Las Vegas Raiders. It opened the season on Monday night against Denver with white pants, and Kansas City won 31-10. The December pair, a 23-20 loss to the Patriots on Monday, December 21 and a 20-9 win over the 49ers the following Sunday, was the best stretch on the calendar.
 
 This jersey also covers the one variation the Chiefs allow themselves: red pants with the red jersey, the all-red look they bring out for select prime-time home games. It has no announced 2026 date. It is still the red jersey, not a separate uniform, and it is one of the few monochrome looks in the league that works, because the red is deep enough to hold its shape under the lights.
 
@@ -77,7 +77,7 @@ We rank the red home jersey first and grade it an A. The red is rich without bei
 
 **What jersey are the Chiefs wearing this week?**
 
-Week 16 is at home against the San Francisco 49ers on Sunday, December 27, at 4:25 p.m. ET, and Kansas City is projected in the red helmet and red jersey. Week 17 is at the Chargers on Saturday, January 2, at 8:00 p.m. ET, and the Chiefs are projected in white. Every week is on our [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026).
+Week 17 is at the Chargers on Saturday, January 2, at 8:00 p.m. ET, and the Chiefs are projected in white. In Week 16 at home against the San Francisco 49ers, on Sunday, December 27, Kansas City wore the red helmet, red jersey and white pants and won 20-9. Every week is on our [Chiefs 2026 uniform schedule](/stories/chiefs-uniform-schedule-2026).
 
 **Do the Chiefs have a new jersey in 2026?**
 

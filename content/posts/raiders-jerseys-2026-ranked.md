@@ -2,7 +2,7 @@
 title: "Every Las Vegas Raiders Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 excerpt: "Las Vegas Raiders jerseys 2026, ranked: the white road jersey and the black home jersey, graded with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #101820 0%, #3a3a3a 55%, #A5ACAF 130%)"
 author: "colorway-sports-staff"
@@ -77,7 +77,7 @@ We rank the white road jersey first and grade it a B+. Black numbers on white gi
 
 **What jersey are the Raiders wearing this week?**
 
-Week 16 is at home against the Tennessee Titans on Sunday, December 27, at 4:05 p.m. ET, and Las Vegas is projected in the silver helmet and black jersey. Week 17 is at the Cardinals on Sunday, January 3, at 4:05 p.m. ET, and the Raiders are projected in white. Every week is on our [Raiders 2026 uniform schedule](/stories/raiders-uniform-schedule-2026).
+Week 17 is at the Cardinals on Sunday, January 3, at 4:05 p.m. ET, and the Raiders are projected in white. In Week 16 at home against the Tennessee Titans, on Sunday, December 27, Las Vegas wore the silver helmet, black jersey and silver pants and won 16-10. Every week is on our [Raiders 2026 uniform schedule](/stories/raiders-uniform-schedule-2026).
 
 **Do the Raiders have a new jersey in 2026?**
 
