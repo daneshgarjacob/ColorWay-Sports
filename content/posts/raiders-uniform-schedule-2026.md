@@ -22,6 +22,8 @@ The Raiders published their 2026 home game themes and named a uniform for exactl
 
 **Update, December 13: what the Raiders wore in Week 14.** Las Vegas lost **41-18 to the Los Angeles Chargers** at home, coming off its Week 13 bye, in the home set, **the silver helmet, black jersey and silver pants**, as ESPN's game photos show. The Chargers wore the white helmet, white jersey and white pants, as on their September 1 schedule. Week 15 is at home again against the **Denver Broncos on Sunday, December 20, at 4:25 p.m. ET on CBS**, where we expect black; Denver's published schedule has the Broncos in Summit White. Every Week 14 look is in our [NFL Week 14 uniform guide](/stories/nfl-week-14-uniforms-2026), and Week 15 is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026).
 
+**Next season:** the Raiders are due to get a new Nike uniform in 2027. See [when do the Raiders get a Rivalries uniform](/stories/when-do-the-raiders-get-a-rivalries-uniform).
+
 Want them graded instead? Here is [every Las Vegas Raiders jersey ranked](/stories/raiders-jerseys-2026-ranked), worst to best.
 
 ## The Full 2026 Raiders Uniform Schedule, Week by Week

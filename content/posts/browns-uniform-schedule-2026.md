@@ -73,7 +73,7 @@ Eight home games at Huntington Bank Field, nine on the road, and a Week 11 bye.
 
 Cleveland is unusual. Most teams have one alternate; the Browns have effectively three routes out of the base uniform, and two of them are helmets rather than jerseys.
 
-**The brown home set.** Orange helmet, brown jersey, and a choice of white or brown pants. This is the base and it is the correct one. The orange helmet is the most recognisable thing the franchise owns, largely because it is the only logo-free helmet in the league and has been for most of eighty years.
+**The brown home set.** Orange helmet, brown jersey, and a choice of white or brown pants. This is the base and it is the correct one. The orange helmet is the most recognisable thing the franchise owns, largely because it is the only logo-free helmet in the league and has been for most of eighty years ([why the Browns have no helmet logo](/stories/why-dont-the-browns-have-a-logo-on-their-helmet)).
 
 **The white road set.** Same helmet, white jersey, usually with white or brown pants.
 

@@ -3,7 +3,7 @@ title: "Why Do NHL Teams Wear Dark Jerseys At Home? The 2003 Switch, The Third J
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-11-17"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-29"
 excerpt: "Why do NHL teams wear dark jerseys at home? For 33 seasons the home team wore white. In 2003-04 the league flipped it back so teams could show off their colors and third jerseys at home. Here is the full history, and the home teams wearing white this season."
 gradient: "linear-gradient(135deg, #0B1424 0%, #1d3a6b 55%, #C8102E 130%)"
 cardStyle: words
@@ -21,6 +21,7 @@ So why do NHL teams wear dark jerseys at home now? The short answer is third jer
 
 - **Why do NHL teams wear dark at home?** Since 2003-04, the rule has been dark at home and white on the road. ESPN reported in 2025 that the switch was made in part so home teams could wear their third jerseys in front of their fans. Most of those thirds were dark.
 - **When did the NHL switch to dark at home?** The 2003-04 season. The league approved it in December 2002. It was the first season since 1969-70 that home teams wore dark.
+- **Was it after the lockout?** No. The switch came one season before the 2004-05 lockout. What changed after it was the cut of the jersey: the tighter Reebok Edge uniforms arrived in 2007-08.
 - **Did NHL home teams used to wear white?** Yes. From 1970-71 through 2002-03, the home team wore white (the Kings and Seals wore yellow) and the visitors wore dark.
 - **Why did the NHL go to white at home in 1970?** White sweaters were hard to keep clean on the road. NHL chief branding officer Brian Jennings told ESPN that white showed "a lot of stains and puck marks."
 - **Do any NHL teams wear white at home now?** Yes, on certain nights. In 2026-27 the Islanders, Canadiens, Avalanche and Stars all have white Hometown Remix jerseys they wear at home, and the Flyers and Golden Knights have each worn their regular white at home once already.
@@ -113,6 +114,10 @@ Because the NHL changed its rule for the 2003-04 season. The switch was made in 
 **When did NHL home teams start wearing dark jerseys?**
 
 The 2003-04 season. The NHL's board of governors approved the change in December 2002. Before 1970, home teams also wore dark.
+
+**Did the NHL switch to dark at home after the 2005 lockout?**
+
+No. Home teams were already in dark in 2003-04, the last season before the lockout wiped out 2004-05. [ESPN dates the change to 2003-04](https://www.espn.com/nhl/story/_/id/47288818/nhl-board-governors-color-vs-color-jersey-matchups) and says it was made in part for third jerseys.
 
 **Did NHL teams used to wear white at home?**
 

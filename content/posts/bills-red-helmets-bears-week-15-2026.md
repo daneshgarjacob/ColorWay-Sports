@@ -47,7 +47,7 @@ When Buffalo published the jersey for every 2026 home game before the season, We
 
 ## The History Of The Red Helmet
 
-- Buffalo began play in the AFL in 1960 in white helmets and **changed to a red shell in 1984**, per NFL.com.
+- Buffalo's first helmet, in 1960, was silver, and the white one came in 1962, according to [the Chiefs' history of AFL helmets](https://www.chiefs.com/news/hall-of-honor-features-afl-helmet-history-13211124). The Bills **changed from white to red in 1984** because three of their four division opponents [also wore white helmets](https://www.buffalobills.com/news/untold-uniform-stories-fergie-behind-helmet-color-change-5122371).
 - The Bills **wore the red helmet from 1984 until their 2011 rebrand**, when they went back to white, per NFL.com. That span includes Buffalo's four straight Super Bowl trips, after the 1990 to 1993 seasons.
 - It came back for one game last season: the **Week 18 home finale against the Jets**, the last regular-season game at the old Highmark Stadium, worn with the blue jersey and white pants, the same combination as Saturday.
 - On August 25 the Bills announced the red helmet for this year's **Christmas Day game at Denver**, with the white jersey and white pants. Buffalo wore it and won 24-20.

@@ -86,7 +86,7 @@ The Miami Dolphins built one of the most talked-about sets of that first wave, t
 
 The program continues expanding by division, and the 2026 wave brought in the AFC South and the NFC North: the Texans, Colts, Jaguars, and Titans on one side and the Bears, Lions, Packers, and Vikings on the other, all revealed together on August 25. Some of the best rivalries in the league, Bears-Packers chief among them, now have their own one-game uniforms.
 
-The rest of the league now has dates too. **The AFC West and the NFC East are up in 2027**, which brings in Chiefs-Raiders and Cowboys-Eagles, two of the loudest rivalries in the sport. **The AFC North and the NFC South follow in 2028**, closing the loop with Steelers-Ravens. By the end of 2028 all 32 clubs will own a Rivalries set.
+The rest of the league now has dates too. **The AFC West and the NFC East are up in 2027**, which brings in Chiefs-Raiders and Cowboys-Eagles, two of the loudest rivalries in the sport. **The AFC North and the NFC South follow in 2028**, closing the loop with Steelers-Ravens. By the end of 2028 all 32 clubs will own a Rivalries set. More on the next group: [when do the Raiders get a Rivalries uniform](/stories/when-do-the-raiders-get-a-rivalries-uniform).
 
 It is worth understanding why the league is in no hurry to stop. The 2025 launch, the AFC East and NFC West class, became Fanatics' highest-selling product launch ever. Whatever you make of any individual uniform, the program is not a design experiment the league is testing. It is the most commercially successful thing Nike and the NFL have done with jerseys in years, and that is why it is rolling through every division rather than quietly disappearing after one wave.
 

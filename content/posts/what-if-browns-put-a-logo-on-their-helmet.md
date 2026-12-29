@@ -102,7 +102,7 @@ See what the Browns wear every week on our [Browns 2026 uniform schedule](/stori
 
 **Why don't the Browns have a logo on their helmet?**
 
-They never added one. The Browns started in plain white helmets, moved to orange in the early 1950s and kept the shell blank except for the center stripe. Over time the plain helmet became the team's identity, and the team has used the helmet as its main logo since 1970.
+The short story is in [why don't the Browns have a logo on their helmet](/stories/why-dont-the-browns-have-a-logo-on-their-helmet). They never added one. The Browns started in plain white helmets, moved to orange in the early 1950s and kept the shell blank except for the center stripe. Over time the plain helmet became the team's identity, and the team has used the helmet as its main logo since 1970.
 
 **Are the Browns the only NFL team without a helmet logo?**
 
@@ -118,7 +118,7 @@ The orange helmet. The Browns call it their main logo since 1970, and they refre
 
 **When did the Browns get orange helmets?**
 
-In the early 1950s, after the team's white-helmet start. Sources differ on the exact season: some say 1950 and the AP says 1952.
+They first wore orange in 1950, for night games, and made it the full-time color in 1952, according to the team.
 
 **Did the Browns add a helmet logo in their 2015 rebrand?**
 

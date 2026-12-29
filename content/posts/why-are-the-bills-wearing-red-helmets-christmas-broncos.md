@@ -3,7 +3,7 @@ title: "Why Are The Bills Wearing Red Helmets? The 1984 To 2011 Helmet Returns F
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-21"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-29"
 excerpt: "Why are the Bills wearing red helmets on Christmas? Buffalo wore a red helmet from 1984 until its 2011 rebrand, the era of four straight Super Bowl trips, and the team announced in August that it would bring the red shell back with white jerseys and white pants for Christmas Day at Denver. The Bills won 24-20. Here is the history and the Bills' 3-0 record in it since it came back."
 gradient: "linear-gradient(135deg, #C60C30 0%, #00338D 60%, #0b1d45 130%)"
 cardStyle: words
@@ -43,7 +43,9 @@ The jersey and pants are Buffalo's regular road set. The helmet is the only thro
 
 ## Why Did The Bills Have Red Helmets?
 
-**Buffalo wore white helmets when it started play in the AFL in 1960, then changed to a red shell in 1984** to help quarterback Joe Ferguson pick out his teammates from the opponents, according to [NFL.com](https://www.nfl.com/news/bills-to-bring-back-red-helmet-in-2025-regular-season-finale-vs-jets). The Bills kept the red helmet until their 2011 rebrand, when they went back to white.
+**Buffalo changed from a white helmet to a red one in 1984 so its players would stand out.** Three of the Bills' four division opponents, the Colts, Dolphins and Patriots, also wore white helmets, according to [the Bills' own story on the change](https://www.buffalobills.com/news/untold-uniform-stories-fergie-behind-helmet-color-change-5122371). Coach Kay Stephenson wanted more contrast on the field, and thought it could help quarterback Joe Ferguson find his teammates.
+
+**White was not the first color, either.** The first Bills helmet, in 1960, was silver. [The Chiefs' history of AFL helmets](https://www.chiefs.com/news/hall-of-honor-features-afl-helmet-history-13211124) says owner Ralph Wilson copied the Detroit Lions, his hometown team. In 1962 the silver gave way to a white helmet with a standing buffalo, which [the Bills' photo history](https://www.buffalobills.com/photos/photos-buffalo-bills-uniforms-through-the-years) shows in red. The Bills kept the red helmet until their 2011 rebrand, when they went back to white.
 
 That span is the best stretch in team history. Jim Kelly arrived in 1986, and his four Super Bowl appearances all came in the red helmet, per NFL.com. The Bills' own list of [the top five red-helmet games](https://www.buffalobills.com/news/top-5-bills-games-in-the-red-helmets) includes all four of the AFC Championship wins that sent Buffalo to those Super Bowls.
 
@@ -81,7 +83,11 @@ From 1984 until their 2011 rebrand, per NFL.com. Since then: the 2025 finale aga
 
 **Why did the Bills switch to red helmets in 1984?**
 
-To help quarterback Joe Ferguson tell his teammates apart from the opponents, according to NFL.com.
+For contrast. The Colts, Dolphins and Patriots, three of Buffalo's four division opponents, all wore white helmets too, according to the Bills. The team thought a red one could help quarterback Joe Ferguson find his teammates.
+
+**What color was the Bills' first helmet?**
+
+Silver, in 1960, modeled on the Detroit Lions. The white helmet with a red standing buffalo came in 1962.
 
 **Did the Bills wear red helmets on Christmas?**
 
@@ -103,4 +109,4 @@ The Bills, 24-20, in Denver on Friday, December 25, 2026.
 
 Their white helmet, Midnight Navy alternate jersey and white pants.
 
-*Sources: the Buffalo Bills' Christmas red helmet announcement (August 25, 2026) and "Top 5 Bills games in the red helmets" (July 22, 2025), NFL.com's 2025 red helmet story, the Bills' posts on X, including the December 22 Week 16 uniform graphic and the Christmas Day game photos, the Denver Broncos' Midnight Navy announcement (August 12, 2026) and Christmas Day game photos, and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Buffalo Bills, the Denver Broncos or the NFL.*
+*Sources: the Buffalo Bills' Christmas red helmet announcement (August 25, 2026) and "Top 5 Bills games in the red helmets" (July 22, 2025), the Bills' story on the 1984 helmet change and photo history of their uniforms, the Chiefs' history of AFL helmets, NFL.com's 2025 red helmet story, the Bills' posts on X, including the December 22 Week 16 uniform graphic and the Christmas Day game photos, the Denver Broncos' Midnight Navy announcement (August 12, 2026) and Christmas Day game photos, and ESPN's box scores, game photos and schedule. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Buffalo Bills, the Denver Broncos or the NFL.*

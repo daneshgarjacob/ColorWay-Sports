@@ -5,8 +5,8 @@ tag: "College"
 league: "college"
 source: "@BYUfootball"
 sourceUrl: "https://x.com/BYUfootball/status/2137578252478886097"
-link: "/stories/bowl-game-uniforms-2026-27"
-linkLabel: "Every bowl and playoff uniform"
+link: "/stories/what-is-byu-wearing-in-the-peach-bowl"
+linkLabel: "What BYU is wearing and its record in it"
 ---
 **BYU** posted its "Gameday Threads" graphic for the Peach Bowl on Monday with the caption "had to go classic for the @CFAPeachBowl." It shows a **white helmet** with two royal blue stripes and a royal blue facemask, a **white jersey** with royal blue numbers and royal blue sleeve stripes, and **royal blue pants** with white stripes down the side.
 
