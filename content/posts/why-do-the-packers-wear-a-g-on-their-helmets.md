@@ -3,7 +3,7 @@ title: "Why Do The Packers Wear A G On Their Helmets? The 1961 Story Behind The 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-22"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-29"
 excerpt: "Why do the Packers wear a G on their helmets? Green Bay had no helmet logo until 1961. Vince Lombardi wanted one, a St. Norbert College art student named John Gordon sketched it in the shape of a football, and it was approved within 24 hours. What the G stands for (not greatness), when it became an oval, why Georgia and Grambling have one too, and why it is still on the cream Rivalries helmet."
 gradient: "linear-gradient(135deg, #203731 0%, #0d1714 55%, #FFB612 130%)"
 coverImage: "/images/posts/why-do-the-packers-wear-a-g-on-their-helmets/hall-of-fame-helmet.jpg"
@@ -75,6 +75,8 @@ If you have heard that the G stands for "greatness," you have heard a story that
 ## Why Georgia's G Looks Like The Packers' G
 
 Georgia's red helmet carries a black and white G that looks a lot like Green Bay's, and it came three years later. Christl wrote that Georgia coach Vince Dooley proposed putting a G on the helmet, that it was designed by a commercial artist married to a newly hired assistant coach with no ties to the Packers, and that Georgia first wore it in 1964. Because it looked so much like Green Bay's, athletic director Joel Eaves "called for permission which was granted," Christl wrote. The Atlanta Journal-Constitution has identified the designer as Anne Donaldson, wife of assistant coach John Donaldson.
+
+The Georgia side of the story: [why Georgia and the Packers have the same logo](/stories/why-do-georgia-and-the-packers-have-the-same-logo).
 
 Georgia does not pay for it. Athletics spokesman Claude Felton told the Journal-Constitution's Q&A on the News column that the school does not pay the Packers to use the G.
 
@@ -163,7 +165,7 @@ Yes. The team's photos from the October 11, 2026 game against the Bears show the
 
 **What color is the Packers G?**
 
-On the standard gold helmet, a dark green G inside a white oval with a dark green outline.
+On the standard gold helmet, a white G on a dark green oval.
 
 **Why is it a G and not a P for Packers?**
 
