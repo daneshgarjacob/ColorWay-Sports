@@ -26,7 +26,7 @@ teams: ["cleveland-browns"]
 
 Paul Brown did, and there is a story about it.
 
-Leo Murphy was a longtime trainer for the Browns. He told [Cleveland Scene](https://www.clevescene.com/news/logo-no-go-1836289/) that he put a decal on a helmet in the 1950s and showed it to the coach. Brown turned it down. In Murphy's telling, he said, "We don't want them to look like automobile racers out there."
+Leo Murphy was a longtime trainer for the Browns. He told [Cleveland Scene](https://www.clevescene.com/news/logo-no-go-1836289/) that he put a decal on a helmet in the 1950s and showed it to the coach. Brown turned it down. As Murphy remembered it, Brown did not want his players looking like race car drivers.
 
 That is one man's memory, and we have not found a team statement that gives an official reason. But it fits what happened next, which is nothing. The side of the helmet stayed empty.
 
