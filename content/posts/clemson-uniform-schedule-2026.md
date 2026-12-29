@@ -3,7 +3,7 @@ title: "Clemson Uniform Schedule 2026: Every Jersey and When the Tigers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-29"
 excerpt: "What Clemson wears every game in 2026, starting with orange in Baton Rouge on opening night, week by week."
 gradient: "linear-gradient(135deg, #F56600 0%, #b84a00 55%, #522D80 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Clemson opens the season in Baton Rouge, and because of who they are playing, they open it in orange. This is the full Clemson 2026 uniform schedule: the orange home set, the white road set, the tiger paw, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 29:** Clemson posted locker room photos before the Pop-Tarts Bowl against Oklahoma State, captioned "Suited up": an **orange helmet** and an **orange jersey** in each stall, with the Pop-Tarts Bowl logo on the center stripe at the back of the helmets. The pants were not clearly shown.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ClemsonFB/status/2137985839321788493"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Clemson's locker room before the Pop-Tarts Bowl, December 29, via <a href="https://x.com/ClemsonFB" target="_blank" rel="noopener">@ClemsonFB</a></p>
 
 **Update, November 28:** Clemson wore **orange head to toe**, helmet, jersey and pants, against South Carolina, confirmed from ESPN's game highlights, and won the Palmetto Bowl **21-17**. South Carolina wore a black helmet, white jersey and white pants. The regular season is complete at 8-4. Clemson's bowl game is the **Pop-Tarts Bowl** against **Oklahoma State** on Tuesday, December 29, 5:30 p.m. ET on ESPN, at Camping World Stadium in Orlando, Fla. Clemson is the home team in ESPN's listing: **orange jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
