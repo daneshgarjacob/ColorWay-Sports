@@ -2318,12 +2318,30 @@
    ]
   ]
  },
+ "/images/posts/when-do-the-raptors-wear-the-dino-jersey/cover.jpg": {
+  "w": 1078,
+  "v": [
+   [
+    800,
+    "/images/posts/when-do-the-raptors-wear-the-dino-jersey/cover.w800.webp"
+   ]
+  ]
+ },
  "/images/posts/why-are-the-49ers-wearing-throwbacks-against-the-eagles/cover.jpg": {
   "w": 1571,
   "v": [
    [
     800,
     "/images/posts/why-are-the-49ers-wearing-throwbacks-against-the-eagles/cover.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.jpg": {
+  "w": 1536,
+  "v": [
+   [
+    800,
+    "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.w800.webp"
    ]
   ]
  },
@@ -2548,6 +2566,15 @@
    [
     800,
     "/images/posts/why-does-oklahoma-state-have-sprinkles-on-its-helmet/cover.w800.webp"
+   ]
+  ]
+ },
+ "/images/posts/why-does-texas-have-a-rose-on-its-helmet/cover.jpg": {
+  "w": 1579,
+  "v": [
+   [
+    800,
+    "/images/posts/why-does-texas-have-a-rose-on-its-helmet/cover.w800.webp"
    ]
   ]
  },

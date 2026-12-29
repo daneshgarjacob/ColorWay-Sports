@@ -93,7 +93,7 @@ Two more nights stand out:
 
 Sunset Vice was the odd one out. It was an Earned Edition, a bonus jersey for teams that made the 2018 playoffs, and the Heat [scheduled it for three home games](https://www.cbsnews.com/amp/miami/news/miami-heat-unveil-new-sunset-vice-uniforms) that December.
 
-ViceVersa was [billed as the finale](https://www.nba.com/heat/news/everything-to-know-about-viceversa-2020). It did not stay that way. The white Vice came back in [January 2025](https://andscape.com/features/miami-heat-vice-jerseys-back-after-nearly-five-year-absence/). The black Vice Nights [came back last season](https://www.nba.com/heat/news/heat-welcomes-back-iconic-vice-nights-uniform). Now it is ViceWave's turn. The full story is in our [Heat logo and jersey history](/stories/miami-heat-logo-and-jersey-history).
+ViceVersa was [billed as the finale](https://www.nba.com/heat/news/everything-to-know-about-viceversa-2020). It did not stay that way. The white Vice came back in [January 2025](https://andscape.com/features/miami-heat-vice-jerseys-back-after-nearly-five-year-absence/). The black Vice Nights [came back last season](https://www.nba.com/heat/news/heat-welcomes-back-iconic-vice-nights-uniform). Now it is ViceWave's turn. The full story is in our [Heat logo and jersey history](/stories/miami-heat-logo-and-jersey-history). Two days before ViceWave returns, Miami is in Toronto for the first [Raptors Dino jersey](/stories/when-do-the-raptors-wear-the-dino-jersey) night.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MiamiHEAT/status/1333803326543192064"></a></blockquote>

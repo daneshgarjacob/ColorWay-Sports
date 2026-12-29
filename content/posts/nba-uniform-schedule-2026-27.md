@@ -103,7 +103,7 @@ Every club's page has its full closet, the jersey call for every game and what w
 | [Portland Trail Blazers](/stories/trail-blazers-uniform-schedule-2026-27) | white Association Edition (14 of 41) | 9 (9 left) | Dec 29 vs Nets: white Association Edition |
 | [Sacramento Kings](/stories/sacramento-kings-uniform-schedule-2026-27) | black Icon Edition (15 of 41) | 13 (10 left) | Dec 29 vs 76ers: black fading to purple Statement Edition |
 | [San Antonio Spurs](/stories/spurs-uniform-schedule-2026-27) | black Icon Edition (12 of 40) | 20 (18 left) | Dec 29 at Grizzlies: black Icon Edition |
-| [Toronto Raptors](/stories/raptors-uniform-schedule-2026-27) | red Icon Edition (20 of 41) | 4 (4 left) | Dec 30 vs Wizards: red Icon Edition |
+| [Toronto Raptors](/stories/raptors-uniform-schedule-2026-27) | red Icon Edition (20 of 41) | 7 (7 left) | Dec 30 vs Wizards: red Icon Edition |
 | [Utah Jazz](/stories/utah-jazz-uniform-schedule-2026-27) | white Association Edition with purple mountains (13 of 41) | 5 (5 left) | Dec 30 vs Knicks: white Association Edition with purple mountains |
 | [Washington Wizards](/stories/wizards-uniform-schedule-2026-27) | navy Statement Edition with the District (19 of 41) | 15 (15 left) | Dec 30 at Raptors: navy Statement Edition with the District |
 <!-- nba-hub-teams:end -->
@@ -127,7 +127,7 @@ Two special-jersey nights are scheduled from December 29 to January 5, listed by
 
 **How many City Edition, Classic and Specter games are left this NBA season?**
 
-320 of the 364 City, Classic and Specter Edition team-games on the 2026-27 schedule are still to be played. Each club's count is in the 30-team table on this page.
+323 of the 367 City, Classic and Specter Edition team-games on the 2026-27 schedule are still to be played. Each club's count is in the 30-team table on this page.
 
 <!-- nba-hub-faq:end -->
 

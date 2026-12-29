@@ -3,7 +3,7 @@ title: "Bengals Wear The White Bengal Vs. Steelers On Sunday Night Football: The
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-15"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-29"
 excerpt: "The Bengals wore the White Bengal against the Steelers on Sunday Night Football and won 38-18: white helmet with black tiger stripes, white jersey and white pants. What the uniform is, every game Cincinnati has worn it (now 6-1), what Pittsburgh wore, and our matchup grade: A-."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #101820 55%, #ffffff 130%)"
 cardStyle: words
@@ -13,7 +13,7 @@ teams: ["cincinnati-bengals", "pittsburgh-steelers"]
 resurfaceOnUpdate: true
 ---
 
-**The Bengals wore the White Bengal on Sunday night, and it is now 6-1.** Cincinnati beat Pittsburgh 38-18 on Sunday Night Football at Paycor Stadium in its all-white alternate: the **white helmet with black tiger stripes, the white jersey and white pants**, confirmed from the game broadcast. It is the only time the Bengals wear the full set in 2026, and it was the seventh White Bengal game in team history.
+**The Bengals wore the White Bengal on Sunday night, and it is now 6-1.** Cincinnati beat Pittsburgh 38-18 on Sunday Night Football at Paycor Stadium in its all-white alternate: the **white helmet with black tiger stripes, the white jersey and white pants**, confirmed from the game broadcast. It was the seventh White Bengal game in team history. The eighth is Thursday, December 31, against the Ravens: [why the Bengals are wearing all white](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Bengals/status/2078147748247806191"></a></blockquote>
@@ -67,7 +67,7 @@ Pittsburgh wore the **black helmet, black jersey with gold numbers and gold pant
 
 ## White Bengal Vs. White Bengal Stripe
 
-The Bengals have a second white-themed night this season, and the names are easy to mix up. Thursday, December 31 against Baltimore is **White Bengal Stripe** night. That name is for the crowd, which will be split into white and black sections so the stands look like a tiger stripe. It is not a uniform. Sunday was the only date for the full White Bengal set in 2026.
+The Bengals have a second white-themed night this season, and the names are easy to mix up. Thursday, December 31 against Baltimore is **White Bengal Stripe** night. That name is for the night and the crowd, which will be split into white and black sections so the stands look like a tiger stripe. The uniform is the White Bengal again, with black socks, as [the team announced on December 28](https://www.bengals.com/news/bengals-uniform-combination-week-17-2026-ravens-white-bengal).
 
 ## Our Take
 
@@ -93,7 +93,7 @@ On Thursday, September 29, 2022, in a 27-15 win over the Miami Dolphins on Thurs
 
 **Is White Bengal Stripe the same as the White Bengal?**
 
-No. White Bengal Stripe is the name of the New Year's Eve game against Baltimore and the black-and-white crowd pattern in the stands. The White Bengal is the uniform, and it came out once in 2026, against the Steelers on November 15.
+No. White Bengal Stripe is the name of the New Year's Eve game against Baltimore and the black-and-white crowd pattern in the stands. The White Bengal is the uniform. The Bengals wore it against the Steelers on November 15 and will wear it again that night.
 
 **What did the Steelers wear at Cincinnati?**
 

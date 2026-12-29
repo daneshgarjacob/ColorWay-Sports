@@ -205,7 +205,7 @@ City: the black Fiesta "San Antonio" set, graded **B**, fourth in the league. De
 
 ### Toronto Raptors
 
-City: the 2024-25 "Dino Dunk" Vince Carter tribute, graded **B-**, fifth in the league. Debuts **Jan 29 vs the Cavaliers**, the last team to debut its City Edition, and wears it only 4 times. Closet: **C+**. [Raptors uniform schedule](/stories/raptors-uniform-schedule-2026-27).
+City: the 2024-25 "Dino Dunk" Vince Carter tribute, graded **B-**, fifth in the league. Debuts **Jan 15 vs the Heat**, the first of seven [Dino Fridays](/stories/when-do-the-raptors-wear-the-dino-jersey), and the purple dinosaur court comes back with it. Closet: **C+**. [Raptors uniform schedule](/stories/raptors-uniform-schedule-2026-27).
 
 ### Utah Jazz
 
@@ -361,7 +361,7 @@ Both teams are honoring Rick Adelman, who coached each of them. Portland wears a
 
 **When do the 2026-27 NBA City Edition jerseys debut?**
 
-Not before January. The first City Edition night is Thursday, January 14, 2027, when eight teams debut theirs, and the Raptors are last on January 29. The Heat wear theirs the most, 18 times.
+Not before January. The first City Edition night is Thursday, January 14, 2027, when eight teams debut theirs, and the Bucks are last on January 28. The Heat wear theirs the most, 18 times.
 
 **What is the best new NBA uniform of 2026-27?**
 

@@ -2,7 +2,7 @@
 title: "Every Cincinnati Bengals Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-29"
 excerpt: "Cincinnati Bengals jerseys 2026, ranked: all three jerseys graded, orange, black and white, with the helmet, pants and every date each one is worn."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #8a2c0a 55%, #111111 130%)"
 coverImage: "/images/posts/bengals-jerseys-2026-ranked/cover.jpg"
@@ -38,7 +38,7 @@ Here are all three Cincinnati Bengals jerseys for 2026, ranked worst to first an
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Bengals/status/2086852333808337252"></a></blockquote>
 </div>
 
-The white jersey has black numbers outlined in orange, an orange BENGALS wordmark across the chest, and black tiger stripes on the shoulders. It is the road jersey, worn with the striped orange helmet and white pants, which is how we have the Bengals projected for Week 2 at Houston. It is also the jersey inside the White Bengal look: Cincinnati pairs it with the white helmet and white pants at home once in 2026, against Pittsburgh on Sunday Night Football on November 15. We also have the standard white at home on Thursday, December 31 against Baltimore, the New Year's Eve game the team has named White Bengal Stripe for the black-and-white crowd pattern in the stands. On the road it projects to eight of the nine games: at the Texans on Sunday, September 20, at the Steelers in Week 3, at the Ravens in Week 7, against Atlanta in Madrid on Sunday, November 8 (the Falcons are the home team), at the Commanders in Week 11, at the Browns in Week 13, at the Panthers in Week 15, and at the Colts in Week 16. The one road exception is Week 5 at Miami, where the Dolphins wear white at home and we have Cincinnati in orange.
+The white jersey has black numbers outlined in orange, an orange BENGALS wordmark across the chest, and black tiger stripes on the shoulders. It is the road jersey, worn with the striped orange helmet and white pants, which is how we have the Bengals projected for Week 2 at Houston. It is also the jersey inside the White Bengal look: Cincinnati pairs it with the white helmet and white pants at home twice in 2026, against Baltimore on December 31 and against Pittsburgh on Sunday Night Football on November 15. We also have the standard white at home on Thursday, December 31 against Baltimore, the New Year's Eve game the team has named White Bengal Stripe for the black-and-white crowd pattern in the stands. On the road it projects to eight of the nine games: at the Texans on Sunday, September 20, at the Steelers in Week 3, at the Ravens in Week 7, against Atlanta in Madrid on Sunday, November 8 (the Falcons are the home team), at the Commanders in Week 11, at the Browns in Week 13, at the Panthers in Week 15, and at the Colts in Week 16. The one road exception is Week 5 at Miami, where the Dolphins wear white at home and we have Cincinnati in orange.
 
 The shoulder stripes are the best part, and they are also the only part doing any work. On white, the orange is limited to a thin number outline, the wordmark, and the helmet, so the jersey itself reads mostly black and white, and the brightest color in the franchise ends up on the smallest details.
 
@@ -106,7 +106,7 @@ We rank the orange alternate first and grade it an A-. It puts Cincinnati's defi
 
 **What jersey are the Bengals wearing this week?**
 
-Week 17 is at home against the Baltimore Ravens on Thursday, December 31, at 8:15 p.m. ET, the White Bengal Stripe night, and Cincinnati is projected in the standard white jersey. In Week 16 at Indianapolis, on Saturday, December 26, the Bengals wore the striped orange helmet, white jersey and orange pants and won 41-23. Every week is on our [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
+Week 17 is at home against the Baltimore Ravens on Thursday, December 31, at 8:15 p.m. ET, the White Bengal Stripe night, and Cincinnati is wearing the White Bengal, the white helmet, white jersey, white pants and black socks, [as the team announced](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens). In Week 16 at Indianapolis, on Saturday, December 26, the Bengals wore the striped orange helmet, white jersey and orange pants and won 41-23. Every week is on our [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
 
 **Do the Bengals have a new jersey in 2026?**
 
@@ -114,7 +114,7 @@ No. All three jerseys are returning. White Bengal Stripe on New Year's Eve is th
 
 **When do the Bengals wear the White Bengal uniform in 2026?**
 
-Once, at home on Sunday, November 15 against the Pittsburgh Steelers on Sunday Night Football. It is the white jersey with the white helmet and white pants. Thursday, December 31 against the Baltimore Ravens is White Bengal Stripe night, but we expect the standard white jersey that night, not the full White Bengal alternate.
+Twice, both at home: Sunday, November 15 against the Pittsburgh Steelers, a 38-18 win, and Thursday, December 31 against the Baltimore Ravens. It is the white jersey with the white helmet and white pants.
 
 **When do the Bengals wear orange in 2026?**
 

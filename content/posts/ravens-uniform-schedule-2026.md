@@ -3,7 +3,7 @@ topViewsRank: 6
 title: "Ravens Uniform Schedule 2026: What The Ravens Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 excerpt: "The Ravens uniform this week and every 2026 game: White Noise in Week 2, Purple Rising in Week 9 and the all-black Darkness Falls in Week 10."
 gradient: "linear-gradient(135deg, #241773 0%, #1a1040 55%, #9E7C0C 130%)"
 coverImage: "/images/posts/ravens-uniforms-2026-reveal/full-ravens-image.jpg"
@@ -156,7 +156,7 @@ Weeks 1, 5, 6, 8, 11, 12 and 15. The Week 5 Sunday nighter in Atlanta is the one
 
 ## Darkness Falls In Cincinnati (Week 17)
 
-The Thursday night game on New Year's Eve is the second Darkness Falls game of the season and the first on the road. The Ravens posted their "Gameday Threads" graphic on December 28: the Darkness helmet, black jersey, black pants and black socks. Cincinnati is at home for its White Bengal Stripe night, and we have the Bengals in white, so the visitor wears a dark jersey. We had that as purple until the team posted black.
+The Thursday night game on New Year's Eve is the second Darkness Falls game of the season and the first on the road. The Ravens posted their "Gameday Threads" graphic on December 28: the Darkness helmet, black jersey, black pants and black socks. Cincinnati is at home for its White Bengal Stripe night, and the Bengals announced [the all-white White Bengal](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens), so the visitor wears a dark jersey. We had that as purple until the team posted black.
 
 ## How the Ravens Rotation Works in 2026
 

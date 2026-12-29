@@ -3,8 +3,8 @@ title: "The Best Rose Bowl Helmets Ever, Graded: TCU, Utah, Wake Forest And More
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-28"
-updatedDate: "2026-12-28"
-excerpt: "What is the best Rose Bowl helmet ever? TCU's from 2011, with a rose in the horned frog's mouth. We graded nine helmets with a rose on them, from Washington State in 1998 to Wake Forest on January 1, plus the Texas helmet with only a decal. Teams wearing a rose helmet are 3-6."
+updatedDate: "2026-12-29"
+excerpt: "What is the best Rose Bowl helmet ever? TCU's from 2011, with a rose in the horned frog's mouth. We graded nine helmets with a rose on them, from Washington State in 1998 to Wake Forest on January 1, plus the Texas helmet with one small rose. Teams wearing a rose helmet are 3-6."
 gradient: "linear-gradient(135deg, #0b0b0b 0%, #7a0c1e 60%, #9E7E38 130%)"
 coverImage: "/images/posts/best-rose-bowl-helmets-graded/cover.jpg"
 coverImagePosition: "center center"
@@ -35,10 +35,10 @@ Wake Forest wears its rose against Texas on Friday, January 1, at 8 p.m. ET on E
 | Washington State, Cougars script | January 1, 1998, vs. Michigan | [Lost 21-16](https://en.wikipedia.org/wiki/1998_Rose_Bowl) | **B** |
 | Ohio State, rose stripe | January 1, 2022, vs. Utah, and January 1, 2025, vs. Oregon | [Won 48-45](https://www.espn.com/college-football/game/_/gameId/401331239), [won 41-21](https://www.espn.com/college-football/game/_/gameId/401677183) | **B** |
 | Utah, red | January 2, 2023, vs. Penn State | [Lost 35-21](https://www.espn.com/college-football/game/_/gameId/401442014) | **B-** |
+| Texas, small rose on the visor | January 1, 2027, vs. Wake Forest | Friday, 8 p.m. ET | **C+** |
 | Wisconsin | January 2, 2012, vs. Oregon | [Lost 45-38](https://www.espn.com/college-football/game/_/gameId/320022483) | **C** |
-| Texas, decal only | January 1, 2027, vs. Wake Forest | Friday, 8 p.m. ET | **D** |
 
-This is every helmet we could confirm with a rose worked into the logo or the stripe. We are not calling it a complete list, because no official one exists. The standard bowl decal on the back does not count as a rose helmet. If we missed one, tell us.
+This is every helmet we could confirm with a rose worked into the logo or the stripe. We are not calling it a complete list, because no official one exists. The standard bowl decal on the back does not count as a rose helmet, and neither does the small Texas rose on the visor. If we missed one, tell us.
 
 ## TCU, 2011: A+
 
@@ -142,11 +142,13 @@ This is the worst of the rose helmets, and it was not a bad idea. The trouble is
 
 Look at Russell Wilson's helmet in [the university's own Rose Bowl gallery](https://rosebowl.wisc.edu/photo-gallery-rose-bowls-through-the-years/index.html) and judge for yourself. Oregon won 45-38.
 
-## Texas, 2027: D
+## Texas, 2027: C+
 
-**The rose:** only the small one inside the Rose Bowl Game logo, on a decal on the back.
+**Update, December 29:** we gave this a D on Monday, when all Texas had shown was a decal on the back. On Tuesday the team [added a rose](https://x.com/TexasFootball/status/2137949848938905641), so the grade goes up.
 
-Texas is wearing its regular white helmet with a white oval that says "CFP Quarterfinal." We love the Texas helmet. It does not need much. But the other team turned its logo into a garden, and Texas brought a sticker. One rose on one horn would have been enough.
+**The rose:** a small red one with a green stem, under the word "Texas" on a sticker above the facemask. More on it: [why does Texas have a rose on its helmet](/stories/why-does-texas-have-a-rose-on-its-helmet).
+
+The rest is the regular white helmet, plus a white oval on the back that says "CFP Quarterfinal." We love the Texas helmet, and the script with the rose is a lovely little design. But the other team turned its logo into a garden, and you need a zoom lens to find this one. One rose on one horn would have been better.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2137593982074998893"></a></blockquote>
@@ -183,7 +185,7 @@ A gloss black helmet with a black facemask and a red rose with a green stem runn
 
 **Is Texas wearing a rose on its helmet?**
 
-Not in the logo. Texas showed its white helmet with a "CFP Quarterfinal" and Rose Bowl Game decal on the back.
+Yes, a small one. It is on a sticker on the visor, above the facemask, under the word "Texas." It is not in the Longhorn logo.
 
 **What is the record of teams with a rose on their helmet in the Rose Bowl?**
 
