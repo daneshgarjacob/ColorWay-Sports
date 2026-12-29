@@ -151,9 +151,13 @@ Look at Russell Wilson's helmet in [the university's own Rose Bowl gallery](http
 The rest is the regular white helmet, plus a white oval on the back that says "CFP Quarterfinal." We love the Texas helmet, and the script with the rose is a lovely little design. But the other team turned its logo into a garden, and you need a zoom lens to find this one. One rose on one horn would have been better.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2137949848938905641"></a></blockquote>
+
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The rose Texas added on Tuesday, December 29, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
+
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TexasFootball/status/2137593982074998893"></a></blockquote>
 </div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"First look" at the Texas decal, December 28, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The first look from Monday, December 28, before the rose: the decal on the back, via <a href="https://x.com/TexasFootball" target="_blank" rel="noopener">@TexasFootball</a></p>
 
 ## Which Was The Best?
 
