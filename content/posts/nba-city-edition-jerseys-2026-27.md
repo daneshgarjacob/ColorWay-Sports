@@ -2,7 +2,7 @@
 title: "NBA City Jerseys 2027 Release Date: January 14, Plus All 30 Ranked"
 category: "NBA"
 date: "2026-08-27"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-28"
 excerpt: "The 2027 NBA City jerseys, the 2026-27 City Edition, first hit the floor January 14, 2027, per the NBA's uniform schedule, and every team has worn its City Edition by January 29. Plus all 30 ranked and graded, and the report that this is the last City Edition."
 gradient: "linear-gradient(135deg, #2d2540 0%, #1d2340 55%, #12172b 100%)"
 coverImage: "/images/posts/nba-city-edition-jerseys-2026-27/cover.jpg"
@@ -18,7 +18,7 @@ teams: []
 
 Every NBA team brought back an old City Edition this year, so this is the teams voting on their own best ones. Some got it right. Some picked the wrong one. Indiana's is the best. All 30 are ranked below, worst to best.
 
-<div style="margin: 1.75em 0; padding: 1.25em 1.5em; background: #f5f7fb; border: 1px solid #dfe3ea; border-left: 5px solid #2f6bed; border-radius: 12px;"><p style="margin: 0 0 0.5em; font-size: 0.75em; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #2f6bed;">How to Read This Ranking</p><p style="margin: 0 0 0.5em; font-size: 0.95em; color: #1c1c1c; line-height: 1.55;"><strong>The images</strong> show each design as it was first released, from the team, the league or the official store. The 2026-27 versions add the anniversary details below.</p><p style="margin: 0; font-size: 0.95em; color: #1c1c1c; line-height: 1.55;"><strong>The status</strong> on each entry tells you how solid it is: Confirmed means the team announced it, Reported means a credible report, Leaked means it comes from the leaked lineup and the team has not shown it yet.</p></div>
+<div style="margin: 1.75em 0; padding: 1.25em 1.5em; background: #f5f7fb; border: 1px solid #dfe3ea; border-left: 5px solid #2f6bed; border-radius: 12px;"><p style="margin: 0 0 0.5em; font-size: 0.75em; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #2f6bed;">How to Read This Ranking</p><p style="margin: 0 0 0.5em; font-size: 0.95em; color: #1c1c1c; line-height: 1.55;"><strong>The images</strong> show each design as it was first released, from the team, the league or the official store. The 2026-27 versions add the anniversary details below.</p><p style="margin: 0; font-size: 0.95em; color: #1c1c1c; line-height: 1.55;"><strong>The status</strong> on each entry tells you how solid it is: Confirmed means the team announced it, Shown By The NBA means the design is on the league's LockerVision uniform site, Reported means a credible report, Leaked means it comes from the leaked lineup and the team has not shown it yet.</p></div>
 
 **Update, November 6: this may be the last City Edition.** Nike and the NBA are reportedly replacing City Edition with new "Crafted" alternate uniforms starting in 2027-28. [What we know about the end of City Edition](/stories/nba-city-edition-ending-crafted-uniforms-2027-28).
 
@@ -255,14 +255,14 @@ The script is still one of the best in the league and the stars are a good callb
 
 ## 14. Miami Heat
 
-<img src="/images/posts/nba-city-edition-jerseys-2026-27/heat-city-edition.jpg" alt="Miami Heat 2019-20 ViceWave City Edition jersey, Blue Gale light blue with a hot pink Miami script, returning for 2026-27" style="display: block; width: 100%; max-width: 560px; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
+<img src="/images/posts/nba-city-edition-jerseys-2026-27/heat-city-edition.jpg" alt="Miami Heat 2019-20 ViceWave City Edition jersey, Blue Gale light blue with a white Miami script and pink numbers, returning for 2026-27" style="display: block; width: 100%; max-width: 560px; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">Image: NBA / Miami Heat</p>
 
-<p style="font-size: 0.8em; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #57607a; margin: 0 0 1em;"><span style="color: #b8641a;">Leaked</span> &middot; Returning: 2019-20 "ViceWave"</p>
+<p style="font-size: 0.8em; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #57607a; margin: 0 0 1em;"><span style="color: #b8641a;">Shown By The NBA</span> &middot; Returning: 2019-20 "ViceWave"</p>
 
-Miami goes back to ViceWave from 2019-20, the Blue Gale shirt with a hot pink "Miami" script, part of the Vice series that became the most successful merchandise story in City Edition history.
+Miami goes back to ViceWave from 2019-20, the Blue Gale shirt with a white "Miami" script and hot pink numbers, part of the Vice series that became the most successful merchandise story in City Edition history.
 
-It is a great uniform that has been worn a lot. The Vice colors are pure Miami, but the Heat have run versions of this idea for so long that bringing it back for the anniversary is the most expected choice in the building. Credit for the design, a deduction for the rerun.
+It is a great uniform that has been worn a lot. The Vice colors are pure Miami, but the Heat have run versions of this idea for so long that bringing it back for the anniversary is the most expected choice in the building. Credit for the design, a deduction for the rerun. All 18 dates are in [when the Heat wear ViceWave](/stories/when-do-the-heat-wear-the-vicewave-jersey).
 
 <div style="margin: 1.25em auto 1.5em; max-width: 360px; padding: 1em 1.5em; background: linear-gradient(135deg, #98002E 0%, #1a1a1a 100%); border-radius: 16px; box-shadow: 0 4px 18px rgba(0,0,0,0.18); text-align: center;"><p style="margin: 0 0 4px; font-size: 0.68em; font-weight: 700; color: rgba(255,255,255,0.8); text-transform: uppercase; letter-spacing: 3px;">ColorWay Sports Grade</p><p style="margin: 0; font-size: 2.5em; font-weight: 900; color: #ffffff; line-height: 1; letter-spacing: -1px;">C+</p></div>
 
@@ -353,9 +353,9 @@ It breaks two of our usual rules, a color that is not in the team's palette and 
 <img src="/images/posts/nba-city-edition-jerseys-2026-27/celtics-city-edition.jpg" alt="Boston Celtics 2018-19 Earned Edition jersey, kelly green with a gold BOSTON wordmark and gold numbers with white trim, the design returning as the 2026-27 City Edition" style="display: block; width: 100%; max-width: 560px; margin: 1.25em auto 0.4em; border-radius: 10px;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via Fanatics</p>
 
-<p style="font-size: 0.8em; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #57607a; margin: 0 0 1em;"><span style="color: #b8641a;">Leaked</span> &middot; Returning: 2018-19 Earned Edition "Boston"</p>
+<p style="font-size: 0.8em; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #57607a; margin: 0 0 1em;"><span style="color: #b8641a;">Shown By The NBA</span> &middot; Returning: 2018-19 Earned Edition "Boston"</p>
 
-Boston's pick is another Earned Edition rather than a City Edition: the 2018-19 kelly green shirt with BOSTON and the numbers in gold. Gold has a real place in Celtics history, since it is the color of the championship banners.
+Boston's pick is another Earned Edition rather than a City Edition: the 2018-19 kelly green shirt with BOSTON and the numbers in gold. The gold is a nod to the warmups Boston wore in the 1980s, according to the team's note on the NBA's uniform site. [Why the letters are gold](/stories/why-do-the-celtics-new-jerseys-have-gold-letters).
 
 It is the rare alternate that makes the Celtics look better, not just different. Green is untouched, the gold is warm instead of flashy, and the classic block lettering keeps it rooted. It stops at a B- because it is so close to a standard road jersey that it barely reads as special.
 
@@ -487,7 +487,7 @@ All three teams chose to bring back their 2018-19 Earned Edition uniforms, the a
 
 **Which NBA City Edition jerseys are officially confirmed for 2026-27?**
 
-Two: the Atlanta Hawks' MLK uniform and the Washington Wizards' Cherry Blossom uniform, now called City in Bloom. The Indiana Pacers' Moments Mixtape has been reported. The rest come from the leaked lineup and have not been shown by the teams yet.
+Three have been announced by their teams: the Atlanta Hawks' MLK uniform, the Washington Wizards' Cherry Blossom uniform, now called City in Bloom, and the Chicago Bulls' flag uniform, released October 19. The NBA's LockerVision site also shows the Miami Heat's ViceWave and the Boston Celtics' green and gold 2018-19 Earned Edition look. The Indiana Pacers' Moments Mixtape has been reported. The rest are marked in the ranking above.
 
 **Are the leaked NBA Christmas jerseys City Editions?**
 

@@ -84,7 +84,7 @@ The pinwheel sash ties three jerseys together better than any design element in 
 
 ## 6. Miami Heat: B+
 
-**The closet:** White HEAT, black MIAMI, red Statement and the ViceWave City Edition (leaked).
+**The closet:** White HEAT, black MIAMI, red Statement and the light blue ViceWave City Edition.
 
 A tight red, black and white base plus the best-known alternate brand in the sport. Vice has been worn so often it feels expected now, which costs it a half grade.
 

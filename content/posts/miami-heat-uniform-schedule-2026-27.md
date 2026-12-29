@@ -18,7 +18,7 @@ teams: ["miami-heat"]
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
-**Season so far:** 32 games played, 20-12. They have worn the Association Edition 13 times, the Icon Edition 13 times, the Statement Edition five times and the Vice City Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Sunday, January 17 vs the Warriors**: the light blue City Edition jersey with pink Miami script, its first game of the season, the first of 18 City Edition games left. Every game is in the table below.
+**Season so far:** 32 games played, 20-12. They have worn the Association Edition 13 times, the Icon Edition 13 times, the Statement Edition five times and the Vice City Edition once, every game as scheduled. For the full season the Association Edition is scheduled most, 29 games. The next special night is **Sunday, January 17 vs the Warriors**: the light blue City Edition jersey with white Miami script and pink numbers, its first game of the season, the first of 18 City Edition games left. Every game is in the table below.
 <!-- nba-uniform-counts:intro:end -->
 
 <!-- nba-uniform-counts:grid:start -->
@@ -41,7 +41,7 @@ The big number is how many games each jersey is scheduled for this season; the l
   <figure style="margin: 0; width: 100%; max-width: 160px; justify-self: center; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 8px 8px 10px; text-align: center;"><img src="/images/posts/nba-daily-tracker/heat-association.jpg" alt="Miami Heat Association Edition jersey for 2026-27: white" loading="lazy" decoding="async" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: #ffffff; border-radius: 8px;"><figcaption style="margin-top: 6px; font-size: 0.85em; font-weight: 700; line-height: 1.3; color: #14284b;">White &middot; Association</figcaption></figure>
   <figure style="margin: 0; width: 100%; max-width: 160px; justify-self: center; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 8px 8px 10px; text-align: center;"><img src="/images/posts/nba-daily-tracker/heat-icon.jpg" alt="Miami Heat Icon Edition jersey for 2026-27: black" loading="lazy" decoding="async" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: #ffffff; border-radius: 8px;"><figcaption style="margin-top: 6px; font-size: 0.85em; font-weight: 700; line-height: 1.3; color: #14284b;">Black &middot; Icon</figcaption></figure>
   <figure style="margin: 0; width: 100%; max-width: 160px; justify-self: center; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 8px 8px 10px; text-align: center;"><img src="/images/posts/nba-daily-tracker/heat-statement.jpg" alt="Miami Heat Statement Edition jersey for 2026-27: red" loading="lazy" decoding="async" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: #ffffff; border-radius: 8px;"><figcaption style="margin-top: 6px; font-size: 0.85em; font-weight: 700; line-height: 1.3; color: #14284b;">Red &middot; Statement</figcaption></figure>
-  <figure style="margin: 0; width: 100%; max-width: 160px; justify-self: center; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 8px 8px 10px; text-align: center;"><img src="/images/posts/nba-daily-tracker/heat-city-vicewave.jpg" alt="Miami Heat City Edition jersey for 2026-27: light blue with pink Miami script" loading="lazy" decoding="async" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: #ffffff; border-radius: 8px;"><figcaption style="margin-top: 6px; font-size: 0.85em; font-weight: 700; line-height: 1.3; color: #14284b;">Light blue with pink Miami script &middot; City</figcaption></figure>
+  <figure style="margin: 0; width: 100%; max-width: 160px; justify-self: center; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 12px; padding: 8px 8px 10px; text-align: center;"><img src="/images/posts/nba-daily-tracker/heat-city-vicewave.jpg" alt="Miami Heat City Edition jersey for 2026-27: light blue with white Miami script and pink numbers" loading="lazy" decoding="async" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: #ffffff; border-radius: 8px;"><figcaption style="margin-top: 6px; font-size: 0.85em; font-weight: 700; line-height: 1.3; color: #14284b;">Light blue with white Miami script and pink numbers &middot; City</figcaption></figure>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 1.5em 0;">
@@ -84,6 +84,7 @@ On **Wednesday, November 18**, the Heat hosted the Milwaukee Bucks as **"A Night
 
 ## More Miami Heat Coverage
 
+- [When Do The Heat Wear The ViceWave Jersey In 2027?](/stories/when-do-the-heat-wear-the-vicewave-jersey): all 18 dates and the history of the Vice jerseys
 - [FanDuel Sports Network NBA Score Bug 2026: The Same Template for 13 Teams](/stories/fanduel-nba-scorebug-2026)
 
 ## Frequently Asked Questions
