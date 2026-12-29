@@ -3,7 +3,7 @@ title: "What Are The Lions Wearing On Thanksgiving 2026? Honolulu Blue Vs. The B
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-16"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-29"
 excerpt: "What the Lions wore on Thanksgiving 2026: Honolulu blue with the silver helmet and silver pants, not the 1934 throwback, plus an MFF helmet decal for Martha Firestone Ford, in a 39-35 loss to the Bears, who wore white over navy. Detroit's Thanksgiving uniform history, and our grade."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0C1526 55%, #C83803 130%)"
 cardStyle: words
@@ -42,7 +42,7 @@ Honolulu blue jersey, the silver helmet with the leaping lion, and silver pants 
 
 Detroit had not lost in silver pants this season before Thursday, a streak we track in our [Honolulu blue explainer](/stories/why-do-the-lions-wear-honolulu-blue); the Bears ended it. It is the uniform the Lions are best known for, and Thanksgiving is the game the franchise is best known for, so it fits. Detroit has hosted a Thanksgiving game every year since 1934 except for the World War II years.
 
-Why there was never a throwback on our grid: Detroit's two special sets already have their dates. The new **Rivalries Silver** uniform debuted against Minnesota on November 1, and the **black alternate** was worn against Green Bay in Week 7 and against Tampa Bay in Week 11 (the Lions posted "Back in black" on November 18), with one more home date on our grid against the Giants in Week 16. Neither set was assigned to Thanksgiving, and the team did not bring out a throwback. The "Back in black" post is for the Buccaneers game on November 22, not Thanksgiving.
+Why there was never a throwback on our grid: Detroit's two special sets already have their dates. The new **Rivalries Silver** uniform debuted against Minnesota on November 1, and the **black alternate** was worn against Green Bay in Week 7 and against Tampa Bay in Week 11 (the Lions posted "Back in black" on November 18), and again against the Giants in Week 16, a 17-10 win. Neither set was assigned to Thanksgiving, and the team did not bring out a throwback. The "Back in black" post is for the Buccaneers game on November 22, not Thanksgiving.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2123059580276265120"></a></blockquote>
 

@@ -3,8 +3,8 @@ title: "NFL Teams Wearing White At Home Are 11-25-1 In 2026, But They Are 8-5 Si
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-17"
-updatedDate: "2026-12-28"
-excerpt: "When an NFL team picks white for a home game in 2026, it has 11 wins, 25 losses and 1 tie. It was 3-20-1 through Week 10 and is 8-5 since. The Dolphins finished 0-6 at home in white. Every white home game through Week 16 so far, from our own game-by-game uniform log, and what it does and does not prove."
+updatedDate: "2026-12-29"
+excerpt: "When an NFL team picks white for a home game in 2026, it has 11 wins, 25 losses and 1 tie. It was 3-20-1 through Week 10 and is 8-5 since. The Dolphins finished 0-6 at home in white. Every white home game through Week 16, from our own game-by-game uniform log, and what it does and does not prove."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 cardStyle: words
 kicker: "Uniform Data"
@@ -33,17 +33,17 @@ teams:
 
 We log the uniform every NFL team wears in every game, then match it to the final score. Nobody else keeps this. So far, 16 teams have worn white for a home game. Through Week 10 those games were 3-20-1. Since then white at home is **8-5**. Even so, the same 16 teams still have a better record on the road than they do at home in white.
 
-**One Week 16 game is still to be played and is not counted here:** the Giants at the Lions on Monday night, December 28. Detroit has confirmed its black jersey, so that game will not join this list. The latest addition is the Cowboys' 30-24 loss to the Jaguars on Sunday night, December 27, in the Arctic White Color Rush.
+**Week 16 is complete.** The Lions wore black at home against the Giants on Monday night, December 28, so that game is not on this list. The latest addition is the Cowboys' 30-24 loss to the Jaguars on Sunday night, December 27, in the Arctic White Color Rush.
 
 ## Quick Answers
 
-- **What is the record of NFL teams wearing white at home in 2026?** 11-25-1 (11 wins, 25 losses, 1 tie), with one Week 16 game still to be played.
+- **What is the record of NFL teams wearing white at home in 2026?** 11-25-1 (11 wins, 25 losses, 1 tie), through Week 16.
 - **How many games is that?** 37 home games in white, by 16 teams.
 - **Which teams wear white at home the most?** The Cowboys, with 7 games, then the Dolphins and Buccaneers with 6 each. The Texans have done it three times. The Jets, Saints and Rams have done it twice. The Ravens, Commanders, Colts, Bengals, Giants, Bills, Bears, Cardinals and Vikings have done it once each.
 - **Which teams won at home in white?** Eight teams, 11 times: the Cowboys over the Commanders in Week 2 (37-20, in the Arctic White Color Rush), the Buccaneers over the Falcons in Week 8 (16-0), the Bengals over the Steelers in Week 10 (38-18), the Texans over the Colts (26-3), the Bills over the Dolphins (26-9) and the Cowboys over the Titans (51-30) in Week 11, the Rams over the Packers in Week 12 (26-13, in Fearsome White), the Bears over the Jaguars (27-9) and the Buccaneers over the Chargers (20-12) in Week 13, the Rams over the Cowboys in Week 15 (30-23) and the Saints over the Cardinals in Week 16 (41-16). The Commanders tied the Giants 27-27 in Week 5.
 - **Is the streak over?** Yes. White at home is 8-5 since Week 11, and six of the eight wins came in special white sets: the Texans' Rivalries uniform, the Bills' Cold Front, the Rams' Fearsome White, the Bears' 1936 Classic throwback, the Buccaneers' creamsicle throwback and the Saints' white alternate.
-- **How do those teams do in other games?** 40-42 at home in color and 59-59-2 on the road. So they still win more often on the road than at home in white.
-- **What about the rest of the league at home?** The other 16 teams are 71-48-1 at home.
+- **How do those teams do in other games?** 40-42 at home in color and 59-60-2 on the road. So they still win more often on the road than at home in white.
+- **What about the rest of the league at home?** The other 16 teams are 72-48-1 at home.
 - **Is white at home cursed?** No. The sample is small and several of these teams are losing teams. But the split between home white and road games is hard to ignore.
 - **Which white home games are left?** The Cowboys have one on their own schedule, the regular white against the Giants in Week 17. We also project the Bengals in white against the Ravens in Week 17.
 - **Our take (opinion):** save white at home for a special uniform. The everyday white jersey is where most of the losses are.
@@ -52,7 +52,7 @@ We log the uniform every NFL team wears in every game, then match it to the fina
 
 Every number here comes from ColorWay Sports' game-by-game uniform log, the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026). We record the look each team actually wore, from game photos, and pair it with the ESPN final score. Every team's full record in every uniform is on our [uniform records page](/uniform-records).
 
-A **white home game** is any game where the team is the designated home team and wears a white jersey. That includes white alternates, white throwbacks and all-white Color Rush sets. International games count for the designated home team, so the Cowboys' Week 3 game against the Ravens in Rio de Janeiro is a Dallas home game. Records run through Sunday, December 27, with one Week 16 game still to be played: Giants at Lions.
+A **white home game** is any game where the team is the designated home team and wears a white jersey. That includes white alternates, white throwbacks and all-white Color Rush sets. International games count for the designated home team, so the Cowboys' Week 3 game against the Ravens in Rio de Janeiro is a Dallas home game. Records run through Monday, December 28, the end of Week 16.
 
 For which teams wear white at home and how often, see our full list: [which NFL teams wear white at home in 2026](/stories/nfl-teams-that-wear-white-at-home-2026).
 
@@ -105,10 +105,10 @@ For which teams wear white at home and how often, see our full list: [which NFL 
 
 Eleven wins and a tie in 37 games is a winning percentage of .311 (counting the tie as half a win). For comparison:
 
-- **The other 16 NFL teams at home:** 71-48-1 (.596).
+- **The other 16 NFL teams at home:** 72-48-1 (.599).
 - **The same 16 teams at home in color:** 40-42 (.488).
-- **The same 16 teams on the road:** 59-59-2 (.500).
-- **Every NFL road team in a white jersey:** 88-106-1 (.454).
+- **The same 16 teams on the road:** 59-60-2 (.496).
+- **Every NFL road team in a white jersey:** 89-108-1 (.452).
 
 That last line matters. White jerseys are not losing everywhere. Road teams in white win a little less than half their games, about what you would expect from road teams. The problem is white at home, and it is a big one. The visiting teams in those 37 games, all of them in color, went 25-11-1.
 
@@ -201,7 +201,7 @@ Be careful with this number.
 - **Some are winning.** The Bills (13-2), Bears (12-3) and Bengals (10-5) each wore white at home once and won. The Rams (8-7) did it twice and won both.
 - **The schedule matters.** Some of these were tough opponents: the Chiefs, Packers, Lions and 49ers.
 
-What the record does show is the split. The same teams are 59-59-2 on the road and 11-25-1 at home in white. Team quality alone would not explain that. The heat could cut both ways, and so could luck. The 8-5 run since Week 11 has already closed part of the gap, which is what you would expect if luck was a big part of it. Our honest read: we do not know yet whether it is the jersey, the schedule or chance.
+What the record does show is the split. The same teams are 59-60-2 on the road and 11-25-1 at home in white. Team quality alone would not explain that. The heat could cut both ways, and so could luck. The 8-5 run since Week 11 has already closed part of the gap, which is what you would expect if luck was a big part of it. Our honest read: we do not know yet whether it is the jersey, the schedule or chance.
 
 ## Our Take
 
@@ -213,11 +213,11 @@ We do not think a jersey wins or loses a football game, and color has not saved 
 
 **Do NFL teams win more at home in white or in color?**
 
-In color, by a lot, in 2026. Home teams in white are 11-25-1 (11 wins, 25 losses, 1 tie), with one Week 16 game still to be played. Home teams in color are 111-90-1.
+In color, by a lot, in 2026. Home teams in white are 11-25-1 (11 wins, 25 losses, 1 tie), through Week 16. Home teams in color are 112-90-1.
 
 **What does 11-25-1 mean?**
 
-11 wins, 25 losses and 1 tie. It is the combined record of every NFL team that wore a white jersey for a home game in 2026, through the Week 16 games final on December 27.
+11 wins, 25 losses and 1 tie. It is the combined record of every NFL team that wore a white jersey for a home game in 2026, through Week 16.
 
 **Which NFL teams wear white at home?**
 
@@ -270,4 +270,4 @@ On our [uniform records page](/uniform-records). Each team has its own page with
 - [Why do NHL teams wear dark jerseys at home?](/stories/why-do-nhl-teams-wear-dark-jerseys-at-home)
 - [Why NBA teams don't wear white at home](/stories/why-nba-teams-dont-wear-white-at-home)
 
-*Records from ColorWay Sports' game-by-game uniform logs, with final scores from ESPN. NFL through the Week 16 games final on Dec. 27, 2026; NBA and NHL through Nov. 16, 2026. Cowboys history via Sports Illustrated and Fox Sports. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, NBA, NHL or any team.*
+*Records from ColorWay Sports' game-by-game uniform logs, with final scores from ESPN. NFL through Week 16, which ended Dec. 28, 2026; NBA and NHL through Nov. 16, 2026. Cowboys history via Sports Illustrated and Fox Sports. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL, NBA, NHL or any team.*

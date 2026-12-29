@@ -3,7 +3,7 @@ topViewsRank: 3
 title: "Lions Uniform Schedule 2026: What The Lions Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 excerpt: "The Lions uniform this week and every 2026 game: the Rivalries uniform, the Munich game, Thanksgiving and every Honolulu Blue and white game."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
 coverImage: "/images/posts/lions-uniform-schedule-2026/cover.jpg"
@@ -17,21 +17,23 @@ teams: ["detroit-lions"]
 
 Honolulu blue and silver is one of the best color combos in sports, and the Lions' blue home jersey is still their best. The silver Rivalries uniform already came and went, on November 1 against the Vikings. Every Lions game is below, with what they wore and what's next.
 
-**Update, December 28:** The Lions posted their game-day graphic for the Giants, captioned "the primetime threads" and labeled Week 16 vs. N.Y. Giants. It shows a player in the **blue helmet, black jersey and black pants**, the same combination Detroit wore in both black games this season. Kickoff is Monday at 8:15 p.m. ET on ESPN and ABC.
+**Final, December 28: what the Lions wore in Week 16.** Detroit beat the **New York Giants 17-10** at Ford Field on Monday Night Football in **the black alternate, the Honolulu blue helmet, black jersey, black pants and black socks**, as the team posted and as ESPN's game photos show. The Giants wore the blue helmet, white jersey and white pants. Jahmyr Gibbs ran for 94 yards and scored both Lions touchdowns, according to ESPN's game recap. The Lions are 12-3, and 3-0 in the black jersey this season. Next up is Week 17 at the Chicago Bears on Sunday, January 3, at 4:25 p.m. ET, projected in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+
+**Earlier on December 28:** The Lions posted their game-day graphic for the Giants, captioned "the primetime threads" and labeled Week 16 vs. N.Y. Giants. It shows a player in the **blue helmet, black jersey and black pants**, the same combination Detroit wore in its first two black games this season.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2137670595831640435"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">"The primetime threads," December 28, via @Lions</p>
 
-**Update, December 26:** Detroit will wear its **black alternate** against the Giants on Monday Night Football, with the **blue helmet and black jersey**. The Lions posted six photos of the uniform, from earlier games, on Saturday with the words "Tailored for Primetime." The pants are not confirmed yet. Detroit wore black pants with it both times this season. They are 2-0 in black this season. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
+**Update, December 26:** Detroit confirmed its **black alternate** for the Giants game on Monday Night Football, with the **blue helmet and black jersey**. The Lions posted six photos of the uniform, from earlier games, on Saturday with the words "Tailored for Primetime." The pants were not named at that point, and Detroit wore black ones, as it did in Weeks 7 and 11. More in [why the Lions wore black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2136990697857425674"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"Tailored for Primetime," December 26, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Update, December 20: what the Lions wore in Week 15.** Detroit won **27-24 at the Minnesota Vikings** on Sunday Night Football in **the silver helmet, white jersey and silver pants**, as ESPN's game photos show, the pants the team announced on December 19. The Vikings wore their new Rivalries uniform for the first time, the matte purple helmet with a gold facemask, deep purple jersey with ivory and gold numbers and purple pants. The Lions are 11-3. Next up is Week 16 against the Giants at home on Monday Night Football, where we have the black alternate. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
+**Update, December 20: what the Lions wore in Week 15.** Detroit won **27-24 at the Minnesota Vikings** on Sunday Night Football in **the silver helmet, white jersey and silver pants**, as ESPN's game photos show, the pants the team announced on December 19. The Vikings wore their new Rivalries uniform for the first time, the matte purple helmet with a gold facemask, deep purple jersey with ivory and gold numbers and purple pants. That made the Lions 11-3. Every Week 15 look is in our [NFL Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026).
 
 **Update, December 19:** Detroit picked its pants for Week 15 at Minnesota on Sunday Night Football: **silver pants with the white jersey**, from a team video that ends on the words "Week 15 @ MIN verdict: silver pants" next to a graphic of a player in the white jersey and silver pants. The Vikings wear their purple Rivalries uniform for the first time in this game.
 
@@ -88,12 +90,12 @@ Nine home games, eight on the road, one Rivalries game on November 1, three blac
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 13</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div></div>
   <div style="background: #0076B6; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Titans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Blue · Blue Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Silver Pants (Worn)</div></div>
-  <div style="background: #1A1A1A; color: #ffffff; border: 2px solid #0076B6; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Black · MNF</div></div>
+  <div style="background: #1A1A1A; color: #ffffff; border: 2px solid #0076B6; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Black · Black Pants (Worn)</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bears</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
-Starred games are confirmed by the team, including the black alternate against Tampa Bay in Week 11. Everything else is our call: Honolulu blue at home and white on the road, with the black alternate in three home games, Week 7 against Green Bay (worn), Week 11 against Tampa Bay (confirmed) and Week 16 against the Giants on Monday night (confirmed December 26).
+Starred games are confirmed by the team, including the black alternate against Tampa Bay in Week 11. Everything else is our call: Honolulu blue at home and white on the road, with the black alternate in three home games, Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants on Monday night. All three have been worn, and Detroit won all three.
 
 ## The Rivalries Uniform, Revealed (Week 8, November 1)
 
@@ -168,9 +170,9 @@ There was no throwback. Detroit has worn a variety of alternates on Thanksgiving
 
 ## Will the Lions Wear the Black Alternate in 2026?
 
-Yes. Detroit kept a black alternate through the 2024 rebrand and has worn it in primetime in recent seasons, and we have it three times in 2026, all at Ford Field: Week 7 against Green Bay, Week 11 against Tampa Bay, and Week 16 against the Giants on Monday night.
+Yes. Detroit kept a black alternate through the 2024 rebrand and has worn it in primetime in recent seasons, and it wore it three times in 2026, all at Ford Field and all wins: 20-17 over Green Bay in Week 7, 31-21 over Tampa Bay in Week 11, and 17-10 over the Giants on Monday night in Week 16.
 
-The Monday nighter is the showcase, the only standalone primetime home game left on the calendar after November 1, and black under the lights is the right look for it.
+The Monday nighter was the showcase, the only standalone primetime home game on the calendar after November 1, and black under the lights was the right look for it.
 
 ## How the Lions Rotation Works in 2026
 
@@ -192,11 +194,11 @@ How does every one of these jerseys stack up? See our [Lions jerseys 2026 rankin
 
 **What jersey are the Lions wearing today?**
 
-Week 15 at Minnesota on Sunday Night Football, December 20, worn: the silver helmet, white jersey and silver pants, as ESPN's game photos show. The Vikings wore their new Rivalries uniform for the first time, the matte purple helmet with a gold facemask, deep purple jersey and purple pants. Final: Lions 27, Vikings 24. We grade the matchup a C+. Next up is Week 16 against the Giants at home on Monday Night Football, where we have the black alternate. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 16 against the New York Giants at home on Monday Night Football, December 28, worn: the black alternate, the Honolulu blue helmet, black jersey and black pants, as ESPN's game photos show. The Giants wore the blue helmet, white jersey and white pants. Final: Lions 17, Giants 10. We grade the matchup a B. Next up is Week 17 at the Chicago Bears on Sunday, January 3, at 4:25 p.m. ET, projected in white. This answer updates every week. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What jerseys are the Lions wearing this week?**
 
-Week 15 at Minnesota on Sunday Night Football, December 20, worn: the silver helmet, white jersey and silver pants, as ESPN's game photos show. The Vikings wore their new Rivalries uniform for the first time, the matte purple helmet with a gold facemask, deep purple jersey and purple pants. Final: Lions 27, Vikings 24. We grade the matchup a C+. Next up is Week 16 against the Giants at home on Monday Night Football, where we have the black alternate. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
+Week 16 against the New York Giants at home on Monday Night Football, December 28, worn: the black alternate, the Honolulu blue helmet, black jersey and black pants, as ESPN's game photos show. The Giants wore the blue helmet, white jersey and white pants. Final: Lions 17, Giants 10. We grade the matchup a B. Next up is Week 17 at the Chicago Bears on Sunday, January 3, at 4:25 p.m. ET, projected in white. For the rest of the season: Honolulu blue if Detroit is at Ford Field, white if they are on the road. The exceptions are Week 8 on November 1 against the Vikings, when the Lions debut their Rivalries uniform, and the black alternate in Week 7 against Green Bay, Week 11 against Tampa Bay and Week 16 against the Giants.
 
 **What uniform did the Lions wear last week?**
 
@@ -204,7 +206,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Lions wearing next week?**
 
-The black alternate against the Giants at home on Monday Night Football in Week 16, which the team posted on December 26. In Week 15 at Minnesota on Sunday, December 20, the Lions wore the silver helmet, white jersey and silver pants, as ESPN's game photos show, and won 27-24.
+White is our projection, for Week 17 at the Chicago Bears on Sunday, January 3, at 4:25 p.m. ET. In Week 16 against the Giants at home on Monday, December 28, the Lions wore the black alternate, the Honolulu blue helmet, black jersey and black pants, and won 17-10. In Week 15 at Minnesota on Sunday, December 20, the Lions wore the silver helmet, white jersey and silver pants, as ESPN's game photos show, and won 27-24.
 
 **What jerseys do the Lions have in 2026?**
 
@@ -228,7 +230,7 @@ Detroit wore Honolulu blue at home against the Chicago Bears on Thursday, Novemb
 
 **Will the Lions wear their black jerseys in 2026?**
 
-Yes, three times, all at home. They wore it in Week 7 against Green Bay, the team confirmed it for Week 11 against Tampa Bay on Sunday, November 22 ("Back in black"), and the team posted it on December 26 for Week 16 against the Giants on Monday Night Football ("Tailored for Primetime").
+Yes, three times, all at home. They wore it in Week 7 against Green Bay, in Week 11 against Tampa Bay on Sunday, November 22 ("Back in black"), and in Week 16 against the Giants on Monday Night Football, December 28 ("Tailored for Primetime"). The Lions won all three, each time with the Honolulu blue helmet and black pants.
 
 **How many uniforms do the Lions have in 2026?**
 

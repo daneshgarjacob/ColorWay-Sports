@@ -2,7 +2,7 @@
 title: "Every Detroit Lions Jersey Ranked, Worst to Best (2026)"
 category: NFL
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-29"
 author: "colorway-sports-staff"
 excerpt: "Lions jerseys 2026, ranked and graded: the Honolulu blue home and white road uniforms, plus the silver Rivalries set Detroit wears once, on November 1."
 gradient: "linear-gradient(135deg, #0076B6 0%, #0a3d5c 55%, #B0B7BC 130%)"
@@ -15,7 +15,7 @@ teams:
   - detroit-lions
 ---
 
-Detroit's 2026 closet is three uniforms deep, and two of them are the same idea: Honolulu blue and silver, the pairing nobody else in the league can use. The 2024 clean-up gave the Lions sharper numbers and dropped black from the primary set, and it made them one of the best-dressed teams in the NFL. The third uniform is the new one, the silver Rivalries set with carbon-fiber numbers, and it is the only true departure on the Lions jersey schedule 2026 has to offer.
+We rank three Lions uniforms here, and two of them are the same idea: Honolulu blue and silver, the pairing nobody else in the league can use. The 2024 clean-up gave the Lions sharper numbers and dropped black from the primary set, and it made them one of the best-dressed teams in the NFL. The third uniform is the new one, the silver Rivalries set with carbon-fiber numbers, and it is the biggest departure of the three. The black alternate came out in 2026 too, in Weeks 7, 11 and 16, and Detroit won all three games. It is not in this ranking.
 
 Looking for dates? Here is [the full 2026 Detroit Lions uniform schedule](/stories/lions-uniform-schedule-2026), with every jersey and when it is worn.
 
@@ -90,13 +90,13 @@ For the week-by-week plan, the [Lions uniform schedule](/stories/lions-uniform-s
 
 Detroit's primaries are the reason this team went from one of the worst-dressed clubs in the league to one of the best. Honolulu blue is an A- that nobody else can copy, and the white road set is a B+ held back only by how much silver it stacks next to white.
 
-The Rivalries uniform is the swing, and it lands at a C. The silver base and the electric-blue carbon helmet are genuinely good ideas, but the jersey shape underneath does not say Detroit. The good news is that the Lions wear it once, and they spend the other sixteen games in two uniforms that already do.
+The Rivalries uniform is the swing, and it lands at a C. The silver base and the electric-blue carbon helmet are genuinely good ideas, but the jersey shape underneath does not say Detroit. The good news is that the Lions wear it once. They wore the black alternate three times, and they spend the other thirteen games in two uniforms that already do.
 
 ## Frequently Asked Questions
 
 **What jerseys do the Lions have in 2026?**
 
-Three are on the 2026 schedule: the Honolulu blue home jersey, the white road jersey, and the new silver Rivalries uniform, which Detroit wears once, on November 1 against the Vikings.
+Four have been worn in 2026: the Honolulu blue home jersey, the white road jersey, the new silver Rivalries uniform, which Detroit wore once, on November 1 against the Vikings, and the black alternate, worn at home in Weeks 7, 11 and 16.
 
 **What is the best Lions jersey?**
 
@@ -104,7 +104,7 @@ We rank the Honolulu blue home jersey first with an A-. It pairs white numbers a
 
 **What jersey are the Lions wearing this week?**
 
-Week 16 is at home against the New York Giants on Monday Night Football, December 28, at 8:15 p.m. ET, and Detroit has confirmed the blue helmet and black alternate jersey. The pants are not confirmed yet. Week 17 is at the Bears on Sunday, January 3, at 4:25 p.m. ET, and the Lions are projected in white. Every week is on our [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
+Week 17 is at the Bears on Sunday, January 3, at 4:25 p.m. ET, and the Lions are projected in white. In Week 16 at home against the New York Giants, on Monday, December 28, Detroit wore the black alternate, the blue helmet, black jersey and black pants, and won 17-10. Every week is on our [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
 
 **Do the Lions have a new jersey in 2026?**
 
@@ -116,6 +116,6 @@ Once in 2026, in Week 8 on Sunday, November 1, at 1:00 p.m. Eastern, at home aga
 
 **Will the Lions wear the black alternate in 2026?**
 
-No date has been announced. Detroit still owns a black alternate jersey, but it is not on the 2026 uniform schedule, and the Rivalries uniform appears to have taken the alternate slot this season. We have left it out of this ranking and will add it if the Lions bring it out.
+Yes, three times, all at home and all wins: 20-17 over the Packers in Week 7, 31-21 over the Buccaneers in Week 11 and 17-10 over the Giants on Monday Night Football in Week 16. Detroit wore the blue helmet and black pants with it every time. We have left it out of this ranking.
 
 *Uniform dates via the Detroit Lions and NFL.com. The Week 8 Rivalries game is the only team-confirmed date; home blue and road white assignments are our projection. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Detroit Lions or the National Football League.*

@@ -2,8 +2,8 @@
 title: "Hawks Jersey Schedule 2026-27: What The Hawks Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-28"
-excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 28: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-29"
+excerpt: "What are the Hawks wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #E03A3E 0%, #C1D32F 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["atlanta-hawks"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 28.** The Hawks wore the red Icon Edition jersey in their last game, a 132-96 loss at the Spurs on Sunday, December 27. Next is Tuesday, December 29 at home against the Bulls, in the black Specter Edition jersey with blue and teal spray, with the Bulls in the red Icon Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 29.** The Hawks wore the red Icon Edition jersey in their last game, a 132-96 loss at the Spurs on Sunday, December 27. Next is Tuesday, December 29 at home against the Bulls, in the black Specter Edition jersey with blue and teal spray, with the Bulls in the red Icon Edition jersey. This page has every jersey in the Hawks closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

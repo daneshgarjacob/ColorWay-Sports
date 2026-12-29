@@ -3,7 +3,7 @@ title: "NFL Week 16 Uniforms 2026: What Every Team Is Wearing, Including The Bea
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-22"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 excerpt: "NFL Week 16 uniforms (Dec. 24-28): the Eagles wear Kelly Green against the Texans on Christmas Eve, the Bears debuted their Rivalries uniform against the Packers on Christmas Day, the Bills wore red helmets in a 24-20 win at the Broncos in Midnight Navy, the Seahawks beat the Rams 20-13 with both teams in Rivalries uniforms, the Bengals won 41-23 against the Colts in Indiana Nights, and the Commanders won 17-10 at the Vikings in the all-white Winter Warrior, the Jets won 34-0 in their Gotham City set, plus the Cowboys' Arctic White and every other game."
 gradient: "linear-gradient(135deg, #0B162A 0%, #0C1526 50%, #C83803 130%)"
 coverImage: "/images/posts/bears-uniform-schedule-2026/rivalries-monsters-group.jpg"
@@ -21,7 +21,9 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wore Indiana Nights** with the black helmet in a 41-23 loss to the Bengals, and the **Vikings wore the all-white Winter Warrior** in a 17-10 loss to the Commanders. On Sunday the **Jets wore their Gotham City Rivalries uniform** and beat the Patriots 34-0, the **Saints wore the white alternate** and beat the Cardinals 41-16, and on Sunday night the **Cowboys wore the Arctic White Color Rush** and lost 30-24 to the **Jaguars in all black**. The **Lions wear black** on Monday night. The team has posted the uniform, but the pants are not confirmed yet. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+Week 16 of the 2026 NFL season runs from Thursday, December 24 to Monday, December 28: 16 games on five days, with no byes. It opened on Christmas Eve with the **Eagles in Kelly Green** and a 17-13 Texans win. On Christmas Day the **Bears wore their new Rivalries uniform for the first time** and beat the Packers 21-19, the **Bills wore the red helmet** and won 24-20 at Denver against the **Broncos' Midnight Navy**, and the **Rams and Seahawks both wore their Rivalries uniforms** at night, a 20-13 Seattle win. On Saturday the **Colts wore Indiana Nights** with the black helmet in a 41-23 loss to the Bengals, and the **Vikings wore the all-white Winter Warrior** in a 17-10 loss to the Commanders. On Sunday the **Jets wore their Gotham City Rivalries uniform** and beat the Patriots 34-0, the **Saints wore the white alternate** and beat the Cardinals 41-16, and on Sunday night the **Cowboys wore the Arctic White Color Rush** and lost 30-24 to the **Jaguars in all black**. On Monday night the **Lions wore black**, with the blue helmet and black pants, and beat the Giants 17-10. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+
+**Update, Tuesday, December 29:** the Monday night game is final and logged, both looks confirmed from ESPN's game photos, and all 16 Week 16 games are done. **Final: Lions 17, Giants 10.** Detroit wore **the Honolulu blue helmet, black jersey, black pants and black socks**, and New York wore **the blue helmet, white jersey, white pants and white socks**. The Lions are 12-3 and the Giants 8-6-1.
 
 **Update, Sunday, December 27:** the six early games are final and logged, each look confirmed from ESPN's game highlights. **Final: Jets 34, Patriots 0.** **Final: Saints 41, Cardinals 16.** **Final: Buccaneers 26, Falcons 9.** **Final: Panthers 16, Steelers 6.** **Final: Chargers 22, Dolphins 20.** **Final: Ravens 23, Browns 20, in overtime.** What all 12 teams wore is in the game sections below.
 
@@ -250,11 +252,13 @@ Black and teal against white and navy. See the [Cowboys 2026 uniform schedule](/
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"The primetime threads," December 28, via <a href="https://x.com/Lions" target="_blank" rel="noopener">@Lions</a></p>
 
-**Monday, 8:15 p.m. ET, ESPN and ABC.** Detroit is in its **black alternate**. The blue helmet and black jersey are **confirmed**. **Update, December 26:** the Lions posted six photos of the black uniform, from earlier games, on Saturday with the words "Tailored for Primetime," after a black graphic on December 21 that read "You know what time it is." They are **2-0** in black this season, over Green Bay in Week 7 and Tampa Bay in Week 11, both at home with black pants. **Update, December 28:** the Lions posted their game-day graphic, captioned "the primetime threads." It shows the blue helmet and black jersey again, and the player pictured is in black pants, the pants Detroit wore with this jersey in both games this season. The graphic does not name the pants. More in [why the Lions are wearing black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
+**Monday, 8:15 p.m. ET, ESPN and ABC.** **Final: Lions 17, Giants 10.** Detroit wore its **black alternate**, as ESPN's game photos show: the **Honolulu blue helmet with a black stripe and a black lion, black jersey with blue numbers, black pants and black socks**. The Lions are **3-0** in it this season, over Green Bay in Week 7, Tampa Bay in Week 11 and New York, all at home and all with black pants. We grade the matchup a B.
 
-New York is **scheduled** in **white**: the Giants published all 17 assignments on September 2. They are 2-2 in the white jersey this season, every time with white pants.
+**Before the game:** the Lions posted a black graphic on December 21 that read "You know what time it is," six photos of the black uniform, from earlier games, on December 26 with the words "Tailored for Primetime," and a game-day graphic on December 28 captioned "the primetime threads." More in [why the Lions wore black on Monday night](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-white-road.jpg" alt="New York Giants white road jersey, scheduled at the Lions on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-black-2nd-alternate.jpg" alt="Detroit Lions black alternate jersey with Honolulu blue numbers, confirmed against the Giants on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Jersey Confirmed</figcaption></figure></div>
+New York wore **the blue helmet, white jersey with red numbers, white pants with red stripes and white socks**, the look on the schedule the Giants published September 2. They are 2-3 in the white road jersey this season, every time with white pants.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/giants-white-road.jpg" alt="New York Giants white road jersey, worn at the Lions on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Giants &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-black-2nd-alternate.jpg" alt="Detroit Lions black alternate jersey with Honolulu blue numbers, worn against the Giants on Monday Night Football in Week 16 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Worn</figcaption></figure></div>
 
 White and red against black and Honolulu blue. See the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026) and the [Giants 2026 uniform schedule](/stories/new-york-giants-uniform-schedule-2026).
 
@@ -267,7 +271,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 - **Saturday, 4:30 p.m. ET, NFL Network:** Bengals at Colts, white and orange pants against Indiana Nights. Both worn as listed. Final: Bengals 41, Colts 23.
 - **Saturday, 8:00 p.m. ET, NFL Network:** Commanders at Vikings, burgundy with gold pants against the all-white Winter Warrior. Both jerseys worn as listed. Final: Commanders 17, Vikings 10.
 - **Sunday, 8:20 p.m. ET, NBC:** Jaguars at Cowboys, all black against Arctic White. Both worn as listed. Final: Jaguars 30, Cowboys 24.
-- **Monday, 8:15 p.m. ET, ESPN and ABC:** Giants at Lions, white against black.
+- **Monday, 8:15 p.m. ET, ESPN and ABC:** Giants at Lions, white against black. Both worn as listed. Final: Lions 17, Giants 10.
 
 ## The Rest Of Week 16
 
@@ -353,7 +357,7 @@ White and red against black and Honolulu blue. See the [Lions 2026 uniform sched
 
 ### Monday, December 28
 
-- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: white jersey (scheduled). Lions: Honolulu blue helmet, black alternate jersey (confirmed), black pants pictured in the team's game-day graphic.
+- **New York Giants at Detroit Lions**, 8:15 p.m. ET, ESPN and ABC. Giants: blue helmet, white jersey, white pants (worn). Lions: Honolulu blue helmet, black alternate jersey, black pants (worn). Final: Lions 17, Giants 10, both looks confirmed from ESPN's game photos.
 
 ### Byes
 
@@ -361,7 +365,7 @@ None. All 32 teams play in Week 16.
 
 ## The Bottom Line
 
-Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday. Those looks are set by the teams. The calls marked expected are ours until the teams post their game-week looks, and we update this page as they do. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
+Week 16 has four Rivalries uniforms, the Bears, Rams, Seahawks and Jets, plus Kelly Green on Christmas Eve, red helmets and Midnight Navy on Christmas Day, Indiana Nights and the Winter Warrior on Saturday, the Saints' white alternate and the Cowboys' Arctic White on Sunday, and the Lions' black alternate on Monday night. All 16 games have been played, and every look on this page is what the teams wore. What every team wore last week, with grades, is in our [Week 15 uniform guide](/stories/nfl-week-15-uniforms-2026). We log what every team actually wears in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) as the games are played, and every team's full season is in our [2026 NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 
 Every unbeaten and winless uniform going into the week is in [the NFL uniforms that haven't lost in 2026, and the ones that haven't won](/stories/nfl-uniforms-undefeated-and-winless-2026).
 
@@ -371,7 +375,7 @@ Every unbeaten and winless uniform going into the week is in [the NFL uniforms t
 
 **What uniforms are NFL teams wearing in Week 16 of 2026?**
 
-The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wore Indiana Nights against the Bengals, and the Vikings wore the all-white Winter Warrior against the Commanders, who wore burgundy with gold pants. On Sunday the Jets wore their Gotham City Rivalries uniform in a 34-0 win over the Patriots and the Saints wore the white alternate in a 41-16 win over the Cardinals. On Sunday night the Cowboys wore the Arctic White Color Rush in a 30-24 loss to the Jaguars, who wore all black.
+The Eagles wore Kelly Green against the Texans on Christmas Eve. On Christmas Day the Bears debuted their navy and orange Rivalries uniform against the Packers, the Bills wore the red helmet at the Broncos, who were in Midnight Navy, and the Rams and Seahawks both wore Rivalries uniforms. On Saturday the Colts wore Indiana Nights against the Bengals, and the Vikings wore the all-white Winter Warrior against the Commanders, who wore burgundy with gold pants. On Sunday the Jets wore their Gotham City Rivalries uniform in a 34-0 win over the Patriots and the Saints wore the white alternate in a 41-16 win over the Cardinals. On Sunday night the Cowboys wore the Arctic White Color Rush in a 30-24 loss to the Jaguars, who wore all black. On Monday night the Lions wore the black alternate with the blue helmet in a 17-10 win over the Giants.
 
 **What are the Eagles wearing on Christmas Eve?**
 
@@ -403,7 +407,7 @@ The Arctic White Color Rush, on the schedule Dallas published September 2: a whi
 
 **What are the Lions wearing on Monday Night Football?**
 
-The black alternate: the blue helmet and black jersey, against the Giants in white. The Lions posted six photos of it, from earlier games, on December 26 with the words "Tailored for Primetime," and on game day posted a graphic that shows it with black pants. Detroit wore black pants with it both times this season. They are 2-0 in black this season.
+The black alternate: the blue helmet, black jersey and black pants. The Lions wore it on Monday, December 28, and beat the Giants 17-10, with New York in the blue helmet, white jersey and white pants. Detroit is 3-0 in black this season.
 
 **Which NFL teams are on bye in Week 16?**
 

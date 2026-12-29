@@ -3,7 +3,7 @@ title: "Which NFL Teams Wear White at Home? Every Team's 2026 Count, Ranked (One
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-23"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 excerpt: "We counted every NFL home game in 2026 to find out who wears white at home. The Cowboys do it eight times, the Dolphins and Buccaneers six each, and 16 teams never do it at all. Full 32-team list, what has been worn so far, and why."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 coverImage: "/images/posts/nfl-teams-that-wear-white-at-home-2026/cover.jpg"
@@ -28,7 +28,7 @@ teams: ["dallas-cowboys", "miami-dolphins", "tampa-bay-buccaneers", "houston-tex
 
 One NFL team wears white at home eight times this season. If you guessed the Dallas Cowboys, you are right, and it is not close. We went through all 272 home games on the 2026 NFL schedule, team by team, using our 32 team uniform schedules and the games we have already logged on the [2026 NFL uniform tracker](/stories/nfl-uniform-tracker-2026). The answer to "which NFL teams wear white at home" is: fewer than you think, and mostly in the South.
 
-Here is what the count found. Sixteen of the 32 teams wear a white jersey at home at least once in 2026. The other sixteen never do. Across the whole league, it adds up to **39 white home games out of 272, about 14 percent**, and the Cowboys alone account for about a fifth of them. Through Sunday, December 27, 37 of those 39 have been worn.
+Here is what the count found. Sixteen of the 32 teams wear a white jersey at home at least once in 2026. The other sixteen never do. Across the whole league, it adds up to **39 white home games out of 272, about 14 percent**, and the Cowboys alone account for about a fifth of them. Through Monday, December 28, 37 of those 39 have been worn.
 
 This is the football version of our story on [why NBA teams don't wear white at home anymore](/stories/why-nba-teams-dont-wear-white-at-home). In basketball, the old "home team wears white" rule died because of jersey sales. In football, the rule never really existed in the first place: the home team picks, most teams pick color, and a handful pick white for reasons that go back decades.
 
@@ -44,7 +44,7 @@ This is the football version of our story on [why NBA teams don't wear white at 
 
 ## Every NFL Team's White Home Games in 2026
 
-How we counted: a white home game is any game where the team is the designated home team and wears a white jersey, including white alternates, white throwbacks and all-white Color Rush and Rivalries sets. International games count for the designated home team, so the Cowboys' Week 3 game in Rio de Janeiro is a Dallas home game. **Worn** means the game has been played and the jersey is confirmed on our tracker (Weeks 1 through 16, except the Monday night game, Giants at Lions, where Detroit has confirmed its black jersey). **Still to come** is the team's own announced plan unless it says *projected*, which means the team has not named a jersey for that date and the call is ours, from the team's schedule page. Click any team for its full game-by-game uniform schedule.
+How we counted: a white home game is any game where the team is the designated home team and wears a white jersey, including white alternates, white throwbacks and all-white Color Rush and Rivalries sets. International games count for the designated home team, so the Cowboys' Week 3 game in Rio de Janeiro is a Dallas home game. **Worn** means the game has been played and the jersey is confirmed on our tracker (Weeks 1 through 16). **Still to come** is the team's own announced plan unless it says *projected*, which means the team has not named a jersey for that date and the call is ours, from the team's schedule page. Click any team for its full game-by-game uniform schedule.
 
 <div style="overflow-x:auto;margin:1.5em 0;border:1px solid #e3e7ec;border-radius:12px;"><table style="width:100%;border-collapse:collapse;min-width:820px;margin:0;">
 <thead><tr><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Rank</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Team</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">White at Home</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Worn</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Already Worn</th><th style="padding:10px 12px;text-align:left;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Still to Come</th><th style="padding:10px 12px;text-align:center;font-size:0.78em;letter-spacing:0.06em;text-transform:uppercase;color:#ffffff;background:#13294b;">Home Games</th></tr></thead>
@@ -83,7 +83,7 @@ How we counted: a white home game is any game where the team is the designated h
 <tr style="background:#f6f7f9;"><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;">T-17</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;font-weight:700;"><a href="/stories/titans-uniform-schedule-2026">Tennessee Titans</a></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;"><strong>0</strong></td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">0</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">&nbsp;</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;">&nbsp;</td><td style="padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top;font-size:0.9em;line-height:1.45;text-align:center;">8</td></tr>
 </tbody></table></div>
 
-<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Counts as of December 28, 2026, through Sunday night of Week 16. Projected games can change if a team announces something different, and we will update this page when they do.</p>
+<p style="font-size: 0.85em; color: #777; margin: 0 0 2.5em;">Counts as of December 29, 2026, through the end of Week 16. Projected games can change if a team announces something different, and we will update this page when they do.</p>
 
 ## 1. Dallas Cowboys: 8 White Home Games
 
@@ -214,4 +214,4 @@ Games in London, Paris, Madrid, Munich, Mexico City, Melbourne and Rio de Janeir
 - [Who decides which uniforms teams wear each game](/stories/who-decides-which-uniforms-teams-wear-each-game)
 - [Why NBA teams don't wear white at home anymore](/stories/why-nba-teams-dont-wear-white-at-home)
 
-*Counts come from our 32 NFL team uniform schedules, built from each team's published schedule and game-week announcements, and from the games logged on our NFL uniform tracker through December 27. Cowboys history via Sports Illustrated (Geoff Magliocchetti, September 24, 2022) and Fox Sports (Cameron DaSilva, June 13, 2017). Dolphins heat quote via SI's All Dolphins (Alain Poupart, August 17, 2026).*
+*Counts come from our 32 NFL team uniform schedules, built from each team's published schedule and game-week announcements, and from the games logged on our NFL uniform tracker through December 28. Cowboys history via Sports Illustrated (Geoff Magliocchetti, September 24, 2022) and Fox Sports (Cameron DaSilva, June 13, 2017). Dolphins heat quote via SI's All Dolphins (Alain Poupart, August 17, 2026).*

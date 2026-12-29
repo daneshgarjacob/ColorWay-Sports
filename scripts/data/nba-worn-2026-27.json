@@ -6709,6 +6709,62 @@
       },
       "confirmed": true,
       "source": "Highlight frames via ESPN (Wizards navy Statement with the red chest band and stars; Cavaliers white Association; https://www.espn.com/nba/game/_/gameId/401910196)"
+    },
+    "2026-12-28 CLE@BOS": {
+      "score": {
+        "away": 120,
+        "home": 134
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Cavaliers black Statement with the wine and gold C; Celtics white Association with CELTICS in green; https://www.espn.com/nba/game/_/gameId/401910208)"
+    },
+    "2026-12-28 GSW@PHX": {
+      "score": {
+        "away": 107,
+        "home": 110
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Warriors white Association with blue numbers; Suns black Statement with PHOENIX and purple and orange trim; https://www.espn.com/nba/game/_/gameId/401910209)"
+    },
+    "2026-12-28 MIN@DEN": {
+      "score": {
+        "away": 113,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Timberwolves white Association with WOLVES in blue and green; Nuggets blue Statement with MILE HIGH CITY in gold and red on the shorts; https://www.espn.com/nba/game/_/gameId/401910210)"
+    },
+    "2026-12-28 NOP@TOR": {
+      "score": {
+        "away": 95,
+        "home": 108
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Pelicans navy Icon with gold trim; Raptors white Association with the red chevron and red numbers; https://www.espn.com/nba/game/_/gameId/401910207)"
     }
   }
 }

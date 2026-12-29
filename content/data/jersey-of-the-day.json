@@ -2552,12 +2552,12 @@
     "worn": {
      "date": "2026-12-28",
      "matchup": "vs. Edmonton Oilers, 7:00 p.m. ET, Capital One Arena",
-     "status": "Scheduled",
-     "note": "One of the 11 dates the Capitals listed for the blue Hometown Remix sweater when they revealed it on November 2."
+     "status": "Confirmed",
+     "note": "Worn as scheduled, confirmed from ESPN's game footage: the blue Hometown Remix sweater at home. The Oilers wore their white road sweater. Final: Capitals 4, Oilers 2."
     },
-    "why": "No. 2 of 32 in our Hometown Remix ranking, and Washington has not lost in it. The Capitol Dome is the crest for the first time since 2007.",
+    "why": "No. 2 of 32 in our Hometown Remix ranking, and Washington still has not lost in it. The Capitol Dome is the crest for the first time since 2007.",
     "whyPlaceholder": true,
-    "story": "The Capitals are scheduled to wear their blue Hometown Remix sweater at home against the Oilers tonight. It looks back to the years when Washington wore blue, black and bronze. The sweater is blue with white marble shoulders for the city's monuments, bronze trim, the Screaming Eagle on both shoulders and the Capitol Dome on the chest, the first time the dome has been the crest since 2007, the team says. The numbers are white edged in bronze, and THE DMV is written inside the hem between cherry blossoms. Washington is 3-0 in it this season, all at home: 4-3 over the Panthers on November 7, 7-3 over the Flyers on November 25 and 3-0 over the Canucks on December 1. Tonight is the fourth of 11 dates. We ranked it No. 2 of the 32 Hometown Remix sweaters, behind only the Penguins.",
+    "story": "The Capitals wore their blue Hometown Remix sweater at home on Monday night and beat the Oilers 4-2. It looks back to the years when Washington wore blue, black and bronze. The sweater is blue with white marble shoulders for the city's monuments, bronze trim, the Screaming Eagle on both shoulders and the Capitol Dome on the chest, the first time the dome has been the crest since 2007, the team says. The numbers are white edged in bronze, and THE DMV is written inside the hem between cherry blossoms. Washington is now 4-0 in it this season, all at home: 4-3 over the Panthers on November 7, 7-3 over the Flyers on November 25, 3-0 over the Canucks on December 1 and 4-2 over the Oilers. It was the fourth of 11 dates. We ranked it No. 2 of the 32 Hometown Remix sweaters, behind only the Penguins.",
     "scheduleSlug": "capitals-uniform-schedule-2026-27",
     "scheduleLabel": "Capitals 2026-27 uniform schedule",
     "related": [
@@ -2571,7 +2571,51 @@
      }
     ],
     "shopQuery": "Washington Capitals Hometown Remix jersey",
-    "_editorNote": "Added by the Mon 12/28 scheduled morning run (ran late, about 6:30 p.m. ET); NOT yet seen by Jake. No colorwayGrade on purpose: no letter grade for this sweater exists in our stories (only the No. 2 ranking), so Jake needs to give one. Picked because the homepage lead is the Lions black story, so no team overlap. Facts, record and tweet URL are from our story why-are-the-capitals-wearing-blue-hometown-remix-oilers; the tweet was not re-opened this run. Image is that story's cover (team studio photo). Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
+    "_editorNote": "Added by the Mon 12/28 scheduled morning run (ran late, about 6:30 p.m. ET); NOT yet seen by Jake. No colorwayGrade on purpose: no letter grade for this sweater exists in our stories (only the No. 2 ranking), so Jake needs to give one. Picked because the homepage lead is the Lions black story, so no team overlap. Facts, record and tweet URL are from our story why-are-the-capitals-wearing-blue-hometown-remix-oilers; the tweet was not re-opened this run. Image is that story's cover (team studio photo). Why-line is a placeholder. 12/29 morning run: final and the blue sweater confirmed from ESPN frames by a helper, moved to past tense."
+  },
+  "2026-12-29": {
+   "team": "Calgary Flames",
+   "teamShort": "Flames",
+   "league": "NHL",
+   "season": "2026-27",
+   "edition": "2004 Retro (third of four games this season)",
+   "jerseyName": "Red 2004 Retro (Red With The Black Flaming C, Black Waist And Cuffs, White And Yellow Stripes)",
+   "colorwayGrade": "A",
+   "image": "/images/jersey-of-the-day/flames-2004-retro-2026-12-29.jpg",
+   "imageAlt": "The Flames' Jake Middleton, No. 55, in the red 2004 retro sweater with the black Flaming C outlined in white and yellow, a black lace-up collar, black cuffs and a black helmet, in the photo from the team's game day post for the Sharks game",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Calgary Flames",
+    "url": "https://x.com/NHLFlames/status/2137896433172775298",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/NHLFlames/status/2137896433172775298",
+    "label": "\"Another tilt with the '04 jerseys!\" The Flames' game day post, December 29"
+   },
+   "worn": {
+    "date": "2026-12-29",
+    "matchup": "vs. San Jose Sharks, 8:00 p.m. ET, Scotiabank Saddledome",
+    "status": "Confirmed",
+    "note": "The Flames posted it on game day: \"Another tilt with the '04 jerseys!\" It is one of the four dates the team listed for the 2004 sweater, one against each team from its 2004 playoff run. Calgary beat San Jose in the Western Conference Final that year."
+   },
+   "why": "The Flames filled the C in black for the 2004 Stanley Cup Final run, and tonight it comes out against the team they beat to get there. We gave it an A.",
+   "whyPlaceholder": true,
+   "story": "The Flames are wearing their 2004 retro sweater at home against the Sharks tonight, and the team posted it this morning. It is the red sweater Calgary wore on its run to Game 7 of the 2004 Stanley Cup Final, brought back for the last season at the Saddledome. The everyday home sweater has a white Flaming C. This one has a black C outlined in white and yellow, with black at the waist and cuffs, a black lace-up collar and the flaming horse on the shoulders. The team wears it four times this season, once against each of its 2004 playoff opponents, and San Jose is the team Calgary beat in six games in the Western Conference Final. The Flames are 2-0 in it so far: 4-1 over the Red Wings on October 24 and 2-1 over the Canucks on Saturday. The last date is January 9 against the Lightning. We graded it an A.",
+   "scheduleSlug": "flames-uniform-schedule-2026-27",
+   "scheduleLabel": "Flames 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "flames-2004-black-c-jersey-2026",
+     "label": "The Flames' 2004 black C jersey: design and dates"
+    },
+    {
+     "slug": "calgary-flames-jersey-history",
+     "label": "Calgary Flames jersey history"
+    }
+   ],
+   "shopQuery": "Calgary Flames 2004 retro jersey",
+   "_editorNote": "Added by the Tue 12/29 scheduled morning run; NOT yet seen by Jake. Grade A is the existing grade in flames-2004-black-c-jersey-2026. Facts, dates and the 2-0 record are from that story and our NHL records file. Image is the player photo cropped out of the Flames' Dec. 29 game day graphic (x.com/NHLFlames/status/2137896433172775298), which a helper opened in the built-in browser and I viewed; the same post is the tweet. Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
   }
  }
 }

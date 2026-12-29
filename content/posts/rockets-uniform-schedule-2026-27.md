@@ -2,8 +2,8 @@
 title: "Rockets Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-28"
-excerpt: "What are the Rockets wearing tonight? Their 2026-27 jersey schedule, updated December 28: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-29"
+excerpt: "What are the Rockets wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["houston-rockets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 28.** The Rockets wore the red Icon Edition jersey in their last game, a 119-102 loss to the Thunder on Sunday, December 27. Next is Tuesday, December 29 at the Lakers, in the white Association Edition jersey, with the Lakers in the purple Statement Edition jersey. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 29.** The Rockets wore the red Icon Edition jersey in their last game, a 119-102 loss to the Thunder on Sunday, December 27. Next is Tuesday, December 29 at the Lakers, in the white Association Edition jersey, with the Lakers in the purple Statement Edition jersey. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

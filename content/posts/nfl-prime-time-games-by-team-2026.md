@@ -3,7 +3,7 @@ title: "How Many Prime-Time Games Does Each NFL Team Have in 2026? All 32 Teams 
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-12"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-29"
 excerpt: "NFL prime-time games by team for 2026: all 32 teams ranked by TNF, SNF and MNF games. The Chiefs and Rams lead with seven. Four teams got none."
 gradient: "linear-gradient(135deg, #013369 0%, #020b1c 70%, #D50A0A 140%)"
 coverImage: "/images/posts/nfl-prime-time-games-by-team-2026/cover.jpg"
@@ -151,7 +151,7 @@ The Raiders and Saints have one each. Las Vegas has that Sunday night in Clevela
 
 When a game is flexed in, the game it replaces usually moves to Sunday afternoon. So a team's count can go up or down, and two Sunday night changes did that this season. In Week 12, Raiders at Browns replaced Patriots at Chargers. In Week 17, Broncos at Patriots replaced Eagles at 49ers, which moved to 4:25 p.m. on Fox. The [Week 17 change](https://www.patriots.com/news/patriots-broncos-week-17-game-to-be-played-on-january-3-at-8-20-pm) was announced on December 22, and the full Week 17 schedule is set.
 
-**Week 16 is set.** Thursday, Christmas Day and Saturday have been played. The two Saturday games, on December 26 on NFL Network, were Bengals at Colts at 4:30 p.m. (Bengals 41-23) and Commanders at Vikings at 8:00 p.m. (Commanders 17-10). Commanders at Vikings counts as prime time in the totals above, and Bengals at Colts counts as a national game. Jaguars at Cowboys was played on Sunday night, December 27 (Jaguars 30-24), and Giants at Lions is on Monday night, December 28.
+**Week 16 is complete.** The two Saturday games, on December 26 on NFL Network, were Bengals at Colts at 4:30 p.m. (Bengals 41-23) and Commanders at Vikings at 8:00 p.m. (Commanders 17-10). Commanders at Vikings counts as prime time in the totals above, and Bengals at Colts counts as a national game. Jaguars at Cowboys was played on Sunday night, December 27 (Jaguars 30-24), and Giants at Lions was played on Monday night, December 28 (Lions 17-10).
 
 **Week 17 Saturday games:** Commanders at Jaguars at 4:30 p.m. on NBC and Chiefs at Chargers at 8:00 p.m. on Peacock, both on January 2. Chiefs at Chargers counts as prime time in the totals above, and Commanders at Jaguars counts as a national game.
 

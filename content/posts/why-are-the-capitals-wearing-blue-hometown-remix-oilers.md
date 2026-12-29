@@ -3,8 +3,8 @@ title: "Why Are The Capitals Wearing Blue?"
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-26"
-updatedDate: "2026-12-26"
-excerpt: "Why are the Capitals wearing blue against the Oilers? It is their Hometown Remix jersey, and it brings back the Capitol Dome crest for the first time since 2007. Washington is 3-0 in it this season."
+updatedDate: "2026-12-29"
+excerpt: "Why are the Capitals wearing blue against the Oilers? It is their Hometown Remix jersey, and it brings back the Capitol Dome crest for the first time since 2007. Washington beat Edmonton 4-2 on Monday and is 4-0 in it this season."
 gradient: "linear-gradient(135deg, #1F5E96 0%, #0b2545 60%, #B87333 135%)"
 coverImage: "/images/posts/why-are-the-capitals-wearing-blue-hometown-remix-oilers/cover.jpg"
 coverImagePosition: "35% 30%"
@@ -21,6 +21,8 @@ teams: ["washington-capitals", "edmonton-oilers"]
 ---
 
 **The Capitals are wearing blue because it is their Hometown Remix jersey, a special edition that looks back to the years when the team wore blue, black and bronze.** Monday, December 28 against the Edmonton Oilers is one of 11 dates [the team listed](https://www.nhl.com/capitals/news/washington-capitals-nhl-and-fanatics-unveil-hometown-remix-uniform-apparel-and-headwear-collection-inspired-by-the-fans-fabric-and-culture-of-washington-d-c) for it. The game is at 7:00 p.m. ET at Capital One Arena, according to [ESPN](https://www.espn.com/nhl/game/_/gameId/401893015).
+
+**Update, December 29:** the Capitals wore the blue Hometown Remix on Monday and beat the Oilers **4-2**. Edmonton wore white. Both are confirmed from ESPN's game photos and footage. Washington is now 4-0 in blue; parts of the story below were written before the game.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Capitals/status/2117285869866328262"></a></blockquote>
@@ -49,21 +51,22 @@ So this is not a copy of one old jersey. It puts the dome from the black sweater
 
 ## What Is Washington's Record In Blue?
 
-**3-0**, all at home, and none of them needed overtime.
+**4-0**, all at home, and none of them needed overtime.
 
 | Date | Opponent | Result |
 |---|---|---|
 | November 7 | Panthers | Won 4-3 |
 | November 25 | Flyers | Won 7-3 |
 | December 1 | Canucks | Won 3-0 |
+| December 28 | Oilers | Won 4-2 |
 
-That is 14 goals for and 6 against. In the regular red home sweater, the Capitals were 5-7 through December 22, by our own log.
+That is 18 goals for and 8 against. In the regular red home sweater, the Capitals were 5-7 through December 22, by our own log.
 
-Edmonton is a tougher test. The Oilers are 27-8-4, and they beat Washington 4-2 in Edmonton on December 3. The Capitals wore white that night.
+Edmonton had beaten Washington by the same 4-2 score on December 3, in Edmonton. The Capitals wore white that night.
 
 ## When Do The Capitals Wear Blue Again?
 
-After Monday there are seven dates left, all at home:
+There are seven dates left, all at home:
 
 - January 12 against the Golden Knights
 - January 14 against the Hurricanes
@@ -77,9 +80,9 @@ After Monday there are seven dates left, all at home:
 
 No. That is the team's third jersey, and it is red with a big eagle on the front. This one is blue, and the eagle is only on the shoulders. Washington uses both this season, which is why the home look seems to change so often.
 
-## What Are The Oilers Wearing?
+## What Did The Oilers Wear?
 
-We expect their regular white road sweater. Edmonton's games are on our [Oilers uniform schedule](/stories/oilers-uniform-schedule-2026-27).
+Their regular white road sweater. Edmonton's games are on our [Oilers uniform schedule](/stories/oilers-uniform-schedule-2026-27).
 
 ## Our Take
 
@@ -99,10 +102,10 @@ The dome of the United States Capitol. The team says it is the crest for the fir
 
 **What is the Capitals' record in the blue jersey?**
 
-3-0 going into Monday's game against Edmonton.
+4-0 after Monday's 4-2 win over Edmonton.
 
 **How many times will the Capitals wear it?**
 
-Eleven, all at home. Monday is the fourth.
+Eleven, all at home. Monday, December 28 was the fourth.
 
 *Sources: the Washington Capitals' release and post on X (November 2, 2026), Hockey By Design (April 2018), ESPN's schedule and standings, and our own log of every 2026-27 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the Washington Capitals, the Edmonton Oilers or the NHL.*

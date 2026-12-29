@@ -3,7 +3,7 @@ title: "NFL Christmas Day Uniforms 2026: What The Bears, Packers, Bills, Broncos
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-05"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-29"
 excerpt: "Every NFL Christmas uniform for 2026: the Bears debuted their navy and burnt orange Rivalries set in a 21-19 win over the Packers, the Bills wore the red helmet with white in a 24-20 win at Denver against Midnight Navy, and the Seahawks beat the Rams 20-13 at night in green chrome helmets, against the Rams' all-black Midnight Mode. Plus the Eagles in Kelly Green against the Texans on Christmas Eve, game times and where to watch."
 gradient: "linear-gradient(135deg, #0B162A 0%, #1b1b1b 55%, #C83803 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -142,7 +142,7 @@ Week 16 opened on **Thursday, December 24** in Philadelphia, at 8:15 p.m. ET on 
 - **Three Rivalries uniforms in one day.** The Bears, Rams and Seahawks all wore Rivalries sets on December 25. The Bears' set is new for 2026; the Rams' and Seahawks' sets are in their second season.
 - **A candy cane patch.** The Packers showed the NFL's Christmas patch on their jersey for this game: the league shield over two crossed candy canes. The Bears' [locker room photos](https://x.com/ChicagoBears/status/2136485505441108477) on Christmas morning show it on the navy Rivalries jersey too, and the Bills and Broncos both had it on the chest in their game photos. [Why NFL teams wear the candy cane patch](/stories/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day).
 - **Two streaming games, one broadcast game.** Netflix carried the two afternoon games; Fox had the night game.
-- **The rest of Week 16** is played the weekend after Christmas and ends with the Giants at the Lions on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
+- **The rest of Week 16** was played the weekend after Christmas and ended with the Lions' 17-10 win over the Giants on Monday night, December 28. Every game and uniform is in our weekly guides and the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026), which logs what each team actually wore.
 
 ## Frequently Asked Questions
 

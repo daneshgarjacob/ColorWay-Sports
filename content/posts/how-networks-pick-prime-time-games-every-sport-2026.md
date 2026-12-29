@@ -3,7 +3,7 @@ title: "How Networks Pick Prime-Time Games In Every Sport (2026): NFL, NBA, MLB,
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-22"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-29"
 excerpt: "Who really picks the national TV games in every sport, explained: NFL flex rules, the NBA's new NBC, Amazon and ESPN windows, Sunday Night Baseball on NBC, NHL on TNT and ESPN, college football's 12-day and 6-day picks, and the Premier League in the US. Plus how prime time changes what teams wear."
 gradient: "linear-gradient(135deg, #0b1f3a 0%, #13294b 55%, #2f6bed 130%)"
 cardStyle: words
@@ -45,7 +45,7 @@ Prime time is where NFL teams stage their best looks.
 - **Color Rush was born on Thursday night.** It started as a limited Thursday Night Football trial in 2015 and expanded to all 32 teams in 2016. The pitch was that night games should look different. We think the head-to-toe single color mostly did not work, and we explain why in [why monochrome NFL uniforms look bad](/stories/monochrome-nfl-uniforms-why-they-look-bad).
 - **Seattle saves royal blue for the lights.** The Seahawks wore their royal blue throwback three times in 2026, all in prime time. They lost 17-14 at Denver on Thursday, October 15, beat the Chiefs 20-3 on Sunday, October 25 and beat the Cowboys 36-10 on Monday, December 7. Every date is in our [Seahawks uniform schedule](/stories/seahawks-uniform-schedule-2026).
 - **Cleveland wore Alpha Dawg in both of its home night games.** The Browns picked the all-brown set against the Steelers on Thursday, October 1. They wore it again on Sunday, November 29, after the league flexed their Raiders game to Sunday night. They also wore it for a 1 p.m. game against the Texans on November 15. More in [why the Browns wore all brown on Sunday night](/stories/why-did-browns-wear-all-brown-sunday-night-football-alpha-dawg-2026).
-- **Not every alternate is a night uniform.** Detroit's black alternate, often worn in prime time in recent seasons, came out for two Sunday afternoon games in 2026: a 20-17 win over Green Bay on October 25 and a 31-21 win over Tampa Bay on November 22. It gets a night game on Monday, December 28 against the Giants. See [why the Lions are wearing black](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
+- **Not every alternate is a night uniform.** Detroit's black alternate, often worn in prime time in recent seasons, came out for two Sunday afternoon games in 2026: a 20-17 win over Green Bay on October 25 and a 31-21 win over Tampa Bay on November 22. It got a night game on Monday, December 28, a 17-10 win over the Giants. See [why the Lions wore black](/stories/why-are-the-lions-wearing-black-monday-night-football-giants).
 
 Flex moves can shift these plans, so we log every change in our [NFL uniform schedule](/stories/nfl-uniform-schedule-2026).
 

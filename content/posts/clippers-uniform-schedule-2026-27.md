@@ -2,8 +2,8 @@
 title: "Clippers Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-28"
-excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 28: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-29"
+excerpt: "What are the Clippers wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #C8102E 0%, #1D428A 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["la-clippers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 28.** The Clippers wore the white Association Edition jersey in their last game, a 119-117 loss to the 76ers on Sunday, December 27. Next is Tuesday, December 29 at the Pacers, in the red Statement Edition jersey with Los Angeles script, with the Pacers in the blue ABA road Classic Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 29.** The Clippers wore the white Association Edition jersey in their last game, a 119-117 loss to the 76ers on Sunday, December 27. Next is Tuesday, December 29 at the Pacers, in the red Statement Edition jersey with Los Angeles script, with the Pacers in the blue ABA road Classic Edition jersey. This page has every jersey in the Clippers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

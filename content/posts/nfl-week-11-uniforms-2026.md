@@ -3,7 +3,7 @@ title: "NFL Week 11 Uniforms 2026: What Every Team Is Wearing, Including The Tex
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-11-13"
-updatedDate: "2026-11-23"
+updatedDate: "2026-12-29"
 excerpt: "NFL Week 11 uniforms (Nov. 19-23): the Texans debuted their white-helmet HOUSTON/US Rivalries uniform in a 26-3 Thursday night win over the Colts, the Bills beat Miami 26-9 in Cold Front, the Jets beat the Chargers 27-24 at SoFi, where Los Angeles went powder on powder, the 49ers beat the Vikings 35-10 in Mexico City, the Commanders debuted the black Hail Raiser in a 22-20 Monday night win over the Bengals, plus every other game."
 gradient: "linear-gradient(135deg, #03202F 0%, #0C1526 55%, #5A1414 130%)"
 logoSrc: "/logos/leagues/nfl.png"
@@ -276,7 +276,7 @@ White on Green: the green helmet, white jersey and green pants, confirmed in the
 
 **Did the Lions wear black against the Buccaneers?**
 
-Yes. The Lions posted "Back in black" on Wednesday of game week, and their X banner for the game shows the black jersey with the Honolulu blue helmet. The team's game photos show black pants, the same full black set Detroit wore against Green Bay in Week 7. Detroit won 31-21. Our Lions schedule has one more black alternate game, Week 16 against the Giants.
+Yes. The Lions posted "Back in black" on Wednesday of game week, and their X banner for the game shows the black jersey with the Honolulu blue helmet. The team's game photos show black pants, the same full black set Detroit wore against Green Bay in Week 7. Detroit won 31-21. The Lions wore it once more, in Week 16 against the Giants, a 17-10 win.
 
 **What did the Titans wear at Dallas?**
 

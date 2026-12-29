@@ -2,8 +2,8 @@
 title: "Hornets Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-28"
-excerpt: "What are the Hornets wearing tonight? Their 2026-27 jersey schedule, updated December 28: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-29"
+excerpt: "What are the Hornets wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D1160 0%, #00788C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["charlotte-hornets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Monday, December 28.** The Hornets wore the teal pinstriped Icon Edition jersey in their last game, a 129-123 win at the Heat on Sunday, December 27. Next is Tuesday, December 29 at home against the Magic, in the purple Statement Edition jersey, with the Magic in the white pinstriped Association Edition jersey. This page has every jersey in the Hornets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Tuesday, December 29.** The Hornets wore the teal pinstriped Icon Edition jersey in their last game, a 129-123 win at the Heat on Sunday, December 27. Next is Tuesday, December 29 at home against the Magic, in the purple Statement Edition jersey, with the Magic in the white pinstriped Association Edition jersey. This page has every jersey in the Hornets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
