@@ -15,6 +15,13 @@ resurfaceOnUpdate: true
 
 Clemson opens the season in Baton Rouge, and because of who they are playing, they open it in orange. This is the full Clemson 2026 uniform schedule: the orange home set, the white road set, the tiger paw, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
+**Update, December 29, evening:** Clemson is in **orange head to toe** in the Pop-Tarts Bowl against Oklahoma State: ★ confirmed by the pregame photos it posted, captioned "ALL IN," which show the **orange helmet, orange jersey and orange pants**, with the Pop-Tarts Bowl patch on the chest. It is the second game in a row in all orange, after South Carolina on November 28.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ClemsonFB/status/2138041106830966959"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Clemson on the field before the Pop-Tarts Bowl, December 29, via <a href="https://x.com/ClemsonFB" target="_blank" rel="noopener">@ClemsonFB</a></p>
+
 **Update, December 29:** Clemson posted locker room photos before the Pop-Tarts Bowl against Oklahoma State, captioned "Suited up": an **orange helmet** and an **orange jersey** in each stall, with the Pop-Tarts Bowl logo on the center stripe at the back of the helmets. The pants were not clearly shown.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
@@ -105,7 +112,7 @@ Clemson wears purple for its Military Appreciation Day game as a tribute to the 
 
 **Why is Clemson wearing orange pants?**
 
-Orange pants are Clemson's championship look. Danny Ford first put the Tigers in orange pants against South Carolina on November 22, 1980, and Dabo Swinney saves them for games with a title on the line, such as the South Carolina rivalry, the ACC Championship Game, bowl games and the College Football Playoff. Clemson has worn white pants in every 2026 game we have pants logged for, except Military Appreciation against Charleston Southern on October 17, when it wore purple pants.
+Orange pants are Clemson's championship look. Danny Ford first put the Tigers in orange pants against South Carolina on November 22, 1980, and Dabo Swinney saves them for games with a title on the line, such as the South Carolina rivalry, the ACC Championship Game, bowl games and the College Football Playoff. Clemson has worn white pants in every 2026 game we have pants logged for, except Military Appreciation against Charleston Southern on October 17, when it wore purple pants, and the last two games, South Carolina on November 28 and the Pop-Tarts Bowl on December 29, when it wore orange pants.
 
 **How many games does Clemson play in 2026?**
 
