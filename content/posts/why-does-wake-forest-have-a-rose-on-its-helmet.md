@@ -44,8 +44,6 @@ The team showed it in the equipment room too:
 
 That was the caption on the [four photos of the helmet](https://x.com/WakeFB/status/2137279714087587932). It is the famous line from The Bachelor.
 
-It fits a little too well. The next Bachelor is [Sam Hartman](https://goodmorningamerica.com/culture/story/bachelor-season-30-feature-nfl-quarterback-sam-hartman-138086611), who played quarterback at Wake Forest before he moved to Notre Dame. His season starts March 21 on ABC. Wake Forest has not said the caption is about him. We have a guess.
-
 ## What Will Wake Forest Wear With It?
 
 A black jersey. The team showed the Rose Bowl patch on one the day before the helmet:
