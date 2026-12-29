@@ -31,11 +31,11 @@ Clemson opens the season in Baton Rouge, and because of who they are playing, th
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 1.5em 0;">
   <div style="background: #F56600; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">Orange Home</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">Orange jersey with white numerals, white pants, orange helmet.</div></div>
   <div style="background: #ffffff; color: #14284b; border: 1px solid #dfe3ea; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">White Road</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">White jersey with orange numerals, white pants, same helmet.</div></div>
-  <div style="background: #522D80; color: #111111; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">The Tiger Paw</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">On the helmet since 1970, and angled 30 degrees to the right on purpose.</div></div>
+  <div style="background: #522D80; color: #111111; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">The Tiger Paw</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">On the helmet since 1970, and tilted to one o'clock.</div></div>
   <div style="background: #14284b; color: #ffffff; border-radius: 12px; padding: 16px 14px;"><div style="font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; opacity: 0.9;">Purple</div><div style="font-size: 0.88em; font-weight: 600; line-height: 1.45; margin-top: 6px;">In the palette and used for trim and the occasional alternate. Clemson goes orange helmet, purple jersey and purple pants for Military Appreciation against Charleston Southern on October 17.</div></div>
 </div>
 
-The tiger paw is the detail worth knowing. It has been on the helmet since 1970, it is a cast of an actual Bengal tiger's print, and it is deliberately tilted about 30 degrees to the right, which is why it never quite sits square with the stripe.
+The tiger paw is the detail worth knowing. It has been on the helmet since 1970, it was made from a cast of a real tiger's paw print, and the school's logo rules say to tilt it to one o'clock. Clemson has given more than one reason for that: [why the Clemson Tiger Paw is tilted](/stories/why-is-the-clemson-tiger-paw-tilted).
 
 ## The Full Clemson 2026 Uniform Schedule, Week by Week
 
@@ -93,7 +93,7 @@ Clemson wore the orange helmet, orange jersey and orange pants against South Car
 
 **What are Clemson's uniforms for 2026?**
 
-Orange jersey with white numerals, white pants, orange helmet. White jersey with orange numerals, white pants, same helmet. On the helmet since 1970, and angled 30 degrees to the right on purpose.
+Orange jersey with white numerals, white pants, orange helmet. White jersey with orange numerals, white pants, same helmet. On the helmet since 1970, and tilted to one o'clock.
 
 **Does Clemson have an alternate uniform in 2026?**
 

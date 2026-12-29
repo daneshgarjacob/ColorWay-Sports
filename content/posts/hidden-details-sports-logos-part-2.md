@@ -174,7 +174,7 @@ The Ducks' 2024 logo updated the classic duck-mask design with a brighter orange
 
 <img src="/images/posts/hidden-logos-part-2/ncaa-clemson.png" alt="Clemson Tigers paw logo" style="width:100%;max-width:200px;display:block;margin:1.2em auto;box-shadow:none;border-radius:0;background:transparent;" loading="lazy" decoding="async" />
 
-John Antonio designed Clemson's Tiger Paw in 1970, and the school says it was made from a cast of a real Bengal tiger's paw provided by Chicago's Field Museum. The famous one o'clock tilt has a legend attached, but Clemson says the reason is simpler: a walking tiger's paw naturally turns out.
+John Antonio designed Clemson's Tiger Paw in 1970, and the school says it was made from a cast of a real Bengal tiger's paw provided by Chicago's Field Museum. The famous one o'clock tilt has a legend attached, that it marks a 1 p.m. kickoff, and Clemson has printed that version too. The school's magazine says the reason is simpler: a tiger's paw naturally turns out. Both stories are in [why the Clemson Tiger Paw is tilted](/stories/why-is-the-clemson-tiger-paw-tilted).
 
 <img src="/images/posts/hidden-logos-part-2/photo-clemson-paw.jpg" alt="Clemson defensive end Xavier Thomas with the orange Tiger Paw on his helmet and shoulders, against South Carolina on Nov. 30, 2019" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Photo: <a href="https://commons.wikimedia.org/wiki/File%3AXavier_Thomas.jpg" rel="nofollow noopener" target="_blank">Gamecock Central</a> / <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></p>
@@ -301,7 +301,7 @@ The patch of the U.S. Army's 101st Airborne Division, where owner Vincent Viola 
 
 **Why is the Clemson Tiger Paw tilted?**
 
-Clemson says a walking tiger's paw naturally turns out. The logo was made from a cast of a real Bengal tiger's paw.
+Clemson's magazine says a tiger's paw naturally turns out. A 2010 Clemson game program said it marked a 1 p.m. kickoff. The logo was made from a cast of a real Bengal tiger's paw.
 
 **What tree is in the Stanford logo?**
 

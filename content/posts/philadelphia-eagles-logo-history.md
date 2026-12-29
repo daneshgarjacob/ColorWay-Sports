@@ -141,7 +141,7 @@ Midnight green, silver, black and white. Kelly green is used for the throwback a
 
 **Why does the Eagles logo face left?**
 
-We could not find a team or newspaper source that explains the direction, so we are not repeating the theories that circulate online.
+The team's brand guide says the logo must always face left, but it does not give a reason. Fans point to a letter E in the neck feathers. We looked at the evidence in [why the Eagles logo faces left](/stories/why-does-the-eagles-logo-face-left).
 
 **When did the Eagles get wings on their helmets?**
 

@@ -17,6 +17,8 @@ Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jer
 
 **Update, December 19:** Iowa beat **No. 6 Tennessee 25-24** in the College Football Playoff first round at Neyland Stadium in the **black helmet with a CFP decal, white jersey and gold pants**, shown in its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435). Tennessee wore the white helmet, orange jersey and white pants it posted on December 17. Hank Brown's 17-yard touchdown run with 2:35 left put Iowa ahead after Tennessee had taken a 24-19 lead, according to ESPN's play by play. Iowa is now 11-2 and **5-1** in this road look, and plays **No. 3 Notre Dame in the Cotton Bowl** on Friday, January 1, at noon Eastern on TNT.
 
+The small yellow circle on the right side of the helmet is a sticker for farmers: [what ANF means on Iowa's helmet](/stories/what-does-anf-mean-on-iowas-helmet).
+
 **Update, December 15:** Iowa showed its playoff details for Saturday at Tennessee: the **CFP First Round patch on the white jersey** and a **CFP decal on the black helmet** beside the gold center stripe. The pants were not in the post; gold is expected. Every first round look: our [first round uniforms guide](/stories/college-football-playoff-first-round-uniforms-2026).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
