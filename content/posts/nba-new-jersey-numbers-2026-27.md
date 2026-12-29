@@ -44,6 +44,8 @@ Ja left the 12 in Memphis and took **No. 1** in Portland, a number he tied to be
 
 AD wore 3 in Dallas and is back in **No. 23**, the number from his New Orleans and early Lakers years, now in Washington next to Trae Young's No. 3.
 
+**Update, December 29:** ESPN reported that the Wizards are trading Davis to the Warriors for Draymond Green, who also wears 23. See [what number Anthony Davis will wear with the Warriors](/stories/what-number-will-anthony-davis-wear-with-the-warriors).
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WashWizards/status/2104594160128794848"></a></blockquote>
 </div>
