@@ -59,6 +59,7 @@ Before that, San Francisco lost **20-9 at Kansas City in Week 16 on Sunday, Dece
 
 ## More 49ers And Chargers Uniform Coverage
 
+- [Why Are The 49ers Wearing Throwbacks Against The Eagles?](/stories/why-are-the-49ers-wearing-throwbacks-against-the-eagles)
 - [49ers 2026 Uniform Schedule](/stories/49ers-uniform-schedule-2026)
 - [Chargers 2026 Uniform Schedule](/stories/chargers-uniform-schedule-2026)
 - [49ers Red 1994 Throwback At Dallas](/stories/49ers-1994-throwback-uniform-cowboys-2026)

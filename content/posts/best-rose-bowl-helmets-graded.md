@@ -42,18 +42,20 @@ This is every helmet we could confirm with a rose worked into the logo or the st
 
 ## TCU, 2011: A+
 
+**TCU wore this helmet in the Rose Bowl on January 1, 2011, and beat Wisconsin 21-19.** Eleven days later the school called it ["the helmet we wore in the Rose Bowl, featuring the Frog and rose."](https://gofrogs.com/news/2011/1/12/Notes_On_A_Scorecard)
+
 **The rose:** in the horned frog's mouth, on the side of a purple helmet, under the white TCU.
 
 Nobody has topped it. The rose is not stuck on the logo. The mascot is using it, like a dancer in a tango. It is funny, it is clear from the stands, and only TCU could wear it.
 
-The school credited the idea to its equipment manager, Matt Lewis, in [a January 2011 column](https://gofrogs.com/news/2011/1/12/Notes_On_A_Scorecard). TCU beat Wisconsin 21-19, and it is still the only team we found that won the game with a rose in its helmet logo.
+The school credited the idea to its equipment manager, Matt Lewis, in that same column. It is still the only team we found that won the game with a rose in its helmet logo.
 
-TCU knows what it had. This year it brought the design back for its game in Ireland with a clover where the rose was, and called the 2011 original ["one of the greatest helmets in college football history."](https://gofrogs.com/news/2026/2/24/football-shop-the-look-frogs-to-ireland-gear-now-available) This is the 2026 Clover Frog, not the Rose Bowl helmet, but it shows how the idea works.
+TCU knows what it had. This year it brought the design back for its game in Ireland with a clover where the rose was, and called the 2011 original ["one of the greatest helmets in college football history."](https://gofrogs.com/news/2026/2/24/football-shop-the-look-frogs-to-ireland-gear-now-available) The post below is that 2026 Clover Frog helmet, **not the 2011 Rose Bowl helmet**. Picture a red rose where the clover is.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/TCUFootball/status/2026341806712009156"></a></blockquote>
 </div>
-<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The 2026 Clover Frog helmet, TCU's tribute to its Rose Bowl helmet, February 24, via <a href="https://x.com/TCUFootball" target="_blank" rel="noopener">@TCUFootball</a></p>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">2026 tribute, not the 2011 helmet: TCU's Clover Frog, posted February 24, 2026, via <a href="https://x.com/TCUFootball" target="_blank" rel="noopener">@TCUFootball</a></p>
 
 ## Wake Forest, 2027: A
 

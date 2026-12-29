@@ -52,7 +52,7 @@ The all red set was the look Utah wore to beat Texas Tech at AT&amp;T Stadium on
 
 ## The Opponent: Miami
 
-**Update, December 19:** Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium, so Utah plays **Miami**. Miami wore its orange 2001 Tribute throwback, white helmet, orange jersey and white pants, and Texas Tech wore the red helmet, white jersey and red pants, both confirmed from ESPN's game photos. Utah is the designated home team and has posted black, so Miami is expected in its all-white road set, white helmet, white jersey and white pants, which it is 4-1 in this season ([Miami Hurricanes 2026 uniform schedule](/stories/miami-hurricanes-uniform-schedule-2026)).
+**Update, December 19:** Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium, so Utah plays **Miami**. Miami wore its orange 2001 Tribute throwback, white helmet, orange jersey and white pants, and Texas Tech wore the red helmet, white jersey and red pants, both confirmed from ESPN's game photos. Utah is the designated home team and has posted black, so Miami wears white. On December 26 Miami posted a white helmet, white jersey and green pants: [why Miami is wearing green pants in the Fiesta Bowl](/stories/why-is-miami-wearing-green-pants-in-the-fiesta-bowl).
 
 Before the first round game, Utah's possible opponents were these two:
 

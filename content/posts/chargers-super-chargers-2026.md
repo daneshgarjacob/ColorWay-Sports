@@ -58,6 +58,8 @@ This is the one. A prime-time Sunday Night Football stage against New England is
 
 ### Week 17 · vs. Kansas City
 
+**Update, December 29:** the game is Saturday, January 2, at 8 p.m. ET on Peacock. The Chargers' record in navy and what to know: [why the Chargers are wearing navy against the Chiefs](/stories/why-are-the-chargers-wearing-navy-against-the-chiefs).
+
 <img src="/images/posts/chargers-super-chargers-2026/vs-kansas-city.jpg" alt="Los Angeles Chargers all-navy Super Chargers uniform vs Kansas City Week 17 at SoFi Stadium 2026" style="width: 100%; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via the Los Angeles Chargers</p>
 

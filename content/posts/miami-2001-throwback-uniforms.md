@@ -19,6 +19,8 @@ league: "college"
 teams: ["miami-hurricanes"]
 ---
 
+**Update, December 29:** the white road version with the green pants is Miami's Fiesta Bowl uniform against Utah on Wednesday, December 30. The full story: [why is Miami wearing green pants in the Fiesta Bowl](/stories/why-is-miami-wearing-green-pants-in-the-fiesta-bowl).
+
 **Update, December 19: Miami 35, Texas Tech 33 (2OT).** Miami wore the orange 2001 Tribute set, white helmet with the orange and green center stripe, orange jersey with the green and white shoulder stripes and white pants, to beat Texas Tech in double overtime in the College Football Playoff first round at Hard Rock Stadium, confirmed from ESPN's game photos. Jake Weinberg's 34-yard field goal with six seconds left forced overtime, and Darian Mensah's 3-yard touchdown pass to Cooper Barkate and two-point pass to Malachi Toney won it in the second overtime, according to ESPN's play by play. Miami is now **3-0** in the orange throwback this season, after Pittsburgh, Duke and Texas Tech, and plays No. 2 Utah in the Fiesta Bowl on December 30.
 
 **Update, December 18:** The orange throwback is Miami's **College Football Playoff first round uniform** against **Texas Tech** on Saturday, December 19, at 7:30 p.m. Eastern on TNT at Hard Rock Stadium. Miami posted its "CFP First Round Uniform Combo" on December 17, captioned "Ready for Round One": the **2001 Tribute** home set, white helmet with the orange and green center stripe, orange jersey with the green and white shoulder stripes, white pants. It is the third orange throwback game of 2026, after Pittsburgh and Duke, and Miami won both of those, 52-23 and 36-25.

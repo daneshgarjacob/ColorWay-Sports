@@ -22,16 +22,16 @@ resurfaceOnUpdate: true
 
 ## Quick Answers
 
-- **What did the 49ers wear against the Cowboys?** The red 1994 throwback: scarlet jersey with white numbers and a black drop shadow, red, white and black sleeve stripes, white pants with a red and black stripe, red socks, and the gold helmet with a red-white-red center stripe.
+- **What did the 49ers wear against the Cowboys?** The red 1994 throwback: scarlet jersey with white numbers and a black drop shadow, three white sleeve stripes, white pants with a red and black stripe, red socks, and the gold helmet with a red-white-red center stripe.
 - **What is the 1994 throwback?** A recreation of the home uniform from the 1994 season, when San Francisco won Super Bowl XXIX.
-- **When do the 49ers wear it again?** The red version returns at home against the Eagles in Week 17. The white version gets one game, on Thursday night at the Chargers in Week 15.
+- **When do the 49ers wear it again?** The red version returns at home [against the Eagles in Week 17](/stories/why-are-the-49ers-wearing-throwbacks-against-the-eagles). The white version gets one game, on Thursday night at the Chargers in Week 15.
 - **What did Dallas wear?** The Cowboys wore white at home, the jersey they published for this game in September.
 - **Who won?** San Francisco, 46-40.
 - **Our grade:** A-.
 
 ## Every Detail Of The Uniform
 
-The jersey is the giveaway. Where the modern 49ers home jersey uses gold-trimmed numbers, the 1994 throwback has **white numbers with a heavy black drop shadow** and three-part **red, white and black stripes on the sleeves**. The **pants are white**, not the gold of the current home set, with a red and black stripe down the side, and the **socks are solid red**. The helmet is the team's gold shell with a **red, white and red center stripe** and the SF oval.
+The jersey is the giveaway. Where the modern 49ers home jersey uses gold-trimmed numbers, the 1994 throwback has **white numbers with a heavy black drop shadow** and **three white stripes on each sleeve**. The **pants are white**, not the gold of the current home set, with a red and black stripe down the side, and the **socks are solid red**. The helmet is the team's gold shell with a **red, white and red center stripe** and the SF oval.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:stretch;"><div style="background:#AA0000;color:#ffffff;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.9;">49ers · Worn</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Gold helmet, red 1994 jersey, white pants, red socks</div></div><div style="background:#ffffff;color:#041E42;border:2px solid #041E42;border-radius:12px;padding:18px 12px;text-align:center;"><div style="font-size:0.7em;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;opacity:0.85;">Cowboys · Worn</div><div style="font-size:1.05em;font-weight:800;margin-top:6px;">Silver star helmet, white jersey, silver pants</div></div></div>
 
@@ -57,7 +57,7 @@ The 49ers won 46-40 at AT&T Stadium on November 15, 2026, wearing the red 1994 t
 
 **What is the difference between the 49ers throwback and the regular home jersey?**
 
-The 1994 throwback has white numbers with a black drop shadow, red, white and black sleeve stripes, white pants with a red and black stripe and red socks. The regular home jersey has gold-trimmed numbers and is usually paired with gold pants.
+The 1994 throwback has white numbers with a black drop shadow, three white sleeve stripes, white pants with a red and black stripe and red socks. The regular home jersey has gold-trimmed numbers and is usually paired with gold pants.
 
 **When will the 49ers wear the 1994 throwback again in 2026?**
 
