@@ -46,7 +46,7 @@ The Steelers tell the rest. Owner Art Rooney Sr. wasn't sure the logo would look
 
 The three shapes in the logo are hypocycloids, not diamonds. AISI says the colors stand for the materials used to make steel: yellow for coal, orange for iron ore and blue for steel scrap. We covered more of that story in [hidden details in sports logos](/stories/hidden-details-sports-logos).
 
-**Myth check:** you'll sometimes read that fans voted to keep one side blank. We found no team or AISI source for that. The team's own answer is the test. [Pittsburgh Steelers uniform schedule 2026](/stories/steelers-uniform-schedule-2026)
+**Myth check:** you'll sometimes read that fans voted to keep one side blank. We found no team or AISI source for that. The team's own answer is the test. [Pittsburgh Steelers uniform schedule 2026](/stories/steelers-uniform-schedule-2026). More: [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet).
 
 <img src="/images/posts/nfl-uniform-mysteries-explained/steelers-helmet.jpg" alt="A black Pittsburgh Steelers helmet with the Steelmark logo, the yellow, red and blue hypocycloids, on the right side, sitting in dry grass" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Steelmark sits on the right side of the helmet only. Photo: Andy / CC BY 2.0</p>

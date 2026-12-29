@@ -84,7 +84,7 @@ We had the Color Rush on Sunday night against Houston in Week 13, Pittsburgh's o
 
 Weeks 1, 3, 5, 8, 15 and 16. Atlanta in the opener, Cincinnati in Week 3, Indianapolis in Week 5, Cleveland in Week 8, Baltimore in Week 15 and Carolina to close the home slate. Denver on Black Friday comes off this list for the Color Rush, and Houston on Sunday night comes off it for the 1933 throwback.
 
-The black jersey with the gold numbers does not need discussing much. It has barely moved since the 1960s, the hypocycloids on one side of the helmet remain the only asymmetric mark in the sport, and the whole thing works because it has never been redesigned by anyone trying to make a statement.
+The black jersey with the gold numbers does not need discussing much. It has barely moved since the 1960s, the hypocycloids on one side of the helmet remain the only asymmetric mark in the sport, and the whole thing works because it has never been redesigned by anyone trying to make a statement. Here is [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet).
 
 ## White on the Road (7 Games)
 

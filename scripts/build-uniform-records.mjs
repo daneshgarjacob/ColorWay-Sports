@@ -68,7 +68,7 @@ const JERSEY_NAMES = {
   "bills-nickel-city-gray": "Nickel City Gray",
   "browns-alpha-dawg": "Alpha Dawg Brown",
   "ravens-purple-rising": "Purple Rising",
-  "raiders-white-alternate": "Alternate White",
+  "raiders-white-alternate": "Color Rush White",
   "giants-royal-legacy-alternate": "Legacy Blue Throwback",
   "giants-vintage-white-alternate": "Vintage White",
   "chargers-navy-super-chargers": "Super Chargers Navy",

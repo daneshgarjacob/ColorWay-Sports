@@ -85,7 +85,7 @@ Coach Paul Brown turned one down in the 1950s, according to longtime trainer Leo
 
 **Are the Browns the only NFL team with no helmet logo?**
 
-Yes. Every other team has one. The Steelers are the odd one in between, with a logo on just one side.
+Yes. Every other team has one. The Steelers are the odd one in between, with a logo on just one side. Here is [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet).
 
 **Did the Browns ever wear a CB logo?**
 

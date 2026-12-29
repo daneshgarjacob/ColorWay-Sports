@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Wake Forest owns one of the tidiest wardrobes in the ACC. Two jersey colors, four helmet looks so far, three pants, and a program identity built entirely around the color black. This is the full Wake Forest 2026 uniform schedule: the black home set, the white road set, the old gold that ties them together, the all black Dark Mode set the Demon Deacons wore against Miami, and a week by week outlook for all twelve games in Jake Dickert's second season. We update this page as each combination is confirmed.
 
+The full story is in [why Wake Forest has a rose on its helmet](/stories/why-does-wake-forest-have-a-rose-on-its-helmet).
+
 **Update, December 27:** Wake Forest posted four photos of a special **Rose Bowl helmet**, captioned "Will you accept this rose?" It is a gloss black helmet with a black facemask, and a **red rose with a green stem and leaves** runs through the old gold WF on the side. A decal on the back, beside the American flag, reads "CFP Quarterfinal" with the Rose Bowl Game logo. The pants have not been shown, so those stay expected as black.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">

@@ -63,7 +63,7 @@ TCU knows what it had. This year it brought the design back for its game in Irel
 
 This is what a one-game helmet should be. The black shell makes the red and green jump, and the rose grows through the logo without hiding it. It loses the plus only because the frog did something nobody else can copy.
 
-The back has a decal with "CFP Quarterfinal" and the Rose Bowl Game logo. [ESPN says](https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet) Wake Forest has never played in the Rose Bowl before. Our first look is in [the Wire item on the helmet](/news/2026-12-27-wake-forest-rose-bowl-helmet-rose-on-wf-logo).
+The back has a decal with "CFP Quarterfinal" and the Rose Bowl Game logo. [ESPN says](https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet) Wake Forest has never played in the Rose Bowl before. Our first look is in [the Wire item on the helmet](/news/2026-12-27-wake-forest-rose-bowl-helmet-rose-on-wf-logo). The short version is in [why Wake Forest has a rose on its helmet](/stories/why-does-wake-forest-have-a-rose-on-its-helmet).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2137327797173456994"></a></blockquote>

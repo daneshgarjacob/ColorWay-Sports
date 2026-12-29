@@ -151,7 +151,7 @@ Once, at home against the Chicago Bears on Sunday, December 13, a 29-23 loss. It
 
 **Why are the Dolphins wearing black?**
 
-That's Dark Water, Miami's Nike Rivalries uniform from the 2025 AFC East wave. It's near-black, and Miami wears it once in 2026, at home against Buffalo on January 3. We gave it a C+ in our [Dark Water grade](/stories/dolphins-dark-water-rivalries-bills-january-2027).
+That's Dark Water, Miami's Nike Rivalries uniform from the 2025 AFC East wave. It's near-black, and Miami wears it once in 2026, at home against Buffalo on January 3. We gave it a C+ in our [Dark Water grade](/stories/dolphins-dark-water-rivalries-bills-january-2027). More on this week's game: [why are the Dolphins wearing black against the Bills](/stories/why-are-the-dolphins-wearing-black-against-the-bills).
 
 ## More NFL Uniform Coverage
 

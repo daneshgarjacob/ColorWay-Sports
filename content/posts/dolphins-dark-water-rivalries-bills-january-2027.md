@@ -19,7 +19,7 @@ teams:
 <img src="/images/posts/dolphins-rivalries-2026/dolphins-rivalries-dark-water.jpg" alt="Miami Dolphins Dark Water Rivalries uniform graphic for the Week 17 game against the Buffalo Bills on January 3, showing the pitch-blue helmet, black jersey with orange MIAMI wordmark and aqua numbers" style="display: block; max-width: 480px; width: 100%; margin: 0 auto; border-radius: 10px;" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin-top: 0.5em;">via the Miami Dolphins</p>
 
-Miami has set the date for its Dark Water Rivalries uniform: a Week 17 home game against the Buffalo Bills on **Sunday, January 3, at 1:00 PM ET on CBS** at Hard Rock Stadium. It is the team's one Rivalries appearance of the year, and the graphic looks great.
+Miami has set the date for its Dark Water Rivalries uniform: a Week 17 home game against the Buffalo Bills on **Sunday, January 3, at 1:00 PM ET on CBS** at Hard Rock Stadium. It is the team's one Rivalries appearance of the year, and the graphic looks great. The quick answers are in [why are the Dolphins wearing black against the Bills](/stories/why-are-the-dolphins-wearing-black-against-the-bills).
 
 We still do not like the jersey. Not a little. Let us explain why, because this is not a lazy "black alternates are played out" take. It is that this specific blackout is wrong for this specific team.
 

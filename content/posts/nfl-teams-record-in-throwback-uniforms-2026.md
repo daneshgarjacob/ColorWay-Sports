@@ -53,9 +53,9 @@ A **throwback game** is any game where a team wore a uniform that its own ColorW
 
 - **The Chargers' all-navy Super Chargers set**, which our Chargers page calls a modern throwback to the team's 1992 to 2006 navy jerseys. It is a current alternate, and it is 0-2 this season.
 - **The Texans' 25th Season game** against Dallas in Week 4, which our Texans page describes as a throwback color scheme, not a full throwback uniform.
-- **The Raiders at New England in Week 5.** Our Raiders page had it as the date for the classic white throwback, but our log recorded the silver helmet, white jersey and silver pants, so it is not counted.
+- **The Raiders at New England in Week 5.** The Raiders wore the white jersey with silver numbers that the team calls its Color Rush uniform. It copies a 1970 jersey, and the team has called it a throwback too, but we log it as Color Rush, so it is not counted. It lost 45-17.
 
-Counting the two Chargers games would make the total 16-14.
+Counting the two Chargers games would make the total 16-14, and adding the Raiders game would make it 16-15.
 
 ## Every NFL Throwback Game In 2026
 

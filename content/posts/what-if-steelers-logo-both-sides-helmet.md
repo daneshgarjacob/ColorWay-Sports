@@ -103,7 +103,7 @@ Want the uniforms graded too? Here's [every Steelers jersey ranked](/stories/ste
 
 **Why is the Steelers logo only on one side of the helmet?**
 
-It started as a test in 1962. Art Rooney Sr. wasn't sure the logo would look good on the team's gold helmet, so equipment manager Jackie Hart put it on one side only. The team had its best season to that point, switched to black helmets, and kept the one-sided look.
+It started as a test in 1962. Art Rooney Sr. wasn't sure the logo would look good on the team's gold helmet, so equipment manager Jackie Hart put it on one side only. The team had its best season to that point, switched to black helmets, and kept the one-sided look. The short story is in [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet).
 
 **Which side of the helmet is the Steelers logo on?**
 

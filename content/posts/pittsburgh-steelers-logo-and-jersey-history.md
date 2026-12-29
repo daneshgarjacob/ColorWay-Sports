@@ -201,7 +201,7 @@ The Steelers logo went on the helmet in 1962. It is adapted from the Steelmark o
 
 **Why do the Steelers only have the logo on one side of the helmet?**
 
-Because of a 1962 test. Art Rooney was not sure the logo would look good on the gold helmets, so equipment manager Jackie Hart put it on one side only. The team had its best season to that point and kept it. It is on the right side.
+Because of a 1962 test. Art Rooney was not sure the logo would look good on the gold helmets, so equipment manager Jackie Hart put it on one side only. The team had its best season to that point and kept it. It is on the right side. The short version, with photos of both sides: [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet).
 
 **What do the colors in the Steelers logo mean?**
 

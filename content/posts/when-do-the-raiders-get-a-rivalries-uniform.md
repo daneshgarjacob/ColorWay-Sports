@@ -49,7 +49,7 @@ After that first season, the uniform stays in the team's lineup for three years.
 
 ## What Do The Raiders Wear Now?
 
-Black at home and white on the road, with a silver helmet and silver pants every time. This season they also wore an alternate white jersey with silver numbers, once, at New England in October.
+Black at home and white on the road, with a silver helmet and silver pants every time. This season they also wore the [white Color Rush jersey](/stories/raiders-uniform-schedule-2026), the one with silver numbers, once, at New England in October.
 
 <img src="/images/posts/when-do-the-raiders-get-a-rivalries-uniform/raiders-black-home.jpg" alt="Raiders players in black jerseys and silver pants talking with a Washington player after a game at Allegiant Stadium" style="width:100%;max-width:100%;border-radius:10px;display:block;margin:1.2em auto 0;" loading="lazy" decoding="async" />
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The black home uniform at Allegiant Stadium, December 5, 2021. Photo: <a href="https://commons.wikimedia.org/wiki/File:WFT-Vegas_Raiders_228.jpg" rel="nofollow noopener" target="_blank">All-Pro Reels</a> / <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a>, resized</p>
