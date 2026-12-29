@@ -68,7 +68,7 @@ Georgia's version is that the Packers' G has been redesigned several times and n
 
 ## Does Georgia Pay The Packers?
 
-No. A Georgia spokesman told the [Atlanta Journal-Constitution](https://ajc.com/news/the-news/5uqdnhKNuxoRbdAyqryTVO) that the school does not pay them.
+It does not appear to. The [Atlanta Journal-Constitution](https://ajc.com/news/the-news/5uqdnhKNuxoRbdAyqryTVO) has reported that the school does not pay them.
 
 ## Our Grade: A-
 
