@@ -683,6 +683,15 @@
    ]
   ]
  },
+ "/images/jersey-of-the-day/flames-2004-retro-2026-12-29.jpg": {
+  "w": 800,
+  "v": [
+   [
+    400,
+    "/images/jersey-of-the-day/flames-2004-retro-2026-12-29.w400.webp"
+   ]
+  ]
+ },
  "/images/jersey-of-the-day/flames-hometown-remix-2026-11-11.jpg": {
   "w": 1280,
   "v": [
@@ -2331,6 +2340,10 @@
   "w": 1080,
   "v": [
    [
+    400,
+    "/images/posts/why-are-the-capitals-wearing-blue-hometown-remix-oilers/cover.w400.webp"
+   ],
+   [
     800,
     "/images/posts/why-are-the-capitals-wearing-blue-hometown-remix-oilers/cover.w800.webp"
    ]
@@ -2466,6 +2479,15 @@
    ]
   ]
  },
+ "/images/posts/why-do-the-cowboys-wear-white-at-home/cover.jpg": {
+  "w": 1600,
+  "v": [
+   [
+    800,
+    "/images/posts/why-do-the-cowboys-wear-white-at-home/cover.w800.webp"
+   ]
+  ]
+ },
  "/images/posts/why-do-the-packers-wear-a-g-on-their-helmets/hall-of-fame-helmet.jpg": {
   "w": 1600,
   "v": [
@@ -2517,15 +2539,6 @@
    [
     800,
     "/images/posts/why-does-virginia-have-stars-and-stripes-on-its-helmet-pinstripe-bowl/cover.w800.webp"
-   ]
-  ]
- },
- "/images/posts/why-doesnt-clemson-have-sprinkles-on-its-pop-tarts-bowl-helmet/cover.jpg": {
-  "w": 1600,
-  "v": [
-   [
-    800,
-    "/images/posts/why-doesnt-clemson-have-sprinkles-on-its-pop-tarts-bowl-helmet/cover.w800.webp"
    ]
   ]
  },
