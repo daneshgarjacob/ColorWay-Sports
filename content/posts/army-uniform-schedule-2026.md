@@ -3,7 +3,7 @@ title: "Army Uniform Schedule 2026: Every Jersey and When the Black Knights Wear
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-30"
 excerpt: "What Army wears every game in 2026: the black home jersey, the white road set, the gold helmet, and the green Ivy Soldier tribute uniform for Navy on December 12."
 gradient: "linear-gradient(135deg, #111111 0%, #2b2b2b 55%, #D3BC8D 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Army does not rotate through alternates the way most programs do. The Black Knights wear black at home, white on the road, and a gold helmet with almost all of them (the exceptions so far are black helmets at Temple, against Florida Atlantic, at Tulsa and against Air Force), and then once a year in December they throw all of it out and wear something built from scratch. This is the full Army 2026 uniform schedule: the black home set, the white road set, the new USAA patch, and a week-by-week outlook for all twelve games ending with the 127th Army-Navy Game at MetLife Stadium. We update this page as each combination is confirmed.
+
+**Update, December 28:** Army beat Virginia Tech **34-18** in the **Military Bowl** in Annapolis, in a **gold helmet, white jersey and white pants**, as ESPN's game highlights show. Virginia Tech wore a maroon helmet, maroon jersey and maroon pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Army wore a **gold helmet, black jersey and gold pants** against East Carolina in its final home game, confirmed from the game broadcast, and lost **10-6**. East Carolina wore a purple helmet, white jersey and purple pants.
 

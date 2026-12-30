@@ -3,7 +3,7 @@ title: "Virginia Tech Uniform Schedule 2026: Every Jersey and When the Hokies We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-30"
 excerpt: "Virginia Tech uniform schedule 2026: the maroon home jersey, white road set, all-orange alternate, Hokie Stone, and every Hokies game's uniform week by week."
 gradient: "linear-gradient(135deg, #630031 0%, #7a1a45 55%, #CF4420 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Virginia Tech wears maroon at home and white on the road, but it announces a helmet, jersey, and pants combination before every game and changes it often. This page is the full Virginia Tech 2026 uniform schedule: the maroon home set, the white road set, the all-orange alternate, the Hokie Stone gray, and a week-by-week outlook for all twelve games in James Franklin's first season. Two games in, the Hokies have gone orange over orange under the white helmet against VMI and maroon over white under the white helmet against Old Dominion. We add each combination here once it is confirmed.
+
+**Update, December 28:** Virginia Tech lost to Army **18-34** in the **Military Bowl** in Annapolis, in a **maroon helmet, maroon jersey and maroon pants**, as ESPN's game highlights show. Army wore a gold helmet, white jersey and white pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 28:** Virginia Tech wore **maroon head to toe**, helmet, jersey and pants, against Virginia in the home finale, confirmed from the CW broadcast highlights, and lost **37-13**. Virginia wore a navy helmet, white jersey and navy pants. The regular season is complete, and Virginia Tech finishes 6-6. Virginia Tech's bowl game is the **Military Bowl** against **Army** on Monday, December 28, 2 p.m. ET on ESPN, at Navy-Marine Corps Memorial Stadium in Annapolis, Md. Virginia Tech is the home team in ESPN's listing: **maroon jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

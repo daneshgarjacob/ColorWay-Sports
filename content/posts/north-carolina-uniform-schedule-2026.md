@@ -3,7 +3,7 @@ title: "North Carolina Uniform Schedule 2026: Every Jersey, Starting With Dublin
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-30"
 excerpt: "What North Carolina wears every game in 2026, starting with the Dublin opener against TCU, plus the 1980 throwbacks for Notre Dame and the Kenan 100 season."
 gradient: "linear-gradient(135deg, #4B9CD3 0%, #13294B 60%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 North Carolina opens the 2026 season in Dublin, and it is the first game of the entire college football season. This is the full North Carolina 2026 uniform schedule: the opener combination, the Carolina blue and white sets, the 100th season of Kenan Stadium, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 26:** North Carolina lost to Illinois **14-35** in the **Duke's Mayo Bowl** in Charlotte, in a **Carolina blue helmet, Carolina blue jersey and Carolina blue pants**, as ESPN's game highlights show. Illinois wore a orange script helmet, white jersey and white pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 25:** North Carolina showed its Duke's Mayo Bowl uniform for Saturday's game against Illinois: **Carolina blue helmet, Carolina blue jersey and Carolina blue pants**, with the bowl's mayonnaise jar patch on the chest above the ACC logo, from the team's December 24 post. Kickoff is 3:30 p.m. ET on ABC in Charlotte. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
 

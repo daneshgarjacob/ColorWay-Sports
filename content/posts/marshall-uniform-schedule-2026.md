@@ -3,7 +3,7 @@ title: "Marshall Uniform Schedule 2026: Every Jersey and When the Thundering Her
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-30"
 excerpt: "What Marshall wears every game in 2026: the kelly green home jersey, the white road set, three helmet shells, the new chest patch, and the week-by-week schedule."
 gradient: "linear-gradient(135deg, #00B140 0%, #049c3c 55%, #111111 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Marshall has three helmet shells, one of the best greens in college football, and a brand new logo on the chest. This is the full Marshall 2026 uniform schedule: the kelly green home jersey, the white road set, the green pants that traveled to Penn State, the Marshall Health Network patch that is now on every Herd jersey, and a week-by-week outlook for all twelve games. Six are already confirmed. We update this page as each combination is locked in.
+
+**Update, December 26:** Marshall beat Central Michigan **41-24** in the **68 Ventures Bowl** in Mobile, in a **black helmet, green jersey and black pants**, as ESPN's game highlights show. Central Michigan wore a maroon helmet, maroon jersey and maroon pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 25:** Marshall posted its uniform for the 68 Ventures Bowl in a video called "Bowl Fits," with a caption that reads **black, green, black**: a black helmet, green jersey and black pants. The video opens on a close-up of the black helmet, which has a white center stripe with a green stripe on each side and "LLTB" in green on the front bumper. Marshall plays Central Michigan on Saturday, December 26, at 5:30 p.m. ET on ESPN in Mobile, Ala. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

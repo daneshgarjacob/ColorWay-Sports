@@ -3,7 +3,7 @@ title: "Minnesota Gophers Uniform Schedule 2026: Every Jersey and When the Gophe
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-30"
 excerpt: "What Minnesota wears every game in 2026: maroon at home, the gold jersey, white on the road, the returning chrome helmet, and the full Gophers uniform schedule."
 gradient: "linear-gradient(135deg, #7A0019 0%, #8f1a2c 55%, #FFCC33 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Minnesota plays its colors straight: maroon, gold and white, mixed and matched across helmet, jersey and pants. This is the full Minnesota Gophers 2026 uniform schedule: the maroon home set, the gold jersey that came out for the Gold Out, the white road set, the chrome gold helmet that is back for 2026, and a week-by-week outlook for all twelve games in P.J. Fleck's tenth season. Through their first four games the Gophers wore maroon over gold pants twice and gold over maroon pants once under the maroon helmet, and the chrome gold helmet finally came out on October 3 in the 20-14 win over Michigan. We update this page as each combination is confirmed.
+
+**Update, December 26:** Minnesota lost to UCF **3-24** in the **Cactus Bowl** in Tempe, in a **maroon helmet, maroon jersey and maroon pants**, as ESPN's game highlights show. UCF wore a black Knights Script helmet, white jersey and black pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 25:** Minnesota will wear a **maroon helmet, maroon jersey and maroon pants** in the Cactus Bowl. The team posted its "Gameday Threads" graphic on Christmas afternoon, showing the maroon jersey with gold numbers and gold shoulder stripes and "ROW" on the helmet's front bumper. UCF posted a black helmet, white jersey and black pants the same morning. The game is Saturday, December 26, at 7:30 p.m. ET on ABC in Tempe. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

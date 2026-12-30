@@ -3,7 +3,7 @@ title: "James Madison Uniform Schedule 2026: Every Jersey and When the Dukes Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-30"
 excerpt: "What James Madison wears every game in 2026: the purple home jersey, the white road set, the black alternate, and the full Dukes uniform schedule week by week."
 gradient: "linear-gradient(135deg, #450084 0%, #5a1a9e 55%, #CBB677 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 James Madison has three jersey colors, two helmets, and a program that just went to the College Football Playoff. This is the full James Madison 2026 uniform schedule: the purple home set, the white road set, the all black look the Dukes have already pulled out once, and a week by week outlook for all twelve games in Billy Napier's first season in Harrisonburg. We update this page as each combination is confirmed.
+
+**Update, December 26:** James Madison beat Pitt **31-17** in the **Fenway Bowl** at Fenway Park, in a **gold helmet, white jersey and gold pants**, as ESPN's game highlights show. Pitt wore a gold helmet, royal blue jersey and gold pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 26:** James Madison posted photos from Fenway Park before the **Fenway Bowl** against **Pitt** on Saturday, December 26 (2 p.m. ET, ESPN): a **white jersey** with purple numbers and **gold pants**. ★ Confirmed. Pitt posted a gold helmet, royal blue jersey and gold pants. Every bowl matchup is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
 

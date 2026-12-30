@@ -3,7 +3,7 @@ title: "Arizona Uniform Schedule 2026: Every Jersey and When the Wildcats Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-30"
 excerpt: "Arizona football uniforms for 2026: Sandstorm with red pants at West Virginia, navy at home, white on the road, and every Wildcats jersey week by week."
 gradient: "linear-gradient(135deg, #0C234B 0%, #1a3566 55%, #AB0520 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Arizona wears a navy jersey under a white helmet at home and goes all white on the road, and both of those looks are already on the board in 2026. This is the full Arizona 2026 uniform schedule: the navy home set, the white road set, the all-red Red Out look, the Sandstorm alternate that gets its own themed game against TCU, and a week-by-week outlook for all twelve games, including the 100th Territorial Cup. We update this page as each combination is confirmed.
+
+**Update, December 28:** Arizona beat Duke **24-14** in the **Holiday Bowl** in San Diego, in a **white helmet, navy jersey and white pants**, as ESPN's game highlights show. Duke wore a white helmet, white jersey and blue pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 26:** Arizona posted its uniform for the **Holiday Bowl** against **Duke** on Monday, December 28 (5 p.m. ET, The CW): a **white helmet, navy jersey and white pants**, which the team called a "classic look." ★ Confirmed. The Onion Holiday Bowl patch is on the chest, above the Big 12 logo. It is the combination Arizona wore against Arizona State on November 28. Every bowl matchup is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
 

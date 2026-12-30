@@ -3,7 +3,7 @@ title: "Pitt Uniform Schedule 2026: Every Jersey and When the Panthers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-30"
 excerpt: "What Pitt wears every game in 2026: royal blue at home, white on the road, the gold script helmet, and the full Panthers uniform schedule."
 gradient: "linear-gradient(135deg, #003594 0%, #1a4aa8 55%, #FFB81C 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Pitt has one of the cleanest looks in college football: royal blue, gold, and the Pitt script on a gold helmet. The Panthers do not change much from week to week, which makes the uniform schedule easier to call than most, but there are still a few questions on the calendar, from blue pants to the all-white set to a 1976 anniversary game against North Carolina. This is the full Pitt 2026 uniform schedule, with every jersey, all twelve games, and what the Panthers have actually worn so far. We update this page as each combination is confirmed.
+
+**Update, December 26:** Pitt lost to James Madison **17-31** in the **Fenway Bowl** at Fenway Park, in a **gold helmet, royal blue jersey and gold pants**, as ESPN's game highlights show. James Madison wore a gold helmet, white jersey and gold pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 26:** Pitt posted its uniform for the **Fenway Bowl** against **James Madison** on Saturday, December 26 (2 p.m. ET, ESPN): a **gold helmet, royal blue jersey and gold pants**, with gold, blue and gold circles in the caption. ★ Confirmed. Every bowl matchup is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27).
 

@@ -3,7 +3,7 @@ title: "Illinois Uniform Schedule 2026: Every Jersey and When the Illini Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-30"
 excerpt: "What Illinois wears every game in 2026: navy home jerseys, the white road set, the orange alternate, every helmet, and the full Fighting Illini uniform schedule."
 gradient: "linear-gradient(135deg, #13294B 0%, #1f3b66 55%, #E84A27 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Illinois has three jersey colors, a rack of orange helmets and a navy one, and a home crowd that picks a color theme for the big games. This is the full Illinois 2026 uniform schedule: the navy home set, the white road set, the orange alternate, the helmets, and a week-by-week outlook for all twelve games in Bret Bielema's sixth season. Six games in, the Fighting Illini are 3-3: navy over orange in all three early home games, with a patriotic helmet for Duke, white at Ohio State, all orange for Homecoming against Purdue and white again in the overtime win at Michigan State. We update this page as each combination is confirmed.
+
+**Update, December 26:** Illinois beat North Carolina **35-14** in the **Duke's Mayo Bowl** in Charlotte, in a **orange script helmet, white jersey and white pants**, as ESPN's game highlights show. North Carolina wore a Carolina blue helmet, Carolina blue jersey and Carolina blue pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 23:** Illinois posted its uniform for the Duke's Mayo Bowl against North Carolina on Saturday, December 26, captioned "Script helmets. White uniforms. Enough said." ★ Confirmed by Illinois: **an orange helmet with the Illinois script, a white jersey and white pants**. The helmet has a white facemask and a navy and white center stripe, the jersey has orange numbers outlined in navy, and a close-up shows the Duke's Mayo Bowl patch on the chest above the Nike logo.
 

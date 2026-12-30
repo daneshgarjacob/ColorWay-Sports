@@ -3,7 +3,7 @@ title: "UCF Uniform Schedule 2026: Every Jersey and When the Knights Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-30"
 excerpt: "What UCF wears every game in 2026: Knights Script Mode for Senior Knight vs. Iowa State (black helmet with the gold Knights script, black jersey, black pants), the Knightmode and Lightmode sets, the Space Game alternate and every week's combination."
 gradient: "linear-gradient(135deg, #000000 0%, #2a2a2a 55%, #BA9B37 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 UCF has three helmets, two jerseys, three pants and a Thursday tradition of telling everyone exactly which ones are coming. This is the full UCF 2026 uniform schedule: the black home set the Knights call Knightmode, the all-white Lightmode road look, the Space Game alternate that lands on Halloween weekend, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 26:** UCF beat Minnesota **24-3** in the **Cactus Bowl** in Tempe, in a **black Knights Script helmet, white jersey and black pants**, as ESPN's game highlights show. Minnesota wore a maroon helmet, maroon jersey and maroon pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 25:** UCF will wear the **black Knights Script helmet, a white jersey and black pants** in the Cactus Bowl. The team posted the uniform on Christmas morning and called it black, white, black "for the first time in 2026." The jersey has black numbers outlined in gold, the equipment staff's graphic shows gold stars on the black pants, and the Cactus Bowl patch is on the chest above the Big 12 logo. UCF plays Minnesota in Tempe on Saturday, December 26, at 7:30 p.m. ET on ABC.
 

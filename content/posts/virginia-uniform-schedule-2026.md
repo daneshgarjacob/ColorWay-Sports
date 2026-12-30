@@ -3,7 +3,7 @@ title: "Virginia Uniform Schedule 2026: Every Jersey and When the Cavaliers Wear
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-30"
 excerpt: "What Virginia wears every game in 2026: the orange home set, the all navy look, the white road jersey, and the full Cavaliers uniform schedule week by week."
 gradient: "linear-gradient(135deg, #232D4B 0%, #2f3b63 55%, #F84C1E 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Virginia has three jersey colors, two helmets and a staff that treats every Saturday as a fresh decision. This is the full Virginia 2026 uniform schedule: the orange home set, the all navy look, the white road jersey, the helmet rotation, and a week by week outlook for all twelve games, including a Duke's Mayo Classic trip to Charlotte in a combination straight out of the 1980s. We update this page as each uniform is confirmed.
+
+**Update, December 26:** Virginia lost to Northwestern **14-20** in the **Pinstripe Bowl** at Yankee Stadium, in a **white helmet, white jersey and white pants**, as ESPN's game highlights show. Northwestern wore a purple helmet, purple jersey and white pants. Every bowl look is in our [bowl game uniforms guide](/stories/bowl-game-uniforms-2026-27).
 
 **Update, December 25:** Virginia will wear **all white** in the Pinstripe Bowl. The team posted "All white in New York" on Christmas Day with a photo of a white helmet that has a V on the side, one arm navy with white stars and the other red, and a graphic of a player in a white jersey in front of a sign that reads "All White." Northwestern has confirmed a purple helmet, purple jersey and white pants. The game is Saturday, December 26, at noon ET on ABC at Yankee Stadium. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
