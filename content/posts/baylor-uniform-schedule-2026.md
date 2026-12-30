@@ -3,7 +3,7 @@ title: "Baylor Uniform Schedule 2026: Every Jersey, and When the Gold Chrome Thr
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-30"
 excerpt: "What Baylor wears every game in 2026, week by week, including the date the gold chrome throwback uniform hits McLane Stadium."
 gradient: "linear-gradient(135deg, #154734 0%, #0c2a1f 55%, #FFB81C 130%)"
 homepageHero: false
@@ -17,6 +17,13 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Baylor is wearing this week? This is the full Baylor 2026 uniform schedule, game by game, and it has one date circled: **the gold chrome throwback came out Saturday, September 26, against Colorado at McLane Stadium** for the Traditions Game, a 23-13 Baylor win.
+
+**Update, December 30:** Baylor will wear a **white helmet, white jersey and green pants** against Missouri in the Texas Bowl on Thursday, December 31, at 7:30 p.m. ET on ESPN: ★ confirmed by the photos it posted on December 30. The white helmet has "Baylor" in gold script outlined in green on the side, and the Kinder's Texas Bowl patch is on the chest of the white jersey. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BUFootball/status/2138352752468312109"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Baylor's Texas Bowl uniform, December 30, via <a href="https://x.com/BUFootball" target="_blank" rel="noopener">@BUFootball</a></p>
 
 **Update, November 21:** Baylor wore a **gold helmet, green jersey and white pants** against Texas Tech for Salute to Service and Senior Day, confirmed from the game broadcast, and lost **20-10**. Texas Tech wore a red helmet, white jersey and black pants.
 

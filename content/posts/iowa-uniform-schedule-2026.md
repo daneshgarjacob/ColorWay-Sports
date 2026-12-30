@@ -3,7 +3,7 @@ title: "Iowa Uniform Schedule 2026: Every Jersey and When the Hawkeyes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-30"
 excerpt: "Iowa uniform schedule 2026: every Hawkeyes jersey by game, the black home uniform, white road jersey, the all-black Cy-Hawk alternate, and what Iowa wears this week."
 gradient: "linear-gradient(135deg, #000000 0%, #1a1a1a 55%, #FFCD00 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jersey with gold pants on the road, under the same black Tigerhawk helmet every week. That is the Iowa football uniform in one sentence, and it covers almost every Saturday. The exceptions in the 2026 games we have logged were the all-black nights: the Cy-Hawk game, where the Hawkeyes beat Iowa State 16-13, and the October 3 loss to Ohio State. This is the full Iowa 2026 uniform schedule: every jersey, every game week by week, and what the Hawkeyes are expected to wear next. We update this page as each combination is confirmed.
+
+**Update, December 30:** Iowa showed a new decal for the Cotton Bowl quarterfinal against Notre Dame on Friday, January 1: a black oval on the back of the **black helmet** that reads "CFP Quarterfinal" with the Goodyear Cotton Bowl logo, to the left of the gold center stripe and above the American flag. The jersey and pants are not posted yet; the white jersey and gold pants are expected. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2138070112871604384"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Iowa's CFP Quarterfinal helmet decal, December 29, via <a href="https://x.com/HawkeyeFootball" target="_blank" rel="noopener">@HawkeyeFootball</a></p>
 
 **Update, December 19:** Iowa beat **No. 6 Tennessee 25-24** in the College Football Playoff first round at Neyland Stadium in the **black helmet with a CFP decal, white jersey and gold pants**, shown in its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435). Tennessee wore the white helmet, orange jersey and white pants it posted on December 17. Hank Brown's 17-yard touchdown run with 2:35 left put Iowa ahead after Tennessee had taken a 24-19 lead, according to ESPN's play by play. Iowa is now 11-2 and **5-1** in this road look, and plays **No. 3 Notre Dame in the Cotton Bowl** on Friday, January 1, at noon Eastern on TNT.
 

@@ -3,7 +3,7 @@ title: "Ole Miss Uniform Schedule 2026: Every Jersey and When the Rebels Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-30"
 excerpt: "The Ole Miss 2026 uniform schedule: red and navy home jerseys, powder blue alternates, the white road set, Realtree helmets, and every Rebels game week by week."
 gradient: "linear-gradient(135deg, #14213D 0%, #CE1126 60%, #6CACE4 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Ole Miss opened 2026 in the navy helmet, navy jersey and gray pants against Louisville, then switched to the red jersey with the same helmet and pants against Charlotte. This is the full Ole Miss 2026 uniform schedule: the red and navy home jerseys, the powder blue alternate, the white road set, four helmet shells including the Realtree camo, and a week-by-week outlook for all twelve games, starting with Lane Kiffin's return to Oxford with LSU on September 19. We update this page as each combination is confirmed.
+
+**Update, December 30:** Ole Miss will wear the **powder blue set** against USC in the Las Vegas Bowl on Thursday, December 31, at 3:45 p.m. ET on ESPN: ★ confirmed by the photos it posted on December 29, captioned "Iced out on the strip," which show the **powder blue helmet, powder blue jersey and white pants**, with the Las Vegas Bowl patch on the chest. It is the same set it wore against LSU on September 19 and Auburn on October 31. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OleMissFB/status/2138113660690305173"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Ole Miss's Las Vegas Bowl uniform, December 29, via <a href="https://x.com/OleMissFB" target="_blank" rel="noopener">@OleMissFB</a></p>
 
 **Update, November 21:** Ole Miss wore the Military Appreciation uniform as posted against Wofford, the **gray and white camo helmet with the stars and stripes script, navy jersey and gray pants**, confirmed from the game broadcast, and won **59-17**.
 
