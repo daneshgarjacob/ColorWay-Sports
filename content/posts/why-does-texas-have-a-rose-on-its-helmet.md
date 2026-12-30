@@ -100,6 +100,8 @@ The school has not said. It was made for this game, so we would not count on it.
 
 Friday, January 1, 2027, at 8 p.m. ET on ESPN. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Texas game is on our [Texas uniform schedule](/stories/texas-uniform-schedule-2026).
 
+More Texas: [why Texas' color is called burnt orange](/stories/why-is-texas-color-called-burnt-orange).
+
 The other rose in this game: [why Wake Forest has a rose on its helmet](/stories/why-does-wake-forest-have-a-rose-on-its-helmet).
 
 *Sources: Texas Football's posts on X (December 21, 28 and 29, 2026), Wake Forest Football's post on X (December 27, 2026), Texas Athletics' story on the 2006 Rose Bowl, ESPN's game listing and our own log of every 2026 Texas game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by either school, the Rose Bowl Game or the College Football Playoff.*

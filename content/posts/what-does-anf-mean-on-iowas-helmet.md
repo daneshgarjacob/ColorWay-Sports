@@ -91,6 +91,8 @@ The NCAA made teams remove extra stickers in 1992. It came back in 2009.
 
 We track every bowl look in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Hawkeyes game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
 
+More Iowa: [why Iowa's visiting locker room is pink](/stories/why-is-iowas-visiting-locker-room-pink).
+
 More helmet stickers: [why Ohio State players have stickers on their helmets](/stories/why-do-ohio-state-players-have-stickers-on-their-helmets) and [what ROW means on Minnesota's helmet](/stories/what-does-row-mean-on-minnesota-helmet-cactus-bowl).
 
 *Sources: University of Iowa Athletics; the Iowa Farm Bureau; Ohio State Athletics; Iowa Football on X. Cover photo: Iowa before the Iowa State game, September 7, 2024, Iowa Army National Guard, public domain, via Wikimedia Commons, cropped. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the University of Iowa, the Iowa Farm Bureau, the Cotton Bowl or the College Football Playoff.*
