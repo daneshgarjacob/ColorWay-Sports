@@ -2,8 +2,8 @@
 title: "Utah Jazz Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-29"
-excerpt: "What are the Jazz wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-30"
+excerpt: "What are the Jazz wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #002B5C 0%, #F9A01B 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["utah-jazz"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 29.** The Jazz wore the white Association Edition jersey with purple mountains in their last game, a 122-117 win at the Kings on Sunday, December 27. Next is Wednesday, December 30 at home against the Knicks, in the white Association Edition jersey with purple mountains, with the Knicks in the royal blue Icon Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 30.** The Jazz wore the white Association Edition jersey with purple mountains in their last game, a 122-117 win at the Kings on Sunday, December 27. Next is Wednesday, December 30 at home against the Knicks, in the white Association Edition jersey with purple mountains, with the Knicks in the royal blue Icon Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

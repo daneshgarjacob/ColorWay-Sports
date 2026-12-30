@@ -3,7 +3,7 @@ title: "How Many Uniforms Did Oregon Wear In 2026? 12 Games, 12 Different Looks,
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-05"
+updatedDate: "2026-12-30"
 excerpt: "Oregon wore a different helmet, jersey and pants combination in all 12 games of the 2026 regular season. Every look game by game, the score in each, and Oregon's record by jersey color, helmet and pants: 3-0 in black jerseys, 0-2 in its two new green specials."
 gradient: "linear-gradient(135deg, #154733 0%, #0a2c1f 55%, #FEE123 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ teams: ["oregon-ducks", "big-ten"]
 ---
 
 **Oregon wore 12 different uniform combinations in its 12 regular season games in 2026. No helmet, jersey and pants combination was repeated. The Ducks went 8-4: 3-0 in black jerseys, 2-0 in their classic green jersey, 3-2 in white, and 0-2 in the two new green specials, Origin of Speed against UCLA and apple green against Washington.**
+
+**Update, December 30:** Oregon wore a black helmet, black jersey and black pants in the Alamo Bowl on December 29, as ESPN's game highlights show, and beat Houston **38-16**. That is a 13th different combination in 13 games. It makes the Ducks 4-0 in black jerseys and 9-4 overall. The tables and records below cover the 12 regular season games.
 
 Every school changes uniforms. Oregon changed the whole thing every single week. We logged every game this season from Oregon's own uniform posts and game photos, and when we lined them up, the count came out to 12 for 12. Some weeks were close calls, like two black jerseys a game apart, but each one differs in at least one piece. Here is every look and how Oregon did in it.
 
@@ -82,9 +84,9 @@ The pattern fans will notice: Oregon's two brand-new special green sets, [Origin
 
 Home and road split evenly in one way: Oregon was 5-2 at Autzen and 3-2 away.
 
-## What's Next For Oregon
+## How Oregon's Season Ended
 
-The loss to Washington on November 28 kept Oregon out of the Big Ten Championship Game, so there is no game for the Ducks this weekend. At 8-4, Oregon's bowl destination had not been announced as of Saturday, December 5. When it is, it will be game 13, and on this season's evidence, a 13th different look.
+The loss to Washington on November 28 kept Oregon out of the Big Ten Championship Game, so the Ducks finished the regular season 8-4. Game 13 was the Alamo Bowl against Houston on December 29, and it was a 13th different look: black helmet, black jersey and black pants. Oregon won 38-16. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 ## FAQ
 
@@ -98,7 +100,7 @@ No. The closest were Northwestern and Michigan, both black helmet and black jers
 
 **What was Oregon's record in black jerseys in 2026?**
 
-3-0, against Nebraska, Northwestern and Michigan.
+3-0 in the regular season, against Nebraska, Northwestern and Michigan. Oregon also wore black in its 38-16 Alamo Bowl win over Houston, which makes it 4-0.
 
 **What was Oregon's record in white jerseys in 2026?**
 
@@ -106,7 +108,7 @@ No. The closest were Northwestern and Michigan, both black helmet and black jers
 
 **What was Oregon's record in 2026?**
 
-8-4 in the regular season, 5-2 at home and 3-2 on the road.
+8-4 in the regular season, 5-2 at home and 3-2 on the road, and 9-4 after beating Houston in the Alamo Bowl.
 
 **What uniform did Oregon wear against Washington?**
 

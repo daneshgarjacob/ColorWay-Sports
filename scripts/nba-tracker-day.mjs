@@ -151,6 +151,7 @@ function edition(call) {
   if (/^Icon/.test(call)) return "icon";
   if (/^Statement/.test(call)) return "statement";
   if (/^Classic/.test(call)) return "classic";
+  if (/^Specter/.test(call)) return "specter";
   if (/City/.test(call)) return "city";
   return null;
 }

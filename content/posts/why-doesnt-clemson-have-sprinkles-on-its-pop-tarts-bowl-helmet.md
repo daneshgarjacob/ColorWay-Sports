@@ -3,7 +3,7 @@ title: "Why Doesn't Clemson Have Sprinkles On Its Pop-Tarts Bowl Helmet?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-30"
 excerpt: "Why doesn't Clemson have sprinkles on its Pop-Tarts Bowl helmet? We could not find a reason from Clemson. The likely one is in its own logo rules, which say not to add effects to a logo or change its colors. What the rules say, and the plain orange helmet Clemson wore against Oklahoma State."
 gradient: "linear-gradient(135deg, #F56600 0%, #c24f00 55%, #522D80 130%)"
 coverImage: "/images/posts/why-doesnt-clemson-have-sprinkles-on-its-pop-tarts-bowl-helmet/cover.jpg"
@@ -23,6 +23,8 @@ teams: ["clemson-tigers", "oklahoma-state-cowboys", "acc"]
 
 It is now settled that there are no sprinkles. Clemson posted its locker room on game day, Tuesday, December 29. The helmets are the usual orange ones with a plain white Tiger Paw and the normal white and purple stripes. The only bowl touch is a small Pop-Tarts Bowl logo on the back of the center stripe. The jerseys carry a Pop-Tarts Bowl patch on the chest.
 
+**Update, December 30:** Clemson wore the plain orange helmet with an orange jersey and orange pants, as ESPN's game highlights show, and lost **44-21** to Oklahoma State.
+
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ClemsonFB/status/2137985839321788493"></a></blockquote>
 </div>
@@ -33,7 +35,7 @@ The sprinkles did show up in one place. Each player's locker name plate has them
 ## Quick Answers
 
 - **Did Clemson give a reason?** Not that we could find.
-- **Did Clemson wear sprinkles?** No. The helmet is the regular orange one with a white Paw.
+- **Did Clemson wear sprinkles?** No. The helmet was the regular orange one with a white Paw.
 - **Is there anything for the bowl on the helmet?** Yes. A Pop-Tarts Bowl logo sits on the back of the center stripe.
 - **Does Oklahoma State have sprinkles?** Yes. The Cowboys showed a black helmet with sprinkles on December 23.
 
@@ -69,7 +71,7 @@ Georgia Tech and Oklahoma State both put sprinkles inside their logos. That is t
 
 ## What Did Clemson Wear In The Pop-Tarts Bowl?
 
-Orange helmets and orange jerseys with white numbers outlined in purple. Clemson was the home team in [ESPN's listing](https://www.espn.com/college-football/game/_/gameId/401874425). Oklahoma State wore its black sprinkle helmet with a white jersey.
+Orange helmets, orange jerseys with white numbers outlined in purple, and orange pants. Clemson was the home team in [ESPN's listing](https://www.espn.com/college-football/game/_/gameId/401874425). Oklahoma State wore its black sprinkle helmet with a white jersey and black pants, and won 44-21.
 
 Every Clemson game this season is on our [Clemson 2026 uniform schedule](/stories/clemson-uniform-schedule-2026), and every bowl is in our [bowl game uniforms tracker](/stories/bowl-game-uniforms-2026-27).
 
@@ -91,8 +93,8 @@ Only with approval. The rules say white or Clemson Orange, and any other version
 
 No. The game helmet was the regular orange one with a white Paw. The only sprinkles were on the locker room name plates.
 
-**What time is the Pop-Tarts Bowl?**
+**Who won the Pop-Tarts Bowl?**
 
-5:30 p.m. ET on Tuesday, December 29, on ESPN, at Camping World Stadium in Orlando.
+Oklahoma State beat Clemson 44-21 on Tuesday, December 29, at Camping World Stadium in Orlando.
 
-*Sources: Clemson University's logo rules (the main logo page and the Tiger Paw page), Clemson Athletics' bowl page and its photo gallery from November 28, 2026, Clemson Football's locker room post on December 29, 2026, ESPN's game listing, and the BYU, Georgia Tech and Oklahoma State football posts described in our earlier story. The cover photo is from Clemson's November 28 game against South Carolina, not from the bowl. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by Clemson University, Oklahoma State University, Pop-Tarts or the Pop-Tarts Bowl.*
+*Sources: Clemson University's logo rules (the main logo page and the Tiger Paw page), Clemson Athletics' bowl page and its photo gallery from November 28, 2026, Clemson Football's locker room post on December 29, 2026, ESPN's game listing and game highlights, and the BYU, Georgia Tech and Oklahoma State football posts described in our earlier story. The cover photo is from Clemson's November 28 game against South Carolina, not from the bowl. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by Clemson University, Oklahoma State University, Pop-Tarts or the Pop-Tarts Bowl.*

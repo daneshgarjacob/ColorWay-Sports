@@ -2597,11 +2597,11 @@
     "date": "2026-12-29",
     "matchup": "vs. San Jose Sharks, 8:00 p.m. ET, Scotiabank Saddledome",
     "status": "Confirmed",
-    "note": "The Flames posted it on game day: \"Another tilt with the '04 jerseys!\" It is one of the four dates the team listed for the 2004 sweater, one against each team from its 2004 playoff run. Calgary beat San Jose in the Western Conference Final that year."
+    "note": "Worn as the team posted, confirmed from the game footage: the red 2004 sweater with the black C at home. The Sharks wore their white road sweater. Final: Flames 5, Sharks 1."
    },
-   "why": "The Flames filled the C in black for the 2004 Stanley Cup Final run, and tonight it comes out against the team they beat to get there. We gave it an A.",
+   "why": "The Flames filled the C in black for the 2004 Stanley Cup Final run, and it came out against the team they beat to get there. They won again. We gave it an A.",
    "whyPlaceholder": true,
-   "story": "The Flames are wearing their 2004 retro sweater at home against the Sharks tonight, and the team posted it this morning. It is the red sweater Calgary wore on its run to Game 7 of the 2004 Stanley Cup Final, brought back for the last season at the Saddledome. The everyday home sweater has a white Flaming C. This one has a black C outlined in white and yellow, with black at the waist and cuffs, a black lace-up collar and the flaming horse on the shoulders. The team wears it four times this season, once against each of its 2004 playoff opponents, and San Jose is the team Calgary beat in six games in the Western Conference Final. The Flames are 2-0 in it so far: 4-1 over the Red Wings on October 24 and 2-1 over the Canucks on Saturday. The last date is January 9 against the Lightning. We graded it an A.",
+   "story": "The Flames wore their 2004 retro sweater at home on Tuesday night and beat the Sharks 5-1. It is the red sweater Calgary wore on its run to Game 7 of the 2004 Stanley Cup Final, brought back for the last season at the Saddledome. The everyday home sweater has a white Flaming C. This one has a black C outlined in white and yellow, with black at the waist and cuffs, a black lace-up collar and the flaming horse on the shoulders. The team wears it four times this season, once against each of its 2004 playoff opponents, and San Jose is the team Calgary beat in six games in the Western Conference Final. The Flames are now 3-0 in it: 4-1 over the Red Wings on October 24, 2-1 over the Canucks on December 26 and 5-1 over the Sharks. The last date is January 9 against the Lightning. We graded it an A.",
    "scheduleSlug": "flames-uniform-schedule-2026-27",
    "scheduleLabel": "Flames 2026-27 uniform schedule",
    "related": [
@@ -2615,7 +2615,7 @@
     }
    ],
    "shopQuery": "Calgary Flames 2004 retro jersey",
-   "_editorNote": "Added by the Tue 12/29 scheduled morning run; NOT yet seen by Jake. Grade A is the existing grade in flames-2004-black-c-jersey-2026. Facts, dates and the 2-0 record are from that story and our NHL records file. Image is the player photo cropped out of the Flames' Dec. 29 game day graphic (x.com/NHLFlames/status/2137896433172775298), which a helper opened in the built-in browser and I viewed; the same post is the tweet. Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
+   "_editorNote": "Added by the Tue 12/29 scheduled morning run; NOT yet seen by Jake. Grade A is the existing grade in flames-2004-black-c-jersey-2026. Facts, dates and the 2-0 record are from that story and our NHL records file. Image is the player photo cropped out of the Flames' Dec. 29 game day graphic (x.com/NHLFlames/status/2137896433172775298), which a helper opened in the built-in browser and I viewed; the same post is the tweet. Why-line is a placeholder. 12/30 morning run: final (Flames 5, Sharks 1) and the red 2004 sweater confirmed from highlight frames by a helper, moved to past tense."
   },
   "2026-12-30": {
    "team": "Los Angeles Kings",

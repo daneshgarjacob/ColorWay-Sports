@@ -3,7 +3,7 @@ title: "East Carolina Uniform Schedule 2026: Every Jersey and When the Pirates W
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-18"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-30"
 excerpt: "What East Carolina wears every game in 2026: the purple home set, the white road set, the black Night of the Boneyard alternate, and every date."
 gradient: "linear-gradient(135deg, #592A8A 0%, #6f3fa3 55%, #FDC82F 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 East Carolina has worn two completely different uniforms in two games: a white helmet with the old Pirates script at Alabama, then purple from head to toe for the home opener against App State. That is the ECU closet in a nutshell, deep enough that the helmet changes as often as the jersey. This is the full East Carolina 2026 uniform schedule: the purple home set, the white road set, the black alternate that comes out for Night of the Boneyard, and a week-by-week outlook for all twelve games, including two Thursday nights and a Friday night in Greenville. We update this page as each combination is confirmed.
 
-**Update, December 26:** East Carolina will wear a **purple helmet, white jersey and purple pants** against South Carolina in the Birmingham Bowl on Tuesday, December 29, at 2 p.m. ET on ESPN, from the gear video the team posted on Saturday morning. The JLab Birmingham Bowl patch is on the chest, next to the American conference logo. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 30:** East Carolina lost the **Birmingham Bowl** to South Carolina, **35-27**, on December 29, in the **purple helmet, white jersey and purple pants** it posted, as ESPN's game highlights show. South Carolina wore a garnet helmet, garnet jersey and white pants. The Pirates finished 7-6. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+**Update, December 26:** East Carolina posted a **purple helmet, white jersey and purple pants** for its game against South Carolina in the Birmingham Bowl on Tuesday, December 29, at 2 p.m. ET on ESPN, from the gear video the team posted on Saturday morning. The JLab Birmingham Bowl patch is on the chest, next to the American conference logo. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ECUPiratesFB/status/2136847655271829973"></a></blockquote>
@@ -117,7 +119,7 @@ East Carolina has used several helmets, jerseys and pant colors this season, and
 
 **What jersey is East Carolina wearing this week?**
 
-East Carolina wore a purple helmet, white jersey and purple pants at Army on Saturday, November 21, confirmed from the game broadcast, and won 10-6. Next is Florida Atlantic at home on November 27 or 28, where purple is expected. The week-by-week grid above lists every game with the expected uniform.
+The season is over. In the Birmingham Bowl on Tuesday, December 29, East Carolina wore a purple helmet, white jersey and purple pants, as ESPN's game highlights show, and lost 35-27 to South Carolina. Earlier, East Carolina wore a purple helmet, white jersey and purple pants at Army on Saturday, November 21, confirmed from the game broadcast, and won 10-6. The week-by-week grid above lists every game with the expected uniform.
 
 **What are East Carolina's football uniforms for 2026?**
 

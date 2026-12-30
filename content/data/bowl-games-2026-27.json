@@ -583,11 +583,15 @@
       "city": "Birmingham, Ala.",
       "away": {
         "id": "east-carolina-pirates",
-        "name": "East Carolina"
+        "name": "East Carolina",
+        "look": "Purple helmet, white jersey, purple pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "south-carolina-gamecocks",
-        "name": "South Carolina"
+        "name": "South Carolina",
+        "look": "Garnet helmet, garnet jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -601,11 +605,15 @@
       "city": "Orlando, Fla.",
       "away": {
         "id": "oklahoma-state-cowboys",
-        "name": "Oklahoma State"
+        "name": "Oklahoma State",
+        "look": "Black helmet with sprinkles, white jersey, black pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "clemson-tigers",
-        "name": "Clemson"
+        "name": "Clemson",
+        "look": "Orange helmet, orange jersey, orange pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -620,11 +628,15 @@
       "city": "San Antonio",
       "away": {
         "id": "houston-cougars",
-        "name": "Houston"
+        "name": "Houston",
+        "look": "Red helmet, red jersey",
+        "status": "Confirmed"
       },
       "home": {
         "id": "oregon-ducks",
-        "name": "Oregon"
+        "name": "Oregon",
+        "look": "Black helmet, black jersey, black pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -658,11 +670,15 @@
       "city": "Nashville",
       "away": {
         "id": "penn-state-nittany-lions",
-        "name": "Penn State"
+        "name": "Penn State",
+        "look": "White helmet, white jersey, white pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "kentucky-wildcats",
-        "name": "Kentucky"
+        "name": "Kentucky",
+        "look": "White helmet, blue jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -679,8 +695,8 @@
         "id": "miami-hurricanes",
         "name": "Miami",
         "seed": 7,
-        "look": "White helmet, white jersey, white pants",
-        "status": "Expected"
+        "look": "White helmet, white jersey, green pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "utah-utes",
@@ -778,8 +794,8 @@
         "id": "byu-cougars",
         "name": "BYU",
         "seed": 8,
-        "look": "White jersey",
-        "status": "Expected"
+        "look": "White helmet, white jersey, royal blue pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "georgia-bulldogs",

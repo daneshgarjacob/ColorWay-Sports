@@ -2,8 +2,8 @@
 title: "Timberwolves Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-29"
-excerpt: "What are the Timberwolves wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-30"
+excerpt: "What are the Timberwolves wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #0C2340 0%, #236192 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["minnesota-timberwolves"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 29.** The Timberwolves wore the white Association Edition jersey in their last game, a 113-101 win at the Nuggets on Monday, December 28. Next is Thursday, December 31 at home against the Nuggets, in the white Association Edition jersey, with the Nuggets in the royal blue Mile High City Statement Edition jersey. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 30.** The Timberwolves wore the white Association Edition jersey in their last game, a 113-101 win at the Nuggets on Monday, December 28. Next is Thursday, December 31 at home against the Nuggets, in the white Association Edition jersey, with the Nuggets in the royal blue Mile High City Statement Edition jersey. This page has every jersey in the Timberwolves closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

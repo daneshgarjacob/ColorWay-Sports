@@ -3,7 +3,7 @@ title: "Auburn Uniform Schedule 2026: Every Jersey and When the Tigers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-30"
 excerpt: "What jersey is Auburn wearing this week? The full 2026 Auburn uniform schedule: navy home jerseys, the white road uniform, and every game, week by week."
 gradient: "linear-gradient(135deg, #0C2340 0%, #13315c 55%, #E87722 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Auburn wears navy jerseys at home and white jerseys on the road, always under the same white helmet, and in 2026 that has not changed. This is the full Auburn 2026 uniform schedule: the navy home set, the white road set, the orange jersey that has not been worn since 1980, and a week-by-week outlook for all twelve games in Alex Golesh's first season. Five games in, Auburn has worn navy over white pants in all four home dates and all white at Tennessee. We update this page as each combination is confirmed.
+
+**Update, December 30:** Auburn beat Louisville **61-17** in the **Gator Bowl** in Jacksonville, in a **white helmet, navy jersey and white pants**, as ESPN's game highlights show. Louisville wore a red helmet, white jersey and red pants. The Tigers finished 9-4. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 28:** Auburn wore **all white**, white helmet, white jersey and white pants, at Alabama, confirmed from ESPN's game highlights, and won the Iron Bowl **30-23**. Alabama wore the crimson helmet, crimson jersey and white pants. The regular season is complete at 8-4. Auburn's bowl game is the **Gator Bowl** against **Louisville** on Wednesday, December 30, 11:30 a.m. ET on ESPN, at EverBank Stadium in Jacksonville, Fla. Auburn is the home team in ESPN's listing: **navy jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
@@ -84,7 +86,7 @@ Want every big game in one place? Our [college football Week 5 uniform guide](/s
 
 **What jersey is Auburn wearing this week?**
 
-Auburn wore all white at Alabama on Saturday, November 28, white helmet, white jersey and white pants, confirmed from ESPN's game highlights, and won the Iron Bowl 30-23. Alabama wore the crimson helmet, crimson jersey and white pants. That was the regular season finale, so Auburn's next game is the Gator Bowl against Louisville on Wednesday, December 30.
+The season is over. In the Gator Bowl on Wednesday, December 30, Auburn wore a white helmet, navy jersey and white pants, as ESPN's game highlights show, and beat Louisville 61-17 to finish 9-4. Before that, Auburn wore all white at Alabama on Saturday, November 28, white helmet, white jersey and white pants, confirmed from ESPN's game highlights, and won the Iron Bowl 30-23. Alabama wore the crimson helmet, crimson jersey and white pants. That was the regular season finale.
 
 **What are Auburn's football uniforms for 2026?**
 

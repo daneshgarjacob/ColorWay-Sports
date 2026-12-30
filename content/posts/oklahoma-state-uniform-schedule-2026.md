@@ -3,7 +3,7 @@ title: "Oklahoma State Uniform Schedule 2026: Every Jersey and When the Cowboys 
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-12"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-30"
 excerpt: "The Oklahoma State 2026 uniform schedule: orange, white and black jerseys, multiple helmets, and the combination the Cowboys wore to beat Oregon, tracked week by week."
 gradient: "linear-gradient(135deg, #FF7300 0%, #c25500 55%, #000000 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Oklahoma State does not have a home uniform and a road uniform. It has a closet, and the Cowboys pick from it every week. This is the full Oklahoma State 2026 uniform schedule: the jerseys, pants and helmets in the rotation, what we expect for each of the twelve games in Eric Morris's first season, and a record of what actually goes on the field. The program announces each combination in game week, usually on the @CowboyFB account a day or two before kickoff, and we update this page as each one lands.
+
+**Update, December 30:** Oklahoma State beat Clemson **44-21** in the **Pop-Tarts Bowl** in Orlando on December 29, in the **black helmet with sprinkles, white jersey and black pants** it posted, as ESPN's game highlights show. Clemson wore orange head to toe. The Cowboys finished 9-4. The helmet has its own story: [why does Oklahoma State have sprinkles on its helmet](/stories/why-does-oklahoma-state-have-sprinkles-on-its-helmet). Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** Oklahoma State wore **all white, a white helmet, white jersey and white pants** at Arizona State, confirmed from the game broadcast, and won **30-27 in overtime**. Arizona State wore its Roses &amp; Devils throwback.
 
@@ -88,7 +90,7 @@ Everywhere else in this series the question is which of two jerseys comes out. A
 
 **What jersey is Oklahoma State wearing this week?**
 
-Oklahoma State wore all white, a white helmet, white jersey and white pants, at Arizona State on Saturday, November 21, confirmed from the game broadcast, and won 30-27 in overtime. The week before it wore a black helmet, black jersey and black pants for Salute to Service against Texas Tech, a 52-27 loss. Then came Kansas at home on November 28, Senior Day, where orange was expected and the Cowboys wore an orange helmet, black jersey and black pants, confirmed from ESPN's game highlights, in a 49-47 double-overtime win. The Cowboys announce each week's combination in game week, usually on the program's social accounts a day or two before kickoff, and the grid above is updated as each one is confirmed.
+The season is over. In the Pop-Tarts Bowl on Tuesday, December 29, Oklahoma State wore a black helmet with sprinkles, a white jersey and black pants, as ESPN's game highlights show, and beat Clemson 44-21 to finish 9-4. Earlier, Oklahoma State wore all white, a white helmet, white jersey and white pants, at Arizona State on Saturday, November 21, confirmed from the game broadcast, and won 30-27 in overtime. The week before it wore a black helmet, black jersey and black pants for Salute to Service against Texas Tech, a 52-27 loss. Then came Kansas at home on November 28, Senior Day, where orange was expected and the Cowboys wore an orange helmet, black jersey and black pants, confirmed from ESPN's game highlights, in a 49-47 double-overtime win. The Cowboys announce each week's combination in game week, usually on the program's social accounts a day or two before kickoff, and the grid above is updated as each one is confirmed.
 
 **What are Oklahoma State's uniforms for 2026?**
 

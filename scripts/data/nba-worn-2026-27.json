@@ -6765,6 +6765,132 @@
       },
       "confirmed": true,
       "source": "Highlight frames via ESPN (Pelicans navy Icon with gold trim; Raptors white Association with the red chevron and red numbers; https://www.espn.com/nba/game/_/gameId/401910207)"
+    },
+    "2026-12-29 BKN@POR": {
+      "score": {
+        "away": 118,
+        "home": 132
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Nets black Icon with BROOKLYN; Trail Blazers white Association with BLAZERS and the red and black sash; https://www.espn.com/nba/game/_/gameId/401910217)"
+    },
+    "2026-12-29 CHI@ATL": {
+      "score": {
+        "away": 111,
+        "home": 112
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Specter Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Bulls red Icon; Hawks black Specter with the blue and teal streaks; https://www.espn.com/nba/game/_/gameId/401910211)"
+    },
+    "2026-12-29 HOU@LAL": {
+      "score": {
+        "away": 113,
+        "home": 131
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Rockets white Association; Lakers purple Statement; https://www.espn.com/nba/game/_/gameId/401910219)"
+    },
+    "2026-12-29 LAC@IND": {
+      "score": {
+        "away": 118,
+        "home": 120
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Classic Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photos via ESPN (Clippers red Statement with the Los Angeles script; Pacers blue ABA Classic Edition with INDIANA and the yellow stripe; https://www.espn.com/nba/game/_/gameId/401910213)"
+    },
+    "2026-12-29 MIA@DAL": {
+      "score": {
+        "away": 99,
+        "home": 115
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photos via ESPN (Heat white Association; Mavericks navy Statement with MAVS; https://www.espn.com/nba/game/_/gameId/401910214)"
+    },
+    "2026-12-29 MIL@OKC": {
+      "score": {
+        "away": 104,
+        "home": 116
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Bucks green Icon; Thunder white Association with OKLAHOMA CITY; https://www.espn.com/nba/game/_/gameId/401910216)"
+    },
+    "2026-12-29 ORL@CHA": {
+      "score": {
+        "away": 79,
+        "home": 102
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Magic white pinstripe Association; Hornets purple Statement with HORNETS; https://www.espn.com/nba/game/_/gameId/401910212)"
+    },
+    "2026-12-29 PHI@SAC": {
+      "score": {
+        "away": 128,
+        "home": 85
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (76ers white Association with PHILA; Kings black and purple Statement with the checkered sides; https://www.espn.com/nba/game/_/gameId/401910218)"
+    },
+    "2026-12-29 SAS@MEM": {
+      "score": {
+        "away": 123,
+        "home": 104
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Association White"
+      },
+      "confirmed": true,
+      "source": "Highlight frames via ESPN (Spurs black Icon; Grizzlies white Association; https://www.espn.com/nba/game/_/gameId/401910215)"
     }
   }
 }

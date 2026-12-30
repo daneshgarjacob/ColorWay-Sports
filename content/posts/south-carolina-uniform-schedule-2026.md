@@ -3,7 +3,7 @@ title: "South Carolina Uniform Schedule 2026: Every Jersey and When the Gamecock
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-30"
 excerpt: "South Carolina uniform schedule 2026: every Gamecocks jersey and helmet, garnet, white and glossy black Nike sets, the Cocky helmet, and what they wear each week."
 gradient: "linear-gradient(135deg, #73000A 0%, #4a0007 55%, #000000 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 South Carolina wore garnet jerseys under white helmets for the opener against Kent State, then went black with a one-night Cocky helmet against Towson. Then came Mississippi State at Williams-Brice Stadium on September 19, where the Gamecocks went garnet head to toe. They went all white at Alabama on September 26, wore a white helmet with a black jersey and black pants against Kentucky on October 3, then wore a garnet helmet, garnet jersey and white pants in a 38-19 win at Florida on October 10. Since then they have gone all black against Tennessee, black helmet and black jersey over garnet pants against Texas A&M, and all white at Arkansas. This is the full South Carolina 2026 uniform schedule: the garnet, white and black sets from the program's first Nike season, the helmets, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 29:** South Carolina is in a **garnet helmet, garnet jersey and white pants** against East Carolina in the Birmingham Bowl, from the warmup photos the team posted from Protective Stadium. The Birmingham Bowl patch is on the chest, across from the SEC logo.
+**Update, December 30:** South Carolina beat East Carolina **35-27** in the **Birmingham Bowl** on December 29, in the **garnet helmet, garnet jersey and white pants** it posted, as ESPN's game highlights show. East Carolina wore a purple helmet, white jersey and purple pants. The Gamecocks finished 7-6. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+**Update, December 29:** South Carolina wore a **garnet helmet, garnet jersey and white pants** against East Carolina in the Birmingham Bowl, from the warmup photos the team posted from Protective Stadium. The Birmingham Bowl patch is on the chest, across from the SEC logo.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GamecockFB/status/2137985223283429612"></a></blockquote>
@@ -93,7 +95,7 @@ Six games into the Nike era, South Carolina has shown six different combinations
 
 **What jersey is South Carolina wearing this week?**
 
-South Carolina wore a black helmet, white jersey and white pants at Clemson on Saturday, November 28, confirmed from ESPN's game highlights, and lost 21-17 in the Palmetto Bowl. Clemson wore orange head to toe. That was the regular season finale. South Carolina finishes 6-6 and plays East Carolina in the Birmingham Bowl on Tuesday, December 29. The week before, it went all black against Georgia: black helmet, black jersey and black pants.
+The season is over. In the Birmingham Bowl on Tuesday, December 29, South Carolina wore a garnet helmet, garnet jersey and white pants, as ESPN's game highlights show, and beat East Carolina 35-27 to finish 7-6. Before that, South Carolina wore a black helmet, white jersey and white pants at Clemson on Saturday, November 28, confirmed from ESPN's game highlights, and lost 21-17 in the Palmetto Bowl. Clemson wore orange head to toe. That was the regular season finale. The week before, it went all black against Georgia: black helmet, black jersey and black pants.
 
 **What are South Carolina's football uniforms for 2026?**
 

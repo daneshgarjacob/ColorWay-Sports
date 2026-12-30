@@ -2,8 +2,8 @@
 title: "Suns Jersey Schedule 2026-27: What The Suns Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-29"
-excerpt: "What are the Suns wearing tonight? Their 2026-27 jersey schedule, updated December 29: every game's uniform, last game and next, with counts."
+updatedDate: "2026-12-30"
+excerpt: "What are the Suns wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #1D1160 0%, #E56020 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["phoenix-suns"]
 ---
 
 <!-- nba-now:start -->
-**Updated Tuesday, December 29.** The Suns wore the black Statement Edition jersey with PHOENIX in their last game, a 110-107 win over the Warriors on Monday, December 28. Next is Wednesday, December 30 at home against the 76ers, in the purple Icon Edition jersey, with the 76ers in the white Association Edition jersey. This page has every jersey in the Suns closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Wednesday, December 30.** The Suns wore the black Statement Edition jersey with PHOENIX in their last game, a 110-107 win over the Warriors on Monday, December 28. Next is Wednesday, December 30 at home against the 76ers, in the purple Icon Edition jersey, with the 76ers in the white Association Edition jersey. This page has every jersey in the Suns closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

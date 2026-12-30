@@ -3,7 +3,7 @@ title: "Clemson Uniform Schedule 2026: Every Jersey and When the Tigers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-30"
 excerpt: "What Clemson wears every game in 2026, starting with orange in Baton Rouge on opening night, week by week."
 gradient: "linear-gradient(135deg, #F56600 0%, #b84a00 55%, #522D80 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Clemson opens the season in Baton Rouge, and because of who they are playing, they open it in orange. This is the full Clemson 2026 uniform schedule: the orange home set, the white road set, the tiger paw, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 29, evening:** Clemson is in **orange head to toe** in the Pop-Tarts Bowl against Oklahoma State: ★ confirmed by the pregame photos it posted, captioned "ALL IN," which show the **orange helmet, orange jersey and orange pants**, with the Pop-Tarts Bowl patch on the chest. It is the second game in a row in all orange, after South Carolina on November 28.
+**Update, December 30:** Clemson lost the **Pop-Tarts Bowl** to Oklahoma State, **44-21**, on December 29, in the **orange helmet, orange jersey and orange pants** it posted, as ESPN's game highlights show. Oklahoma State wore a black helmet with sprinkles, a white jersey and black pants. The Tigers finished 8-5. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+**Update, December 29, evening:** Clemson went **orange head to toe** for the Pop-Tarts Bowl against Oklahoma State: ★ confirmed by the pregame photos it posted, captioned "ALL IN," which show the **orange helmet, orange jersey and orange pants**, with the Pop-Tarts Bowl patch on the chest. It is the second game in a row in all orange, after South Carolina on November 28.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/ClemsonFB/status/2138041106830966959"></a></blockquote>
@@ -96,7 +98,7 @@ Orange at home, white on the road, the paw on the helmet either way. The first d
 
 **What jersey is Clemson wearing this week?**
 
-Clemson wore the orange helmet, orange jersey and orange pants against South Carolina on Saturday, November 28, confirmed from ESPN's game highlights, and won 21-17. South Carolina wore a black helmet, white jersey and white pants. That was the regular season finale, so Clemson's next game is the Pop-Tarts Bowl against Oklahoma State on Tuesday, December 29. Clemson wore orange at home and white on the road in 2026.
+The season is over. In the Pop-Tarts Bowl on Tuesday, December 29, Clemson wore an orange helmet, orange jersey and orange pants, as ESPN's game highlights show, and lost 44-21 to Oklahoma State. Before that, Clemson wore the orange helmet, orange jersey and orange pants against South Carolina on Saturday, November 28, confirmed from ESPN's game highlights, and won 21-17. South Carolina wore a black helmet, white jersey and white pants. That was the regular season finale. Clemson wore orange at home and white on the road in 2026.
 
 **What are Clemson's uniforms for 2026?**
 
