@@ -2616,6 +2616,49 @@
    ],
    "shopQuery": "Calgary Flames 2004 retro jersey",
    "_editorNote": "Added by the Tue 12/29 scheduled morning run; NOT yet seen by Jake. Grade A is the existing grade in flames-2004-black-c-jersey-2026. Facts, dates and the 2-0 record are from that story and our NHL records file. Image is the player photo cropped out of the Flames' Dec. 29 game day graphic (x.com/NHLFlames/status/2137896433172775298), which a helper opened in the built-in browser and I viewed; the same post is the tweet. Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
+  },
+  "2026-12-30": {
+   "team": "Los Angeles Kings",
+   "teamShort": "Kings",
+   "league": "NHL",
+   "season": "2026-27",
+   "edition": "Hometown Remix (third of seven games this season)",
+   "jerseyName": "Purple Hometown Remix (Purple With Gold And Black Stripes And A Hollywood-Style Kings Crest)",
+   "image": "/images/jersey-of-the-day/kings-purple-remix-2026-12-30.jpg",
+   "imageAlt": "A Kings player, No. 55, in the purple Hometown Remix sweater with the Los Angeles Kings crest, gold and black sleeve stripes and a black helmet, in the photo from the team game day post for the Maple Leafs game",
+   "imagePosition": "center 25%",
+   "credit": {
+    "text": "Los Angeles Kings",
+    "url": "https://x.com/LAKings/status/2138331154034143451",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/LAKings/status/2138331154034143451",
+    "label": "\"It's Hometown Remix Wednesday!\" The Kings' game day post, December 30"
+   },
+   "worn": {
+    "date": "2026-12-30",
+    "matchup": "vs. Toronto Maple Leafs, 10:00 p.m. ET, Crypto.com Arena",
+    "status": "Confirmed",
+    "note": "The Kings posted it on game day: \"It's Hometown Remix Wednesday!\" It is the third of the seven Wednesday home dates the team listed for the purple sweater."
+   },
+   "why": "Purple and gold are back in Los Angeles for a night, and the Kings have not lost in it. Purple should be in their everyday uniforms. We gave it an A-.",
+   "whyPlaceholder": true,
+   "story": "The Kings are wearing their purple Hometown Remix sweater at home against the Maple Leafs tonight, and the team posted it this morning. It is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season, and it is the third of seven nights on the schedule for it, all Wednesday home games. Los Angeles is 2-0 in it so far: 7-2 over the Sharks in the debut on November 4 and 6-3 over the Sharks on December 9. The next date is January 6 against the Capitals. We ranked it sixth of all 32 Remix jerseys and graded it an A-.",
+   "scheduleSlug": "los-angeles-kings-uniform-schedule-2026-27",
+   "scheduleLabel": "Kings 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "nhl-hometown-remix-jerseys-ranked",
+     "label": "Every Hometown Remix jersey, ranked"
+    },
+    {
+     "slug": "nhl-uniform-tracker-2026-27",
+     "label": "NHL uniform tracker: what every team wore"
+    }
+   ],
+   "_editorNote": "Added Wed 12/30 afternoon. Grade A- is a GUESS of Jake's grade (no letter existed; ranked No. 6 of 32); he can regrade. Image is the player photo cropped from the Kings' Dec. 30 game day graphic, viewed on X. Needs tonight's final and a game-photo check, then past tense.",
+   "colorwayGrade": "A-"
   }
  }
 }

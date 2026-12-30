@@ -9,6 +9,7 @@ gradient: "linear-gradient(135deg, #005030 0%, #0b3d2a 60%, #F47321 130%)"
 coverImage: "/images/posts/why-is-miami-wearing-green-pants-in-the-fiesta-bowl/cover.jpg"
 coverImagePosition: "right center"
 coverImageFit: "cover"
+homepageHero: "2026-12-30"
 coverCredit:
   author: "Miami Hurricanes and adidas"
   url: "https://x.com/CanesFootball/status/2102061250838491377"
