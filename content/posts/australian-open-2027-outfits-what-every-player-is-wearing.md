@@ -3,7 +3,7 @@ title: "Australian Open 2027 Outfits: What Every Top Player Is Wearing In Melbou
 author: "colorway-sports-staff"
 category: "Tennis"
 date: "2026-12-07"
-updatedDate: "2026-12-07"
+updatedDate: "2026-12-30"
 excerpt: "The 2027 Australian Open main draw starts Sunday, January 17. Here is which brand dresses every top player, what Sinner, Alcaraz, Sabalenka, Gauff, Osaka and the rest wore in Melbourne last year, and when the new kits usually come out. We update this page as every 2027 outfit is revealed."
 gradient: "linear-gradient(135deg, #0091D2 0%, #0B2A4A 60%, #F2C230 130%)"
 cardStyle: words
@@ -12,13 +12,15 @@ league: "tennis"
 teams: []
 ---
 
-**The 2027 Australian Open main draw starts on Sunday, January 17, at Melbourne Park, and the singles finals are Saturday, January 30 (women) and Sunday, January 31 (men).** As of December 7, no brand has shown any player's 2027 Melbourne outfit. That is normal: last year the first looks surfaced in the week before Christmas and the last ones appeared on the tournament's opening days. This page tracks every 2027 outfit as it is revealed, player by player, with the colors spelled out and a link to where it was shown, next to what the same player wore in Melbourne in 2026.
+**The 2027 Australian Open main draw starts on Sunday, January 17, at Melbourne Park, and the singles finals are Saturday, January 30 (women) and Sunday, January 31 (men).** **Update, December 30:** Jannik Sinner will not play. Tennis Australia said he is out after knee surgery, per [the Associated Press](https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027). Images said to show Carlos Alcaraz's 2027 Nike kit, pale yellow and navy with a sleeveless top, surfaced online on December 28, per [Yahoo Sports](https://sports.yahoo.com/tennis/articles/mess-big-oof-fans-turn-132140267.html). Nike has not confirmed them. No brand has officially shown a 2027 Melbourne outfit yet. That is normal: last year the first looks surfaced in the week before Christmas and the last ones appeared on the tournament's opening days. This page tracks every 2027 outfit as it is revealed, player by player, with the colors spelled out and a link to where it was shown, next to what the same player wore in Melbourne in 2026.
 
 ## Quick Answers
 
 - **When is the 2027 Australian Open?** Opening Week, including qualifying, runs Monday, January 11 to Saturday, January 16. The main draw runs Sunday, January 17 to Sunday, January 31, per [Melbourne Park](https://www.melbournepark.com.au/news/australian-open-2027-your-ultimate-guide/) and the tournament's [provisional schedule](https://ausopen.com/sites/default/files/2026-08/ao27-provisional-schedule_final.pdf).
 - **When is the women's final?** Saturday, January 30, on the provisional schedule. The men's final is Sunday, January 31. The tournament notes these dates can change.
-- **Have the 2027 Australian Open outfits been released?** Not yet, as of December 7. Last year Nike's kits for Jannik Sinner and Carlos Alcaraz leaked between December 18 and 26, Aryna Sabalenka showed her dress on January 7, and New Balance launched Coco Gauff's collection on January 16.
+- **Have the 2027 Australian Open outfits been released?** Not officially, as of December 30. Images said to show Carlos Alcaraz's Nike kit, pale yellow and navy, surfaced on December 28 and Nike has not confirmed them.
+- **Is Jannik Sinner playing the 2027 Australian Open?** No. Tennis Australia said he will miss it after knee surgery, per [the Associated Press](https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027).
+- **When did last year's come out?** Last year Nike's kits for Jannik Sinner and Carlos Alcaraz leaked between December 18 and 26, Aryna Sabalenka showed her dress on January 7, and New Balance launched Coco Gauff's collection on January 16.
 - **What did Jannik Sinner wear at the 2026 Australian Open?** A Nike set the tournament itself called "clearly mustard": lemon yellow for day matches and olive green for night matches, per [Tennis.com](https://www.tennis.com/news/articles/outfit-of-the-day-jannik-sinner-saucy-australian-open-kit-divides-the-internet).
 - **What did Carlos Alcaraz wear when he won the 2026 Australian Open?** Nike in neon green, black and white: a solid neon green sleeveless top for day matches, and at night a sleeveless top in curved blocks of neon green, black and white with black-and-neon-green shorts, black socks and neon green shoes.
 - **Who makes the Australian Open staff and ball kid uniforms in 2027?** BOSS, the tournament's new Official Lifestyle Outfitter from 2027, dressing up to 4,000 staff, officials, umpires and ball kids, per [ausopen.com](https://ausopen.com/articles/news/grand-slam-style-boss-named-official-lifestyle-outfitter-australian-open).
@@ -29,8 +31,8 @@ The brand column is the brand each player wore in Melbourne in January 2026. New
 
 | Player | Brand (2026) | 2027 Australian Open outfit | 2026 Australian Open outfit |
 |---|---|---|---|
-| Jannik Sinner | Nike | Not shown yet; last year's leaked in late December | Mustard: lemon yellow by day, olive green at night ([Tennis.com](https://www.tennis.com/news/articles/outfit-of-the-day-jannik-sinner-saucy-australian-open-kit-divides-the-internet)) |
-| Carlos Alcaraz | Nike | Not shown yet; last year's leaked in late December | Solid neon green sleeveless top by day; curved blocks of neon green, black and white at night, with black-and-neon-green shorts |
+| Jannik Sinner | Nike | Not playing: out after knee surgery | Mustard: lemon yellow by day, olive green at night ([Tennis.com](https://www.tennis.com/news/articles/outfit-of-the-day-jannik-sinner-saucy-australian-open-kit-divides-the-internet)) |
+| Carlos Alcaraz | Nike | Reported, not confirmed: pale yellow and navy, sleeveless top | Solid neon green sleeveless top by day; curved blocks of neon green, black and white at night, with black-and-neon-green shorts |
 | Novak Djokovic | Lacoste | Not shown yet; last year's surfaced December 28 | Lacoste; a green polo with navy shorts was reported before the event ([SI](https://www.si.com/onsi/serve/style/novak-djokovic-future-with-lacoste-becomes-clear)) |
 | Alexander Zverev | adidas | Not shown yet | All black with orange highlights ([Tennisnerd](https://www.tennisnerd.net/gear/apparel/australian-open-2026-the-fashion-and-looks-of-the-tournament/62942)) |
 | Ben Shelton | On | Not shown yet | Sleeveless printed shirt ([Tennisnerd](https://www.tennisnerd.net/gear/apparel/australian-open-2026-the-fashion-and-looks-of-the-tournament/62942)) |
@@ -55,7 +57,7 @@ The year before, adidas released its 2025 Melbourne collection on January 8, 202
 
 ## Jannik Sinner
 
-**2027:** Sinner wore Nike in Melbourne in 2026. His 2027 kit has not been shown. Last year's leaked in the week before Christmas.
+**2027:** Sinner will not play. Tennis Australia said in late November that the two-time champion is out after surgery on his right knee, per [the Associated Press](https://www.foxsports.com/articles/tennis/australian-open-says-jannik-sinner-wont-play-the-first-grand-slam-tennis-tournament-of-2027). A dark green Nike polo with white shorts was reported as the outfit made for him, per [Yardbarker](https://www.yardbarker.com/tennis/articles/all_dressed_up_with_nowhere_to_play_nike_reveals_jannik_sinners_australian_open_outfit/s1_17460_44770995). Nike and Sinner have not confirmed it.
 
 **2026:** The tournament's own end-of-event awards called his kit "murky-hued" and "clearly mustard," and fans compared it to condiments, per [ausopen.com](https://ausopen.com/articles/news/australian-open-2026-awards). [Tennis.com](https://www.tennis.com/news/articles/outfit-of-the-day-jannik-sinner-saucy-australian-open-kit-divides-the-internet) described a NikeCourt Slam polo and matching shorts in lemon yellow for day matches and a muddy olive green for night matches.
 
@@ -63,7 +65,7 @@ The year before, adidas released its 2025 Melbourne collection on January 8, 202
 
 ## Carlos Alcaraz
 
-**2027:** Alcaraz arrives as the defending champion. He wore Nike in 2026. His 2027 kit has not been shown; his 2026 kit leaked in mid to late December.
+**2027:** Alcaraz arrives as the defending champion. He wore Nike in 2026. Images said to show his 2027 kit surfaced online on December 28: a pale yellow and navy set with a sleeveless top and matching shorts, per [Yahoo Sports](https://sports.yahoo.com/tennis/articles/mess-big-oof-fans-turn-132140267.html). Fans were not kind to it. Nike and Alcaraz have not confirmed the design, so we will grade it when it is shown on him.
 
 **2026:** Alcaraz won the title, beating Novak Djokovic in the final to complete his career Grand Slam, per the [ATP](https://www.nittoatpfinals.com/en/news/alcaraz-djokovic-australian-open-2026-final). He had two Nike looks. For day matches he wore a solid neon green sleeveless top. His night kit was a sleeveless top in curved blocks of neon green, black and white, with black-and-neon-green shorts, black socks and neon green shoes. Before the event, [Sports Illustrated](https://www.si.com/onsi/serve/style/alcaraz-sinner-australian-open-nike-kits-leak-online) reported the leaked green, black and white color-blocked kit. The tournament's awards noted the crowd's reaction to him changing his shirt courtside after matches.
 
@@ -144,11 +146,11 @@ Most come out between Christmas and the first week of January. Last year Nike's 
 
 **What is Jannik Sinner wearing at the Australian Open?**
 
-Nike. His 2027 kit has not been shown yet. In 2026 he wore a mustard Nike set, lemon yellow for day matches and olive green for night matches.
+He is not playing in 2027. Tennis Australia said he is out after knee surgery. In 2026 he wore a mustard Nike set, lemon yellow for day matches and olive green for night matches.
 
 **What is Carlos Alcaraz wearing at the Australian Open?**
 
-Nike. His 2027 kit has not been shown yet. He won the 2026 title in Nike neon green, black and white: a solid neon green top by day and a color-blocked neon green, black and white top at night.
+Nike. Images said to show a pale yellow and navy 2027 kit surfaced on December 28, and Nike has not confirmed them. He won the 2026 title in Nike neon green, black and white: a solid neon green top by day and a color-blocked neon green, black and white top at night.
 
 **What did Aryna Sabalenka wear at the 2026 Australian Open?**
 
