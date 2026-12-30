@@ -3,7 +3,7 @@ title: "What Is BYU Wearing In The Peach Bowl Against Georgia?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-30"
 excerpt: "What is BYU wearing in the Peach Bowl? A white helmet, a white jersey and royal blue pants, posted by the team on December 28. It is the first time this season BYU has worn that set, and the Cougars are 8-0 in the white helmet. What it looks like, what Georgia should wear, and our grade."
 gradient: "linear-gradient(135deg, #002E5D 0%, #0062B8 55%, #BA0C2F 130%)"
 coverImage: "/images/posts/what-is-byu-wearing-in-the-peach-bowl/cover.jpg"
@@ -56,9 +56,9 @@ The white jersey is 3-1. The only loss in it was at UCF, and that was with the r
 
 ## What Will Georgia Wear?
 
-We expect the red helmet, red jersey and silver pants. Georgia is the higher seed, so it should get the home jersey. BYU being in white fits with that.
+The red helmet, red jersey and silver pants. Georgia posted [Peach Bowl wallpapers on December 30](https://x.com/GeorgiaFootball/status/2138319260506079591) that show that set with the Peach Bowl patch on the chest. Georgia is the higher seed, so it gets the home jersey, and BYU is in white.
 
-As of Tuesday afternoon, December 29, Georgia had not shown its uniform on X. The Bulldogs are 7-1 in red, red and silver this season. We go deeper in [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026).
+The Bulldogs are 7-1 in red, red and silver this season. We go deeper in [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026).
 
 ## Our Grade: A-
 

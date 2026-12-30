@@ -3,7 +3,7 @@ title: "Georgia Uniform Schedule 2026: Every Jersey and When the Bulldogs Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-30"
 excerpt: "What Georgia wears every game in 2026, including the confirmed date for the first white helmet in Bulldogs history and the red-and-silver-britches home set."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #111111 55%, #C4CED4 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Georgia is wearing this week? This is the full Georgia 2026 uniform schedule: the one confirmed alternate date, the red home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 30:** Georgia posted [Peach Bowl wallpapers](https://x.com/GeorgiaFootball/status/2138319260506079591) showing the **red helmet, red jersey and silver pants**, with the Peach Bowl patch on the chest. BYU will wear a white helmet, white jersey and royal blue pants: [what BYU is wearing in the Peach Bowl](/stories/what-is-byu-wearing-in-the-peach-bowl).
 
 **Update, December 6:** Georgia is the **No. 1 seed** in the College Football Playoff, with a bye, and plays the **Indiana-BYU winner** in the **Peach Bowl** on Friday, January 1, at 4 p.m. Eastern on ABC and ESPN. Red is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
