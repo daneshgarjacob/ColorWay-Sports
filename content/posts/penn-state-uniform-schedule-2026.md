@@ -70,7 +70,7 @@ The no-names rule is the part people ask about. Penn State leaves the back of th
 
 **November 28 at Maryland.** White expected. **Worn: white helmet, white jersey, white pants**, confirmed from Maryland's game photography. **Final: Penn State 27, Maryland 26.**
 
-**December 30 vs. Kentucky, Music City Bowl (Nashville).** ★ Confirmed: **white jersey.** **Update, December 26:** Penn State posted a "Wear White" graphic that shows the white jersey with navy numbers and the Liberty Mutual Music City Bowl patch on the chest, next to the Big Ten logo. The helmet and pants were not shown. Kickoff is 3 p.m. ET on ESPN at Nissan Stadium. Every bowl is on the [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**December 30 vs. Kentucky, Music City Bowl (Nashville).** ★ Confirmed: **white jersey.** **Final: Penn State 27, Kentucky 20.** **Update, December 26:** Penn State posted a "Wear White" graphic that shows the white jersey with navy numbers and the Liberty Mutual Music City Bowl patch on the chest, next to the Big Ten logo. The helmet and pants were not shown. Kickoff is 3 p.m. ET on ESPN at Nissan Stadium. Every bowl is on the [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/PennStateFball/status/2136879246895464952"></a></blockquote>

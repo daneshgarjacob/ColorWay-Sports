@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Kentucky is wearing this week? This is the full Kentucky 2026 uniform schedule, game by game, in Will Stein's first season at Kroger Field. The short version: blue jersey at home, white jersey on the road, and the main week-to-week variable is which helmet sits on top. We update this page as each combination is confirmed.
 
+**Update, December 30:** Kentucky lost the **Music City Bowl** to **Penn State**, **27-20**, in Nashville. Its season is over.
+
 **Update, December 28:** Kentucky posted its "bowl game threads" for the **Music City Bowl** against **Penn State** on Wednesday, December 30, 3 p.m. ET on ESPN: a **white helmet, blue jersey and white pants**, with the Liberty Mutual Music City Bowl patch on the chest. Penn State has shown a white jersey for the game. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
