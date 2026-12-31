@@ -3,7 +3,7 @@ title: "Browns Uniform Schedule 2026: What The Browns Wear This Week"
 category: NFL
 date: "2026-08-16"
 excerpt: "The Browns uniform this week and every 2026 game: the all-brown Alpha Dawg, the orange and white sets and the record in each look."
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-31"
 gradient: "linear-gradient(135deg, #311D00 0%, #5a3608 55%, #FF3C00 130%)"
 coverImage: "/images/posts/browns-uniform-schedule-2026/cover.jpg"
 coverImagePosition: "center center"
@@ -15,6 +15,13 @@ teams: ["cleveland-browns"]
 ---
 
 **The Browns have worn Alpha Dawg three times in 2026 and are 2-1 in it:** the all-brown look, with the brown helmet and its orange center stripes, the brown jersey with orange numbers, brown pants and brown socks. They beat Pittsburgh 27-24 on Thursday night in Week 4, beat Houston 27-24 in Week 10, and lost 16-13 to Las Vegas on Sunday Night Football in Week 12, a game the team never announced it for. The league caps alternate helmets at three games a season, so we expect the orange helmet and brown jersey for the rest of the home schedule. Cleveland wore that look, with orange pants, to beat Cincinnati 27-10 in Week 13 on December 6, and with white pants to beat Atlanta 27-13 in Week 14 on December 13. Cleveland has not published a 2026 uniform schedule, so the rest of this page is the week-by-week grid with our calls, plus the rest of the closet and where it fits.
+
+**Update, December 31: what the Browns are wearing in Week 17.** Cleveland hosts the **Indianapolis Colts on Sunday, January 3, at 1:00 p.m. ET on FOX** in the **orange helmet, brown jersey and white pants**, confirmed: the team posted its "Threads" graphic with the words "home game fit inspo." The socks in the graphic are white with a brown and orange stripe. The Browns are 5-0 in the regular brown jersey this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Browns/status/2138711793190969597"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Cleveland's Week 17 uniform: orange helmet, brown jersey, white pants, via @Browns</p>
 
 **Final, December 27: what the Browns wore in Week 16.** Cleveland lost **23-20 at the Baltimore Ravens** in overtime in **the orange helmet, white jersey and orange pants**, as ESPN's game highlights show. The Ravens wore the black helmet, purple jersey and black pants. Denzel Ward tied the game with a 53-yard fumble return in the fourth quarter, and Tyler Loop won it for Baltimore with a 44-yard field goal, according to ESPN's play-by-play. The Browns are 8-7, 1-6 in the white jersey and 0-2 when it comes with orange pants. Next up is Week 17 against the Indianapolis Colts at home on Sunday, January 3, at 1:00 p.m. ET on FOX, where we expect brown. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -63,7 +70,7 @@ Eight home games at Huntington Bank Field, nine on the road, and a Week 11 bye.
   <div style="background: #311D00; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Falcons</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Brown · White Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Brown Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Ravens</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Orange Pants (Worn)</div></div>
-  <div style="background: #311D00; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Colts</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Brown</div></div>
+  <div style="background: #311D00; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Colts</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Brown · White Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bengals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 

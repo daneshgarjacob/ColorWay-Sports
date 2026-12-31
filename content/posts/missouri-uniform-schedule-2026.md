@@ -3,7 +3,7 @@ title: "Missouri Uniform Schedule 2026: Every Jersey, and When the Memorial Stad
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-31"
 excerpt: "What Missouri wears every game in 2026, week by week, including the exact date the 100th anniversary throwback jersey hits Faurot Field."
 gradient: "linear-gradient(135deg, #000000 0%, #1b1b1b 55%, #F1B82D 130%)"
 coverImage: "/images/posts/missouri-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ resurfaceOnUpdate: true
 ---
 
 Wondering what jersey Missouri is wearing this week? This is the full Mizzou 2026 uniform schedule, game by game, and it comes with the date every Tigers fan is asking about: **the Memorial Stadium 100th anniversary throwback uniform debuted Saturday, September 19, against Troy at Faurot Field**.
+
+**Update, December 31:** Missouri posted its helmet for the **Texas Bowl** against Baylor tonight, captioned "Block M for the Texas Bowl": the **black helmet** with the gold block M outlined in white, a gold center stripe with a white stripe on each side and a black facemask. The Kinder's Texas Bowl decal is on the back of the helmet, next to the center stripe, and a black heart with the letters "DJ" sits on the stripe. The jersey and pants are not in the photos. Kickoff is 7:30 p.m. ET on ESPN at NRG Stadium in Houston. Baylor posted a white helmet, white jersey and green pants.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MizzouFootball/status/2138727291517808687"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Missouri's Texas Bowl helmet, December 31, via <a href="https://x.com/MizzouFootball" target="_blank" rel="noopener">@MizzouFootball</a></p>
 
 **Update, November 28:** Missouri wore **all black**, the black helmet with the gold M, black jersey and black pants, against Oklahoma on Senior Day, confirmed from the team's pregame posts and ESPN's game highlights, and lost **34-31**. Oklahoma wore a crimson helmet, white jersey and white pants. The regular season is complete at 7-5. Missouri's bowl game is the **Texas Bowl** against **Baylor** on Thursday, December 31, 7:30 p.m. ET on ESPN, at NRG Stadium in Houston. Missouri is the home team in ESPN's listing: **black jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

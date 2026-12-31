@@ -2,7 +2,7 @@
 title: "Patriots Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-31"
 excerpt: "The Patriots uniform this week and every 2026 game: the red Pat Patriot throwback in Weeks 5 and 14 and the Nor'easter Rivalries uniform in Week 13."
 gradient: "linear-gradient(135deg, #002244 0%, #0b3a63 55%, #C60C30 130%)"
 coverImage: "/images/posts/patriots-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["new-england-patriots"]
 ---
 
 New England owns two of the better alternate uniforms in the AFC, and as of the end of August both have dates. The red **Pat Patriot** throwback came out twice: Week 5 against the Raiders on Sunday, October 11, the day the team honored the 25th anniversary of the 2001 Super Bowl champions, and Week 14 against the Vikings on Thursday night, December 10. The Storm Blue **Nor'easter** Rivalries uniform got Week 13 against Buffalo. Here is the full New England Patriots 2026 uniform schedule, week by week, with the three alternate dates first.
+
+**Update, December 31: navy jerseys and silver pants for Sunday night.** New England posted "The prime time look" with its Uniform Week 17 graphic for the Broncos game on Sunday, January 3, at 8:20 p.m. ET on NBC: the **silver helmet** with the Flying Elvis logo, the **navy jersey** with white numbers outlined in red, and **silver pants** with red and navy stripes, with navy socks. The Patriots are 3-1 in navy this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2138712291658912239"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">New England's Week 17 uniform: silver helmet, navy jersey, silver pants, via @Patriots</p>
 
 **Final, December 27: what the Patriots wore in Week 16.** New England lost **34-0 at the New York Jets** in **the silver helmet, white jersey and silver pants**, as ESPN's game highlights show. The Jets wore their Gotham City Rivalries uniform: the black helmet, dark green jersey and dark green pants. Tommy DeVito was 9 of 13 for 49 yards before Behren Morton replaced him in the fourth quarter, according to ESPN's game recap. The Patriots are 8-7, 1-2 in white with silver pants and 3-5 in the white jersey this season. Next up is Week 17 against the Denver Broncos at home on Sunday Night Football, January 3, at 8:20 p.m. ET on NBC, projected in navy. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -68,7 +75,7 @@ Eight home games at Gillette Stadium, nine on the road, and a Week 11 bye. The s
   <div style="background: #C60C30; color: #ffffff; border: 2px solid #ffffff; border-radius: 10px; padding: 11px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.9;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Vikings</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Pat Patriot · TNF (Worn)</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Chiefs</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Navy Pants · MNF (Worn)</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jets</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Silver Pants (Worn)</div></div>
-  <div style="background: #002244; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Broncos</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Navy</div></div>
+  <div style="background: #002244; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Broncos</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Navy · Silver Pants</div></div>
   <div style="background: #002244; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Dolphins</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Navy</div></div>
 </div>
 

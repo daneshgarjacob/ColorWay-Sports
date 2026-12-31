@@ -2,7 +2,7 @@
 title: "Commanders Uniform & Jersey Schedule 2026: This Week's Jersey"
 category: NFL
 date: "2026-07-16"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-31"
 excerpt: "The Commanders uniform this week and every 2026 game: white is the new primary, burgundy nine times and the black Hail Raiser alternate twice."
 gradient: "linear-gradient(135deg, #5A1414 0%, #7A1B1B 45%, #FFB612 100%)"
 coverImage: "/images/posts/commanders-2026-uniform-schedule/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["washington-commanders"]
 ---
 
 The Washington Commanders just released their full 2026 uniform schedule, and it comes with a real headline: the white jersey is now the primary. After appearing only three times as an alternate in 2025, the whites take over as the team's most-worn look, the burgundy jersey settles in as the nine-game heritage set, and the all-black "Hail Raiser" alternate makes two appearances, both at home. Here is every Commanders jersey and uniform for 2026, mapped week by week, plus the one wrinkle the schedule leaves open on purpose.
+
+**Update, December 31:** Washington posted its "Uniform Combo" graphic for Week 17 at the Jaguars, captioned "First look of the new year": the **white jersey, burgundy pants and white socks**. The helmet is not in the graphic. Kickoff is Saturday, January 2, at 4:30 p.m. ET on NBC. It is the same white jersey, burgundy pants and white socks the Commanders wore at Arizona on November 29.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2138717194527871175"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Washington's Week 17 uniform combination: white jersey, burgundy pants, white socks, via @Commanders</p>
 
 **Final, December 26: what the Commanders wore in Week 16.** Washington won **17-10 at the Minnesota Vikings** in **the burgundy helmet, burgundy jersey and gold pants with burgundy socks**, as ESPN's game photos show. The Vikings wore the all-white Winter Warrior, the white helmet, white jersey and white pants. Jacory Croskey-Merritt ran for 128 yards and a touchdown, and Jayden Daniels threw the go-ahead 22-yard touchdown pass to Antonio Williams in the fourth quarter, according to ESPN. The Commanders are 7-7-1, 5-3 in the burgundy jersey and 2-1 when it comes with gold pants. Next up is Week 17 at the **Jacksonville Jaguars on Saturday, January 2, at 4:30 p.m. ET on NBC**, in white on the team's schedule. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -71,7 +78,7 @@ Here is the entire season at a glance. Burgundy is the heritage jersey, white is
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Texans</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy · Burgundy Pants</div></div>
   <div style="background: #111111; color: #FFB612; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Hail Raiser · Black Pants</div></div>
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">at Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy · Gold Pants</div></div>
-  <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
+  <div style="background: #f1efe9; color: #333; border: 1px solid #e2ddd2; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Burgundy Pants</div></div>
   <div style="background: #5A1414; color: #FFDCA8; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.75;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Cowboys</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Burgundy</div></div>
 </div>
 
@@ -132,7 +139,7 @@ For the uniform we logged in their most recent game, see the [NFL uniform tracke
 
 **What are the Commanders wearing next week?**
 
-White, for Week 17 at the Jacksonville Jaguars on Saturday, January 2, at 4:30 p.m. ET on NBC, on the uniform schedule the team published. The pants come with the team's game-week post. In Week 16 at Minnesota, on Saturday, December 26, Washington wore the burgundy helmet, burgundy jersey and gold pants, and won 17-10. After Jacksonville, the last game is Week 18 against Dallas at home, in burgundy.
+White, for Week 17 at the Jacksonville Jaguars on Saturday, January 2, at 4:30 p.m. ET on NBC, on the uniform schedule the team published. The team's December 31 graphic adds burgundy pants and white socks. In Week 16 at Minnesota, on Saturday, December 26, Washington wore the burgundy helmet, burgundy jersey and gold pants, and won 17-10. After Jacksonville, the last game is Week 18 against Dallas at home, in burgundy.
 
 **What jerseys do the Commanders have in 2026?**
 

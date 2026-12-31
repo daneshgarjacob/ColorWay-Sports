@@ -3,7 +3,7 @@ title: "NFL Week 17 Uniforms 2026: What Every Team Is Wearing, Including The Rav
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-30"
-updatedDate: "2026-12-30"
+updatedDate: "2026-12-31"
 excerpt: "NFL Week 17 uniforms (Dec. 31-Jan. 4): the Ravens wear all-black Darkness Falls against the Bengals in the all-white White Bengal on New Year's Eve, the Chargers wear the navy Super Chargers uniform against the Chiefs on Saturday night, the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at Dallas, plus every other game."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #1c1c22 55%, #FB4F14 135%)"
 coverImage: "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.jpg"
@@ -128,9 +128,16 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 
 ### Washington Commanders At Jacksonville Jaguars
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/commanders-white-road.jpg" alt="Washington Commanders white road jersey, scheduled at the Jaguars on Saturday in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Commanders &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-home.jpg" alt="Jacksonville Jaguars teal home jersey, expected against the Commanders on Saturday in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/commanders-white-road.jpg" alt="Washington Commanders white road jersey, scheduled at the Jaguars on Saturday in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Commanders &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/jaguars-teal-home.jpg" alt="Jacksonville Jaguars teal home jersey, expected against the Commanders on Saturday in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Jaguars &middot; Expected</figcaption></figure></div>
 
-**Saturday, 4:30 p.m. ET, NBC.** Washington is **scheduled** in **white** on the uniform schedule the team published. The Commanders are 1-3-1 in the white jersey, and the pants come with the team's game-week post. Jacksonville is **expected** in **teal** with the black helmet, its home jersey, after wearing all black at Dallas last Sunday night. The Jaguars are 3-2 in the regular teal jersey and 11-4 overall. See the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) and the [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026).
+**Saturday, 4:30 p.m. ET, NBC.** Washington **confirmed** the **white jersey, burgundy pants and white socks** in the "Uniform Combo" graphic it posted on December 31. The helmet is not in the graphic. The Commanders are 1-3-1 in the white jersey. Jacksonville is **expected** in **teal** with the black helmet, its home jersey, after wearing all black at Dallas last Sunday night. The Jaguars are 3-2 in the regular teal jersey and 11-4 overall.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Commanders/status/2138717194527871175"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Washington's Week 17 uniform combination: white jersey, burgundy pants, white socks, via @Commanders</p>
+
+See the [Jaguars 2026 uniform schedule](/stories/jaguars-uniform-schedule-2026) and the [Commanders 2026 uniform schedule](/stories/commanders-uniform-schedule-2026).
 
 ### New Orleans Saints At Atlanta Falcons
 
@@ -140,9 +147,16 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 
 ### Indianapolis Colts At Cleveland Browns
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/colts-white-road.jpg" alt="Indianapolis Colts white road jersey, expected at the Browns in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Colts &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-brown-home.jpg" alt="Cleveland Browns brown home jersey, expected against the Colts in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/colts-white-road.jpg" alt="Indianapolis Colts white road jersey, expected at the Browns in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Colts &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/browns-brown-home.jpg" alt="Cleveland Browns brown home jersey, expected against the Colts in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Browns &middot; Confirmed</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, FOX.** Cleveland is **expected** in **brown** with the orange helmet. The Alpha Dawg helmet has been worn three times, which is the league's cap on alternate helmet games, so we expect the regular set. The Browns are 5-0 in the regular brown jersey. Indianapolis is **expected** in **white** with the white helmet, and the Colts are 2-5 in white. See the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) and the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026).
+**Sunday, 1:00 p.m. ET, FOX.** Cleveland **confirmed** the **orange helmet, brown jersey and white pants** in the "Threads" graphic it posted on December 31. The Browns are 5-0 in the regular brown jersey. Indianapolis is **expected** in **white** with the white helmet, and the Colts are 2-5 in white.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Browns/status/2138711793190969597"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Cleveland's Week 17 uniform: orange helmet, brown jersey, white pants, via @Browns</p>
+
+See the [Browns 2026 uniform schedule](/stories/browns-uniform-schedule-2026) and the [Colts 2026 uniform schedule](/stories/colts-uniform-schedule-2026).
 
 ### Pittsburgh Steelers At Tennessee Titans
 
@@ -176,9 +190,16 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 
 ### Denver Broncos At New England Patriots
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-white-road.jpg" alt="Denver Broncos Summit White road jersey, scheduled at the Patriots on Sunday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/patriots-navy-home.jpg" alt="New England Patriots navy home jersey, expected against the Broncos on Sunday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Patriots &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/broncos-white-road.jpg" alt="Denver Broncos Summit White road jersey, scheduled at the Patriots on Sunday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Broncos &middot; Scheduled</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/patriots-navy-home.jpg" alt="New England Patriots navy home jersey, expected against the Broncos on Sunday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Patriots &middot; Confirmed</figcaption></figure></div>
 
-**Sunday, 8:20 p.m. ET, NBC.** Denver published all 17 games, and this trip is **Summit White**, **scheduled**. The Broncos are 5-3 in it, and the helmet and pants come with the team's game-week post. New England is **expected** in **navy** with the silver helmet at Gillette Stadium. The Patriots are 3-1 in navy. See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026).
+**Sunday, 8:20 p.m. ET, NBC.** Denver published all 17 games, and this trip is **Summit White**, **scheduled**. The Broncos are 5-3 in it, and the helmet and pants come with the team's game-week post. New England **confirmed** the **silver helmet, navy jersey and silver pants** in the Uniform Week 17 graphic it posted on December 31, captioned "The prime time look." The Patriots are 3-1 in navy.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Patriots/status/2138712291658912239"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">New England's Week 17 uniform: silver helmet, navy jersey, silver pants, via @Patriots</p>
+
+See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026) and the [Broncos 2026 uniform schedule](/stories/broncos-uniform-schedule-2026).
 
 ### Houston Texans At Green Bay Packers
 
@@ -194,13 +215,13 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 
 ### Saturday, January 2
 
-- **Washington Commanders at Jacksonville Jaguars**, 4:30 p.m. ET, NBC. Commanders: white jersey (scheduled). Jaguars: black helmet, teal jersey (expected).
+- **Washington Commanders at Jacksonville Jaguars**, 4:30 p.m. ET, NBC. Commanders: white jersey, burgundy pants (confirmed). Jaguars: black helmet, teal jersey (expected).
 - **Kansas City Chiefs at Los Angeles Chargers**, 8:00 p.m. ET, Peacock. Chiefs: red helmet, white jersey (expected). Chargers: Super Chargers, navy helmet, navy jersey, navy pants (confirmed).
 
 ### Sunday, January 3
 
 - **New Orleans Saints at Atlanta Falcons**, 1:00 p.m. ET, FOX. Saints: white jersey (scheduled). Falcons: red jersey (scheduled).
-- **Indianapolis Colts at Cleveland Browns**, 1:00 p.m. ET, FOX. Colts: white helmet, white jersey (expected). Browns: orange helmet, brown jersey (expected).
+- **Indianapolis Colts at Cleveland Browns**, 1:00 p.m. ET, FOX. Colts: white helmet, white jersey (expected). Browns: orange helmet, brown jersey, white pants (confirmed).
 - **New York Giants at Dallas Cowboys**, 1:00 p.m. ET, FOX. Giants: blue jersey (scheduled). Cowboys: white jersey (scheduled).
 - **Pittsburgh Steelers at Tennessee Titans**, 1:00 p.m. ET, CBS. Steelers: black helmet, white jersey (expected). Titans: white helmet, Titans Blue jersey (expected).
 - **Buffalo Bills at Miami Dolphins**, 1:00 p.m. ET, CBS. Bills: white jersey (expected). Dolphins: Dark Water Rivalries, dark helmet, dark blue jersey, dark blue pants (confirmed).
@@ -210,7 +231,7 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 - **Las Vegas Raiders at Arizona Cardinals**, 4:05 p.m. ET, CBS. Raiders: silver helmet, white jersey (expected). Cardinals: Cardinal red jersey (scheduled).
 - **Detroit Lions at Chicago Bears**, 4:25 p.m. ET, FOX. Lions: silver helmet, white jersey (expected). Bears: navy helmet, navy jersey (expected).
 - **Philadelphia Eagles at San Francisco 49ers**, 4:25 p.m. ET, FOX. Eagles: midnight green helmet, white jersey (expected). 49ers: red 1994 throwback, gold helmet, red jersey, white pants (scheduled).
-- **Denver Broncos at New England Patriots**, 8:20 p.m. ET, NBC. Broncos: Summit White jersey (scheduled). Patriots: silver helmet, navy jersey (expected).
+- **Denver Broncos at New England Patriots**, 8:20 p.m. ET, NBC. Broncos: Summit White jersey (scheduled). Patriots: silver helmet, navy jersey, silver pants (confirmed).
 
 ### Monday, January 4
 

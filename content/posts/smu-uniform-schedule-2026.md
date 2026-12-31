@@ -13,6 +13,13 @@ teams: ["smu-mustangs", "acc"]
 resurfaceOnUpdate: true
 ---
 
+**Update, December 31, afternoon:** SMU is in **all white** in the Sun Bowl against UCLA: the **white helmet, white jersey and white pants**, as the game photo in the team's end of the first quarter post shows. The jersey has blue numbers and blue shoulder stripes with the Sun Bowl patch on the chest, and the pants have a blue stripe down the side. UCLA is in the gold helmet, blue jersey and gold pants.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/SMUFB/status/2138723627600093357"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">SMU in all white in the Sun Bowl, December 31, via <a href="https://x.com/SMUFB" target="_blank" rel="noopener">@SMUFB</a></p>
+
 **Update, December 31:** SMU posted sunrise photos from Sun Bowl Stadium on Thursday morning that show a **white helmet** with the red Mustang outlined in blue and a white facemask. The jersey and pants are not in the photos. UCLA showed its gold helmet. Kickoff is 2 p.m. ET on CBS.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
