@@ -50,7 +50,7 @@ Clouds may hide it anyway. Rain is in the forecast.
 
 ## Is The Rose Parade Still On January 1?
 
-No. For the first time in its history, [the parade was postponed because of weather](https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled). The Tournament of Roses announced on Wednesday, December 30, that it will not be held on January 1 because of a major storm. The goal is Saturday, January 2, but [that date was not confirmed](https://tournamentofroses.com/weather-updates/) as of early Thursday afternoon in Pasadena.
+No. For the first time in its history, [the parade was postponed because of weather](https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled). The Tournament of Roses announced on Wednesday, December 30, that it will not be held on January 1 because of a major storm. On Thursday, December 31, it [confirmed the new date](https://tournamentofroses.com/weather-updates/). The parade is on Saturday, January 2, at 8 a.m. Pacific, 11 a.m. Eastern. That is the morning after the game.
 
 The game has not moved. The Rose Bowl said on Wednesday that it is still set for 5 p.m. Pacific on Friday, and that the worst of the storm is expected to miss the game.
 
@@ -87,7 +87,7 @@ January 4, 2006, Texas vs. USC.
 2 p.m. Pacific, 5 p.m. Eastern. Last year's game started at 1 p.m. Pacific.
 
 **Is the Rose Parade on January 1 this year?**
-No. It was postponed because of a storm. Organizers hope to hold it on Saturday, January 2, but had not confirmed that as of early Thursday afternoon.
+No. It was postponed because of a storm. The Tournament of Roses moved it to Saturday, January 2, at 8 a.m. Pacific, 11 a.m. Eastern.
 
 **Who is playing in the Rose Bowl?**
 No. 4 Wake Forest and No. 5 Texas.

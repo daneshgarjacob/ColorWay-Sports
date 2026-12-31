@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Nebraska wears scarlet at home, white on the road, and the white helmet with the red Block N every week but one. The exception is October 31, when the Huskers put on a brand-new black alternate with a black helmet and a metallic red Huskers script for the second Blackout game, against Washington. This is the full Nebraska 2026 uniform schedule: the redesigned home and road sets that debuted this fall, the black alternate, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 31:** ★ Nebraska will wear the **white helmet, scarlet jersey and white pants** against Florida in the **ReliaQuest Bowl** on Thursday, December 31, at noon ET on ESPN, at Raymond James Stadium in Tampa. The team posted two locker room photos captioned "NYE attire": the white helmet on top of the scarlet jersey with white pants folded underneath, and a close-up of the ReliaQuest Bowl patch on the scarlet jersey, next to the Big Ten logo. Florida posted an orange helmet, white jersey and blue pants. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ Nebraska beat Florida **22-18** in the **ReliaQuest Bowl** in Tampa, in a **white helmet, scarlet jersey and white pants**, as ESPN's game highlights show. Florida wore an orange helmet, white jersey and blue pants. The Huskers finished 8-5. Nebraska wore what it had shown that morning, when the team posted two locker room photos captioned "NYE attire": the white helmet on top of the scarlet jersey with white pants folded underneath, and a close-up of the ReliaQuest Bowl patch on the scarlet jersey, next to the Big Ten logo. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HuskerFootball/status/2138643842324910510"></a></blockquote>
@@ -87,7 +87,7 @@ Five games in, Nebraska is 5-0 and has done exactly what it said it would: white
 
 **What jersey is Nebraska wearing this week?**
 
-Nebraska wore the white helmet, scarlet jersey and white pants against Ohio State on Saturday, November 21, the final home game of the season, confirmed from the team's game photos, and won 31-28. Next is the regular season finale at Iowa on Friday, November 27, where white is expected. The week-by-week grid above lists every date, and we update it as each look is confirmed.
+The season is over. In the ReliaQuest Bowl on Thursday, December 31, Nebraska wore a white helmet, scarlet jersey and white pants, as ESPN's game highlights show, and beat Florida 22-18 to finish 8-5. Before that, Nebraska wore a white helmet and white jersey at Iowa on Friday, November 27, confirmed from ESPN's game highlights, and lost 31-7 in the regular season finale. The grid above lists every regular season game.
 
 **What are Nebraska's football uniforms for 2026?**
 

@@ -17,7 +17,7 @@ resurfaceOnUpdate: true
 <img src="/images/posts/florida-uniform-schedule-2026/uniform-schedule-cover.jpg" alt="Florida Gators 2026 uniform schedule cover art showing the retro blue helmet with orange and white striping and the block F logo" style="width: 100%; display: block; border-radius: 12px; margin: 0 0 1em;" />
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Uniform schedule graphics via Florida Gators Football.</p>
 
-**Update, December 31:** ★ Florida will wear the **orange helmet, white jersey and blue pants** against Nebraska in the **ReliaQuest Bowl** on Thursday, December 31, at noon ET on ESPN, at Raymond James Stadium in Tampa. The team posted its "Uniform Combination" graphic on Thursday morning, which also shows blue Air Jordan cleats. It is the combination Florida wore at Missouri on October 3. Nebraska posted a white helmet, scarlet jersey and white pants. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ Florida lost the **ReliaQuest Bowl** to Nebraska, **22-18**, in Tampa, in an **orange helmet, white jersey and blue pants**, as ESPN's game highlights show. Nebraska wore a white helmet, scarlet jersey and white pants. The Gators finished 8-5. Florida wore what it had posted that morning. The team shared its "Uniform Combination" graphic on Thursday morning, which also shows blue Air Jordan cleats. It is the combination Florida wore at Missouri on October 3. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GatorsFB/status/2138636554096513210"></a></blockquote>
@@ -104,7 +104,7 @@ Want every big game in one place? Our [college football Week 5 uniform guide](/s
 
 **What jersey is Florida wearing this week?**
 
-Florida wore the orange helmet, white jersey and white pants at Florida State on Friday, November 27, confirmed from ESPN's game highlights, and won 26-10 to close the regular season. The schedule had listed the blue helmet for that game. The other switch from the published schedule came at Texas on October 17, where Florida wore the blue helmet instead of the listed orange. Florida released a full 2026 uniform schedule in advance. Blue jerseys at home, white jerseys on the road every week, and one orange jersey, against Campbell on September 12.
+The season is over. In the ReliaQuest Bowl on Thursday, December 31, Florida wore an orange helmet, white jersey and blue pants, as ESPN's game highlights show, and lost 22-18 to Nebraska to finish 8-5. Before that, Florida wore the orange helmet, white jersey and white pants at Florida State on Friday, November 27, confirmed from ESPN's game highlights, and won 26-10 to close the regular season. The schedule had listed the blue helmet for that game. The other switch from the published schedule came at Texas on October 17, where Florida wore the blue helmet instead of the listed orange. Florida released a full 2026 uniform schedule in advance. Blue jerseys at home, white jerseys on the road every week, and one orange jersey, against Campbell on September 12.
 
 **When does Florida wear the retro helmet in 2026?**
 
