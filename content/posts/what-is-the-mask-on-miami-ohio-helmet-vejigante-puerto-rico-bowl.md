@@ -50,7 +50,7 @@ Miami's post shows only the helmet. We add the jersey and pants for both teams t
 
 ## Our Take
 
-This is the best kind of bowl helmet: it is about the place the game is played, not just a new color. The vejigante is bold enough to read from the couch, and the flower stripe is a quieter detail that rewards a close look. It beats another chrome shell by a mile.
+This is the best kind of bowl helmet: it is about the place the game is played, not just a new color. The vejigante is bold enough to read from the couch, and the flower stripe is a quieter detail that rewards a close look. It beats another chrome shell by a mile. Ohio did the same thing for the Arizona Bowl, with [a desert scene inside the letters on its helmet](/stories/what-is-on-ohios-arizona-bowl-helmet).
 
 ## Frequently Asked Questions
 

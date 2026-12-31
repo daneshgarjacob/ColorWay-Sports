@@ -53,7 +53,7 @@ A black jersey. The team showed the Rose Bowl patch on one the day before the he
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">The Rose Bowl patch on the black jersey, December 26, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
-We expect black pants too, but the team has not shown them. All black is what Wake wore to beat Miami 34-31 for the ACC title. Every look from this season is on our [Wake Forest uniform schedule](/stories/wake-forest-uniform-schedule-2026).
+We expect black pants too, but the team has not shown them. All black is what Wake wore to beat Miami 34-31 for the ACC title. Every look from this season is on our [Wake Forest uniform schedule](/stories/wake-forest-uniform-schedule-2026). The Wake Forest end zone is black too, with a strip of green grass around the paint, and here is [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
 
 ## Does Texas Have A Rose On Its Helmet Too?
 

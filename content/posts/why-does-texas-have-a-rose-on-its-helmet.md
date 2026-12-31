@@ -53,7 +53,7 @@ Two other things, and both came before the rose.
 
 The white helmet and the white jersey, from the team's own posts. We expect white pants with them. That is the all-white road set, and Texas is 3-2 in it this season.
 
-Wake Forest is the No. 4 seed and the home team. Texas is the No. 5 seed and the visitor.
+Wake Forest is the No. 4 seed and the home team. Texas is the No. 5 seed and the visitor. The Texas end zone is burnt orange, with a strip of green grass around the paint, and here is [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
 
 ## Does Wake Forest Have A Rose Too?
 

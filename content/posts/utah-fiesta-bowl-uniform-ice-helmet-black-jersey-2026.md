@@ -12,7 +12,7 @@ league: "college"
 teams: ["utah-utes", "texas-tech-red-raiders", "miami-hurricanes"]
 ---
 
-**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl and moves on to the College Football Playoff semifinals. It wore the uniform it posted, an icy white helmet, black jersey and black pants with red stripes, confirmed from ESPN's game highlights. We grade the matchup a **B**. Utah's icy white helmet over the black uniform against Miami's white and green was a clean pairing, but on the field it felt a little bland, and the indoor lighting at State Farm Stadium did not help either look.
+**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl and moves on to the College Football Playoff semifinals. It wore the uniform it posted, an icy white helmet, black jersey and black pants with red stripes, confirmed from ESPN's game highlights. We grade the matchup a **B**. Utah's icy white helmet over the black uniform against Miami's white and green was a clean pairing, but on the field it felt a little bland, and the indoor lighting at State Farm Stadium did not help either look. Next is the Sugar Bowl on Friday, January 15, and we went through every option in [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
 
 
 **Utah is taking the icy white helmet and the black uniform to the Fiesta Bowl.** On Friday, December 18, Utah posted its look for its College Football Playoff quarterfinal, in its own words: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" It is not the all red Utah wore to win the Big 12 title. The No. 2 seed plays on **Wednesday, December 30, at 7:30 p.m. Eastern (5:30 p.m. Mountain) on TNT**, at State Farm Stadium in Glendale, Ariz.

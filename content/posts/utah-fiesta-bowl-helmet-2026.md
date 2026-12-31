@@ -13,7 +13,7 @@ league: "college"
 teams: ["utah-utes", "big-12"]
 ---
 
-**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl and moves on to the College Football Playoff semifinals. It wore the icy white helmet with the red "Utah" script, confirmed from ESPN's game highlights.
+**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl and moves on to the College Football Playoff semifinals. It wore the icy white helmet with the red "Utah" script, confirmed from ESPN's game highlights. Utah has not shown a helmet for its next game, the Sugar Bowl on Friday, January 15: [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
 
 
 **Update, December 19:** Utah's opponent is No. 7 Miami, which beat Texas Tech 35-33 in double overtime in the first round. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).

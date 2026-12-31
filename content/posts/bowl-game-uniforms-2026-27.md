@@ -150,10 +150,10 @@ Matchups, dates, kickoff times, TV channels and stadiums are from ESPN's postsea
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/rose-bowl-2027">Rose Bowl (CFP quarterfinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 4 Wake Forest vs. No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">8 p.m., ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Expected</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/citrus-bowl-2027">Citrus Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Oklahoma vs. Wisconsin</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Noon, ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/first-responder-bowl-2027">First Responder Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Memphis vs. Louisiana Tech</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">3:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/arizona-bowl-2027">Arizona Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ohio vs. North Dakota State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">4:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/arizona-bowl-2027">Arizona Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ohio vs. North Dakota State</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">4:30 p.m., The CW</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Ohio: white helmet with a desert scene in the OHIO letters shown, white jersey (Expected). North Dakota State: not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Sat., Jan. 2</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/liberty-bowl-2027">Liberty Bowl</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Iowa State vs. LSU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Not posted yet</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Thu., Jan. 14</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/orange-bowl-2027">Orange Bowl (CFP semifinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Quarterfinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/sugar-bowl-2027">Sugar Bowl (CFP semifinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Quarterfinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Fri., Jan. 15</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/sugar-bowl-2027">Sugar Bowl (CFP semifinal)</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">No. 2 Utah vs. Cotton Bowl winner (Notre Dame or Iowa)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Utah: not announced</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; white-space: nowrap;">Mon., Jan. 25</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top; font-weight: 800;"><a href="/bowl-games/cfp-national-championship-2027">CFP National Championship</a></td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">Semifinal winners</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">7:30 p.m., ABC and ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; vertical-align: top;">To come</td></tr>
 </tbody></table></div>
 
@@ -958,6 +958,8 @@ Game page: [Peach Bowl](/bowl-games/peach-bowl-2027).
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Wake Forest's Rose Bowl patch on the black jersey, December 26, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
+The end zones are black for Wake Forest and burnt orange for Texas, with a strip of green grass around the paint: [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
+
 Game page: [Rose Bowl](/bowl-games/rose-bowl-2027).
 
 ### Citrus Bowl: Oklahoma Vs. Wisconsin Uniforms
@@ -984,9 +986,14 @@ Game page: [First Responder Bowl](/bowl-games/first-responder-bowl-2027).
 
 *Snoop Dogg Arizona Bowl. Saturday, January 2, 4:30 p.m. ET on The CW, Casino Del Sol Stadium, Tucson, Ariz.*
 
-**Ohio: white jersey (Expected).** Not posted yet. Ohio is the visiting team in ESPN's listing.
+**Ohio: white helmet with a desert scene inside the OHIO letters (posted December 30), white jersey (Expected).** On Wednesday, December 30, Ohio shared photos of the helmet, captioned "Spot the Bobcat": a **white helmet** with a white facemask, a dark green stripe and **OHIO** on both sides, with cactus, cliffs and desert plants drawn in dark green inside the letters. The jersey and pants have not been shown. Ohio is the visiting team in ESPN's listing, so a white jersey is expected. A closer look, and where the Bobcat is hiding: [what is on Ohio's Arizona Bowl helmet](/stories/what-is-on-ohios-arizona-bowl-helmet).
 
 **North Dakota State: not posted yet.** North Dakota State is the home team in ESPN's listing, so it gets first choice of jersey color.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OhioFootball/status/2138397752946287094"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Ohio's Arizona Bowl helmet, December 30, via <a href="https://x.com/OhioFootball" target="_blank" rel="noopener">@OhioFootball</a>, sharing photos posted by @UNISWAG</p>
 
 Game page: [Arizona Bowl](/bowl-games/arizona-bowl-2027).
 
@@ -1014,7 +1021,9 @@ Game page: [Orange Bowl](/bowl-games/orange-bowl-2027).
 
 *Allstate Sugar Bowl, College Football Playoff semifinal. Friday, January 15, 7:30 p.m. ET on ABC and ESPN, Caesars Superdome, New Orleans.*
 
-The teams come from the quarterfinal winners. We add both looks as soon as the matchup is set and the schools post.
+**Utah: not announced.** No. 2 Utah beat Miami 35-18 in the Fiesta Bowl and is the home team in ESPN's listing. It is 6-0 in red jerseys, 5-0 in white and 3-0 in black this season. Every option and its record: [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl). [Utah 2026 uniform schedule](/stories/utah-uniform-schedule-2026).
+
+**Opponent: the Cotton Bowl winner, No. 3 Notre Dame or No. 11 Iowa.** They play Friday, January 1, at noon ET on TNT. We add both looks as soon as the matchup is set and the schools post.
 
 Game page: [Sugar Bowl](/bowl-games/sugar-bowl-2027).
 

@@ -199,6 +199,6 @@ Yes, a small one. It is on a sticker on the visor, above the facemask, under the
 
 **When is the Rose Bowl?**
 
-Friday, January 1, 2027, at 8 p.m. ET on ESPN. No. 4 Wake Forest plays No. 5 Texas in a College Football Playoff quarterfinal. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+Friday, January 1, 2027, at 8 p.m. ET on ESPN. No. 4 Wake Forest plays No. 5 Texas in a College Football Playoff quarterfinal. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27). For a detail on the field instead of the helmets, see [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
 
 *Sources: posts on X from Wake Forest, Texas, Utah, Ohio State, TCU and the Rose Bowl Game; ESPN's Rose Bowl uniform history, Wake Forest helmet story and scores; TCU Athletics; Purdue University; the University of Wisconsin-Madison; the Badger Herald; Helmet History; Yardbarker. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by any school, the Rose Bowl Game or the College Football Playoff.*

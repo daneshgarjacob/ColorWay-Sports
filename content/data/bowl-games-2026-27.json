@@ -949,7 +949,11 @@
       "stadium": "Caesars Superdome",
       "city": "New Orleans",
       "away": null,
-      "home": null
+      "home": {
+        "id": "utah-utes",
+        "name": "Utah",
+        "seed": 2
+      }
     },
     {
       "slug": "cfp-national-championship-2027",
@@ -975,7 +979,10 @@
       "city": "Tucson, Ariz.",
       "away": {
         "id": "ohio-bobcats",
-        "name": "Ohio"
+        "name": "Ohio",
+        "look": "White helmet with a desert scene inside the OHIO letters",
+        "status": "Confirmed",
+        "note": "Helmet only, posted by Ohio on X on December 30. The jersey and pants have not been shown. Ohio is the visiting team in ESPN's listing, so a white jersey is expected."
       },
       "home": {
         "id": "north-dakota-state-bison",

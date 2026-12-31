@@ -153,6 +153,8 @@ Why those looks:
 
 Under the CFP's new rule, the Peach Bowl winner (Georgia's side) meets the Rose Bowl winner (Wake Forest's side), and the Fiesta Bowl winner (Utah's side) meets the Cotton Bowl winner (Notre Dame's side) ([CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path)). As the No. 1 seed, Georgia also picks which of the two semifinal sites its side plays at. We add the semifinal pairings to this table once the CFP posts Georgia's choice. Per the CFP, the Orange Bowl winner gets 11 days before the title game and the Sugar Bowl winner gets 10.
 
+Utah won the Fiesta Bowl and plays the Cotton Bowl winner in the Sugar Bowl, and its options are in [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
+
 ## National Championship: Monday, January 25, 2027
 
 **Allegiant Stadium, Las Vegas, 7:30 p.m. Eastern on ABC and ESPN** ([ESPN](https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games)). It is a dome with a grass field ([CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path)). The next two are in New Orleans on January 24, 2028 and Tampa Bay on January 22, 2029, per the [CFP's schedule](https://collegefootballplayoff.com/news/2026/2/3/2627-2728-bowls.aspx).
