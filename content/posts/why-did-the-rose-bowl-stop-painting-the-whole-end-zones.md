@@ -40,6 +40,8 @@ Both end zones are painted, just not all the way to the edges.
 
 The border outside the lines is painted too. It is black around the Wake Forest end and burnt orange around the Texas end.
 
+You will see all of it under the lights this time. Here is [why the Rose Bowl is at night this year](/stories/why-is-the-rose-bowl-at-night-this-year).
+
 ## When Did It Change?
 
 We checked game footage and photos from several Rose Bowls.

@@ -225,7 +225,8 @@ export function buildNflWeekSlate(now: Date): NflWeekSlate | null {
   // games that only have the week window. Within a day, the tracker's kickoff
   // order, then alphabetical by home club.
   const ts = (s: string) => {
-    const t = Date.parse(`${s} 2026`);
+    // The season runs September to early January: a January date is next year.
+    const t = Date.parse(`${s} ${/\b(January|February)\b/.test(s) ? 2027 : 2026}`);
     return Number.isNaN(t) ? Infinity : t;
   };
   games.sort(

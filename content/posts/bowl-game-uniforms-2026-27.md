@@ -958,7 +958,7 @@ Game page: [Peach Bowl](/bowl-games/peach-bowl-2027).
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Wake Forest's Rose Bowl patch on the black jersey, December 26, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
-The end zones are black for Wake Forest and burnt orange for Texas, with a strip of green grass around the paint: [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
+The end zones are black for Wake Forest and burnt orange for Texas, with a strip of green grass around the paint: [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones). Kickoff is after sunset in Pasadena, the first Rose Bowl at night since 2006: [why the Rose Bowl is at night this year](/stories/why-is-the-rose-bowl-at-night-this-year).
 
 Game page: [Rose Bowl](/bowl-games/rose-bowl-2027).
 
