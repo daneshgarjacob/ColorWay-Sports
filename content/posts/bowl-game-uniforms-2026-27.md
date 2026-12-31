@@ -856,6 +856,8 @@ Game page: [Las Vegas Bowl](/bowl-games/las-vegas-bowl-2026).
 
 **Missouri: black jersey (Expected).** Not posted yet. Missouri is the home team in ESPN's listing, and it wore black in six of its seven home games this season, every one but the opener against Arkansas-Pine Bluff, when it wore white. [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026).
 
+Full story: [what Baylor is wearing in the Texas Bowl](/stories/what-is-baylor-wearing-in-the-texas-bowl).
+
 Game page: [Texas Bowl](/bowl-games/texas-bowl-2026).
 
 ## January 1 And January 2
