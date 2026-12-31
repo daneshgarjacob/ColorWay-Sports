@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 UCLA wears its blue jersey at the Rose Bowl and white on the road, both under a metallic gold helmet and almost always with gold pants. That is the short answer. This is the full UCLA 2026 uniform schedule: the blue home set, the white road set, the 1954 throwback the Bruins have pulled out once a season for three years running, and a week-by-week outlook for all twelve games of Bob Chesney's first season. Two games are in the books and both uniforms are confirmed from the broadcast. We update this page as each combination is confirmed.
 
-**Update, December 31:** UCLA posted photos from Sun Bowl Stadium on Thursday morning, captioned "Golden start to the Sun Bowl," that show the **gold helmet** with the blue UCLA script and a gold facemask. The jersey and pants are not in the photos. SMU showed a white helmet with the red Mustang. Kickoff is 2 p.m. ET on CBS.
+**Update, December 31:** UCLA posted photos from Sun Bowl Stadium on Thursday morning, captioned "Golden start to the Sun Bowl," that show the **gold helmet** with the blue UCLA script and a gold facemask. ★ Later it posted ["Home threads"](https://x.com/UCLAFootball/status/2138673961114239158), locker room photos of the gold helmets and the **blue jerseys** with the Sun Bowl patch. Gold pants are expected. SMU showed a white helmet with the red Mustang. Kickoff is 2 p.m. ET on CBS.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UCLAFootball/status/2138662611751444667"></a></blockquote>

@@ -2640,11 +2640,11 @@
     "date": "2026-12-30",
     "matchup": "vs. Toronto Maple Leafs, 10:00 p.m. ET, Crypto.com Arena",
     "status": "Confirmed",
-    "note": "The Kings posted it on game day: \"It's Hometown Remix Wednesday!\" It is the third of the seven Wednesday home dates the team listed for the purple sweater."
+    "note": "Worn as the team posted, confirmed from the game footage: the purple Hometown Remix sweater with the gold and black stripes at home. The Maple Leafs wore their white road sweater. Final: Kings 3, Maple Leafs 2."
    },
-   "why": "Purple and gold are back in Los Angeles for a night, and the Kings have not lost in it. Purple should be in their everyday uniforms. We gave it an A-.",
+   "why": "Purple and gold came back to Los Angeles for a night, and the Kings still have not lost in it. Purple should be in their everyday uniforms. We gave it an A-.",
    "whyPlaceholder": true,
-   "story": "The Kings are wearing their purple Hometown Remix sweater at home against the Maple Leafs tonight, and the team posted it this morning. It is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season, and it is the third of seven nights on the schedule for it, all Wednesday home games. Los Angeles is 2-0 in it so far: 7-2 over the Sharks in the debut on November 4 and 6-3 over the Sharks on December 9. The next date is January 6 against the Capitals. We ranked it sixth of all 32 Remix jerseys and graded it an A-.",
+   "story": "The Kings wore their purple Hometown Remix sweater at home on Wednesday night and came back from two goals down to beat the Maple Leafs 3-2. Alex Laferriere scored twice and Joel Armia got the winner in the third period. The sweater is purple and gold with black stripes and a Hollywood-style crest, made for the club's 60th season, and this was the third of seven nights on the schedule for it, all Wednesday home games. Los Angeles is now 3-0 in it: 7-2 over the Sharks in the debut on November 4, 6-3 over the Sharks on December 9 and 3-2 over the Maple Leafs. The next date is January 6 against the Capitals. We ranked it sixth of all 32 Remix jerseys and graded it an A-.",
    "scheduleSlug": "los-angeles-kings-uniform-schedule-2026-27",
    "scheduleLabel": "Kings 2026-27 uniform schedule",
    "related": [
@@ -2657,8 +2657,52 @@
      "label": "NHL uniform tracker: what every team wore"
     }
    ],
-   "_editorNote": "Added Wed 12/30 afternoon. Grade A- is a GUESS of Jake's grade (no letter existed; ranked No. 6 of 32); he can regrade. Image is the player photo cropped from the Kings' Dec. 30 game day graphic, viewed on X. Needs tonight's final and a game-photo check, then past tense.",
+   "_editorNote": "Added Wed 12/30 afternoon. Grade A- is a GUESS of Jake's grade (no letter existed; ranked No. 6 of 32); he can regrade. Image is the player photo cropped from the Kings' Dec. 30 game day graphic, viewed on X. 12/31 morning: final (Kings 3, Maple Leafs 2, regulation) from NHL.com and the purple sweater confirmed from ESPN highlight frames by a helper, moved to past tense.",
    "colorwayGrade": "A-"
+  },
+  "2026-12-31": {
+   "team": "Utah Mammoth",
+   "teamShort": "Mammoth",
+   "league": "NHL",
+   "season": "2026-27",
+   "edition": "Winter Classic (first game in it)",
+   "jerseyName": "Mountain Blue Winter Classic (Mountain Blue With Beige Stripes And An Arched UTAH Over A Brown Walking Mammoth)",
+   "colorwayGrade": "A+",
+   "image": "/images/jersey-of-the-day/mammoth-winter-classic-2026-12-31.jpg",
+   "imageAlt": "The Mammoth captain, No. 9, in the Mountain Blue Winter Classic sweater with beige sleeve stripes, an arched UTAH over a brown walking mammoth, a Mountain Blue helmet and brown gloves, in the photo from the team's game day post for the Winter Classic",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "Utah Mammoth",
+    "url": "https://x.com/utahmammoth/status/2138660774176543080",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/utahmammoth/status/2138660774176543080",
+    "label": "\"A Mountain Matchup awaits\" The Mammoth's game day post, December 31"
+   },
+   "worn": {
+    "date": "2026-12-31",
+    "matchup": "vs. Colorado Avalanche, 6:00 p.m. ET, Winter Classic, Rice-Eccles Stadium",
+    "status": "Confirmed",
+    "note": "The Mammoth posted it on game day for the Winter Classic. The Avalanche are scheduled to wear their cream Winter Classic sweater with burgundy helmets."
+   },
+   "why": "Light blue and brown, outdoors, in Utah on New Year's Eve. It looks like winter, and the stripes come from the state's first ice rink. We gave it an A+.",
+   "whyPlaceholder": true,
+   "story": "The Mammoth are wearing their Winter Classic sweater tonight against the Avalanche at Rice-Eccles Stadium in Salt Lake City, the first NHL outdoor game in Utah and the team's first outdoor game ever. It is Mountain Blue with beige stripes and an arched UTAH over a brown walking mammoth, worn with brown pants and gloves and a Mountain Blue helmet. The stripes and lettering come from Hygeia Iceland, Utah's first ice rink, in the Sugar House neighborhood of Salt Lake City. The team revealed it on November 18, and this is its first game. Colorado is scheduled to wear cream with a burgundy C. We graded the Utah sweater an A+ and Colorado's a C+.",
+   "scheduleSlug": "utah-mammoth-uniform-schedule-2026-27",
+   "scheduleLabel": "Mammoth 2026-27 uniform schedule",
+   "related": [
+    {
+     "slug": "utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027",
+     "label": "Mammoth and Avalanche Winter Classic jerseys: every detail and our grades"
+    },
+    {
+     "slug": "every-nhl-winter-classic-jersey-ranked",
+     "label": "Every NHL Winter Classic jersey, ranked"
+    }
+   ],
+   "shopQuery": "Utah Mammoth Winter Classic jersey",
+   "_editorNote": "Added Thu 12/31 midday; NOT yet seen by Jake. Grade A+ is the existing grade in utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027, not a guess. Image is the player photo cropped from the Mammoth's Dec. 31 game day graphic, viewed on X. Why-line is a placeholder. Needs tonight's final and a game-photo check, then past tense."
   }
  }
 }

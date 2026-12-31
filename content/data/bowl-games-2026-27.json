@@ -651,11 +651,15 @@
       "city": "Jacksonville, Fla.",
       "away": {
         "id": "louisville-cardinals",
-        "name": "Louisville"
+        "name": "Louisville",
+        "look": "Red helmet, white jersey, red pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "auburn-tigers",
-        "name": "Auburn"
+        "name": "Auburn",
+        "look": "White helmet, navy jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -702,7 +706,7 @@
         "id": "utah-utes",
         "name": "Utah",
         "seed": 2,
-        "look": "Icy white helmet with the black uniform",
+        "look": "Icy white helmet, black jersey, black pants",
         "status": "Confirmed"
       }
     },
@@ -717,11 +721,15 @@
       "city": "Tampa, Fla.",
       "away": {
         "id": "florida-gators",
-        "name": "Florida"
+        "name": "Florida",
+        "look": "Orange helmet, white jersey, blue pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "nebraska-cornhuskers",
-        "name": "Nebraska"
+        "name": "Nebraska",
+        "look": "White helmet, scarlet jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -754,11 +762,15 @@
       "city": "Las Vegas",
       "away": {
         "id": "usc-trojans",
-        "name": "USC"
+        "name": "USC",
+        "look": "Cardinal helmet, cardinal jersey, gold pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "ole-miss-rebels",
-        "name": "Ole Miss"
+        "name": "Ole Miss",
+        "look": "Powder blue helmet, powder blue jersey, white pants",
+        "status": "Confirmed"
       }
     },
     {
@@ -773,7 +785,9 @@
       "city": "Houston",
       "away": {
         "id": "baylor-bears",
-        "name": "Baylor"
+        "name": "Baylor",
+        "look": "White helmet, white jersey, green pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "missouri-tigers",

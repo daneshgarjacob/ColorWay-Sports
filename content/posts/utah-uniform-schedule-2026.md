@@ -3,7 +3,7 @@ title: "Utah Uniform Schedule 2026: Every Jersey and When the Utes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 excerpt: "Utah Utes uniform schedule 2026: every jersey, helmet and uniform combo week by week, from the all-red opener to Ute Proud, Red Out and the Holy War."
 gradient: "linear-gradient(135deg, #CC0000 0%, #a10000 55%, #000000 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 30, final: Utah 35, Miami 18.** Utah won the Fiesta Bowl, its College Football Playoff quarterfinal, and moves on to the semifinals. It had posted the icy white helmet with the black uniform for the game.
+**Update, December 30, final: Utah 35, Miami 18.** Utah won the Fiesta Bowl, its College Football Playoff quarterfinal, and moves on to the semifinals. It wore an icy white helmet, black jersey and black pants with red stripes, confirmed from ESPN's game highlights. Miami wore a white helmet, white jersey and green pants.
 
 **Update, December 19:** Utah's Fiesta Bowl opponent is **No. 7 Miami**, which beat Texas Tech 35-33 in double overtime in the first round at Hard Rock Stadium in its orange 2001 Tribute throwback. Utah is the designated home team and has posted the icy white helmet with the black uniform, and Miami posted a white helmet, white jersey and green pants on December 26: [why Miami is wearing green pants in the Fiesta Bowl](/stories/why-is-miami-wearing-green-pants-in-the-fiesta-bowl). Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
@@ -99,7 +99,7 @@ Utah treats the helmet as the variable. The jersey is almost always red at home 
 
 **December 4 vs. Texas Tech, Big 12 Championship Game**, AT&T Stadium, Arlington, 8 p.m. Eastern on ABC. Utah is the designated home team in ESPN's listing. Red expected, the all-red set Utah wore for the Arkansas and BYU Red Outs, though Utah closed the regular season in all black. Texas Tech had posted a black helmet, white jersey and black pants. **Worn: red helmet, red jersey, red pants**, all red, confirmed from ESPN's game highlights. Texas Tech wore the black helmet, white jersey and black pants it posted, also confirmed from ESPN's game highlights. **Final: Utah 34, Texas Tech 33.** Both teams' records in every uniform: [Utah vs. Texas Tech uniforms for the Big 12 Championship](/stories/utah-vs-texas-tech-big-12-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
-**December 30, Fiesta Bowl, College Football Playoff quarterfinal**, State Farm Stadium, Glendale, Ariz., 7:30 p.m. Eastern on TNT, against No. 7 Miami, which beat Texas Tech 35-33 in double overtime in the first round. Utah is the No. 2 seed with a first-round bye, and the designated home team. ★ Confirmed by Utah on December 18: **the icy white helmet with the black uniform** ("Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl"), not the all red it wore to win the Big 12 title. Utah is 2-0 in the icy white helmet and 2-0 in black this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**December 30, Fiesta Bowl, College Football Playoff quarterfinal**, State Farm Stadium, Glendale, Ariz., 7:30 p.m. Eastern on TNT, against No. 7 Miami, which beat Texas Tech 35-33 in double overtime in the first round. Utah is the No. 2 seed with a first-round bye, and the designated home team. ★ Confirmed by Utah on December 18: **the icy white helmet with the black uniform** ("Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl"), not the all red it wore to win the Big 12 title. Utah went in 2-0 in the icy white helmet and 2-0 in black this season. **Worn: icy white helmet, black jersey, black pants**, confirmed from ESPN's game highlights. Miami wore a white helmet, white jersey and green pants. **Final: Utah 35, Miami 18.** Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 
@@ -109,7 +109,7 @@ Five games, three looks: Utah went all red three times, including the road trip 
 
 **What jersey is Utah wearing this week?**
 
-Utah wore all black against West Virginia on Friday, November 27, a black helmet, black jersey and black pants, confirmed from ESPN's game highlights, and won 52-28 to finish the regular season 12-0. Then in the Big 12 Championship Game against Texas Tech on Friday, December 4, at AT&T Stadium in Arlington, Utah wore all red, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and won 34-33. Texas Tech wore a black helmet, white jersey and black pants. The week before West Virginia, Utah wore a black helmet, white jersey and black pants in a 38-17 win at TCU.
+Utah wore an icy white helmet, black jersey and black pants against Miami in the Fiesta Bowl on Wednesday, December 30, confirmed from ESPN's game highlights, and won 35-18 to reach the College Football Playoff semifinals. Before the playoff, Utah wore all black against West Virginia on Friday, November 27, a black helmet, black jersey and black pants, confirmed from ESPN's game highlights, and won 52-28 to finish the regular season 12-0. Then in the Big 12 Championship Game against Texas Tech on Friday, December 4, at AT&T Stadium in Arlington, Utah wore all red, a red helmet, red jersey and red pants, confirmed from ESPN's game highlights, and won 34-33. Texas Tech wore a black helmet, white jersey and black pants. The week before West Virginia, Utah wore a black helmet, white jersey and black pants in a 38-17 win at TCU.
 
 **What are Utah's football uniforms for 2026?**
 
