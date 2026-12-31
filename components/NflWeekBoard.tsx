@@ -42,6 +42,27 @@ function Figure({ side, facing }: { side: SlateSide; facing: "left" | "right" })
   // A look carries a helmet colour whenever the whole uniform is known or expected.
   const full = look.state !== "tba" && !!look.helmet;
   const colors = full ? look : look.state === "jersey" ? { jersey: look.jersey } : {};
+  // The real jersey photo, the same one the tracker and the week guides show.
+  if (look.img) {
+    return (
+      <Link
+        prefetch={false}
+        href={`/stories/${team.scheduleSlug}`}
+        className="block min-w-0 flex-1"
+        tabIndex={-1}
+        aria-hidden
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={look.img}
+          alt={`${team.name} ${side.uniform} jersey`}
+          loading="lazy"
+          decoding="async"
+          className="mx-auto block aspect-square w-full max-w-[190px] rounded-xl border border-[#E3E6EC] bg-white object-contain"
+        />
+      </Link>
+    );
+  }
   return (
     <Link prefetch={false} href={`/stories/${team.scheduleSlug}`} className="block" tabIndex={-1} aria-hidden>
       <UniformFigure
@@ -59,7 +80,7 @@ function Figure({ side, facing }: { side: SlateSide; facing: "left" | "right" })
 function Caption({ side, align }: { side: SlateSide; align: "left" | "right" }) {
   const { team, look, uniform } = side;
   const known = look.state !== "tba" && look.state !== "expected";
-  const full = look.state !== "tba" && !!look.helmet;
+  const full = look.state === "confirmed" || look.state === "worn";
   const combo = look.combo?.split(" · ");
   return (
     <div className={`min-w-0 flex-1 ${align === "right" ? "text-right" : "text-left"}`}>
@@ -102,7 +123,7 @@ function GameCard({ g }: { g: SlateGame }) {
   ].filter(Boolean);
   return (
     <li className="flex flex-col overflow-hidden rounded-xl border border-[#E3E6EC] bg-white">
-      <div className="flex items-center justify-center gap-1 bg-[#F6F8FB] px-2 pb-3 pt-4 sm:gap-4">
+      <div className="flex items-center justify-center gap-2 bg-[#F6F8FB] px-3 pb-3 pt-4 sm:gap-4">
         {g.away ? (
           <Figure side={g.away} facing="right" />
         ) : (
@@ -142,10 +163,10 @@ export default function NflWeekBoard({ slate, answers }: { slate: NflWeekSlate; 
             NFL Week {slate.week} Uniforms: What Every Team Is Wearing
           </h2>
           <p className="mb-5 mt-1 max-w-[720px] text-[13px] leading-relaxed text-black/60">
-            Away team on the left, home team on the right. Every uniform is drawn in its real colours, helmet to
-            socks. <strong>Confirmed</strong> means the club has made the look official. <strong>Expected</strong>{" "}
-            means it is the uniform on the team&rsquo;s schedule, drawn the way the club last wore it this season,
-            and we update it the moment the team posts. Tap a team for its full season.
+            Away team on the left, home team on the right, each with the jersey it wears this week.{" "}
+            <strong>Confirmed</strong> means the club has made it official. <strong>Expected</strong> means it is the
+            jersey on the team&rsquo;s schedule, and we update it the moment the team posts. Tap a team for its full
+            season.
           </p>
 
           <ol className="grid grid-cols-1 gap-4 md:grid-cols-2">

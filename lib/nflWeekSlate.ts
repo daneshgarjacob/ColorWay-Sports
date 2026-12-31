@@ -51,6 +51,8 @@ export type SideLook = {
   socks?: string;
   /** "Black · White · Gold", only for fully known looks. */
   combo?: string;
+  /** Photo of the jersey (public path), from the tracker card it was worn on. */
+  img?: string;
 };
 
 // Grid labels mix the jersey with game context ("White · TNF", "Royal ·
@@ -102,6 +104,7 @@ function lastWorn(team: NflTeamEntry, game: NflGame): SideLook | null {
       pants,
       socks: s.socks,
       combo: s.words.length === 3 ? s.words.join(" · ") : undefined,
+      img: s.img,
     };
   }
   return null;
@@ -110,25 +113,40 @@ function lastWorn(team: NflTeamEntry, game: NflGame): SideLook | null {
 // Uniforms making their only (or first) appearance of the season have no
 // earlier tracker card to copy. Colours here are from the club's own reveal,
 // as described in that week's uniform guide.
-const FIRST_WEAR: Record<string, { hex: string; word: string }> = {
+const FIRST_WEAR: Record<string, { hex: string; word: string; img: string }> = {
   // Dolphins Rivalries: dark matte helmet, very dark blue jersey and pants.
-  "Dolphins|dark water": { hex: "#0B1B2B", word: "Dark Blue" },
+  "Dolphins|dark water": {
+    hex: "#0B1B2B",
+    word: "Dark Blue",
+    img: "/images/posts/nfl-tracker-jerseys/dolphins-navy-rivalries.jpg",
+  },
 };
 
 function firstWear(team: NflTeamEntry, game: NflGame): SideLook | null {
   const f = FIRST_WEAR[`${team.nickname}|${jerseyBase(team, game)}`];
   if (!f) return null;
-  return { state: "expected", helmet: f.hex, jersey: f.hex, pants: f.hex, combo: [f.word, f.word, f.word].join(" · ") };
+  return { state: "expected", helmet: f.hex, jersey: f.hex, pants: f.hex, combo: [f.word, f.word, f.word].join(" · "), img: f.img };
 }
 
+// Jersey photos for looks whose tracker card carries none.
+const JERSEY_PHOTO: Record<string, string> = {
+  "49ers|red 1994 throwback": "/images/posts/nfl-tracker-jerseys/49ers-red-1994-throwback.jpg",
+};
+
 function lookFor(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SideLook {
+  const look = baseLook(team, game, card, i);
+  return look.img ? look : { ...look, img: JERSEY_PHOTO[`${team.nickname}|${jerseyBase(team, game)}`] };
+}
+
+function baseLook(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SideLook {
   const s = card?.sides[i];
   if (card && s) {
     const [helmet, jersey, pants] = s.hexes;
     const combo = s.words.length === 3 ? s.words.join(" · ") : undefined;
-    if (card.final) return { state: "worn", helmet, jersey, pants, socks: s.socks, combo };
-    if (/^confirmed$/i.test(s.status)) return { state: "confirmed", helmet, jersey, pants, socks: s.socks, combo };
-    if (/jersey confirmed/i.test(s.status) || game.confirmed) return { state: "jersey", jersey };
+    if (card.final) return { state: "worn", helmet, jersey, pants, socks: s.socks, combo, img: s.img };
+    if (/^confirmed$/i.test(s.status))
+      return { state: "confirmed", helmet, jersey, pants, socks: s.socks, combo, img: s.img };
+    if (/jersey confirmed/i.test(s.status) || game.confirmed) return { state: "jersey", jersey, img: s.img };
   }
   const prev = lastWorn(team, game) ?? firstWear(team, game);
   // The club made the jersey official (its schedule page says so) but the
