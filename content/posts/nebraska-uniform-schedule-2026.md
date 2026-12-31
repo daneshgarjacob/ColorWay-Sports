@@ -3,7 +3,7 @@ title: "Nebraska Uniform Schedule 2026: Every Jersey and When the Cornhuskers We
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-31"
 excerpt: "Nebraska uniform schedule 2026: every Huskers jersey by week, the scarlet home uniform, white road set, and the black alternate jersey for the Halloween Blackout against Washington."
 gradient: "linear-gradient(135deg, #E41C38 0%, #a8142a 55%, #111111 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Nebraska wears scarlet at home, white on the road, and the white helmet with the red Block N every week but one. The exception is October 31, when the Huskers put on a brand-new black alternate with a black helmet and a metallic red Huskers script for the second Blackout game, against Washington. This is the full Nebraska 2026 uniform schedule: the redesigned home and road sets that debuted this fall, the black alternate, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+
+**Update, December 31:** ★ Nebraska will wear the **white helmet, scarlet jersey and white pants** against Florida in the **ReliaQuest Bowl** on Thursday, December 31, at noon ET on ESPN, at Raymond James Stadium in Tampa. The team posted two locker room photos captioned "NYE attire": the white helmet on top of the scarlet jersey with white pants folded underneath, and a close-up of the ReliaQuest Bowl patch on the scarlet jersey, next to the Big Ten logo. Florida posted an orange helmet, white jersey and blue pants. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HuskerFootball/status/2138643842324910510"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Nebraska's ReliaQuest Bowl uniform, December 31, via <a href="https://x.com/HuskerFootball" target="_blank" rel="noopener">@HuskerFootball</a></p>
 
 ## The Nebraska 2026 Uniform Sets
 

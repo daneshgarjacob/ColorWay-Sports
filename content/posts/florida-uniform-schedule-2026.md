@@ -3,7 +3,7 @@ title: "Florida Gators Uniform Schedule 2026: What UF Wears This Week"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-31"
 excerpt: "Florida Gators uniform schedule 2026: every helmet, jersey and pant for all twelve games, including a retro helmet and one all-blue. What UF wears this week."
 gradient: "linear-gradient(135deg, #0021A5 0%, #06103a 55%, #FA4616 130%)"
 coverImage: "/images/posts/florida-uniform-schedule-2026/uniform-schedule-cover.jpg"
@@ -16,6 +16,13 @@ resurfaceOnUpdate: true
 
 <img src="/images/posts/florida-uniform-schedule-2026/uniform-schedule-cover.jpg" alt="Florida Gators 2026 uniform schedule cover art showing the retro blue helmet with orange and white striping and the block F logo" style="width: 100%; display: block; border-radius: 12px; margin: 0 0 1em;" />
 <p style="text-align: left; font-size: 0.75em; color: #999; margin: 0 0 2.5em;">Uniform schedule graphics via Florida Gators Football.</p>
+
+**Update, December 31:** ★ Florida will wear the **orange helmet, white jersey and blue pants** against Nebraska in the **ReliaQuest Bowl** on Thursday, December 31, at noon ET on ESPN, at Raymond James Stadium in Tampa. The team posted its "Uniform Combination" graphic on Thursday morning, which also shows blue Air Jordan cleats. It is the combination Florida wore at Missouri on October 3. Nebraska posted a white helmet, scarlet jersey and white pants. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GatorsFB/status/2138636554096513210"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Florida's ReliaQuest Bowl uniform, December 31, via <a href="https://x.com/GatorsFB" target="_blank" rel="noopener">@GatorsFB</a></p>
 
 Florida just did something almost no college football program does: released a **full game-by-game uniform schedule** before the season, helmet, jersey and pants confirmed for all twelve games. Most schools announce combinations in game week. The Gators put the entire year on one graphic.
 

@@ -3,7 +3,7 @@ title: "SMU Uniform Schedule 2026: Every Jersey and When the Mustangs Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-31"
 excerpt: "What SMU wears every game in 2026: the blue home set, the icy whites, the red and black alternates, and the full uniform schedule week by week."
 gradient: "linear-gradient(135deg, #354CA1 0%, #4a63bd 55%, #C8102E 130%)"
 cardStyle: words
@@ -12,6 +12,13 @@ league: "college"
 teams: ["smu-mustangs", "acc"]
 resurfaceOnUpdate: true
 ---
+
+**Update, December 31:** SMU posted sunrise photos from Sun Bowl Stadium on Thursday morning that show a **white helmet** with the red Mustang outlined in blue and a white facemask. The jersey and pants are not in the photos. UCLA showed its gold helmet. Kickoff is 2 p.m. ET on CBS.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/SMUFB/status/2138651901235527982"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">SMU's helmet at the Sun Bowl, December 31, via <a href="https://x.com/SMUFB" target="_blank" rel="noopener">@SMUFB</a></p>
 
 **Update, December 18:** SMU plays **UCLA** in the **Sun Bowl** on Thursday, December 31, at 2 p.m. ET on CBS, at Sun Bowl Stadium in El Paso, Texas. UCLA is the designated home team in ESPN's listing and SMU the visitor. Expected: **white jersey**. SMU wore a white jersey in all five road games this season, all white (white helmet, white jersey, white pants) in its last two, at Notre Dame on November 21 and at Stanford on November 28. UCLA is expected in its gold helmet, blue jersey and gold pants, worn in six of its seven home games. Neither team has posted its bowl uniform. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 

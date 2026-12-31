@@ -3,7 +3,7 @@ title: "USC Uniform Schedule 2026: Every Jersey and When the Trojans Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-27"
-updatedDate: "2026-11-28"
+updatedDate: "2026-12-31"
 excerpt: "What USC wears every game in 2026, starting with the Week 0 opener: the cardinal home set, the white road set, and every date week by week."
 gradient: "linear-gradient(135deg, #990000 0%, #6d0000 55%, #FFC72C 130%)"
 cardStyle: words
@@ -15,7 +15,14 @@ resurfaceOnUpdate: true
 
 USC opened in Week 0, which put the Trojans on the field before almost everybody, and through ten games the Trojans are 7-3. This is the full USC 2026 uniform schedule: the cardinal home set, the white road set, gold pants with both, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, November 28:** USC wore the **cardinal helmet, cardinal jersey and gold pants** at UCLA, as posted, and won the Victory Bell **45-10**. UCLA wore the gold helmet, blue jersey and gold pants. The regular season is complete at 9-3. USC's bowl game is the **Las Vegas Bowl** against **Ole Miss** on Thursday, December 31, 3:45 p.m. ET on ESPN, at Allegiant Stadium in Las Vegas. USC is the visiting team in ESPN's listing: **white jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ USC posted a photo on Wednesday night of three players in the **cardinal helmet, cardinal jersey and gold pants** in Las Vegas, with the Las Vegas Bowl patch on the chest above the Nike logo, across from the Big Ten logo. USC plays Ole Miss in the **Las Vegas Bowl** on Thursday, December 31, at 3:45 p.m. ET on ESPN, at Allegiant Stadium. We had expected white, because USC is the visiting team in ESPN's listing. Ole Miss posted its powder blue helmet, powder blue jersey and white pants, so both teams have shown a colored jersey. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/uscfb/status/2138492845720006869"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">USC's Las Vegas Bowl uniform, December 30, via <a href="https://x.com/uscfb" target="_blank" rel="noopener">@uscfb</a></p>
+
+**Update, November 28:** USC wore the **cardinal helmet, cardinal jersey and gold pants** at UCLA, as posted, and won the Victory Bell **45-10**. UCLA wore the gold helmet, blue jersey and gold pants. The regular season is complete at 9-3. USC's bowl game is the **Las Vegas Bowl** against **Ole Miss** on Thursday, December 31, 3:45 p.m. ET on ESPN, at Allegiant Stadium in Las Vegas. USC is the visiting team in ESPN's listing; it has since posted a cardinal jersey (see the December 31 update above). Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 **Update, November 21:** USC wore a **cardinal helmet, cardinal jersey and gold pants** against Maryland at the Coliseum, confirmed from the game broadcast, and won **35-21**. Maryland wore its all-white Script Shift set. **Update, November 28:** USC is in the **cardinal helmet, cardinal jersey and gold pants** at UCLA, confirmed from the team's pregame posts.
 
