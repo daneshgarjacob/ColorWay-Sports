@@ -2,7 +2,7 @@
 title: "Saints Uniform Schedule 2026: What The Saints Wear This Week"
 category: NFL
 date: "2026-08-16"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-31"
 excerpt: "The Saints uniform this week and every 2026 game: the gold jersey once under the black helmet, white at home twice and the white helmet three times."
 gradient: "linear-gradient(135deg, #101820 0%, #2e2a1f 55%, #D3BC8D 130%)"
 coverImage: "/images/posts/saints-uniform-schedule-2026/cover.jpg"
@@ -15,6 +15,13 @@ teams: ["new-orleans-saints"]
 ---
 
 The Saints published their full 2026 uniform schedule on September 7, and the plan is built on helmets rather than jerseys. The **gold jersey comes out once**, against Cleveland under the black helmet, **white gets two home dates**, black travels to Baltimore, and all three helmets are on the calendar: the gold shell as the base, the white shell three times, the black shell twice. The one thing the team left open is pants, which the captains pick the week of each game. Here is the full New Orleans Saints 2026 uniform schedule, week by week, every game confirmed by the club.
+
+**Update, December 31: what the Saints are wearing in Week 17.** New Orleans plays the **Atlanta Falcons on the road on Sunday, January 3, at 1:00 p.m. ET on FOX** in the **gold helmet, white jersey and black pants**, confirmed: the team posted its Week 17 uniform graphic. The Saints are 1-4 in the regular white jersey this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Saints/status/2138726891070926937"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">New Orleans' Week 17 uniform: gold helmet, white jersey, black pants, via @Saints</p>
 
 **Final, December 27: what the Saints wore in Week 16.** New Orleans beat the **Arizona Cardinals 41-16** at home in **the white alternate: the white helmet, white jersey with gold numbers and white pants**, as ESPN's game highlights show. The Cardinals wore the white helmet, Cardinal Red jersey and red pants. Spencer Rattler passed for 293 yards and three touchdowns, according to ESPN's game recap. The Saints are 5-10, and 2-1 in the white alternate this season. Next up is Week 17 at the Atlanta Falcons on Sunday, January 3, at 1:00 p.m. ET on FOX, in white on the team's schedule. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -79,7 +86,7 @@ Nine home games including Paris, eight on the road, and a Week 8 bye.
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Buccaneers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White · Gold Pants</div></div>
   <div style="background: #ffffff; color: #101820; border: 2px solid #D3BC8D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cardinals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White Alt · White Helmet (Worn)</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Falcons</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White · Black Pants</div></div>
   <div style="background: #101820; color: #ffffff; border: 2px solid #D3BC8D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Buccaneers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black</div></div>
 </div>
 

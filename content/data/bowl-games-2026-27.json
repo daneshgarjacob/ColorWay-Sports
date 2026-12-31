@@ -795,7 +795,9 @@
       },
       "home": {
         "id": "missouri-tigers",
-        "name": "Missouri"
+        "name": "Missouri",
+        "look": "Black helmet, gold jersey, black pants",
+        "status": "Confirmed"
       }
     },
     {

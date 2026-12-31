@@ -3,7 +3,7 @@ topViewsRank: 12
 title: "Rams Uniform & Jersey Schedule 2026: What They Wear This Week"
 category: NFL
 date: "2026-07-24"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-31"
 excerpt: "The Rams uniform this week and every 2026 game: royal five times, white eight, plus Classic Sol, Fearsome White and Midnight Mode, worn in a 20-13 loss at Seattle on Christmas Day."
 gradient: "linear-gradient(135deg, #003594 0%, #0a1a3a 55%, #FFD100 130%)"
 coverImage: "/images/posts/rams-leaked-alternate-jerseys-2026/rams-five-uniforms-lineup.jpg"
@@ -17,6 +17,13 @@ homepageFeature: true
 ---
 
 The Los Angeles Rams carry five uniforms for 2026, and as of September 1 every one of the 17 games has a jersey. The alternate dates were set in August: the gold **Classic Sol** twice, both in prime time, the royal-and-white **Fearsome White** once on the holiday slate, and the black **Midnight Mode** Rivalries jersey on Christmas Day at Seattle. The September 1 release filled in the other 13: primary royal five times, primary white eight times, and the white count includes one home game, Week 15 against Dallas, where the Rams are wearing white on purpose to make the Cowboys wear navy. Here is the full Rams 2026 uniform schedule, week by week, as the team announced it.
+
+**Update, December 31: what the Rams are wearing in Week 17.** Los Angeles plays the **Tampa Bay Buccaneers on Sunday, January 3, at 1:00 p.m. ET on FOX** in the **white jersey, royal pants and royal socks**, confirmed: the team posted its "Threads" graphic for the game. The player in the graphic wears the royal helmet with the yellow horn. The Rams are 5-2 in the white road jersey this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/RamsNFL/status/2138742001755435187"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Los Angeles' Week 17 uniform: white jersey, royal pants, royal socks, via @RamsNFL</p>
 
 **Final, December 25: what the Rams wore in Week 16.** Los Angeles lost **20-13 to the Seattle Seahawks** on Christmas night in **Midnight Mode, the near-black helmet, black jersey and black pants**, as the team announced and as the Seahawks' own game photos show. Seattle wore its Rivalries uniform too, the green chrome helmet, light grey jersey and light grey pants. The Rams are 8-7, 0-1 in Midnight Mode this season and 1-1 in it since it came out in 2025. Next up is Week 17 at the Tampa Bay Buccaneers, in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -107,7 +114,7 @@ Here is the whole season at a glance, every game as the team announced it, so ev
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at 49ers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cowboys</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div></div>
   <div style="background: #111111; color: #FFD100; border: 2px solid #FFD100; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">at Seahawks</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Midnight Mode</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Buccaneers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Buccaneers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Royal Pants</div></div>
   <div style="background: #003594; color: #FFD100; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Seahawks</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Royal</div></div>
 </div>
 

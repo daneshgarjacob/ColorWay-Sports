@@ -3,7 +3,7 @@ topViewsRank: 9
 title: "Seahawks Uniform Schedule 2026: What They're Wearing This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-31"
 excerpt: "The Seahawks uniform this week and every 2026 game: three royal blue throwback games, the Rivalries uniform in a 20-13 win over the Rams on Christmas Day, and the navy and white sets."
 gradient: "linear-gradient(135deg, #0b3a6b 0%, #002244 55%, #000d1c 130%)"
 coverImage: "/images/posts/seahawks-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ teams: ["seattle-seahawks"]
 ---
 
 The royal blue throwback is the best thing the Seahawks own, and they should wear it more. The other date to know was Christmas Day: the grey Rivalries jersey with the green chrome helmet, in a 20-13 win over the Rams, who went all black. Every Seahawks game is below, with what they wore and what's next. Why the helmet is green, and what 12 As One on the back means, is in [why are the Seahawks wearing green helmets](/stories/why-are-the-seahawks-wearing-green-helmets-rivalries-christmas).
+
+**Update, December 31: what the Seahawks are wearing in Week 17.** Seattle plays the **Carolina Panthers in Charlotte on Sunday, January 3, at 1:00 p.m. ET on CBS** in the **white jersey and grey pants**, confirmed: the team posted its "Uniform Combo" graphic, captioned "Our Week 17 threads," with the words "white x grey." The graphic does not name the helmet, and linebacker Derick Hall wears the navy helmet in its photo. The Seahawks are 2-2 in the white jersey this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2138772195631321368"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Seattle's Week 17 uniform combination: white jersey, grey pants, via @Seahawks</p>
 
 **Final, December 25: what the Seahawks wore in Week 16.** Seattle beat the **Los Angeles Rams 20-13** at home on Christmas night in **the Rivalries uniform, the green chrome helmet, light grey jersey and light grey pants**, as the team announced and as the Seahawks' own game photos show. The Rams wore Midnight Mode, the near-black helmet, black jersey and black pants. The Seahawks are 10-5, 1-0 in the Rivalries uniform this season and 2-0 in it since it came out in 2025. Next up is Week 17 at the Carolina Panthers on Sunday, January 3, at 1:00 p.m. ET, projected in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -71,7 +78,7 @@ Here is the whole season at a glance. The confirmed games are marked with a star
   <div style="background: #002244; color: #69BE28; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Giants</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Navy · Navy Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Navy Pants</div></div>
   <div style="background: #1d1d1d; color: #69BE28; border: 2px solid #69BE28; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Rams</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Rivalries</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Panthers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Grey Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Rams</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 

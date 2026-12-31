@@ -17,6 +17,13 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Missouri is wearing this week? This is the full Mizzou 2026 uniform schedule, game by game, and it comes with the date every Tigers fan is asking about: **the Memorial Stadium 100th anniversary throwback uniform debuted Saturday, September 19, against Troy at Faurot Field**.
 
+**Update, December 31, evening:** Missouri showed the full **Texas Bowl** uniform, ★ confirmed: the **black helmet** with the gold block M, a **gold jersey** with "MIZZOU" and the numbers in black outlined in white, and **black pants**. The Kinder's Texas Bowl patch is on the upper chest of the jersey, above the Nike logo. The gloves are white with a black paw print and a gold M.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MizzouFootball/status/2138749839584509969"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Missouri's Texas Bowl uniform, December 31, via <a href="https://x.com/MizzouFootball" target="_blank" rel="noopener">@MizzouFootball</a></p>
+
 **Update, December 31:** Missouri posted its helmet for the **Texas Bowl** against Baylor tonight, captioned "Block M for the Texas Bowl": the **black helmet** with the gold block M outlined in white, a gold center stripe with a white stripe on each side and a black facemask. The Kinder's Texas Bowl decal is on the back of the helmet, next to the center stripe, and a black heart with the letters "DJ" sits on the stripe. The jersey and pants are not in the photos. Kickoff is 7:30 p.m. ET on ESPN at NRG Stadium in Houston. Baylor posted a white helmet, white jersey and green pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">

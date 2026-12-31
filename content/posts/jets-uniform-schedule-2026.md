@@ -3,7 +3,7 @@ topViewsRank: 10
 title: "Jets Uniform Schedule 2026: What The Jets Wear This Week"
 category: NFL
 date: "2026-08-10"
-updatedDate: "2026-12-27"
+updatedDate: "2026-12-31"
 excerpt: "The Jets uniform this week and every 2026 game: the all-white White Out, the Classic throwback and the Gotham City Rivalries jersey."
 gradient: "linear-gradient(135deg, #125740 0%, #0a3327 60%, #1f7a55 130%)"
 coverImage: "/images/posts/jets-uniform-schedule-2026/cover.jpg"
@@ -16,6 +16,13 @@ teams: ["new-york-jets"]
 ---
 
 The Jets have confirmed three uniform games for 2026, and the first one is the most interesting thing they have done with their look in years. A brand-new all-white helmet came out of the box in Week 2 for a full White Out against Green Bay. The Classic uniform got an October date against Miami. And the Gotham City Football Rivalries jersey returns to close the home schedule against New England. Here is the full New York Jets 2026 uniform schedule: the confirmed jersey dates first, then a week-by-week outlook for the green home set and the white road set.
+
+**Update, December 31: what the Jets are wearing in Week 17.** New York hosts the **Minnesota Vikings on Sunday, January 3, at 1:00 p.m. ET on CBS** in the **green helmet, green jersey and green pants**, confirmed: the team posted its "Game Threads" graphic, captioned "green on green Sunday." The socks in the graphic are white. The Jets are 3-2 in the green jersey this season.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/nyjets/status/2138742066951631167"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">New York's Week 17 uniform: green helmet, green jersey, green pants, via @nyjets</p>
 
 **Final, December 27: what the Jets wore in Week 16.** New York beat the **New England Patriots 34-0** at home in **the Gotham City Rivalries uniform: the black helmet with the slanted JETS wordmark, dark green jersey and dark green pants**, as ESPN's game highlights show. The Patriots wore the silver helmet, white jersey and silver pants. Cade Klubnik threw two touchdown passes after Geno Smith hurt his knee, and it was the Jets' first shutout of New England since 1993, according to ESPN's game recap. The Jets are 6-9, 1-0 in Gotham City this season and 1-1 since it came out in 2025. Next up is Week 17 against the Minnesota Vikings at home on Sunday, January 3, at 1:00 p.m. ET on CBS, projected in green. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
@@ -83,7 +90,7 @@ Here is the whole season at a glance. The three confirmed jersey games are marke
   <div style="background: #125740; color: #8fe3bd; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Broncos</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
   <div style="background: #125740; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Cardinals</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Green · Green Pants</div></div>
   <div style="background: #000000; color: #8fe3bd; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Patriots</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">★ Gotham City Rivalries (Worn)</div></div>
-  <div style="background: #125740; color: #8fe3bd; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Green</div></div>
+  <div style="background: #125740; color: #8fe3bd; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #fff;">vs Vikings</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Green · Green Pants</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Bills</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
 </div>
 
