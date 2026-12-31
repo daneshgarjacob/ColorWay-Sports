@@ -107,6 +107,20 @@ function lastWorn(team: NflTeamEntry, game: NflGame): SideLook | null {
   return null;
 }
 
+// Uniforms making their only (or first) appearance of the season have no
+// earlier tracker card to copy. Colours here are from the club's own reveal,
+// as described in that week's uniform guide.
+const FIRST_WEAR: Record<string, { hex: string; word: string }> = {
+  // Dolphins Rivalries: dark matte helmet, very dark blue jersey and pants.
+  "Dolphins|dark water": { hex: "#0B1B2B", word: "Dark Blue" },
+};
+
+function firstWear(team: NflTeamEntry, game: NflGame): SideLook | null {
+  const f = FIRST_WEAR[`${team.nickname}|${jerseyBase(team, game)}`];
+  if (!f) return null;
+  return { state: "expected", helmet: f.hex, jersey: f.hex, pants: f.hex, combo: [f.word, f.word, f.word].join(" · ") };
+}
+
 function lookFor(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SideLook {
   const s = card?.sides[i];
   if (card && s) {
@@ -116,7 +130,7 @@ function lookFor(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefine
     if (/^confirmed$/i.test(s.status)) return { state: "confirmed", helmet, jersey, pants, socks: s.socks, combo };
     if (/jersey confirmed/i.test(s.status) || game.confirmed) return { state: "jersey", jersey };
   }
-  const prev = lastWorn(team, game);
+  const prev = lastWorn(team, game) ?? firstWear(team, game);
   // The club made the jersey official (its schedule page says so) but the
   // tracker has no card yet: the jersey is known, the rest is still expected.
   if (prev && game.confirmed) return { ...prev, state: "jersey" };
