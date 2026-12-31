@@ -13,7 +13,7 @@
 
 import { buildNflTeamIndex, type NflGame, type NflTeamEntry } from "./nflTrackerTeamIndex";
 import { nflCurrentWeek, type WearAnswer } from "./teamWearAnswers";
-import { findTrackerCard, type TrackerCard } from "./nflTrackerCards";
+import { findTrackerCard, nflTrackerCards, type TrackerCard } from "./nflTrackerCards";
 import kickoffs from "@/content/data/nfl-kickoffs-2026.json";
 
 // ESPN kickoff times (content/data/nfl-kickoffs-2026.json) give every game its
@@ -37,12 +37,14 @@ function kickoffDay(week: number, home: string): string | undefined {
  * - worn: the game is Final on the tracker; colours are what was worn
  * - confirmed: the club announced the whole look (tracker card says "Confirmed")
  * - jersey: only the jersey is official; helmet and pants stay TBA
- * - tba: nothing official yet
- * Colours come only from the tracker card. With no card, or no official word,
- * the figure stays TBA rather than guessing.
+ * - expected: nothing official yet; colours are what the club wore the last
+ *   time it played in this same uniform this season, labelled "Expected"
+ * - tba: nothing official and the club has not worn this uniform yet in 2026
+ * Colours come only from tracker cards (this game's, or the last game in the
+ * same uniform), never from a guess.
  */
 export type SideLook = {
-  state: "worn" | "confirmed" | "jersey" | "tba";
+  state: "worn" | "confirmed" | "jersey" | "expected" | "tba";
   helmet?: string;
   jersey?: string;
   pants?: string;
@@ -51,15 +53,74 @@ export type SideLook = {
   combo?: string;
 };
 
-function lookFor(game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SideLook {
+// Grid labels mix the jersey with game context ("White · TNF", "Royal ·
+// Melbourne"); only the jersey belongs in the uniform line.
+const TAG = /^(TNF|SNF|MNF|Wed(nesday)?|Thu(rsday)?|Sat(urday)?|Christmas|Thanksgiving|Black Friday|Netflix|London|Dublin|Paris|Madrid|Munich|Berlin|Melbourne|Rio|São Paulo|Sao Paulo|Mexico City|Toronto)$/i;
+
+const jerseyName = (game: NflGame) =>
+  game.uniform
+    .split(/\s*·\s*/)
+    .filter((p) => p && !TAG.test(p))
+    .join(" · ") || game.uniform;
+
+/**
+ * What the club wore the last time it played in this same uniform this season
+ * (most recent Final tracker card), so a game the tracker has no card for yet,
+ * or one the club has not confirmed, still shows the look we expect.
+ */
+// "Red · White Pants (Worn)", "All White", "Titans Blue" and "Red" are all the
+// same jersey: drop the notes, the pants and helmet parts and the club name.
+function jerseyBase(team: NflTeamEntry, game: NflGame): string {
+  const parts = jerseyName(game)
+    .replace(/\s*\((worn|confirmed)\)/gi, "")
+    .replace(/^worn:\s*/i, "")
+    .split(/\s*·\s*/)
+    .filter((p) => p && !/\b(helmet|pants)$/i.test(p));
+  let base = (parts[0] ?? "").replace(/^all[- ]/i, "").replace(/\s+primary$/i, "");
+  if (base.startsWith(`${team.nickname} `)) base = base.slice(team.nickname.length + 1);
+  return base.toLowerCase();
+}
+
+function lastWorn(team: NflTeamEntry, game: NflGame): SideLook | null {
+  const base = jerseyBase(team, game);
+  if (!base) return null;
+  const earlier = team.games
+    .filter((g) => !g.bye && g.week < game.week && jerseyBase(team, g) === base)
+    // The newest game first, but a game with a special helmet only if nothing else matches.
+    .sort((x, y) => Number(/helmet/i.test(x.uniform)) - Number(/helmet/i.test(y.uniform)) || y.week - x.week);
+  for (const g of earlier) {
+    const card = nflTrackerCards().find(
+      (c) => c.week === g.week && c.final && (c.away === team.name || c.home === team.name),
+    );
+    const s = card?.sides[card.home === team.name ? 1 : 0];
+    if (!s) continue;
+    const [helmet, jersey, pants] = s.hexes;
+    return {
+      state: "expected",
+      helmet,
+      jersey,
+      pants,
+      socks: s.socks,
+      combo: s.words.length === 3 ? s.words.join(" · ") : undefined,
+    };
+  }
+  return null;
+}
+
+function lookFor(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SideLook {
   const s = card?.sides[i];
-  if (!card || !s) return { state: "tba" };
-  const [helmet, jersey, pants] = s.hexes;
-  const combo = s.words.length === 3 ? s.words.join(" · ") : undefined;
-  if (card.final) return { state: "worn", helmet, jersey, pants, socks: s.socks, combo };
-  if (/^confirmed$/i.test(s.status)) return { state: "confirmed", helmet, jersey, pants, socks: s.socks, combo };
-  if (/jersey confirmed/i.test(s.status) || game.confirmed) return { state: "jersey", jersey };
-  return { state: "tba" };
+  if (card && s) {
+    const [helmet, jersey, pants] = s.hexes;
+    const combo = s.words.length === 3 ? s.words.join(" · ") : undefined;
+    if (card.final) return { state: "worn", helmet, jersey, pants, socks: s.socks, combo };
+    if (/^confirmed$/i.test(s.status)) return { state: "confirmed", helmet, jersey, pants, socks: s.socks, combo };
+    if (/jersey confirmed/i.test(s.status) || game.confirmed) return { state: "jersey", jersey };
+  }
+  const prev = lastWorn(team, game);
+  // The club made the jersey official (its schedule page says so) but the
+  // tracker has no card yet: the jersey is known, the rest is still expected.
+  if (prev && game.confirmed) return { ...prev, state: "jersey" };
+  return prev ?? { state: "tba" };
 }
 
 export type SlateSide = {
@@ -72,17 +133,13 @@ export type SlateSide = {
   look: SideLook;
 };
 
-// Grid labels mix the jersey with game context ("White · TNF", "Royal ·
-// Melbourne"); only the jersey belongs in the uniform line.
-const TAG = /^(TNF|SNF|MNF|Wed(nesday)?|Thu(rsday)?|Sat(urday)?|Christmas|Thanksgiving|Black Friday|Netflix|London|Dublin|Paris|Madrid|Munich|Berlin|Melbourne|Rio|São Paulo|Sao Paulo|Mexico City|Toronto)$/i;
-
 function side(team: NflTeamEntry, game: NflGame, card: TrackerCard | undefined, i: 0 | 1): SlateSide {
   const parts = game.uniform.split(/\s*·\s*/).filter(Boolean);
   const tags = parts.filter((p) => TAG.test(p));
   let uniform = parts.filter((p) => !TAG.test(p)).join(" · ") || game.uniform;
   // "Titans Blue" on the Titans row reads as a doubled name.
   if (uniform.startsWith(`${team.nickname} `)) uniform = uniform.slice(team.nickname.length + 1);
-  return { team, game, uniform, tags, look: lookFor(game, card, i) };
+  return { team, game, uniform, tags, look: lookFor(team, game, card, i) };
 }
 
 export type SlateGame = {
@@ -170,7 +227,7 @@ export function buildNflWeekSlate(now: Date): NflWeekSlate | null {
     window,
     games,
     byes,
-    confirmedSides: sides.filter((s) => s.game.confirmed || s.look.state !== "tba").length,
+    confirmedSides: sides.filter((s) => s.game.confirmed || (s.look.state !== "tba" && s.look.state !== "expected")).length,
     totalSides: sides.length,
   };
 }

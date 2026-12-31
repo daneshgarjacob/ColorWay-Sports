@@ -189,7 +189,7 @@ export function getTonight(now = new Date()): TonightLeague[] {
           time: g.label || g.when,
           awayLook: g.away?.uniform,
           homeLook: g.home.uniform,
-          homeLookConfirmed: g.home.look.state !== "tba" || g.home.game.confirmed,
+          homeLookConfirmed: (g.home.look.state !== "tba" && g.home.look.state !== "expected") || g.home.game.confirmed,
         })),
       });
     }

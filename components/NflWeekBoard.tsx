@@ -9,13 +9,16 @@ import { uniformTrim } from "@/lib/nflTeamColors";
  * "What every NFL team is wearing this week" board for the league hub page.
  * One card per game, each club drawn as a full uniform figure (helmet, jersey,
  * pants, socks) in the colours logged on the NFL uniform tracker once the look
- * is official, and as a blank TBA outline until then.
+ * is official. Until then it is drawn in what the club wore the last time it
+ * played in that uniform, marked "Expected"; a blank TBA outline is the last
+ * resort for a uniform the club has not worn yet this season.
  */
 
 const STATUS: Record<SlateSide["look"]["state"], { text: string; cls: string }> = {
   worn: { text: "Worn", cls: "bg-[#0b0b0f] text-white" },
   confirmed: { text: "Confirmed", cls: "bg-[#0025CC] text-white" },
   jersey: { text: "Jersey confirmed", cls: "bg-[#E6EEFD] text-[#0025CC]" },
+  expected: { text: "Expected", cls: "bg-[#EEF0F4] text-[#4A5568]" },
   tba: { text: "TBA", cls: "bg-[#EEF0F4] text-[#7C8696]" },
 };
 
@@ -25,6 +28,9 @@ function describe(side: SlateSide) {
   if (words && (look.state === "confirmed" || look.state === "worn")) {
     return `${team.nickname}: ${words[0]} helmet, ${words[1]} jersey, ${words[2]} pants`;
   }
+  if (words && look.state === "expected") {
+    return `${team.nickname}: expected ${words[0]} helmet, ${words[1]} jersey, ${words[2]} pants`;
+  }
   if (look.state === "jersey") return `${team.nickname}: ${uniform} jersey confirmed, helmet and pants not announced`;
   return `${team.nickname}: uniform not announced yet`;
 }
@@ -33,7 +39,8 @@ const FIGURE = "h-[230px] w-auto sm:h-[262px]";
 
 function Figure({ side, facing }: { side: SlateSide; facing: "left" | "right" }) {
   const { team, look } = side;
-  const full = look.state === "confirmed" || look.state === "worn";
+  // A look carries a helmet colour whenever the whole uniform is known or expected.
+  const full = look.state !== "tba" && !!look.helmet;
   const colors = full ? look : look.state === "jersey" ? { jersey: look.jersey } : {};
   return (
     <Link prefetch={false} href={`/stories/${team.scheduleSlug}`} className="block" tabIndex={-1} aria-hidden>
@@ -51,8 +58,8 @@ function Figure({ side, facing }: { side: SlateSide; facing: "left" | "right" })
 
 function Caption({ side, align }: { side: SlateSide; align: "left" | "right" }) {
   const { team, look, uniform } = side;
-  const known = look.state !== "tba";
-  const full = look.state === "confirmed" || look.state === "worn";
+  const known = look.state !== "tba" && look.state !== "expected";
+  const full = look.state !== "tba" && !!look.helmet;
   const combo = look.combo?.split(" · ");
   return (
     <div className={`min-w-0 flex-1 ${align === "right" ? "text-right" : "text-left"}`}>
@@ -135,10 +142,10 @@ export default function NflWeekBoard({ slate, answers }: { slate: NflWeekSlate; 
             NFL Week {slate.week} Uniforms: What Every Team Is Wearing
           </h2>
           <p className="mb-5 mt-1 max-w-[720px] text-[13px] leading-relaxed text-black/60">
-            Away team on the left, home team on the right. Once a club makes its uniform official, we draw the
-            whole look in its real colours, helmet to socks. Anything still unannounced stays a white outline under
-            a grey TBA panel, with the jersey we expect from the team&rsquo;s schedule underneath. When only the
-            jersey is official, only the jersey gets its colour. Tap a team for its full season.
+            Away team on the left, home team on the right. Every uniform is drawn in its real colours, helmet to
+            socks. <strong>Confirmed</strong> means the club has made the look official. <strong>Expected</strong>{" "}
+            means it is the uniform on the team&rsquo;s schedule, drawn the way the club last wore it this season,
+            and we update it the moment the team posts. Tap a team for its full season.
           </p>
 
           <ol className="grid grid-cols-1 gap-4 md:grid-cols-2">
