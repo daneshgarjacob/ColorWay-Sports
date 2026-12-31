@@ -805,7 +805,7 @@ Game page: [Music City Bowl](/bowl-games/music-city-bowl-2026).
 
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/CanesFootball/status/2136880104097615909"></a></blockquote>
 
-**Final: Utah 35, Miami 18.**
+**Final: Utah 35, Miami 18.** We grade the matchup a **B**. Utah's icy white helmet over the black uniform against Miami's white and green was a clean pairing, but on the field it felt a little bland, and the indoor lighting at State Farm Stadium did not help either look.
 
 Game page: [Fiesta Bowl](/bowl-games/fiesta-bowl-2026).
 
