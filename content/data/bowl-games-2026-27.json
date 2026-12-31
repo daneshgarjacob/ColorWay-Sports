@@ -744,11 +744,15 @@
       "city": "El Paso, Texas",
       "away": {
         "id": "smu-mustangs",
-        "name": "SMU"
+        "name": "SMU",
+        "look": "White helmet, white jersey, white pants",
+        "status": "Confirmed"
       },
       "home": {
         "id": "ucla-bruins",
-        "name": "UCLA"
+        "name": "UCLA",
+        "look": "Gold helmet, blue jersey, gold pants",
+        "status": "Confirmed"
       }
     },
     {

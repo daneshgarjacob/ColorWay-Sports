@@ -13,14 +13,14 @@ teams: ["smu-mustangs", "acc"]
 resurfaceOnUpdate: true
 ---
 
-**Update, December 31, afternoon:** SMU is in **all white** in the Sun Bowl against UCLA: the **white helmet, white jersey and white pants**, as the game photo in the team's end of the first quarter post shows. The jersey has blue numbers and blue shoulder stripes with the Sun Bowl patch on the chest, and the pants have a blue stripe down the side. UCLA is in the gold helmet, blue jersey and gold pants.
+**Update, December 31:** ★ SMU lost the **Sun Bowl** to UCLA, **30-0**, in El Paso, in **all white**: a **white helmet, white jersey and white pants**, as ESPN's game highlights show. UCLA wore a gold helmet, blue jersey and gold pants. The Mustangs finished 7-6. The jersey has blue numbers and blue shoulder stripes with the Sun Bowl patch on the chest, and the pants have a blue stripe down the side. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/SMUFB/status/2138723627600093357"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">SMU in all white in the Sun Bowl, December 31, via <a href="https://x.com/SMUFB" target="_blank" rel="noopener">@SMUFB</a></p>
 
-**Update, December 31:** SMU posted sunrise photos from Sun Bowl Stadium on Thursday morning that show a **white helmet** with the red Mustang outlined in blue and a white facemask. The jersey and pants are not in the photos. UCLA showed its gold helmet. Kickoff is 2 p.m. ET on CBS.
+**Update, December 31, morning:** SMU posted sunrise photos from Sun Bowl Stadium on Thursday morning that show a **white helmet** with the red Mustang outlined in blue and a white facemask. The jersey and pants are not in the photos. UCLA showed its gold helmet the same morning.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/SMUFB/status/2138651901235527982"></a></blockquote>
@@ -144,7 +144,7 @@ Through October, SMU used the blue, white and red jerseys under the same white h
 
 **What jersey is SMU wearing this week?**
 
-SMU wore all white, a white helmet, white jersey and white pants, at Notre Dame on Saturday, November 21, confirmed from Notre Dame's game highlight clips, and lost 24-3. The week before, it wore the white helmet, blue jersey and white pants against Wake Forest and lost 49-7. It closed the regular season at Stanford on November 28 in all white, confirmed from ESPN's game highlights, and lost 35-34. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+The season is over. In the Sun Bowl on Thursday, December 31, SMU wore all white, a white helmet, white jersey and white pants, as ESPN's game highlights show, and lost 30-0 to UCLA to finish 7-6. Before that, SMU closed the regular season at Stanford on November 28 in all white, confirmed from ESPN's game highlights, and lost 35-34. It also wore all white at Notre Dame on November 21 and lost 24-3. The grid above lists every regular season game.
 
 **What are SMU's football uniforms for 2026?**
 

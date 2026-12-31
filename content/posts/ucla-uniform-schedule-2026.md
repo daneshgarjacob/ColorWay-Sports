@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 UCLA wears its blue jersey at the Rose Bowl and white on the road, both under a metallic gold helmet and almost always with gold pants. That is the short answer. This is the full UCLA 2026 uniform schedule: the blue home set, the white road set, the 1954 throwback the Bruins have pulled out once a season for three years running, and a week-by-week outlook for all twelve games of Bob Chesney's first season. Two games are in the books and both uniforms are confirmed from the broadcast. We update this page as each combination is confirmed.
 
-**Update, December 31:** UCLA posted photos from Sun Bowl Stadium on Thursday morning, captioned "Golden start to the Sun Bowl," that show the **gold helmet** with the blue UCLA script and a gold facemask. ★ Later it posted ["Home threads"](https://x.com/UCLAFootball/status/2138673961114239158), locker room photos of the gold helmets and the **blue jerseys** with the Sun Bowl patch. Gold pants are expected. SMU showed a white helmet with the red Mustang. Kickoff is 2 p.m. ET on CBS.
+**Update, December 31:** ★ UCLA beat SMU **30-0** in the **Sun Bowl** in El Paso, in a **gold helmet, blue jersey and gold pants**, as ESPN's game highlights show. SMU wore a white helmet, white jersey and white pants. The Bruins finished 11-3. UCLA wore what it had shown before kickoff. It posted photos from Sun Bowl Stadium on Thursday morning, captioned "Golden start to the Sun Bowl," that show the **gold helmet** with the blue UCLA script and a gold facemask. Later it posted ["Home threads"](https://x.com/UCLAFootball/status/2138673961114239158), locker room photos of the gold helmets and the **blue jerseys** with the Sun Bowl patch. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/UCLAFootball/status/2138662611751444667"></a></blockquote>
@@ -112,7 +112,7 @@ UCLA runs one of the tightest uniform rotations in the Big Ten: one gold helmet,
 
 **What jersey is UCLA wearing this week?**
 
-UCLA wore its white road set, the gold helmet, white jersey and gold pants, against Indiana in the Big Ten Championship Game on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, as posted on December 4 and confirmed from ESPN's game photos, and lost 31-21. Indiana wore crimson. The week before, UCLA wore the gold helmet, blue jersey and gold pants against USC and lost 45-10.
+The season is over. In the Sun Bowl on Thursday, December 31, UCLA wore a gold helmet, blue jersey and gold pants, as ESPN's game highlights show, and beat SMU 30-0 to finish 11-3. Before that, UCLA wore its white road set, the gold helmet, white jersey and gold pants, against Indiana in the Big Ten Championship Game on Saturday, December 5, at Lucas Oil Stadium in Indianapolis, as posted on December 4 and confirmed from ESPN's game photos, and lost 31-21. Indiana wore crimson. The week before that, UCLA wore the gold helmet, blue jersey and gold pants against USC and lost 45-10.
 
 **What are UCLA's football uniforms for 2026?**
 
