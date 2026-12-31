@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
+**Update, December 30, final: Utah 35, Miami 18.** Utah won the Fiesta Bowl, its College Football Playoff quarterfinal, and moves on to the semifinals. It had posted the icy white helmet with the black uniform for the game.
+
 **Update, December 19:** Utah's Fiesta Bowl opponent is **No. 7 Miami**, which beat Texas Tech 35-33 in double overtime in the first round at Hard Rock Stadium in its orange 2001 Tribute throwback. Utah is the designated home team and has posted the icy white helmet with the black uniform, and Miami posted a white helmet, white jersey and green pants on December 26: [why Miami is wearing green pants in the Fiesta Bowl](/stories/why-is-miami-wearing-green-pants-in-the-fiesta-bowl). Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 **Update, December 18:** Utah posted its **Fiesta Bowl** uniform: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" That is the **icy white helmet with the black uniform**, not the all red we expected. Utah is 2-0 in the icy white helmet this season (Kansas and Colorado, both in all white) and 2-0 in black (Houston and West Virginia, both all black with a black helmet).

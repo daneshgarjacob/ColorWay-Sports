@@ -20,6 +20,9 @@ league: "college"
 teams: ["miami-hurricanes", "utah-utes"]
 ---
 
+**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl. Miami's season is over.
+
+
 **Miami is wearing green pants in the Fiesta Bowl because it picked the road version of its 2001 national championship throwback.** That uniform is a white helmet, a white jersey and green pants. Miami [posted it on December 26](https://x.com/CanesFootball/status/2136880104097615909) with the caption "Our @Fiesta_Bowl fit." The game against Utah is Wednesday, December 30, at 7:30 p.m. ET on TNT.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">

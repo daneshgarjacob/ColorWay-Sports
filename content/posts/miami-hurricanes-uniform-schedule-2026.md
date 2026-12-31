@@ -15,6 +15,8 @@ resurfaceOnUpdate: true
 
 Miami wears orange jerseys with white pants under the white U helmet at home, and all white on the road. This page is the full Miami Hurricanes 2026 uniform schedule: the orange home set, the white road set, the green alternate, the black Miami Nights set, and a week-by-week outlook for all twelve games. We add each combination here once it is confirmed. Five games in, Miami is 5-0 and has worn the all-white road set three times, at Stanford, Wake Forest and Clemson, orange over white against Florida A&M, and the green alternate against Central Michigan.
 
+**Update, December 30, final: Utah 35, Miami 18.** Miami lost the Fiesta Bowl, the College Football Playoff quarterfinal, and its season is over. It had posted a white helmet, white jersey and green pants for the game.
+
 **Update, December 26:** Miami posted its uniform for the **Fiesta Bowl**, the College Football Playoff quarterfinal against **Utah** on Wednesday, December 30: a **white helmet with the orange and green center stripe, white jersey and green pants**, posted as its "CFP Quarterfinal Uniform Combo." ★ Confirmed. The jersey has green numbers outlined in orange, and the green pants have orange and white stripes down the side. Miami had been expected in all white. It is the road version of the 2001 throwback it wore at Notre Dame on November 7: [why Miami is wearing green pants in the Fiesta Bowl](/stories/why-is-miami-wearing-green-pants-in-the-fiesta-bowl). Utah posted its icy white helmet with a black uniform on December 18.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">

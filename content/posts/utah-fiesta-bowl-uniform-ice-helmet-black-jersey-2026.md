@@ -12,6 +12,9 @@ league: "college"
 teams: ["utah-utes", "texas-tech-red-raiders", "miami-hurricanes"]
 ---
 
+**Update, December 30, final:** Utah beat Miami **35-18** in the Fiesta Bowl and moves on to the College Football Playoff semifinals.
+
+
 **Utah is taking the icy white helmet and the black uniform to the Fiesta Bowl.** On Friday, December 18, Utah posted its look for its College Football Playoff quarterfinal, in its own words: "Taking our 🧊 lids and black uni's to the Vrbo @Fiesta_Bowl on Dec. 30!" It is not the all red Utah wore to win the Big 12 title. The No. 2 seed plays on **Wednesday, December 30, at 7:30 p.m. Eastern (5:30 p.m. Mountain) on TNT**, at State Farm Stadium in Glendale, Ariz.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
