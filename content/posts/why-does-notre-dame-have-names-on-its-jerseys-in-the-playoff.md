@@ -39,12 +39,12 @@ So the names are not a break from tradition. They are a second tradition that si
 
 ## When Did It Start?
 
-The current run began at the 2008 Hawaii Bowl. That was the first time Notre Dame wore names since the last game of the 1985 season, at Miami.
+The current run began at the 2008 Hawaii Bowl. Notre Dame's [own notes from that game](https://fightingirish.com/sheraton-hawai-i-bowl-postgame-notes/) say it was the first time the Irish wore names since the Cotton Bowl against Texas A&M that ended the 1987 season, Tim Brown's last college game.
 
 | Game | Names? |
 |---|---|
-| 1985 finale at Miami | Yes |
-| 1986 through the 2008 regular season | No |
+| Cotton Bowl after the 1987 season | Yes |
+| 1988 through the 2008 regular season | No |
 | 2008 Hawaii Bowl | Yes, and most postseason games since |
 | 2012 season title game against Alabama | Yes |
 | 2015 season Fiesta Bowl | No, the seniors turned them down |
