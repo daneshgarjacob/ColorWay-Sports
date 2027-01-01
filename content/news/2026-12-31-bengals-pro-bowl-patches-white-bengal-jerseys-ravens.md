@@ -8,7 +8,7 @@ sourceUrl: "https://x.com/Bengals/status/2138738358570647852"
 link: "/stories/bengals-uniform-schedule-2026"
 linkLabel: "Bengals uniform schedule"
 ---
-**Cincinnati** posted locker room photos before Thursday night's game against the Ravens, captioned "A black and white affair." The **white jerseys** for No. 1, No. 5 and No. 9 each carry a **Pro Bowl patch** on the upper chest, on the opposite side from the captain's C that No. 1 and No. 9 wear. The league announced its Pro Bowl picks on Wednesday night.
+**Cincinnati** posted locker room photos before Thursday night's game against the Ravens, captioned "A black and white affair." The **white jerseys** for No. 1, No. 5 and No. 9 each carry a **Pro Bowl patch** on the upper chest, on the opposite side from the captain's C that No. 1 and No. 9 wear. The league announced its Pro Bowl picks on Wednesday night. Here is [what the Pro Bowl patch is and who gets to wear it](/stories/what-is-the-pro-bowl-patch-on-nfl-jerseys).
 
 **The look:** the photos also show the **white helmet with black stripes** and a black facemask. It is the White Bengal, the all-white uniform the team announced for this game, with black socks.
 

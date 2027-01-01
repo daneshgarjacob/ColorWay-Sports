@@ -3,7 +3,7 @@ title: "Ole Miss Asks Fans To Wear Powder Blue At The Las Vegas Bowl Against USC
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-17"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "Ole Miss posted a \"Wear Powder in Vegas\" graphic for its Las Vegas Bowl game against USC on December 31, and then wore powder blue itself and won 35-24. What both teams wore, and Ole Miss's record in powder blue this season."
 gradient: "linear-gradient(135deg, #6CACE4 0%, #6CACE4 55%, #CE1126 56%, #14213D 100%)"
 cardStyle: words
@@ -31,6 +31,10 @@ The game was **Thursday, December 31, at 3:45 p.m. Eastern on ESPN**, at Allegia
 - **Who won the Las Vegas Bowl?** Ole Miss beat USC 35-24 on Thursday, December 31, at Allegiant Stadium.
 - **Who was the home team?** Ole Miss, in ESPN's listing. USC was listed as the visitor.
 - **What is Ole Miss's record in the full powder blue set this season?** 3-0: LSU, Auburn and USC.
+
+## Our Matchup Grade: B
+
+**Both teams wore color, which is rare, and we really liked it.** It was not as nice as USC vs. UCLA, because UCLA's blue is a better shade than this Ole Miss one. The lighting inside Allegiant Stadium hurt it too, and we do not like indoor stadiums. Here is [why both teams could wear colored jerseys](/stories/why-did-usc-and-ole-miss-both-wear-colored-jerseys-las-vegas-bowl).
 
 ## A Fan Call Is Not A Uniform Post
 

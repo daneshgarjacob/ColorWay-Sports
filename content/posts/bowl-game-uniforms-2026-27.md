@@ -891,6 +891,8 @@ Game page: [Sun Bowl](/bowl-games/sun-bowl-2026).
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Ole Miss's "Wear Powder" call for the Las Vegas Bowl, via @OleMissFB</p>
 
+**Final: Ole Miss 35, USC 24.** We grade the matchup a **B**. Color against color is rare, and we really liked it. It was not as nice as USC vs. UCLA, because UCLA's blue is a better shade than this Ole Miss one, and the indoor lighting at Allegiant Stadium did not help. We do not like indoor stadiums. More: [why USC and Ole Miss both wore colored jerseys](/stories/why-did-usc-and-ole-miss-both-wear-colored-jerseys-las-vegas-bowl).
+
 Game page: [Las Vegas Bowl](/bowl-games/las-vegas-bowl-2026).
 
 ### Texas Bowl: Baylor Vs. Missouri Uniforms
