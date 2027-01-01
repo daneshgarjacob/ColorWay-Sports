@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Memphis owns one of the deepest uniform closets in the American Conference and a brand new logo on the chest. This is the full Memphis 2026 uniform schedule: the blue home jersey, the white road set, the gray pants that showed up in Boise, the FedEx patch that is now on every Tigers jersey, and a week-by-week outlook for all twelve games. Six games are already confirmed. We update this page as each combination is locked in.
 
-**Update, January 1:** Memphis posted a uniform video for the First Responder Bowl against Louisiana Tech, captioned "All White Threads." The opening frame shows a **white jersey** with blue numbers and blue tiger stripes on the sleeves. The game is Saturday, January 2, in Dallas; Louisiana Tech said kickoff moves to 4 p.m. Eastern on ESPN after the Rose Bowl was postponed to Saturday.
+**Update, January 1:** Memphis posted a uniform video for the First Responder Bowl against Louisiana Tech, captioned "All White Threads." The opening frame shows a **white jersey** with blue numbers and blue tiger stripes on the sleeves. The game is Saturday, January 2, in Dallas; the bowl says kickoff moves to 4:05 p.m. Eastern on ESPN after the Rose Bowl was postponed to Saturday. Louisiana Tech posted a red helmet, blue jersey and blue pants on January 1.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MemphisFB/status/2138787292550709715"></a></blockquote>

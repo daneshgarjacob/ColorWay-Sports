@@ -3,7 +3,7 @@ title: "Iowa State Uniform Schedule 2026: Every Jersey and When the Cyclones Wea
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-11-28"
+updatedDate: "2027-01-01"
 excerpt: "Iowa State uniform schedule 2026: every Cyclones jersey by week, the cardinal home uniform, the all-white road look worn at Iowa, and what ISU wears next."
 gradient: "linear-gradient(135deg, #C8102E 0%, #9e0b23 55%, #F1BE48 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Iowa State wears a cardinal jersey with white pants at Jack Trice Stadium and a white jersey with white pants on the road, both under the cardinal Cyclones script helmet. That covered the first three games of 2026: cardinal over white in the 38-10 opener against Southeast Missouri, all white under the cardinal lid in the 16-13 loss at Iowa, and cardinal over white again in the 55-7 win over Bowling Green. Since then Iowa State has worn the all white Whiteout against Utah and all cardinal for Homecoming against West Virginia. This is the full Iowa State 2026 uniform schedule, with every jersey and a week-by-week outlook for all twelve games in Jimmy Rogers' first season. We update this page as each combination is confirmed.
+
+**Update, January 1:** Iowa State posted its "autozone liberty bowl threads" for the Liberty Bowl against LSU on Saturday, January 2: **all cardinal**, a cardinal helmet with the Cynado logo and a white facemask, a cardinal jersey with the Liberty Bowl patch on the chest above the Big 12 logo, and cardinal pants. Kickoff is 7:30 p.m. Eastern on ABC in Memphis. LSU has not posted and is expected in white.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/CycloneFB/status/2139132407085424847"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Iowa State's Liberty Bowl uniform: all cardinal, via @CycloneFB</p>
 
 **Update, November 28:** Iowa State wore **all cardinal**, the cardinal Cyclones script helmet, cardinal jersey and cardinal pants, against Kansas State, confirmed from the team's in-game photos, and won **38-20**. Kansas State wore the silver helmet, white jersey and silver pants. The regular season is complete, and Iowa State finishes 6-6. Iowa State's bowl game is the **Liberty Bowl** against **LSU** on Saturday, January 2, 7:30 p.m. ET on ABC, at Simmons Bank Liberty Stadium in Memphis, Tenn. Iowa State is the visiting team in ESPN's listing, but LSU is expected in white, which puts Iowa State in color: **cardinal jersey (Expected)**, not posted yet. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
