@@ -3,7 +3,7 @@ title: "College Football Playoff Uniforms 2026-27: The Bracket, Every Matchup An
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-05"
-updatedDate: "2026-12-19"
+updatedDate: "2027-01-01"
 excerpt: "The 2026-27 College Football Playoff bracket is set: Georgia is the No. 1 seed, with Utah, Notre Dame and Wake Forest also getting byes. BYU beat Indiana 31-21 in the first round on December 18 and plays Georgia in the Peach Bowl, Iowa beat Tennessee 25-24 on December 19 and plays Notre Dame in the Cotton Bowl, Texas beat Boise State 44-18 and plays Wake Forest in the Rose Bowl, and Miami beat Texas Tech 35-33 in double overtime and plays Utah in the Fiesta Bowl. Every matchup, who is home, the quarterfinal bowls, and what every team is expected to wear based on its record in each look this season."
 gradient: "linear-gradient(135deg, #0d0f14 0%, #2a2318 55%, #C5A44E 130%)"
 logoSrc: "/logos/leagues/college-football.svg"
@@ -151,7 +151,7 @@ Why those looks:
 | Capital One Orange Bowl | Thursday, January 14, 7:30 p.m. ET, TNT | Hard Rock Stadium, Miami Gardens, Fla. (open air with canopy, grass) |
 | Allstate Sugar Bowl | Friday, January 15, 7:30 p.m. ET, ABC/ESPN | Caesars Superdome, New Orleans (dome, turf) |
 
-Under the CFP's new rule, the Peach Bowl winner (Georgia's side) meets the Rose Bowl winner (Wake Forest's side), and the Fiesta Bowl winner (Utah's side) meets the Cotton Bowl winner (Notre Dame's side) ([CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path)). As the No. 1 seed, Georgia also picks which of the two semifinal sites its side plays at. We add the semifinal pairings to this table once the CFP posts Georgia's choice. Per the CFP, the Orange Bowl winner gets 11 days before the title game and the Sugar Bowl winner gets 10.
+Under the CFP's new rule, the Peach Bowl winner (Georgia's side) meets the Rose Bowl winner (Wake Forest's side), and the Fiesta Bowl winner (Utah's side) meets the Cotton Bowl winner (Notre Dame's side) ([CFP](https://collegefootballplayoff.com/news/2026/12/3/pick-your-path)). As the No. 1 seed, Georgia also picks which of the two semifinal sites its side plays at. Utah's side plays the Sugar Bowl on Friday, January 15, so the Peach Bowl and Rose Bowl winners meet in the Orange Bowl on Thursday, January 14. Per the CFP, the Orange Bowl winner gets 11 days before the title game and the Sugar Bowl winner gets 10.
 
 Utah won the Fiesta Bowl and plays the Cotton Bowl winner in the Sugar Bowl, and its options are in [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
 

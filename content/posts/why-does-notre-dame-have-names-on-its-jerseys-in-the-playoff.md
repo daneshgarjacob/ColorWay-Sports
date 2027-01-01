@@ -3,7 +3,7 @@ title: "Why Does Notre Dame Have Names On Its Jerseys In The Playoff?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-30"
-updatedDate: "2026-12-30"
+updatedDate: "2027-01-01"
 excerpt: "Why does Notre Dame have names on its jerseys in the playoff? Because the Irish save them for the postseason. In the regular season the back of the jersey is blank. Why they do it, when it started, and the one year the seniors said no."
 gradient: "linear-gradient(135deg, #0C2340 0%, #14315c 55%, #C99700 140%)"
 coverImage: "/images/posts/why-does-notre-dame-have-names-on-its-jerseys-in-the-playoff/cover.jpg"
@@ -59,7 +59,9 @@ They wanted the blank jersey. Before the Fiesta Bowl against Ohio State, Kelly s
 
 ## Will Notre Dame Have Names In The Cotton Bowl?
 
-It looks that way. On December 26 the team posted close-ups of a navy jersey. It has white numbers outlined in gold, a gold ND on the sleeve and a player's name in gold letters across the back. The post did not name a game.
+Yes. On the morning of the game the team posted [locker room photos](https://x.com/NDFootball/status/2139007894137806925) of the navy jersey with the Cotton Bowl patch on the chest and a player's name in gold letters across the back.
+
+The first hint came on December 26, when the team posted close-ups of a navy jersey. It has white numbers outlined in gold, a gold ND on the sleeve and a player's name in gold letters across the back. The post did not name a game.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/NDFootball/status/2136858609455886651"></a></blockquote>
@@ -96,7 +98,7 @@ Gold on the navy jersey in the 2024 season playoff, and gold again on the jersey
 
 **What is Notre Dame wearing in the Cotton Bowl?**
 
-A navy jersey and gold pants are expected. The team has also shown [white cleats and gloves with gold rhinestones](/stories/why-is-notre-dame-wearing-rhinestone-cleats-in-the-cotton-bowl). Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Irish game is on our [Notre Dame uniform schedule](/stories/notre-dame-uniform-schedule-2026).
+The gold helmet and navy jersey, shown in the team's locker room photos on game morning. Gold pants are expected. The team has also shown [white cleats and gloves with gold rhinestones](/stories/why-is-notre-dame-wearing-rhinestone-cleats-in-the-cotton-bowl). Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Irish game is on our [Notre Dame uniform schedule](/stories/notre-dame-uniform-schedule-2026).
 
 More on the Irish: [why Notre Dame's helmets are real gold](/stories/why-notre-dame-helmets-are-real-gold). And the other side of the Cotton Bowl: [what ANF means on Iowa's helmet](/stories/what-does-anf-mean-on-iowas-helmet).
 

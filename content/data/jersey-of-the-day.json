@@ -2703,6 +2703,50 @@
    ],
    "shopQuery": "Utah Mammoth Winter Classic jersey",
    "_editorNote": "Added Thu 12/31 midday; NOT yet seen by Jake. Grade A+ is the existing grade in utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027, not a guess. Image is the player photo cropped from the Mammoth's Dec. 31 game day graphic, viewed on X. Why-line is a placeholder. 12/31 night: final (Mammoth 2, Avalanche 1, regulation) from ESPN and both Winter Classic sweaters confirmed from ESPN's game photo and TNT highlight frames by a helper, moved to past tense."
+  },
+  "2027-01-01": {
+   "team": "BYU Cougars",
+   "teamShort": "BYU",
+   "league": "College Football",
+   "season": "2026",
+   "edition": "White helmet, white jersey, royal blue pants (Peach Bowl, College Football Playoff quarterfinal)",
+   "jerseyName": "White Road Classic (White Helmet With Two Royal Blue Stripes, White Jersey, Royal Blue Pants)",
+   "colorwayGrade": "A-",
+   "image": "/images/jersey-of-the-day/byu-white-royal-peach-bowl-2027-01-01.jpg",
+   "imageAlt": "BYU's Peach Bowl uniform graphic: a player, No. 11, in the white helmet with two royal blue stripes and a royal blue facemask and the white jersey with royal blue numbers and sleeve stripes, over close-ups of the white jersey and the royal blue pants with white stripes",
+   "imagePosition": "center 30%",
+   "credit": {
+    "text": "BYU Football",
+    "url": "https://x.com/BYUfootball/status/2137578252478886097",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/BYUfootball/status/2137578252478886097",
+    "label": "\"Had to go classic.\" BYU's Peach Bowl uniform post, December 28"
+   },
+   "worn": {
+    "date": "2027-01-01",
+    "matchup": "vs. Georgia, 4:00 p.m. ET on ABC and ESPN, Peach Bowl, College Football Playoff quarterfinal, Mercedes-Benz Stadium, Atlanta",
+    "status": "Announced",
+    "note": "Posted by BYU on December 28: the white helmet, white jersey and royal blue pants. Georgia's Peach Bowl wallpapers show the red helmet, red jersey and silver pants. We confirm it from the game photos after kickoff."
+   },
+   "why": "White on top, royal blue pants, stripes that match from the helmet down. It is the road look from the LaVell Edwards years, and BYU has not lost in the white helmet this season. We gave it an A-.",
+   "whyPlaceholder": true,
+   "story": "BYU wears a white helmet, a white jersey and royal blue pants against No. 1 Georgia in the Peach Bowl today, a College Football Playoff quarterfinal in Atlanta. The team posted the look on December 28 and said it had to go classic. It is the first time this season BYU has worn this exact set: the white jersey came out four times, always with white pants. The white helmet is 8-0 this season, and both BYU losses came in the royal blue helmet. Georgia's Peach Bowl wallpapers show the red helmet, red jersey and silver pants, so it is red and silver against white and royal. We graded the BYU set an A-.",
+   "scheduleSlug": "byu-uniform-schedule-2026",
+   "scheduleLabel": "BYU 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "what-is-byu-wearing-in-the-peach-bowl",
+     "label": "What BYU is wearing in the Peach Bowl, and our grade"
+    },
+    {
+     "slug": "what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026",
+     "label": "What Georgia will wear in the Peach Bowl"
+    }
+   ],
+   "shop": false,
+   "_editorNote": "Added by the Fri 1/1/2027 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in what-is-byu-wearing-in-the-peach-bowl. Image is that story's cover (BYU's Dec. 28 post), copied. Why-line is a placeholder built from that story's words. Needs the final and a game-photo check tonight, then past tense."
   }
  }
 }

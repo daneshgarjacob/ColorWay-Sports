@@ -2,8 +2,8 @@
 title: "Raptors Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-30"
-excerpt: "What are the Raptors wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
+updatedDate: "2027-01-01"
+excerpt: "What are the Raptors wearing tonight? Their 2026-27 jersey schedule, updated January 1: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["toronto-raptors"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 30.** The Raptors wore the white Association Edition jersey in their last game, a 108-95 win over the Pelicans on Monday, December 28. Next is Wednesday, December 30 at home against the Wizards, in the red Icon Edition jersey, with the Wizards in the navy Statement Edition jersey with the District. This page has every jersey in the Raptors closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, January 1.** The Raptors wore the white Association Edition jersey in their last game, a 108-95 win over the Pelicans on Monday, December 28. Next is Friday, January 1 at home against the Clippers, in the black Statement Edition jersey, with the Clippers in the red Statement Edition jersey with Los Angeles script. This page has every jersey in the Raptors closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -91,7 +91,7 @@ Icon Edition, Statement Edition, Association Edition and City Edition. Four jers
 
 **What are the Toronto Raptors wearing tonight?**
 
-The next Raptors game is Wednesday, December 30 vs the Wizards, in the red Icon Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Raptors game is Friday, January 1 vs the Clippers, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Toronto Raptors wear in a season?**
 

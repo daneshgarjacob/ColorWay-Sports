@@ -2,8 +2,8 @@
 title: "Rockets Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-30"
-excerpt: "What are the Rockets wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
+updatedDate: "2027-01-01"
+excerpt: "What are the Rockets wearing tonight? Their 2026-27 jersey schedule, updated January 1: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #CE1141 0%, #000000 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["houston-rockets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 30.** The Rockets wore the white Association Edition jersey in their last game, a 131-113 loss at the Lakers on Tuesday, December 29. Next is Wednesday, December 30 at the Warriors, in the white Association Edition jersey, with the Warriors in the royal blue Icon Edition jersey. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, January 1.** The Rockets wore the white Association Edition jersey in their last game, a 131-113 loss at the Lakers on Tuesday, December 29. Next is Friday, January 1 at home against the Mavericks, in the black Statement Edition jersey, with the Mavericks in the white Association Edition jersey. This page has every jersey in the Rockets closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -92,7 +92,7 @@ Icon Edition, Association Edition, Statement Edition and City Edition. Four jers
 
 **What are the Houston Rockets wearing tonight?**
 
-The next Rockets game is Wednesday, December 30 at the Warriors, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Rockets game is Friday, January 1 vs the Mavericks, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Houston Rockets wear in a season?**
 

@@ -2,8 +2,8 @@
 title: "Utah Jazz Jersey Schedule 2026-27: What They Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-30"
-excerpt: "What are the Jazz wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
+updatedDate: "2027-01-01"
+excerpt: "What are the Jazz wearing tonight? Their 2026-27 jersey schedule, updated January 1: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #002B5C 0%, #F9A01B 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["utah-jazz"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 30.** The Jazz wore the white Association Edition jersey with purple mountains in their last game, a 122-117 win at the Kings on Sunday, December 27. Next is Wednesday, December 30 at home against the Knicks, in the white Association Edition jersey with purple mountains, with the Knicks in the royal blue Icon Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, January 1.** The Jazz wore the white Association Edition jersey with purple mountains in their last game, a 122-117 win at the Kings on Sunday, December 27. Next is Friday, January 1 at home against the Celtics, in the black Statement Edition jersey, with the Celtics in the kelly green Icon Edition jersey. This page has every jersey in the Jazz closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -83,7 +83,7 @@ Association Edition, Icon Edition, Statement Edition and City Edition. Four jers
 
 **What are the Utah Jazz wearing tonight?**
 
-The next Jazz game is Wednesday, December 30 vs the Knicks, in the white Association Edition jersey with purple mountains. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next Jazz game is Friday, January 1 vs the Celtics, in the black Statement Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Utah Jazz wear in a season?**
 

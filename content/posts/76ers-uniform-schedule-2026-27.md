@@ -2,8 +2,8 @@
 title: "76ers Jersey Schedule 2026-27: What The 76ers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2026-12-30"
-excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated December 30: every game's uniform, last game and next, with counts."
+updatedDate: "2027-01-01"
+excerpt: "What are the 76ers wearing tonight? Their 2026-27 jersey schedule, updated January 1: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #006BB6 0%, #ED174C 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["philadelphia-76ers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Wednesday, December 30.** The 76ers wore the white Association Edition jersey in their last game, a 128-85 win at the Kings on Tuesday, December 29. Next is Wednesday, December 30 at the Suns, in the white Association Edition jersey, with the Suns in the purple Icon Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Friday, January 1.** The 76ers wore the white Association Edition jersey in their last game, a 128-85 win at the Kings on Tuesday, December 29. Next is Friday, January 1 at the Bucks, in the white Association Edition jersey, with the Bucks in the green Icon Edition jersey. This page has every jersey in the 76ers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->
@@ -101,7 +101,7 @@ Icon Edition, Association Edition, Statement Edition, City Edition and Specter E
 
 **What are the Philadelphia 76ers wearing tonight?**
 
-The next 76ers game is Wednesday, December 30 at the Suns, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
+The next 76ers game is Friday, January 1 at the Bucks, in the white Association Edition jersey. Every other night is in the game-by-game table above, and each row flips to what was actually worn the morning after.
 
 **How many jerseys do the Philadelphia 76ers wear in a season?**
 
