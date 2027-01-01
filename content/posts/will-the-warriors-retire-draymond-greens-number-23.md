@@ -5,7 +5,13 @@ date: "2026-12-31"
 updatedDate: "2026-12-31"
 excerpt: "Yes. Warriors owner Joe Lacob said the team looks forward to raising Draymond Green's No. 23 to the rafters at Chase Center. No date is set. Here is what he said and who is already up there."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
-cardStyle: words
+coverImage: "/images/posts/will-the-warriors-retire-draymond-greens-number-23/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Golden State Warriors"
+  url: "https://x.com/warriors/status/2138785385392296392"
+  license: "via the team"
 kicker: NBA
 logoSrc: "/logos/leagues/nba.png"
 league: nba

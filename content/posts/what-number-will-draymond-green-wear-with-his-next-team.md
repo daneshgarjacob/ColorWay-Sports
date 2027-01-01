@@ -5,7 +5,13 @@ date: "2026-12-31"
 updatedDate: "2026-12-31"
 excerpt: "Draymond Green has worn No. 23 for his whole NBA career. It is taken or retired on four of the six teams most linked to him. Here is where he can keep it and where he cannot."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-number-will-draymond-green-wear-with-his-next-team/cover.jpg"
+coverImagePosition: "center top"
+coverImageFit: "cover"
+coverCredit:
+  author: "Golden State Warriors"
+  url: "https://x.com/warriors/status/2138773835482849743"
+  license: "via the team"
 kicker: NBA
 logoSrc: "/logos/leagues/nba.png"
 league: nba

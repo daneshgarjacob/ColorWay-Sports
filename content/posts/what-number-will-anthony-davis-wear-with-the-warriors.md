@@ -5,7 +5,13 @@ date: "2026-12-29"
 updatedDate: "2027-01-01"
 excerpt: "Anthony Davis will wear No. 3 with the Warriors, not the No. 23 he wore in Washington. Will Richard is giving up 3 and moving to 7. Here is why 3 makes sense and what happens to 23."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-number-will-anthony-davis-wear-with-the-warriors/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Golden State Warriors"
+  url: "https://x.com/warriors/status/2139087527051174300"
+  license: "via the team"
 kicker: NBA
 logoSrc: "/logos/leagues/nba.png"
 league: nba

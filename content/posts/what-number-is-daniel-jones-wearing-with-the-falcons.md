@@ -6,7 +6,13 @@ date: "2026-12-31"
 updatedDate: "2026-12-31"
 excerpt: "Daniel Jones wears No. 6 with the Atlanta Falcons. It is a new number for him in the NFL, and all three of his old ones, 8, 13 and 17, belong to Falcons teammates."
 gradient: "linear-gradient(135deg, #000000 0%, #4a0b15 55%, #A71930 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-number-is-daniel-jones-wearing-with-the-falcons/cover.jpg"
+coverImagePosition: "center 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Atlanta Falcons"
+  url: "https://x.com/AtlantaFalcons/status/2138315517072982294"
+  license: "via the team"
 kicker: NFL
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-atlanta-falcons.png"

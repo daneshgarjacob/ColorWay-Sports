@@ -3,10 +3,16 @@ title: "Why Is The Rose Bowl At Night This Year?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
-excerpt: "The Rose Bowl kicks off at 8 p.m. Eastern on Friday, January 1, after the sun is down in Pasadena. ESPN asked for a flexible start time, and the Rose Bowl agreed so it could keep January 1. It is the first Rose Bowl Game at night since 2006."
+updatedDate: "2027-01-01"
+excerpt: "Update: rain and flooding moved the Rose Bowl to Saturday, January 2, at 4 p.m. Eastern, so it is a day game after all. It was set for 8 p.m. Eastern on January 1, after sunset in Pasadena. ESPN asked for a flexible start time, and the Rose Bowl agreed so it could keep January 1. It is the first Rose Bowl Game at night since 2006."
 gradient: "linear-gradient(135deg, #0b1026 0%, #1b1f4a 55%, #b3122a 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-is-the-rose-bowl-at-night-this-year/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Rose Bowl Stadium"
+  url: "https://x.com/RoseBowlStadium/status/2138343396850982978"
+  license: "via the stadium"
 kicker: "Rose Bowl"
 logoSrc: "/logos/teams/ncaa-wake-forest-demon-deacons.png"
 logoSrc2: "/logos/teams/ncaa-texas-longhorns.png"
@@ -14,7 +20,9 @@ league: "college"
 teams: ["wake-forest-demon-deacons", "texas-longhorns"]
 ---
 
-**The Rose Bowl is at night because of television.** The game is a College Football Playoff quarterfinal, and ESPN put it in the last of the three New Year's Day time slots. Wake Forest and Texas kick off on Friday, January 1, at 8 p.m. Eastern, which is 5 p.m. in Pasadena.
+*Updated Friday, January 1: the game is no longer at night. The Rose Bowl Game [said](https://x.com/rosebowlgame/status/2139070736228876479) rain and flooding in Pasadena moved Wake Forest against Texas to Saturday, January 2, at 4 p.m. Eastern on ABC. That is 1 p.m. in Pasadena. The rest of this story explains why it was set for a night kickoff on January 1.*
+
+**The Rose Bowl was set for a night kickoff because of television.** The game is a College Football Playoff quarterfinal, and ESPN put it in the last of the three New Year's Day time slots. Wake Forest and Texas were set to kick off on Friday, January 1, at 8 p.m. Eastern, which is 5 p.m. in Pasadena.
 
 The Rose Bowl agreed to this ahead of time. Tournament of Roses CEO David Eads said on December 9 that ["ESPN requested flexibility with the game time"](https://www.altadena-now.com/main/town-life/tournament-of-roses-ceo-responds-to-rose-bowl-game-time-change/) as part of the deal to join the bigger playoff. What the Rose Bowl wanted most was to keep the game on January 1, and it did.
 
@@ -52,7 +60,7 @@ Clouds may hide it anyway. Rain is in the forecast.
 
 No. For the first time in its history, [the parade was postponed because of weather](https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled). The Tournament of Roses announced on Wednesday, December 30, that it will not be held on January 1 because of a major storm. On Thursday, December 31, it [confirmed the new date](https://tournamentofroses.com/weather-updates/). The parade is on Saturday, January 2, at 8 a.m. Pacific, 11 a.m. Eastern. That is the morning after the game.
 
-The game has not moved. The Rose Bowl said on Wednesday that it is still set for 5 p.m. Pacific on Friday, and that the worst of the storm is expected to miss the game.
+The game moved too. On Wednesday the Rose Bowl said it was still set for 5 p.m. Pacific on Friday. On Friday it postponed the game to Saturday, January 2, at 1 p.m. Pacific.
 
 ## What Does A Night Game Change About The Uniforms?
 
@@ -78,7 +86,7 @@ The south end zone. A new field-level club [opened there in September](https://m
 Television. ESPN asked for a flexible start time in the playoff deal, the Rose Bowl agreed so it could keep January 1, and ESPN put it in the 8 p.m. Eastern slot.
 
 **What time is the Rose Bowl?**
-8 p.m. Eastern, 7 p.m. Central and 5 p.m. Pacific on Friday, January 1, 2027, on ESPN.
+It was moved to Saturday, January 2, 2027, at 4 p.m. Eastern, 3 p.m. Central and 1 p.m. Pacific, on ABC. It had been set for 8 p.m. Eastern on Friday, January 1, on ESPN.
 
 **When was the last Rose Bowl at night?**
 January 4, 2006, Texas vs. USC.

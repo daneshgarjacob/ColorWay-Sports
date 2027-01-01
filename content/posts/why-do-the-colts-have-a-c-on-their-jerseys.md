@@ -6,7 +6,13 @@ date: "2027-01-01"
 updatedDate: "2027-01-01"
 excerpt: "The C on every Colts player's chest is a team logo, not a captain's patch. It has the shape of Indiana cut out of the middle, and it is part of the Indiana Nights uniform the Colts wore against the Bengals. The real captains wore two Cs that day."
 gradient: "linear-gradient(135deg, #0b0f14 0%, #002C5F 55%, #A2AAAD 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-do-the-colts-have-a-c-on-their-jerseys/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Indianapolis Colts"
+  url: "https://x.com/Colts/status/2136952750621790708"
+  license: "via the team"
 kicker: "Close Look"
 logoSrc: "/logos/teams/nfl-indianapolis-colts.png"
 league: nfl

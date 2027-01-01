@@ -6,7 +6,13 @@ date: "2026-12-31"
 updatedDate: "2026-12-31"
 excerpt: "Ohio's Arizona Bowl helmet is white, with a desert scene drawn in green inside the letters of OHIO: cactus, cliffs and desert plants. There is a tiny Bobcat in there too. What is on it, where to look, and when Ohio plays North Dakota State."
 gradient: "linear-gradient(135deg, #00694E 0%, #00694E 55%, #ffffff 56%, #CDA077 100%)"
-cardStyle: words
+coverImage: "/images/posts/what-is-on-ohios-arizona-bowl-helmet/cover.jpg"
+coverImagePosition: "center 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Ohio Football"
+  url: "https://x.com/OhioFootball/status/2139048496565236184"
+  license: "via the team"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/ncaa-conf-mac.png"
 league: "college"
@@ -50,7 +56,7 @@ It is a change from the usual lettering. The helmet in Ohio's own profile pictur
 
 ## What Else Is Ohio Wearing?
 
-Ohio has shown only the helmet so far. It is the visiting team in ESPN's listing, so a white jersey is expected. That part is not confirmed.
+Ohio showed the rest on Friday, January 1. Its [photos](https://x.com/OhioFootball/status/2139048496565236184) show an all white uniform: the white helmet, a white jersey and white pants.
 
 ## Our Grade: A
 

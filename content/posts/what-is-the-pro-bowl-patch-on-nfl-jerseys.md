@@ -6,7 +6,13 @@ date: "2027-01-01"
 updatedDate: "2027-01-01"
 excerpt: "The Pro Bowl patch is new this season. All 88 players voted to the Pro Bowl wear it on the chest in Week 17 only, then it comes off and goes into a trading card. A Pro Bowl decal stays on their helmets through the playoffs, with a gold number for players picked five or more times."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #2a2d34 55%, #8b919b 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-is-the-pro-bowl-patch-on-nfl-jerseys/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Cincinnati Bengals"
+  url: "https://x.com/Bengals/status/2138738358570647852"
+  license: "via the team"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/nfl.png"
 league: nfl

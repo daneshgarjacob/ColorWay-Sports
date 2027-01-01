@@ -3,10 +3,16 @@ title: "What Will Utah Wear In The Sugar Bowl? The Utes Are 14-0, And Unbeaten I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "Utah has not said what it will wear in the Sugar Bowl on January 15. It is 6-0 in red jerseys, 5-0 in white and 3-0 in black this season. Every option and its record, what Utah wore to beat Miami in the Fiesta Bowl, who it plays next, and what it wore when it beat Alabama in the 2009 Sugar Bowl."
 gradient: "linear-gradient(135deg, #CC0000 0%, #CC0000 34%, #ffffff 34%, #ffffff 66%, #111111 66%, #111111 100%)"
-cardStyle: words
+coverImage: "/images/posts/what-will-utah-wear-in-the-sugar-bowl/cover.jpg"
+coverImagePosition: "center 40%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Utah Football"
+  url: "https://x.com/Utah_Football/status/2138507660526014736"
+  license: "via the team"
 kicker: "Uniform News"
 logoSrc: "/logos/teams/ncaa-utah-utes.png"
 league: "college"
@@ -25,7 +31,7 @@ The game is **Friday, January 15, at 7:30 p.m. Eastern on ABC and ESPN**, at the
 ## Quick Answers
 
 - **What is Utah wearing in the Sugar Bowl?** Utah has not announced it.
-- **Who does Utah play?** The winner of the Cotton Bowl, No. 3 Notre Dame or No. 11 Iowa. They play Friday, January 1, at noon Eastern on TNT.
+- **Who does Utah play?** No. 3 Notre Dame, which beat No. 11 Iowa 34-21 in the Cotton Bowl on January 1.
 - **Is Utah the home team?** Yes, in ESPN's listing. Utah is the No. 2 seed, higher than either possible opponent.
 - **What did Utah wear in the Fiesta Bowl?** The icy white helmet, a black jersey and black pants.
 
@@ -82,7 +88,7 @@ Friday, January 15, 2027, at 7:30 p.m. Eastern (5:30 p.m. Mountain) on ABC and E
 
 **Who will Utah play in the Sugar Bowl?**
 
-The Cotton Bowl winner, Notre Dame or Iowa.
+Notre Dame, which beat Iowa 34-21 in the Cotton Bowl.
 
 **Has Utah won a Sugar Bowl before?**
 

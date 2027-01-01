@@ -4,7 +4,13 @@ category: NHL
 date: "2026-12-31"
 excerpt: "Nikita Kucherov wears No. 86, and the Lightning have suspended him until he is traded. We checked the eight teams ESPN named as possible trades. No. 86 is open at all eight."
 gradient: "linear-gradient(135deg, #002868 0%, #00143a 60%, #5b7fc4 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-number-will-nikita-kucherov-wear-with-his-new-team/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Tampa Bay Lightning"
+  url: "https://x.com/TBLightning/status/2111621410879836577"
+  license: "via the team"
 kicker: NHL
 logoSrc: "/logos/leagues/nhl.png"
 logoSrc2: "/logos/teams/nhl-tampa-bay-lightning.png"
