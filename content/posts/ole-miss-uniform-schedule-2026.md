@@ -3,7 +3,7 @@ title: "Ole Miss Uniform Schedule 2026: Every Jersey and When the Rebels Wear It
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-30"
+updatedDate: "2026-12-31"
 excerpt: "The Ole Miss 2026 uniform schedule: red and navy home jerseys, powder blue alternates, the white road set, Realtree helmets, and every Rebels game week by week."
 gradient: "linear-gradient(135deg, #14213D 0%, #CE1126 60%, #6CACE4 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Ole Miss opened 2026 in the navy helmet, navy jersey and gray pants against Louisville, then switched to the red jersey with the same helmet and pants against Charlotte. This is the full Ole Miss 2026 uniform schedule: the red and navy home jerseys, the powder blue alternate, the white road set, four helmet shells including the Realtree camo, and a week-by-week outlook for all twelve games, starting with Lane Kiffin's return to Oxford with LSU on September 19. We update this page as each combination is confirmed.
 
-**Update, December 30:** Ole Miss will wear the **powder blue set** against USC in the Las Vegas Bowl on Thursday, December 31, at 3:45 p.m. ET on ESPN: ★ confirmed by the photos it posted on December 29, captioned "Iced out on the strip," which show the **powder blue helmet, powder blue jersey and white pants**, with the Las Vegas Bowl patch on the chest. It is the same set it wore against LSU on September 19 and Auburn on October 31. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ Ole Miss beat USC **35-24** in the **Las Vegas Bowl** in a **powder blue helmet, powder blue jersey and white pants**, as ESPN's game highlights show. USC wore a cardinal helmet, cardinal jersey and gold pants. The Rebels finished 9-4. Ole Miss wore what it had shown in the photos it posted on December 29, captioned "Iced out on the strip," with the Las Vegas Bowl patch on the chest. It is the same set it wore against LSU on September 19 and Auburn on October 31. Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/OleMissFB/status/2138113660690305173"></a></blockquote>
@@ -98,7 +98,7 @@ Ole Miss dresses more like a closet than a uniform. Nike supplies three primary 
 
 ## The Bottom Line
 
-Through the first five games, Ole Miss showed the navy and red jerseys under the navy helmet over gray pants, and then went to the full powder blue set for LSU, which is exactly the pattern: traditional looks for the ordinary weeks, powder blue for the night the season turns on. On the road it wore the powder blue helmet, white jersey and white pants at Florida, Vanderbilt and Texas, then a white helmet with the powder blue stripe over a white jersey and white pants at Oklahoma. Ole Miss posted the Realtree helmet for Missouri on October 17, a gray and white camo shell with a red jersey and gray pants, and went navy, navy, gray against Georgia on November 7. For Military Appreciation against Wofford, it brought the camo helmet back with a stars and stripes script, over a navy jersey and gray pants. The Egg Bowl, at home on November 27, is last. The grid above has every game, and we star each cell as the uniform is confirmed.
+Through the first five games, Ole Miss showed the navy and red jerseys under the navy helmet over gray pants, and then went to the full powder blue set for LSU, which is exactly the pattern: traditional looks for the ordinary weeks, powder blue for the night the season turns on. On the road it wore the powder blue helmet, white jersey and white pants at Florida, Vanderbilt and Texas, then a white helmet with the powder blue stripe over a white jersey and white pants at Oklahoma. Ole Miss posted the Realtree helmet for Missouri on October 17, a gray and white camo shell with a red jersey and gray pants, and went navy, navy, gray against Georgia on November 7. For Military Appreciation against Wofford, it brought the camo helmet back with a stars and stripes script, over a navy jersey and gray pants. It wore a red jersey in the Egg Bowl on November 27, then ended the season in the full powder blue set in the Las Vegas Bowl. The grid above has every regular season game.
 
 Want every big game in one place? Our [college football Week 3 uniform guide](/stories/college-football-week-3-uniforms-2026) has what every top team is wearing this Saturday.
 
@@ -106,7 +106,7 @@ Want every big game in one place? Our [college football Week 3 uniform guide](/s
 
 **What jersey is Ole Miss wearing this week?**
 
-Ole Miss wore its Military Appreciation uniform against Wofford at home on Saturday, November 21: a gray and white camo helmet with a stars and stripes Ole Miss script, a navy jersey and gray pants, as posted by the team on November 19 and confirmed from the game broadcast. Ole Miss won 59-17. It closed the regular season in the Egg Bowl against Mississippi State at home on Friday, November 27, in a powder blue helmet, red jersey and gray pants, confirmed from ESPN's game highlights, and won 41-17. The week-by-week grid above lists every game, and we update it as combinations are confirmed.
+The season is over. In the Las Vegas Bowl on Thursday, December 31, Ole Miss wore a powder blue helmet, powder blue jersey and white pants, as ESPN's game highlights show, and beat USC 35-24 to finish 9-4. Before that, it closed the regular season in the Egg Bowl against Mississippi State at home on Friday, November 27, in a powder blue helmet, red jersey and gray pants, confirmed from ESPN's game highlights, and won 41-17. The grid above lists every regular season game.
 
 **What are Ole Miss's football uniforms for 2026?**
 

@@ -13,9 +13,9 @@ teams: ["usc-trojans", "big-ten"]
 resurfaceOnUpdate: true
 ---
 
-USC opened in Week 0, which put the Trojans on the field before almost everybody, and through ten games the Trojans are 7-3. This is the full USC 2026 uniform schedule: the cardinal home set, the white road set, gold pants with both, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
+USC opened in Week 0, which put the Trojans on the field before almost everybody, and the Trojans finished 9-4. This is the full USC 2026 uniform schedule: the cardinal home set, the white road set, gold pants with both, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 31:** ★ USC posted a photo on Wednesday night of three players in the **cardinal helmet, cardinal jersey and gold pants** in Las Vegas, with the Las Vegas Bowl patch on the chest above the Nike logo, across from the Big Ten logo. USC plays Ole Miss in the **Las Vegas Bowl** on Thursday, December 31, at 3:45 p.m. ET on ESPN, at Allegiant Stadium. We had expected white, because USC is the visiting team in ESPN's listing. Ole Miss posted its powder blue helmet, powder blue jersey and white pants, so both teams have shown a colored jersey. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ USC lost the **Las Vegas Bowl** to Ole Miss, **35-24**, in a **cardinal helmet, cardinal jersey and gold pants**, as ESPN's game highlights show. Ole Miss wore a powder blue helmet, powder blue jersey and white pants, so both teams were in color. The Trojans finished 9-4. USC wore what it had posted on Wednesday night, with the Las Vegas Bowl patch on the chest above the Nike logo, across from the Big Ten logo. We had expected white, because USC was the visiting team in ESPN's listing. Every bowl matchup is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/uscfb/status/2138492845720006869"></a></blockquote>
@@ -94,7 +94,7 @@ Cardinal at home, white on the road, gold pants always. USC has one of the three
 
 **What jersey is USC wearing this week?**
 
-USC wore the cardinal helmet, cardinal jersey and gold pants at UCLA on Saturday, November 28, as it posted before the game, and won 45-10. UCLA wore the gold helmet, blue jersey and gold pants, with both teams in color as they have been allowed since 2008. That was the regular season finale, so USC's next game is the Las Vegas Bowl against Ole Miss on Thursday, December 31.
+The season is over. In the Las Vegas Bowl on Thursday, December 31, USC wore a cardinal helmet, cardinal jersey and gold pants, as ESPN's game highlights show, and lost 35-24 to Ole Miss to finish 9-4. Before that, USC wore the same set at UCLA on Saturday, November 28, and won 45-10. UCLA wore the gold helmet, blue jersey and gold pants, with both teams in color as they have been allowed since 2008.
 
 **What are USC's uniforms for 2026?**
 

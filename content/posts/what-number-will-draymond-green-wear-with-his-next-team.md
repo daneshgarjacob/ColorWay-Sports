@@ -2,6 +2,7 @@
 title: "What Number Will Draymond Green Wear With His Next Team?"
 category: NBA
 date: "2026-12-31"
+updatedDate: "2026-12-31"
 excerpt: "Draymond Green has worn No. 23 for his whole NBA career. It is taken or retired on four of the six teams most linked to him. Here is where he can keep it and where he cannot."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
 cardStyle: words
@@ -47,7 +48,7 @@ What about No. 32, the number he wore at Saginaw High School? The Lakers retired
 
 ## Where Is Draymond Green Going?
 
-Nobody knows yet. As of Thursday afternoon, December 31, the trade that sends him to Washington was not official. This is what has been reported:
+Nobody knows yet. The trade that sends him to Washington became official on Thursday, December 31, when [both teams announced it](https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors). He may never play there. [ESPN reported](https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards) on Thursday that the Wizards are letting him stay away from the team while they look for a trade. This is what had been reported before that:
 
 - **Staying in Washington:** Jake Fischer of The Stein Line reported that the Wizards [hope to keep Green](https://x.com/JakeLFischer/status/2138109908390183306) if a bigger trade does not come together. David Aldridge of The Athletic reported that Green [has not ruled out playing there](https://www.goldenstateofmind.com/warriors-news/114441/draymond-green-not-ruling-out-playing-for-wizards).
 - **Another trade:** USA Today's Mark Giannotto reported that the Wizards [plan to use up their trade options](https://sports.yahoo.com/nba/articles/wizards-intend-exhaust-trade-options-225807943.html) before they consider a buyout.
@@ -63,7 +64,7 @@ It is for Jason Richardson. Green's [official NBA bio](https://www.nba.com/playe
 
 Richardson wore 23 at Michigan State and then with the Warriors. Green did the same thing. "J-Rich at Michigan State, number 23, Warriors, number 23," Green [said in 2019](https://clutchpoints.com/warriors-news-draymond-green-explains-decision-wear-jason-richardson-jersey-throwback-night/), after he wore a Richardson jersey on a throwback night.
 
-Michigan State [retired Green's No. 23](https://www.nba.com/warriors/news-blogs/green-college-jersey-retirement-20191203) on December 3, 2019. The Warriors have not said if they will do the same. We looked at that in [will the Warriors retire Draymond Green's No. 23](/stories/will-the-warriors-retire-draymond-greens-number-23).
+Michigan State [retired Green's No. 23](https://www.nba.com/warriors/news-blogs/green-college-jersey-retirement-20191203) on December 3, 2019. The Warriors plan to do the same. Owner Joe Lacob said on Thursday that the team looks forward to the day his No. 23 is [raised to the rafters at Chase Center](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis). More on that in [will the Warriors retire Draymond Green's No. 23](/stories/will-the-warriors-retire-draymond-greens-number-23).
 
 ## When Would He Play At Chase Center Again?
 

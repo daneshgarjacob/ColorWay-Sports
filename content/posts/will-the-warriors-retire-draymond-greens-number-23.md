@@ -2,7 +2,8 @@
 title: "Will The Warriors Retire Draymond Green's No. 23?"
 category: NBA
 date: "2026-12-31"
-excerpt: "The Warriors have not said they will retire Draymond Green's No. 23. Anthony Davis is not taking it, though, and NBA.com has called it likely. Here is what we know and who is already in the rafters."
+updatedDate: "2026-12-31"
+excerpt: "Yes. Warriors owner Joe Lacob said the team looks forward to raising Draymond Green's No. 23 to the rafters at Chase Center. No date is set. Here is what he said and who is already up there."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
 cardStyle: words
 kicker: NBA
@@ -11,9 +12,11 @@ league: nba
 teams: []
 ---
 
-**The Warriors have not announced that they will retire Draymond Green's No. 23.** There are good reasons to think it could happen one day. Nobody is lined up to wear it next. Even Anthony Davis, who wore 23 in Washington, is taking No. 3 instead.
+*Updated Thursday evening, December 31: the Warriors now say Green's No. 23 is going to the rafters. When we first published this story earlier in the day, the team had not said anything about it.*
 
-Green wore 23 for all 15 of his seasons in Golden State. This week the Warriors agreed to trade him to the Washington Wizards for Davis. As of Thursday afternoon, December 31, that trade was not official.
+**Yes. The Warriors plan to retire Draymond Green's No. 23.** Owner Joe Lacob said so on Thursday, December 31, in the [team's announcement of the trade](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis). "We look forward to the day his No. 23 is raised to the rafters at Chase Center," he said. The team has not given a date. Nobody is lined up to wear 23 next. Even Anthony Davis, who wore it in Washington, is taking No. 3 instead.
+
+Green wore 23 for all 15 of his seasons in Golden State. The trade that sends him to the Washington Wizards for Davis became official on Thursday.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DaltonJ_Johnson/status/2138452920849031428"></a></blockquote>
@@ -21,11 +24,11 @@ Green wore 23 for all 15 of his seasons in Golden State. This week the Warriors 
 
 ## What Has Been Said So Far
 
-- **The team:** Nothing about the number. Coach Steve Kerr said he [will not talk about the players in the trade](https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets) until it is final. "As soon as it's finalized, I will be happy to pour my heart out to you," he said.
+- **The team:** Lacob's statement came out with the trade announcement on Thursday. [ESPN reported](https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey) that the Warriors will retire the number.
 - **NBC Bay Area:** Its story on Davis's new number said it is [possible that no other player will wear 23](https://www.nbcbayarea.com/nba/golden-state-warriors/anthony-davis-trade-jersey-number-locker-space/4197854/) for Golden State again.
 - **NBA.com:** Its page on the team's retired numbers says it [seems likely](https://www.nba.com/news/numbers-retired-by-golden-state-warriors) that Green and Stephen Curry will have their numbers retired when their careers end. That was written before the trade.
 
-None of that is a promise from the Warriors.
+The last piece missing is a date.
 
 ## Which Numbers Have The Warriors Retired?
 
@@ -43,7 +46,7 @@ The Warriors [retired his No. 9](https://www.nba.com/news/warriors-to-retire-and
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/warriors/status/1884287706538336624"></a></blockquote>
 </div>
 
-Green is 36 and still playing. If the Warriors follow the same order with him, a ceremony would wait until he retires.
+Green is 36 and still playing. The Warriors have not said when his number will go up. If they follow the same order with him, a ceremony would wait until he retires.
 
 ## What Green Did In No. 23
 
@@ -71,12 +74,12 @@ Michigan State [retired Green's No. 23](https://www.nba.com/warriors/news-blogs/
 
 Green may wear 23 somewhere else first. It is open with some of the teams linked to him and blocked with others. We checked each one in [what number Draymond Green will wear with his next team](/stories/what-number-will-draymond-green-wear-with-his-next-team). For the player coming the other way, see [what number Anthony Davis will wear with the Warriors](/stories/what-number-will-anthony-davis-wear-with-the-warriors).
 
-We will update this page if the Warriors announce anything.
+We will update this page when the Warriors set a date.
 
 ## Quick Answers
 
 **Is Draymond Green's No. 23 retired by the Warriors?**
-No. The team has not announced any plan to retire it.
+Not yet, but it will be. Owner Joe Lacob said on December 31, 2026, that the team looks forward to raising it to the rafters at Chase Center. No date has been announced.
 
 **Will Anthony Davis wear 23 for the Warriors?**
 No. He will wear No. 3, according to NBC Sports Bay Area and ESPN.

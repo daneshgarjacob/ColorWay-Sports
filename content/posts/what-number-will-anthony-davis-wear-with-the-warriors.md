@@ -20,7 +20,7 @@ teams: []
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DaltonJ_Johnson/status/2138452920849031428"></a></blockquote>
 </div>
 
-The number comes from reporters, not from a team announcement. The trade is not official yet either. As of Thursday afternoon, December 31, neither team had announced it. ESPN's sources expected it to be done by Thursday night, with Davis playing his first game on Saturday, January 2, at home against the Nets.
+The trade is official. [The Warriors announced it](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis) on Thursday, December 31, and [so did the Wizards](https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors). The Warriors' announcement does not mention a number, so No. 3 still comes from reporters. ESPN expects Davis to play his first game on Saturday, January 2, at home against the Nets.
 
 ESPN's Shams Charania reported the deal on Tuesday, December 29. Davis goes to Golden State. Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick go to Washington.
 
@@ -30,7 +30,7 @@ ESPN's Shams Charania reported the deal on Tuesday, December 29. Davis goes to G
 
 ## Two No. 23s, Traded For Each Other
 
-This is the odd part. Davis wore No. 23 in Washington. Green wore No. 23 in Golden State. When the trade goes through, each team loses its No. 23 and gets the other team's No. 23 back.
+This is the odd part. Davis wore No. 23 in Washington. Green wore No. 23 in Golden State. With the trade done, each team loses its No. 23 and gets the other team's No. 23 back.
 
 Davis is not taking Green's 23. He goes back to 3, and 23 stays empty in Golden State. Davis does get Green's old locker at Chase Center. His name and a No. 3 jersey were already there on Wednesday night.
 
@@ -54,15 +54,15 @@ Davis has worn two numbers in the NBA, and 23 is the one he started with.
 
 ## What Happens To Green's No. 23?
 
-Green wore No. 23 for the Warriors from 2012 until this week. He won four championships in it. With Davis in 3, nobody on the Warriors will be wearing 23 once Green is gone.
+Green wore No. 23 for the Warriors from 2012 until this week. He won four championships in it. With Davis in 3, nobody on the Warriors is wearing 23.
 
-The Warriors have not announced any plan for the number. We looked at the history and the current list in [will the Warriors retire Draymond Green's No. 23](/stories/will-the-warriors-retire-draymond-greens-number-23).
+The Warriors plan to retire it. Owner Joe Lacob said on Thursday that the team looks forward to the day the number is [raised to the rafters at Chase Center](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis). No date is set. We have the history and the current list in [will the Warriors retire Draymond Green's No. 23](/stories/will-the-warriors-retire-draymond-greens-number-23).
 
 ## What About Draymond Green In Washington?
 
 With Davis gone, 23 opens up in Washington. If Green plays there, he can keep it. He would follow Michael Jordan and Davis as a famous No. 23 for the Wizards.
 
-It is not clear that he will play there. The Wizards could keep him, trade him or buy out his contract. We checked the teams most linked to him in [what number Draymond Green will wear with his next team](/stories/what-number-will-draymond-green-wear-with-his-next-team).
+He may not play there. [ESPN reported](https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards) on Thursday that the Wizards are letting him stay away while they look for a trade. We checked the teams most linked to him in [what number Draymond Green will wear with his next team](/stories/what-number-will-draymond-green-wear-with-his-next-team).
 
 Moody has a harder time with his number. He wore No. 4 with the Warriors, and rookie AJ Dybantsa has 4 in Washington.
 
@@ -77,7 +77,7 @@ The Warriors and Wizards still have both of their games left this season:
 
 If Green is still with the Wizards on March 4, he would be back at Chase Center in a different jersey and maybe the same number.
 
-We will update this page when the trade is official. For every other switch this season, see [every new NBA jersey number for 2026-27](/stories/nba-new-jersey-numbers-2026-27).
+For every other switch this season, see [every new NBA jersey number for 2026-27](/stories/nba-new-jersey-numbers-2026-27).
 
 ## Quick Answers
 
@@ -88,7 +88,7 @@ No. 3, according to NBC Sports Bay Area and ESPN.
 Will Richard. He started this season in 3 and is moving to No. 7.
 
 **Is the Anthony Davis trade official?**
-Not as of Thursday afternoon, December 31. ESPN reported it was expected to be final by Thursday night.
+Yes. The Warriors and the Wizards both announced it on Thursday, December 31, 2026.
 
 **What number did Anthony Davis wear with the Wizards?**
 No. 23.
