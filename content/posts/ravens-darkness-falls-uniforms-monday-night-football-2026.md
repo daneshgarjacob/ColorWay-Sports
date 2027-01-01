@@ -3,7 +3,7 @@ title: "Ravens Wore Darkness Falls Vs. Chargers On Monday Night Football: Matte 
 author: "jake-daneshgar"
 category: NFL
 date: "2026-11-10"
-updatedDate: "2026-12-28"
+updatedDate: "2026-12-31"
 excerpt: "The Ravens debuted their all-black Darkness Falls uniform against the Chargers on Monday Night Football, November 16, at M&T Bank Stadium: the matte black Darkness helmet with the red-eyed raven, a black jersey and black pants. The Chargers wore white over powder blue and won 23-20. Every detail, the dates it returns and our grades."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #1a1040 60%, #9b1c1c 130%)"
 coverImage: "/images/posts/ravens-uniforms-2026-reveal/HGELA32bMAAl3Td.jpg"
@@ -42,7 +42,7 @@ homepageHero: "2026-11-16"
 - **Who won?** The Chargers, 23-20.
 - **What did the Chargers wear?** The white helmet with the gold facemask, white jerseys with powder blue numbers and powder blue pants.
 - **Was this the first time the Darkness helmet was worn?** Yes, in the regular season. The Ravens revealed it in April as part of The Next Flight.
-- **Will the Ravens wear it again?** Yes, on Thursday, December 31, at the Bengals, with the Darkness helmet. [Why the Ravens are wearing all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
+- **Will the Ravens wear it again?** They did, on Thursday, December 31, at the Bengals, with the Darkness helmet, a 37-30 loss in overtime. [Why the Ravens wore all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
 - **Our grade:** A- for the uniform when it was revealed, the best thing in The Next Flight. On the night, against its own dark field, it was a C, and the matchup a B. [Full grades](/stories/ravens-chargers-monday-night-football-uniforms-graded-2026).
 
 ## What The Ravens Wore Against The Chargers
@@ -81,11 +81,11 @@ Yes. Blackout uniforms are usually lazy: a black jersey, black pants and nothing
 
 The one thing holding it back from an A: purple is down to the trim. A team whose whole identity is purple and black has built its best uniform with purple only on the number outlines and the sleeves. On Monday night the bigger problem was the field: with black end zones and a dark midfield logo, the uniform blended into the turf on TV. We break that down in [our Monday night grades](/stories/ravens-chargers-monday-night-football-uniforms-graded-2026).
 
-## When The Ravens Wear Black Again
+## When The Ravens Wore Black Again
 
-- **Week 17 at Cincinnati**, Thursday, December 31, at 8:15 p.m. ET.
+- **Week 17 at Cincinnati**, Thursday, December 31. Final: Bengals 37, Ravens 30 (OT).
 
-The Ravens posted it on December 28: the Darkness helmet, black jersey, black pants and black socks. More in [why the Ravens are wearing all black against the Bengals](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football). We once had the black jersey in Week 14 against Tampa Bay, but the team wore purple over white. Every date is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026), and we log what both teams actually wear in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
+The Ravens posted it on December 28: the Darkness helmet, black jersey, black pants and black socks. More in [why the Ravens wore all black against the Bengals](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football). We once had the black jersey in Week 14 against Tampa Bay, but the team wore purple over white. Every date is on our [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026), and we log what both teams actually wear in the [NFL uniform tracker](/stories/nfl-uniform-tracker-2026).
 
 ## Frequently Asked Questions
 
@@ -117,9 +117,9 @@ Three: the primary black helmet, the metallic purple Purple Rising helmet with g
 
 The white helmet with the gold facemask, the white jersey with powder blue numbers and powder blue pants, as published in the Chargers' 2026 uniform schedule.
 
-**When do the Ravens wear black again?**
+**When did the Ravens wear black again?**
 
-Thursday, December 31, 2026, at the Cincinnati Bengals. The team posted the full Darkness Falls uniform, helmet included, on December 28.
+Thursday, December 31, 2026, at the Cincinnati Bengals, a 37-30 loss in overtime. They wore the full Darkness Falls uniform, helmet included.
 
 **What is The Next Flight?**
 

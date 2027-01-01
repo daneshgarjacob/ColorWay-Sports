@@ -3,7 +3,7 @@ title: "The Avalanche Are 10-1-0 In Their Burgundy Home Sweater And 8-7-1 In Whi
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-03"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-31"
 excerpt: "The Colorado Avalanche are 10-1-0 in their burgundy home sweater through December 16, a .909 points percentage, the best of any NHL sweater worn at least eight times, with 5.18 goals a game. They are 3-1-0 in the white Hometown Remix, 0-0-3 in the navy alternate and 8-7-1 in the white road sweater. Every Avalanche game by sweater from our own log, and when burgundy is back."
 gradient: "linear-gradient(135deg, #6F263D 0%, #6F263D 55%, #236192 130%)"
 cardStyle: words
@@ -19,6 +19,8 @@ teams: ["colorado-avalanche"]
 Add the white Hometown Remix, **3-1-0**, and Colorado is **13-2-0** in its two main home looks. Everywhere else it is ordinary: **8-7-1** in the white road sweater and **0-0-3** in the navy alternate. The Avalanche are **21-9-4** overall.
 
 These records come from our own log. ColorWay Sports records the sweater the Avalanche wear in every game, checks it against game photos, and pairs it with the final score. NHL records are wins, regulation losses and overtime or shootout losses. Every number below runs through December 16, ending with the 5-3 win over the Islanders at Ball Arena on Wednesday, December 16, in burgundy, confirmed from the Altitude broadcast frames.
+
+**Update, December 31:** Colorado wore the **cream Winter Classic sweater** with burgundy helmets for the first time and lost 2-1 to the Mammoth outdoors at Rice-Eccles Stadium, so it is **0-1-0** in cream. It wears it again on Monday, January 4 against the Golden Knights. The tables below still run through December 16; the [Avalanche uniform records page](/uniform-records/colorado-avalanche) has the later games.
 
 ## Quick Answers
 
@@ -179,7 +181,7 @@ The burgundy home sweater, with the Islanders in white, at Ball Arena on Wednesd
 
 **When do the Avalanche wear the Winter Classic jersey?**
 
-Twice: outdoors at Utah on December 31 and at home against Vegas on January 4.
+Twice: outdoors at Utah on December 31, a 2-1 loss, and at home against Vegas on January 4.
 
 **Does the burgundy jersey make the Avalanche win?**
 

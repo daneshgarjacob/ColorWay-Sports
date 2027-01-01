@@ -3,8 +3,8 @@ title: "What Is Baylor Wearing In The Texas Bowl? A White Helmet With The Baylor
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-30"
-updatedDate: "2026-12-30"
-excerpt: "Baylor will wear a white helmet with the gold Baylor script, a white jersey and green pants against Missouri in the Texas Bowl on New Year's Eve, from the photos the team posted on December 30. What the uniform looks like, kickoff and TV, Baylor's record in this combination, and what Missouri is expected to wear."
+updatedDate: "2026-12-31"
+excerpt: "Baylor wore a white helmet with the gold Baylor script, a white jersey and green pants against Missouri in the Texas Bowl on New Year's Eve and lost 31-28. What the uniform looks like, Baylor's record in this combination, and the gold jersey Missouri wore."
 gradient: "linear-gradient(135deg, #154734 0%, #154734 55%, #FFB81C 56%, #000000 100%)"
 cardStyle: words
 kicker: "Uniform News"
@@ -14,9 +14,9 @@ league: "college"
 teams: ["baylor-bears", "missouri-tigers"]
 ---
 
-**Baylor will wear a white helmet, a white jersey and green pants in the Texas Bowl.** The team posted photos of the uniform on **Wednesday, December 30**, captioned "Ridin' the current" with two white squares and a green one. The white helmet has **"Baylor" in gold script** on the side.
+**Baylor wore a white helmet, a white jersey and green pants in the Texas Bowl, and lost to Missouri 31-28.** ESPN's game photo and highlights show it was the uniform the team had posted. The team posted photos of the uniform on **Wednesday, December 30**, captioned "Ridin' the current" with two white squares and a green one. The white helmet has **"Baylor" in gold script** on the side.
 
-The game is **Thursday, December 31, at 7:30 p.m. Eastern on ESPN**, against **Missouri** at NRG Stadium in Houston.
+The game was **Thursday, December 31**, at NRG Stadium in Houston. **Missouri** wore a black helmet, a gold jersey and black pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BUFootball/status/2138352752468312109"></a></blockquote>
@@ -25,10 +25,10 @@ The game is **Thursday, December 31, at 7:30 p.m. Eastern on ESPN**, against **M
 
 ## Quick Answers
 
-- **What is Baylor wearing in the Texas Bowl?** A white helmet with the gold Baylor script, a white jersey and green pants.
-- **When is the Texas Bowl?** Thursday, December 31, 7:30 p.m. Eastern on ESPN, at NRG Stadium in Houston.
-- **Who is the home team?** Missouri, in ESPN's listing. Baylor is listed as the visitor, which is why it is in white.
-- **What is Missouri wearing?** Missouri has not posted its uniform. It is expected in its black jersey, which it wore in six of its seven home games.
+- **What did Baylor wear in the Texas Bowl?** A white helmet with the gold Baylor script, a white jersey and green pants.
+- **Who won the Texas Bowl?** Missouri, 31-28.
+- **Who was the home team?** Missouri, in ESPN's listing. Baylor was listed as the visitor, and it wore white.
+- **What did Missouri wear?** A black helmet with the gold block M, a gold jersey and black pants.
 
 ## The Uniform, Piece By Piece
 
@@ -47,16 +47,19 @@ About 20 minutes before the photos, Baylor posted a video of the helmet captione
 
 ## Baylor In White, White And Green This Season
 
-From our [Baylor 2026 uniform schedule](/stories/baylor-uniform-schedule-2026), Baylor wore a white helmet, white jersey and green pants twice in the regular season, both on the road, and went **1-1**:
+From our [Baylor 2026 uniform schedule](/stories/baylor-uniform-schedule-2026), Baylor wore a white helmet, white jersey and green pants three times, never at home, and went **1-2**:
 
 - **October 3 at Arizona State:** won 55-19. Arizona State wore all maroon.
 - **November 14 at BYU:** lost 28-7.
+- **December 31 vs. Missouri, Texas Bowl:** lost 31-28.
 
 The green pants are what keep the road set from being all white.
 
-## What Missouri Is Expected To Wear
+## What Missouri Wore
 
-Missouri finished the regular season **7-5** and is the home team in ESPN's listing. It has not posted its uniform, so the black jersey is our expectation, not a confirmed look. From our [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026), Missouri wore a black jersey in six of its seven home games:
+Missouri wore a **black helmet with the gold block M, a gold jersey and black pants**. It posted the full uniform about three hours before kickoff, with the Kinder's Texas Bowl patch on the chest, and ESPN's game photo and highlights show it on the field. Missouri finished **8-5**.
+
+We had expected black. From our [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026), Missouri wore a black jersey in six of its seven home games:
 
 - **September 19 vs. Troy:** black helmet, black jersey, old gold pants, the throwback set.
 - **October 3 vs. Florida:** black helmet, black jersey, gold pants.
@@ -69,17 +72,17 @@ The one home game in white was the opener against Arkansas-Pine Bluff.
 
 ## Frequently Asked Questions
 
-**What is Baylor wearing against Missouri?**
+**What did Baylor wear against Missouri?**
 
 A white helmet with "Baylor" in gold script on the side, a white jersey with green numbers and green pants. Baylor posted photos of the uniform on December 30.
 
-**What time is the Texas Bowl and what channel is it on?**
+**What was the final score of the Texas Bowl?**
 
-Thursday, December 31, at 7:30 p.m. Eastern on ESPN, at NRG Stadium in Houston.
+Missouri 31, Baylor 28, on Thursday, December 31, at NRG Stadium in Houston.
 
-**What will Missouri wear in the Texas Bowl?**
+**What did Missouri wear in the Texas Bowl?**
 
-Missouri has not posted its uniform. It is listed as the home team, and it is expected in its black jersey.
+A black helmet with the gold block M, a gold jersey and black pants.
 
 **Does Baylor's Texas Bowl jersey have a patch?**
 
@@ -92,5 +95,3 @@ Yes. The Kinder's Texas Bowl patch is on the chest, above the Nike logo.
 - **Missouri's full season:** [Missouri 2026 uniform schedule](/stories/missouri-uniform-schedule-2026).
 - **Also on New Year's Eve:** [Ole Miss and powder blue at the Las Vegas Bowl](/stories/ole-miss-powder-blue-las-vegas-bowl-usc-2026).
 - **Game page:** [Texas Bowl](/bowl-games/texas-bowl-2026).
-
-We update this page when Missouri posts its uniform, and with the result.

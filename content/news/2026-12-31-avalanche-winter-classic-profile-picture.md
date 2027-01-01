@@ -12,6 +12,6 @@ linkLabel: "Both Winter Classic jerseys, up close"
 
 **Up close:** the C is filled with a ski-sweater pattern of zigzags, diamonds and a snowflake. The banner at the top of the team's page changed too. It has the same C on a burgundy diamond.
 
-**The game:** Colorado plays the Utah Mammoth on Thursday, December 31, at 6 p.m. ET at Rice-Eccles Stadium in Salt Lake City, on TNT, truTV and HBO Max. The Avalanche will wear the C on a cream jersey with burgundy helmets.
+**Final: Mammoth 2, Avalanche 1.** Colorado wore the C on a cream jersey with burgundy helmets, burgundy gloves and burgundy pants in the Winter Classic on Thursday, December 31, at Rice-Eccles Stadium in Salt Lake City, as ESPN's game photo and highlights show. The Mammoth wore Mountain Blue with brown pants.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Avalanche/status/2138320795122405799"></a></blockquote>

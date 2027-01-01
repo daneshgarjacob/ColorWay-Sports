@@ -4,7 +4,7 @@ author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-30"
 updatedDate: "2026-12-31"
-excerpt: "NFL Week 17 uniforms (Dec. 31-Jan. 4): the Ravens wear all-black Darkness Falls against the Bengals in the all-white White Bengal on New Year's Eve, the Chargers wear the navy Super Chargers uniform against the Chiefs on Saturday night, the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at Dallas, plus every other game."
+excerpt: "NFL Week 17 uniforms (Dec. 31-Jan. 4): the Ravens wore all-black Darkness Falls against the Bengals in the all-white White Bengal on New Year's Eve, a 37-30 Bengals win, the Chargers wear the navy Super Chargers uniform against the Chiefs on Saturday night, the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at Dallas, plus every other game."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #1c1c22 55%, #FB4F14 135%)"
 coverImage: "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.jpg"
 coverImagePosition: "center top"
@@ -20,13 +20,15 @@ teams: []
 resurfaceOnUpdate: true
 ---
 
-Week 17 of the 2026 NFL season runs from Thursday, December 31 to Monday, January 4: 16 games on four days, with no byes. It opens on New Year's Eve with black against white, the **Ravens in all-black Darkness Falls** at the **Bengals in the all-white White Bengal**. On Saturday night the **Chargers wear the all-navy Super Chargers uniform** against the Chiefs. On Sunday the **Dolphins wear Dark Water**, their Rivalries uniform, against the Bills, the **49ers wear the red 1994 throwback** against the Eagles, the **Giants wear blue on the road** at Dallas, and we expect the **Vikings in the all-white Winter Warrior** at the Jets. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+Week 17 of the 2026 NFL season runs from Thursday, December 31 to Monday, January 4: 16 games on four days, with no byes. It opened on New Year's Eve with black against white, the **Ravens in all-black Darkness Falls** at the **Bengals in the all-white White Bengal**, a 37-30 in overtime Bengals win. On Saturday night the **Chargers wear the all-navy Super Chargers uniform** against the Chiefs. On Sunday the **Dolphins wear Dark Water**, their Rivalries uniform, against the Bills, the **49ers wear the red 1994 throwback** against the Eagles, the **Giants wear blue on the road** at Dallas, and we expect the **Vikings in the all-white Winter Warrior** at the Jets. Every team's jersey for every week of the season is in our [NFL uniform schedule 2026](/stories/nfl-uniform-schedule-2026).
+
+**Update, Thursday, December 31, night:** Thursday night is final and logged. **Final: Bengals 37, Ravens 30, in overtime.** Baltimore wore **Darkness Falls, the matte black Darkness helmet, black jersey and black pants**, and Cincinnati wore **the White Bengal, the white helmet, white jersey, white pants and black socks**, as ESPN's game photo shows. The Bengals are 11-5 and the Ravens 5-10-1.
 
 Below is every Week 17 look we know, special ones first and then the rest of the games in kickoff order. **Confirmed** means the team has posted or announced the jersey or the full combination for this game. **Scheduled** means the team put the jersey on its published season schedule. **Expected** is our projection from that team's uniform schedule page, with the reason, and it gets replaced with what was actually worn in our [NFL uniform tracker](/stories/nfl-uniform-tracker-2026) once the game is played. Pants are the piece teams settle the week of the game, so treat any pants call that is not confirmed as the least certain part of the line until the team posts its game-week look, and we update this page when it does. Records are for this season through Week 16, from [our log of every game](/uniform-records), and count the jersey with all pants together unless we say otherwise.
 
 ## The Week 17 Alternates, Throwbacks And Rivalries Uniforms
 
-### Baltimore Ravens At Cincinnati Bengals: All Black Against All White On New Year's Eve
+### Baltimore Ravens At Cincinnati Bengals: All Black Against All White On New Year's Eve (Final: Bengals 37, Ravens 30 (OT))
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Ravens/status/2137673828855640459"></a></blockquote>
@@ -38,11 +40,11 @@ Below is every Week 17 look we know, special ones first and then the rest of the
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">"White. Bengal. Stripe." Joe Burrow and Ja'Marr Chase in the White Bengal, December 29, via <a href="https://x.com/Bengals" target="_blank" rel="noopener">@Bengals</a></p>
 
-**Thursday, 8:15 p.m. ET, Prime Video.** Baltimore posted its look on Monday with the caption "Darkness Falls Thursday night in Cincinnati," so the Ravens are **confirmed** in **Darkness Falls: the matte black Darkness helmet, black jersey, black pants and black socks**. It is the second Darkness Falls game of the season and the first on the road. The Ravens are **0-1** in the black jersey this season, a 23-20 loss to the Chargers in Week 10. More in [why the Ravens are wearing all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
+**Thursday, 8:15 p.m. ET, Prime Video. Final: Bengals 37, Ravens 30 (OT).** Baltimore wore **Darkness Falls: the matte black Darkness helmet, black jersey, black pants and black socks**, as it posted on Monday with the caption "Darkness Falls Thursday night in Cincinnati" and as ESPN's game photo shows. It was the second Darkness Falls game of the season and the first on the road. The Ravens are **0-2** in the black jersey this season, after a 23-20 loss to the Chargers in Week 10. More in [why the Ravens are wearing all black](/stories/why-are-the-ravens-wearing-all-black-bengals-thursday-night-football).
 
-Cincinnati is **confirmed** in the **White Bengal: the white helmet with black stripes, white jersey, white pants with black stripes and black socks**, as the team announced on December 28. The night is called White Bengal Stripe, and the team says it is the first time it wears black socks with the white helmet. The Bengals are **6-1** in the white helmet since 2022, and 1-0 in it this season. More in [why the Bengals are wearing all white](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
+Cincinnati wore the **White Bengal: the white helmet with black stripes, white jersey, white pants with black stripes and black socks**, as the team announced on December 28. The night was called White Bengal Stripe, and the team said it was the first time it wore black socks with the white helmet. Some of the jerseys had a Pro Bowl patch. The Bengals are **7-1** in the white helmet since 2022, and 2-0 in it this season. More in [why the Bengals are wearing all white](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-black-alternate.jpg" alt="Baltimore Ravens black Darkness Falls jersey, confirmed at the Bengals on New Year's Eve in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white jersey, confirmed with the white helmet as the White Bengal against the Ravens in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Confirmed</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/ravens-black-alternate.jpg" alt="Baltimore Ravens black Darkness Falls jersey, worn at the Bengals on New Year's Eve in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Ravens &middot; Worn</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bengals-white-road.jpg" alt="Cincinnati Bengals white jersey, worn with the white helmet as the White Bengal against the Ravens in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bengals &middot; Worn</figcaption></figure></div>
 
 All black against all white, with no team color on either side except the trim. See the [Ravens 2026 uniform schedule](/stories/ravens-uniform-schedule-2026) and the [Bengals 2026 uniform schedule](/stories/bengals-uniform-schedule-2026).
 
@@ -123,7 +125,7 @@ All white with purple against green. See the [Vikings 2026 uniform schedule](/st
 
 ## The Standalone Games
 
-- **Thursday, 8:15 p.m. ET, Prime Video:** Ravens at Bengals, all-black Darkness Falls against the all-white White Bengal.
+- **Thursday, 8:15 p.m. ET, Prime Video:** Ravens at Bengals, all-black Darkness Falls against the all-white White Bengal. Final: Bengals 37, Ravens 30 (OT).
 - **Saturday, 4:30 p.m. ET, NBC:** Commanders at Jaguars, white against teal.
 - **Saturday, 8:00 p.m. ET, Peacock:** Chiefs at Chargers, white against the all-navy Super Chargers.
 - **Sunday, 8:20 p.m. ET, NBC:** Broncos at Patriots, Summit White against navy.
@@ -237,7 +239,7 @@ See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026
 
 ### Thursday, December 31
 
-- **Baltimore Ravens at Cincinnati Bengals**, 8:15 p.m. ET, Prime Video. Ravens: Darkness Falls, black helmet, black jersey, black pants (confirmed). Bengals: White Bengal, white helmet, white jersey, white pants (confirmed).
+- **Baltimore Ravens at Cincinnati Bengals**, 8:15 p.m. ET, Prime Video. Final: Bengals 37, Ravens 30 (OT). Ravens: Darkness Falls, black helmet, black jersey, black pants (worn). Bengals: White Bengal, white helmet, white jersey, white pants (worn).
 
 ### Saturday, January 2
 
@@ -279,19 +281,19 @@ Every unbeaten and winless uniform going into the week is in [the NFL uniforms t
 
 **What uniforms are NFL teams wearing in Week 17 of 2026?**
 
-The Ravens wear all-black Darkness Falls at the Bengals, who wear the all-white White Bengal, on New Year's Eve. On Saturday night the Chargers wear the all-navy Super Chargers uniform against the Chiefs. On Sunday the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at the Cowboys. We expect the Vikings in the all-white Winter Warrior at the Jets.
+The Ravens wore all-black Darkness Falls at the Bengals, who wore the all-white White Bengal, on New Year's Eve. On Saturday night the Chargers wear the all-navy Super Chargers uniform against the Chiefs. On Sunday the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at the Cowboys. We expect the Vikings in the all-white Winter Warrior at the Jets.
 
-**What are the Ravens and Bengals wearing on New Year's Eve?**
+**What did the Ravens and Bengals wear on New Year's Eve?**
 
-Black against white. The Ravens posted Darkness Falls on December 28: the black Darkness helmet, black jersey, black pants and black socks. The Bengals announced the White Bengal the same day: white helmet, white jersey, white pants and black socks. Kickoff is Thursday, December 31, at 8:15 p.m. ET on Prime Video.
+Black against white. The Ravens wore Darkness Falls: the black Darkness helmet, black jersey, black pants and black socks. The Bengals wore the White Bengal: white helmet, white jersey, white pants and black socks. Final: Bengals 37, Ravens 30 (OT).
 
-**Why are the Ravens wearing all black?**
+**Why did the Ravens wear all black?**
 
-It is Darkness Falls, the all-black uniform with the matte black Darkness helmet. The Ravens wore it once before this season, a 23-20 loss to the Chargers in Week 10, and this is the first time they take it on the road.
+It was Darkness Falls, the all-black uniform with the matte black Darkness helmet. The Ravens wore it once before this season, a 23-20 loss to the Chargers in Week 10, and this was the first time they took it on the road.
 
-**Why are the Bengals wearing all white?**
+**Why did the Bengals wear all white?**
 
-Thursday is White Bengal Stripe, a New Year's Eve game built around the white tiger-stripe helmet. The Bengals are 6-1 in the white helmet since 2022.
+Thursday was White Bengal Stripe, a New Year's Eve game built around the white tiger-stripe helmet. The Bengals are 7-1 in the white helmet since 2022.
 
 **Why are the Dolphins wearing black against the Bills?**
 

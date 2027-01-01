@@ -1,7 +1,7 @@
 {
  "note": "Final scores from ESPN's public scoreboard, cached by scripts/build-uniform-records.mjs. The site build reads this file and never calls ESPN.",
  "season": 2026,
- "fetched": "2026-12-30",
+ "fetched": "2027-01-01",
  "weeks": {
   "1": [
    {
@@ -2673,6 +2673,184 @@
     "homeScore": 17,
     "awayScore": 10,
     "final": true
+   }
+  ],
+  "17": [
+   {
+    "id": "401873156",
+    "week": 17,
+    "date": "2026-12-31",
+    "kickoff": "2027-01-01T01:15Z",
+    "home": "Cincinnati Bengals",
+    "away": "Baltimore Ravens",
+    "homeScore": 37,
+    "awayScore": 30,
+    "final": true
+   },
+   {
+    "id": "401873160",
+    "week": 17,
+    "date": "2027-01-02",
+    "kickoff": "2027-01-02T21:30Z",
+    "home": "Jacksonville Jaguars",
+    "away": "Washington Commanders",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873158",
+    "week": 17,
+    "date": "2027-01-02",
+    "kickoff": "2027-01-03T01:00Z",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873164",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Atlanta Falcons",
+    "away": "New Orleans Saints",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873162",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Cleveland Browns",
+    "away": "Indianapolis Colts",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873165",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873166",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Tennessee Titans",
+    "away": "Pittsburgh Steelers",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873161",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Miami Dolphins",
+    "away": "Buffalo Bills",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873163",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "New York Jets",
+    "away": "Minnesota Vikings",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873159",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Tampa Bay Buccaneers",
+    "away": "Los Angeles Rams",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873167",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T18:00Z",
+    "home": "Carolina Panthers",
+    "away": "Seattle Seahawks",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873168",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:05Z",
+    "home": "Arizona Cardinals",
+    "away": "Las Vegas Raiders",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873169",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25Z",
+    "home": "Chicago Bears",
+    "away": "Detroit Lions",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873170",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-03T21:25Z",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873157",
+    "week": 17,
+    "date": "2027-01-03",
+    "kickoff": "2027-01-04T01:20Z",
+    "home": "New England Patriots",
+    "away": "Denver Broncos",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
+   },
+   {
+    "id": "401873171",
+    "week": 17,
+    "date": "2027-01-04",
+    "kickoff": "2027-01-05T01:15Z",
+    "home": "Green Bay Packers",
+    "away": "Houston Texans",
+    "homeScore": 0,
+    "awayScore": 0,
+    "final": false
    }
   ]
  }

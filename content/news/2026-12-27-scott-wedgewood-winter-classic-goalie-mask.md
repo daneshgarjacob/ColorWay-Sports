@@ -12,4 +12,4 @@ linkLabel: "Both Winter Classic jerseys, up close"
 
 **The rest of it:** Utah's mountains run across the crown, with the **C** from Colorado's Winter Classic jersey at the top. Along the chin are the jerseys from the Avalanche's three earlier outdoor games. NHL.com's story does not include a photo of the mask.
 
-**The game:** Colorado plays the Utah Mammoth on Thursday, December 31, at 6 p.m. ET at Rice-Eccles Stadium in Salt Lake City. Wedgewood said he did not know yet if he would start. The Avalanche's other goalie, Mackenzie Blackwood, is out after ankle surgery on December 18.
+**Final: Mammoth 2, Avalanche 1.** Wedgewood played in goal for Colorado in the Winter Classic on Thursday, December 31, at Rice-Eccles Stadium in Salt Lake City, and made 28 saves, according to ESPN.

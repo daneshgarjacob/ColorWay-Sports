@@ -543,6 +543,8 @@ const NHL_SPECIALS = {
   "rangers-navy-shield": ["Navy", "Third", "Navy Shield Third", "#0A1D3F"],
   "senators-red": ["Red", "Third", "Red Third", "#C8102E"],
   "avalanche-navy": ["Navy", "Third", "Navy Alternate (Colorado Flag C)", "#041E42"],
+  "avalanche-winter-classic": ["Cream", "Winter Classic", "2027 Winter Classic Jersey", "#F3ECDD"],
+  "mammoth-winter-classic": ["Mountain Blue", "Winter Classic", "2027 Winter Classic Jersey", "#6CACE4"],
   "blue-jackets-cannon": ["Navy", "Third", "Cannon Third", "#002654"],
   "flames-2004-retro": ["Black", "Throwback", "2004 Retro Black C", "#111111"],
   "blackhawks-black": ["Black", "Third", "Black Alternate", "#111111"],

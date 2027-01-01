@@ -3,7 +3,7 @@ title: "Baylor Uniform Schedule 2026: Every Jersey, and When the Gold Chrome Thr
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-21"
-updatedDate: "2026-12-30"
+updatedDate: "2026-12-31"
 excerpt: "What Baylor wears every game in 2026, week by week, including the date the gold chrome throwback uniform hits McLane Stadium."
 gradient: "linear-gradient(135deg, #154734 0%, #0c2a1f 55%, #FFB81C 130%)"
 homepageHero: false
@@ -18,7 +18,7 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Baylor is wearing this week? This is the full Baylor 2026 uniform schedule, game by game, and it has one date circled: **the gold chrome throwback came out Saturday, September 26, against Colorado at McLane Stadium** for the Traditions Game, a 23-13 Baylor win.
 
-**Update, December 30:** Baylor will wear a **white helmet, white jersey and green pants** against Missouri in the Texas Bowl on Thursday, December 31, at 7:30 p.m. ET on ESPN: ★ confirmed by the photos it posted on December 30. The white helmet has "Baylor" in gold script outlined in green on the side, and the Kinder's Texas Bowl patch is on the chest of the white jersey. The full look: [what Baylor is wearing in the Texas Bowl](/stories/what-is-baylor-wearing-in-the-texas-bowl). Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
+**Update, December 31:** ★ Baylor lost the **Texas Bowl** to Missouri, **31-28**, in a **white helmet, white jersey and green pants**, as ESPN's game photo and highlights show. Missouri wore a black helmet, gold jersey and black pants. The Bears finished 6-7. Baylor wore what it had shown in the photos it posted on December 30. The white helmet has "Baylor" in gold script outlined in green on the side, and the Kinder's Texas Bowl patch is on the chest of the white jersey. The full look: [what Baylor wore in the Texas Bowl](/stories/what-is-baylor-wearing-in-the-texas-bowl). Every bowl look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BUFootball/status/2138352752468312109"></a></blockquote>
@@ -149,7 +149,7 @@ Twelve games, six at McLane, a neutral-site opener in Atlanta, and one bye.
 
 **What jersey is Baylor wearing this week?**
 
-Last time out, the Bears wore a white helmet, white jersey and white pants at Houston on Saturday, November 28, confirmed from ESPN's game highlights, and lost 30-27 in the regular season finale. Houston wore a white helmet, black jersey and black pants. Baylor announces each week's combination a few days before kickoff, and this page is updated as each one is confirmed. Home games at McLane rotate between green, white, black and anthracite. Road games are usually white, though Baylor went all green at UCF on October 30.
+The season is over. In the Texas Bowl on Thursday, December 31, Baylor wore a white helmet, white jersey and green pants, as ESPN's game photo and highlights show, and lost 31-28 to Missouri to finish 6-7. Before that, Baylor wore a white helmet, white jersey and white pants at Houston on Saturday, November 28, confirmed from ESPN's game highlights, and lost 30-27 in the regular season finale. Houston wore a white helmet, black jersey and black pants. Home games at McLane rotated between green, black and gold jerseys. Road games were usually white, though Baylor went all green at UCF on October 30.
 
 **When does Baylor wear the gold chrome throwback uniform in 2026?**
 

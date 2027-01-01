@@ -10,6 +10,8 @@ linkLabel: "Every bowl and playoff uniform"
 ---
 **Baylor** posted photos of its Texas Bowl uniform on Wednesday, captioned "Ridin' the current" with two white squares and a green one. The player is in a **white helmet** with "Baylor" in gold script outlined in green on the side, a green and gold center stripe and a green facemask, a **white jersey** with green numbers and green and gold stripes on the shoulders, and **green pants** with gold and white stripes down the side. The Kinder's Texas Bowl patch is on the chest above the Nike logo.
 
-**The helmet:** about 20 minutes earlier Baylor posted a video captioned "Script is back" that opens on the Texas Bowl patch on the white jersey. Baylor plays Missouri on Thursday, December 31, at 7:30 p.m. ET on ESPN at NRG Stadium in Houston. It wore a white helmet, white jersey and green pants at Arizona State on October 3 and at BYU on November 14.
+**The helmet:** about 20 minutes earlier Baylor posted a video captioned "Script is back" that opens on the Texas Bowl patch on the white jersey.
+
+**Final: Missouri 31, Baylor 28.** Baylor wore this uniform in the Texas Bowl on Thursday, December 31, at NRG Stadium in Houston, as ESPN's game photo and highlights show. Missouri wore a black helmet, gold jersey and black pants. Baylor also wore a white helmet, white jersey and green pants at Arizona State on October 3 and at BYU on November 14.
 
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BUFootball/status/2138352752468312109"></a></blockquote>

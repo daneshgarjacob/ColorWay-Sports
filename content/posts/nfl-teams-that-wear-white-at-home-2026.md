@@ -3,7 +3,7 @@ title: "Which NFL Teams Wear White at Home? Every Team's 2026 Count, Ranked (One
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-10-23"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-31"
 excerpt: "We counted every NFL home game in 2026 to find out who wears white at home. The Cowboys do it eight times, the Dolphins and Buccaneers six each, and 16 teams never do it at all. Full 32-team list, what has been worn so far, and why."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 coverImage: "/images/posts/nfl-teams-that-wear-white-at-home-2026/cover.jpg"
@@ -38,7 +38,7 @@ This is the football version of our story on [why NBA teams don't wear white at 
 - **Miami Dolphins: 6.** All six have been worn, including the white throwback against Chicago on December 13.
 - **Tampa Bay Buccaneers: 6.** All six have been worn: five in the regular white jersey and one in the creamsicle throwback.
 - **Houston Texans: 3.** All worn.
-- **Four teams with 2:** the Saints, Jets, Rams and Bengals. The Bengals' second one is Thursday.
+- **Four teams with 2:** the Saints, Jets, Rams and Bengals. The Bengals' second one was Thursday, December 31, a 37-30 win in overtime over the Ravens.
 - **Eight teams with 1:** the Ravens, Commanders, Cardinals, Bills, Colts, Vikings, Giants and Bears.
 - **Sixteen teams with 0.**
 
@@ -128,7 +128,7 @@ The Bucs have not said why, but the timing tells the story: white from September
 - **[New Orleans Saints](/stories/saints-uniform-schedule-2026):** the Saints published a full plan built on black at home. White against Atlanta on Monday night in Week 4 is done, and the white alternate with the white helmet, which the Saints wore on the road at the Giants in Week 6, came home against Arizona in Week 16, a 41-16 win.
 - **[New York Jets](/stories/jets-uniform-schedule-2026):** the all-white White Out against Green Bay in Week 2, and the all-white Classic against Miami in Week 7. That second one put the Dolphins, a white-at-home team, in aqua on the road.
 - **[Los Angeles Rams](/stories/rams-uniform-schedule-2026):** the Fearsome White against Green Bay in Week 12, and the standard white jersey against Dallas in Week 15, from the schedule the Rams published on September 1, which put the Cowboys in navy. The Rams won both.
-- **[Cincinnati Bengals](/stories/bengals-uniform-schedule-2026):** the White Bengal alternate against Pittsburgh in Week 10, a 38-18 win. They wear it again against Baltimore in Week 17, [as the team announced on December 28](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
+- **[Cincinnati Bengals](/stories/bengals-uniform-schedule-2026):** the White Bengal alternate against Pittsburgh in Week 10, a 38-18 win. They wore it again against Baltimore in Week 17, a 37-30 win in overtime, [as the team announced on December 28](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
 
 ## The One-Timers
 

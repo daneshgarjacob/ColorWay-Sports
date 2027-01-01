@@ -3,8 +3,8 @@ title: "Why Is The Winter Classic On New Year's Eve This Year? The College Footb
 author: "colorway-sports-staff"
 category: "NHL"
 date: "2026-12-16"
-updatedDate: "2026-12-16"
-excerpt: "Why is the NHL Winter Classic on New Year's Eve this year? The league first moved the game off New Year's Day in 2024, and its president of content and events pointed to the expanded College Football Playoff. This season New Year's Day again has three playoff quarterfinals, and the Avalanche and Mammoth play outdoors on Thursday, December 31, at Rice-Eccles Stadium. Every Winter Classic date, and what is on TV around it."
+updatedDate: "2026-12-31"
+excerpt: "Why is the NHL Winter Classic on New Year's Eve this year? The league first moved the game off New Year's Day in 2024, and its president of content and events pointed to the expanded College Football Playoff. This season New Year's Day again has three playoff quarterfinals, and the Mammoth beat the Avalanche 2-1 outdoors on Thursday, December 31, at Rice-Eccles Stadium. Every Winter Classic date, and what is on TV around it."
 gradient: "linear-gradient(135deg, #0B1424 0%, #6CACE4 60%, #6F263D 130%)"
 coverImage: "/images/posts/utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027/cover.jpg"
 coverImagePosition: "center 30%"
@@ -19,9 +19,9 @@ league: nhl
 teams: ["utah-mammoth", "colorado-avalanche", "chicago-blackhawks", "st-louis-blues"]
 ---
 
-**The Winter Classic moved to New Year's Eve because of the College Football Playoff: when the NHL first played it on December 31, in 2024, its president of content and events, Steve Mayer, said the playoff "definitely changes your competition."** This season, Friday, January 1, has three College Football Playoff quarterfinals from noon to night, and the Winter Classic is the day before, Thursday, December 31.
+**The Winter Classic moved to New Year's Eve because of the College Football Playoff: when the NHL first played it on December 31, in 2024, its president of content and events, Steve Mayer, said the playoff "definitely changes your competition."** This season, Friday, January 1, has three College Football Playoff quarterfinals from noon to night, and the Winter Classic was the day before, Thursday, December 31.
 
-The Colorado Avalanche visit the Utah Mammoth at Rice-Eccles Stadium in Salt Lake City at 6 p.m. Eastern (4 p.m. Mountain) on TNT, truTV and HBO Max. The league has not given a separate reason for this year's date. Here is what it has said, every Winter Classic date so far, and what is on around it.
+The Utah Mammoth beat the Colorado Avalanche 2-1 at Rice-Eccles Stadium in Salt Lake City. The league has not given a separate reason for this year's date. Here is what it has said, every Winter Classic date so far, and what is on around it.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <img src="/images/posts/nhl-winter-classic-2027-logo-history-ranked/2027.jpg" alt="The 2027 Discover NHL Winter Classic logo: a hexagon with snow-capped mountains, red rock canyon walls and UTAH at the bottom" style="max-width: 100%; max-height: 520px; border-radius: 10px;" loading="lazy" decoding="async" />
@@ -30,9 +30,9 @@ The Colorado Avalanche visit the Utah Mammoth at Rice-Eccles Stadium in Salt Lak
 
 ## Quick Answers
 
-- **When is the 2027 Winter Classic?** Thursday, December 31, 2026, at 6 p.m. ET, Avalanche at Mammoth, at Rice-Eccles Stadium in Salt Lake City.
+- **When was the 2027 Winter Classic?** Thursday, December 31, 2026, at 6 p.m. ET, at Rice-Eccles Stadium in Salt Lake City. Mammoth 2, Avalanche 1.
 - **Why isn't it on New Year's Day?** The NHL tied its first New Year's Eve game to the expanded College Football Playoff. On January 1, 2027, three playoff quarterfinals fill the day: the Cotton Bowl at noon ET, the Peach Bowl at 4 p.m. and the Rose Bowl at 8 p.m.
-- **Has the Winter Classic been on New Year's Eve before?** Once. Blues at Blackhawks at Wrigley Field on December 31, 2024. Every Winter Classic before that was played on January 1 or January 2.
+- **Had the Winter Classic been on New Year's Eve before?** Once. Blues at Blackhawks at Wrigley Field on December 31, 2024. Every Winter Classic before that was played on January 1 or January 2.
 - **Why is it called the 2027 Winter Classic?** It belongs to the 2026-27 season. The league already played a 2026 Winter Classic, in Miami on January 2, 2026.
 
 ## What The NHL Said
@@ -56,14 +56,14 @@ There was no Winter Classic in 2013, when a lockout cancelled it, or in 2021, du
 The College Football Playoff quarterfinals sit on both sides of the Winter Classic. From our [College Football Playoff uniform guide](/stories/college-football-playoff-uniforms-2026-27):
 
 - **Wednesday, December 30:** Fiesta Bowl, 7:30 p.m. ET, TNT, with No. 2 Utah.
-- **Thursday, December 31:** Winter Classic, Avalanche at Mammoth, 6 p.m. ET, TNT, truTV and HBO Max.
+- **Thursday, December 31:** Winter Classic, Mammoth 2, Avalanche 1, on TNT, truTV and HBO Max.
 - **Friday, January 1:** Cotton Bowl at noon ET on TNT (No. 3 Notre Dame), Peach Bowl at 4 p.m. on ABC and ESPN (No. 1 Georgia) and Rose Bowl at 8 p.m. on ESPN (No. 4 Wake Forest).
 
-No playoff game is scheduled on December 31 this season.
+No playoff game was scheduled on December 31 this season.
 
-## What They Will Wear
+## What They Wore
 
-Utah wears a Mountain Blue and brown sweater with stripes from Hygeia Iceland, the state's first rink. Colorado wears cream with a burgundy Tuscan-style C. It is the first NHL outdoor game in Utah. Both sweaters are in our [Winter Classic jersey guide](/stories/utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027), and the captain's letters on them are in [why hockey players have a C or an A on their jersey](/stories/why-do-hockey-players-have-a-c-or-a-on-their-jersey).
+Utah wore a Mountain Blue and brown sweater with stripes from Hygeia Iceland, the state's first rink. Colorado wore cream with a burgundy Tuscan-style C and burgundy helmets, as ESPN's game photo and highlights show. It was the first NHL outdoor game in Utah. Both sweaters are in our [Winter Classic jersey guide](/stories/utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027), and the captain's letters on them are in [why hockey players have a C or an A on their jersey](/stories/why-do-hockey-players-have-a-c-or-a-on-their-jersey).
 
 ## Frequently Asked Questions
 
@@ -71,17 +71,17 @@ Utah wears a Mountain Blue and brown sweater with stripes from Hygeia Iceland, t
 
 The NHL tied its move to New Year's Eve to the expanded College Football Playoff, which plays quarterfinals on New Year's Day. On January 1, 2027, there are three. The league has not given a separate reason for this season's date.
 
-**What time is the 2027 Winter Classic?**
+**What time was the 2027 Winter Classic?**
 
 6 p.m. Eastern, 4 p.m. Mountain, on Thursday, December 31, 2026, on TNT, truTV and HBO Max.
 
-**Where is the 2027 Winter Classic?**
+**Where was the 2027 Winter Classic?**
 
-Rice-Eccles Stadium, the University of Utah's football stadium in Salt Lake City. The Utah Mammoth host the Colorado Avalanche.
+Rice-Eccles Stadium, the University of Utah's football stadium in Salt Lake City. The Utah Mammoth beat the Colorado Avalanche 2-1.
 
 **Has the Winter Classic always been on New Year's Day?**
 
-No. It was on January 1 or January 2 every year from 2008 through 2024, moved to December 31 for the game at Wrigley Field in 2024, went back to January 2 in Miami in 2026, and is on December 31 again this season.
+No. It was on January 1 or January 2 every year from 2008 through 2024, moved to December 31 for the game at Wrigley Field in 2024, went back to January 2 in Miami in 2026, and was on December 31 again this season.
 
 **Why is it called the 2027 Winter Classic if it is in 2026?**
 

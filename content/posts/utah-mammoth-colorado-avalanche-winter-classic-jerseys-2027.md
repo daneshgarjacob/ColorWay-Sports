@@ -2,8 +2,8 @@
 title: "Utah Mammoth And Avalanche Winter Classic Jerseys 2027: Every Detail And Our Grades"
 category: "NHL"
 date: "2026-11-18"
-updatedDate: "2026-12-26"
-excerpt: "The Mammoth and Avalanche revealed their 2027 Winter Classic jerseys for New Year's Eve at Rice-Eccles Stadium. Utah goes Mountain Blue and brown, with stripes from Hygeia Iceland, the state's first rink. Colorado goes cream with a burgundy Tuscan C and its first burgundy helmets. Every detail, the game info and our grades."
+updatedDate: "2026-12-31"
+excerpt: "The Mammoth beat the Avalanche 2-1 in the 2027 Winter Classic on New Year's Eve at Rice-Eccles Stadium. Utah goes Mountain Blue and brown, with stripes from Hygeia Iceland, the state's first rink. Colorado goes cream with a burgundy Tuscan C and its first burgundy helmets. Every detail, the game info and our grades."
 gradient: "linear-gradient(135deg, #5fb4e5 0%, #4a2c1f 60%, #6F263D 120%)"
 author: "jake-daneshgar"
 coverImage: "/images/posts/utah-mammoth-colorado-avalanche-winter-classic-jerseys-2027/cover.jpg"
@@ -17,11 +17,13 @@ league: "nhl"
 teams: ["utah-mammoth", "colorado-avalanche"]
 ---
 
-**The Utah Mammoth and Colorado Avalanche revealed their Winter Classic jerseys on Wednesday, November 18.** They will wear them on **Thursday, December 31, at Rice-Eccles Stadium in Salt Lake City**, at 6 p.m. Eastern (4 p.m. Mountain) on TNT, truTV and HBO Max. It is the first NHL outdoor game in Utah and the Mammoth's first outdoor game ever.
+**The Utah Mammoth and Colorado Avalanche revealed their Winter Classic jerseys on Wednesday, November 18.** They wore them on **Thursday, December 31, at Rice-Eccles Stadium in Salt Lake City**, and **Utah won 2-1**. It was the first NHL outdoor game in Utah and the Mammoth's first outdoor game ever.
 
 The NHL says both sweaters are "inspired by outdoor hockey played at the base of ski hills." Utah wears **Mountain Blue with brown and beige**. Colorado wears **cream-white with blue stripes and a burgundy "C"**, plus burgundy helmets for the first time in team history.
 
-**Update, November 26: Colorado will wear it twice.** The Avalanche will wear the Winter Classic jersey again at home, on **Monday, January 4 against the Vegas Golden Knights at Ball Arena**, per the team's [Instagram account](https://www.instagram.com/coloradoavalanche/). That is four days after the outdoor game, and the first time the cream sweater and burgundy helmets are seen in Denver.
+**Update, December 31: both teams wore them.** ESPN's game photo and highlights show Utah in the **Mountain Blue jersey, brown pants and Mountain Blue helmets** and Colorado in the **cream jersey, burgundy pants, burgundy gloves and burgundy helmets**. Vincent Trocheck broke the tie for the Mammoth with 44 seconds left. Gabriel Landeskog scored for Colorado and MacKenzie Weegar had Utah's first goal.
+
+**Update, November 26: Colorado will wear it twice.** The Avalanche will wear the Winter Classic jersey again at home, on **Monday, January 4 against the Vegas Golden Knights at Ball Arena**, per the team's [Instagram account](https://www.instagram.com/coloradoavalanche/). That is four days after the outdoor game, and the first time the cream sweater and burgundy helmets will be seen in Denver.
 
 **Update, December 9: the Mammoth goalie gear is here.** Utah showed its Winter Classic goalie pads on Tuesday evening, December 8, in a video from practice. Two different sets appear: one with **black mountain peaks** on light blue, tan and brown pads, and one with a **black mammoth head and curled tusks** on light blue pads with tan stripes. [See both sets below](#the-mammoth-winter-classic-goalie-gear).
 
@@ -31,7 +33,8 @@ The NHL says both sweaters are "inspired by outdoor hockey played at the base of
 - **What Colorado wears:** Cream-white jersey with blue stripes and shoulder yoke, a burgundy Tuscan-style "C" with blue mountains inside, burgundy pants, gloves and helmets.
 - **Where Utah's look comes from:** Hygeia Iceland, Utah's first ice rink, in Sugar House. The stripes honor the rink and the "UTAH" lettering copies the old Hygeia Ice Co. signs.
 - **Where Colorado's look comes from:** 19th-century Rocky Mountain town signs and the railway lines that tied them to Denver, plus vertical yoke stripes from historic Colorado hockey jerseys.
-- **When:** Thursday, December 31, 2026, 6 p.m. ET, Rice-Eccles Stadium.
+- **When:** Thursday, December 31, 2026, Rice-Eccles Stadium.
+- **Who won:** Utah, 2-1.
 - **Will Colorado wear it again?** Yes: Monday, January 4, 2027, at home against Vegas.
 - **Our grades:** Utah **A+**. Colorado **C+**.
 
@@ -71,7 +74,7 @@ The team's video shows two sets of pads at practice, both built on the jersey's 
 
 **The mammoth set.** Light blue pads with a **black mammoth head and curled tusks** on the front of each leg, the tusks in tan. Below the mammoth are **tan and light blue stripes**, like the jersey's sleeves. The goalie wearing them has a blue mask with gold on top.
 
-Both goalies wore the team's black practice jersey in the video, so we have not seen the pads with the Winter Classic sweater yet.
+Both goalies wore the team's black practice jersey in the video.
 
 ## The Colorado Avalanche Winter Classic Jersey
 
@@ -88,7 +91,7 @@ Both goalies wore the team's black practice jersey in the video, so we have not 
 
 **Numbers and name.** Burgundy, one color, on the back and the sleeves, with the name in burgundy above the number.
 
-**The burgundy helmet.** The Avalanche will wear burgundy helmets for the first time. The NHL says they carry a custom waving Colorado flag inspired by the old patches on hockey coaches' cardigans. The team's close-up also shows a gold-trimmed version of the mountain "C" on the shell.
+**The burgundy helmet.** The Winter Classic was the first time the Avalanche wore burgundy helmets, according to the NHL. The NHL says they carry a custom waving Colorado flag inspired by the old patches on hockey coaches' cardigans. The team's close-up also shows a gold-trimmed version of the mountain "C" on the shell.
 
 **Pants and gloves.** Burgundy. The left pant leg has a **diamond logo**, a nod to the black-diamond difficulty ratings on ski runs.
 
@@ -120,18 +123,19 @@ Utah is the color team: Mountain Blue on top, brown pants underneath. Colorado i
 
 **Colorado Avalanche: C+.** It's nice. It's just a bit plain. A cream jersey with blue stripes and a burgundy C is a bit boring to me, and the best ideas, the 5280 label and the ski-sweater stitching, are things you will never see from the stands. The burgundy helmets are the one big swing. Definitely, the Utah one is better.
 
-Which one would you wear on New Year's Eve?
+Which one looked better to you on New Year's Eve?
 
 ## Game Info
 
 - **Date:** Thursday, December 31, 2026 (New Year's Eve)
 - **Matchup:** Colorado Avalanche at Utah Mammoth
+- **Final:** Mammoth 2, Avalanche 1
 - **Venue:** Rice-Eccles Stadium, University of Utah, Salt Lake City, where the 2002 Winter Olympics opened
 - **Time:** 6 p.m. ET, 4 p.m. MT
 - **TV:** TNT, truTV and HBO Max in the U.S.; Sportsnet and TVA Sports in Canada
-- **Firsts:** First NHL outdoor game in Utah and the Mammoth's first outdoor game. The NHL says it is the 47th regular-season outdoor game, and Utah is the 32nd franchise to play in one.
+- **Firsts:** First NHL outdoor game in Utah and the Mammoth's first outdoor game. The NHL says it was the 47th regular-season outdoor game, and Utah is the 32nd franchise to play in one.
 
-Every other night on both calendars: [Utah Mammoth uniform schedule 2026-27](/stories/utah-mammoth-uniform-schedule-2026-27) and [Avalanche uniform schedule 2026-27](/stories/avalanche-uniform-schedule-2026-27). How this game's logo stacks up against every other one: [every NHL Winter Classic logo ranked](/stories/nhl-winter-classic-2027-logo-history-ranked). What every team wears tonight is in the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
+Every other night on both calendars: [Utah Mammoth uniform schedule 2026-27](/stories/utah-mammoth-uniform-schedule-2026-27) and [Avalanche uniform schedule 2026-27](/stories/avalanche-uniform-schedule-2026-27). How this game's logo stacks up against every other one: [every NHL Winter Classic logo ranked](/stories/nhl-winter-classic-2027-logo-history-ranked). What every team wore is in the [NHL uniform tracker](/stories/nhl-uniform-tracker-2026-27).
 
 ## Where To Buy The Winter Classic Jerseys
 
@@ -154,7 +158,7 @@ Mountain Blue with beige stripes, an arched beige "UTAH" over a brown walking ma
 
 **Will the Avalanche wear the Winter Classic jersey more than once?**
 
-Yes. After the outdoor game at Utah on December 31, Colorado will wear it at Ball Arena on Monday, January 4, 2027 against the Vegas Golden Knights, per the team.
+Yes. Colorado wore it in the outdoor game at Utah on December 31 and will wear it at Ball Arena on Monday, January 4, 2027 against the Vegas Golden Knights, per the team.
 
 **When do the Avalanche wear the Winter Classic jersey at home?**
 
@@ -164,21 +168,25 @@ Monday, January 4, 2027, against the Golden Knights. It is the only home date an
 
 Cream-white with a blue shoulder yoke and blue stripes, a burgundy Tuscan-style "C" with blue mountains inside, burgundy numbers, burgundy pants with a diamond logo, burgundy gloves and burgundy helmets.
 
-**When is the 2027 Winter Classic?**
+**When was the 2027 Winter Classic?**
 
 Thursday, December 31, 2026, New Year's Eve, at 6 p.m. ET (4 p.m. MT). The NHL calls it the 2027 Winter Classic because it belongs to the 2026-27 season.
 
-**Where is the 2027 Winter Classic?**
+**Who won the 2027 Winter Classic?**
+
+The Utah Mammoth beat the Colorado Avalanche 2-1 on December 31, 2026. Vincent Trocheck scored the winner with 44 seconds left.
+
+**Where was the 2027 Winter Classic?**
 
 Rice-Eccles Stadium in Salt Lake City, home of University of Utah football and the site of the 2002 Winter Olympics opening ceremony.
 
-**What channel is the Winter Classic on?**
+**What channel was the Winter Classic on?**
 
 TNT, truTV and HBO Max in the United States. Sportsnet and TVA Sports in Canada.
 
-**Who is playing in the 2027 Winter Classic?**
+**Who played in the 2027 Winter Classic?**
 
-The Utah Mammoth host the Colorado Avalanche.
+The Utah Mammoth hosted the Colorado Avalanche.
 
 **What is Hygeia Iceland?**
 
@@ -198,7 +206,7 @@ It is Denver's elevation in feet, 5,280, one mile. It is printed on the jersey's
 
 **Is this the first time the Avalanche have worn burgundy helmets?**
 
-Yes. The NHL says the Winter Classic is the first time the Avalanche will wear burgundy helmets.
+Yes. The NHL says the Winter Classic was the first time.
 
 **What does the diamond on the Avalanche pants mean?**
 
@@ -208,13 +216,13 @@ It is a nod to ski-run difficulty ratings, like a black diamond trail.
 
 The NHL says the lettering comes from 19th-century Rocky Mountain town signs and the railway lines that connected them to Denver, and the vertical yoke stripes come from historic Colorado hockey jerseys.
 
-**Is this the Mammoth's first outdoor game?**
+**Was this the Mammoth's first outdoor game?**
 
-Yes. It is also the first NHL outdoor game in Utah.
+Yes. It was also the first NHL outdoor game in Utah.
 
 **Are the Winter Classic jerseys the same as the Hometown Remix jerseys?**
 
-No. Hometown Remix is the league-wide special edition series revealed Nov. 2. The Winter Classic jerseys are separate, made only for the New Year's Eve game.
+No. Hometown Remix is the league-wide special edition series revealed Nov. 2. The Winter Classic jerseys are separate, made for the New Year's Eve game.
 
 **Who made the Winter Classic jerseys?**
 

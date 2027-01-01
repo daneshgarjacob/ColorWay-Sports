@@ -3,7 +3,7 @@ title: "NFL Teams Wearing White At Home Are 11-25-1 In 2026, But They Are 8-5 Si
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-17"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-31"
 excerpt: "When an NFL team picks white for a home game in 2026, it has 11 wins, 25 losses and 1 tie. It was 3-20-1 through Week 10 and is 8-5 since. The Dolphins finished 0-6 at home in white. Every white home game through Week 16, from our own game-by-game uniform log, and what it does and does not prove."
 gradient: "linear-gradient(135deg, #f4f6fa 0%, #869397 45%, #041E42 100%)"
 cardStyle: words
@@ -35,6 +35,8 @@ We log the uniform every NFL team wears in every game, then match it to the fina
 
 **Week 16 is complete.** The Lions wore black at home against the Giants on Monday night, December 28, so that game is not on this list. The latest addition is the Cowboys' 30-24 loss to the Jaguars on Sunday night, December 27, in the Arctic White Color Rush.
 
+**Update, December 31:** the Bengals wore the all-white White Bengal at home on Thursday night and beat the Ravens 37-30 in overtime. That makes white at home **12-25-1** with Week 17 under way. The numbers below run through Week 16, and we update them when the week is complete.
+
 ## Quick Answers
 
 - **What is the record of NFL teams wearing white at home in 2026?** 11-25-1 (11 wins, 25 losses, 1 tie), through Week 16.
@@ -45,7 +47,7 @@ We log the uniform every NFL team wears in every game, then match it to the fina
 - **How do those teams do in other games?** 40-42 at home in color and 59-60-2 on the road. So they still win more often on the road than at home in white.
 - **What about the rest of the league at home?** The other 16 teams are 72-48-1 at home.
 - **Is white at home cursed?** No. The sample is small and several of these teams are losing teams. But the split between home white and road games is hard to ignore.
-- **Which white home games are left?** The Cowboys have one on their own schedule, the regular white against the Giants in Week 17. We also project the Bengals in white against the Ravens in Week 17.
+- **Which white home games are left?** The Cowboys have one on their own schedule, the regular white against the Giants in Week 17. The Bengals wore white against the Ravens in Week 17 on Thursday and won 37-30 in overtime.
 - **Our take (opinion):** save white at home for a special uniform. The everyday white jersey is where most of the losses are.
 
 ## How We Count

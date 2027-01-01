@@ -3,7 +3,7 @@ title: "Bengals Wear The White Bengal Vs. Steelers On Sunday Night Football: The
 author: "colorway-sports-staff"
 category: "NFL"
 date: "2026-11-15"
-updatedDate: "2026-12-29"
+updatedDate: "2026-12-31"
 excerpt: "The Bengals wore the White Bengal against the Steelers on Sunday Night Football and won 38-18: white helmet with black tiger stripes, white jersey and white pants. What the uniform is, every game Cincinnati has worn it (now 6-1), what Pittsburgh wore, and our matchup grade: A-."
 gradient: "linear-gradient(135deg, #FB4F14 0%, #101820 55%, #ffffff 130%)"
 cardStyle: words
@@ -13,7 +13,7 @@ teams: ["cincinnati-bengals", "pittsburgh-steelers"]
 resurfaceOnUpdate: true
 ---
 
-**The Bengals wore the White Bengal on Sunday night, and it is now 6-1.** Cincinnati beat Pittsburgh 38-18 on Sunday Night Football at Paycor Stadium in its all-white alternate: the **white helmet with black tiger stripes, the white jersey and white pants**, confirmed from the game broadcast. It was the seventh White Bengal game in team history. The eighth is Thursday, December 31, against the Ravens: [why the Bengals are wearing all white](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
+**The Bengals wore the White Bengal on Sunday night, and it is now 6-1.** Cincinnati beat Pittsburgh 38-18 on Sunday Night Football at Paycor Stadium in its all-white alternate: the **white helmet with black tiger stripes, the white jersey and white pants**, confirmed from the game broadcast. It was the seventh White Bengal game in team history. The eighth was Thursday, December 31, a 37-30 overtime win over the Ravens that made it 7-1: [why the Bengals wore all white](/stories/why-are-the-bengals-wearing-all-white-against-the-ravens).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Bengals/status/2078147748247806191"></a></blockquote>
@@ -27,7 +27,7 @@ The Bengals announced the date back on July 17, and the team asks fans to wear w
 - **What did the Bengals wear against the Steelers?** The White Bengal: white helmet with black tiger stripes, white jersey, white pants with black stripes.
 - **Who won?** Cincinnati, 38-18, on Sunday, November 15, 2026, on NBC.
 - **How many times have the Bengals worn it?** Seven, starting in 2022.
-- **What is their record in it?** 6-1 overall and 4-1 at home.
+- **What is their record in it?** 7-1 overall and 5-1 at home, through December 31.
 - **What did the Steelers wear?** The black helmet, black jersey with gold numbers and gold pants.
 - **Our matchup grade:** A-.
 
@@ -42,7 +42,7 @@ The set has changed once. In 2022 the Bengals wore the white helmet with their w
 ## Every Game The Bengals Have Worn The White Bengal
 
 <div style="max-width: 560px; margin: 1.5em auto; border: 1px solid #e3e7ec; border-radius: 12px; overflow: hidden;">
-  <div style="background: #101820; color: #ffffff; padding: 12px 16px; font-weight: 800; letter-spacing: 1px; font-size: 0.85em; text-transform: uppercase;">White Bengal games · 6-1</div>
+  <div style="background: #101820; color: #ffffff; padding: 12px 16px; font-weight: 800; letter-spacing: 1px; font-size: 0.85em; text-transform: uppercase;">White Bengal games · 7-1</div>
   <div style="padding: 10px 16px; border-bottom: 1px solid #e3e7ec;"><strong>Thursday, Sept. 29, 2022</strong> · vs. Miami Dolphins · <strong>W 27-15</strong> · the debut, on Thursday Night Football</div>
   <div style="padding: 10px 16px; border-bottom: 1px solid #e3e7ec;"><strong>Sunday, Nov. 20, 2022</strong> · at Pittsburgh Steelers · <strong>W 37-30</strong></div>
   <div style="padding: 10px 16px; border-bottom: 1px solid #e3e7ec;"><strong>Monday, Sept. 25, 2023</strong> · vs. Los Angeles Rams · <strong>W 19-16</strong> · first game in the updated version</div>
@@ -50,6 +50,7 @@ The set has changed once. In 2022 the Bengals wore the white helmet with their w
   <div style="padding: 10px 16px; border-bottom: 1px solid #e3e7ec;"><strong>Sunday, Oct. 27, 2024</strong> · vs. Philadelphia Eagles · <strong>L 37-17</strong> · the only loss</div>
   <div style="padding: 10px 16px; border-bottom: 1px solid #e3e7ec;"><strong>Thursday, Oct. 16, 2025</strong> · vs. Pittsburgh Steelers · <strong>W 33-31</strong> · Thursday Night Football</div>
   <div style="padding: 10px 16px; background: #fff4ee;"><strong>Sunday, Nov. 15, 2026</strong> · vs. Pittsburgh Steelers · Sunday Night Football · <strong>W 38-18</strong></div>
+  <div style="padding: 10px 16px; background: #fff4ee;"><strong>Thursday, Dec. 31, 2026</strong> · vs. Baltimore Ravens · Thursday Night Football · <strong>W 37-30 (OT)</strong></div>
 </div>
 
 Pittsburgh is the most common opponent. Sunday was the third White Bengal game against the Steelers, and Cincinnati has won all three: at Acrisure Stadium in 2022, at home on a Thursday night last October, and 38-18 on Sunday night.
@@ -67,7 +68,7 @@ Pittsburgh wore the **black helmet, black jersey with gold numbers and gold pant
 
 ## White Bengal Vs. White Bengal Stripe
 
-The Bengals have a second white-themed night this season, and the names are easy to mix up. Thursday, December 31 against Baltimore is **White Bengal Stripe** night. That name is for the night and the crowd, which will be split into white and black sections so the stands look like a tiger stripe. The uniform is the White Bengal again, with black socks, as [the team announced on December 28](https://www.bengals.com/news/bengals-uniform-combination-week-17-2026-ravens-white-bengal).
+The Bengals had a second white-themed night this season, and the names are easy to mix up. Thursday, December 31 against Baltimore was **White Bengal Stripe** night. That name is for the night and the crowd, with the stands split into white and black sections to look like a tiger stripe. The uniform was the White Bengal again, with black socks, as [the team announced on December 28](https://www.bengals.com/news/bengals-uniform-combination-week-17-2026-ravens-white-bengal).
 
 ## Our Take
 
@@ -85,7 +86,7 @@ Seven: against Miami and at Pittsburgh in 2022, against the Rams and at Jacksonv
 
 **What is the Bengals' record in the White Bengal uniform?**
 
-6-1 after the 38-18 win over Pittsburgh. The only loss was 37-17 to the Eagles on October 27, 2024. The Bengals are 4-1 in the uniform at home.
+7-1 after the 37-30 overtime win over Baltimore on December 31, 2026. The only loss was 37-17 to the Eagles on October 27, 2024. The Bengals are 5-1 in the uniform at home.
 
 **When did the Bengals' white helmet debut?**
 
