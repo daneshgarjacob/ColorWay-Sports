@@ -3,7 +3,7 @@ title: "NFL Week 17 Uniforms 2026: What Every Team Is Wearing, Including The Rav
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-30"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "NFL Week 17 uniforms (Dec. 31-Jan. 4): the Ravens wore all-black Darkness Falls against the Bengals in the all-white White Bengal on New Year's Eve, a 37-30 Bengals win, the Chargers wear the navy Super Chargers uniform against the Chiefs on Saturday night, the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at Dallas, plus every other game."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #1c1c22 55%, #FB4F14 135%)"
 coverImage: "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.jpg"
@@ -231,9 +231,16 @@ See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026
 
 ### Houston Texans At Green Bay Packers
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white road jersey, expected at the Packers on Monday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-green-home.jpg" alt="Green Bay Packers green home jersey, expected against the Texans on Monday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/texans-white-liberty.jpg" alt="Houston Texans white road jersey, confirmed with white pants at the Packers on Monday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Texans &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/packers-green-home.jpg" alt="Green Bay Packers green home jersey, expected against the Texans on Monday Night Football in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Packers &middot; Expected</figcaption></figure></div>
 
-**Monday, 8:15 p.m. ET, ESPN.** Green Bay is **expected** in **green** with the gold helmet and gold pants, the only way it has worn the green jersey this season. The Packers are 5-3 in it. Houston is **expected** in **white** with the navy helmet. The Texans are 4-6 in the regular white jersey, and their pants have changed week to week: white, navy and red. See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) and the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
+**Monday, 8:15 p.m. ET, ESPN.** Green Bay is **expected** in **green** with the gold helmet and gold pants, the only way it has worn the green jersey this season. The Packers are 5-3 in it. Houston **confirmed** the **navy helmet, white jersey and white pants** with white socks in its Week 17 Threads graphic on Friday, January 1. The Texans are 4-6 in the regular white jersey, and their pants have changed week to week: white, navy and red.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2139014233568264366"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Houston's Week 17 uniform combination: navy helmet, white jersey, white pants, via @HoustonTexans</p>
+
+See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) and the [Texans 2026 uniform schedule](/stories/texans-uniform-schedule-2026).
 
 ## Every Week 17 Game
 
@@ -263,7 +270,7 @@ See the [Patriots 2026 uniform schedule](/stories/patriots-uniform-schedule-2026
 
 ### Monday, January 4
 
-- **Houston Texans at Green Bay Packers**, 8:15 p.m. ET, ESPN. Texans: navy helmet, white jersey (expected). Packers: gold helmet, green jersey (expected).
+- **Houston Texans at Green Bay Packers**, 8:15 p.m. ET, ESPN. Texans: navy helmet, white jersey, white pants (confirmed). Packers: gold helmet, green jersey (expected).
 
 ### Byes
 
@@ -321,6 +328,6 @@ Two, on Saturday, January 2: the Washington Commanders at the Jacksonville Jagua
 
 **What is on Monday Night Football in Week 17?**
 
-The Houston Texans at the Green Bay Packers on Monday, January 4, at 8:15 p.m. ET on ESPN. We expect the Texans in white and the Packers in green with gold pants.
+The Houston Texans at the Green Bay Packers on Monday, January 4, at 8:15 p.m. ET on ESPN. The Texans confirmed the navy helmet, white jersey and white pants, and we expect the Packers in green with gold pants.
 
 *Sources: each team's published uniform schedule and posts, including the Ravens' December 28 post, the Bengals' December 28 announcement and December 29 post, the Dolphins' July 23 announcement, the Chargers' July Super Chargers announcement and uniform schedule, the 49ers' July schedule, the Cowboys' and Giants' September 2 schedules, the Falcons', Saints', Panthers', Broncos', Rams', Cardinals' and Commanders' published schedules; ESPN's NFL schedule (kickoff times and TV); and our own logs of every 2026 game. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the NFL or any of its teams.*

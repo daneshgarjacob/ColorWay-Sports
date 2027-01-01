@@ -3,7 +3,7 @@ topViewsRank: 8
 title: "Texans Uniform Schedule 2026: What The Texans Wear This Week"
 category: NFL
 date: "2026-08-11"
-updatedDate: "2026-12-24"
+updatedDate: "2027-01-01"
 excerpt: "The Texans uniform this week and every 2026 game: Battle Red, the white-helmet Rivalries uniform and Houston's record in each look."
 gradient: "linear-gradient(135deg, #12405c 0%, #0a2a3d 55%, #03202F 130%)"
 coverImage: "/images/posts/texans-uniform-schedule-2026/cover.jpg"
@@ -15,7 +15,14 @@ league: nfl
 teams: ["houston-texans"]
 ---
 
-**Final, December 24: what the Texans wore in Week 16.** Houston beat the Philadelphia Eagles **17-13** on Christmas Eve in **the navy helmet, white jersey and red pants**, as ESPN's game photos show. The Eagles wore the Kelly Green throwback, the kelly green helmet and kelly green jersey. C.J. Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left on a rainy night in Philadelphia, and it was the Texans' first win over the Eagles in seven tries, according to ESPN's game recap. The Texans are 6-9, and 1-0 in the white jersey with red pants. We grade the matchup a B+: the red, white and green read as Christmas colors. Next up is Week 17 at Green Bay on Monday, January 4, at 8:15 p.m. ET, projected in white. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
+**Update, January 1: Week 17 is confirmed, white jersey and white pants.** The Texans posted their Week 17 Threads graphic for Monday night at Green Bay, captioned "Dressed ICY." It shows the **navy helmet, white jersey, white pants and white socks**, with a close-up of the 25 Seasons patch. Kickoff is Monday, January 4, at 8:15 p.m. ET on ESPN.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HoustonTexans/status/2139014233568264366"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Houston's Week 17 uniform combination: navy helmet, white jersey, white pants, via @HoustonTexans</p>
+
+**Final, December 24: what the Texans wore in Week 16.** Houston beat the Philadelphia Eagles **17-13** on Christmas Eve in **the navy helmet, white jersey and red pants**, as ESPN's game photos show. The Eagles wore the Kelly Green throwback, the kelly green helmet and kelly green jersey. C.J. Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left on a rainy night in Philadelphia, and it was the Texans' first win over the Eagles in seven tries, according to ESPN's game recap. The Texans are 6-9, and 1-0 in the white jersey with red pants. We grade the matchup a B+: the red, white and green read as Christmas colors. Next up is Week 17 at Green Bay on Monday, January 4, at 8:15 p.m. ET, confirmed in the white jersey and white pants. Every Week 16 look is in our [NFL Week 16 uniform guide](/stories/nfl-week-16-uniforms-2026). What every team is wearing in Week 17 is in our [NFL Week 17 uniform guide](/stories/nfl-week-17-uniforms-2026).
 
 **Christmas Eve at Philadelphia:** why the Eagles were in Kelly Green against Houston is in [why are the Eagles wearing Kelly Green](/stories/why-are-the-eagles-wearing-kelly-green-christmas-eve-texans). Houston's side is in [why are the Texans wearing red pants](/stories/why-are-the-texans-wearing-red-pants-christmas-eve-eagles). Whether Houston had ever done it before is in [have the Texans ever worn red pants with white jerseys](/stories/have-the-texans-ever-worn-red-pants-with-white-jerseys).
 
@@ -42,7 +49,7 @@ Houston published one of the more useful uniform announcements in the league thi
 
 <div style="margin: 1.5em 0; background: #ffffff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 10px 18px 14px;">
 <p style="margin: 8px 0 6px; font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: #A71930;">Texans Uniform Quick Answers</p>
-<p style="margin: 8px 0; line-height: 1.5;"><strong>Next (Week 17 at Packers, Mon., Jan. 4):</strong> 8:15 p.m. ET. Projected: white, the road jersey.</p>
+<p style="margin: 8px 0; line-height: 1.5;"><strong>Next (Week 17 at Packers, Mon., Jan. 4):</strong> 8:15 p.m. ET. Confirmed: navy helmet, white jersey, white pants.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Last Game (Week 16 at Eagles, Dec. 24):</strong> Navy helmet, white jersey, red pants, as ESPN's game photos show. Won 17-13. The Eagles wore the Kelly Green throwback.</p>
 <p style="margin: 8px 0; line-height: 1.5;"><strong>Record by Jersey:</strong> White 5-6, Battle Red 0-1, Deep Steel Blue 1-2. Full breakdown below.</p>
 </div>
@@ -105,7 +112,7 @@ Here is the whole season at a glance, with the final score under every game play
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 14</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Commanders</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: L 22-19 (OT)</div></div>
   <div style="background: #03202F; color: #A5ACAF; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 15</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Jaguars</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Deep Steel Blue · White Pants</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: L 16-10</div></div>
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 16</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Eagles</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · Red Pants</div><div style="font-size: 0.7em; font-weight: 700; margin-top: 4px; opacity: 0.85;">Final: W 17-13</div></div>
-  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.7;">WEEK 17</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Packers</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ White · White Pants</div></div>
   <div style="background: #0091DA; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.85;">WEEK 18</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0; color: #ffffff;">vs Titans</div><div style="font-size: 0.76em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">Blue Alternate</div></div>
 </div>
 
@@ -219,7 +226,7 @@ Week 16 at Philadelphia on Christmas Eve, Thursday, December 24, worn: the navy 
 
 **What color jersey are the Texans wearing this week?**
 
-White. At Philadelphia on Christmas Eve, Thursday, December 24, Houston wore the navy helmet, white jersey and red pants, as ESPN's game photos show, and won 17-13. Next up is Week 17 at Green Bay on Monday, January 4, at 8:15 p.m. ET, projected in white.
+White. At Philadelphia on Christmas Eve, Thursday, December 24, Houston wore the navy helmet, white jersey and red pants, as ESPN's game photos show, and won 17-13. Next up is Week 17 at Green Bay on Monday, January 4, at 8:15 p.m. ET, and the team confirmed the navy helmet, white jersey and white pants in its Week 17 Threads graphic.
 
 **Texans uniform schedule 2026: what do they wear every week?**
 
@@ -231,7 +238,7 @@ Week 16 at the Philadelphia Eagles on Christmas Eve, Thursday, December 24: the 
 
 **What are the Texans wearing next week?**
 
-White is our projection, for Week 17 at the Green Bay Packers on Monday, January 4, at 8:15 p.m. ET. In Week 16 at Philadelphia, Houston wore the navy helmet, white jersey and red pants and beat the Eagles 17-13.
+The navy helmet, white jersey and white pants, confirmed in the team's Week 17 Threads graphic, for the Green Bay Packers on Monday, January 4, at 8:15 p.m. ET. In Week 16 at Philadelphia, Houston wore the navy helmet, white jersey and red pants and beat the Eagles 17-13.
 
 **What is the Texans' record in each uniform in 2026?**
 
