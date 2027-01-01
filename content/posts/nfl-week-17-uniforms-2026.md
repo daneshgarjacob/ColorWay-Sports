@@ -87,11 +87,18 @@ White and royal against near-black with aqua and orange. See the [Dolphins 2026 
 
 **Sunday, 4:25 p.m. ET, FOX.** San Francisco put the **red 1994 throwback** on this game when it published its uniform schedule in July, **scheduled**, and it is the only time it comes out at home this season: a **gold helmet, a red jersey with white numbers in a black drop shadow, and white pants**. The quick way to spot it is the pants, since the regular home uniform has gold ones. The 49ers are **1-0** in the red throwback this season, a 46-40 win at Dallas in Week 10, and 2-0 in the 1994 set counting the white one. More in [why the 49ers are wearing throwbacks](/stories/why-are-the-49ers-wearing-throwbacks-against-the-eagles).
 
-Philadelphia is **expected** in **white** with the midnight green helmet. The Eagles are 2-4 in the white jersey. The 49ers are 13-2 and the Eagles are 4-11.
+Philadelphia **confirmed** the **midnight green helmet, white jersey and midnight green pants** with white socks in the "Week 17 Uniform" graphic it posted on Friday, January 1. The Eagles are 2-4 in the white jersey. The 49ers are 13-2 and the Eagles are 4-11.
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-white-road.jpg" alt="Philadelphia Eagles white road jersey, expected at the 49ers in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-red-1994-throwback.jpg" alt="San Francisco 49ers red 1994 throwback jersey with drop-shadow numbers, scheduled against the Eagles in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/eagles-white-road.jpg" alt="Philadelphia Eagles white road jersey, confirmed with midnight green pants at the 49ers in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Eagles &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/49ers-red-1994-throwback.jpg" alt="San Francisco 49ers red 1994 throwback jersey with drop-shadow numbers, scheduled against the Eagles in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">49ers &middot; Scheduled</figcaption></figure></div>
 
-White and midnight green against red, gold and white. See the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026) and the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026).
+White and midnight green against red, gold and white.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Eagles/status/2139089782743674958"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Philadelphia's Week 17 uniform: midnight green helmet, white jersey, midnight green pants, via @Eagles</p>
+
+See the [49ers 2026 uniform schedule](/stories/49ers-uniform-schedule-2026) and the [Eagles 2026 uniform schedule](/stories/eagles-uniform-schedule-2026).
 
 ### New York Giants At Dallas Cowboys: Blue On The Road
 
@@ -193,14 +200,19 @@ See the [Buccaneers 2026 uniform schedule](/stories/buccaneers-uniform-schedule-
 
 ### Seattle Seahawks At Carolina Panthers
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-white-road.jpg" alt="Seattle Seahawks white road jersey, expected at the Panthers in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/panthers-black-home.jpg" alt="Carolina Panthers black home jersey, scheduled against the Seahawks in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Panthers &middot; Scheduled</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/seahawks-white-road.jpg" alt="Seattle Seahawks white road jersey, expected at the Panthers in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Seahawks &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/panthers-black-home.jpg" alt="Carolina Panthers black home jersey, confirmed with black pants against the Seahawks in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Panthers &middot; Confirmed</figcaption></figure></div>
 
-**Sunday, 1:00 p.m. ET, CBS.** Carolina published the jersey for all 17 games, and this home game is **black**, **scheduled**. The Panthers are 3-1 in black, and the helmet and pants come with the team's game-week post. Seattle **confirmed** the **white jersey and grey pants** in the "Uniform Combo" graphic it posted on December 31. The graphic does not name the helmet, and the player in it wears the navy one. The Seahawks are 2-2 in white.
+**Sunday, 1:00 p.m. ET, CBS.** Carolina **confirmed** the **silver helmet, black jersey, black pants and blue socks** in the "Game Threads" graphic it posted on Friday, January 1. The Panthers are 3-1 in black. Seattle **confirmed** the **white jersey and grey pants** in the "Uniform Combo" graphic it posted on December 31. The graphic does not name the helmet, and the player in it wears the navy one. The Seahawks are 2-2 in white.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Seahawks/status/2138772195631321368"></a></blockquote>
 </div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Seattle's Week 17 uniform combination: white jersey, grey pants, via @Seahawks</p>
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Panthers/status/2139048485815218637"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Carolina's Week 17 Game Threads: silver helmet, black jersey, black pants, blue socks, via @Panthers</p>
 
 See the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026) and the [Seahawks 2026 uniform schedule](/stories/seahawks-uniform-schedule-2026).
 
@@ -262,10 +274,10 @@ See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) 
 - **Buffalo Bills at Miami Dolphins**, 1:00 p.m. ET, CBS. Bills: white jersey (expected). Dolphins: Dark Water Rivalries, dark helmet, dark blue jersey, dark blue pants (confirmed).
 - **Minnesota Vikings at New York Jets**, 1:00 p.m. ET, CBS. Vikings: Winter Warrior, white helmet, white jersey, white pants (expected). Jets: green helmet, green jersey, green pants (confirmed).
 - **Los Angeles Rams at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Rams: white jersey, royal pants (confirmed). Buccaneers: pewter helmet, red jersey (expected).
-- **Seattle Seahawks at Carolina Panthers**, 1:00 p.m. ET, CBS. Seahawks: white jersey, grey pants (confirmed). Panthers: black jersey (scheduled).
+- **Seattle Seahawks at Carolina Panthers**, 1:00 p.m. ET, CBS. Seahawks: white jersey, grey pants (confirmed). Panthers: silver helmet, black jersey, black pants (confirmed).
 - **Las Vegas Raiders at Arizona Cardinals**, 4:05 p.m. ET, CBS. Raiders: silver helmet, white jersey (expected). Cardinals: Cardinal red jersey (scheduled).
 - **Detroit Lions at Chicago Bears**, 4:25 p.m. ET, FOX. Lions: silver helmet, white jersey (expected). Bears: navy helmet, navy jersey (expected).
-- **Philadelphia Eagles at San Francisco 49ers**, 4:25 p.m. ET, FOX. Eagles: midnight green helmet, white jersey (expected). 49ers: red 1994 throwback, gold helmet, red jersey, white pants (scheduled).
+- **Philadelphia Eagles at San Francisco 49ers**, 4:25 p.m. ET, FOX. Eagles: midnight green helmet, white jersey, midnight green pants (confirmed). 49ers: red 1994 throwback, gold helmet, red jersey, white pants (scheduled).
 - **Denver Broncos at New England Patriots**, 8:20 p.m. ET, NBC. Broncos: Summit White jersey (scheduled). Patriots: silver helmet, navy jersey, silver pants (confirmed).
 
 ### Monday, January 4

@@ -3,7 +3,7 @@ title: "Memphis Uniform Schedule 2026: Every Jersey and When the Tigers Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-11-21"
+updatedDate: "2027-01-01"
 excerpt: "What Memphis wears every game in 2026: the blue home jersey, the white road set, the gray pants, the new FedEx patch, and the full week-by-week schedule."
 gradient: "linear-gradient(135deg, #003087 0%, #1a4ba3 55%, #898D8D 130%)"
 cardStyle: words
@@ -14,6 +14,13 @@ resurfaceOnUpdate: true
 ---
 
 Memphis owns one of the deepest uniform closets in the American Conference and a brand new logo on the chest. This is the full Memphis 2026 uniform schedule: the blue home jersey, the white road set, the gray pants that showed up in Boise, the FedEx patch that is now on every Tigers jersey, and a week-by-week outlook for all twelve games. Six games are already confirmed. We update this page as each combination is locked in.
+
+**Update, January 1:** Memphis posted a uniform video for the First Responder Bowl against Louisiana Tech, captioned "All White Threads." The opening frame shows a **white jersey** with blue numbers and blue tiger stripes on the sleeves. The game is Saturday, January 2, in Dallas; Louisiana Tech said kickoff moves to 4 p.m. Eastern on ESPN after the Rose Bowl was postponed to Saturday.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/MemphisFB/status/2138787292550709715"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Memphis's "All White Threads" video, December 31, via <a href="https://x.com/MemphisFB" target="_blank" rel="noopener">@MemphisFB</a></p>
 
 **Update, November 21:** Memphis wore a **white helmet, white jersey and blue pants** at Navy, confirmed from the game broadcast, and lost **38-34**. Navy wore a gold helmet, navy jersey and navy pants.
 

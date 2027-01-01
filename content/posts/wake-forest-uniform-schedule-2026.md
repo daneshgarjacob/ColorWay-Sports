@@ -3,7 +3,7 @@ title: "Wake Forest Uniform Schedule 2026: Every Jersey and When the Demon Deaco
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-17"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-01"
 excerpt: "What Wake Forest wears every game in 2026: the black home jersey, the white road set, the gold pants, and the full Demon Deacons uniform schedule."
 gradient: "linear-gradient(135deg, #000000 0%, #2b2b2b 55%, #9E7E38 130%)"
 cardStyle: words
@@ -16,6 +16,13 @@ resurfaceOnUpdate: true
 Wake Forest owns one of the tidiest wardrobes in the ACC. Two jersey colors, four helmet looks so far, three pants, and a program identity built entirely around the color black. This is the full Wake Forest 2026 uniform schedule: the black home set, the white road set, the old gold that ties them together, the all black Dark Mode set the Demon Deacons wore against Miami, and a week by week outlook for all twelve games in Jake Dickert's second season. We update this page as each combination is confirmed.
 
 The full story is in [why Wake Forest has a rose on its helmet](/stories/why-does-wake-forest-have-a-rose-on-its-helmet).
+
+**Update, January 1:** Wake Forest posted its "Rose Bowl Uniforms" graphic, captioned "All black with a touch of rose," ★ confirmed: **gloss black helmet, black jersey, black pants**. The helmet has the red rose on the old gold WF, and the jersey has old gold numbers and the Rose Bowl Game patch on the chest. The same day, the Rose Bowl Game [postponed the game](https://x.com/rosebowlgame/status/2139070736228876479) to **Saturday, January 2, at 4 p.m. Eastern on ABC**, because of rain and flooding in Pasadena.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
+  <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2139049416359326104"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: 0.25em 0 1.5em;">Wake Forest's Rose Bowl uniform, January 1, via <a href="https://x.com/WakeFB" target="_blank" rel="noopener">@WakeFB</a></p>
 
 **Update, December 27:** Wake Forest posted four photos of a special **Rose Bowl helmet**, captioned "Will you accept this rose?" It is a gloss black helmet with a black facemask, and a **red rose with a green stem and leaves** runs through the old gold WF on the side. A decal on the back, beside the American flag, reads "CFP Quarterfinal" with the Rose Bowl Game logo. The pants have not been shown, so those stay expected as black.
 
@@ -67,7 +74,7 @@ The Nike set dates to a 2019 cleanup that stripped out the architecture inspired
   <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Georgia Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
   <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Duke</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black</div></div>
   <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Miami (ACC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Black / Black / Black</div></div>
-  <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 1</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Rose Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Black / Black / Black</div></div>
+  <div style="background: #111111; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 2</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Rose Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">★ Black / Black / Black</div></div>
 </div>
 
 **September 3 vs. Akron.** ★ Confirmed from the broadcast: **matte black helmet, black jersey, old gold pants**, the classic Wake Forest home look, for a Thursday night opener in Winston-Salem. The Demon Deacons won 38-16. Akron was in white over gold pants, which made for a duller color clash than the scoreline.
@@ -126,7 +133,7 @@ Wake Forest also asked the stands to match the uniform. A blackout is a fan them
 
 **December 5 vs. Miami, ACC Championship Game**, Bank of America Stadium, Charlotte, noon Eastern on ABC. Miami posted an all-white uniform on December 3 (white helmet, white jersey, white pants), so Wake Forest cannot wear white. ★ Confirmed by Wake Forest in its ["Fit for a championship" post](https://x.com/WakeFB/status/2128982905364136315) on Friday, December 4: **gloss black helmet with the gold Deacs script, black jersey with old gold numbers and the ACC Championship patch, black pants**. It is all black against all white, the same contrast as the September meeting in Winston-Salem. **Worn: gloss black helmet, black jersey, black pants**, as posted, confirmed from ESPN's game photos. Miami wore a white helmet, white jersey and white pants. **Final: Wake Forest 34, Miami 31.** Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
-**January 1, Rose Bowl, College Football Playoff quarterfinal**, Rose Bowl Stadium, Pasadena, Calif., 8 p.m. Eastern on ESPN, against No. 5 Texas, which beat Boise State 44-18 in the first round. Wake Forest is the No. 4 seed with a first-round bye in its first playoff appearance, and the designated home team. Black expected: **black helmet, black jersey, black pants**, the look it wore to beat Miami for the ACC title, and Wake Forest is 7-1 in the black jersey this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**January 2, Rose Bowl, College Football Playoff quarterfinal**, Rose Bowl Stadium, Pasadena, Calif., 4 p.m. Eastern on ABC, postponed a day from January 1 because of rain and flooding in Pasadena, against No. 5 Texas, which beat Boise State 44-18 in the first round. Wake Forest is the No. 4 seed with a first-round bye in its first playoff appearance, and the designated home team. Confirmed in the graphic Wake Forest posted on January 1: **gloss black helmet, black jersey, black pants**, the look it wore to beat Miami for the ACC title, and Wake Forest is 7-1 in the black jersey this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 
@@ -136,7 +143,7 @@ Wake Forest wore the matte black helmet in its first three games, then went to a
 
 **What jersey is Wake Forest wearing this week?**
 
-Wake Forest wore all black, a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants, against Miami in the ACC Championship Game on Saturday, December 5, confirmed from ESPN's game photos, and won 34-31 for its first ACC title since 2006. Miami wore all white. Its next game is the Rose Bowl, a College Football Playoff quarterfinal, against Texas on January 1. The week before the title game, Wake Forest wore the chrome gold helmet, a black jersey with camouflage trim and black pants and beat Duke 31-7.
+Wake Forest wore all black, a gloss black helmet with the gold Deacs script, a black jersey with old gold numbers and the ACC Championship patch, and black pants, against Miami in the ACC Championship Game on Saturday, December 5, confirmed from ESPN's game photos, and won 34-31 for its first ACC title since 2006. Miami wore all white. Its next game is the Rose Bowl, a College Football Playoff quarterfinal, against Texas on Saturday, January 2, moved from January 1 by the storm in Pasadena, and Wake Forest has posted all black for it. The week before the title game, Wake Forest wore the chrome gold helmet, a black jersey with camouflage trim and black pants and beat Duke 31-7.
 
 **What are Wake Forest's football uniforms for 2026?**
 
