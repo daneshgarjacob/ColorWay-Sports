@@ -2,7 +2,7 @@
 title: "What Number Will Anthony Davis Wear With The Warriors?"
 category: NBA
 date: "2026-12-29"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "Anthony Davis will wear No. 3 with the Warriors, not the No. 23 he wore in Washington. Will Richard is giving up 3 and moving to 7. Here is why 3 makes sense and what happens to 23."
 gradient: "linear-gradient(135deg, #1D428A 0%, #0a1a3a 55%, #FFC72C 130%)"
 cardStyle: words
@@ -20,7 +20,7 @@ teams: []
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/DaltonJ_Johnson/status/2138452920849031428"></a></blockquote>
 </div>
 
-The trade is official. [The Warriors announced it](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis) on Thursday, December 31, and [so did the Wizards](https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors). The Warriors' announcement does not mention a number, so No. 3 still comes from reporters. ESPN expects Davis to play his first game on Saturday, January 2, at home against the Nets.
+The trade is official. [The Warriors announced it](https://www.nba.com/warriors/news/warriors-acquire-anthony-davis) on Thursday, December 31, and [so did the Wizards](https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors). The Warriors' announcement does not mention a number, but [ESPN's Warriors roster](https://www.espn.com/nba/team/roster/_/name/gs/golden-state-warriors) listed Davis at No. 3 on Friday, January 1. ESPN expects Davis to play his first game on Saturday, January 2, at home against the Nets.
 
 ESPN's Shams Charania reported the deal on Tuesday, December 29. Davis goes to Golden State. Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick go to Washington.
 

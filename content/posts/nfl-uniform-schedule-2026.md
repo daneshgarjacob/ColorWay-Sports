@@ -1,6 +1,6 @@
 ---
 topViewsRank: 5
-title: "NFL Uniform Schedule 2026: Every Team's Uniforms This Week"
+title: "NFL Uniforms This Week: What All 32 Teams Are Wearing"
 category: "NFL"
 date: "2026-08-18"
 updatedDate: "2026-12-31"

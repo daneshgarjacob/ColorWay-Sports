@@ -29,7 +29,7 @@ const DIVISIONS: Record<string, string[]> = {
 
 export const dynamic = "force-static";
 
-const TITLE = "NFL Uniform Calendars 2026: Every Jersey Every Team Wears, Week by Week";
+const TITLE = "NFL Uniform Schedule 2026: All 32 Teams, Week By Week";
 const DESCRIPTION =
   "A uniform calendar for all 32 NFL teams. See the jersey each club wears in every week of the 2026 season, which looks are officially confirmed, and every game we have logged so far.";
 

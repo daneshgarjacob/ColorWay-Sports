@@ -82,7 +82,7 @@ We will update this page when the Warriors set a date.
 Not yet, but it will be. Owner Joe Lacob said on December 31, 2026, that the team looks forward to raising it to the rafters at Chase Center. No date has been announced.
 
 **Will Anthony Davis wear 23 for the Warriors?**
-No. He will wear No. 3, according to NBC Sports Bay Area and ESPN.
+No. He wears No. 3. ESPN's Warriors roster lists him at that number, and NBC Sports Bay Area reported it first.
 
 **Who was the last Warrior to have his number retired?**
 Andre Iguodala. His No. 9 went up on February 23, 2025.
