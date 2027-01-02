@@ -3,7 +3,7 @@ title: "Why Do Georgia And The Packers Have The Same Logo?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
+updatedDate: "2027-01-01"
 excerpt: "Why do Georgia and the Packers have the same logo? Green Bay had a G first, in 1961. Georgia drew its own in 1964, saw how close it was, and called the Packers to ask. They said yes. The twist: Green Bay's G has changed since, and Georgia says it now looks like theirs."
 gradient: "linear-gradient(135deg, #000000 0%, #5c0a1c 55%, #BA0C2F 140%)"
 coverImage: "/images/posts/why-do-georgia-and-the-packers-have-the-same-logo/cover.jpg"
@@ -25,7 +25,7 @@ teams: ["georgia-bulldogs", "green-bay-packers", "sec"]
 
 They are not quite the same. And there is a twist: Green Bay's G has changed since then, and Georgia says it ended up looking like Georgia's.
 
-Georgia is the No. 1 seed in the College Football Playoff. It plays BYU in the Peach Bowl on Friday, January 1, at 4 p.m. ET on ABC and ESPN.
+Georgia is the No. 1 seed in the College Football Playoff. It beat BYU 31-15 in the Peach Bowl on Friday, January 1.
 
 ## Who Had The G First?
 
@@ -96,9 +96,9 @@ No. It stands for Green Bay. The rest of that story is in [why the Packers wear 
 
 Grambling State has a gold G on a black helmet in the same style.
 
-**What is Georgia wearing in the Peach Bowl?**
+**What did Georgia wear in the Peach Bowl?**
 
-We expect the red helmet, red jersey and silver pants. See [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026) and the [Georgia uniform schedule](/stories/georgia-uniform-schedule-2026).
+The red helmet, red jersey and silver pants, confirmed from ESPN's game photos. See [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026) and the [Georgia uniform schedule](/stories/georgia-uniform-schedule-2026).
 
 **When do the Packers play next?**
 

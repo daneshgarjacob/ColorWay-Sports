@@ -3,7 +3,7 @@ title: "What Does ANF Mean On Iowa's Helmet?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
+updatedDate: "2027-01-01"
 excerpt: "What does ANF mean on Iowa's helmet? America Needs Farmers. Coach Hayden Fry put the small yellow sticker on in 1985, when farms across Iowa were going under. Why it disappeared for 17 years, who brought it back, and where to spot it in the Cotton Bowl."
 gradient: "linear-gradient(135deg, #000000 0%, #1f1f1f 55%, #FFCD00 140%)"
 coverImage: "/images/posts/what-does-anf-mean-on-iowas-helmet/cover.jpg"
@@ -21,7 +21,7 @@ teams: ["iowa-hawkeyes", "big-ten"]
 
 **ANF stands for America Needs Farmers.** Coach Hayden Fry put the sticker on Iowa's helmets in 1985, when thousands of farm families in the state were losing their land. It is still there today.
 
-Iowa plays Notre Dame in the Cotton Bowl on Friday, January 1, at noon ET on TNT. It is a College Football Playoff quarterfinal, so a lot of people will be seeing that little yellow circle for the first time.
+Iowa lost to Notre Dame 34-21 in the Cotton Bowl on Friday, January 1. It was a College Football Playoff quarterfinal, so a lot of people may have seen that little yellow circle for the first time.
 
 ## Where Is The ANF Sticker?
 
@@ -87,9 +87,9 @@ No. It is on the right side, above the Tigerhawk.
 
 The NCAA made teams remove extra stickers in 1992. It came back in 2009.
 
-**What is Iowa wearing in the Cotton Bowl?**
+**What did Iowa wear in the Cotton Bowl?**
 
-We track every bowl look in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Hawkeyes game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
+The black helmet, white jersey and gold pants, confirmed from ESPN's game photos. We track every bowl look in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Hawkeyes game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 More Iowa: [why Iowa's visiting locker room is pink](/stories/why-is-iowas-visiting-locker-room-pink).
 

@@ -3,7 +3,7 @@ title: "What Is A Hawkeye, And Why Is There A Bird On Iowa's Helmet?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "A Hawkeye is a person from Iowa, not a bird. The name came from a character in a novel. The hawk was added in 1948, and the one on the helmet was sketched on a napkin on a plane in 1979."
 gradient: "linear-gradient(135deg, #000000 0%, #2b2400 55%, #FFCD00 130%)"
 coverImage: "/images/posts/hidden-logos-part-2/photo-iowa-tigerhawk-helmets.jpg"
@@ -24,7 +24,7 @@ teams: ["iowa-hawkeyes"]
 
 The bird came more than 100 years later, when someone at the school drew a cartoon hawk.
 
-You will see it on Friday, January 1, when No. 11 Iowa plays No. 3 Notre Dame in the Cotton Bowl at noon Eastern on TNT.
+It was on the helmet on Friday, January 1, when No. 11 Iowa lost to No. 3 Notre Dame 34-21 in the Cotton Bowl.
 
 ## Where Does The Name Hawkeye Come From?
 
@@ -54,7 +54,7 @@ Look at the gaps. The logo is made of three pieces: the feather and eye, the bea
 
 Colbert wanted it to be as simple as the CBS eye and the Nike swoosh.
 
-## What Is New On The Helmet This Week?
+## What Was New On The Helmet For The Cotton Bowl?
 
 A black oval sticker on the back. Iowa posted it on Tuesday, December 29. It says "CFP Quarterfinal" and has the Cotton Bowl logo.
 
@@ -77,7 +77,7 @@ No. Iowa's mascot is a hawk named Herky, but the name came first, from a person 
 **What is Iowa's logo called?**
 The Tigerhawk. Bill Colbert designed it in 1979.
 
-**Who do the Hawkeyes play in the Cotton Bowl?**
-Notre Dame, on Friday, January 1, at noon Eastern on TNT.
+**Who did the Hawkeyes play in the Cotton Bowl?**
+Notre Dame, on Friday, January 1. Notre Dame won 34-21.
 
 *Sources: University of Iowa Trademark Licensing and Iowa Athletics. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the University of Iowa.*

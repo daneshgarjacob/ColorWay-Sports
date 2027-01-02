@@ -3,7 +3,7 @@ title: "BYU Wore Its Classic Royal Uniform And Beat Indiana 31-21 In Its First C
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-14"
-updatedDate: "2026-12-19"
+updatedDate: "2027-01-01"
 excerpt: "BYU posted its Gameday Threads for the College Football Playoff first round against Indiana: the white helmet with royal stripes and a royal facemask, the royal jersey and white pants. It is the same helmet, jersey and pants BYU wore in home wins over Notre Dame and Cincinnati this season. Kickoff, TV, what Indiana is expected to wear and BYU's record in the look."
 gradient: "linear-gradient(135deg, #0062B8 0%, #0062B8 55%, #ffffff 56%, #d9e2f2 100%)"
 cardStyle: words
@@ -40,7 +40,7 @@ It is the same helmet, jersey and pants BYU wore in its two biggest home games t
 - **Has BYU worn this before?** Yes, twice this season, both wins: 28-24 over Notre Dame on October 17 and 42-10 over Cincinnati on November 28.
 - **What did Indiana wear?** The crimson helmet, white jersey and white pants, confirmed from ESPN's game photos.
 - **Who won?** BYU, 31-21.
-- **Who does BYU play next?** No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1.
+- **Who did BYU play next?** No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1. Georgia won 31-15.
 
 ## What BYU Is Wearing Against Indiana
 
@@ -140,9 +140,9 @@ LaVell Edwards Stadium in Provo, Utah, BYU's home field. In the 12-team format, 
 
 Yes. Friday, December 18, was BYU's College Football Playoff debut and its first home playoff game, and BYU won 31-21.
 
-**Who does BYU play next?**
+**Who did BYU play next?**
 
-No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1.
+No. 1 Georgia in the Peach Bowl, a College Football Playoff quarterfinal, on January 1. Georgia won 31-15.
 
 **Will BYU wear a College Football Playoff patch?**
 
@@ -157,4 +157,4 @@ Yes. BYU's December 14 video shows the new first round patch being sewn onto its
 - **BYU's full season:** [BYU 2026 uniform schedule](/stories/byu-uniform-schedule-2026), including the [all-white look at Kansas](/stories/byu-all-white-uniform-royal-facemask-kansas-2026) and the [all-navy look against Arizona State](/stories/byu-all-navy-uniforms-arizona-state-2026).
 - **Indiana's full season:** [Indiana 2026 uniform schedule](/stories/indiana-uniform-schedule-2026).
 
-We update this page when BYU posts its Peach Bowl uniform.
+BYU's Peach Bowl uniform: [what BYU wore against Georgia](/stories/what-is-byu-wearing-in-the-peach-bowl).

@@ -3,7 +3,7 @@ title: "College Football Playoff First Round Uniforms 2026: What BYU, Indiana, I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-19"
+updatedDate: "2027-01-01"
 excerpt: "Every College Football Playoff first round game by uniform, all four final: BYU 31, Indiana 21 on Friday, December 18, then Iowa 25, Tennessee 24, Texas 44, Boise State 18 and Miami 35, Texas Tech 33 in double overtime on Saturday, December 19. What all eight teams wore, confirmed from game photos, and each team's record in that look this season."
 gradient: "linear-gradient(135deg, #0062B8 0%, #FF8200 35%, #BF5700 65%, #005030 100%)"
 cardStyle: words
@@ -61,7 +61,7 @@ Every look below is **Expected** until the school posts its uniform, and moves t
 - **What are the road teams wearing?** White, all four. Indiana wore the crimson helmet, white jersey and white pants at BYU. Boise State posted its full uniform on December 15 and wore it at Texas: blue helmet, white jersey, blue pants. Texas Tech posted its full uniform on December 17 and wore it at Miami: red helmet, white jersey, red pants. Iowa wore the black helmet, white jersey and gold pants at Tennessee, shown in its locker room photos before kickoff.
 - **Has any team posted its playoff uniform?** Five have posted the full uniform: BYU on December 14, Boise State on December 15, and Tennessee, Texas Tech and Miami on December 17. Texas showed its helmet and jersey on December 14, and Iowa its white jersey and black helmet on December 15, with the gold pants in its locker room photos on December 19. Miami posted the orange 2001 Tribute throwback on December 17, and on December 18 it called for an Orange Out from fans. We update this page as each team posts.
 - **Which game had the most certain uniforms?** Boise State at Texas. Texas has worn burnt orange at every home game and owns no alternates, and it wore burnt orange again.
-- **Where does each winner go?** BYU beat Indiana and plays Georgia in the Peach Bowl, Iowa beat Tennessee and plays Notre Dame in the Cotton Bowl, Texas beat Boise State and plays Wake Forest in the Rose Bowl, and Miami beat Texas Tech and plays Utah in the Fiesta Bowl.
+- **Where does each winner go?** BYU beat Indiana and then lost to Georgia 31-15 in the Peach Bowl, Iowa beat Tennessee and then lost to Notre Dame 34-21 in the Cotton Bowl, Texas beat Boise State and plays Wake Forest in the Rose Bowl, and Miami beat Texas Tech and plays Utah in the Fiesta Bowl.
 
 ## All Four Games By Uniform
 
@@ -329,7 +329,7 @@ Texas, 44-18, on Saturday, December 19 at Darrell K Royal-Texas Memorial Stadium
 
 **Who won Iowa vs. Tennessee in the College Football Playoff?**
 
-Iowa, 25-24, on Saturday, December 19 at Neyland Stadium in Knoxville. Hank Brown's 17-yard touchdown run with 2:35 left gave Iowa the lead, according to ESPN's play by play. Iowa wore the black helmet, white jersey and gold pants, and Tennessee wore the white helmet, orange jersey and white pants. Iowa plays No. 3 Notre Dame in the Cotton Bowl on January 1.
+Iowa, 25-24, on Saturday, December 19 at Neyland Stadium in Knoxville. Hank Brown's 17-yard touchdown run with 2:35 left gave Iowa the lead, according to ESPN's play by play. Iowa wore the black helmet, white jersey and gold pants, and Tennessee wore the white helmet, orange jersey and white pants. Iowa then lost to No. 3 Notre Dame 34-21 in the Cotton Bowl on January 1.
 
 **Do College Football Playoff first round teams wear a patch?**
 

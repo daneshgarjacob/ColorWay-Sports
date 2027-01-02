@@ -2727,12 +2727,12 @@
    "worn": {
     "date": "2027-01-01",
     "matchup": "vs. Georgia, 4:00 p.m. ET on ABC and ESPN, Peach Bowl, College Football Playoff quarterfinal, Mercedes-Benz Stadium, Atlanta",
-    "status": "Announced",
-    "note": "Posted by BYU on December 28: the white helmet, white jersey and royal blue pants. Georgia's Peach Bowl wallpapers show the red helmet, red jersey and silver pants. We confirm it from the game photos after kickoff."
+    "status": "Confirmed",
+    "note": "Worn as the team posted, confirmed from ESPN's game photos: the white helmet, white jersey and royal blue pants. Georgia wore the red helmet, red jersey and silver pants. Final: Georgia 31, BYU 15."
    },
-   "why": "White on top, royal blue pants, stripes that match from the helmet down. It is the road look from the LaVell Edwards years, and BYU has not lost in the white helmet this season. We gave it an A-.",
+   "why": "White on top, royal blue pants, stripes that match from the helmet down. It is the road look from the LaVell Edwards years, and BYU was 8-0 in the white helmet before this game. We gave it an A-.",
    "whyPlaceholder": true,
-   "story": "BYU wears a white helmet, a white jersey and royal blue pants against No. 1 Georgia in the Peach Bowl today, a College Football Playoff quarterfinal in Atlanta. The team posted the look on December 28 and said it had to go classic. It is the first time this season BYU has worn this exact set: the white jersey came out four times, always with white pants. The white helmet is 8-0 this season, and both BYU losses came in the royal blue helmet. Georgia's Peach Bowl wallpapers show the red helmet, red jersey and silver pants, so it is red and silver against white and royal. We graded the BYU set an A-.",
+   "story": "BYU wore a white helmet, a white jersey and royal blue pants against No. 1 Georgia in the Peach Bowl on Friday, a College Football Playoff quarterfinal in Atlanta, and lost 31-15. The team posted the look on December 28 and said it had to go classic. It was the first time this season BYU wore this exact set: the white jersey came out four times before, always with white pants. The white helmet was 8-0 going in, and both earlier BYU losses came in the royal blue helmet. Georgia wore the red helmet, red jersey and silver pants, so it was red and silver against white and royal. We graded the BYU set an A-.",
    "scheduleSlug": "byu-uniform-schedule-2026",
    "scheduleLabel": "BYU 2026 uniform schedule",
    "related": [
@@ -2746,7 +2746,7 @@
     }
    ],
    "shop": false,
-   "_editorNote": "Added by the Fri 1/1/2027 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in what-is-byu-wearing-in-the-peach-bowl. Image is that story's cover (BYU's Dec. 28 post), copied. Why-line is a placeholder built from that story's words. Needs the final and a game-photo check tonight, then past tense."
+   "_editorNote": "Added by the Fri 1/1/2027 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in what-is-byu-wearing-in-the-peach-bowl. Image is that story's cover (BYU's Dec. 28 post), copied. Why-line is a placeholder built from that story's words. 1/1 night: final (Georgia 31, BYU 15) from ESPN and both uniforms confirmed from ESPN's game photos by a helper, moved to past tense."
   }
  }
 }

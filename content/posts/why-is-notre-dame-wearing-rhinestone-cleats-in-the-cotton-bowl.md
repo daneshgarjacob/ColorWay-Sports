@@ -3,7 +3,7 @@ title: "Why Is Notre Dame Wearing Rhinestone Cleats In The Cotton Bowl?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-23"
-updatedDate: "2026-12-23"
+updatedDate: "2027-01-01"
 excerpt: "Why is Notre Dame wearing rhinestone cleats in the Cotton Bowl? The school has not given a reason. It posted a video of white cleats and gloves decorated with gold stones and the words 'golden is thy fame,' a line from its alma mater. What the video shows, what the line means and what is still not announced."
 gradient: "linear-gradient(135deg, #0C2340 0%, #14335c 55%, #C99700 130%)"
 cardStyle: words
@@ -13,6 +13,8 @@ league: "college"
 teams: ["notre-dame-fighting-irish", "fbs-independents"]
 ---
 
+**Update, January 1:** Notre Dame beat Iowa 34-21 in the Cotton Bowl in its gold helmet, navy jersey and gold pants, confirmed from ESPN's game photos.
+
 **Notre Dame has not said why. Its December 22 video of the gold rhinestone cleats and gloves has only a short caption, "golden is thy fame," which is a line from the school's alma mater.** Gold is the school's color, and it is the color of the Golden Dome and the football helmet.
 
 ## Quick Answers
@@ -20,7 +22,7 @@ teams: ["notre-dame-fighting-irish", "fbs-independents"]
 - **What did Notre Dame show?** White Under Armour cleats and white gloves, both decorated with gold rhinestones.
 - **What does "golden is thy fame" mean?** It is a line from "Notre Dame, Our Mother," the alma mater. It is not from the Victory March.
 - **What game are they for?** The Cotton Bowl against Iowa, according to [Sports Illustrated's Notre Dame site](https://www.si.com/college/notredame/football/notre-dame-cotton-bowl-cleats). The school's post does not name a game.
-- **When is it?** Friday, January 1, at noon ET on TNT.
+- **When was it?** Friday, January 1. Notre Dame won 34-21.
 - **Is there a new jersey?** Nothing has been announced. The video shows only cleats and gloves.
 
 ## What The Video Shows
@@ -61,10 +63,10 @@ Yes. For the Cotton Bowl on December 29, 2018, a playoff semifinal against Clems
 
 - **The jersey.** Notre Dame is the designated home team, so we expect navy.
 - **The pants.** We expect gold.
-- **The helmet.** We expect the usual gold one.
+- **The helmet.** The usual gold one.
 - **Who wears the cleats.** The school has not said if every player gets a pair.
 
-Gold helmet, navy jersey and gold pants is Notre Dame's standard home look, and it is 5-0 in it this season. We will update this page when the school posts the full uniform. Every game is on our [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-2026).
+Gold helmet, navy jersey and gold pants is Notre Dame's standard home look, and it is 6-0 in it this season, counting the Cotton Bowl. Every game is on our [Notre Dame 2026 uniform schedule](/stories/notre-dame-uniform-schedule-2026).
 
 ## Our Take
 
@@ -90,12 +92,12 @@ Notre Dame has not said what they are made of. They look like gold-colored cryst
 
 No. It is from the alma mater, "Notre Dame, Our Mother." The fight song is the "Notre Dame Victory March."
 
-**What uniform is Notre Dame wearing in the Cotton Bowl?**
+**What uniform did Notre Dame wear in the Cotton Bowl?**
 
-It has not been announced. We expect the gold helmet, navy jersey and gold pants. Iowa is expected in its white road jersey. Every bowl team is on our [bowl game uniforms tracker](/stories/bowl-game-uniforms-2026-27).
+The gold helmet, navy jersey and gold pants, confirmed from ESPN's game photos. Iowa wore the black helmet, white jersey and gold pants. Every bowl team is on our [bowl game uniforms tracker](/stories/bowl-game-uniforms-2026-27).
 
-**When does Notre Dame play Iowa?**
+**When did Notre Dame play Iowa?**
 
-Friday, January 1, 2027, at noon ET on TNT, at AT&T Stadium in Arlington, Texas. It is a College Football Playoff quarterfinal, and the game has its own page: [Cotton Bowl](/bowl-games/cotton-bowl-2027).
+Friday, January 1, 2027, at AT&T Stadium in Arlington, Texas. Notre Dame won 34-21. It was a College Football Playoff quarterfinal, and the game has its own page: [Cotton Bowl](/bowl-games/cotton-bowl-2027).
 
 *Sources: Notre Dame Football's post of December 22, 2026, Scholastic Magazine, Sports Illustrated, NBC Sports and ESPN's game listing. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by the University of Notre Dame, Under Armour or the Cotton Bowl.*

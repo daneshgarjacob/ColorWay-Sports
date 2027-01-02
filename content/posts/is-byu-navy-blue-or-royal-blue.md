@@ -3,8 +3,8 @@ title: "Is BYU Navy Blue Or Royal Blue?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
-excerpt: "Both. Navy is BYU's main school color, but the football team mostly wears royal blue. BYU dropped royal in 1999, partly because it could not get fans to wear it. Here is how it came back, and which blue BYU is wearing in the Peach Bowl."
+updatedDate: "2027-01-01"
+excerpt: "Both. Navy is BYU's main school color, but the football team mostly wears royal blue. BYU dropped royal in 1999, partly because it could not get fans to wear it. Here is how it came back, and which blue BYU wore in the Peach Bowl."
 gradient: "linear-gradient(135deg, #002E5D 0%, #002E5D 50%, #0062B8 51%, #0062B8 100%)"
 coverImage: "/images/posts/utah-byu-red-vs-blue-uniforms-2026/byu-all-royal.jpg"
 coverImagePosition: "center 35%"
@@ -21,7 +21,7 @@ teams: ["byu-cougars"]
 
 **Both. Navy is BYU's main school color. Royal blue is what the football team wears most.** The school's [own color guide](https://brand.byu.edu/colors) calls navy the dominant color and royal an accent that is approved for things like athletics.
 
-On Friday, January 1, it will be royal. BYU plays No. 1 Georgia in the Peach Bowl at 4 p.m. Eastern in a white helmet, a white jersey with royal numbers, and royal pants.
+On Friday, January 1, it was royal. BYU lost to No. 1 Georgia 31-15 in the Peach Bowl in a white helmet, a white jersey with royal numbers, and royal pants.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 2.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2137578252478886097"></a></blockquote>
@@ -79,7 +79,7 @@ Navy is the main one. Royal blue is an approved second blue, used most in sports
 **Why did BYU change from royal to navy?**
 BYU wanted a color more fans would wear. It made the change in 1999 after two years of research.
 
-**Is BYU wearing royal or navy in the Peach Bowl?**
+**Did BYU wear royal or navy in the Peach Bowl?**
 Royal. The pants, the numbers and the helmet stripes are all royal blue.
 
 *Sources: BYU brand guide, BYU Athletics, The Daily Universe and the Deseret News. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by BYU.*

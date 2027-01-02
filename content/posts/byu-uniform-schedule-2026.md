@@ -3,7 +3,7 @@ title: "BYU Uniform Schedule 2026: Every Jersey and When the Cougars Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-28"
+updatedDate: "2027-01-01"
 excerpt: "What BYU wears every game in 2026: royal home jerseys, white road uniforms, navy looks, helmet swaps, and the full Cougars uniform schedule week by week."
 gradient: "linear-gradient(135deg, #002E5D 0%, #0062B8 55%, #ffffff 130%)"
 cardStyle: words
@@ -14,6 +14,8 @@ resurfaceOnUpdate: true
 ---
 
 BYU wears royal blue at home and white on the road, but the Cougars almost never wear the same full combination twice in a season. They pick a new pairing of helmet, jersey and pants every week and reveal it on the Monday of game week. This is the full BYU 2026 uniform schedule: the royal home set, the white road set, the navy accents, both helmets, and all twelve games week by week. BYU is 6-1, and the Arizona State look is already announced. We update this page every Monday when BYU reveals the next one.
+
+**Update, January 1, final: Georgia 31, BYU 15.** BYU lost the Peach Bowl, its College Football Playoff quarterfinal, and its season is over at 11-3. It wore the **white helmet, white jersey and royal blue pants** it posted, confirmed from ESPN's game photos. Georgia wore the red helmet, red jersey and silver pants.
 
 **Update, December 28:** BYU posted its "Gameday Threads" for the Peach Bowl against No. 1 Georgia, captioned "had to go classic": a **white helmet** with two royal blue stripes and a royal blue facemask, a **white jersey** with royal blue numbers and sleeve stripes, and **royal blue pants** with white stripes. The College Football Playoff quarterfinal is Friday, January 1, at 4 p.m. Eastern on ABC and ESPN in Atlanta. The full story: [what is BYU wearing in the Peach Bowl](/stories/what-is-byu-wearing-in-the-peach-bowl). Every playoff look: our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27).
 
@@ -62,6 +64,7 @@ BYU has not announced a 2026 alternate or throwback yet. Its past specials inclu
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at Kansas</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / White</div></div>
   <div style="background: #0062B8; color: #ffffff; border: 2px solid #002E5D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Cincinnati</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Royal / White</div></div>
   <div style="background: #0062B8; color: #ffffff; border: 2px solid #002E5D; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 18 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Indiana (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / Royal / White</div></div>
+  <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 1 (FRI)</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia (Peach Bowl)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; White / White / Royal</div></div>
 </div>
 
 Starred cells are confirmed and list helmet / jersey / pants. Unstarred cells show the announced or expected color.
@@ -114,6 +117,8 @@ See the [TCU 2026 uniform schedule](/stories/tcu-uniform-schedule-2026) for the 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/BYUfootball/status/2124912192780939474"></a></blockquote></div>
 <p style="text-align: center; font-size: 0.75em; color: #999; margin: -1em 0 2em;">The Game 12 uniform reveal, via @BYUfootball</p>
 
+**January 1 vs. Georgia, Peach Bowl, College Football Playoff quarterfinal (Friday)**, Mercedes-Benz Stadium, Atlanta. Georgia is the No. 1 seed and the designated home team, so BYU is the visitor. Announced: **white helmet, white jersey, royal blue pants**, posted by BYU on December 28 ([full story](/stories/what-is-byu-wearing-in-the-peach-bowl)). **Worn: as announced, white helmet, white jersey, royal blue pants**, confirmed from ESPN's game photos. Georgia wore the red helmet, red jersey and silver pants. **Final: Georgia 31, BYU 15.**
+
 ## The Bottom Line
 
 BYU has one of the easiest color rules in the sport and one of the hardest wardrobes to predict. Royal is the default at home and white is locked in on the road. The helmet, facemask and pants change every week. The first five games already show the range: a royal helmet over royal and white, a white helmet over all royal, an all-white road look with navy trim, the royal helmet over the white jersey and white pants at TCU, and a white helmet over a navy jersey and white pants for homecoming week against Iowa State, the first time BYU stepped out of royal at home. For Notre Dame's visit to Provo on October 17, BYU skipped a special look and went with the white helmet over the royal jersey and white pants. We update the grid every Monday when BYU posts the next combination.
@@ -122,7 +127,7 @@ BYU has one of the easiest color rules in the sport and one of the hardest wardr
 
 **What jersey is BYU wearing this week?**
 
-BYU wore its announced all-white uniform at Kansas on Saturday, November 21: a white helmet with a royal blue facemask, a white jersey and white pants, all trimmed in royal blue, confirmed from the game broadcast. The Cougars won 31-29 in triple overtime. In the regular season finale against Cincinnati on November 28, BYU wore its announced "Classic" set, a white helmet with royal stripes, a royal jersey and white pants, confirmed from ESPN's game highlights, and won 42-10. In the College Football Playoff first round against Indiana on December 18, BYU wore the same white helmet, royal jersey and white pants, confirmed from ESPN's game photos, and won 31-21.
+BYU wore its announced all-white uniform at Kansas on Saturday, November 21: a white helmet with a royal blue facemask, a white jersey and white pants, all trimmed in royal blue, confirmed from the game broadcast. The Cougars won 31-29 in triple overtime. In the regular season finale against Cincinnati on November 28, BYU wore its announced "Classic" set, a white helmet with royal stripes, a royal jersey and white pants, confirmed from ESPN's game highlights, and won 42-10. In the College Football Playoff first round against Indiana on December 18, BYU wore the same white helmet, royal jersey and white pants, confirmed from ESPN's game photos, and won 31-21. In the Peach Bowl against Georgia on January 1, BYU wore the white helmet, white jersey and royal blue pants, confirmed from ESPN's game photos, and lost 31-15, which ended its season.
 
 **What are BYU's football uniforms for 2026?**
 

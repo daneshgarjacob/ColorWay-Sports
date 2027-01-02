@@ -3,7 +3,7 @@ title: "Why Do Iowa And The Steelers Have The Same Uniforms?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
+updatedDate: "2027-01-01"
 excerpt: "Why do Iowa and the Steelers have the same uniforms? Because Iowa asked. In 1979, new coach Hayden Fry wanted a losing team to look like winners, so he got the Steelers' permission to copy theirs. What matches, what doesn't, and the joke Fry told about it."
 gradient: "linear-gradient(135deg, #000000 0%, #1f1f1f 55%, #FFCD00 140%)"
 coverImage: "/images/posts/why-do-iowa-and-the-steelers-have-the-same-uniforms/cover.jpg"
@@ -25,7 +25,7 @@ teams: ["iowa-hawkeyes", "pittsburgh-steelers", "big-ten"]
 
 In the photo at the top, that is Iowa on the left and the Steelers on the right.
 
-You can see both this weekend. Iowa plays Notre Dame in the Cotton Bowl on Friday, January 1, at noon ET on TNT. The Steelers play at Tennessee on Sunday, January 3, at 1 p.m. ET on CBS.
+You can see both this weekend. Iowa lost to Notre Dame 34-21 in the Cotton Bowl on Friday, January 1, in white jerseys and gold pants. The Steelers play at Tennessee on Sunday, January 3, at 1 p.m. ET on CBS.
 
 ## Who Asked The Steelers?
 
@@ -102,9 +102,9 @@ That is a rumor. The Steelers sent a jersey, but whose it was has not been prove
 
 Look at the numbers. Iowa's are square and the Steelers' are rounded. Iowa also has a hawk on both sides of the helmet.
 
-**What is Iowa wearing in the Cotton Bowl?**
+**What did Iowa wear in the Cotton Bowl?**
 
-We expect the black helmet, white jersey and gold pants. Every game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
+The black helmet, white jersey and gold pants, confirmed from ESPN's game photos. Every game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 More: [why the Steelers only have a logo on one side of their helmet](/stories/why-do-the-steelers-only-have-a-logo-on-one-side-of-their-helmet) and [why Georgia and the Packers have the same logo](/stories/why-do-georgia-and-the-packers-have-the-same-logo).
 

@@ -3,7 +3,7 @@ title: "Why Is Iowa's Visiting Locker Room Pink?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-30"
-updatedDate: "2026-12-30"
+updatedDate: "2027-01-01"
 excerpt: "Why is Iowa's visiting locker room pink? Coach Hayden Fry had it painted in 1979. He had a master's degree in psychology and thought pink would make opponents passive. What is pink in there now, who fought it, and why Notre Dame gets to skip it."
 gradient: "linear-gradient(135deg, #000000 0%, #1f1f1f 55%, #F4A6C0 140%)"
 coverImage: "/images/posts/why-is-iowas-visiting-locker-room-pink/cover.jpg"
@@ -21,7 +21,7 @@ teams: ["iowa-hawkeyes", "big-ten"]
 
 **Coach Hayden Fry had it painted pink in 1979 to get in the other team's head.** He thought the color would calm opponents down before they played Iowa. The room at Kinnick Stadium has been pink ever since.
 
-Iowa plays Notre Dame in the Cotton Bowl on Friday, January 1, at noon ET on TNT. That game is in Arlington, Texas, so the Irish will not see a pink wall. Anyone who plays in Iowa City does.
+Iowa lost to Notre Dame 34-21 in the Cotton Bowl on Friday, January 1. That game was in Arlington, Texas, so the Irish did not see a pink wall. Anyone who plays in Iowa City does.
 
 ## Who Painted It Pink?
 
@@ -84,13 +84,13 @@ Yes. It was rebuilt in 2005 and made even more pink.
 
 Close to it. The walls, lockers, floors, ceilings, toilets and urinals are pink.
 
-**Will Notre Dame use the pink locker room?**
+**Did Notre Dame use the pink locker room?**
 
-No. The Cotton Bowl is at AT&T Stadium in Arlington, Texas. The pink room is at Kinnick Stadium in Iowa City.
+No. The Cotton Bowl was at AT&T Stadium in Arlington, Texas. The pink room is at Kinnick Stadium in Iowa City.
 
-**What is Iowa wearing in the Cotton Bowl?**
+**What did Iowa wear in the Cotton Bowl?**
 
-Its white road set is expected: black helmet, white jersey, gold pants. We track every bowl look in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Hawkeyes game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
+Its white road set: black helmet, white jersey, gold pants, confirmed from ESPN's game photos. We track every bowl look in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Hawkeyes game is on our [Iowa uniform schedule](/stories/iowa-uniform-schedule-2026).
 
 More Iowa: [what ANF means on Iowa's helmet](/stories/what-does-anf-mean-on-iowas-helmet) and [why Iowa and the Steelers have the same uniforms](/stories/why-do-iowa-and-the-steelers-have-the-same-uniforms).
 

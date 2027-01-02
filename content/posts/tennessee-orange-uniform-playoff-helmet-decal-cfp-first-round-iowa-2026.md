@@ -3,7 +3,7 @@ title: "Tennessee Wore The White Helmet With A CFP Logo And The Orange Jersey In
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-15"
-updatedDate: "2026-12-19"
+updatedDate: "2027-01-01"
 excerpt: "Iowa beat Tennessee 25-24 in the College Football Playoff first round at Neyland Stadium. Tennessee wore the white helmet with a gold CFP logo on the back, the orange jersey with the first round patch and white pants; Iowa wore the black helmet, white jersey and gold pants. Every detail Tennessee showed, what both teams wore, and the Vols' record in each uniform this season."
 gradient: "linear-gradient(135deg, #FF8200 0%, #FF8200 55%, #ffffff 56%, #f1f1f1 100%)"
 cardStyle: words
@@ -41,7 +41,7 @@ The helmet video, captioned "gearing up," walks around a white Tennessee helmet 
 - **When was Tennessee vs. Iowa?** Saturday, December 19, noon Eastern on ABC and ESPN, at Neyland Stadium in Knoxville.
 - **What is Tennessee's record in orange this season?** 4-2 in the white helmet, orange jersey and white pants: Furman, Kennesaw State, Alabama and LSU, with losses to Texas, 20-17, and Iowa, 25-24.
 - **What did Iowa wear?** The black helmet, white jersey and gold pants. Iowa showed the helmet and jersey on December 15 with a CFP helmet decal and the first round patch, and the gold pants in its locker room photos before kickoff. Iowa is now 5-1 in that look on the road.
-- **Who does Iowa play next?** No. 3 Notre Dame in the Cotton Bowl, a College Football Playoff quarterfinal, on January 1.
+- **Who did Iowa play next?** No. 3 Notre Dame in the Cotton Bowl, a College Football Playoff quarterfinal, on January 1. Notre Dame won 34-21.
 
 ## What Tennessee Showed
 
@@ -138,7 +138,7 @@ Saturday, December 19, at noon Eastern on ABC and ESPN.
 
 **Who won Tennessee vs. Iowa, and who does Iowa play next?**
 
-Iowa won 25-24. It plays No. 3 Notre Dame in the Cotton Bowl, a College Football Playoff quarterfinal, on January 1 at AT&amp;T Stadium in Arlington, Texas.
+Iowa won 25-24. It then lost to No. 3 Notre Dame 34-21 in the Cotton Bowl, a College Football Playoff quarterfinal, on January 1.
 
 ## More College Football Playoff Uniforms
 
@@ -150,4 +150,4 @@ Iowa won 25-24. It plays No. 3 Notre Dame in the Cotton Bowl, a College Football
 - **Tennessee's full season:** [Tennessee 2026 uniform schedule](/stories/tennessee-uniform-schedule-2026), including [Dark Mode against Kentucky](/stories/tennessee-dark-mode-uniforms-kentucky-2026).
 - **Iowa's full season:** [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).
 
-Iowa's Cotton Bowl uniform will be on the [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026) when Iowa posts it.
+Iowa's Cotton Bowl uniform is on the [Iowa 2026 uniform schedule](/stories/iowa-uniform-schedule-2026).

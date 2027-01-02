@@ -3,7 +3,7 @@ title: "Utah Uniform Schedule 2026: Every Jersey and When the Utes Wear It"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-09-16"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-01"
 excerpt: "Utah Utes uniform schedule 2026: every jersey, helmet and uniform combo week by week, from the all-red opener to Ute Proud, Red Out and the Holy War."
 gradient: "linear-gradient(135deg, #CC0000 0%, #a10000 55%, #000000 130%)"
 cardStyle: words
@@ -15,7 +15,7 @@ resurfaceOnUpdate: true
 
 Utah opened 2026 in all red twice and then broke out the Ute Proud look against Utah State on September 19, a white helmet with tribal interlocking U's over a red jersey and red pants, in a 33-0 win. This is the full Utah 2026 uniform schedule: the red home set, the white road set, the black alternate, the Ute Proud look and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 31:** Utah's next game is the **Sugar Bowl**, its College Football Playoff semifinal, on Friday, January 15, at 7:30 p.m. Eastern on ABC and ESPN, against the Cotton Bowl winner, Notre Dame or Iowa. Utah has not announced its uniform. Every option and its record: [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
+**Update, December 31:** Utah's next game is the **Sugar Bowl**, its College Football Playoff semifinal, on Friday, January 15, at 7:30 p.m. Eastern on ABC and ESPN, against No. 3 Notre Dame, which beat Iowa 34-21 in the Cotton Bowl on January 1. Utah has not announced its uniform. Every option and its record: [what will Utah wear in the Sugar Bowl](/stories/what-will-utah-wear-in-the-sugar-bowl).
 
 **Update, December 30, final: Utah 35, Miami 18.** Utah won the Fiesta Bowl, its College Football Playoff quarterfinal, and moves on to the semifinals. It wore an icy white helmet, black jersey and black pants with red stripes, confirmed from ESPN's game highlights. Miami wore a white helmet, white jersey and green pants.
 

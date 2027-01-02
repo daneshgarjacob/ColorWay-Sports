@@ -3,7 +3,7 @@ title: "Why Does Georgia Wear Silver Britches?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-30"
-updatedDate: "2026-12-30"
+updatedDate: "2027-01-01"
 excerpt: "Why does Georgia wear silver britches? Coach Wally Butts added the silver pants in 1939, and fans made them a cheer. Why Vince Dooley took them away for 16 years, why he brought them back in 1980, and what Georgia wore before them."
 gradient: "linear-gradient(135deg, #7a0019 0%, #BA0C2F 55%, #A5ACAF 140%)"
 coverImage: "/images/posts/why-does-georgia-wear-silver-britches/cover.jpg"
@@ -22,7 +22,7 @@ teams: ["georgia-bulldogs", "sec"]
 
 **Georgia's silver pants go back to 1939.** Coach Wally Butts added them when he took over the team. Fans called them the silver britches, turned the name into a cheer, and it stuck.
 
-No. 1 Georgia plays BYU in the Peach Bowl on Friday, January 1, at 4 p.m. ET on ABC and ESPN. It is a College Football Playoff quarterfinal, and the silver britches are expected to be there.
+No. 1 Georgia beat BYU 31-15 in the Peach Bowl on Friday, January 1. It was a College Football Playoff quarterfinal, and Georgia wore the silver britches.
 
 ## What Are The Silver Britches?
 
@@ -93,9 +93,9 @@ Yes. Vince Dooley switched to white pants in 1964. He brought the silver back in
 
 Khaki or brown pants with a darker red jersey.
 
-**What is Georgia wearing in the Peach Bowl?**
+**What did Georgia wear in the Peach Bowl?**
 
-A red helmet, red jersey and silver pants are expected. The options are in [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026). Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Bulldogs game is on our [Georgia uniform schedule](/stories/georgia-uniform-schedule-2026).
+A red helmet, red jersey and silver pants, confirmed from ESPN's game photos. Our preview is in [what Georgia will wear in the Peach Bowl](/stories/what-will-georgia-wear-peach-bowl-cfp-quarterfinal-uniforms-2026). Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Bulldogs game is on our [Georgia uniform schedule](/stories/georgia-uniform-schedule-2026).
 
 More Georgia: [why Georgia and the Packers have the same logo](/stories/why-do-georgia-and-the-packers-have-the-same-logo). And the other side of the Peach Bowl: [what BYU is wearing](/stories/what-is-byu-wearing-in-the-peach-bowl).
 

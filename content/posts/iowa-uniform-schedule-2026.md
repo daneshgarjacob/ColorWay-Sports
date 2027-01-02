@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Iowa wears the black jersey with gold pants at Kinnick Stadium and the white jersey with gold pants on the road, under the same black Tigerhawk helmet every week. That is the Iowa football uniform in one sentence, and it covers almost every Saturday. The exceptions in the 2026 games we have logged were the all-black nights: the Cy-Hawk game, where the Hawkeyes beat Iowa State 16-13, and the October 3 loss to Ohio State. This is the full Iowa 2026 uniform schedule: every jersey, every game week by week, and what the Hawkeyes are expected to wear next. We update this page as each combination is confirmed.
 
-**Update, January 1:** Iowa posted warmup photos from AT&T Stadium before the Cotton Bowl against Notre Dame. They show the **black helmet, white jersey and gold pants**, with a Cotton Bowl patch on the chest of the jersey. Kickoff was noon Eastern on TNT.
+**Update, January 1, final: Notre Dame 34, Iowa 21.** Iowa lost the Cotton Bowl, its College Football Playoff quarterfinal, and its season is over at 11-3. It wore the **black helmet, white jersey and gold pants**, confirmed from ESPN's game photos. Notre Dame wore the gold helmet, navy jersey and gold pants.
+
+**Update, January 1, before kickoff:** Iowa posted warmup photos from AT&T Stadium before the Cotton Bowl against Notre Dame. They show the **black helmet, white jersey and gold pants**, with a Cotton Bowl patch on the chest of the jersey. Kickoff was noon Eastern on TNT.
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
   <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/HawkeyeFootball/status/2139041107115733367"></a></blockquote>
@@ -107,7 +109,7 @@ Iowa runs one of the most stable wardrobes in the Big Ten. The helmet does not c
 
 **December 19 at Tennessee, College Football Playoff first round**, Neyland Stadium, Knoxville, noon Eastern on ABC and ESPN. Iowa is the No. 11 seed. Confirmed: **black helmet, white jersey, gold pants**, the look Iowa wore in all five road games this season, going 4-1. Iowa showed the first round patch on its white jersey and a CFP decal on its black helmet on December 15, and its [locker room photos before kickoff](https://x.com/HawkeyeFootball/status/2134326438027493435) on December 19 show the gold pants. Tennessee posted its white helmet, orange jersey and white pants on December 17. The winner plays No. 3 Notre Dame in the Cotton Bowl on January 1. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27). **Worn: black helmet with a CFP decal, white jersey with the first round patch, gold pants**, as shown before kickoff. Tennessee wore the white helmet, orange jersey and white pants. Iowa led 16-0 in the second quarter, fell behind 24-19 with 7:39 left, and went back in front on Hank Brown's 17-yard touchdown run with 2:35 left. **Final: Iowa 25, Tennessee 24.** Iowa is now 5-1 in the road set.
 
-**January 1 vs. Notre Dame, Cotton Bowl, College Football Playoff quarterfinal (Friday)**, AT&T Stadium, Arlington, Texas, noon Eastern on TNT. Notre Dame is the No. 3 seed and the designated home team, so Iowa is the visitor. Confirmed: **black helmet, white jersey, gold pants**, from the warmup photos Iowa posted before kickoff, the road set Iowa wore in all six of its road games this season, going 5-1. The jersey carries a Cotton Bowl patch on the chest. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**January 1 vs. Notre Dame, Cotton Bowl, College Football Playoff quarterfinal (Friday)**, AT&T Stadium, Arlington, Texas, noon Eastern on TNT. Notre Dame is the No. 3 seed and the designated home team, so Iowa is the visitor. Confirmed: **black helmet, white jersey, gold pants**, from the warmup photos Iowa posted before kickoff, the road set Iowa wore in all six of its road games this season, going 5-1. The jersey carries a Cotton Bowl patch on the chest. **Worn: black helmet, white jersey, gold pants**, confirmed from ESPN's game photos. Notre Dame wore the gold helmet, navy jersey and gold pants. **Final: Notre Dame 34, Iowa 21.** Iowa finished 5-2 in this set. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Bottom Line
 
@@ -117,7 +119,7 @@ Six games in, Iowa has shown every piece of its closet: the black and gold home 
 
 **What jersey is Iowa wearing this week?**
 
-Iowa wore the black helmet, white jersey and gold pants at Tennessee in the College Football Playoff first round on Saturday, December 19, and won 25-24. Next is No. 3 Notre Dame in the Cotton Bowl on Friday, January 1, at noon Eastern on TNT. Notre Dame is the home team, and Iowa's warmup photos show the black helmet, white jersey and gold pants again. The week-by-week grid above lists every game with the expected set, and we update it as combinations are confirmed.
+The season is over. In the Cotton Bowl on Friday, January 1, Iowa wore the black helmet, white jersey and gold pants, confirmed from ESPN's game photos, and lost 34-21 to Notre Dame to finish 11-3. Before that, Iowa wore the same set at Tennessee in the College Football Playoff first round on Saturday, December 19, and won 25-24. The week-by-week grid above lists every game.
 
 **What are Iowa's football uniforms for 2026?**
 

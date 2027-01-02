@@ -3,7 +3,7 @@ title: "Georgia Uniform Schedule 2026: Every Jersey and When the Bulldogs Wear I
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-08-17"
-updatedDate: "2026-12-30"
+updatedDate: "2027-01-01"
 excerpt: "What Georgia wears every game in 2026, including the confirmed date for the first white helmet in Bulldogs history and the red-and-silver-britches home set."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #111111 55%, #C4CED4 130%)"
 cardStyle: words
@@ -15,7 +15,9 @@ resurfaceOnUpdate: true
 
 Wondering what jersey Georgia is wearing this week? This is the full Georgia 2026 uniform schedule: the one confirmed alternate date, the red home set, the white road set, and a week-by-week outlook for all twelve games. We update this page as each combination is confirmed.
 
-**Update, December 30:** Georgia posted [Peach Bowl wallpapers](https://x.com/GeorgiaFootball/status/2138319260506079591) showing the **red helmet, red jersey and silver pants**, with the Peach Bowl patch on the chest. BYU will wear a white helmet, white jersey and royal blue pants: [what BYU is wearing in the Peach Bowl](/stories/what-is-byu-wearing-in-the-peach-bowl).
+**Update, January 1, final: Georgia 31, BYU 15.** Georgia won the Peach Bowl, its College Football Playoff quarterfinal, and is now 13-1. It wore the **red helmet, red jersey and silver pants**, confirmed from ESPN's game photos, with the Peach Bowl patch on the chest. BYU wore the white helmet, white jersey and royal blue pants. Next is a College Football Playoff semifinal against the winner of the Rose Bowl between Wake Forest and Texas.
+
+**Update, December 30:** Georgia posted [Peach Bowl wallpapers](https://x.com/GeorgiaFootball/status/2138319260506079591) showing the **red helmet, red jersey and silver pants**, with the Peach Bowl patch on the chest. BYU posted a white helmet, white jersey and royal blue pants: [what BYU is wearing in the Peach Bowl](/stories/what-is-byu-wearing-in-the-peach-bowl).
 
 **Update, December 6:** Georgia is the **No. 1 seed** in the College Football Playoff, with a bye, and plays the **Indiana-BYU winner** in the **Peach Bowl** on Friday, January 1, at 4 p.m. Eastern on ABC and ESPN. Red is expected. Every matchup: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
@@ -61,7 +63,7 @@ Twelve games, the first white helmet in program history, and an October 24 bye.
   <div style="background: #f1f3f8; color: #333; border: 1px solid #dfe3ea; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 21</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">at South Carolina</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / White / Silver</div></div>
   <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">NOV 28</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Georgia Tech</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red</div></div>
   <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">DEC 5</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">vs Texas (SEC title)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red</div></div>
-  <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 1</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Peach Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Red / Red / Silver</div></div>
+  <div style="background: #BA0C2F; color: #ffffff; border-radius: 10px; padding: 12px 10px; text-align: center;"><div style="font-size: 0.68em; font-weight: 700; letter-spacing: 1px; opacity: 0.8;">JAN 1</div><div style="font-size: 0.95em; font-weight: 800; margin: 4px 0;">Peach Bowl (CFP)</div><div style="font-size: 0.76em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">&#9733; Red / Red / Silver</div></div>
 </div>
 
 SEC home teams wear color and visitors wear white, which makes the road dates predictable and the home dates the ones worth watching.
@@ -100,7 +102,7 @@ Game week made it official on Tuesday: the program's own graphic for Western Ken
 
 **December 5 vs. Texas, SEC Championship Game**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC. Georgia is the designated home team in ESPN's listing, and red is expected: the red helmet, red jersey and silver pants it wore in the 2024 title game against Texas, a 22-19 overtime win. Texas is expected in the icy whites. **Worn: red helmet, red jersey, silver pants**, confirmed from ESPN's game photos and highlights. Texas wore a white helmet, white jersey and white pants. **Final: Georgia 34, Texas 17.** The full game: [Georgia vs. Texas uniforms for the SEC Championship](/stories/georgia-vs-texas-sec-championship-uniforms-2026). Every title game: our [conference championship uniforms guide](/stories/college-football-conference-championship-uniforms-2026).
 
-**January 1, Peach Bowl, College Football Playoff quarterfinal**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC and ESPN, against the Indiana-BYU winner. Georgia is the No. 1 seed with a first-round bye, and the designated home team. Red expected: **red helmet, red jersey, silver pants**, the look it wore in the same stadium to win the SEC title, and Georgia is 7-1 in the red jersey this season. Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
+**January 1, Peach Bowl, College Football Playoff quarterfinal**, Mercedes-Benz Stadium, Atlanta, 4 p.m. Eastern on ABC and ESPN, against No. 8 BYU, which beat Indiana 31-21 in the first round. Georgia is the No. 1 seed with a first-round bye, and the designated home team. Red expected: **red helmet, red jersey, silver pants**, the look it wore in the same stadium to win the SEC title, and Georgia was 7-1 in the red jersey before this game. **Worn: red helmet, red jersey, silver pants**, confirmed from ESPN's game photos. BYU wore the white helmet, white jersey and royal blue pants. **Final: Georgia 31, BYU 15.** Every playoff game: our [College Football Playoff uniforms hub](/stories/college-football-playoff-uniforms-2026-27).
 
 ## The Florida Game Is Already Answered
 
@@ -122,7 +124,7 @@ It already has: Saturday, September 12, 2026, against Western Kentucky at Sanfor
 
 **What jersey is Georgia wearing this week?**
 
-Georgia wore the red helmet, red jersey and silver pants against Texas in the SEC Championship Game on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, confirmed from ESPN's game photos and highlights, and won 34-17 for its third straight SEC title. Texas wore all white. It is the same look Georgia wore to beat Texas in the 2024 title game and to beat Georgia Tech 63-0 on November 28.
+Georgia wore the red helmet, red jersey and silver pants against BYU in the Peach Bowl on Friday, January 1, confirmed from ESPN's game photos, and won 31-15 to reach the College Football Playoff semifinals. Before the playoff, Georgia wore the red helmet, red jersey and silver pants against Texas in the SEC Championship Game on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, confirmed from ESPN's game photos and highlights, and won 34-17 for its third straight SEC title. Texas wore all white. It is the same look Georgia wore to beat Texas in the 2024 title game and to beat Georgia Tech 63-0 on November 28.
 
 **Does Georgia wear silver britches in 2026?**
 

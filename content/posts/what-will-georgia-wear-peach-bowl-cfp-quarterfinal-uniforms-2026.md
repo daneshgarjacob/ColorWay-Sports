@@ -3,7 +3,7 @@ title: "What Will Georgia Wear In The Peach Bowl? Who Wears The Home Jersey In T
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-06"
-updatedDate: "2026-12-19"
+updatedDate: "2027-01-01"
 excerpt: "Georgia, Utah, Notre Dame and Wake Forest have College Football Playoff byes and wait for their quarterfinal opponents. What each wears in the Peach, Fiesta, Cotton and Rose Bowls, including the icy white helmet and black uniform Utah posted for the Fiesta Bowl, how the home jersey works when the higher seed plays at a bowl site, and each team's record in that look."
 gradient: "linear-gradient(135deg, #BA0C2F 0%, #CC0000 35%, #0C2340 65%, #000000 100%)"
 cardStyle: words
@@ -11,6 +11,8 @@ kicker: "CFP Quarterfinals"
 league: "college"
 teams: ["georgia-bulldogs", "utah-utes", "notre-dame-fighting-irish", "wake-forest-demon-deacons"]
 ---
+
+**Update, January 1:** Georgia beat BYU 31-15 in the Peach Bowl in the red helmet, red jersey and silver pants. Notre Dame beat Iowa 34-21 in the Cotton Bowl in the gold helmet, navy jersey and gold pants. Both are confirmed from ESPN's game photos. What follows is our preview from before the games.
 
 **Georgia is expected to wear its red helmet, red jersey and silver pants in the Peach Bowl** on Friday, January 1, at Mercedes-Benz Stadium in Atlanta, the same look it wore in the same building to win the SEC title on December 5. Georgia is one of four College Football Playoff teams with a first-round bye, along with Utah, Notre Dame and Wake Forest. All four play their first game at a bowl site in the quarterfinals, against a team that has to win on December 18 or 19 first. Utah has posted its Fiesta Bowl look, the icy white helmet with the black uniform. Here is what each bye team is wearing or expected to wear, what is known about who gets the home jersey, and each team's record in that look.
 
@@ -20,9 +22,9 @@ Every look below is **Expected** until the school posts its uniform. Records are
 
 ## Quick Answers
 
-- **What will Georgia wear in the Peach Bowl?** Expected: red helmet, red jersey, silver pants. Georgia is 7-1 in that look and 2-0 in it at Mercedes-Benz Stadium this season.
+- **What will Georgia wear in the Peach Bowl?** It wore the red helmet, red jersey and silver pants and beat BYU 31-15, confirmed from ESPN's game photos. Georgia is 8-1 in that look and 3-0 in it at Mercedes-Benz Stadium this season.
 - **What will Utah wear in the Fiesta Bowl?** The icy white helmet with the black uniform, from the team's December 18 post. Utah is 2-0 in the icy white helmet and 2-0 in black this season.
-- **What will Notre Dame wear in the Cotton Bowl?** Expected: gold helmet, navy jersey, gold pants. Notre Dame is 5-0 in it.
+- **What will Notre Dame wear in the Cotton Bowl?** It wore the gold helmet, navy jersey and gold pants and beat Iowa 34-21, confirmed from ESPN's game photos.
 - **What will Wake Forest wear in the Rose Bowl?** Expected: all black. Wake Forest is 4-1 in it.
 - **Who is the home team in a playoff quarterfinal?** The bye teams are the higher seeds in all four games and are expected to be the home team and wear their color. The CFP's published format does not spell out the jersey rule; see below.
 - **Who do the bye teams play?** Georgia plays BYU, which beat Indiana 31-21 on December 18. Notre Dame plays Iowa, which beat Tennessee 25-24 on December 19. Wake Forest plays Texas, which beat Boise State 44-18 on December 19. Utah plays Miami, which beat Texas Tech 35-33 in double overtime on December 19.
@@ -93,11 +95,11 @@ Wake Forest's opponent is **Texas**, which beat Boise State 44-18 in the first r
 
 **What will Georgia wear in the Peach Bowl?**
 
-Expected: the red helmet, red jersey and silver pants. Georgia is 7-1 in that look this season and won twice in it at Mercedes-Benz Stadium, over Florida on October 31 and Texas in the SEC Championship Game on December 5.
+It wore the red helmet, red jersey and silver pants and beat BYU 31-15, confirmed from ESPN's game photos. Georgia is 8-1 in that look this season and has won three times in it at Mercedes-Benz Stadium, over Florida on October 31, Texas in the SEC Championship Game on December 5 and BYU on January 1.
 
 **Who does Georgia play in the Peach Bowl?**
 
-No. 8 BYU, which beat No. 9 Indiana 31-21 in the first round on Friday, December 18. The Peach Bowl is Friday, January 1, at 4 p.m. Eastern on ABC and ESPN.
+No. 8 BYU, which beat No. 9 Indiana 31-21 in the first round on Friday, December 18. Georgia won the Peach Bowl 31-15 on Friday, January 1.
 
 **Is Georgia the home team in the Peach Bowl?**
 
@@ -109,7 +111,7 @@ The icy white helmet with the black uniform, confirmed by Utah's December 18 pos
 
 **What will Notre Dame wear in the Cotton Bowl?**
 
-Expected: the gold helmet, navy jersey and gold pants, its standard home set, against Iowa. Notre Dame is 5-0 in it this season.
+It wore the gold helmet, navy jersey and gold pants, its standard home set, and beat Iowa 34-21, confirmed from ESPN's game photos. Notre Dame is 6-0 in it this season.
 
 **Will Notre Dame wear green in the playoff?**
 
