@@ -37,7 +37,7 @@ Seeds are from the committee's final ranking and seeding, released Sunday, Decem
 - **What are the first-round games?** No. 9 Indiana at No. 8 BYU, No. 11 Iowa at No. 6 Tennessee, No. 12 Boise State at No. 5 Texas, and No. 10 Texas Tech at No. 7 Miami.
 - **When is the first round?** Friday, December 18 (Indiana at BYU, 8 p.m. Eastern; BYU won 31-21) and Saturday, December 19 (Iowa at Tennessee at noon Eastern on ABC and ESPN; Iowa won 25-24, Boise State at Texas at 3:30 p.m. on TNT; Texas won 44-18, Texas Tech at Miami at 7:30 p.m. on TNT; Miami won 35-33 in double overtime).
 - **Who was left out?** USC, No. 12 in the committee's ranking, was the first team out, because Boise State took the fifth automatic bid. Alabama (No. 13) was next.
-- **Where are the quarterfinals?** Utah against Miami in the Fiesta Bowl on December 30; Notre Dame against Iowa in the Cotton Bowl (Notre Dame won 34-21), Georgia against BYU in the Peach Bowl (Georgia won 31-15) and Wake Forest against Texas in the Rose Bowl on January 1.
+- **Where are the quarterfinals?** Utah against Miami in the Fiesta Bowl on December 30; Notre Dame against Iowa in the Cotton Bowl (Notre Dame won 34-21), Georgia against BYU in the Peach Bowl (Georgia won 31-15) and Wake Forest against Texas in the Rose Bowl on January 2 (postponed from January 1).
 - **When and where is the national championship?** Monday, January 25, 2027, at Allegiant Stadium in Las Vegas, 7:30 p.m. Eastern on ABC and ESPN.
 
 ## The 12-Team Field
@@ -49,8 +49,8 @@ Seeds from the committee's final ranking and seeding ([ESPN](https://espn.com/co
 | No. 1 | [Georgia](/stories/georgia-uniform-schedule-2026) | 12-1 | SEC champion | Bye; beat BYU 31-15 in the Peach Bowl |
 | No. 2 | [Utah](/stories/utah-uniform-schedule-2026) | 13-0 | Big 12 champion | Bye; plays Miami in the Fiesta Bowl, December 30 |
 | No. 3 | [Notre Dame](/stories/notre-dame-uniform-schedule-2026) | 11-1 | At-large | Bye; beat Iowa 34-21 in the Cotton Bowl |
-| No. 4 | [Wake Forest](/stories/wake-forest-uniform-schedule-2026) | 12-1 | ACC champion | Bye; plays Texas in the Rose Bowl, January 1 |
-| No. 5 | [Texas](/stories/texas-uniform-schedule-2026) | 11-3 | At-large | Beat Boise State 44-18; plays Wake Forest in the Rose Bowl, January 1 |
+| No. 4 | [Wake Forest](/stories/wake-forest-uniform-schedule-2026) | 12-1 | ACC champion | Bye; plays Texas in the Rose Bowl, January 2 |
+| No. 5 | [Texas](/stories/texas-uniform-schedule-2026) | 11-3 | At-large | Beat Boise State 44-18; plays Wake Forest in the Rose Bowl, January 2 |
 | No. 6 | [Tennessee](/stories/tennessee-uniform-schedule-2026) | 10-3 | At-large | Eliminated, lost to Iowa 25-24 |
 | No. 7 | [Miami](/stories/miami-hurricanes-uniform-schedule-2026) | 12-2 | At-large | Beat Texas Tech 35-33 (2OT); plays Utah in the Fiesta Bowl, December 30 |
 | No. 8 | [BYU](/stories/byu-uniform-schedule-2026) | 11-2 | At-large | Beat Indiana 31-21; eliminated, lost to Georgia 31-15 in the Peach Bowl |
@@ -105,7 +105,7 @@ Before the game, Tennessee showed its look in two videos on December 14 and 15: 
 
 ### Boise State At Texas
 
-**Final: Texas 44, Boise State 18.** Texas wore the white helmet, burnt orange jersey and white pants, and Boise State wore the blue helmet, white jersey and blue pants it posted, both confirmed from ESPN's game photos. Texas is now **7-1 at home** in burnt orange and plays Wake Forest in the Rose Bowl on January 1. Boise State finished 11-3.
+**Final: Texas 44, Boise State 18.** Texas wore the white helmet, burnt orange jersey and white pants, and Boise State wore the blue helmet, white jersey and blue pants it posted, both confirmed from ESPN's game photos. Texas is now **7-1 at home** in burnt orange and plays Wake Forest in the Rose Bowl on January 2. Boise State finished 11-3.
 
 Before the game, Texas showed its look on December 14: the **white helmet with CFP decals** on the front and back and the **burnt orange jersey with the first round patch**. The pants were not shown, and white pants were expected. Texas has no alternates and wears burnt orange at home every time: it came in **6-1 at home in burnt orange** this season, the loss to Florida ([Texas uniform schedule](/stories/texas-uniform-schedule-2026)).
 
@@ -138,7 +138,7 @@ The top three seeds picked their bowls this year, and the bye team, as the highe
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Vrbo Fiesta Bowl</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Wednesday, December 30, 7:30 p.m. ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">State Farm Stadium, Glendale, Ariz. (retractable roof, grass)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 2 Utah</strong> vs. No. 7 Miami</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Icy white helmet, black uniform</strong>. Confirmed December 18. Miami is expected in white</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Goodyear Cotton Bowl Classic</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, noon ET, TNT</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">AT&amp;T Stadium, Arlington, Texas (retractable roof, turf)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 3 Notre Dame</strong> vs. No. 11 Iowa</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Gold helmet, navy jersey, gold pants</strong>. Worn. Iowa wore white. Final: Notre Dame 34, Iowa 21</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Chick-fil-A Peach Bowl</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, 4 p.m. ET, ABC/ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Mercedes-Benz Stadium, Atlanta (retractable roof, turf)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 1 Georgia</strong> vs. No. 8 BYU</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Red helmet, red jersey, silver pants</strong>. Worn. BYU wore white with royal blue pants. Final: Georgia 31, BYU 15</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Rose Bowl Game</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Friday, January 1, 8 p.m. ET, ESPN</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Rose Bowl Stadium, Pasadena, Calif. (open air, grass)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 4 Wake Forest</strong> vs. No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Black helmet, black jersey, black pants</strong>. Expected. Texas is expected in white</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;">Rose Bowl Game</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Saturday, January 2, 4 p.m. ET, ABC (postponed from Friday)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Rose Bowl Stadium, Pasadena, Calif. (open air, grass)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>No. 4 Wake Forest</strong> vs. No. 5 Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;"><strong>Black helmet, black jersey, black pants</strong>. Expected. Texas is expected in white</td></tr>
 </tbody></table></div>
 
 Why those looks:
@@ -213,7 +213,7 @@ Miami, 35-33 in double overtime, on Saturday, December 19 at Hard Rock Stadium i
 
 **Who won Boise State vs. Texas in the College Football Playoff?**
 
-Texas, 44-18, on Saturday, December 19 in Austin. Texas wore the white helmet, burnt orange jersey and white pants, and Boise State wore the blue helmet, white jersey and blue pants, both confirmed from ESPN's game photos. Texas plays No. 4 Wake Forest in the Rose Bowl on January 1 at 8 p.m. Eastern on ESPN.
+Texas, 44-18, on Saturday, December 19 in Austin. Texas wore the white helmet, burnt orange jersey and white pants, and Boise State wore the blue helmet, white jersey and blue pants, both confirmed from ESPN's game photos. Texas plays No. 4 Wake Forest in the Rose Bowl on Saturday, January 2, at 4 p.m. Eastern on ABC. The game was postponed from January 1.
 
 **Who won Indiana vs. BYU in the College Football Playoff?**
 
@@ -229,7 +229,7 @@ The red helmet, red jersey and silver pants, confirmed from ESPN's game photos. 
 
 **Which bowls host the 2026-27 CFP quarterfinals?**
 
-The Fiesta Bowl (Utah against Miami, Wednesday, December 30, 7:30 p.m. Eastern on TNT), the Cotton Bowl (Notre Dame against Iowa, Friday, January 1, noon on TNT), the Peach Bowl (Georgia against BYU, 4 p.m. on ABC/ESPN) and the Rose Bowl (Wake Forest against Texas, 8 p.m. on ESPN).
+The Fiesta Bowl (Utah against Miami, Wednesday, December 30, 7:30 p.m. Eastern on TNT), the Cotton Bowl (Notre Dame against Iowa, Friday, January 1, noon on TNT), the Peach Bowl (Georgia against BYU, 4 p.m. on ABC/ESPN) and the Rose Bowl (Wake Forest against Texas, postponed to Saturday, January 2, 4 p.m. on ABC).
 
 **Which bowls host the 2026-27 CFP semifinals?**
 

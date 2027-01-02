@@ -38,7 +38,7 @@ Every look below is **Expected** until the school posts its uniform. Records are
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Peach Bowl</strong><br>Friday, January 1, 4 p.m. ET, ABC/ESPN<br>Mercedes-Benz Stadium, Atlanta</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 1 Georgia: red helmet, red jersey, silver pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">7-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 8 BYU</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Fiesta Bowl</strong><br>Wednesday, December 30, 7:30 p.m. ET, TNT<br>State Farm Stadium, Glendale, Ariz.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 2 Utah: icy white helmet, black uniform (Confirmed by Utah, December 18)</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">2-0 in the icy white helmet, 2-0 in black</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 7 Miami</td></tr>
 <tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Cotton Bowl</strong><br>Friday, January 1, noon ET, TNT<br>AT&amp;T Stadium, Arlington, Texas</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 3 Notre Dame: gold helmet, navy jersey, gold pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">5-0</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">Iowa</td></tr>
-<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Rose Bowl</strong><br>Friday, January 1, 8 p.m. ET, ESPN<br>Rose Bowl Stadium, Pasadena, Calif.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest: black helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 5 Texas</td></tr>
+<tr><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec; font-weight: 800;"><strong>Rose Bowl</strong><br>Saturday, January 2, 4 p.m. ET, ABC (postponed from Friday)<br>Rose Bowl Stadium, Pasadena, Calif.</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 4 Wake Forest: black helmet, black jersey, black pants</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">4-1</td><td style="padding: 10px 12px; border-top: 1px solid #e3e7ec;">No. 5 Texas</td></tr>
 </tbody></table></div>
 
 ## How The Home Jersey Works At A Bowl
@@ -123,7 +123,7 @@ Expected: all black, the black helmet, black jersey and black pants it wore to w
 
 **When are the College Football Playoff quarterfinals?**
 
-The Fiesta Bowl is Wednesday, December 30, at 7:30 p.m. Eastern on TNT. The Cotton Bowl (noon, TNT), Peach Bowl (4 p.m., ABC and ESPN) and Rose Bowl (8 p.m., ESPN) are all on Friday, January 1.
+The Fiesta Bowl is Wednesday, December 30, at 7:30 p.m. Eastern on TNT. The Cotton Bowl (noon, TNT), Peach Bowl (4 p.m., ABC and ESPN) were on Friday, January 1. The Rose Bowl was postponed to Saturday, January 2, at 4 p.m. on ABC.
 
 ## More College Football Playoff Uniforms
 

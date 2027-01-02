@@ -57,7 +57,7 @@ The College Football Playoff quarterfinals sit on both sides of the Winter Class
 
 - **Wednesday, December 30:** Fiesta Bowl, 7:30 p.m. ET, TNT, with No. 2 Utah.
 - **Thursday, December 31:** Winter Classic, Mammoth 2, Avalanche 1, on TNT, truTV and HBO Max.
-- **Friday, January 1:** Cotton Bowl at noon ET on TNT (No. 3 Notre Dame), Peach Bowl at 4 p.m. on ABC and ESPN (No. 1 Georgia) and Rose Bowl at 8 p.m. on ESPN (No. 4 Wake Forest).
+- **Friday, January 1:** Cotton Bowl at noon ET on TNT (No. 3 Notre Dame), Peach Bowl at 4 p.m. on ABC and ESPN (No. 1 Georgia) and Rose Bowl at 8 p.m. on ESPN (No. 4 Wake Forest). The Rose Bowl was later postponed to Saturday, January 2, because of rain and flooding in Pasadena.
 
 No playoff game was scheduled on December 31 this season.
 

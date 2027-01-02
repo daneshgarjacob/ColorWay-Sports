@@ -1128,7 +1128,7 @@ Four: the ReliaQuest Bowl (Florida vs. Nebraska) at noon on ESPN, the Sun Bowl (
 
 **What bowl games are on New Year's Day 2027?**
 
-Three playoff quarterfinals: the Cotton Bowl, where No. 3 Notre Dame beat Iowa 34-21, the Peach Bowl, where No. 1 Georgia beat BYU 31-15, and the Rose Bowl with No. 4 Wake Forest against Texas at 8 p.m. on ESPN.
+Three playoff quarterfinals: the Cotton Bowl, where No. 3 Notre Dame beat Iowa 34-21, the Peach Bowl, where No. 1 Georgia beat BYU 31-15, and the Rose Bowl with No. 4 Wake Forest against Texas, which was postponed to Saturday, January 2, at 4 p.m. Eastern on ABC.
 
 **What bowl games are on Christmas Eve?**
 
