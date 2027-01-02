@@ -3,7 +3,7 @@ title: "Why Is Wake Forest Called The Demon Deacons?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-02"
 excerpt: "A student newspaper used the name in 1923. Deacon came from Wake Forest's Baptist roots. Demon was for how hard the football team played. The man in the top hat came later, after a dare."
 gradient: "linear-gradient(135deg, #000000 0%, #2a2413 55%, #9E7E38 130%)"
 coverImage: "/images/posts/how-every-college-football-team-got-its-name/wake-forest-game.jpg"
@@ -21,7 +21,7 @@ teams: ["wake-forest-demon-deacons"]
 
 **Because a student newspaper started calling the football team that in 1923.** Wake Forest was a Baptist school, so its teams were already known as the Baptists or the Deacons. The word "demon" was added for how hard they played.
 
-Wake Forest plays Texas in the Rose Bowl on Friday, January 1, at 8 p.m. Eastern on ESPN. It is the school's first College Football Playoff, so a lot of people are about to meet the Demon Deacon for the first time.
+Wake Forest plays Texas in the Rose Bowl on Saturday, January 2, at 4 p.m. Eastern on ABC, a day later than planned because of rain and flooding in Pasadena. It is the school's first College Football Playoff, so a lot of people are about to meet the Demon Deacon for the first time.
 
 ## What Is A Demon Deacon?
 

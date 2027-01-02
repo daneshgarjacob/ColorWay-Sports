@@ -2747,6 +2747,49 @@
    ],
    "shop": false,
    "_editorNote": "Added by the Fri 1/1/2027 scheduled morning run; NOT yet seen by Jake. Grade A- is the existing grade in what-is-byu-wearing-in-the-peach-bowl. Image is that story's cover (BYU's Dec. 28 post), copied. Why-line is a placeholder built from that story's words. 1/1 night: final (Georgia 31, BYU 15) from ESPN and both uniforms confirmed from ESPN's game photos by a helper, moved to past tense."
+  },
+  "2027-01-02": {
+   "team": "Wake Forest Demon Deacons",
+   "teamShort": "Wake Forest",
+   "league": "College Football",
+   "season": "2026",
+   "edition": "Gloss black helmet with a rose, black jersey, black pants (Rose Bowl, College Football Playoff quarterfinal)",
+   "jerseyName": "All Black With The Rose Helmet (Gloss Black Helmet With A Red Rose On The Gold WF, Black Jersey With Old Gold Numbers, Black Pants)",
+   "image": "/images/jersey-of-the-day/wake-forest-all-black-rose-bowl-2027-01-02.jpg",
+   "imageAlt": "Wake Forest's Rose Bowl uniform graphic: a player, No. 8, in the gloss black helmet with a red rose on the old gold WF, the black jersey with old gold numbers, an old gold collar and the Rose Bowl Game patch, and black pants",
+   "imagePosition": "center 25%",
+   "credit": {
+    "text": "Wake Forest Football",
+    "url": "https://x.com/WakeFB/status/2139049416359326104",
+    "license": "via the team"
+   },
+   "tweet": {
+    "url": "https://x.com/WakeFB/status/2139049416359326104",
+    "label": "\"All black with a touch of rose\" Wake Forest's Rose Bowl uniform post, January 1"
+   },
+   "worn": {
+    "date": "2027-01-02",
+    "matchup": "vs. Texas, 4:00 p.m. ET on ABC, Rose Bowl, College Football Playoff quarterfinal, Rose Bowl Stadium, Pasadena",
+    "status": "Confirmed",
+    "note": "Confirmed by the team in the Rose Bowl Uniforms graphic it posted on January 1: gloss black helmet, black jersey, black pants. The game was postponed a day, from Friday, because of rain and flooding in Pasadena."
+   },
+   "why": "All black, with one red rose growing through the gold WF on the helmet. It is Wake Forest's first Rose Bowl ever, and the helmet was made for this game. We gave the helmet an A.",
+   "whyPlaceholder": true,
+   "story": "Wake Forest wears all black against Texas in the Rose Bowl on Saturday, a College Football Playoff quarterfinal that was moved a day because of rain and flooding in Pasadena. The team posted the look on January 1 and called it all black with a touch of rose: a gloss black helmet, a black jersey with old gold numbers and an old gold collar, and black pants. The touch of rose is on the helmet, where a red rose grows up through the old gold WF, and on the chest, where the round Rose Bowl Game patch sits. It is the first Rose Bowl in school history. Wake Forest is 7-1 in the black jersey this season, and wore all black to beat Miami for the ACC title. We graded the helmet an A.",
+   "scheduleSlug": "wake-forest-uniform-schedule-2026",
+   "scheduleLabel": "Wake Forest 2026 uniform schedule",
+   "related": [
+    {
+     "slug": "why-does-wake-forest-have-a-rose-on-its-helmet",
+     "label": "Why Wake Forest has a rose on its helmet, and our grade"
+    },
+    {
+     "slug": "best-rose-bowl-helmets-graded",
+     "label": "The best Rose Bowl helmets ever, graded"
+    }
+   ],
+   "shop": false,
+   "_editorNote": "Added by the Sat 1/2/2027 scheduled morning run; NOT yet seen by Jake. NO colorwayGrade: our only existing grades are an A for the rose helmet alone (why-does-wake-forest-have-a-rose-on-its-helmet) and a B- for Wake Forest's uniform set as a whole (playoff top 12 ranking), so there is no grade for this exact uniform; Jake to supply. Image is the team's Jan. 1 Rose Bowl Uniforms graphic, cropped. Why-line is a placeholder."
   }
  }
 }

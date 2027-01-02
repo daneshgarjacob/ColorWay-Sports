@@ -3,7 +3,7 @@ title: "Why Is Texas' Color Called Burnt Orange?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-30"
-updatedDate: "2026-12-30"
+updatedDate: "2027-01-02"
 excerpt: "Why is Texas' color called burnt orange? Because the old bright orange jerseys faded to yellow, and other teams called the Longhorns yellow bellies. So Texas went darker in the 1920s. Why it went away, and how Darrell Royal brought it back in 1962."
 gradient: "linear-gradient(135deg, #8a3d00 0%, #BF5700 60%, #ffffff 160%)"
 coverImage: "/images/posts/why-is-texas-color-called-burnt-orange/cover.jpg"
@@ -21,7 +21,7 @@ teams: ["texas-longhorns", "sec"]
 
 **Texas went to a darker orange because its bright orange jerseys kept fading to yellow.** The new shade was darker, "more of a burnt orange," as the student paper put it in 1925. The name stuck.
 
-No. 5 Texas plays Wake Forest in the Rose Bowl on Friday, January 1, at 8 p.m. ET on ESPN. It is a College Football Playoff quarterfinal. Texas is expected in white, with burnt orange numbers and a burnt orange Longhorn on the helmet.
+No. 5 Texas plays Wake Forest in the Rose Bowl on Saturday, January 2, at 4 p.m. ET on ABC, a day later than planned because of rain and flooding in Pasadena. It is a College Football Playoff quarterfinal. Texas is expected in white, with burnt orange numbers and a burnt orange Longhorn on the helmet.
 
 ## Was Texas Always Burnt Orange?
 

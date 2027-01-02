@@ -3,7 +3,7 @@ title: "Why Did The Rose Bowl Stop Painting The Whole End Zones?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-31"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-02"
 excerpt: "The Rose Bowl leaves a strip of green grass around its painted end zones, and it is not new. In game footage, the paint ran to the goal line in January 2001 and the strip was there by January 2002. What changed, what the rules say, and why nobody has given a public reason."
 gradient: "linear-gradient(135deg, #111111 0%, #111111 50%, #BF5700 51%, #BF5700 100%)"
 coverImage: "/images/posts/why-did-the-rose-bowl-stop-painting-the-whole-end-zones/cover.jpg"
@@ -20,7 +20,7 @@ league: "college"
 teams: ["wake-forest-demon-deacons", "texas-longhorns"]
 ---
 
-**The Rose Bowl has not given a public reason that we could find.** What we can show is when it changed. In footage of the January 2001 game, the paint runs right up to the goal line. In footage of the January 2002 game, there is a strip of green grass between the paint and the line. The strip is still there for Friday's game.
+**The Rose Bowl has not given a public reason that we could find.** What we can show is when it changed. In footage of the January 2001 game, the paint runs right up to the goal line. In footage of the January 2002 game, there is a strip of green grass between the paint and the line. The strip is still there for Saturday's game.
 
 The question went around X this week, after the stadium posted a photo of the field for **Wake Forest vs. Texas** on Wednesday, December 30.
 
@@ -94,7 +94,7 @@ Black for Wake Forest and burnt orange for Texas.
 
 **When is the Rose Bowl?**
 
-Friday, January 1, at 8 p.m. Eastern on ESPN. It is a College Football Playoff quarterfinal.
+Saturday, January 2, at 4 p.m. Eastern on ABC, a day later than planned because of rain and flooding in Pasadena. It is a College Football Playoff quarterfinal.
 
 **What are Wake Forest and Texas wearing?**
 

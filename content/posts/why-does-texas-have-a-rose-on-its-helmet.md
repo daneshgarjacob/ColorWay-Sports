@@ -3,9 +3,9 @@ title: "Why Does Texas Have A Rose On Its Helmet?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2027-01-01"
+updatedDate: "2027-01-02"
 homepageHero: "2027-01-01"
-excerpt: "Why does Texas have a rose on its helmet? The Longhorns play Wake Forest in the Rose Bowl on Friday, January 1. Texas showed the detail on December 29: a small red rose under the word Texas, on a sticker above the facemask. Where it is, what else changed, and our grade."
+excerpt: "Why does Texas have a rose on its helmet? The Longhorns play Wake Forest in the Rose Bowl on Saturday, January 2. Texas showed the detail on December 29: a small red rose under the word Texas, on a sticker above the facemask. Where it is, what else changed, and our grade."
 gradient: "linear-gradient(135deg, #BF5700 0%, #8a3f00 55%, #b3122a 130%)"
 coverImage: "/images/posts/why-does-texas-have-a-rose-on-its-helmet/cover.jpg"
 coverImagePosition: "center center"
@@ -20,7 +20,7 @@ league: "college"
 teams: ["texas-longhorns", "wake-forest-demon-deacons"]
 ---
 
-**Texas has a rose on its helmet because it is playing in the Rose Bowl.** The rose is small. It is red with a green stem, and it sits under the word "Texas" on a white sticker above the facemask. The team [showed it on December 29](https://x.com/TexasFootball/status/2137949848938905641) with the caption "One last detail" and a rose emoji. Texas plays Wake Forest on Friday, January 1, at 8 p.m. ET on ESPN.
+**Texas has a rose on its helmet because it is playing in the Rose Bowl.** The rose is small. It is red with a green stem, and it sits under the word "Texas" on a white sticker above the facemask. The team [showed it on December 29](https://x.com/TexasFootball/status/2137949848938905641) with the caption "One last detail" and a rose emoji. Texas plays Wake Forest on Saturday, January 2, at 4 p.m. ET on ABC, a day later than planned because of rain and flooding in Pasadena.
 
 ## Where Is The Rose?
 
@@ -83,7 +83,7 @@ On Monday we gave this helmet a D, because all it had was the bowl decal on the 
 
 **Why does Texas have a rose on its helmet?**
 
-Because it is playing Wake Forest in the Rose Bowl on January 1, 2027. The rose is a small sticker made for the game.
+Because it is playing Wake Forest in the Rose Bowl on January 2, 2027. The rose is a small sticker made for the game.
 
 **Where is the rose on the Texas helmet?**
 
@@ -99,7 +99,7 @@ The school has not said. It was made for this game, so we would not count on it.
 
 **What time is the Rose Bowl?**
 
-Friday, January 1, 2027, at 8 p.m. ET on ESPN. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Texas game is on our [Texas uniform schedule](/stories/texas-uniform-schedule-2026).
+Saturday, January 2, 2027, at 4 p.m. ET on ABC. The game was postponed a day because of rain and flooding in Pasadena. Every bowl look is in our [bowl game uniform guide](/stories/bowl-game-uniforms-2026-27), and every Texas game is on our [Texas uniform schedule](/stories/texas-uniform-schedule-2026).
 
 More Texas: [why Texas' color is called burnt orange](/stories/why-is-texas-color-called-burnt-orange).
 

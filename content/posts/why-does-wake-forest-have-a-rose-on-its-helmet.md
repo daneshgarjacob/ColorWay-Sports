@@ -3,8 +3,8 @@ title: "Why Does Wake Forest Have A Rose On Its Helmet?"
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-29"
-updatedDate: "2026-12-29"
-excerpt: "Why does Wake Forest have a rose on its helmet? It is playing in the Rose Bowl for the first time ever, on Friday, January 1, against Texas. The red rose grows up through the gold WF on a gloss black helmet. What it looks like, and why the caption sounds like The Bachelor."
+updatedDate: "2027-01-02"
+excerpt: "Why does Wake Forest have a rose on its helmet? It is playing in the Rose Bowl for the first time ever, on Saturday, January 2, against Texas. The red rose grows up through the gold WF on a gloss black helmet. What it looks like, and why the caption sounds like The Bachelor."
 gradient: "linear-gradient(135deg, #0b0b0b 0%, #2a2417 55%, #B3122A 140%)"
 coverImage: "/images/posts/why-does-wake-forest-have-a-rose-on-its-helmet/cover.jpg"
 coverImagePosition: "center 35%"
@@ -19,7 +19,7 @@ league: "college"
 teams: ["wake-forest-demon-deacons", "texas-longhorns"]
 ---
 
-**Wake Forest has a rose on its helmet because it is playing in the Rose Bowl, for the first time ever.** The No. 4 Demon Deacons play No. 5 Texas on Friday, January 1, at 8 p.m. ET on ESPN. It is a College Football Playoff quarterfinal, and the helmet was [made for the game](https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet).
+**Wake Forest has a rose on its helmet because it is playing in the Rose Bowl, for the first time ever.** The No. 4 Demon Deacons play No. 5 Texas on Saturday, January 2, at 4 p.m. ET on ABC, a day later than planned because of rain and flooding in Pasadena. It is a College Football Playoff quarterfinal, and the helmet was [made for the game](https://www.espn.com/college-football/story/_/id/50894937/wake-forest-rose-bowl-helmet).
 
 <div style="display: flex; justify-content: center; margin: 1.5em 0 0.5em;">
 <blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/WakeFB/status/2137277413415596415"></a></blockquote>
@@ -71,7 +71,7 @@ This is how you do it. The rose is big enough to see, and it is part of the logo
 
 **Why is there a rose on Wake Forest's helmet?**
 
-Wake Forest is playing in the Rose Bowl on January 1, 2027. The helmet was made for that game.
+Wake Forest is playing in the Rose Bowl on January 2, 2027. The helmet was made for that game.
 
 **Has Wake Forest ever played in the Rose Bowl before?**
 
@@ -83,7 +83,7 @@ It is a special look for the Rose Bowl. Wake's usual helmets do not have a rose.
 
 **Who does Wake Forest play in the Rose Bowl?**
 
-Texas, on Friday, January 1, 2027, at 8 p.m. ET on ESPN.
+Texas, on Saturday, January 2, 2027, at 4 p.m. ET on ABC. The game was postponed a day because of rain and flooding in Pasadena.
 
 **What other teams are wearing special helmets this bowl season?**
 

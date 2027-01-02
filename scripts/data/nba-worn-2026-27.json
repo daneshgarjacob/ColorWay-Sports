@@ -7017,6 +7017,90 @@
       },
       "confirmed": true,
       "source": "Highlight frames via ESPN (Spurs silver SAN ANTONIO Statement; Hornets teal Icon; https://www.espn.com/nba/game/_/gameId/401910226)"
+    },
+    "2027-01-01 BOS@UTA": {
+      "score": {
+        "away": 121,
+        "home": 107
+      },
+      "away": {
+        "call": "Icon Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Celtics green Icon; Jazz black Statement with purple trim; https://www.espn.com/nba/game/_/gameId/401910240)"
+    },
+    "2027-01-01 DAL@HOU": {
+      "score": {
+        "away": 114,
+        "home": 104
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Mavericks white Association; Rockets black Statement with HOUSTON in red; https://www.espn.com/nba/game/_/gameId/401910239)"
+    },
+    "2027-01-01 LAC@TOR": {
+      "score": {
+        "away": 95,
+        "home": 130
+      },
+      "away": {
+        "call": "Statement Edition"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Clippers red Statement; Raptors black Statement with the arched RAPTORS in red; https://www.espn.com/nba/game/_/gameId/401910237)"
+    },
+    "2027-01-01 ORL@DET": {
+      "score": {
+        "away": 104,
+        "home": 119
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Magic white pinstripe Association; Pistons black Statement with DET and the blue and red chest band; https://www.espn.com/nba/game/_/gameId/401910236)"
+    },
+    "2027-01-01 PHI@MIL": {
+      "score": {
+        "away": 113,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Icon Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (76ers white Association with PHILA; Bucks green Icon; https://www.espn.com/nba/game/_/gameId/401910238)"
+    },
+    "2027-01-01 SAS@WAS": {
+      "score": {
+        "away": 120,
+        "home": 101
+      },
+      "away": {
+        "call": "Association White"
+      },
+      "home": {
+        "call": "Statement Edition"
+      },
+      "confirmed": true,
+      "source": "Highlight frames and game photo via ESPN (Spurs white Association; Wizards navy Statement with the red chest band; https://www.espn.com/nba/game/_/gameId/401910235)"
     }
   }
 }

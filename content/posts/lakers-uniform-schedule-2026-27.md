@@ -2,8 +2,8 @@
 title: "Lakers Jersey Schedule 2026-27: What The Lakers Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2027-01-01"
-excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated January 1: every game's uniform, last game and next, with counts."
+updatedDate: "2027-01-02"
+excerpt: "What are the Lakers wearing tonight? Their 2026-27 jersey schedule, updated January 2: every game's uniform, last game and next, with counts."
 gradient: "linear-gradient(135deg, #552583 0%, #FDB927 100%)"
 cardStyle: words
 kicker: Uniform Schedule
@@ -14,7 +14,7 @@ teams: ["los-angeles-lakers"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, January 1.** The Lakers wore the purple Statement Edition jersey in their last game, a 116-111 win at the Pelicans on Thursday, December 31. Next is Saturday, January 2 at the Bulls, in the gold Icon Edition jersey, with the Bulls in the white Association Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
+**Updated Saturday, January 2.** The Lakers wore the purple Statement Edition jersey in their last game, a 116-111 win at the Pelicans on Thursday, December 31. Next is Saturday, January 2 at the Bulls, in the gold Icon Edition jersey, with the Bulls in the white Association Edition jersey. This page has every jersey in the Lakers closet and the game-by-game record of what they wore, with each game updated the morning after.
 <!-- nba-now:end -->
 
 <!-- nba-uniform-counts:intro:start -->

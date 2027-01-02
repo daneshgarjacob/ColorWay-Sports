@@ -3,8 +3,8 @@ title: "The Best Rose Bowl Helmets Ever, Graded: TCU, Utah, Wake Forest And More
 author: "colorway-sports-staff"
 category: "College"
 date: "2026-12-28"
-updatedDate: "2026-12-29"
-excerpt: "What is the best Rose Bowl helmet ever? TCU's from 2011, with a rose in the horned frog's mouth. We graded nine helmets with a rose on them, from Washington State in 1998 to Wake Forest on January 1, plus the Texas helmet with one small rose. Teams wearing a rose helmet are 3-6."
+updatedDate: "2027-01-02"
+excerpt: "What is the best Rose Bowl helmet ever? TCU's from 2011, with a rose in the horned frog's mouth. We graded nine helmets with a rose on them, from Washington State in 1998 to Wake Forest on January 2, plus the Texas helmet with one small rose. Teams wearing a rose helmet are 3-6."
 gradient: "linear-gradient(135deg, #0b0b0b 0%, #7a0c1e 60%, #9E7E38 130%)"
 coverImage: "/images/posts/best-rose-bowl-helmets-graded/cover.jpg"
 coverImagePosition: "center center"
@@ -21,21 +21,21 @@ teams: ["wake-forest-demon-deacons", "texas-longhorns", "utah-utes", "tcu-horned
 
 **The best Rose Bowl helmet ever is TCU's from January 1, 2011: a purple helmet with a red rose in the horned frog's mouth.** We give it an A+. Wake Forest's new one, a black helmet with a rose growing through the gold WF, is right behind it with an A. The worst one with a rose on it is Wisconsin's from 2012, a C.
 
-Wake Forest wears its rose against Texas on Friday, January 1, at 8 p.m. ET on ESPN. It should know the history first: **teams wearing a rose on the helmet are 3-6 in the Rose Bowl**, counting every one we could confirm.
+Wake Forest wears its rose against Texas on Saturday, January 2, at 4 p.m. ET on ABC, a day later than planned because of rain and flooding in Pasadena. It should know the history first: **teams wearing a rose on the helmet are 3-6 in the Rose Bowl**, counting every one we could confirm.
 
 ## Every Rose Bowl Helmet, Graded
 
 | Helmet | Game | Result | Grade |
 |---|---|---|---|
 | TCU | January 1, 2011, vs. Wisconsin | [Won 21-19](https://www.espn.com/college-football/game/_/gameId/310012628) | **A+** |
-| Wake Forest | January 1, 2027, vs. Texas | Friday, 8 p.m. ET | **A** |
+| Wake Forest | January 2, 2027, vs. Texas | Saturday, 4 p.m. ET | **A** |
 | Utah, white | January 1, 2022, vs. Ohio State | [Lost 48-45](https://www.espn.com/college-football/game/_/gameId/401331239) | **A-** |
 | Purdue | January 1, 2001, vs. Washington | [Lost 34-24](https://www.espn.com/ncf/bowls00/rose.html) | **B+** |
 | Washington State, Cougar logo | January 1, 2003, vs. Oklahoma | [Lost 34-14](https://www.espn.com/college-football/game/_/gameId/230010265) | **B+** |
 | Washington State, Cougars script | January 1, 1998, vs. Michigan | [Lost 21-16](https://en.wikipedia.org/wiki/1998_Rose_Bowl) | **B** |
 | Ohio State, rose stripe | January 1, 2022, vs. Utah, and January 1, 2025, vs. Oregon | [Won 48-45](https://www.espn.com/college-football/game/_/gameId/401331239), [won 41-21](https://www.espn.com/college-football/game/_/gameId/401677183) | **B** |
 | Utah, red | January 2, 2023, vs. Penn State | [Lost 35-21](https://www.espn.com/college-football/game/_/gameId/401442014) | **B-** |
-| Texas, small rose on the visor | January 1, 2027, vs. Wake Forest | Friday, 8 p.m. ET | **C+** |
+| Texas, small rose on the visor | January 2, 2027, vs. Wake Forest | Saturday, 4 p.m. ET | **C+** |
 | Wisconsin | January 2, 2012, vs. Oregon | [Lost 45-38](https://www.espn.com/college-football/game/_/gameId/320022483) | **C** |
 
 This is every helmet we could confirm with a rose worked into the logo or the stripe. We are not calling it a complete list, because no official one exists. The standard bowl decal on the back does not count as a rose helmet, and neither does the small Texas rose on the visor. If we missed one, tell us.
@@ -165,7 +165,7 @@ The rest is the regular white helmet, plus a white oval on the back that says "C
 
 **TCU in 2011, and it is not that close.** The best rose helmets make the flower do something. TCU's frog bites it. Wake Forest's grows through the letters. The weak ones use it as wallpaper.
 
-Our top three: TCU, Wake Forest, then Utah's white one. If Wake Forest wins on Friday, we will hear the argument for No. 1.
+Our top three: TCU, Wake Forest, then Utah's white one. If Wake Forest wins on Saturday, we will hear the argument for No. 1.
 
 ## Does A Rose On The Helmet Bring Good Luck?
 
@@ -199,6 +199,6 @@ Yes, a small one. It is on a sticker on the visor, above the facemask, under the
 
 **When is the Rose Bowl?**
 
-Friday, January 1, 2027, at 8 p.m. ET on ESPN. No. 4 Wake Forest plays No. 5 Texas in a College Football Playoff quarterfinal. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27). For a detail on the field instead of the helmets, see [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
+Saturday, January 2, 2027, at 4 p.m. ET on ABC. The game was postponed a day because of rain and flooding in Pasadena. No. 4 Wake Forest plays No. 5 Texas in a College Football Playoff quarterfinal. Every bowl look is in our [bowl game uniform tracker](/stories/bowl-game-uniforms-2026-27). For a detail on the field instead of the helmets, see [why the Rose Bowl stopped painting the whole end zones](/stories/why-did-the-rose-bowl-stop-painting-the-whole-end-zones).
 
 *Sources: posts on X from Wake Forest, Texas, Utah, Ohio State, TCU and the Rose Bowl Game; ESPN's Rose Bowl uniform history, Wake Forest helmet story and scores; TCU Athletics; Purdue University; the University of Wisconsin-Madison; the Badger Herald; Helmet History; Yardbarker. ColorWay Sports is an independent design site and is not affiliated with, endorsed by, or sponsored by any school, the Rose Bowl Game or the College Football Playoff.*

@@ -2,7 +2,7 @@
 title: "Nets Jersey Schedule 2026-27: What The Nets Wear Tonight"
 category: "NBA"
 date: "2026-08-26"
-updatedDate: "2027-01-01"
+updatedDate: "2027-01-02"
 excerpt: "What are the Nets wearing tonight? Every 2026-27 game's jersey: 22 Association, 18 Statement, 17 Classic, 14 Icon and 11 City nights."
 gradient: "linear-gradient(135deg, #000000 0%, #FFFFFF 100%)"
 cardStyle: words
@@ -14,7 +14,7 @@ teams: ["brooklyn-nets"]
 ---
 
 <!-- nba-now:start -->
-**Updated Friday, January 1.** The Nets wore the white Association Edition jersey in their last game, a 129-105 win at the Kings on Thursday, December 31. Next is Saturday, January 2 at the Warriors, in the black Icon Edition jersey with BROOKLYN, with the Warriors in the white Association Edition jersey.
+**Updated Saturday, January 2.** The Nets wore the white Association Edition jersey in their last game, a 129-105 win at the Kings on Thursday, December 31. Next is Saturday, January 2 at the Warriors, in the black Icon Edition jersey with BROOKLYN, with the Warriors in the white Association Edition jersey.
 
 **Season so far:** 34 games played, 13-21. They have worn the Association Edition ten times, the Classic Edition nine times, the Statement Edition eight times and the Icon Edition seven times, every game as scheduled. For the full season the Association Edition is scheduled most, 22 games. The next special night is **Saturday, January 9 vs the Rockets**: the white Classic Edition jersey with red Nets script, the first of eight Classic Edition games left. Every game is in the table below.
 <!-- nba-now:end -->

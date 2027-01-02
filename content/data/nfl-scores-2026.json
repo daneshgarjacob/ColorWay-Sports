@@ -1,7 +1,7 @@
 {
  "note": "Final scores from ESPN's public scoreboard, cached by scripts/build-uniform-records.mjs. The site build reads this file and never calls ESPN.",
  "season": 2026,
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "weeks": {
   "1": [
    {
@@ -2677,17 +2677,6 @@
   ],
   "17": [
    {
-    "id": "401873156",
-    "week": 17,
-    "date": "2026-12-31",
-    "kickoff": "2027-01-01T01:15Z",
-    "home": "Cincinnati Bengals",
-    "away": "Baltimore Ravens",
-    "homeScore": 37,
-    "awayScore": 30,
-    "final": true
-   },
-   {
     "id": "401873160",
     "week": 17,
     "date": "2027-01-02",
@@ -2708,6 +2697,17 @@
     "homeScore": 0,
     "awayScore": 0,
     "final": false
+   },
+   {
+    "id": "401873156",
+    "week": 17,
+    "date": "2026-12-31",
+    "kickoff": "2027-01-01T01:15Z",
+    "home": "Cincinnati Bengals",
+    "away": "Baltimore Ravens",
+    "homeScore": 37,
+    "awayScore": 30,
+    "final": true
    },
    {
     "id": "401873164",
