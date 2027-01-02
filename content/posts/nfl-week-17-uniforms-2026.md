@@ -3,7 +3,7 @@ title: "NFL Week 17 Uniforms 2026: What Every Team Is Wearing, Including The Rav
 author: "colorway-sports-staff"
 category: NFL
 date: "2026-12-30"
-updatedDate: "2027-01-01"
+updatedDate: "2027-01-02"
 excerpt: "NFL Week 17 uniforms (Dec. 31-Jan. 4): the Ravens wore all-black Darkness Falls against the Bengals in the all-white White Bengal on New Year's Eve, a 37-30 Bengals win, the Chargers wear the navy Super Chargers uniform against the Chiefs on Saturday night, the Dolphins wear their Dark Water Rivalries uniform against the Bills, the 49ers wear the red 1994 throwback against the Eagles, and the Giants wear blue at Dallas, plus every other game."
 gradient: "linear-gradient(135deg, #0b0b0d 0%, #1c1c22 55%, #FB4F14 135%)"
 coverImage: "/images/posts/why-are-the-bengals-wearing-all-white-against-the-ravens/cover.jpg"
@@ -224,9 +224,16 @@ See the [Panthers 2026 uniform schedule](/stories/panthers-uniform-schedule-2026
 
 ### Detroit Lions At Chicago Bears
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, expected at the Bears in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Expected</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-home.jpg" alt="Chicago Bears navy home jersey, expected against the Lions in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Expected</figcaption></figure></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin:1em auto 1.2em;align-items:end;"><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/lions-white-road.jpg" alt="Detroit Lions white road jersey, confirmed with silver pants at the Bears in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Lions &middot; Confirmed</figcaption></figure><figure style="margin:0;text-align:center;"><img src="/images/posts/nfl-tracker-jerseys/bears-navy-home.jpg" alt="Chicago Bears navy home jersey, expected against the Lions in Week 17 of 2026" style="display:block;width:100%;max-width:200px;height:auto;margin:0 auto;border-radius:10px;background:#ffffff;border:1px solid #e3e7ec;" loading="lazy" decoding="async" /><figcaption style="margin-top:6px;font-size:0.72em;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#5b6474;">Bears &middot; Expected</figcaption></figure></div>
 
-**Sunday, 4:25 p.m. ET, FOX.** Both teams are 12-3. Chicago is **expected** in **navy** with the navy helmet and white pants, its standard home look after the Rivalries debut on Christmas Day. The Bears are 6-1 in the navy jersey. Detroit is **expected** in **white** with the silver helmet, and the Lions are 3-2 in white. See the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) and the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
+**Sunday, 4:25 p.m. ET, FOX.** Both teams are 12-3. Chicago is **expected** in **navy** with the navy helmet and white pants, its standard home look after the Rivalries debut on Christmas Day. The Bears are 6-1 in the navy jersey. Detroit confirmed the **white jersey with silver pants** in a video the team posted Friday night, which ends on the words "Week 17 @ CHI verdict: silver pants." The silver helmet is expected, and the Lions are 3-2 in white.
+
+<div style="display: flex; justify-content: center; margin: 1.5em 0;">
+<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/Lions/status/2139172574303002902"></a></blockquote>
+</div>
+<p style="text-align: center; font-size: 0.75em; color: #999; margin: -0.5em 0 2em;">Detroit's Week 17 pants verdict: silver pants with the white jersey, via @Lions</p>
+
+See the [Bears 2026 uniform schedule](/stories/bears-uniform-schedule-2026) and the [Lions 2026 uniform schedule](/stories/lions-uniform-schedule-2026).
 
 ### Denver Broncos At New England Patriots
 
@@ -276,7 +283,7 @@ See the [Packers 2026 uniform schedule](/stories/packers-uniform-schedule-2026) 
 - **Los Angeles Rams at Tampa Bay Buccaneers**, 1:00 p.m. ET, FOX. Rams: white jersey, royal pants (confirmed). Buccaneers: pewter helmet, red jersey (expected).
 - **Seattle Seahawks at Carolina Panthers**, 1:00 p.m. ET, CBS. Seahawks: white jersey, grey pants (confirmed). Panthers: silver helmet, black jersey, black pants (confirmed).
 - **Las Vegas Raiders at Arizona Cardinals**, 4:05 p.m. ET, CBS. Raiders: silver helmet, white jersey (expected). Cardinals: Cardinal red jersey (scheduled).
-- **Detroit Lions at Chicago Bears**, 4:25 p.m. ET, FOX. Lions: silver helmet, white jersey (expected). Bears: navy helmet, navy jersey (expected).
+- **Detroit Lions at Chicago Bears**, 4:25 p.m. ET, FOX. Lions: white jersey, silver pants (confirmed), silver helmet (expected). Bears: navy helmet, navy jersey (expected).
 - **Philadelphia Eagles at San Francisco 49ers**, 4:25 p.m. ET, FOX. Eagles: midnight green helmet, white jersey, midnight green pants (confirmed). 49ers: red 1994 throwback, gold helmet, red jersey, white pants (scheduled).
 - **Denver Broncos at New England Patriots**, 8:20 p.m. ET, NBC. Broncos: Summit White jersey (scheduled). Patriots: silver helmet, navy jersey, silver pants (confirmed).
 
