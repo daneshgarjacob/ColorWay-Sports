@@ -5,7 +5,13 @@ category: NFL
 date: "2026-12-21"
 excerpt: "What is the patch on the Chiefs jersey? The round patch with the big A over the left chest is the old American Football League logo, with the letters LH on the football for Lamar Hunt, who founded the Chiefs and the AFL. The team added it in 2007 and made it permanent in 2008. Here is what each part means, where it came from and when the Chiefs wear it."
 gradient: "linear-gradient(135deg, #E31837 0%, #7a0c1d 55%, #FFB81C 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-is-the-patch-on-the-chiefs-jersey-lamar-hunt-afl/cover.jpg"
+coverImagePosition: "center 40%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Kansas City Chiefs"
+  url: "https://www.chiefs.com/photos/photos-game-action-from-regular-season-week-15-chiefs-vs-patriots"
+  license: "via the team"
 kicker: "Close Look"
 logoSrc: "/logos/leagues/nfl.png"
 logoSrc2: "/logos/teams/nfl-kansas-city-chiefs.png"

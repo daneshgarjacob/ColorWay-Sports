@@ -6,7 +6,13 @@ date: "2026-12-23"
 updatedDate: "2026-12-25"
 excerpt: "Why are NFL teams wearing a candy cane patch on Christmas Day? It is the league's holiday jersey patch, a tradition that started in 2024 for teams that play on December 25. What the 2026 patch looks like, where it sits on the jersey, which teams are playing and what all six are wearing."
 gradient: "linear-gradient(135deg, #B3121D 0%, #203731 60%, #0b1220 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-are-nfl-teams-wearing-a-candy-cane-patch-on-christmas-day/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Los Angeles Rams"
+  url: "https://www.therams.com/photos/best-photos-blake-corum-rushing-touchdown-wesley-bailey-sack-rams-christmas-day-against-seahawks-week-16"
+  license: "via the team"
 logoSrc: "/logos/leagues/nfl.png"
 kicker: "Explained"
 league: nfl

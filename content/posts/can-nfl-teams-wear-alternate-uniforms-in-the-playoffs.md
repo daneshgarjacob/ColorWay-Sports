@@ -5,7 +5,13 @@ category: NFL
 date: "2026-12-22"
 excerpt: "Can NFL teams wear alternate uniforms in the playoffs? Not under the current rule, but it has happened. The 49ers and Cowboys did it in the 1994 season, the Chargers wore powder blue against the Colts in January 2009, and the Rams wore an alternate to win Super Bowl LVI. The rule, every case we found and what it means for January."
 gradient: "linear-gradient(135deg, #AA0000 0%, #0b1220 55%, #0080C6 130%)"
-cardStyle: words
+coverImage: "/images/posts/can-nfl-teams-wear-alternate-uniforms-in-the-playoffs/cover.jpg"
+coverImagePosition: "center 30%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Los Angeles Rams"
+  url: "https://x.com/RamsNFL/status/1489002295488512005"
+  license: "via the team"
 kicker: "Explained"
 logoSrc: "/logos/leagues/nfl.png"
 league: nfl

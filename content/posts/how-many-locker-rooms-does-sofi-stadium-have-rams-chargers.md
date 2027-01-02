@@ -5,7 +5,13 @@ category: NFL
 date: "2026-12-23"
 excerpt: "How many locker rooms does SoFi Stadium have? More than four. The Rams and Chargers each have their own permanent room, and Rams documents list four more, called A, B, C and D. Where each one is, who dresses there, and what happened when the Bengals came for the Super Bowl."
 gradient: "linear-gradient(135deg, #003594 0%, #0b1220 50%, #0080C6 100%)"
-cardStyle: words
+coverImage: "/images/posts/how-many-locker-rooms-does-sofi-stadium-have-rams-chargers/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "Los Angeles Chargers"
+  url: "https://www.chargers.com/photos/chargers-draft-room-at-sofi-stadium-2022"
+  license: "via the team"
 kicker: "Explained"
 logoSrc: "/logos/teams/nfl-los-angeles-rams.png"
 logoSrc2: "/logos/teams/nfl-los-angeles-chargers.png"

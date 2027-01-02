@@ -6,7 +6,13 @@ date: "2026-12-22"
 updatedDate: "2026-12-22"
 excerpt: "Why is Team Canada not wearing its real jersey at the World Juniors? Hockey Canada and the IIHF are fighting over who controls and sells the jerseys, so Canada will wear a generic one starting December 26. Team USA is in the same spot. Here is the rule, both sides, what the generic jerseys looked like in November and what happens next."
 gradient: "linear-gradient(135deg, #C8102E 0%, #5c0a14 55%, #0b1220 130%)"
-cardStyle: words
+coverImage: "/images/posts/why-is-team-canada-not-wearing-its-real-jersey-world-juniors-2027/cover.jpg"
+coverImagePosition: "center 45%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Hockey Canada"
+  url: "https://www.hockeycanada.ca/en-ca/photos/382107/2027-wjc-can-8-%E2%80%93-lat-1-preliminary"
+  license: "via the team"
 kicker: "Explained"
 league: "nhl"
 teams: []
@@ -60,7 +66,7 @@ The IIHF answered later on Tuesday. It says the commercial rights to on-ice unif
 
 ## What The Generic Jerseys Look Like
 
-We have not seen an official photo of the World Juniors versions. What we do have is November's Women's World Championship in Denmark, where both teams wore generic jerseys. [TSN described them](https://www.tsn.ca/hockey-canada/article/first-look-at-generic-jerseys-draws-negative-reviews-ahead-of-womens-worlds/) this way:
+Hockey Canada's own game photos from the World Juniors show it: a plain red jersey with the word "Canada" across the chest and no maple leaf crest. It matches November's Women's World Championship in Denmark, where both teams wore generic jerseys. [TSN described them](https://www.tsn.ca/hockey-canada/article/first-look-at-generic-jerseys-draws-negative-reviews-ahead-of-womens-worlds/) this way:
 
 - **Canada:** all red, with the word "Canada" on the upper chest and nothing else on the front.
 - **USA:** blue with white shoulders, with "USA" on the upper chest.

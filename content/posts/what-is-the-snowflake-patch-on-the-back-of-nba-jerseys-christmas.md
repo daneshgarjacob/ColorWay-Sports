@@ -6,7 +6,13 @@ date: "2026-12-23"
 updatedDate: "2026-12-25"
 excerpt: "What is the snowflake patch on the back of NBA jerseys? It is the league's Christmas Day patch, a snowflake with the NBA logo in the middle, worn above the player's name. When it started, why it moved from the chest to the back, and the first look at the 2026 patch, on the Knicks' white jerseys."
 gradient: "linear-gradient(135deg, #0b1220 0%, #1D428A 60%, #C8102E 130%)"
-cardStyle: words
+coverImage: "/images/posts/what-is-the-snowflake-patch-on-the-back-of-nba-jerseys-christmas/cover.jpg"
+coverImagePosition: "center center"
+coverImageFit: "cover"
+coverCredit:
+  author: "New York Knicks"
+  url: "https://x.com/nyknicks/status/2136484803390415128"
+  license: "via the team"
 logoSrc: "/logos/leagues/nba.png"
 kicker: "Explained"
 league: nba

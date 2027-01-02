@@ -6,7 +6,13 @@ date: "2026-12-22"
 updatedDate: "2026-12-27"
 excerpt: "NFL teams are 11-4 in their Rivalries uniforms in 2026, and 6-2 in the brand-new ones. The Jaguars won by 35 in theirs, the Bears and Seahawks won on Christmas Day, the Jets won 34-0 on December 27, the Vikings, Titans, Cardinals and Rams lost, and the Dolphins wear theirs on January 3. Every team's record, score and next date, from our own game-by-game log."
 gradient: "linear-gradient(135deg, #0B162A 0%, #013369 55%, #C83803 130%)"
-cardStyle: words
+coverImage: "/images/posts/nfl-rivalries-uniform-records-2026/cover.jpg"
+coverImagePosition: "center 35%"
+coverImageFit: "cover"
+coverCredit:
+  author: "Seattle Seahawks"
+  url: "https://www.seahawks.com/photos/photos-must-see-game-action-shots-from-seahawks-vs-rams-in-week-16"
+  license: "via the team"
 kicker: "Uniform Data"
 logoSrc: "/logos/leagues/nfl.png"
 league: nfl
